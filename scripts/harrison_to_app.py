@@ -25,6 +25,7 @@ CHAPTER_MAP = {
     47: "Gastroenterology", 49: "Gastroenterology", 51: "Gastroenterology",
     52: "Gastroenterology", 53: "Gastroenterology", 55: "Nephrology", 56: "Nephrology",
     57: "Endocrinology", 58: "Nephrology", 66: "Hematology", 69: "Hematology", 75: "Oncology", 80: "Oncology",
+    83: "Oncology", 84: "Oncology", 86: "Oncology", 92: "Oncology", 102: "Hematology", 103: "Hematology",
     20: "Infectious Diseases", 21: "Infectious Diseases", 22: "Infectious Diseases",
 }
 DEFAULT_CHAPTER = "General Medicine"

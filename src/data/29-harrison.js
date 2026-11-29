@@ -9882,4 +9882,2328 @@ const HARRISON_TOPICS = [
   }
  ]
 },
+{
+ "id": "harrison-ch0083-neoplasms-of-the-lung",
+ "name": "Neoplasms of the Lung (Harrison Ch 83)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 83: Neoplasms of the Lung.",
+ "chapter": "Oncology",
+ "flashcards": [
+  {
+   "front": "USPSTF 2021 lung cancer screening criteria?",
+   "back": "Annual low-dose CT, age 50-80, >=20 pack-years, currently smoking or quit within 15 years"
+  },
+  {
+   "front": "NLST: reduction in lung-cancer mortality with LDCT vs CXR?",
+   "back": "20% (and 6.7% all-cause); number needed to screen 320"
+  },
+  {
+   "front": "Table 83-2: false alarms per 1000 screened, LDCT vs CXR?",
+   "back": "365 vs 142 (invasive procedure after false alarm 25 vs 7; major complication 3 vs 1)"
+  },
+  {
+   "front": "Does CXR with sputum cytology screening reduce lung-cancer mortality?",
+   "back": "No (1960s-1980s RCTs)"
+  },
+  {
+   "front": "Most common lung cancer histology in the US today (and in never-smokers)?",
+   "back": "Adenocarcinoma"
+  },
+  {
+   "front": "Lung cancer histologies most associated with smoking?",
+   "back": "Squamous cell and small cell"
+  },
+  {
+   "front": "Quitting smoking before middle age avoids what fraction of attributable lung cancer risk?",
+   "back": ">90%"
+  },
+  {
+   "front": "Most effective single smoking-cessation drug in the chapter's cited trial?",
+   "back": "Varenicline (beat bupropion and placebo); second-line: clonidine, nortriptyline"
+  },
+  {
+   "front": "IHC: lung adeno vs squamous vs SCLC (TTF-1 / napsin-A)?",
+   "back": "Adeno TTF-1+ Nap-A+; squamous both negative; SCLC TTF-1+ Nap-A-; squamous marker p40/p63"
+  },
+  {
+   "front": "Neuroendocrine markers that identify SCLC?",
+   "back": "CD56 (NCAM), synaptophysin, chromogranin, INSM1"
+  },
+  {
+   "front": "Most common presenting symptom of lung cancer (Table 83-3)?",
+   "back": "Cough (8-75%)"
+  },
+  {
+   "front": "Pancoast tumor: pain pattern and associated finding?",
+   "back": "Shoulder pain radiating to the ulnar arm/hand (C8-T2), rib destruction, often Horner syndrome"
+  },
+  {
+   "front": "Most common life-threatening metabolic paraneoplastic syndrome of lung cancer, and its histology?",
+   "back": "Hypercalcemia from PTHrP (more than PTH), mainly squamous cell"
+  },
+  {
+   "front": "SIADH in SCLC: expected course and first-line management?",
+   "back": "Resolves within 1-4 weeks of chemotherapy; fluid restriction to keep Na >128; demeclocycline adjunct"
+  },
+  {
+   "front": "Hyponatremia in SCLC not improving after 3-4 days of fluid restriction: what to measure?",
+   "back": "Plasma ANP (ectopic ANP worsens without added sodium)"
+  },
+  {
+   "front": "Ectopic ACTH from SCLC: typical presentation?",
+   "back": "Electrolyte disturbance (hypokalemia) rather than cushingoid habitus; treat the tumor"
+  },
+  {
+   "front": "Lambert-Eaton: antibody, exam clue, first treatment?",
+   "back": "Anti-VGCC; proximal leg weakness that improves with repeated effort, low reflexes; chemotherapy for the SCLC"
+  },
+  {
+   "front": "Paraneoplastic encephalomyelitis/sensory neuropathy in SCLC: main antibody?",
+   "back": "Anti-Hu (also anti-CRMP5, ANNA-3)"
+  },
+  {
+   "front": "Suspected metastatic lung cancer: which site to biopsy?",
+   "back": "The most distant site (diagnosis and staging at once); core biopsy for molecular/PD-L1 testing"
+  },
+  {
+   "front": "Suspected malignant effusion, first thoracentesis negative: next step?",
+   "back": "Repeat thoracentesis"
+  },
+  {
+   "front": "PET in lung cancer: causes of false negatives and false positives?",
+   "back": "False neg: diabetes, <8 mm, carcinoid/well-differentiated adeno; false pos: TB, granulomas. Always confirm with tissue"
+  },
+  {
+   "front": "Best test for brain metastases in lung cancer?",
+   "back": "MRI (positive in 10% of asymptomatic SCLC patients)"
+  },
+  {
+   "front": "TNM 8th: T size cutoffs?",
+   "back": "T1 <=3 cm, T2 >3-5, T3 >5-7, T4 >7 cm"
+  },
+  {
+   "front": "N1 vs N2 vs N3 in lung cancer?",
+   "back": "N1 ipsilateral hilar/peribronchial; N2 ipsilateral mediastinal or subcarinal; N3 contralateral or supraclavicular/scalene"
+  },
+  {
+   "front": "M1a vs M1b vs M1c?",
+   "back": "M1a contralateral lung nodule or pleural/pericardial disease; M1b single extrathoracic metastasis; M1c multiple"
+  },
+  {
+   "front": "Limited vs extensive SCLC?",
+   "back": "Limited: one hemithorax within one radiation port; extensive: effusion, tamponade, bilateral lung or distant metastases (60-70% at diagnosis)"
+  },
+  {
+   "front": "FEV1 thresholds for pneumonectomy and lobectomy?",
+   "back": "Pneumonectomy >2 L or >80% predicted; lobectomy >1.5 L"
+  },
+  {
+   "front": "Physiologic contraindications to lung resection?",
+   "back": "MI within 3 months, FEV1 <1 L, PCO2 >45, DLCO <40%, severe pulmonary HTN, uncontrolled arrhythmia"
+  },
+  {
+   "front": "Two radiographic criteria for a benign solitary nodule?",
+   "back": "No growth over >2 years; benign calcification (central, bull's-eye granuloma, popcorn hamartoma)"
+  },
+  {
+   "front": "Solitary nodule features of high malignancy risk (Table 83-7)?",
+   "back": ">=2.3 cm, age >60, current smoker >20/day, never quit, spiculated/corona radiata"
+  },
+  {
+   "front": "Low-probability (<10%) solitary nodule: follow-up?",
+   "back": "Serial high-resolution CT at 3, 6, 9, 12, 18, 24 months"
+  },
+  {
+   "front": "Operable stage I NSCLC: preferred surgery?",
+   "back": "Lobectomy (less local recurrence than wedge) with mediastinal node dissection"
+  },
+  {
+   "front": "Stage I NSCLC, not a surgical candidate?",
+   "back": "Stereotactic body radiation therapy (<=5 cm, 3-5 fractions)"
+  },
+  {
+   "front": "Adjuvant cisplatin chemotherapy after NSCLC resection: who benefits?",
+   "back": "Stages II-III (+5.4% 5-yr OS, LACE); harmful in IA and in ECOG 2; up to 4 cycles starting 6-12 weeks post-op"
+  },
+  {
+   "front": "Adjuvant therapy for resected EGFR ex19del/L858R NSCLC stage IB-IIIA?",
+   "back": "Osimertinib for 3 years (ADAURA)"
+  },
+  {
+   "front": "Unresectable stage III NSCLC, good PS: standard therapy?",
+   "back": "Concurrent chemoradiotherapy followed by durvalumab for 1 year"
+  },
+  {
+   "front": "Pancoast tumor without N2: treatment?",
+   "back": "Neoadjuvant chemotherapy or chemoradiotherapy then surgery (>50% 5-yr survival with R0)"
+  },
+  {
+   "front": "Advanced NSCLC: required testing before first-line therapy?",
+   "back": "Broad NGS panel for driver alterations plus PD-L1 TPS by IHC"
+  },
+  {
+   "front": "EGFR ex19del/L858R metastatic NSCLC: first-line?",
+   "back": "Osimertinib (even if PD-L1 high)"
+  },
+  {
+   "front": "EGFR exon 20 insertion NSCLC: first-line?",
+   "back": "Amivantamab plus carboplatin-pemetrexed"
+  },
+  {
+   "front": "Targeted drugs: ALK, ROS1, BRAF V600E, MET ex14, RET, NTRK, KRAS G12C?",
+   "back": "ALK alectinib/brigatinib/lorlatinib; ROS1 crizotinib/entrectinib/repotrectinib; BRAF dabrafenib+trametinib; MET capmatinib/tepotinib; RET selpercatinib/pralsetinib; NTRK larotrectinib/entrectinib; G12C sotorasib/adagrasib"
+  },
+  {
+   "front": "Distinctive adverse effects: lorlatinib; capmatinib/tepotinib?",
+   "back": "Lorlatinib: hyperlipidemia, weight gain, cognitive effects; MET inhibitors: peripheral edema"
+  },
+  {
+   "front": "Driver-negative metastatic NSCLC with PD-L1 >=50%: first-line?",
+   "back": "Anti-PD-1/PD-L1 monotherapy (e.g., pembrolizumab), or immunotherapy plus chemo"
+  },
+  {
+   "front": "Pemetrexed vs gemcitabine: which NSCLC histology for each, and why?",
+   "back": "Pemetrexed nonsquamous; gemcitabine squamous (squamous has high thymidylate synthase)"
+  },
+  {
+   "front": "Second-line therapy for metastatic NSCLC?",
+   "back": "Docetaxel +/- ramucirumab (ramucirumab safe in squamous, unlike bevacizumab)"
+  },
+  {
+   "front": "Limited-stage SCLC: standard treatment?",
+   "back": "Cisplatin-etoposide x4 with concurrent thoracic RT, ideally by cycle 2"
+  },
+  {
+   "front": "Extensive-stage SCLC: first-line?",
+   "back": "Platinum-etoposide plus atezolizumab or durvalumab"
+  },
+  {
+   "front": "SCLC relapse: sensitive vs resistant, and second-line drugs?",
+   "back": "Resistant <3 months after therapy, sensitive >3 months; topotecan, lurbinectedin"
+  },
+  {
+   "front": "Anterior mediastinal mass: labs before biopsy?",
+   "back": "Serum beta-hCG and AFP (exclude germ cell tumor); core needle biopsy is standard"
+  },
+  {
+   "front": "Thymoma paraneoplastic syndromes?",
+   "back": "Myasthenia gravis (most common), pure red cell aplasia, hypogammaglobulinemia"
+  },
+  {
+   "front": "Thymoma: treatment for Masaoka I-II; chemo regimen?",
+   "back": "Surgical resection; CAP (cisplatin, doxorubicin, cyclophosphamide); thymic carcinoma carboplatin-paclitaxel"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 62-year-old woman asks about lung cancer screening. She smoked 1 pack per day for 25 years and quit 10 years ago. She has no symptoms. Which of the following is the most appropriate recommendation?",
+   "options": [
+    "Annual chest x-ray with sputum cytology",
+    "No screening because she has quit smoking",
+    "Annual low-dose chest CT",
+    "Contrast-enhanced chest CT every 5 years",
+    "Screening only after age 65"
+   ],
+   "answer": 2,
+   "explain": "USPSTF (2021) recommends annual LDCT for adults 50–80 with ≥20 pack-years who smoke now or quit within the past 15 years. She qualifies. (A: CXR ± sputum cytology trials showed no reduction in lung-cancer mortality.) (B: Former smokers within 15 years of quitting qualify.) (D: Screening is annual, low-dose and noncontrast.) (E: Eligibility starts at age 50.) Source: Ch 0083, Early Detection and Screening; Table 83-2"
+  },
+  {
+   "q": "A 66-year-old man who smokes 30 cigarettes per day has a new 2.6-cm spiculated nodule in the right upper lobe on CT. There are no prior images. FEV1 is 2.4 L (85% predicted), and he has no cardiac disease. PET-CT shows no nodal or distant disease. Which of the following is the most appropriate next step?",
+   "options": [
+    "Serial CT at 3, 6, 9, 12, 18 and 24 months",
+    "Empiric antibiotics and repeat CT in 6 weeks",
+    "Sputum cytology",
+    "Stereotactic body radiation therapy without tissue diagnosis",
+    "Video-assisted thoracoscopic resection with frozen section, followed by lobectomy if malignant"
+   ],
+   "answer": 4,
+   "explain": "A large (≥2.3 cm), spiculated, upper-lobe nodule in an older current heavy smoker carries a high cancer probability. In a fit patient, Fig 83-5 goes to VATS with frozen section and lobectomy if malignant. (A: Serial CT is for low-probability nodules.) (B: There is nothing to suggest infection, and delay risks progression.) (C: Sputum cytology doesn't stage or exclude cancer in a peripheral nodule.) (D: SBRT is for patients who can't have or decline surgery.) Source: Ch 0083, Solitary Pulmonary Nodule; Table 83-7; Fig 83-5"
+  },
+  {
+   "q": "A 52-year-old woman has a 1.2-cm nodule in the left lower lobe on chest CT. It has a central \"popcorn\" pattern of calcification, and a CT from 3 years ago shows it unchanged in size. Which of the following is the most appropriate next step?",
+   "options": [
+    "No further testing",
+    "PET-CT",
+    "Transthoracic needle biopsy",
+    "Wedge resection",
+    "Serial CT every 3 months for 2 years"
+   ],
+   "answer": 0,
+   "explain": "Benign calcification (popcorn = hamartoma) or stability for >2 years predicts a benign nodule; Fig 83-5 calls for no further testing. (B: PET isn't needed for a benign-appearing, stable nodule.) (C: Biopsy isn't indicated.) (D: Resection isn't indicated.) (E: Serial CT is for new low-probability nodules without benign features.) Source: Ch 0083, Solitary Pulmonary Nodule; Fig 83-5"
+  },
+  {
+   "q": "A 64-year-old man with newly diagnosed extensive-stage small-cell lung cancer has a serum sodium of 125 mEq/L. He is asymptomatic and clinically euvolemic, and urine osmolality is inappropriately high. Chemotherapy is to begin this week. Which of the following is the most appropriate management of his hyponatremia?",
+   "options": [
+    "Delay chemotherapy until the sodium normalizes",
+    "Start tolvaptan as first-line therapy",
+    "Start demeclocycline before trying any other measure",
+    "Fluid restriction, expecting resolution within weeks of starting chemotherapy",
+    "Bilateral adrenalectomy"
+   ],
+   "answer": 3,
+   "explain": "SIADH from SCLC resolves within 1–4 weeks of starting chemotherapy in most cases; meanwhile sodium can usually be kept above 128 mEq/L with fluid restriction. (A: Treating the tumor is what resolves the SIADH.) (B: Tolvaptan carries liver injury and overcorrection risks (and high cost).) (C: Demeclocycline is an adjunct when fluid restriction alone is insufficient.) (E: Adrenalectomy is a last resort for ectopic ACTH, not SIADH.) Source: Ch 0083, Clinical Manifestations (paraneoplastic syndromes)"
+  },
+  {
+   "q": "A 61-year-old woman who smokes has 2 months of difficulty climbing stairs and rising from a chair. Deep tendon reflexes are depressed, and grip strength increases with repeated effort. Chest CT shows a central hilar mass, and biopsy shows small-cell carcinoma. Which of the following is the most appropriate initial treatment of her weakness?",
+   "options": [
+    "Pyridostigmine alone",
+    "Chemotherapy for the underlying small-cell carcinoma",
+    "Thymectomy",
+    "High-dose glucocorticoids alone",
+    "Observation; weakness of this type does not respond to cancer treatment"
+   ],
+   "answer": 1,
+   "explain": "Proximal leg weakness with depressed reflexes that improves with repeated effort is Lambert-Eaton syndrome (anti-VGCC antibodies). It may resolve when the tumor responds, so chemotherapy is the initial treatment of choice. (A: Pyridostigmine is myasthenia gravis therapy and doesn't address the cause.) (C: Thymectomy is for thymoma-associated myasthenia.) (D: Steroids alone don't treat the cancer.) (E: Some patients improve once the tumor responds.) Source: Ch 0083, Clinical Manifestations (paraneoplastic syndromes)"
+  },
+  {
+   "q": "A 48-year-old woman who never smoked has a lung mass with liver and bone metastases. Core biopsy of a liver lesion shows adenocarcinoma (TTF-1 positive). She is fully active. Which of the following is the most appropriate next step before choosing first-line therapy?",
+   "options": [
+    "Start carboplatin-pemetrexed immediately",
+    "EGFR testing only",
+    "Repeat biopsy of the primary lung lesion",
+    "Start docetaxel",
+    "Broad next-generation sequencing panel plus PD-L1 immunohistochemistry"
+   ],
+   "answer": 4,
+   "explain": "All advanced NSCLC should have comprehensive multigene (NGS) testing covering every biomarker with an approved matched therapy, plus PD-L1 TPS by IHC, ideally at diagnosis. (A: Chemotherapy before testing could miss a driver that needs targeted therapy.) (B: Single-gene testing misses ALK, ROS1, RET and others.) (C: Biopsy of the most distant site already gives diagnosis and stage.) (D: Docetaxel is second-line therapy.) Source: Ch 0083, Diagnosing Lung Cancer; Targeted Therapies"
+  },
+  {
+   "q": "A 55-year-old man who never smoked has metastatic lung adenocarcinoma. Molecular testing shows an EGFR exon 19 deletion, and PD-L1 is expressed in 80% of tumor cells. Which of the following is the most appropriate first-line treatment?",
+   "options": [
+    "Osimertinib",
+    "Pembrolizumab monotherapy",
+    "Nivolumab plus ipilimumab",
+    "Cisplatin-gemcitabine",
+    "Crizotinib"
+   ],
+   "answer": 0,
+   "explain": "EGFR exon 19 deletion responds to EGFR TKIs; osimertinib beat erlotinib/gefitinib and chemotherapy. Driver-positive tumors should receive a TKI even with high PD-L1. (B: Patients with EGFR mutations benefit more from targeted therapy than immunotherapy, even with high PD-L1.) (C: Combination immunotherapy is for driver-negative disease.) (D: Chemotherapy is inferior to EGFR TKIs here.) (E: Crizotinib targets ALK, ROS1 and MET, not EGFR.) Source: Ch 0083, Targeted Therapies; Table 83-11; Fig 83-6"
+  },
+  {
+   "q": "A 68-year-old man with stage IV nonsquamous NSCLC has no actionable driver alteration on next-generation sequencing. PD-L1 is expressed in 70% of tumor cells. He has no contraindication to immunotherapy. Which of the following is the most appropriate first-line treatment?",
+   "options": [
+    "Erlotinib",
+    "Docetaxel with ramucirumab",
+    "Pembrolizumab monotherapy",
+    "Best supportive care only",
+    "Alectinib"
+   ],
+   "answer": 2,
+   "explain": "Driver-negative NSCLC with PD-L1 ≥50%: anti-PD-1/PD-L1 monotherapy improved survival over chemotherapy (KEYNOTE-024: OS 30.0 vs 14.2 months). (A: Erlotinib requires an EGFR mutation.) (B: Docetaxel ± ramucirumab is second-line therapy.) (D: Systemic therapy improves survival in fit patients.) (E: Alectinib requires an ALK rearrangement.) Source: Ch 0083, Immunotherapy; Table 83-13; Fig 83-7"
+  },
+  {
+   "q": "A 70-year-old man undergoes right upper lobectomy with mediastinal node dissection for a 1.6-cm adenocarcinoma. Margins are negative, and all nodes are negative (pT1bN0, stage IA2). Molecular testing is negative for EGFR and ALK. Which of the following is the most appropriate next step?",
+   "options": [
+    "Four cycles of cisplatin-based adjuvant chemotherapy",
+    "Postoperative radiation therapy",
+    "Adjuvant osimertinib for 3 years",
+    "Surveillance with periodic chest CT",
+    "Prophylactic cranial irradiation"
+   ],
+   "answer": 3,
+   "explain": "In the LACE meta-analysis, adjuvant chemotherapy worsened survival in stage IA and helped mainly stages II–III. With negative margins there is no role for PORT. Follow with chest CT every 3–6 months for 3 years. (A: Adjuvant chemotherapy was harmful in stage IA.) (B: There's no role for PORT in resected stage I–II with negative margins.) (C: Osimertinib requires an EGFR mutation and is approved for stages IB–IIIA.) (E: PCI applies to SCLC.) Source: Ch 0083, Systemic Therapy in Stages I and II NSCLC; Table 83-9"
+  },
+  {
+   "q": "A 79-year-old man with severe COPD (FEV1 0.8 L, resting PaCO2 49 mmHg) has a biopsy-proven 2.5-cm peripheral NSCLC. PET-CT and EBUS show no nodal or distant disease. He wants curative treatment. Which of the following is the most appropriate treatment?",
+   "options": [
+    "Pneumonectomy",
+    "Stereotactic body radiation therapy",
+    "Pembrolizumab",
+    "Palliative care only",
+    "Lobectomy after 6 weeks of pulmonary rehabilitation"
+   ],
+   "answer": 1,
+   "explain": "For stage I NSCLC (≤5 cm) in a patient who can't have surgery, SBRT is curative-intent therapy with >90% disease control in uncontrolled studies. (A: FEV1 <1 L and PCO2 >45 are contraindications to resection.) (C: Immunotherapy alone isn't curative-intent treatment for early-stage disease.) (D: Curative-intent treatment is still possible.) (E: Rehabilitation doesn't remove these contraindications.) Source: Ch 0083, Physiologic Staging; Radiation Therapy in Stages I and II NSCLC"
+  },
+  {
+   "q": "A 63-year-old woman has stage IIIB NSCLC with bulky ipsilateral and contralateral mediastinal nodes on EBUS, judged unresectable. She has good performance status and adequate lung function. Molecular testing shows no EGFR or ALK alteration. Which of the following is the most appropriate treatment?",
+   "options": [
+    "Pneumonectomy with mediastinal node dissection",
+    "Radiation therapy alone",
+    "Sequential chemotherapy then radiation, with no further therapy",
+    "Pembrolizumab monotherapy",
+    "Concurrent chemoradiotherapy followed by 1 year of durvalumab"
+   ],
+   "answer": 4,
+   "explain": "For unresectable stage III NSCLC with good performance status, concurrent chemoradiotherapy (superior to sequential) followed by 1 year of durvalumab is standard. (A: N3 disease isn't surgically managed.) (B: RT alone is for patients unfit for combined therapy.) (C: Sequential therapy is for poorer performance status, and consolidation durvalumab is omitted.) (D: Monotherapy isn't the curative approach for stage III.) Source: Ch 0083, Management of Stage III NSCLC"
+  },
+  {
+   "q": "A 57-year-old man has 3 months of right shoulder pain radiating to the ulnar side of the forearm and hand. He has right ptosis and miosis. Imaging shows a right apical mass invading the chest wall; biopsy shows NSCLC. Mediastinal staging is negative, and there are no distant metastases. Which of the following is the most appropriate treatment?",
+   "options": [
+    "Palliative radiation only",
+    "Immediate surgical resection without other therapy",
+    "Neoadjuvant chemoradiotherapy followed by surgical resection",
+    "Chemotherapy alone",
+    "Pembrolizumab monotherapy"
+   ],
+   "answer": 2,
+   "explain": "A superior sulcus (Pancoast) tumor with ulnar-distribution pain and Horner syndrome: without N2 involvement, neoadjuvant chemotherapy or chemoradiotherapy followed by surgery gives >50% 5-year survival with R0 resection. (A: Palliative RT alone is for metastatic disease.) (B: Upfront surgery alone isn't the recommended sequence.) (D: Chemotherapy alone isn't curative here.) (E: Immunotherapy alone isn't the standard here.) Source: Ch 0083, Superior Sulcus Tumors"
+  },
+  {
+   "q": "A 59-year-old woman has small-cell lung cancer confined to the right hemithorax with right hilar and mediastinal nodes. Brain MRI and PET-CT show no distant disease. Performance status and pulmonary reserve are good. Which of the following is the most appropriate treatment?",
+   "options": [
+    "Cisplatin-etoposide with concurrent thoracic radiation started early (by the second cycle)",
+    "Lobectomy alone",
+    "Thoracic radiation alone",
+    "Osimertinib",
+    "Topotecan"
+   ],
+   "answer": 0,
+   "explain": "Limited-stage SCLC (one hemithorax, one radiation port): cisplatin-etoposide for four cycles with concurrent thoracic RT, ideally by the second cycle. (B: Surgery is reserved for clinical stage I after invasive mediastinal staging.) (C: RT alone is inferior; without combined therapy nearly all progress within 1 year.) (D: Osimertinib is for EGFR-mutant NSCLC.) (E: Topotecan is second-line therapy.) Source: Ch 0083, Treatment: Small-Cell Lung Cancer; Fig 83-8"
+  },
+  {
+   "q": "A 66-year-old man has small-cell lung cancer with multiple liver and bone metastases. He is ambulatory and has no contraindication to immunotherapy. Which of the following is the most appropriate first-line treatment?",
+   "options": [
+    "Topotecan",
+    "Lurbinectedin",
+    "Concurrent chemoradiotherapy to the chest",
+    "Platinum plus etoposide with atezolizumab or durvalumab",
+    "Surgical resection of the primary tumor"
+   ],
+   "answer": 3,
+   "explain": "Extensive-stage SCLC: platinum-etoposide plus a PD-L1 inhibitor (IMpower133, CASPIAN) improved PFS and OS over chemotherapy alone. (A: Topotecan is second-line therapy.) (B: Lurbinectedin is second-line therapy.) (C: Thoracic RT in extensive-stage disease is mainly palliative.) (E: Surgery has no role in metastatic SCLC.) Source: Ch 0083, Chemotherapy (SCLC); Fig 83-8"
+  },
+  {
+   "q": "A 28-year-old man has 2 months of chest pressure and cough. CT shows a 7-cm anterior mediastinal mass. Which of the following is the most appropriate next step before biopsy?",
+   "options": [
+    "Acetylcholine receptor antibodies only",
+    "Serum β-hCG and α-fetoprotein",
+    "Thyroid ultrasound",
+    "Sputum cytology",
+    "Bone marrow biopsy"
+   ],
+   "answer": 1,
+   "explain": "With an anterior mediastinal mass, send serum β-hCG and AFP when appropriate to exclude a germ cell tumor before core needle biopsy. (A: AChR antibodies don't exclude a germ cell tumor.) (C: Thyroid imaging doesn't address the leading differential.) (D: Sputum cytology doesn't help with a mediastinal mass.) (E: Marrow biopsy isn't indicated.) Source: Ch 0083, Thymic Tumors (Clinical Manifestations)"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0084-breast-cancer",
+ "name": "Breast Cancer (Harrison Ch 84)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 84: Breast Cancer.",
+ "chapter": "Oncology",
+ "flashcards": [
+  {
+   "front": "Best-documented exogenous risk factor for breast cancer?",
+   "back": "Ionizing radiation exposure during adolescence"
+  },
+  {
+   "front": "Relative risk of breast cancer: atypical hyperplasia vs LCIS?",
+   "back": "Atypical ductal/lobular hyperplasia 4-5x; LCIS 7-12x"
+  },
+  {
+   "front": "Obesity and breast cancer risk: pre- vs postmenopausal?",
+   "back": "Only postmenopausal obesity raises risk (more estrogen)"
+  },
+  {
+   "front": "BRCA1/2 lifetime risks?",
+   "back": "50-80% invasive breast cancer by age 80; ~30% ovarian cancer"
+  },
+  {
+   "front": "Other germline genes raising breast cancer risk?",
+   "back": "TP53 (Li-Fraumeni), PALB2, ATM, STK11 (Peutz-Jeghers), PTEN (Cowden)"
+  },
+  {
+   "front": "Germline testing criteria in a patient with breast cancer?",
+   "back": "Diagnosis <=65; older: Ashkenazi, multiple cancers, TNBC, lobular + diffuse gastric, relative with early/male breast, ovarian, pancreatic or metastatic prostate cancer"
+  },
+  {
+   "front": "Risk reduction from prophylactic mastectomy? From premenopausal oophorectomy?",
+   "back": "Mastectomy ~90%; oophorectomy ~50% breast cancer reduction"
+  },
+  {
+   "front": "Tamoxifen vs raloxifene for chemoprevention?",
+   "back": "Tamoxifen more effective, but endometrial cancer and VTE risk; raloxifene (postmenopausal) fewer uterine cancers"
+  },
+  {
+   "front": "Breast self-exam: effect on mortality?",
+   "back": "No benefit in RCTs (China, Russia)"
+  },
+  {
+   "front": "Mammography effect on breast-cancer mortality?",
+   "back": "~20-25% reduction at age >=50; no change in overall mortality"
+  },
+  {
+   "front": "When to stop screening mammography?",
+   "back": "When predicted life expectancy is under 10 years"
+  },
+  {
+   "front": "Who gets screening breast MRI?",
+   "back": "Lifetime risk >=20% (e.g., BRCA carriers)"
+  },
+  {
+   "front": "Standard way to diagnose a suspicious breast lesion?",
+   "back": "Image-guided core biopsy with ER, PR, HER2 testing"
+  },
+  {
+   "front": "Staging scans in asymptomatic early breast cancer?",
+   "back": "Not needed; CT/bone scan only for symptoms or advanced findings"
+  },
+  {
+   "front": "5-year survival by stage (Table 84-1)?",
+   "back": "I >99%, II 93%, III 75%, IV 29%"
+  },
+  {
+   "front": "Lobular breast cancer: marker and metastatic pattern?",
+   "back": "Loss of E-cadherin; ER+/HER2-; spreads to serosa (peritoneum, pleura, meninges), ovaries, GI tract"
+  },
+  {
+   "front": "Luminal A vs luminal B?",
+   "back": "Both ER+; luminal B has lower PR or high Ki67 and worse outcome"
+  },
+  {
+   "front": "Untreated DCIS: risk of invasive cancer?",
+   "back": "30% in the same breast"
+  },
+  {
+   "front": "DCIS management?",
+   "back": "Excision to negative margins (no axillary evaluation) +/- RT, +/- endocrine therapy if ER+"
+  },
+  {
+   "front": "LCIS management?",
+   "back": "Continued screening + chemoprevention (tamoxifen or AI); risk is in either breast (25-30%)"
+  },
+  {
+   "front": "Contraindications to breast-conserving therapy?",
+   "back": "Patient preference, multifocal disease, prior chest RT, pregnancy delaying RT, poor cosmesis"
+  },
+  {
+   "front": "Sentinel node vs axillary dissection?",
+   "back": "Sentinel for small tumors with clinically negative axilla; ALND for palpable nodes or heavy sentinel involvement"
+  },
+  {
+   "front": "When can whole-breast RT be omitted after lumpectomy?",
+   "back": "Age >65 with low-risk ER+ tumor taking endocrine therapy"
+  },
+  {
+   "front": "Indications for post-mastectomy chest wall RT?",
+   "back": "Large tumors or >=4 positive nodes (consider 1-3 nodes or close margins)"
+  },
+  {
+   "front": "Adjuvant endocrine therapy: premenopausal low risk vs high risk vs postmenopausal?",
+   "back": "Premeno low risk: tamoxifen 5-10 yr; premeno high risk: LHRH agonist + tamoxifen or AI; postmeno: AI x5 yr"
+  },
+  {
+   "front": "Aromatase inhibitor side effects and remedies?",
+   "back": "Arthralgias, bone loss, menopausal symptoms; switch AI after 4-6 wk washout, exercise, NSAIDs, duloxetine"
+  },
+  {
+   "front": "ER+ early breast cancer: who gets chemotherapy?",
+   "back": ">=4 positive nodes, or 0-3 nodes with high genomic score (Oncotype etc.)"
+  },
+  {
+   "front": "Adjuvant CDK4/6 inhibitors in high-risk ER+/HER2- disease?",
+   "back": "Abemaciclib 2 years or ribociclib 3 years (palbociclib no benefit)"
+  },
+  {
+   "front": "Adjuvant olaparib indication?",
+   "back": "Germline BRCA, HER2-negative, high-risk, after (neo)adjuvant chemo; 1 year"
+  },
+  {
+   "front": "HER2+ after neoadjuvant therapy: pCR vs residual disease?",
+   "back": "pCR: finish 1 yr trastuzumab +/- pertuzumab; residual: switch to T-DM1 for the rest of the year"
+  },
+  {
+   "front": "Small node-negative HER2+ (<3 cm, pN0): adjuvant regimen?",
+   "back": "Weekly paclitaxel x12 + trastuzumab for 1 year (surgery first)"
+  },
+  {
+   "front": "Main toxicity of trastuzumab and monitoring?",
+   "back": "Reduced EF; baseline echo, serial echos during therapy only"
+  },
+  {
+   "front": "Main toxicity of pertuzumab?",
+   "back": "Diarrhea (loperamide; stop pertuzumab if uncontrolled)"
+  },
+  {
+   "front": "TNBC with no pCR after neoadjuvant chemotherapy?",
+   "back": "Add capecitabine (continue pembrolizumab to 1 yr if used)"
+  },
+  {
+   "front": "Bisphosphonate regimen for patients on AI or LHRH agonist?",
+   "back": "Zoledronate every 6 months for 3 years (also lowers bone recurrence)"
+  },
+  {
+   "front": "Routine surveillance testing for breast cancer survivors?",
+   "back": "H&P every 3-6 mo x3 yr + annual mammography; no routine scans or tumor markers"
+  },
+  {
+   "front": "Hot flash treatment in breast cancer survivors?",
+   "back": "Venlafaxine or gabapentin; avoid HRT"
+  },
+  {
+   "front": "Breast cancer in pregnancy: what is safe and when?",
+   "back": "Surgery 2nd/3rd trimester; doxorubicin/cyclophosphamide 2nd/3rd; RT, endocrine and targeted therapy after delivery; avoid MTX and 5-FU"
+  },
+  {
+   "front": "Fertility preservation strategy during adjuvant chemo?",
+   "back": "LHRH agonist during chemo (plus fertility counseling before treatment)"
+  },
+  {
+   "front": "Male breast cancer: genetics and endocrine therapy?",
+   "back": "BRCA in up to 14% (test all); tamoxifen first; an AI needs an LHRH agonist"
+  },
+  {
+   "front": "Breast 'mastitis' not resolving with antibiotics?",
+   "back": "Biopsy breast/skin for inflammatory breast cancer (dermal lymphatic invasion)"
+  },
+  {
+   "front": "Inflammatory breast cancer treatment sequence?",
+   "back": "Metastatic workup, neoadjuvant systemic therapy, mastectomy + ALND, then RT"
+  },
+  {
+   "front": "Suspected metastatic breast recurrence: key step?",
+   "back": "Biopsy to confirm and re-test ER/PR/HER2 (+ PIK3CA, ESR1, PD-L1)"
+  },
+  {
+   "front": "De novo ER+ metastatic breast cancer (postmenopausal): first-line?",
+   "back": "Aromatase inhibitor + CDK4/6 inhibitor"
+  },
+  {
+   "front": "ER+ metastatic after AI with ESR1 mutation?",
+   "back": "Elacestrant (oral SERD) if prior CDK4/6 inhibitor; otherwise fulvestrant +/- CDK4/6i"
+  },
+  {
+   "front": "PIK3CA-mutant ER+ metastatic breast cancer: targeted options?",
+   "back": "Alpelisib + fulvestrant; capivasertib + fulvestrant (PIK3CA/AKT1/PTEN)"
+  },
+  {
+   "front": "Metastatic HER2- endocrine-refractory: chemo strategy?",
+   "back": "Sequential single agents (combination only in visceral crisis)"
+  },
+  {
+   "front": "Test before capecitabine/5-FU?",
+   "back": "DPYD gene (deficiency causes severe or lethal toxicity)"
+  },
+  {
+   "front": "T-DXd activity beyond HER2-positive?",
+   "back": "HER2-low (IHC 1+ or 2+/FISH negative)"
+  },
+  {
+   "front": "Metastatic HER2+ breast cancer: first and second line?",
+   "back": "First: taxane + trastuzumab + pertuzumab; second: trastuzumab deruxtecan"
+  },
+  {
+   "front": "Why are brain metastases common in HER2+ breast cancer?",
+   "back": "Good systemic control but antibodies penetrate the blood-brain barrier poorly"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 46-year-old woman has a core biopsy of a mammographic abnormality that shows lobular carcinoma in situ (LCIS) with no invasive cancer. She has no other risk factors. Which of the following is the most appropriate management?",
+   "options": [
+    "Bilateral prophylactic mastectomy",
+    "Continued breast cancer screening and consideration of tamoxifen or an aromatase inhibitor",
+    "Whole-breast radiation therapy",
+    "Adjuvant chemotherapy",
+    "No further follow-up beyond routine care"
+   ],
+   "answer": 1,
+   "explain": "LCIS is a risk marker (25–30% later develop invasive cancer in either breast). Management is continued screening plus chemoprevention with tamoxifen or an AI. (A: Bilateral mastectomy is limited to women with other risk factors or concerns.) (C: RT isn't used for LCIS.) (D: Chemotherapy isn't used for LCIS.) (E: Risk is substantially raised, so screening and prevention matter.) Source: Ch 0084, Lobular Carcinoma In Situ"
+  },
+  {
+   "q": "A 58-year-old woman has a 1.2-cm cluster of suspicious microcalcifications. Core biopsy shows ER-positive ductal carcinoma in situ without invasion. Which of the following is the most appropriate management?",
+   "options": [
+    "Axillary lymph node dissection",
+    "Observation with mammography in 1 year",
+    "Adjuvant anthracycline-based chemotherapy",
+    "Excision to negative margins, with consideration of radiation and endocrine therapy",
+    "Bilateral mastectomy"
+   ],
+   "answer": 3,
+   "explain": "Untreated DCIS carries a 30% risk of later invasive cancer. Treatment is excision to negative margins, without axillary evaluation, ± RT and endocrine therapy if ER-positive. (A: Axillary evaluation isn't generally undertaken for DCIS.) (B: Observation alone isn't standard for DCIS.) (C: Chemotherapy isn't used for DCIS.) (E: Mastectomy is for extensive DCIS, and the contralateral breast isn't removed.) Source: Ch 0084, Ductal Carcinoma In Situ"
+  },
+  {
+   "q": "A 44-year-old woman has 3 weeks of a red, swollen, tender, warm left breast with skin that looks like orange peel. She isn't breastfeeding. A 10-day course of oral antibiotics produced no improvement. Which of the following is the most appropriate next step?",
+   "options": [
+    "Breast or skin biopsy",
+    "A second course of a broader-spectrum antibiotic",
+    "Warm compresses and reassessment in 4 weeks",
+    "Incision and drainage",
+    "Breast MRI only"
+   ],
+   "answer": 0,
+   "explain": "Rapid-onset erythema, swelling and tenderness can be inflammatory breast cancer, often mistaken for mastitis. Biopsy is critical when inflammation doesn't resolve with antibiotics; dermal lymphatic invasion supports the diagnosis. (B: More antibiotics delay the diagnosis.) (C: Watchful waiting delays the diagnosis.) (D: There is no abscess to drain.) (E: Imaging alone can't give a tissue diagnosis.) Source: Ch 0084, Locally Advanced Breast Cancer"
+  },
+  {
+   "q": "A 63-year-old postmenopausal woman has a lumpectomy with sentinel node biopsy for a 1.6-cm ER-positive, PR-positive, HER2-negative invasive ductal carcinoma. Margins and the sentinel node are negative. She is otherwise healthy and wants to know whether she needs chemotherapy. Which of the following is the most appropriate next step?",
+   "options": [
+    "Start dose-dense anthracycline and taxane chemotherapy for all such patients",
+    "Order two different genomic assays and average the results",
+    "PET-CT to exclude occult metastases",
+    "Trastuzumab for 1 year",
+    "A tumor multigene expression assay (e.g., 21-gene recurrence score)"
+   ],
+   "answer": 4,
+   "explain": "For early ER-positive, HER2-negative disease with 0–3 positive nodes, a genomic assay identifies many patients who won't benefit from adding chemotherapy to endocrine therapy. (A: Chemotherapy for everyone overtreats.) (B: The assays measure different things, so ordering more than one is discouraged.) (C: Staging scans aren't indicated in asymptomatic early disease.) (D: Trastuzumab is for HER2-positive tumors.) Source: Ch 0084, Approach to ER- and/or PR-Positive Breast Cancer"
+  },
+  {
+   "q": "A 61-year-old postmenopausal woman with resected stage I ER-positive breast cancer is starting adjuvant anastrozole. Baseline bone densitometry shows osteopenia. Which of the following is the most appropriate addition to her therapy?",
+   "options": [
+    "Hormone replacement therapy",
+    "Switch to raloxifene",
+    "Zoledronic acid every 6 months for 3 years",
+    "Stop endocrine therapy",
+    "Denosumab as the preferred adjuvant bone agent"
+   ],
+   "answer": 2,
+   "explain": "AIs cause bone loss. Zoledronate every 6 months for 3 years (or oral clodronate or ibandronate) strengthens bone and also lowers recurrence, especially in bone. (A: HRT should be avoided in breast cancer survivors.) (B: Raloxifene isn't adjuvant treatment for breast cancer.) (D: Bone loss is manageable without stopping endocrine therapy.) (E: The data for denosumab are less compelling.) Source: Ch 0084, Use of Bisphosphonates"
+  },
+  {
+   "q": "A 38-year-old premenopausal woman has a resected 1.1-cm node-negative, ER-positive, HER2-negative breast cancer with a low genomic risk score. Which of the following is the most appropriate adjuvant endocrine therapy?",
+   "options": [
+    "Tamoxifen for 5–10 years",
+    "An aromatase inhibitor alone",
+    "Fulvestrant",
+    "Abemaciclib alone",
+    "No endocrine therapy"
+   ],
+   "answer": 0,
+   "explain": "For premenopausal women with low-risk ER-positive breast cancer, tamoxifen for 5–10 years is standard. (B: AIs alone are restricted to postmenopausal women.) (C: Fulvestrant is used in metastatic disease.) (D: CDK4/6 inhibitors are added to endocrine therapy for high-risk disease, never given alone.) (E: She needs endocrine therapy because the tumor is ER-positive.) Source: Ch 0084, Types of Systemic Therapy; Approach to ER/PR-Positive Breast Cancer"
+  },
+  {
+   "q": "A 49-year-old woman with a 4-cm HER2-positive breast cancer and a biopsy-proven positive axillary node receives neoadjuvant chemotherapy with trastuzumab and pertuzumab. At surgery, residual invasive cancer is found in the breast. Which of the following is the most appropriate adjuvant anti-HER2 therapy?",
+   "options": [
+    "Stop all anti-HER2 therapy",
+    "Lapatinib alone",
+    "Continue trastuzumab and pertuzumab to complete 1 year",
+    "Switch to trastuzumab emtansine (T-DM1) to complete 1 year",
+    "Pembrolizumab"
+   ],
+   "answer": 3,
+   "explain": "After neoadjuvant chemotherapy plus anti-HER2 therapy, residual invasive disease calls for a switch to T-DM1 to complete 1 year. (A: Anti-HER2 therapy continues to complete 1 year.) (B: Lapatinib isn't the adjuvant choice here.) (C: Continuing trastuzumab ± pertuzumab is for patients who reach pCR.) (E: Pembrolizumab is used in TNBC.) Source: Ch 0084, Approach to HER2-Positive Breast Cancer"
+  },
+  {
+   "q": "A 52-year-old woman is about to begin adjuvant trastuzumab for HER2-positive breast cancer. Which of the following must be done before starting therapy?",
+   "options": [
+    "Pulmonary function testing",
+    "Echocardiogram to assess ejection fraction",
+    "Audiometry",
+    "DPYD genotyping",
+    "Bone marrow biopsy"
+   ],
+   "answer": 1,
+   "explain": "Trastuzumab's main risk is a fall in ejection fraction. Get a baseline echocardiogram, avoid the drug with a low EF, and do serial echos during therapy. (A: The main toxicity is cardiac, not pulmonary.) (C: Ototoxicity isn't a trastuzumab concern.) (D: DPYD testing is for capecitabine and 5-FU.) (E: Marrow biopsy isn't indicated.) Source: Ch 0084, Approach to HER2-Positive Breast Cancer"
+  },
+  {
+   "q": "A 66-year-old man had a mastectomy for ER-positive breast cancer and needs adjuvant endocrine therapy. He had an unprovoked pulmonary embolism 2 years ago, so tamoxifen is not advised. Which of the following is the most appropriate regimen?",
+   "options": [
+    "Raloxifene",
+    "No endocrine therapy",
+    "Megestrol",
+    "Fulvestrant alone",
+    "An aromatase inhibitor plus an LHRH agonist"
+   ],
+   "answer": 4,
+   "explain": "In men, tamoxifen is the drug of choice. If an AI is indicated (e.g., prior thromboembolic disease), an LHRH agonist must be given with it. (A: The chapter presents raloxifene as a chemopreventive, not adjuvant treatment.) (B: About 90% of male breast cancers are ER-positive, and adjuvant endocrine therapy is standard.) (C: Progestins are seldom-used additive therapy in the metastatic setting.) (D: Fulvestrant is used in metastatic disease.) Source: Ch 0084, Male Breast Cancer"
+  },
+  {
+   "q": "A 31-year-old woman at 20 weeks' gestation is diagnosed with node-positive invasive breast cancer and wishes to continue the pregnancy. After surgery, adjuvant chemotherapy is indicated. Which of the following can be given during the pregnancy?",
+   "options": [
+    "Breast radiation therapy",
+    "Tamoxifen",
+    "Doxorubicin and cyclophosphamide",
+    "Trastuzumab",
+    "Methotrexate and 5-fluorouracil"
+   ],
+   "answer": 2,
+   "explain": "During pregnancy, surgery is safe in the second and third trimesters. Doxorubicin and cyclophosphamide can be given then. (A: RT must wait until after delivery.) (B: Endocrine therapy is withheld until after delivery.) (D: Targeted therapy is withheld until after delivery.) (E: Methotrexate and 5-FU should be avoided.) Source: Ch 0084, Pregnancy, Fertility, and Childbearing"
+  },
+  {
+   "q": "A 57-year-old woman treated 9 years ago for ER-positive, HER2-negative breast cancer has new low back pain. Bone scan shows a solitary L3 lesion, and CT shows a lytic lesion. Which of the following is the most appropriate next step?",
+   "options": [
+    "Start chemotherapy based on the original tumor's receptor status",
+    "Biopsy the lesion and re-test ER, PR and HER2",
+    "Measure CA 15-3; treat if elevated",
+    "Surgical excision of the lesion",
+    "Start trastuzumab"
+   ],
+   "answer": 1,
+   "explain": "Suspected metastatic recurrence should be biopsied to confirm the diagnosis and re-assay ER, PR and HER2, which may have changed. (A: Treatment shouldn't rely on the old receptor results.) (C: Tumor markers support but don't replace tissue confirmation.) (D: Surgery is limited to isolated local recurrence, solitary brain metastasis or bone stabilization.) (E: The tumor was HER2-negative, and status must be re-tested first.) Source: Ch 0084, Metastatic Breast Cancer: Presentation and Evaluation; Fig 84-3"
+  },
+  {
+   "q": "A 66-year-old postmenopausal woman presents with newly diagnosed ER-positive, HER2-negative breast cancer metastatic to bone and lymph nodes. She has no visceral crisis. Which of the following is the most appropriate initial systemic therapy?",
+   "options": [
+    "Combination anthracycline and taxane chemotherapy",
+    "Chemotherapy plus concurrent tamoxifen",
+    "Mastectomy followed by observation",
+    "An aromatase inhibitor plus a CDK4/6 inhibitor",
+    "Trastuzumab and pertuzumab"
+   ],
+   "answer": 3,
+   "explain": "For untreated ER-positive metastatic disease without a dire presentation, start with an AI plus a CDK4/6 inhibitor (add an LHRH agonist if premenopausal). Median PFS is ~2 years. (A: Combination chemotherapy is for visceral crisis.) (B: Concurrent endocrine therapy and chemotherapy adds no value.) (C: Surgery for de novo metastatic disease doesn't improve outcomes.) (E: Anti-HER2 therapy is for HER2-positive tumors.) Source: Ch 0084, Management of ER-Positive Metastatic Breast Cancer"
+  },
+  {
+   "q": "A 55-year-old woman completed treatment for stage II breast cancer 2 years ago. She has no symptoms, and her exam is normal. She asks what testing she should have. Which of the following is the most appropriate surveillance?",
+   "options": [
+    "History and physical exam, plus annual mammography",
+    "Annual CT of the chest, abdomen and pelvis",
+    "CA 27.29 and CEA every 3 months",
+    "Annual bone scan",
+    "Serial circulating tumor DNA testing"
+   ],
+   "answer": 0,
+   "explain": "For asymptomatic survivors: H&P every 3–6 months for 3 years, then less often, plus annual breast imaging. No other routine testing improves outcome. (B: Routine scans don't improve outcome.) (C: Routine tumor markers don't improve outcome.) (D: Routine bone scans don't improve outcome.) (E: ctDNA monitoring is investigational.) Source: Ch 0084, Follow-Up of Survivors of Early-Stage Breast Cancer"
+  },
+  {
+   "q": "A 50-year-old woman has newly diagnosed HER2-positive (IHC 3+) breast cancer metastatic to the liver. Ejection fraction is normal. Which of the following is the most appropriate first-line treatment?",
+   "options": [
+    "Capecitabine alone",
+    "Aromatase inhibitor alone",
+    "A taxane plus trastuzumab and pertuzumab",
+    "Olaparib",
+    "Sacituzumab govitecan"
+   ],
+   "answer": 2,
+   "explain": "Preferred first-line therapy for metastatic HER2-positive breast cancer is a taxane with trastuzumab and pertuzumab, then anti-HER2 maintenance. T-DXd is second line. (A: Single-agent capecitabine omits anti-HER2 therapy.) (B: Endocrine therapy alone omits anti-HER2 therapy.) (D: Olaparib requires a BRCA mutation.) (E: Sacituzumab is for TNBC and endocrine-refractory ER+/HER2− disease.) Source: Ch 0084, Management of HER2-Positive Breast Cancer"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0086-colorectal-cancer",
+ "name": "Colorectal Cancer (Harrison Ch 86)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 86: Colorectal Cancer.",
+ "chapter": "Oncology",
+ "flashcards": [
+  {
+   "front": "Colorectal cancer trend in adults under 50?",
+   "back": "Rising incidence and mortality, mainly left-sided colon and rectal cancers"
+  },
+  {
+   "front": "Adenoma prevalence at 50 and 70; fraction that progress?",
+   "back": "~25% at 50, ~50% at 70; <5% progress to cancer"
+  },
+  {
+   "front": "Villous vs tubular adenoma cancer risk?",
+   "back": "Villous progresses ~3x more often"
+  },
+  {
+   "front": "Most common molecular pathway in colon cancer and its sequence?",
+   "back": "Chromosomal instability: early APC loss, then KRAS/BRAF, then p53"
+  },
+  {
+   "front": "Why test every colorectal cancer for MSI/MMR?",
+   "back": "Detects Lynch; MSI-high tumors respond dramatically to checkpoint inhibitors (less to chemo)"
+  },
+  {
+   "front": "Infection associated with colorectal cancer (Table 86-1)?",
+   "back": "Streptococcus bovis bacteremia"
+  },
+  {
+   "front": "Does dietary fiber prevent colorectal adenomas or cancer?",
+   "back": "No (RCTs and case-control studies show no benefit)"
+  },
+  {
+   "front": "Most effective chemopreventive class for colorectal cancer?",
+   "back": "Aspirin and NSAIDs (individualized decision)"
+  },
+  {
+   "front": "FAP: gene, inheritance, management?",
+   "back": "APC (5q21), autosomal dominant; hundreds to thousands of polyps; colectomy"
+  },
+  {
+   "front": "Gardner vs Turcot syndrome?",
+   "back": "Gardner: FAP + osteomas, desmoids, epidermoid cysts, CHRPE; Turcot: polyposis + brain tumors"
+  },
+  {
+   "front": "MUTYH-associated polyposis: inheritance, extracolonic cancers, surveillance?",
+   "back": "Autosomal recessive; duodenal and thyroid cancer; colonoscopy every 1-2 yr from age 25-30"
+  },
+  {
+   "front": "Lynch syndrome genes?",
+   "back": "MLH1, MSH2, MSH6, PMS2 (and EPCAM deletion silencing MSH2)"
+  },
+  {
+   "front": "Most frequent extracolonic cancers in Lynch syndrome?",
+   "back": "Endometrial and ovarian"
+  },
+  {
+   "front": "How is Lynch syndrome detected in patients with colorectal cancer?",
+   "back": "Universal tumor MMR IHC or MSI testing, then germline testing with counseling if deficient"
+  },
+  {
+   "front": "Peutz-Jeghers: polyp type and clues?",
+   "back": "Hamartomas; mucocutaneous pigmentation; ovary, breast, pancreas, endometrium tumors"
+  },
+  {
+   "front": "Colorectal cancer risk in ulcerative colitis over time?",
+   "back": "Low for the first 10 years, then ~0.5-1% per year (8-30% overall)"
+  },
+  {
+   "front": "USPSTF 2021 colorectal screening start age (average risk)?",
+   "back": "45"
+  },
+  {
+   "front": "Guaiac FOBT limitations?",
+   "back": "~50% of cancers test negative; of positives, <10% cancer and 20-30% polyps"
+  },
+  {
+   "front": "Multitarget stool DNA test sensitivity?",
+   "back": ">90% for cancer but <50% for advanced precancerous lesions"
+  },
+  {
+   "front": "Normal flexible sigmoidoscopy: risk of proximal advanced neoplasia?",
+   "back": "~1.5%"
+  },
+  {
+   "front": "Unexplained iron-deficiency anemia in an adult: workup?",
+   "back": "Visualize the entire colon (right-sided cancers bleed silently)"
+  },
+  {
+   "front": "'Apple-core' lesion on imaging?",
+   "back": "Annular constricting adenocarcinoma, typically descending colon"
+  },
+  {
+   "front": "Rectal bleeding with tenesmus and narrow stools: next step?",
+   "back": "Prompt digital rectal exam and sigmoidoscopy (don't assume hemorrhoids)"
+  },
+  {
+   "front": "Colorectal TNM stage groups?",
+   "back": "I T1-2N0; II T3-4N0; III node-positive; IV distant metastasis"
+  },
+  {
+   "front": "Minimum lymph nodes to stage colorectal cancer?",
+   "back": "12"
+  },
+  {
+   "front": "Poor prognostic factors after colorectal resection (Table 86-4)?",
+   "back": "Nodes (number), wall penetration, poor differentiation, perforation, adherence, venous invasion, pre-op CEA >5, BRAF, right-sided"
+  },
+  {
+   "front": "Does primary tumor size affect colorectal prognosis?",
+   "back": "No (once adjusted for nodes and differentiation)"
+  },
+  {
+   "front": "Most common visceral site of colorectal metastasis?",
+   "back": "Liver"
+  },
+  {
+   "front": "Colorectal cancer staging workup?",
+   "back": "CBC, CMP, CEA, CT chest/abdomen/pelvis, full colonoscopy, MMR/MSI status; pelvic MRI for rectal"
+  },
+  {
+   "front": "Adjuvant therapy for stage III MSS colon cancer?",
+   "back": "Fluoropyrimidine +/- oxaliplatin for 3-6 months (~30% improvement)"
+  },
+  {
+   "front": "Colonoscopy surveillance after colorectal cancer resection?",
+   "back": "At 1 year, then usually every 3 years"
+  },
+  {
+   "front": "Other post-resection surveillance for colorectal cancer?",
+   "back": "H&P and labs for 5 yr; CEA every 3 mo (some experts); CT every 6-12 mo for 3 yr"
+  },
+  {
+   "front": "MSI-high rectal cancer: curative treatment?",
+   "back": "PD-1 checkpoint inhibitor, potentially avoiding surgery, RT and chemo"
+  },
+  {
+   "front": "Stage II-III rectal cancer: approach?",
+   "back": "Preoperative chemoradiation (or chemo alone if RT unacceptable), then LAR or APR"
+  },
+  {
+   "front": "Rectal cancer with complete clinical response after total neoadjuvant therapy?",
+   "back": "Nonoperative management possible (60-70% cured; 30-40% recur, mostly salvageable)"
+  },
+  {
+   "front": "Long-term pelvic radiation toxicities?",
+   "back": "Proctitis (worse in IBD), adhesion SBO, ~1% second cancer at 10 yr, infertility in women"
+  },
+  {
+   "front": "Isolated resectable colorectal liver metastases: management?",
+   "back": "Curative resection; surgical consult before chemo"
+  },
+  {
+   "front": "Resect primary in unresectable metastatic colorectal cancer?",
+   "back": "Only for bleeding or obstruction; no survival benefit"
+  },
+  {
+   "front": "First-line for MSI-high metastatic colon cancer?",
+   "back": "Checkpoint inhibitor"
+  },
+  {
+   "front": "5-FU toxicity predictor?",
+   "back": "DPD deficiency (~1%): myelosuppression, mucositis; DPYD testing"
+  },
+  {
+   "front": "Irinotecan toxicity predictor?",
+   "back": "UGT1A1 variants (reduced glucuronidation): myelosuppression"
+  },
+  {
+   "front": "Oxaliplatin hallmark toxicity?",
+   "back": "Permanent peripheral neuropathy"
+  },
+  {
+   "front": "Bevacizumab toxicities?",
+   "back": "Hypertension (untreated: PRES), nephrotic syndrome, impaired wound healing"
+  },
+  {
+   "front": "Requirements for cetuximab/panitumumab benefit?",
+   "back": "RAS/RAF wild-type and left-sided primary"
+  },
+  {
+   "front": "Anti-EGFR antibody side effects?",
+   "back": "Acneiform rash, diarrhea; cetuximab allergic reactions (part murine)"
+  },
+  {
+   "front": "BRAF V600E colorectal cancer: features and therapy?",
+   "back": "Right-sided, women, poor prognosis, often MLH1 methylated; encorafenib + cetuximab"
+  },
+  {
+   "front": "HER2+ RAS wild-type metastatic colorectal cancer?",
+   "back": "Tucatinib + trastuzumab"
+  },
+  {
+   "front": "Later-line drugs for metastatic colorectal cancer?",
+   "back": "Trifluridine-tipiracil, regorafenib, fruquintinib"
+  },
+  {
+   "front": "Anal cancer: histology, virus, high-risk groups?",
+   "back": "Squamous cell; HPV16; HIV (low CD4), transplant, chronic steroids"
+  },
+  {
+   "front": "Anal cancer: first nodal drainage?",
+   "back": "Inguinal nodes (rectal cancer: iliac)"
+  },
+  {
+   "front": "Anal SCC treatment and response assessment?",
+   "back": "5-FU + mitomycin + concurrent RT; assess complete response at 6 months"
+  },
+  {
+   "front": "Persistent or recurrent anal cancer after chemoradiation?",
+   "back": "Abdominoperineal resection (curative)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 62-year-old man has fatigue. Hemoglobin is 9.8 g/dL, MCV 72 fL, and ferritin 6 ng/mL. He has no GI symptoms, and his stool looks normal. He has never been screened for colon cancer. Which of the following is the most appropriate next step?",
+   "options": [
+    "Oral iron and recheck the CBC in 3 months",
+    "Upper endoscopy only",
+    "Fecal immunochemical test",
+    "Colonoscopy to visualize the entire colon",
+    "Hemoglobin electrophoresis"
+   ],
+   "answer": 3,
+   "explain": "Right-sided colon cancers ulcerate and bleed silently, causing iron-deficiency anemia without a change in stool. Unexplained IDA in any adult (possibly except a premenopausal multiparous woman) requires visualizing the entire large bowel. (A: Iron alone misses a possible cancer.) (B: Upper endoscopy alone misses the colon.) (C: A stool test doesn't visualize the colon, and about half of cancers bleed intermittently and test negative.) (E: The iron studies already show iron deficiency.) Source: Ch 0086, Presenting Symptoms; Fig 86-1"
+  },
+  {
+   "q": "A 46-year-old woman at average risk for colorectal cancer, with no family history, asks when she should start screening. Which of the following is the most appropriate recommendation?",
+   "options": [
+    "Start at age 50",
+    "Start screening now",
+    "Screening isn't needed without symptoms",
+    "Start at age 55 with CT colonography",
+    "Start at age 40 with annual colonoscopy"
+   ],
+   "answer": 1,
+   "explain": "In 2021 the USPSTF lowered the starting age to 45 for average risk because of rising incidence in young adults. (A: 50 is the old starting age.) (C: Screening is for asymptomatic people.) (D: 55 is too late.) (E: 40 isn't the average-risk start.) Source: Ch 0086, Screening"
+  },
+  {
+   "q": "A 48-year-old man has a resected sigmoid adenocarcinoma. Immunohistochemistry of the tumor shows loss of MSH2 and MSH6 expression. His mother had endometrial cancer at 50. Which of the following is the most appropriate next step?",
+   "options": [
+    "No further evaluation; MMR testing is only prognostic",
+    "Annual CEA as the only follow-up",
+    "Prophylactic total colectomy for his siblings",
+    "APC gene testing",
+    "Germline testing for Lynch syndrome with genetic counseling"
+   ],
+   "answer": 4,
+   "explain": "Universal MMR testing of colorectal tumors finds Lynch syndrome. Loss of MSH2 or MSH6 calls for germline testing with pre- and post-test genetic counseling, and the family history supports it. (A: MMR status also guides genetic testing and therapy.) (B: CEA doesn't address hereditary risk.) (C: Relatives need testing, not empiric surgery.) (D: APC causes FAP, which presents with polyposis.) Source: Ch 0086, Lynch Syndrome"
+  },
+  {
+   "q": "A 57-year-old man has 2 months of bright red blood on the stool, tenesmus, and thinner stools. He has a history of hemorrhoids. Which of the following is the most appropriate next step?",
+   "options": [
+    "Prompt digital rectal examination and sigmoidoscopy",
+    "Topical hemorrhoid therapy and follow-up in 3 months",
+    "Fiber supplement",
+    "Fecal occult blood test",
+    "CEA level"
+   ],
+   "answer": 0,
+   "explain": "Rectosigmoid cancers cause hematochezia, tenesmus and narrowed stools. These may be blamed on hemorrhoids, but they demand prompt DRE and sigmoidoscopy. (B: Assuming hemorrhoids delays diagnosis.) (C: Fiber delays diagnosis.) (D: A stool test doesn't evaluate overt bleeding.) (E: CEA isn't a diagnostic test.) Source: Ch 0086, Presenting Symptoms"
+  },
+  {
+   "q": "A 61-year-old woman has a biopsy-proven adenocarcinoma 6 cm from the anal verge. CT of the chest, abdomen and pelvis shows no metastases. Which additional imaging is standard to assess the mesorectal margin and nodal status?",
+   "options": [
+    "PET-CT",
+    "Bone scan",
+    "Pelvic MRI",
+    "Barium enema",
+    "CT colonography"
+   ],
+   "answer": 2,
+   "explain": "Pelvic MRI should be standard staging for all rectal cancers, to assess the mesorectal margin and nodal status. (A: PET depends on CT findings.) (B: Bone scan isn't routine.) (D: Barium enema doesn't stage the mesorectum.) (E: CT colonography doesn't stage the mesorectum.) Source: Ch 0086, Localized Rectal Cancer"
+  },
+  {
+   "q": "A 64-year-old man undergoes right hemicolectomy for adenocarcinoma. Pathology shows 3 of 18 nodes positive, and the tumor is microsatellite stable. He has recovered well. Which of the following is the most appropriate next step?",
+   "options": [
+    "Observation only",
+    "Radiation therapy to the tumor bed",
+    "Pembrolizumab",
+    "Adjuvant fluoropyrimidine-based chemotherapy with oxaliplatin for 3–6 months",
+    "Cetuximab"
+   ],
+   "answer": 3,
+   "explain": "Stage III (node-positive) MSS colon cancer: adjuvant fluoropyrimidine alone or with oxaliplatin for 3–6 months improves survival and cure rates by ~30%. (A: Observation alone is for stage I, which is considered cured.) (B: RT isn't part of colon cancer adjuvant therapy.) (C: Checkpoint inhibitors target MSI-high disease.) (E: Anti-EGFR antibodies are for metastatic RAS wild-type disease.) Source: Ch 0086, Localized Colon Cancer"
+  },
+  {
+   "q": "A 59-year-old woman has a resected stage I colon cancer and complete colonoscopy findings at diagnosis. When should her next colonoscopy be performed?",
+   "options": [
+    "Not needed after a curative resection",
+    "In 1 year, then usually every 3 years",
+    "In 10 years",
+    "Every 3 months for 2 years",
+    "Only if CEA rises"
+   ],
+   "answer": 1,
+   "explain": "After resection, endoscopic surveillance is done at 1 year and then usually every 3 years. The lifetime risk is 3–5% for another bowel cancer and >15% for adenomas. (A: Surveillance is needed despite cure.) (C: 10 years is too long.) (D: Every 3 months is the CEA interval some experts use, not colonoscopy.) (E: Surveillance doesn't depend on CEA.) Source: Ch 0086, Localized Colon Cancer (follow-up)"
+  },
+  {
+   "q": "A 52-year-old man has a stage III rectal adenocarcinoma. Tumor testing shows mismatch repair deficiency (MSI-high). Which of the following is the most appropriate initial treatment?",
+   "options": [
+    "PD-1 checkpoint inhibitor therapy",
+    "Immediate abdominoperineal resection",
+    "Short-course radiation then surgery",
+    "FOLFOX then surgery",
+    "Cetuximab"
+   ],
+   "answer": 0,
+   "explain": "MSI-high rectal cancers can be treated for cure with PD-1 antibodies, without surgery, radiation or chemotherapy. MMR status should be known before treatment starts. (B: Upfront surgery skips curative immunotherapy.) (C: RT then surgery is the MSS pathway.) (D: FOLFOX then surgery is the MSS pathway.) (E: Anti-EGFR therapy is for metastatic RAS wild-type disease.) Source: Ch 0086, Treatment: Colorectal Cancer"
+  },
+  {
+   "q": "A 66-year-old woman had a stage III sigmoid cancer resected 2 years ago. Rising CEA leads to imaging that shows two lesions in the right hepatic lobe and no other disease. Which of the following is the most appropriate next step?",
+   "options": [
+    "Hospice referral",
+    "Single-agent capecitabine indefinitely",
+    "Radiation to the liver",
+    "Observation until symptomatic",
+    "Consultation with a hepatobiliary surgeon about resection with curative intent"
+   ],
+   "answer": 4,
+   "explain": "Complete resection of metastatic colorectal cancer, especially at a single site such as the liver, is considered curative. A surgical consult is preferred before chemotherapy. (A: The disease is potentially curable.) (B: Chemotherapy alone forgoes cure.) (C: Liver RT isn't the curative approach.) (D: Waiting forgoes a curative window.) Source: Ch 0086, Metastatic Colorectal Cancer"
+  },
+  {
+   "q": "A 58-year-old man has unresectable metastatic adenocarcinoma of the descending colon that is microsatellite stable. Which tumor molecular profile would make him a candidate for adding cetuximab or panitumumab to chemotherapy?",
+   "options": [
+    "KRAS G12 mutation",
+    "BRAF V600E mutation alone",
+    "RAS and BRAF wild-type",
+    "NRAS mutation",
+    "Right-sided primary with RAS wild-type"
+   ],
+   "answer": 2,
+   "explain": "Patients without RAS/RAF mutations can respond to anti-EGFR antibodies (with FOLFOX or FOLFIRI). The benefit is limited to left-sided tumors. (A: KRAS mutations predict no benefit.) (B: BRAF V600E is treated with encorafenib plus cetuximab, not standard anti-EGFR therapy.) (D: NRAS mutations predict no benefit.) (E: Right-sided tumors upregulate RTKs and resist anti-EGFR antibodies.) Source: Ch 0086, Metastatic Colorectal Cancer"
+  },
+  {
+   "q": "A 60-year-old woman receiving FOLFOX with bevacizumab for metastatic colon cancer has headache, confusion and a seizure. BP is 196/112 mmHg. MRI shows posterior white-matter edema. Which drug is most likely responsible?",
+   "options": [
+    "Oxaliplatin",
+    "Bevacizumab",
+    "Leucovorin",
+    "5-fluorouracil",
+    "Cetuximab"
+   ],
+   "answer": 1,
+   "explain": "Bevacizumab (anti-VEGF) causes hypertension. Untreated, it has been associated with posterior reversible leukoencephalopathy syndrome. (A: Oxaliplatin's hallmark is peripheral neuropathy.) (C: Leucovorin isn't associated with PRES.) (D: 5-FU toxicity is myelosuppression and mucositis, worse with DPD deficiency.) (E: Cetuximab causes rash, diarrhea and allergic reactions.) Source: Ch 0086, Metastatic Colorectal Cancer"
+  },
+  {
+   "q": "A 55-year-old woman living with HIV has anal bleeding and pain. Biopsy shows squamous cell carcinoma of the anal canal with no distant metastases. Which of the following is the most appropriate treatment?",
+   "options": [
+    "Abdominoperineal resection",
+    "Local excision alone",
+    "5-fluorouracil and mitomycin with concurrent radiation therapy",
+    "FOLFOX alone",
+    "Pembrolizumab"
+   ],
+   "answer": 2,
+   "explain": "Standard treatment for anal SCC is 5-FU, mitomycin and concurrent external-beam RT. Most patients have a complete response, judged 6 months after treatment. (A: APR is salvage for refractory or recurrent disease.) (B: Local excision alone isn't the standard treatment.) (D: FOLFOX isn't anal cancer therapy.) (E: PD-1 inhibitors have limited activity even in metastatic disease.) Source: Ch 0086, Cancers of the Anus"
+  },
+  {
+   "q": "A 16-year-old boy has rectal bleeding. Colonoscopy shows hundreds of adenomatous polyps throughout the colon. Genetic testing shows a pathogenic APC mutation. Which of the following is the most appropriate management?",
+   "options": [
+    "Colectomy",
+    "Celecoxib alone as definitive therapy",
+    "Colonoscopy every 5 years",
+    "Polypectomy of the largest polyps only",
+    "Observation until age 40"
+   ],
+   "answer": 0,
+   "explain": "Classic FAP (APC, hundreds to thousands of polyps) leads to cancer in virtually 100% of untreated patients, so colectomy is indicated. Follow afterward for extracolonic tumors. (B: NSAIDs regress polyps but don't prove to prevent cancer.) (C: Surveillance can't control hundreds of polyps.) (D: Removing selected polyps can't control hundreds of polyps.) (E: Delay guarantees cancer.) Source: Ch 0086, Familial Adenomatous Polyposis"
+  },
+  {
+   "q": "A 63-year-old woman has metastatic right-sided colon cancer that progressed on first-line FOLFOX with bevacizumab. Tumor sequencing shows a BRAF V600E mutation. It is microsatellite stable and RAS wild-type. Which of the following is the most appropriate next treatment?",
+   "options": [
+    "Panitumumab alone",
+    "Tucatinib plus trastuzumab",
+    "Pembrolizumab",
+    "Encorafenib plus cetuximab",
+    "Selpercatinib"
+   ],
+   "answer": 3,
+   "explain": "BRAF V600E colon cancer (more often right-sided and in women) responds poorly to standard chemotherapy. Encorafenib with cetuximab is approved. (A: Right-sided tumors resist anti-EGFR monotherapy.) (B: Tucatinib plus trastuzumab requires HER2 positivity.) (C: Checkpoint inhibitors are for MSI-high tumors.) (E: Selpercatinib requires a RET fusion.) Source: Ch 0086, Metastatic Colorectal Cancer"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0092-benign-and-malignant-diseases-of-the-prostate",
+ "name": "Benign and Malignant Diseases of the Prostate (Harrison Ch 92)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 92: Benign and Malignant Diseases of the Prostate.",
+ "chapter": "Oncology",
+ "flashcards": [
+  {
+   "front": "Prostate zone of origin: BPH vs cancer?",
+   "back": "BPH transition zone (periurethral); cancer peripheral zone"
+  },
+  {
+   "front": "Prostate cancer risk with one affected first-degree relative?",
+   "back": "2.5-fold (higher with 2+ relatives or diagnosis <65)"
+  },
+  {
+   "front": "Germline genes raising prostate cancer risk?",
+   "back": "BRCA2, HOXB13, ATM, PALB2"
+  },
+  {
+   "front": "Is any drug approved for prostate cancer prevention?",
+   "back": "No; 5ARIs reduce diagnoses, mostly of low-risk cancers"
+  },
+  {
+   "front": "USPSTF PSA screening recommendation?",
+   "back": "55-69: individual decision after discussing benefits/harms; >=70: recommend against"
+  },
+  {
+   "front": "AUA: who gets PSA screening at 40-45?",
+   "back": "Higher risk: Black ancestry, germline mutation, strong family history"
+  },
+  {
+   "front": "Screening interval if baseline PSA <1 ng/mL?",
+   "back": "About every 4 years; may stop at 60 if still <=1"
+  },
+  {
+   "front": "Fraction of abnormal DREs that are cancer?",
+   "back": "20-25% (DRE is not a validated screening test)"
+  },
+  {
+   "front": "Free PSA and cancer likelihood?",
+   "back": "Lower free PSA = more likely cancer"
+  },
+  {
+   "front": "Elevated PSA in an asymptomatic man: role of antibiotics?",
+   "back": "Discouraged (only for symptomatic bacterial prostatitis before biopsy)"
+  },
+  {
+   "front": "Most important test after an elevated PSA, before biopsy?",
+   "back": "Multiparametric prostate MRI (PI-RADS)"
+  },
+  {
+   "front": "PI-RADS and biopsy decision?",
+   "back": "PI-RADS 1-2 can avoid biopsy; 3-5 targeted biopsy"
+  },
+  {
+   "front": "Elevated PSA with negative biopsy?",
+   "back": "Continue follow-up; a negative biopsy doesn't rule out future cancer"
+  },
+  {
+   "front": "Gleason 6 equals which grade group?",
+   "back": "Grade group 1 (lowest score now assigned)"
+  },
+  {
+   "front": "Prostate T1c vs T3a vs T3b?",
+   "back": "T1c found by needle biopsy for high PSA; T3a extracapsular extension; T3b seminal vesicle invasion"
+  },
+  {
+   "front": "Prostate cancer low-risk definition?",
+   "back": "Confined, PSA <10, grade group 1"
+  },
+  {
+   "front": "Favorable vs unfavorable intermediate risk?",
+   "back": "Favorable: GG2; unfavorable: GG3 or >50% of cores positive"
+  },
+  {
+   "front": "Prostate cancer high-risk definition?",
+   "back": "Extraprostatic extension, PSA >20, or grade group 4-5 (Gleason 8-10)"
+  },
+  {
+   "front": "Best staging imaging for intermediate/high-risk prostate cancer and its limit?",
+   "back": "PSMA PET; can't detect microscopic foci <2 mm (nodal sensitivity <50%)"
+  },
+  {
+   "front": "PSA doubling time thresholds?",
+   "back": ">=14 months low risk; <=3 months high risk; most treat recurrence if <=10 months"
+  },
+  {
+   "front": "PSA after radical prostatectomy vs after radiation?",
+   "back": "Prostatectomy: undetectable by 6 weeks (any detectable = disease); RT: stays detectable; failure = nadir + 2"
+  },
+  {
+   "front": "Factors for incontinence and potency after prostatectomy?",
+   "back": "Incontinence: older age, short membranous urethra; potency: younger age, good baseline, nerve sparing (halved if one bundle cut)"
+  },
+  {
+   "front": "Unfavorable intermediate-risk prostate cancer treated with RT: add what?",
+   "back": "6 months ADT (overall survival benefit; higher RT dose can't substitute)"
+  },
+  {
+   "front": "High-risk localized prostate cancer with RT: ADT duration?",
+   "back": "18-36 months"
+  },
+  {
+   "front": "Very high-risk nonmetastatic (>=2 of Gleason 8-10, T3/4, PSA >=40, or N+) with RT?",
+   "back": "Add abiraterone/prednisone to 2 years ADT + RT"
+  },
+  {
+   "front": "ProtecT trial: side-effect profiles?",
+   "back": "Prostatectomy: worst sexual and urinary continence; RT: bowel (bloody stools), early voiding; equal cancer outcomes"
+  },
+  {
+   "front": "Brachytherapy: who has more complications?",
+   "back": "Prior TURP; baseline obstructive symptoms (retention)"
+  },
+  {
+   "front": "Preferred management of PSA-detected grade group 1 prostate cancer?",
+   "back": "Active surveillance (PSA, DRE, mpMRI, repeat biopsy)"
+  },
+  {
+   "front": "Predictors of response to salvage RT after prostatectomy?",
+   "back": "Positive margin, lower Gleason, long interval, slow PSADT, PSA <0.5, no distant disease on PSMA PET"
+  },
+  {
+   "front": "Castrate testosterone level?",
+   "back": "<=50 ng/dL"
+  },
+  {
+   "front": "GnRH agonist flare: risk and prevention?",
+   "back": "Testosterone surge worsens pain, obstruction, cord compromise; add AR antagonist or use a GnRH antagonist (degarelix, relugolix)"
+  },
+  {
+   "front": "Why was DES abandoned for prostate cancer?",
+   "back": "Vascular complications: fluid retention, phlebitis, emboli, stroke"
+  },
+  {
+   "front": "Androgen deprivation syndrome?",
+   "back": "Hot flushes, fatigue, muscle loss, osteoporosis, anemia, depression, diabetes, dyslipidemia, CVD"
+  },
+  {
+   "front": "Bone protection on ADT?",
+   "back": "FRAX; bisphosphonate or denosumab + calcium and vitamin D"
+  },
+  {
+   "front": "Hot flush treatment on ADT?",
+   "back": "Oxybutynin or venlafaxine"
+  },
+  {
+   "front": "Antiandrogen monotherapy side effect and prevention?",
+   "back": "Gynecomastia/mastalgia; tamoxifen, AI, or prophylactic breast irradiation"
+  },
+  {
+   "front": "Metastatic noncastrate prostate cancer: standard therapy?",
+   "back": "ADT plus abiraterone or an AR antagonist (enzalutamide, apalutamide, darolutamide)"
+  },
+  {
+   "front": "Poor prognostic PSA nadir after starting ADT?",
+   "back": ">4 ng/mL at 6-8 months"
+  },
+  {
+   "front": "mCRPC with BRCA alteration?",
+   "back": "PARP inhibitor (olaparib, rucaparib); abiraterone + olaparib; enzalutamide + talazoparib"
+  },
+  {
+   "front": "MSI-high/dMMR prostate cancer?",
+   "back": "Pembrolizumab or dostarlimab (~3% of cases)"
+  },
+  {
+   "front": "Radionuclides in CRPC: which prolong survival?",
+   "back": "Radium-223 and 177Lu-PSMA-617 prolong survival; samarium-153 palliates only"
+  },
+  {
+   "front": "Prostate cancer bone metastasis with neurologic symptoms?",
+   "back": "Emergency evaluation and external beam radiation"
+  },
+  {
+   "front": "Role of zoledronic acid/denosumab in metastatic prostate cancer?",
+   "back": "Reduce skeletal events (fractures, cord compression, need for RT/surgery)"
+  },
+  {
+   "front": "Obstructive vs irritative LUTS?",
+   "back": "Obstructive: hesitancy, straining, weak stream, dribbling, incomplete emptying; irritative: frequency, urgency, urge incontinence"
+  },
+  {
+   "front": "AUA Symptom Index structure?",
+   "back": "7 items scored 0-5 (incomplete emptying, frequency, intermittency, urgency, weak stream, straining, nocturia)"
+  },
+  {
+   "front": "Asymptomatic enlarged prostate: treat?",
+   "back": "No, regardless of size"
+  },
+  {
+   "front": "BPH findings that require evaluation and treatment?",
+   "back": "Urinary retention, gross hematuria, recurrent infection, bladder stones"
+  },
+  {
+   "front": "Alpha-blocker vs 5ARI in BPH?",
+   "back": "Alpha-blocker: dynamic, fast relief; 5ARI: static, shrinks gland, prevents retention and surgery"
+  },
+  {
+   "front": "PDE5 inhibitor + tamsulosin caution?",
+   "back": "Dose short-acting PDE5i separately (hypotension)"
+  },
+  {
+   "front": "Place of surgery (TURP) in BPH?",
+   "back": "Second line after a medical trial"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A healthy 62-year-old man with no family history of prostate cancer asks whether he should have a PSA test. Which of the following is the most appropriate response?",
+   "options": [
+    "PSA screening is recommended annually for all men his age",
+    "PSA screening is not recommended at any age",
+    "Discuss the potential benefits and harms and make an individual decision",
+    "Order a PSA test without discussion because he is in the screening age range",
+    "Perform a digital rectal examination instead of a PSA test"
+   ],
+   "answer": 2,
+   "explain": "The USPSTF says that for men aged 55–69, PSA screening should be an individual decision made after discussing benefits and harms. (A: Annual screening for all isn't recommended.) (B: Screening isn't discouraged at this age; the USPSTF recommends against it only at ≥70.) (D: Testing without discussion skips shared decision-making.) (E: DRE isn't a validated screening test.) Source: Ch 0092, Prostate-Specific Antigen (screening guidelines)"
+  },
+  {
+   "q": "A 43-year-old Black man whose father died of metastatic prostate cancer asks about prostate cancer screening. Which of the following is the most appropriate recommendation according to AUA guidance?",
+   "options": [
+    "Offer PSA screening now with shared decision-making",
+    "Wait until age 55",
+    "Screening is not indicated before age 50 in any man",
+    "Prostate MRI every year instead of PSA",
+    "Prophylactic finasteride instead of screening"
+   ],
+   "answer": 0,
+   "explain": "The AUA recommends offering screening from age 40–45 to men at higher risk (Black ancestry, germline mutations, strong family history), with shared decision-making. (B: Waiting until 55 ignores his elevated risk.) (C: High-risk men can start at 40–45.) (D: MRI is for risk stratification after an elevated PSA.) (E: No agent is approved for prevention.) Source: Ch 0092, Prostate-Specific Antigen (AUA guidelines)"
+  },
+  {
+   "q": "A 63-year-old man has a PSA of 6.4 ng/mL, confirmed on repeat testing. DRE shows a mildly enlarged, smooth prostate. He has no urinary symptoms or fever. Which of the following is the most appropriate next step?",
+   "options": [
+    "A 4-week course of fluoroquinolone antibiotics, then repeat PSA",
+    "Bone scan",
+    "Immediate radical prostatectomy",
+    "Start finasteride and repeat PSA in 6 months",
+    "Multiparametric prostate MRI"
+   ],
+   "answer": 4,
+   "explain": "mpMRI is the most important test to stratify risk after an elevated PSA and should be obtained before biopsy in most cases. (A: Routine antibiotics for an asymptomatic elevated PSA are discouraged.) (B: Bone scans are insensitive and not used for initial evaluation.) (C: Surgery requires a diagnosis.) (D: Finasteride lowers PSA and doesn't evaluate the risk.) Source: Ch 0092, Second-Line Screening Tests"
+  },
+  {
+   "q": "A 66-year-old man with a PSA of 5.1 ng/mL has a multiparametric prostate MRI. The report is PI-RADS 2 with no suspicious lesion. Which of the following is the most appropriate next step?",
+   "options": [
+    "Extended 12-core biopsy",
+    "Defer biopsy and continue PSA follow-up",
+    "PSMA PET scan",
+    "Start androgen deprivation therapy",
+    "Transurethral resection of the prostate"
+   ],
+   "answer": 1,
+   "explain": "Men with PI-RADS 1–2 on mpMRI can safely avoid biopsy; PI-RADS 3–5 gets targeted biopsy. Continued follow-up is still needed. (A: Biopsy is for PI-RADS 3–5.) (C: PSMA PET is for staging diagnosed cancer.) (D: There's no cancer diagnosis to treat.) (E: TURP treats BPH symptoms.) Source: Ch 0092, Second-Line Screening Tests"
+  },
+  {
+   "q": "A 68-year-old man has a PSA of 5.8 ng/mL. MRI-targeted biopsy shows Gleason 3+3=6 (grade group 1) adenocarcinoma in 2 of 12 cores. The tumor isn't palpable (T1c). He is healthy and worried about side effects. Which of the following is the most appropriate management?",
+   "options": [
+    "Radical prostatectomy",
+    "External-beam radiation with 6 months of ADT",
+    "Bilateral orchiectomy",
+    "Active surveillance with PSA, DRE, MRI and repeat biopsy as indicated",
+    "Brachytherapy"
+   ],
+   "answer": 3,
+   "explain": "For PSA-detected grade group 1 disease, no treatment has proven superior to active surveillance, which avoids overtreatment morbidity. (A: Prostatectomy is advised for grade group ≥2 with life expectancy ≥10 years.) (B: ADT with RT is for unfavorable intermediate risk.) (C: Castration is for metastatic disease.) (E: Brachytherapy offers no benefit over surveillance here.) Source: Ch 0092, Active Surveillance"
+  },
+  {
+   "q": "A 70-year-old man has localized prostate cancer, grade group 3 (Gleason 4+3=7) with a PSA of 12 ng/mL. He chooses external-beam radiation therapy. Which of the following should be added to improve overall survival?",
+   "options": [
+    "Short-course (6-month) androgen deprivation therapy",
+    "A higher radiation dose instead of hormonal therapy",
+    "Docetaxel",
+    "Proton beam therapy instead of IMRT",
+    "Nothing; radiation alone is standard"
+   ],
+   "answer": 0,
+   "explain": "Grade group 3 makes this unfavorable intermediate risk. Six months of ADT with EBRT improves overall survival, and a higher radiation dose can't substitute. (B: Dose escalation doesn't replace ADT.) (C: Docetaxel isn't used for localized disease.) (D: Proton beam isn't superior to IMRT.) (E: Radiation alone undertreats unfavorable intermediate risk.) Source: Ch 0092, Radiation Therapy"
+  },
+  {
+   "q": "A 64-year-old man has high-risk localized prostate cancer (Gleason 4+4=8, PSA 24 ng/mL) with no metastases on PSMA PET. He will receive external-beam radiation. Which of the following is the most appropriate accompanying therapy?",
+   "options": [
+    "No hormonal therapy",
+    "6 months of androgen deprivation",
+    "18–36 months of androgen deprivation",
+    "Bicalutamide monotherapy",
+    "Neoadjuvant chemotherapy only"
+   ],
+   "answer": 2,
+   "explain": "For high-risk localized disease, 18–36 months of ADT with RT beats shorter courses and is the standard of care. (A: High risk needs ADT with RT.) (B: Six months is for unfavorable intermediate risk.) (D: Antiandrogen monotherapy is inferior to castration.) (E: Chemotherapy isn't the standard here.) Source: Ch 0092, Radiation Therapy"
+  },
+  {
+   "q": "A 61-year-old man had a radical prostatectomy 2 years ago for grade group 2 cancer with a positive surgical margin. His PSA was undetectable at 6 weeks but is now 0.3 ng/mL and rising slowly. PSMA PET shows no disease outside the prostate bed. Which of the following is the most appropriate next step?",
+   "options": [
+    "Observe; a low detectable PSA is expected after prostatectomy",
+    "Salvage radiation therapy to the prostate bed",
+    "Docetaxel",
+    "Radium-223",
+    "Bilateral orchiectomy plus docetaxel"
+   ],
+   "answer": 1,
+   "explain": "After prostatectomy PSA should be undetectable, so any detectable PSA means persistent or recurrent disease. A positive margin, lower grade, long interval, slow rise, PSA <0.5 and no distant disease on PSMA PET all predict response to salvage RT. (A: With no prostate, PSA should be undetectable.) (C: Chemotherapy isn't indicated without metastases.) (D: Radium-223 is for symptomatic bone metastases in CRPC.) (E: Systemic castration plus chemotherapy skips potentially curative local salvage.) Source: Ch 0092, Rising PSA After Definitive Local Therapy"
+  },
+  {
+   "q": "A 72-year-old man has newly diagnosed metastatic prostate cancer with painful vertebral metastases, early cord compression on MRI, and urinary obstructive symptoms. Androgen deprivation is to start today. Which of the following agents avoids a testosterone flare?",
+   "options": [
+    "Leuprolide alone",
+    "Goserelin alone",
+    "Diethylstilbestrol",
+    "Degarelix",
+    "Finasteride"
+   ],
+   "answer": 3,
+   "explain": "GnRH antagonists (degarelix, relugolix) lower testosterone quickly without the initial surge. GnRH agonists can cause a clinical flare and are relatively contraindicated with obstruction, cancer pain or cord compromise unless an AR antagonist is added. (A: GnRH agonists alone risk flare.) (B: GnRH agonists alone risk flare.) (C: DES was abandoned because of thromboembolic and vascular toxicity.) (E: Finasteride doesn't produce castration.) Source: Ch 0092, Testosterone-Lowering Agents; Fig 92-3"
+  },
+  {
+   "q": "A 66-year-old man has newly diagnosed prostate cancer with multiple bone metastases and liver lesions. Serum testosterone is 410 ng/dL. Which of the following is the most appropriate systemic therapy?",
+   "options": [
+    "Bicalutamide 150 mg monotherapy",
+    "Observation until symptoms develop",
+    "Radium-223 alone",
+    "Intermittent androgen deprivation alone",
+    "Androgen deprivation plus abiraterone with prednisone"
+   ],
+   "answer": 4,
+   "explain": "Metastatic noncastrate prostate cancer (testosterone >50 ng/dL): ADT plus abiraterone (or an AR antagonist) prolongs PFS and OS over ADT alone, and abiraterone is superior to ADT plus docetaxel. (A: Bicalutamide monotherapy gave inferior survival compared with castration.) (B: Visceral and bone disease warrants treatment.) (C: Radium-223 is for castration-resistant bone disease.) (D: Intermittent ADT is unproven here.) Source: Ch 0092, Metastatic Disease: Noncastrate"
+  },
+  {
+   "q": "A 69-year-old man on long-term androgen deprivation for metastatic prostate cancer has a DXA T-score of −2.6 at the hip. Which of the following is the most appropriate management?",
+   "options": [
+    "Stop androgen deprivation permanently",
+    "Testosterone replacement",
+    "Bisphosphonate or denosumab with calcium and vitamin D",
+    "Calcitonin nasal spray only",
+    "No treatment; bone loss from ADT is reversible"
+   ],
+   "answer": 2,
+   "explain": "ADT causes progressive bone loss and fractures. Assess risk (FRAX) and give a bisphosphonate or denosumab with calcium and vitamin D. (A: Stopping ADT forgoes cancer control.) (B: Testosterone would stimulate the cancer.) (D: Calcitonin isn't among the bone agents the chapter recommends.) (E: Bone loss worsens over time.) Source: Ch 0092, Testosterone-Lowering Agents (androgen-deprivation syndrome)"
+  },
+  {
+   "q": "A 70-year-old man has metastatic castration-resistant prostate cancer that progressed on ADT. Germline testing shows a pathogenic BRCA2 mutation. Which of the following agents targets this alteration?",
+   "options": [
+    "Olaparib",
+    "Sipuleucel-T",
+    "Bicalutamide",
+    "Samarium-153 EDTMP",
+    "Degarelix"
+   ],
+   "answer": 0,
+   "explain": "About 6% of CRPC patients carry germline BRCA alterations (and ~6% somatic). PARP inhibitors (olaparib, rucaparib) are approved, alone or with abiraterone (olaparib) or enzalutamide (talazoparib). (B: Sipuleucel-T isn't targeted to BRCA.) (C: First-generation antiandrogens have been largely replaced.) (D: Samarium palliates pain only.) (E: He is already castrate.) Source: Ch 0092, Metastatic Disease: Castrate"
+  },
+  {
+   "q": "A 74-year-old man has castration-resistant prostate cancer with diffuse painful bone metastases and no visceral disease or neurologic symptoms. Which of the following treatments palliates bone pain and has been shown to prolong survival?",
+   "options": [
+    "Samarium-153 EDTMP",
+    "Mitoxantrone",
+    "Bicalutamide",
+    "Radium-223",
+    "Zoledronic acid"
+   ],
+   "answer": 3,
+   "explain": "Radium-223, an α-emitter, is indicated for symptomatic bone metastases and prolongs survival. (A: Samarium-153 palliates pain without prolonging life.) (B: Mitoxantrone palliates pain without prolonging life.) (C: First-generation antiandrogens have been largely replaced and aren't listed as CRPC therapy.) (E: Zoledronic acid reduces skeletal events but has limited direct antitumor effect.) Source: Ch 0092, Pain Management"
+  },
+  {
+   "q": "A 67-year-old man has bothersome weak stream, hesitancy and nocturia (AUA symptom score 19). His prostate is estimated at 60 g, PSA is consistent with BPH, and urinalysis is normal. He wants symptom relief and a lower risk of future urinary retention and surgery. Which of the following is the most appropriate treatment?",
+   "options": [
+    "Transurethral resection of the prostate as first-line therapy",
+    "An α-blocker plus a 5α-reductase inhibitor",
+    "Observation; treatment is based on gland size alone",
+    "An anticholinergic alone",
+    "Cystoscopy and upper-tract imaging before any therapy"
+   ],
+   "answer": 1,
+   "explain": "α-blockers relieve the dynamic component quickly. 5ARIs shrink the gland and prevent progression, retention and BPH surgery. The combination gives relief and prevention. (A: Surgery is second line after a trial of medical therapy.) (C: Treatment depends on symptoms, not gland size.) (D: Anticholinergics target overactive bladder symptoms.) (E: Cystoscopy and imaging are for hematuria, stones or prior urinary problems.) Source: Ch 0092, Benign Prostatic Hyperplasia; Table 92-2"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0102-iron-deficiency-and-other-hypoproliferative-anemias",
+ "name": "Iron Deficiency and Other Hypoproliferative Anemias (Harrison Ch 102)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 102: Iron Deficiency and Other Hypoproliferative Anemias.",
+ "chapter": "Hematology",
+ "flashcards": [
+  {
+   "front": "Daily iron absorbed vs recycled by macrophages?",
+   "back": "Absorbed 1-2 mg; recycled 20-25 mg (main supply to erythropoiesis)"
+  },
+  {
+   "front": "Is there a regulated pathway for iron excretion?",
+   "back": "No; losses only by desquamation and menses"
+  },
+  {
+   "front": "What does hepcidin do?",
+   "back": "Blocks and degrades ferroportin, cutting iron export from enterocytes, macrophages, hepatocytes"
+  },
+  {
+   "front": "Stimuli that raise vs lower hepcidin?",
+   "back": "Raise: iron loading (BMP-SMAD), inflammation (IL-6/STAT3); lower: iron deficiency (TMPRSS6), erythroferrone, testosterone"
+  },
+  {
+   "front": "Dietary factors affecting nonheme iron absorption?",
+   "back": "Inhibit: phytates, phosphates, tea/coffee tannins, calcium; enhance: vitamin C"
+  },
+  {
+   "front": "Transferrin saturation above which non-transferrin-bound iron appears?",
+   "back": ">60% (loads liver, pancreas, heart)"
+  },
+  {
+   "front": "Daily iron needs in pregnancy (Table 102-1)?",
+   "back": "2nd trimester 2.8-3 mg; 3rd trimester 4-5 mg (vs men 1 mg)"
+  },
+  {
+   "front": "Isolated iron deficiency vs iron-deficiency anemia?",
+   "back": "Isolated: ferritin <15-30, normal Hb, normocytic; IDA: TSAT <15-20%, hypochromic microcytic"
+  },
+  {
+   "front": "Absolute vs functional iron deficiency?",
+   "back": "Absolute: exhausted stores; functional: adequate stores but iron-restricted erythropoiesis (inflammation, ESAs)"
+  },
+  {
+   "front": "IRIDA: gene and hallmark?",
+   "back": "TMPRSS6 mutation; high hepcidin; refractory to oral iron"
+  },
+  {
+   "front": "Causes of iron malabsorption (Table 102-2)?",
+   "back": "Gastrectomy/bariatric surgery, celiac, H. pylori, atrophic gastritis, PPIs, tea/calcium, IRIDA"
+  },
+  {
+   "front": "Heyde syndrome?",
+   "back": "Aortic stenosis + GI angiodysplasia + acquired von Willebrand disease"
+  },
+  {
+   "front": "Urinary causes of iron loss?",
+   "back": "Intravascular hemolysis (PNH, prosthetic valves, march hemoglobinuria), S. haematobium, bladder/renal cancer"
+  },
+  {
+   "front": "Iron content of one unit of donated blood?",
+   "back": "~200 mg"
+  },
+  {
+   "front": "Symptoms of iron deficiency without anemia?",
+   "back": "Fatigue, irritability, poor concentration, restless legs, reduced exercise capacity"
+  },
+  {
+   "front": "Physical clues to iron-deficiency anemia?",
+   "back": "Pica (ice, clay), koilonychia, hair loss, cheilosis, atrophic glossitis, esophageal webs"
+  },
+  {
+   "front": "Plummer-Vinson syndrome?",
+   "back": "Iron-deficiency anemia + dysphagia from esophageal webs"
+  },
+  {
+   "front": "Platelet count in severe iron-deficiency anemia?",
+   "back": "Often reactive thrombocytosis"
+  },
+  {
+   "front": "Single best test for iron deficiency and its performance?",
+   "back": "Ferritin <30 ug/L (sensitivity 92%, specificity 98%)"
+  },
+  {
+   "front": "Why not use serum iron alone?",
+   "back": "Diurnal fluctuation"
+  },
+  {
+   "front": "Gold standard for iron deficiency (rarely used)?",
+   "back": "Absent stainable iron in bone marrow"
+  },
+  {
+   "front": "Soluble transferrin receptor in iron deficiency vs inflammation?",
+   "back": "High in iron deficiency; low-normal in inflammation (sTfR/log ferritin >2 vs <1)"
+  },
+  {
+   "front": "Thalassemia trait iron indices?",
+   "back": "Low MCV, normal-high ferritin and TSAT, low-normal RDW"
+  },
+  {
+   "front": "Who needs GI endoscopy/imaging for iron deficiency?",
+   "back": "Men and postmenopausal women (exclude malignancy); always rule out GI cancer in the elderly"
+  },
+  {
+   "front": "First-line iron therapy for mild-moderate IDA?",
+   "back": "Oral iron salts (ferrous sulfate 65-100 mg elemental iron)"
+  },
+  {
+   "front": "Best oral iron schedule and enhancer?",
+   "back": "Alternate-day dosing (avoids hepcidin spike) with ~80 mL orange juice"
+  },
+  {
+   "front": "Minimum duration of oral iron?",
+   "back": "At least 3 months (to refill stores)"
+  },
+  {
+   "front": "Frequency of GI side effects with oral iron?",
+   "back": "30-60%"
+  },
+  {
+   "front": "Definition of inadequate response to iron?",
+   "back": "No reticulocytosis at 1 week or Hb rise <1 g/dL at 2 weeks"
+  },
+  {
+   "front": "Causes of inadequate response to oral iron?",
+   "back": "Nonadherence, ongoing blood loss, malabsorption"
+  },
+  {
+   "front": "Indications for IV iron?",
+   "back": "Oral intolerance, malabsorption, Hb <=8 needing rapid correction, surgery within 6 weeks, CHF, severe anemia in 2nd/3rd trimester"
+  },
+  {
+   "front": "Is a test dose required for modern IV iron? Reaction rate?",
+   "back": "No; reactions <0.1%, usually mild (complement-mediated, not IgE)"
+  },
+  {
+   "front": "IV iron (ferric carboxymaltose) metabolic adverse effect?",
+   "back": "FGF23-mediated hypophosphatemia, which can cause osteomalacia and fractures"
+  },
+  {
+   "front": "When to transfuse for iron-deficiency anemia?",
+   "back": "Only for hemodynamic instability or rapid deterioration"
+  },
+  {
+   "front": "Iron supplementation in malaria-endemic areas?",
+   "back": "Only with concurrent malaria prevention and treatment (iron may worsen malaria)"
+  },
+  {
+   "front": "Three cytokine mechanisms of anemia of inflammation?",
+   "back": "IL-6 raises hepcidin (iron trapped); IL-1b/TNF lower EPO; IFN-g/TNF blunt EPO response"
+  },
+  {
+   "front": "Typical anemia of inflammation indices?",
+   "back": "Mild-moderate normocytic, low retics, low iron/TSAT, ferritin >100"
+  },
+  {
+   "front": "Ferritin threshold for iron deficiency with inflammation?",
+   "back": "<100 ug/L (and in CHF/CKD, TSAT <20% at any ferritin)"
+  },
+  {
+   "front": "Anemia of inflammation: primary treatment?",
+   "back": "Treat the underlying disease (e.g., anti-IL-6 in Castleman's, RA)"
+  },
+  {
+   "front": "CKD anemia: ESA hemoglobin target?",
+   "back": "<11.5 g/dL (avoid CV complications)"
+  },
+  {
+   "front": "CKD on ESA: iron targets and route?",
+   "back": "IV iron to TSAT 30-40% and ferritin 200-700 (hepcidin blocks oral)"
+  },
+  {
+   "front": "Oral iron that also binds phosphate in CKD?",
+   "back": "Ferric citrate"
+  },
+  {
+   "front": "IV iron criteria in chronic heart failure?",
+   "back": "Ferritin <100, or TSAT <20% with ferritin 100-300"
+  },
+  {
+   "front": "ICU transfusion threshold for stable patients?",
+   "back": "Restrictive: Hb 7-8 g/dL"
+  },
+  {
+   "front": "Anemia prevalence in the elderly?",
+   "back": "~10% at 65, 25% >85, 50% with multimorbidity/institutionalized"
+  },
+  {
+   "front": "Causes of anemia of aging (thirds)?",
+   "back": "Nutritional (mostly iron), inflammation/CKD, unexplained (low EPO)"
+  },
+  {
+   "front": "Ferritin cutoff for iron deficiency in the elderly?",
+   "back": "45-70 ug/L"
+  },
+  {
+   "front": "Effect of daily low-dose aspirin on anemia in the elderly?",
+   "back": "~20% higher risk of anemia and iron deficiency"
+  },
+  {
+   "front": "CHIP prevalence and significance?",
+   "back": ">10% at 70, >60% in 80s; inflammation, CV risk; follow for MDS"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 27-year-old woman with heavy menses has fatigue and craves ice. Hemoglobin is 10.6 g/dL, MCV 75 fL, and ferritin 8 μg/L. She is hemodynamically stable and has no GI symptoms. Which of the following is the most appropriate treatment?",
+   "options": [
+    "Red blood cell transfusion",
+    "Oral ferrous sulfate on alternate days, taken with orange juice",
+    "IV iron as first-line therapy",
+    "Oral iron taken with tea to reduce nausea",
+    "Erythropoiesis-stimulating agent"
+   ],
+   "answer": 1,
+   "explain": "Ferritin <30 μg/L confirms iron deficiency. Oral iron salts are first line for mild–moderate anemia. Alternate-day dosing maximizes absorption (daily dosing raises hepcidin), and orange juice enhances it. Continue ≥3 months. (A: Transfusion is only for instability or rapid deterioration.) (C: IV iron is for intolerance, malabsorption, Hb ≤8 or rapid correction.) (D: Tea tannins inhibit absorption.) (E: ESAs don't treat absolute iron deficiency.) Source: Ch 0102, Treatment (iron replacement); Table 102-4"
+  },
+  {
+   "q": "A 66-year-old man has fatigue. Hemoglobin is 10.1 g/dL, MCV 73 fL, and ferritin 11 μg/L. He takes no anticoagulants and has no GI symptoms. Which of the following is the most appropriate next step besides starting iron?",
+   "options": [
+    "Repeat iron studies in 3 months",
+    "Hemoglobin electrophoresis",
+    "Bone marrow biopsy to confirm iron deficiency",
+    "Endoscopic evaluation of the GI tract (upper endoscopy and colonoscopy)",
+    "Serum hepcidin level"
+   ],
+   "answer": 3,
+   "explain": "Once iron deficiency is confirmed the cause must be found. Imaging and endoscopy are essential in men and postmenopausal women to exclude malignancy (especially right colon cancer) or other serious bleeding. (A: Waiting delays a possible cancer diagnosis.) (B: Ferritin 11 already establishes iron deficiency, so the microcytosis needs no thalassemia workup.) (C: Marrow iron staining is the gold standard but rarely needed and invasive.) (E: Hepcidin isn't routinely measured.) Source: Ch 0102, Laboratory Iron Studies; Table 102-2"
+  },
+  {
+   "q": "A 34-year-old woman with iron-deficiency anemia (Hb 9.8 g/dL, ferritin 6 μg/L) has taken oral ferrous sulfate as directed for 3 weeks, confirmed by pill counts. Her menses are normal and she has no GI bleeding. Hemoglobin is now 9.9 g/dL. Which of the following is the most appropriate next step?",
+   "options": [
+    "Evaluate for malabsorption, such as celiac disease or H. pylori gastritis",
+    "Double the oral iron dose and recheck in 3 months",
+    "Transfuse 2 units of red cells",
+    "Add pharmacologic doses of vitamin C",
+    "Stop iron; the diagnosis must be wrong"
+   ],
+   "answer": 0,
+   "explain": "A hemoglobin rise <1 g/dL after 2 weeks (or no reticulocytosis at 1 week) is an inadequate response. Look for nonadherence, ongoing blood loss or malabsorption (celiac disease, H. pylori, atrophic gastritis, bariatric surgery). (B: More of the same delays the diagnosis.) (C: Transfusion isn't indicated in a stable patient.) (D: Pharmacologic vitamin C didn't improve absorption, unlike orange juice.) (E: Ferritin 6 confirms iron deficiency.) Source: Ch 0102, Treatment (inadequate response); Table 102-2"
+  },
+  {
+   "q": "A 61-year-old woman is scheduled for elective hip replacement in 3 weeks. Preoperative labs show hemoglobin 10.4 g/dL and ferritin 12 μg/L. A GI evaluation is negative. Which of the following is the most appropriate management?",
+   "options": [
+    "Proceed with surgery and transfuse if needed",
+    "Postpone surgery for 6 months of oral iron",
+    "Oral iron starting on the day of surgery",
+    "Erythropoietin alone",
+    "Intravenous iron before surgery"
+   ],
+   "answer": 4,
+   "explain": "Preoperative screening and treatment of iron deficiency is part of patient blood management. The IV route is preferred when surgery is within 6 weeks. (A: Untreated iron deficiency raises perioperative transfusion and complications.) (B: A 6-month delay is unnecessary.) (C: Oral iron is too slow at this point.) (D: ESAs don't replace iron.) Source: Ch 0102, Treatment (prevention and perioperative care)"
+  },
+  {
+   "q": "A 45-year-old woman with iron-deficiency anemia due to Roux-en-Y bypass has received several high-dose infusions of ferric carboxymaltose over the past year. She now has diffuse bone pain and a recent foot fracture. Serum phosphate is 1.4 mg/dL. Which of the following best explains her findings?",
+   "options": [
+    "Iron overload",
+    "Vitamin B12 deficiency",
+    "FGF23-mediated hypophosphatemia from IV iron causing osteomalacia",
+    "Primary hyperparathyroidism",
+    "IgE-mediated reaction to IV iron"
+   ],
+   "answer": 2,
+   "explain": "IV iron, especially ferric carboxymaltose, can cause hypophosphatemia through FGF23. Repeated high doses lead to osteomalacia and fractures. (A: Iron overload doesn't cause hypophosphatemic osteomalacia.) (B: B12 deficiency doesn't cause hypophosphatemia.) (D: The repeated ferric carboxymaltose infusions explain the low phosphate.) (E: Modern IV iron doesn't elicit IgE reactions.) Source: Ch 0102, Treatment (intravenous iron)"
+  },
+  {
+   "q": "A 31-year-old woman with menorrhagia has fatigue and exertional dyspnea. Hemoglobin is 6.9 g/dL, MCV 68 fL, and ferritin 4 μg/L. Heart rate is 92/min and BP 118/72 mmHg; she isn't actively bleeding and is otherwise stable. Which of the following is the most appropriate treatment of her anemia?",
+   "options": [
+    "Intravenous iron",
+    "Transfusion of 2 units of red cells",
+    "Oral iron once daily, rechecking in 6 months",
+    "Erythropoiesis-stimulating agent",
+    "Folic acid alone"
+   ],
+   "answer": 0,
+   "explain": "Severe IDA (Hb ≤8) in a stable patient: IV iron gives rapid correction. Transfusion is reserved for hemodynamic instability or rapid deterioration. (B: She is stable, so transfusion isn't indicated.) (C: Daily oral iron is slow, and alternate-day dosing absorbs better.) (D: ESAs don't treat absolute iron deficiency.) (E: Folate doesn't correct iron deficiency.) Source: Ch 0102, Treatment (intravenous iron, transfusion)"
+  },
+  {
+   "q": "A 58-year-old woman with active rheumatoid arthritis has fatigue. Hemoglobin is 10.2 g/dL, MCV 84 fL, reticulocytes low, serum iron low, transferrin saturation 14%, and ferritin 260 μg/L. CRP is elevated. Which of the following is the most appropriate management of her anemia?",
+   "options": [
+    "Oral iron",
+    "Optimize control of the rheumatoid arthritis",
+    "Red cell transfusion",
+    "Phlebotomy",
+    "High-dose vitamin B12"
+   ],
+   "answer": 1,
+   "explain": "Anemia of inflammation: normocytic, low reticulocytes, low iron and TSAT, and ferritin >100 (iron trapped by IL-6–driven hepcidin). Controlling the underlying disease corrects it. (A: High hepcidin blocks oral iron absorption, and stores are adequate.) (C: The anemia is mild.) (D: Phlebotomy is for iron overload.) (E: Nothing suggests B12 deficiency.) Source: Ch 0102, Anemia of Inflammation; Fig 102-3; Table 102-3"
+  },
+  {
+   "q": "A 24-year-old man has a hemoglobin of 12.4 g/dL and an MCV of 63 fL on routine labs. RDW is normal, ferritin is 95 μg/L, and transferrin saturation is 35%. He feels well. Which of the following is the most likely diagnosis?",
+   "options": [
+    "Iron-deficiency anemia",
+    "Anemia of inflammation",
+    "Thalassemia trait",
+    "Mixed iron deficiency and inflammation",
+    "Iron-refractory iron-deficiency anemia (IRIDA)"
+   ],
+   "answer": 2,
+   "explain": "Marked microcytosis with only mild anemia, normal RDW, and normal to high ferritin and TSAT fits thalassemia trait (Table 102-3). (A: IDA has low ferritin and high RDW.) (B: Anemia of inflammation has low TSAT and normal RDW with less microcytosis.) (D: Mixed forms have low TSAT.) (E: IRIDA has low TSAT.) Source: Ch 0102, Table 102-3"
+  },
+  {
+   "q": "A 63-year-old man on hemodialysis receives an erythropoiesis-stimulating agent, but his hemoglobin stays at 9.2 g/dL despite dose increases. Transferrin saturation is 16% and ferritin 160 μg/L. Which of the following is the most appropriate next step?",
+   "options": [
+    "Increase the ESA dose to reach a hemoglobin above 13 g/dL",
+    "Switch to oral ferrous sulfate",
+    "Stop the ESA",
+    "Intravenous iron",
+    "Monthly red cell transfusion"
+   ],
+   "answer": 3,
+   "explain": "Iron deficiency causes ESA hyporesponsiveness. In advanced CKD high hepcidin blocks oral absorption, so give IV iron to reach TSAT 30–40% and ferritin 200–700. This can also lower the ESA dose. (A: The Hb target is <11.5 g/dL to avoid cardiovascular complications.) (B: Oral iron is poorly absorbed in advanced CKD.) (C: Stopping the ESA would worsen the anemia.) (E: Transfusion doesn't fix the iron deficit.) Source: Ch 0102, Treatment (anemia of inflammation, CKD)"
+  },
+  {
+   "q": "A 70-year-old man with chronic heart failure with reduced ejection fraction has persistent exertional fatigue. Hemoglobin is 12.8 g/dL, ferritin 180 μg/L, and transferrin saturation 15%. Which of the following is the most appropriate management?",
+   "options": [
+    "No treatment; ferritin is normal",
+    "Red cell transfusion",
+    "Erythropoiesis-stimulating agent",
+    "Phlebotomy",
+    "Intravenous iron"
+   ],
+   "answer": 4,
+   "explain": "IV iron is recommended in CHF with ferritin <100 μg/L, or TSAT <20% with ferritin 100–300 μg/L. It improves symptoms and quality of life (mortality benefit unproven). (A: In CHF, TSAT <20% defines iron deficiency even with normal ferritin.) (B: He isn't anemic enough for transfusion.) (C: ESAs aren't the CHF iron treatment.) (D: Phlebotomy is for iron overload.) Source: Ch 0102, Anemia of Inflammation (CHF); Treatment"
+  },
+  {
+   "q": "A 67-year-old man in the ICU with septic shock that has now resolved is hemodynamically stable. His hemoglobin is 7.6 g/dL, with no active bleeding or ongoing ischemia. Which of the following is the most appropriate management?",
+   "options": [
+    "No transfusion; follow a restrictive threshold of 7–8 g/dL",
+    "Transfuse to keep hemoglobin above 10 g/dL",
+    "Start an ESA immediately",
+    "Transfuse 2 units of red cells",
+    "Daily IV iron regardless of iron studies"
+   ],
+   "answer": 0,
+   "explain": "Guidelines increasingly recommend restrictive transfusion thresholds (7–8 g/dL) for hemodynamically stable ICU patients. (B: A liberal target isn't recommended.) (C: ESAs aren't indicated.) (D: Transfusion isn't needed above the restrictive threshold.) (E: IV iron raises concerns about infection and hypophosphatemia in fragile patients.) Source: Ch 0102, Treatment (ICU anemia)"
+  },
+  {
+   "q": "A 52-year-old woman has 6 months of difficulty swallowing solids, spoon-shaped nails and angular cheilitis. Hemoglobin is 9.4 g/dL with microcytosis, and ferritin is 5 μg/L. Barium swallow shows a thin upper esophageal web. Which of the following is the most likely diagnosis?",
+   "options": [
+    "Achalasia",
+    "Plummer-Vinson syndrome",
+    "Esophageal adenocarcinoma",
+    "Eosinophilic esophagitis",
+    "Zenker diverticulum"
+   ],
+   "answer": 1,
+   "explain": "Plummer-Vinson syndrome is dysphagia from esophageal webs in iron-deficiency anemia, often with koilonychia, cheilosis and glossitis. (A: Only Plummer-Vinson links an esophageal web with iron deficiency.) (C: Only Plummer-Vinson links an esophageal web with iron deficiency.) (D: Only Plummer-Vinson links an esophageal web with iron deficiency.) (E: Only Plummer-Vinson links an esophageal web with iron deficiency.) Source: Ch 0102, Clinical Presentation"
+  },
+  {
+   "q": "An 81-year-old man with severe aortic stenosis has recurrent iron-deficiency anemia and guaiac-positive stools. Colonoscopy shows several cecal vascular lesions without a mass. Which of the following best explains his bleeding?",
+   "options": [
+    "Right colon adenocarcinoma",
+    "Hookworm infestation",
+    "Angiodysplasia with acquired von Willebrand disease (Heyde syndrome)",
+    "Meckel diverticulum",
+    "Hereditary hemorrhagic telangiectasia"
+   ],
+   "answer": 2,
+   "explain": "Heyde syndrome is angiodysplasia with concurrent aortic stenosis and acquired von Willebrand disease, causing chronic GI blood loss. (A: No mass was seen.) (B: Hookworm doesn't explain the aortic stenosis link.) (D: Meckel's doesn't explain the aortic stenosis link.) (E: HHT doesn't explain the aortic stenosis link.) Source: Ch 0102, Table 102-2"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0103-disorders-of-hemoglobin",
+ "name": "Disorders of Hemoglobin (Harrison Ch 103)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 103: Disorders of Hemoglobin.",
+ "chapter": "Hematology",
+ "flashcards": [
+  {
+   "front": "Chromosomes of the beta and alpha globin clusters?",
+   "back": "Beta chr 11; alpha chr 16 (four alpha genes)"
+  },
+  {
+   "front": "Normal adult hemoglobin composition?",
+   "back": "HbA >95%, HbA2 2-3%, HbF ~1%"
+  },
+  {
+   "front": "Why do beta-globin disorders appear after infancy?",
+   "back": "HbF (alpha2 gamma2) declines to <1% over the first 6 months"
+  },
+  {
+   "front": "Factors shifting the O2 dissociation curve right?",
+   "back": "Acidosis (Bohr effect), increased 2,3-BPG, higher temperature"
+  },
+  {
+   "front": "Major repressor of HbF targeted by CRISPR gene therapy?",
+   "back": "BCL11A"
+  },
+  {
+   "front": "Sickle mutation?",
+   "back": "Beta-globin Glu to Val (GAG to GTG); HbC is Glu to Lys"
+  },
+  {
+   "front": "Sickle cell trait complications?",
+   "back": "Hematuria, papillary necrosis, hyposthenuria, CKD, VTE 2-4x, splenic infarct at altitude, exertional rhabdomyolysis"
+  },
+  {
+   "front": "Hemoglobin SC disease: severity and distinctive complication?",
+   "back": "About half the complications of SS; retinopathy (30% vs 3% in SS)"
+  },
+  {
+   "front": "Vasoocclusive vs hemolysis-related sickle complications?",
+   "back": "Vasoocclusive: pain, ACS, osteonecrosis; hemolytic: stroke, pulmonary HTN, nephropathy, leg ulcers, priapism, gallstones"
+  },
+  {
+   "front": "Most common and second most common acute sickle events?",
+   "back": "Acute painful episode; acute chest syndrome"
+  },
+  {
+   "front": "Opioid strategy for sickle pain crisis?",
+   "back": "IV opioids by PCA or fixed schedule with rescue doses (not PRN), plus incentive spirometry"
+  },
+  {
+   "front": "Fluids and oxygen in sickle pain crisis?",
+   "back": "Half-normal saline, avoid overhydration; O2 only if hypoxic"
+  },
+  {
+   "front": "Transfusion in uncomplicated sickle pain crisis?",
+   "back": "Usually avoid"
+  },
+  {
+   "front": "Why monitor sickle pain admissions with oximetry for 48-72 h?",
+   "back": "Sudden death and early ACS (follows in ~25% within 72 h)"
+  },
+  {
+   "front": "Acute chest syndrome criteria?",
+   "back": "Chest pain, cough, fever, hypoxia plus new pulmonary infiltrate"
+  },
+  {
+   "front": "Acute chest syndrome management?",
+   "back": "Antibiotics, O2 if sat <95%, transfuse if hypoxic/febrile/leukocytosis/infiltrate; exchange if severe"
+  },
+  {
+   "front": "Markers of severe acute chest syndrome?",
+   "back": "Falling platelets, WBC >20,000, rapidly worsening anemia"
+  },
+  {
+   "front": "Stroke screening in sickle cell anemia?",
+   "back": "Transcranial Doppler annually ages 2-16; transfuse at-risk children"
+  },
+  {
+   "front": "Acute sickle stroke treatment?",
+   "back": "Automated red cell exchange transfusion"
+  },
+  {
+   "front": "Preoperative transfusion before general anesthesia in sickle cell disease?",
+   "back": "Simple transfusion to Hb ~10 g/dL"
+  },
+  {
+   "front": "Sickle nephropathy screening and treatment?",
+   "back": "Albuminuria screening by age 10; avoid NSAIDs; ACEi/ARB; EPO for symptomatic anemia"
+  },
+  {
+   "front": "Pulmonary hypertension screening in sickle cell disease?",
+   "back": "Yearly echo for tricuspid regurgitant velocity"
+  },
+  {
+   "front": "Retinopathy screening in sickle disease?",
+   "back": "Annually from age 10 (most important in HbSC)"
+  },
+  {
+   "front": "Aplastic crisis in sickle cell disease?",
+   "back": "Parvovirus B19: abrupt Hb fall with low reticulocytes; transfuse if symptomatic"
+  },
+  {
+   "front": "Splenic sequestration: when splenectomy?",
+   "back": "After more than 1-2 episodes"
+  },
+  {
+   "front": "Best imaging for early osteonecrosis in sickle cell disease?",
+   "back": "MRI"
+  },
+  {
+   "front": "Penicillin prophylaxis in sickle cell anemia?",
+   "back": "125 mg BID <3 yr, 250 mg BID >=3 yr, until age 5; plus pneumococcal vaccines"
+  },
+  {
+   "front": "Who should receive hydroxyurea in sickle disease and when to start?",
+   "back": "All HbSS and HbS-beta0 regardless of symptoms; start at 9 months (~20 mg/kg), titrate to max tolerated"
+  },
+  {
+   "front": "Hydroxyurea mechanism and benefits in adults?",
+   "back": "Raises HbF; halves pain and ACS, +1 g/dL Hb, 49% lower mortality"
+  },
+  {
+   "front": "Voxelotor, crizanlizumab, L-glutamine mechanisms?",
+   "back": "Voxelotor raises O2 affinity (less hemolysis); crizanlizumab blocks P-selectin (fewer pain episodes); L-glutamine reduces oxidative stress"
+  },
+  {
+   "front": "Indications for transfusion in sickle cell disease?",
+   "back": "Severe symptomatic anemia, stroke treatment/prevention, Hb ~10 before general anesthesia, severe ACS, selected pregnancies"
+  },
+  {
+   "front": "Red cell matching for sickle patients?",
+   "back": "Extended phenotyping; match Rh (C, E) and K plus ABO/RhD (alloimmunization up to 27%)"
+  },
+  {
+   "front": "Curative options for sickle cell disease?",
+   "back": "Matched-sibling HSCT (EFS >95%, only 15% have donor); gene therapy (betaT87Q lentiviral or BCL11A CRISPR)"
+  },
+  {
+   "front": "Sickle trait athlete counseling?",
+   "back": "Hydrate before/during exercise; small risk of heat-related exertional rhabdomyolysis and sudden death"
+  },
+  {
+   "front": "Preconception hemoglobinopathy screening?",
+   "back": "All women planning pregnancy (CBC, indices, HPLC); test partners of HbS/beta-thal carriers"
+  },
+  {
+   "front": "Main mechanism of anemia in beta thalassemia?",
+   "back": "Unpaired alpha chains precipitate, causing ineffective erythropoiesis (plus hemolysis)"
+  },
+  {
+   "front": "Beta-thalassemia trait diagnosis?",
+   "back": "Microcytosis with mild/no anemia, exclude iron deficiency, elevated HbA2 (4-6%) on HPLC"
+  },
+  {
+   "front": "Why does non-transfusion-dependent thalassemia load iron?",
+   "back": "Increased iron absorption driven by ineffective erythropoiesis (erythroferrone)"
+  },
+  {
+   "front": "Transfusion goal in transfusion-dependent beta thalassemia?",
+   "back": "Every 2-4 weeks to pretransfusion Hb 9-10.5 g/dL, plus lifelong chelation"
+  },
+  {
+   "front": "Iron chelators available?",
+   "back": "Oral deferasirox and deferiprone; IV deferoxamine"
+  },
+  {
+   "front": "How is iron loading monitored in thalassemia?",
+   "back": "Ferritin and MRI (liver iron, cardiac T2*)"
+  },
+  {
+   "front": "Luspatercept in beta thalassemia?",
+   "back": "TGF-beta ligand trap; ~33% fewer transfusions"
+  },
+  {
+   "front": "Endocrine complications of thalassemia iron overload?",
+   "back": "Diabetes, hypothyroidism, hypoparathyroidism, adrenal insufficiency, hypogonadism (delayed puberty 50%)"
+  },
+  {
+   "front": "Infection linked to iron overload in thalassemia?",
+   "back": "Yersinia"
+  },
+  {
+   "front": "Matched-sibling HSCT cure rate in thalassemia?",
+   "back": ">80% (mortality 5-20%)"
+  },
+  {
+   "front": "Alpha thalassemia by number of genes lost?",
+   "back": "1-2: trait; 3: HbH disease (beta4); 4: Hb Bart's hydrops (gamma4)"
+  },
+  {
+   "front": "Carrier rate of -alpha3.7 in African Americans?",
+   "back": "~30%"
+  },
+  {
+   "front": "Presumptive alpha-thalassemia trait?",
+   "back": "Microcytosis, near-normal Hb, normal iron, normal HbA2; avoid iron"
+  },
+  {
+   "front": "Test showing HbH inclusions?",
+   "back": "Brilliant cresyl blue incubation"
+  },
+  {
+   "front": "HbH disease management?",
+   "back": "Transfusions usually unnecessary (except acute anemia, pregnancy); check iron periodically; pregnancy high risk"
+  },
+  {
+   "front": "Hb Bart's hydrops: maternal complications?",
+   "back": "Preeclampsia, polyhydramnios, antepartum hemorrhage, difficult delivery"
+  },
+  {
+   "front": "HbC and HbE homozygotes?",
+   "back": "Clinically well; mild microcytic anemia with target cells"
+  },
+  {
+   "front": "Clues to a high-O2-affinity hemoglobin?",
+   "back": "Isolated familial erythrocytosis, no splenomegaly, JAK2 negative, low P50; phlebotomy usually not needed"
+  },
+  {
+   "front": "Asymptomatic patient with low SpO2 but normal arterial saturation?",
+   "back": "Exclude a hemoglobin variant before cardiopulmonary workup"
+  },
+  {
+   "front": "M hemoglobin vs acquired methemoglobinemia (KCN test)?",
+   "back": "KCN turns methemoglobin blood red; no effect on M hemoglobin; M Hb needs no treatment"
+  },
+  {
+   "front": "Carbon monoxide poisoning: measurement and treatment?",
+   "back": "Co-oximetry (standard pulse oximetry inaccurate); high-flow O2 by facemask, hyperbaric by criteria"
+  },
+  {
+   "front": "Most common drugs causing methemoglobinemia?",
+   "back": "Dapsone and topical benzocaine"
+  },
+  {
+   "front": "Treatment of symptomatic methemoglobinemia?",
+   "back": "IV methylene blue 1-2 mg/kg; ascorbic acid if G6PD deficient"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 23-year-old man with sickle cell anemia (HbSS) has severe pain in both thighs and his lower back, typical of his prior episodes. Oral oxycodone and ibuprofen at home didn't help. He is afebrile, SpO2 is 97% on room air, and hemoglobin is 7.6 g/dL (baseline 8.4). Chest x-ray is clear. Which of the following is the most appropriate management?",
+   "options": [
+    "IV opioids by patient-controlled analgesia or scheduled dosing with rescue doses, plus incentive spirometry",
+    "Transfuse 2 units of red cells",
+    "IV opioids only as needed when he requests them",
+    "Supplemental oxygen by face mask and IV ketorolac alone",
+    "Aggressive IV normal saline at 300 mL/h"
+   ],
+   "answer": 0,
+   "explain": "Acute painful episodes are treated with properly dosed IV opioids, using patient-controlled analgesia or frequent fixed doses with rescue doses, not \"as needed\". Add incentive spirometry, careful hydration, VTE prophylaxis and opioid side-effect care. (B: Transfusion should usually be avoided in uncomplicated pain episodes.) (C: As-needed dosing is explicitly discouraged.) (D: O2 isn't needed without hypoxia, and NSAIDs add little.) (E: Hydration uses half-normal saline, taking care not to overhydrate.) Source: Ch 0103, Acute Painful Episodes"
+  },
+  {
+   "q": "A 26-year-old woman with HbSS admitted for a pain episode develops fever to 39°C, cough and pleuritic chest pain on day 2. SpO2 is 86% on room air. Chest x-ray shows new bilateral lower-lobe infiltrates. WBC is 24,000/μL, platelets fell from 310,000 to 140,000/μL, and hemoglobin fell from 8.0 to 6.1 g/dL. Which of the following is the most appropriate management in addition to oxygen?",
+   "options": [
+    "Antibiotics alone and reassess in 24 hours",
+    "Incentive spirometry and observation",
+    "High-dose IV fluids",
+    "Antibiotics and red cell exchange transfusion",
+    "Hydroxyurea dose increase"
+   ],
+   "answer": 3,
+   "explain": "Severe acute chest syndrome (hypoxia, fever, WBC >20,000, falling platelets and hemoglobin, multilobar infiltrates): give antibiotics and transfuse. Exchange transfusion is preferred in the severely ill, with simple transfusion started first if exchange will take hours. (A: Antibiotics alone undertreat severe ACS.) (B: Observation undertreats severe ACS.) (C: Overhydration worsens hypoxia.) (E: Hydroxyurea doesn't treat an acute crisis.) Source: Ch 0103, Acute Chest Syndrome"
+  },
+  {
+   "q": "A 24-year-old woman with HbSS has about one pain episode a year and has never had acute chest syndrome or stroke. She takes only folic acid. Which of the following is the most appropriate recommendation?",
+   "options": [
+    "No disease-modifying therapy because her disease is mild",
+    "Start hydroxyurea",
+    "Start chronic monthly transfusions",
+    "Start crizanlizumab as initial monotherapy",
+    "Refer for splenectomy"
+   ],
+   "answer": 1,
+   "explain": "Hydroxyurea is the standard of care for all patients with HbSS and HbS-β0 thalassemia regardless of symptoms. It halves pain and ACS, raises hemoglobin ~1 g/dL and reduced mortality by 49%. (A: Treatment is indicated regardless of symptoms.) (C: Chronic transfusion is for stroke prevention and similar indications.) (D: Crizanlizumab is an add-on, and its follow-up trial failed.) (E: Splenectomy is for recurrent sequestration.) Source: Ch 0103, Hydroxyurea"
+  },
+  {
+   "q": "A 2-month-old infant's newborn screen confirms sickle cell anemia. Which of the following is the most appropriate preventive measure to start now?",
+   "options": [
+    "Hydroxyurea at 20 mg/kg",
+    "Chronic transfusion program",
+    "Transcranial Doppler ultrasonography",
+    "Monthly IV immunoglobulin",
+    "Oral penicillin twice daily, continued until age 5, plus pneumococcal vaccination"
+   ],
+   "answer": 4,
+   "explain": "Prophylactic penicillin (125 mg twice daily under age 3, 250 mg from age 3) until age 5, plus pneumococcal vaccination, prevents invasive pneumococcal infection. (A: Hydroxyurea starts at 9 months.) (B: There's no indication for transfusion.) (C: TCD screening begins at age 2.) (D: IVIG isn't part of prevention.) Source: Ch 0103, Preventive Measures and Screening"
+  },
+  {
+   "q": "A healthy 3-year-old boy with HbSS comes for a routine visit. He has had no neurologic symptoms. Which screening test identifies his risk of stroke so that preventive transfusion can be offered?",
+   "options": [
+    "Brain MRI every 5 years",
+    "Carotid duplex ultrasound",
+    "Transcranial Doppler ultrasonography, repeated annually until age 16",
+    "Neurocognitive testing at school entry",
+    "Electroencephalography"
+   ],
+   "answer": 2,
+   "explain": "Transcranial Doppler screening from age 2, repeated annually until 16, identifies children at risk of stroke so that preventive transfusion can be given. (A: MRI isn't the screening tool.) (B: Carotid duplex isn't the screening tool.) (D: Neurocognitive testing isn't the screening tool.) (E: EEG isn't the screening tool.) Source: Ch 0103, Table 103-3; Preventive Measures and Screening"
+  },
+  {
+   "q": "A 31-year-old man with HbSS (hemoglobin 8.1 g/dL) is scheduled for elective laparoscopic cholecystectomy under general anesthesia for recurrent biliary colic. Which of the following is the most appropriate preoperative measure?",
+   "options": [
+    "Simple transfusion to a hemoglobin of about 10 g/dL",
+    "No transfusion",
+    "Exchange transfusion to HbS <10%",
+    "Start voxelotor 1 week before surgery",
+    "Erythropoietin for 4 weeks"
+   ],
+   "answer": 0,
+   "explain": "Before surgery requiring general anesthesia, simple transfusion to a hemoglobin of ~10 g/dL is recommended. (B: Proceeding without transfusion skips the recommended preparation.) (C: Exchange is reserved for stroke, severe ACS, multiorgan failure or chronic programs.) (D: Voxelotor has no preoperative role.) (E: EPO is for symptomatic anemia in nephropathy.) Source: Ch 0103, Table 103-3 (gallstones/surgery); Transfusion"
+  },
+  {
+   "q": "A 34-year-old woman with HbSS has sudden right-sided weakness and aphasia. CT shows no hemorrhage, and MRI shows an acute left MCA infarct. Which of the following is the most appropriate sickle cell–specific treatment?",
+   "options": [
+    "Increase hydroxyurea dose",
+    "Automated red cell exchange transfusion",
+    "Crizanlizumab infusion",
+    "Observation and physical therapy only",
+    "High-dose IV fluids"
+   ],
+   "answer": 1,
+   "explain": "Automated red cell exchange is preferred for acute stroke in sickle cell disease. (A: Hydroxyurea is preventive, not acute treatment.) (C: Crizanlizumab is preventive, not acute treatment.) (D: Observation alone forgoes indicated transfusion.) (E: IV fluids don't treat the stroke.) Source: Ch 0103, Transfusion"
+  },
+  {
+   "q": "A 9-year-old girl with HbSS has 3 days of fatigue and pallor after a febrile illness with a facial rash. Hemoglobin is 3.9 g/dL (baseline 8), the reticulocyte count is 0.2%, and the spleen isn't palpable. Which of the following is the most likely cause?",
+   "options": [
+    "Splenic sequestration crisis",
+    "Delayed hemolytic transfusion reaction",
+    "Parvovirus B19 infection",
+    "Acute chest syndrome",
+    "Iron deficiency"
+   ],
+   "answer": 2,
+   "explain": "A sudden severe hemoglobin fall with reticulocytopenia after a viral illness is aplastic crisis from parvovirus B19 (anti-parvovirus IgM). Transfuse if symptomatic. (A: The spleen isn't enlarged, and the trigger was a viral illness with reticulocytopenia.) (B: She has no recent transfusion.) (D: There are no chest findings.) (E: Iron deficiency doesn't drop hemoglobin this fast.) Source: Ch 0103, Table 103-3 (acute anemic episodes)"
+  },
+  {
+   "q": "A 19-year-old college football player learns he has sickle cell trait. He asks about risks during training. Which of the following is the most appropriate counseling?",
+   "options": [
+    "He should stop all competitive sports",
+    "Sickle cell trait carries no medical risks",
+    "Start hydroxyurea before the season",
+    "Maintain optimal hydration before and during exercise because of a small risk of exertional rhabdomyolysis and sudden death",
+    "Have monthly transfusions during the season"
+   ],
+   "answer": 3,
+   "explain": "Carriers should be counseled before sports because of a small risk of sudden death from heat-related exertional rhabdomyolysis. Optimal hydration prevents most episodes. (A: Trait is usually benign, so stopping all sports isn't required.) (B: Trait has known complications (renal, VTE, splenic infarct at altitude, rhabdomyolysis).) (C: Hydroxyurea isn't for carriers.) (E: Transfusions aren't for carriers.) Source: Ch 0103, Sickle Cell Trait; Table 103-2"
+  },
+  {
+   "q": "A 28-year-old man with HbSS has a urine albumin-to-creatinine ratio of 120 mg/g on two occasions. BP is 118/74 mmHg and creatinine is normal. Which of the following is the most appropriate management?",
+   "options": [
+    "No treatment until proteinuria is nephrotic",
+    "Start a thiazide diuretic",
+    "Daily NSAIDs for chronic pain",
+    "Kidney biopsy",
+    "Start an ACE inhibitor and avoid NSAIDs"
+   ],
+   "answer": 4,
+   "explain": "Sickle nephropathy starts with albuminuria. Screen by age 10, avoid NSAIDs, and use ACE inhibitors or ARBs for albuminuria. (A: Waiting allows progression.) (B: A thiazide doesn't target the albuminuria.) (C: NSAIDs should be avoided.) (D: Biopsy isn't needed for typical albuminuria.) Source: Ch 0103, Table 103-3 (nephropathy)"
+  },
+  {
+   "q": "A 22-year-old woman with hemoglobin SC disease has had few pain episodes and feels well. Which complication of her genotype calls for annual specialist screening?",
+   "options": [
+    "Proliferative retinopathy",
+    "Leg ulcers",
+    "Stroke",
+    "Osteonecrosis",
+    "Priapism"
+   ],
+   "answer": 0,
+   "explain": "Retinopathy occurs in 30% of patients with HbSC disease (vs 3% with HbSS). Screen annually from age 10 and treat proliferative disease with laser. (B: Leg ulcers are far less common in SC.) (C: Stroke is a hemolysis-associated SS complication.) (D: Osteonecrosis is common in both genotypes, not the SC-specific risk.) (E: Priapism is associated with hemolysis markers (SS).) Source: Ch 0103, Table 103-3; Table 103-2"
+  },
+  {
+   "q": "A 30-year-old woman of Greek ancestry has hemoglobin 11.8 g/dL, MCV 64 fL, and RBC count 6.1 million/μL. Ferritin is 85 μg/L. She is planning a pregnancy. Which of the following is the most appropriate next step?",
+   "options": [
+    "Empiric oral iron for 3 months",
+    "Hemoglobin fractionation by HPLC to measure HbA2",
+    "Bone marrow biopsy",
+    "Colonoscopy",
+    "Reassurance and no further testing"
+   ],
+   "answer": 1,
+   "explain": "Microcytosis with mild anemia and normal iron stores in a person of Mediterranean ancestry suggests β-thalassemia trait. With iron deficiency excluded, an elevated HbA2 (4–6%) by HPLC confirms it. Identify the mutation and test the partner before pregnancy. (A: Iron should be avoided in non–iron-deficient thalassemia trait.) (C: Marrow examination isn't needed.) (D: There's no iron-deficiency anemia to investigate.) (E: Carrier status matters for family planning.) Source: Ch 0103, β Thalassemia Diagnosis; Table 103-4; Preventive Measures (preconception)"
+  },
+  {
+   "q": "A 28-year-old Vietnamese man has hemoglobin 13.6 g/dL and MCV 68 fL. Ferritin is normal and HPLC shows a normal HbA2 level. A previous physician prescribed iron, which didn't change his MCV. Which of the following is the most appropriate management?",
+   "options": [
+    "Switch to IV iron",
+    "Start iron chelation",
+    "Stop iron; he most likely has α-thalassemia trait",
+    "Start hydroxyurea",
+    "Splenectomy"
+   ],
+   "answer": 2,
+   "explain": "Microcytosis with near-normal hemoglobin, normal iron and normal HbA2 is a presumptive diagnosis of α-thalassemia trait. Iron should be avoided in non–iron-deficient patients. (A: He isn't iron deficient.) (B: The trait doesn't cause significant iron loading.) (D: Hydroxyurea isn't indicated.) (E: Splenectomy isn't indicated.) Source: Ch 0103, α Thalassemia Diagnosis and Management"
+  },
+  {
+   "q": "A 6-year-old boy with transfusion-dependent β thalassemia has a ferritin of 2,800 μg/L. Which of the following describes optimal ongoing management?",
+   "options": [
+    "Transfuse only when hemoglobin falls below 6 g/dL, without chelation",
+    "Splenectomy as primary therapy instead of transfusion",
+    "Phlebotomy to remove excess iron",
+    "Transfusions every 2–4 weeks to a pretransfusion hemoglobin of 9–10.5 g/dL, with continuous iron chelation",
+    "Hydroxyurea alone"
+   ],
+   "answer": 3,
+   "explain": "For transfusion-dependent β thalassemia: transfuse every 2–4 weeks to a pretransfusion hemoglobin of 9–10.5 g/dL to suppress ineffective erythropoiesis, with lifelong uninterrupted chelation (deferasirox, deferiprone or deferoxamine). (A: Undertransfusion permits marrow expansion and complications, and iron overload needs chelation.) (B: Splenectomy is for rising transfusion needs.) (C: Phlebotomy is impossible with severe anemia.) (E: Hydroxyurea isn't the standard for TDT.) Source: Ch 0103, Transfusion and Iron Chelation"
+  },
+  {
+   "q": "A 45-year-old man with known G6PD deficiency started dapsone 1 week ago. He now has dyspnea and slate-gray cyanosis. SpO2 is 85% despite oxygen, and co-oximetry shows methemoglobin of 42%. Which of the following is the most appropriate treatment?",
+   "options": [
+    "IV methylene blue 1–2 mg/kg",
+    "Hyperbaric oxygen",
+    "Exchange transfusion as the first step",
+    "N-acetylcysteine",
+    "Stop dapsone and give ascorbic acid"
+   ],
+   "answer": 4,
+   "explain": "Symptomatic acquired methemoglobinemia (dapsone and benzocaine are the most common causes) is usually treated with IV methylene blue. In G6PD deficiency, ascorbic acid is preferable. Stop the offending drug. (A: Ascorbic acid is preferable to methylene blue in G6PD deficiency.) (B: Hyperbaric O2 is for carbon monoxide poisoning.) (C: Exchange isn't first-line.) (D: NAC isn't the treatment.) Source: Ch 0103, Acquired Disorders of Hemoglobin"
+  }
+ ]
+},
 ];
