@@ -362,6 +362,75 @@ select{appearance:none;font-family:'Inter',sans-serif;font-size:13.5px;font-weig
 .pearl-src{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--ink-faint);margin-top:6px}
 .pearl-flag{font-size:12.5px;color:var(--amber);background:var(--amber-soft);border-radius:6px;padding:6px 9px;margin:6px 0;line-height:1.4}
 
+/* ---------- Harrison high-yield reference ---------- */
+.hv-intro{font-size:13px;color:var(--ink-soft);margin:-6px 0 18px;line-height:1.5}
+.hv-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px;margin-bottom:8px}
+.hv-card{text-align:left;border:1px solid var(--line);border-radius:var(--r);background:var(--paper);padding:14px 16px;cursor:pointer;
+  box-shadow:var(--shadow);font:inherit;color:inherit;display:flex;flex-direction:column;gap:6px;transition:transform .15s,box-shadow .15s}
+.hv-card:hover{transform:translateY(-1px);box-shadow:var(--shadow-lg)}
+.hv-num{font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:700;color:var(--red)}
+.hv-title{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:15.5px;letter-spacing:-.01em;line-height:1.3}
+.hv-meta{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--ink-faint)}
+.hv-last{border-color:var(--teal);box-shadow:0 0 0 1px var(--teal)}
+.hv-bar{position:sticky;top:var(--tabs-h,56px);z-index:30;background:rgba(251,246,242,.95);backdrop-filter:blur(8px);
+  margin:0 -4px 14px;padding:8px 4px 10px;border-bottom:1px solid var(--line)}
+.hv-bar-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.hv-bar-title{flex:1;min-width:180px;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:17px;letter-spacing:-.01em}
+.hv-bar-title small{display:block;font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--red);font-weight:700;letter-spacing:.04em}
+.hv-iconbtn{border:1px solid var(--line);background:var(--paper);border-radius:10px;padding:7px 10px;font:600 13px 'Space Grotesk',sans-serif;
+  color:var(--ink);cursor:pointer;white-space:nowrap}
+.hv-iconbtn:hover{background:var(--paper-2)}
+.hv-iconbtn[disabled]{opacity:.35;cursor:default}
+.hv-iconbtn.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.hv-toc{display:flex;gap:6px;overflow-x:auto;scrollbar-width:thin;margin-top:9px;padding-bottom:2px}
+.hv-toc button{flex:0 0 auto;border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:5px 11px;
+  font:500 12.5px 'Space Grotesk',sans-serif;color:var(--ink-soft);cursor:pointer;white-space:nowrap}
+.hv-toc button:hover,.hv-toc button.cur{border-color:var(--ink);color:var(--ink)}
+.hv-toc button.tbl::before{content:"▦ ";color:var(--teal)}
+.hv-toc button.vfy{border-style:dashed;color:var(--amber)}
+.hv-sec{border:1px solid var(--line);border-radius:var(--r);background:var(--paper);box-shadow:var(--shadow);margin-bottom:12px;
+  scroll-margin-top:calc(var(--tabs-h,56px) + 112px)}
+.hv-sec-head{display:flex;align-items:baseline;gap:10px;padding:13px 16px;cursor:pointer;user-select:none}
+.hv-sec-head h3{flex:1;margin:0;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:15.5px;letter-spacing:-.01em}
+.hv-sec-tog{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--ink-faint);transition:transform .2s}
+.hv-sec.closed .hv-sec-tog{transform:rotate(-90deg)}
+.hv-sec.closed .hv-sec-body{display:none}
+.hv-sec.vfy{border-style:dashed;border-color:var(--amber);background:var(--amber-soft)}
+.hv-sec.flash{box-shadow:0 0 0 2px var(--amber)}
+.hv-refs{display:flex;flex-wrap:wrap;gap:5px;padding:0 16px 4px}
+.hv-ref{font-family:'JetBrains Mono',monospace;font-size:10.5px;padding:2px 7px;border-radius:6px;background:var(--teal-soft);color:var(--teal)}
+.hv-sec-body{padding:2px 16px 14px;font-size:14.5px;line-height:1.55}
+.hv-sec-body ul,.hv-sec-body ol{margin:6px 0;padding-left:20px}
+.hv-sec-body li{margin:3px 0}
+.hv-sec-body li>ul,.hv-sec-body li>ol{margin:3px 0}
+.hv-sec-body h4{font-family:'Space Grotesk',sans-serif;font-size:14px;margin:12px 0 4px}
+.hv-sec-body p{margin:6px 0}
+.hv-sec-body strong{color:var(--ink)}
+.hv-sec-body code{font-family:'JetBrains Mono',monospace;font-size:12.5px;background:var(--paper-2);padding:1px 4px;border-radius:4px}
+.hv-table{overflow-x:auto;margin:8px 0;border:1px solid var(--line);border-radius:10px}
+.hv-table table{border-collapse:collapse;width:100%;font-size:13.5px;line-height:1.45}
+.hv-table th{background:var(--paper-2);text-align:left;font-family:'Space Grotesk',sans-serif;font-weight:600;padding:8px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+.hv-table td{padding:8px 10px;border-top:1px dashed var(--line);vertical-align:top;min-width:110px}
+.hv-verify{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--amber);background:var(--amber-soft);border-radius:5px;padding:1px 5px}
+.hv-actions{display:flex;gap:8px;flex-wrap:wrap;margin:4px 0 16px}
+.hv-res{display:block;width:100%;text-align:left;border:1px solid var(--line);border-radius:12px;background:var(--paper);padding:11px 14px;margin-bottom:8px;
+  cursor:pointer;font:inherit;color:inherit}
+.hv-res:hover{background:var(--paper-2)}
+.hv-res-where{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--red);font-weight:700;margin-bottom:3px}
+.hv-res-snip{font-size:13.5px;color:var(--ink-soft);line-height:1.45}
+.hv-sec-body mark,.hv-res mark{background:#FBE3A6;color:inherit;border-radius:3px;padding:0 1px}
+@media (max-width:700px){
+  .hv-bar{padding:6px 4px 8px}
+  .hv-bar-top{flex-wrap:nowrap;gap:6px}
+  .hv-bar-title{min-width:0;font-size:14.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .hv-bar-title small{font-size:9.5px;overflow:hidden;text-overflow:ellipsis}
+  .hv-iconbtn{padding:6px 10px}
+  .hv-iconbtn .lbl,.hv-toc .hv-util{display:none}
+  .hv-toc{margin-top:6px}
+  .hv-sec-body{font-size:14px}
+  .hv-sec{scroll-margin-top:calc(var(--tabs-h,56px) + 86px)}
+}
+
 /* ---------- Drugs ---------- */
 .drug-group-name{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--red);font-weight:700;margin:16px 0 8px}
 .drug-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px;margin-bottom:6px}
@@ -547,9 +616,13 @@ footer .mono{font-size:11px}
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2.4 6.8L21 11l-6.6 2.2L12 20l-2.4-6.8L3 11l6.6-2.2L12 2Z"/></svg>
         Pearls
       </button>
+      <button class="tab" data-view="hv">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4.5A1.5 1.5 0 0 1 5.5 3H11v17H5.5A1.5 1.5 0 0 1 4 18.5Z"/><path d="M20 4.5A1.5 1.5 0 0 0 18.5 3H13v17h5.5a1.5 1.5 0 0 0 1.5-1.5Z"/></svg>
+        Reference
+      </button>
       <button class="tab" data-view="browse">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16M4 12h16M4 19h10"/></svg>
-        Reference
+        Old Reference
       </button>
       <button class="tab" data-view="drugs">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.5 20.5 4 14a5 5 0 0 1 7-7l6.5 6.5a5 5 0 0 1-7 7Z"/><path d="m8.5 8.5 7 7"/></svg>
@@ -589,7 +662,7 @@ footer .mono{font-size:11px}
           Mixed quiz · all topics
         </button>
         <button class="btn primary" onclick="switchView('flash')">Study all flashcards</button>
-        <button class="btn" onclick="switchView('browse')">Browse reference</button>
+        <button class="btn" onclick="switchView('hv')">Browse reference</button>
         <button class="btn" id="resetBtn" onclick="resetProgress()" style="margin-left:auto">Reset progress</button>
       </div>
     </section>
@@ -766,7 +839,19 @@ footer .mono{font-size:11px}
     <div id="pearlList"></div>
   </div>
 
-  <!-- BROWSE -->
+  <!-- HARRISON HIGH-YIELD REFERENCE (src/data/30-harrison-reference.js) -->
+  <div class="view" id="view-hv">
+    <div class="controls">
+      <div class="search-box">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/></svg>
+        <input type="text" id="hvSearch" placeholder="Search all chapters: a drug, a sign, a threshold…" oninput="hvOnSearch()">
+      </div>
+      <div class="select-wrap"><select id="hvFilter" onchange="hvSetFilter(this.value)"></select></div>
+    </div>
+    <div id="hvBody"></div>
+  </div>
+
+  <!-- BROWSE (old reference, built from flashcards; kept for now) -->
   <div class="view" id="view-browse">
     <div class="controls">
       <div class="search-box">
@@ -1236,6 +1321,7 @@ function switchView(v){
   el('view-'+v).classList.add('active');
   window.scrollTo({top:0,behavior:'smooth'});
   if(v==='browse')renderBrowse();
+  if(v==='hv')renderHV();
   if(v==='drugs')renderDrugs();
   if(v==='classify')renderClassify();
   if(v==='progress')renderProgress();
@@ -1246,6 +1332,7 @@ function switchView(v){
 document.getElementById('tabs').addEventListener('click',function(e){
   var b=e.target.closest('.tab'); if(b)switchView(b.dataset.view);
 });
+window.addEventListener('resize',function(){if(typeof hvSetTabsHeight==='function')hvSetTabsHeight()});
 
 /* ====== HOME ====== */
 function renderHome(){
@@ -2234,6 +2321,8 @@ function findBestMatchingCard(t,searchText){
 }
 function jumpToReference(){
   var q=quiz.list[quiz.pos];if(!q)return;
+  var hr=hvData().filter(function(r){return r.tid===q.tid})[0];
+  if(hr){var hs=hvSectionForQuiz(hr,q);hvOpen(hr.num,hs?hs.id:null);return}
   var t=TOPICS.filter(function(x){return x.id===q.tid})[0];
   if(!t)return;
   var idx=(typeof q.ref==='number')?q.ref:findBestMatchingCard(t,q.q+' '+q.explain);
@@ -2251,6 +2340,153 @@ function jumpToReference(){
       setTimeout(function(){items[idx].classList.remove('ref-highlight')},2600);
     }
   },220);
+}
+
+/* ====== HARRISON HIGH-YIELD REFERENCE (src/data/30-harrison-reference.js) ======
+   Index of chapters grouped by app chapter -> chapter reader with a sticky section
+   bar (jump chips, tables-only filter, prev/next) -> full-text search across all
+   sections. Section HTML is generated (and escaped) by scripts/harrison_to_app.py. */
+var hv={num:null,term:'',filter:'all',tablesOnly:false,closed:{}};
+var HV_LAST_KEY='rhythm_hv_last_v1';
+function hvData(){return typeof HARRISON_REFERENCE!=='undefined'?HARRISON_REFERENCE:[]}
+function hvGet(num){return hvData().filter(function(r){return r.num===num})[0]}
+function hvOrdered(){
+  var order=CHAPTERS.slice();
+  hvData().forEach(function(r){if(order.indexOf(r.chapter)<0)order.push(r.chapter)});
+  var out=[];
+  order.forEach(function(c){hvData().forEach(function(r){if(r.chapter===c&&(hv.filter==='all'||hv.filter===c))out.push(r)})});
+  return out;
+}
+function hvSetTabsHeight(){var t=document.querySelector('.tabs');if(t)document.documentElement.style.setProperty('--tabs-h',t.offsetHeight+'px')}
+function hvBuildFilter(){
+  var s=el('hvFilter');if(!s||s.dataset.built)return;
+  var cs=[];hvData().forEach(function(r){if(cs.indexOf(r.chapter)<0)cs.push(r.chapter)});
+  cs.sort(function(a,b){return (CHAPTERS.indexOf(a)+1||99)-(CHAPTERS.indexOf(b)+1||99)});
+  s.innerHTML='<option value="all">All subjects</option>'+cs.map(function(c){return '<option value="'+escAttr(c)+'">'+esc(c)+'</option>'}).join('');
+  s.dataset.built='1';
+}
+function renderHV(){
+  hvSetTabsHeight();hvBuildFilter();
+  if(!hvData().length){el('hvBody').innerHTML='<div class="empty"><div>No Harrison reference data yet.</div></div>';return}
+  if(hv.term)return hvRenderSearch();
+  if(hv.num&&hvGet(hv.num))return hvRenderChapter();
+  hvRenderIndex();
+}
+function hvSetFilter(v){hv.filter=v;hv.num=null;hv.term='';el('hvSearch').value='';renderHV()}
+function hvOnSearch(){hv.term=(el('hvSearch').value||'').trim().toLowerCase();renderHV()}
+function hvRenderIndex(){
+  var last=+(localStorage.getItem(HV_LAST_KEY)||0);
+  var html='<p class="hv-intro">High-yield notes from Harrison\'s 22e, one card per chapter. Open a chapter to read it section by section; ▦ marks sections with a summary table, and the green tags name the book tables and figures each section is drawn from. Amber dashed items are flagged for verification.</p>';
+  var cur='';
+  hvOrdered().forEach(function(r){
+    if(r.chapter!==cur){if(cur)html+='</div>';cur=r.chapter;html+='<div class="ref-chapter">'+esc(cur)+'</div><div class="hv-grid">'}
+    var nt=r.sections.filter(function(s){return s.hasTable}).length;
+    html+='<button class="hv-card'+(r.num===last?' hv-last':'')+'" onclick="hvOpen('+r.num+')"><span class="hv-num">CH '+r.num+(r.num===last?' · last opened':'')+'</span>'+
+      '<span class="hv-title">'+esc(r.title)+'</span><span class="hv-meta">'+r.sections.length+' sections'+(nt?' · '+nt+' tables':'')+'</span></button>';
+  });
+  if(cur)html+='</div>';
+  el('hvBody').innerHTML=html;
+}
+function hvOpen(num,secId,term){
+  hv.num=num;hv.term='';el('hvSearch').value='';
+  try{localStorage.setItem(HV_LAST_KEY,String(num))}catch(e){}
+  if(el('view-hv').classList.contains('active'))renderHV();else switchView('hv');
+  window.scrollTo({top:0});
+  if(secId)setTimeout(function(){hvJump(secId,term)},60);
+}
+function hvRenderChapter(){
+  var list=hvOrdered();if(!list.some(function(r){return r.num===hv.num}))list=hvData();
+  var i=list.map(function(r){return r.num}).indexOf(hv.num),r=list[i];
+  var prev=list[i-1],next=list[i+1];
+  var secs=r.sections.filter(function(s){return !hv.tablesOnly||s.hasTable});
+  var toc=secs.map(function(s){return '<button class="'+(s.hasTable?'tbl':'')+(s.verify?' vfy':'')+'" data-sec="'+s.id+'" onclick="hvJump(\''+s.id+'\')">'+s.title+'</button>'}).join('');
+  var t=r.tid?TOPICS.filter(function(x){return x.id===r.tid})[0]:null;
+  var html='<div class="hv-bar"><div class="hv-bar-top">'+
+    '<button class="hv-iconbtn" onclick="hvBack()" title="All chapters">←<span class="lbl"> Chapters</span></button>'+
+    '<div class="hv-bar-title"><small>HARRISON CH '+r.num+' · '+esc(r.chapter.toUpperCase())+'</small>'+esc(r.title)+'</div>'+
+    '<button class="hv-iconbtn" '+(prev?'onclick="hvOpen('+prev.num+')" title="'+escAttr(prev.title)+'"':'disabled')+'>‹<span class="lbl"> Prev</span></button>'+
+    '<button class="hv-iconbtn" '+(next?'onclick="hvOpen('+next.num+')" title="'+escAttr(next.title)+'"':'disabled')+'><span class="lbl">Next </span>›</button>'+
+    '</div><div class="hv-toc">'+
+    '<button class="'+(hv.tablesOnly?'cur':'')+'" onclick="hvToggleTables()">'+(hv.tablesOnly?'Showing tables only ✕':'Tables only')+'</button>'+
+    '<button class="hv-util" onclick="hvAll(false)">Collapse all</button><button class="hv-util" onclick="hvAll(true)">Expand all</button>'+toc+'</div></div>';
+  if(t)html+='<div class="hv-actions"><button class="btn" onclick="openTopicFlash(\''+t.id+'\')">Flashcards ('+t.flashcards.length+')</button>'+
+    '<button class="btn red" onclick="startQuiz(\''+t.id+'\')">Quiz this chapter ('+t.quiz.length+')</button></div>';
+  if(!secs.length)html+='<div class="empty"><div>No summary tables in this chapter.</div></div>';
+  secs.forEach(function(s){
+    var key=r.num+':'+s.id,closed=!!hv.closed[key];
+    html+='<section class="hv-sec'+(s.verify?' vfy':'')+(closed?' closed':'')+'" id="hv-'+s.id+'" data-key="'+key+'">'+
+      '<div class="hv-sec-head" onclick="hvToggleSec(this)"><h3>'+s.title+'</h3><span class="hv-sec-tog">▼</span></div>'+
+      (s.refs.length?'<div class="hv-refs">'+s.refs.map(function(x){return '<span class="hv-ref">'+esc(x)+'</span>'}).join('')+'</div>':'')+
+      '<div class="hv-sec-body">'+s.html+'</div></section>';
+  });
+  el('hvBody').innerHTML=html;
+}
+function hvBack(){hv.num=null;renderHV();window.scrollTo({top:0})}
+function hvToggleTables(){hv.tablesOnly=!hv.tablesOnly;renderHV()}
+function hvToggleSec(head){var s=head.parentNode;s.classList.toggle('closed');hv.closed[s.dataset.key]=s.classList.contains('closed')}
+function hvAll(open){
+  document.querySelectorAll('#hvBody .hv-sec').forEach(function(s){s.classList.toggle('closed',!open);hv.closed[s.dataset.key]=!open});
+}
+function hvJump(secId,term){
+  var s=el('hv-'+secId);
+  if(!s&&hv.tablesOnly){hv.tablesOnly=false;renderHV();s=el('hv-'+secId)}
+  if(!s)return;
+  s.classList.remove('closed');hv.closed[s.dataset.key]=false;
+  document.querySelectorAll('.hv-toc button[data-sec]').forEach(function(b){b.classList.toggle('cur',b.dataset.sec===secId)});
+  if(term)hvMark(s.querySelector('.hv-sec-body'),term);
+  s.scrollIntoView({behavior:'smooth',block:'start'});
+  s.classList.add('flash');setTimeout(function(){s.classList.remove('flash')},1800);
+}
+function hvMark(root,term){
+  if(!root||!term)return;
+  var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,null,false),nodes=[],n;
+  while((n=w.nextNode()))if(n.nodeValue.toLowerCase().indexOf(term)>=0)nodes.push(n);
+  nodes.forEach(function(node){
+    var v=node.nodeValue,low=v.toLowerCase(),frag=document.createDocumentFragment(),p=0,k;
+    while((k=low.indexOf(term,p))>=0){
+      frag.appendChild(document.createTextNode(v.slice(p,k)));
+      var m=document.createElement('mark');m.textContent=v.slice(k,k+term.length);frag.appendChild(m);p=k+term.length;
+    }
+    frag.appendChild(document.createTextNode(v.slice(p)));node.parentNode.replaceChild(frag,node);
+  });
+}
+function hvRenderSearch(){
+  var term=hv.term,hits=[];
+  hvOrdered().forEach(function(r){
+    var inTitle=r.title.toLowerCase().indexOf(term)>=0;
+    r.sections.forEach(function(s){
+      var k=s.text.indexOf(term);
+      if(k>=0||(inTitle&&s.id==='s0'))hits.push({r:r,s:s,k:k});
+    });
+  });
+  var html='<p class="hv-intro">'+hits.length+' section'+(hits.length===1?'':'s')+' match “'+esc(term)+'”'+(hits.length>80?' — showing the first 80':'')+'.</p>';
+  hits.slice(0,80).forEach(function(h){
+    var t=h.s.text,a=Math.max(0,h.k-70),snip=h.k>=0?(a?'…':'')+t.slice(a,h.k+term.length+110)+'…':t.slice(0,160)+'…';
+    var secTitle=h.s.title.replace(/<[^>]+>/g,'');
+    html+='<button class="hv-res" onclick="hvOpen('+h.r.num+',\''+h.s.id+'\',\''+escAttr(term).replace(/'/g,"\\'")+'\')">'+
+      '<div class="hv-res-where">CH '+h.r.num+' · '+esc(h.r.title)+' › '+esc(secTitle)+'</div>'+
+      '<div class="hv-res-snip">'+hl(snip,term)+'</div></button>';
+  });
+  if(!hits.length)html='<div class="empty"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/></svg><div>No matches for "'+esc(term)+'"</div></div>';
+  el('hvBody').innerHTML=html;
+}
+/* Pick the reference section a Harrison quiz item cites ("Source: Ch 0083, Section; Table 83-5"). */
+function hvSectionForQuiz(r,q){
+  var GENERIC={tumors:1,tumor:1,disease:1,diseases:1,treatment:1,management:1,clinical:1,approach:1,patient:1,patients:1,features:1,findings:1,disorders:1,syndrome:1,syndromes:1,therapy:1,diagnosis:1,general:1,other:1,overview:1,table:1,tables:1,figure:1,cancer:1,cancers:1,localized:1};
+  var src=(q.explain||'').match(/Source:\s*Ch\s*\d+,\s*([^)]*)/);
+  var cite=src?src[1]:'',best=null,bestScore=0;
+  var tabs=(cite.match(/(?:Table|Fig)\s*\d+-\d+/gi)||[]).map(function(x){return x.toLowerCase().replace(/\s+/g,' ')});
+  var citeW=refWords(cite.replace(/(?:Table|Fig)\s*\d+-\d+/gi,' ')).filter(function(w){return !GENERIC[w]});
+  var qW=refWords(q.q).filter(function(w){return !GENERIC[w]});
+  r.sections.forEach(function(s){
+    var score=0,tset={};
+    refWords(s.title.replace(/<[^>]+>/g,'')).forEach(function(w){tset[w]=1});
+    citeW.forEach(function(w){if(tset[w])score+=3;else if(s.text.indexOf(w)>=0)score+=1});
+    tabs.forEach(function(tb){if(s.refs.some(function(x){return x.toLowerCase().replace(/\s+/g,' ')===tb}))score+=4});
+    qW.forEach(function(w){if(s.text.indexOf(w)>=0)score+=.4});
+    if(score>bestScore){bestScore=score;best=s}
+  });
+  return best;
 }
 
 /* ====== DRUGS ====== */

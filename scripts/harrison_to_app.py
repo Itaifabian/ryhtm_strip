@@ -2,7 +2,9 @@
 """Convert Harrison study outputs (study/questions, study/anki) into app topic data.
 
 Writes src/data/29-harrison.js declaring `const HARRISON_TOPICS = [...]`, one topic per
-finished chapter. Each topic carries a `chapter` field (an existing app chapter such as
+finished chapter, and src/data/30-harrison-reference.js declaring `const HARRISON_REFERENCE`
+(the high-yield notes in study/notes rendered to HTML, split into sections, for the
+Reference tab). Each topic carries a `chapter` field (an existing app chapter such as
 'Cardiology', or 'General Medicine'); shell.html keeps it when appending to TOPICS.
 
 Re-run after each daily session:  python3 scripts/harrison_to_app.py && npm run check
@@ -15,6 +17,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 QDIR, ADIR, NDIR = ROOT / "study/questions", ROOT / "study/anki", ROOT / "study/notes"
 OUT = ROOT / "src/data/29-harrison.js"
+REF_OUT = ROOT / "src/data/30-harrison-reference.js"
 
 # Harrison chapter number -> app chapter. Anything unlisted goes to General Medicine.
 CHAPTER_MAP = {
@@ -139,6 +142,136 @@ def main():
     for t in topics:
         dist = [sum(1 for q in t["quiz"] if q["answer"] == i) for i in range(5)]
         print(f"  {t['id']} [{t['chapter']}] q={len(t['quiz'])} cards={len(t['flashcards'])} answer A-E={dist}")
+    build_reference(topics)
+
+
+# ---------- High-yield reference (study/notes -> HTML sections) ----------
+# A deliberately small Markdown subset: ## / ### headings, nested "-" lists, numbered
+# lists, pipe tables, paragraphs, **bold**, *italic*, `code`. Everything is HTML-escaped
+# first, so note text can never inject markup into the app.
+import html as _html
+
+LIST_RE = re.compile(r"^(\s*)(?:[-*]|\d+\.)\s+(.*)$")
+REFS_RE = re.compile(r"\b(?:Tables?|Figs?\.?|Figures?)\s+\d+-\d+(?:\s*(?:,|and|/|to|-|–|\.\.)\s*\d+(?:-\d+)?)*", re.I)
+
+
+def md_inline(t):
+    t = _html.escape(t, quote=False)
+    t = re.sub(r"`([^`]+)`", r"<code>\1</code>", t)
+    t = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
+    t = re.sub(r"(?<![*\w])\*(?!\s)(.+?)(?<!\s)\*(?![*\w])", r"<em>\1</em>", t)
+    t = re.sub(r"\[verify([^\]]*)\]", lambda m: '<span class="hv-verify">verify' + m.group(1) + "</span>", t)
+    return t
+
+
+def md_block(lines):
+    out, i = [], 0
+    while i < len(lines):
+        ln = lines[i]
+        if not ln.strip():
+            i += 1
+            continue
+        if ln.startswith("### "):
+            out.append("<h4>" + md_inline(ln[4:].strip()) + "</h4>")
+            i += 1
+        elif ln.lstrip().startswith("|"):
+            rows = []
+            while i < len(lines) and lines[i].lstrip().startswith("|"):
+                rows.append(lines[i].strip())
+                i += 1
+            cells = [[c.strip() for c in r.strip("|").split("|")] for r in rows]
+            body = [c for c in cells if not all(re.fullmatch(r":?-{2,}:?", x) for x in c if x)]
+            h = '<div class="hv-table"><table><thead><tr>' + "".join("<th>" + md_inline(c) + "</th>" for c in body[0]) + "</tr></thead><tbody>"
+            for r in body[1:]:
+                h += "<tr>" + "".join("<td>" + md_inline(c) + "</td>" for c in r) + "</tr>"
+            out.append(h + "</tbody></table></div>")
+        elif LIST_RE.match(ln):
+            html, stack = "", []
+            while i < len(lines) and (LIST_RE.match(lines[i]) or (lines[i].strip() and lines[i].startswith("  ") and stack)):
+                m = LIST_RE.match(lines[i])
+                if not m:  # continuation line of the previous item
+                    html += " " + md_inline(lines[i].strip())
+                    i += 1
+                    continue
+                ind = len(m.group(1).expandtabs(4))
+                tag = "ol" if re.match(r"\s*\d+\.", lines[i]) else "ul"
+                if not stack or ind > stack[-1][0]:
+                    html += "<" + tag + ">"
+                    stack.append((ind, tag))
+                else:
+                    while stack and ind < stack[-1][0]:
+                        html += "</li></" + stack.pop()[1] + ">"
+                    html += "</li>"
+                html += "<li>" + md_inline(m.group(2))
+                i += 1
+            while stack:
+                html += "</li></" + stack.pop()[1] + ">"
+            out.append(html)
+        else:
+            para = []
+            while i < len(lines) and lines[i].strip() and not (lines[i].startswith("#") or lines[i].lstrip().startswith("|") or LIST_RE.match(lines[i])):
+                para.append(lines[i].strip())
+                i += 1
+            out.append("<p>" + md_inline(" ".join(para)) + "</p>")
+    return "\n".join(out)
+
+
+def plain(t):
+    return re.sub(r"\s+", " ", re.sub(r"[*`|#]", " ", t)).strip()
+
+
+def build_reference(topics):
+    by_num = {int(t["id"][11:15]): t for t in topics}
+    ref = []
+    for np_ in sorted(NDIR.glob("ch_*.md")):
+        num = int(np_.stem.split("_")[1])
+        lines = np_.read_text().splitlines()
+        title = chapter_title(num)
+        sections, cur = [], {"title": "Overview", "lines": []}
+        for ln in lines[1:]:
+            if ln.startswith("## "):
+                if cur["lines"] and any(x.strip() for x in cur["lines"]):
+                    sections.append(cur)
+                cur = {"title": ln[3:].strip(), "lines": []}
+            else:
+                cur["lines"].append(ln)
+        if any(x.strip() for x in cur["lines"]):
+            sections.append(cur)
+        out_secs = []
+        for k, s in enumerate(sections):
+            raw = "\n".join(s["lines"])
+            title_txt = s["title"]
+            verify = bool(re.match(r"\[verify", title_txt, re.I))
+            out_secs.append({
+                "id": f"s{k}",
+                "title": md_inline(title_txt),
+                "html": md_block(s["lines"]),
+                "text": plain(title_txt + " " + raw).lower(),
+                "hasTable": any(l.lstrip().startswith("|") for l in s["lines"]),
+                "refs": sorted(set(m.group(0) for m in REFS_RE.finditer(title_txt + " " + raw))),
+                "verify": verify,
+            })
+        t = by_num.get(num)
+        ref.append({
+            "num": num,
+            "title": title,
+            "chapter": CHAPTER_MAP.get(num, DEFAULT_CHAPTER),
+            "tid": t["id"] if t else None,
+            "sections": out_secs,
+        })
+    lines = [
+        "// Harrison's 22e high-yield reference: study/notes/ch_NNNN.md rendered to HTML sections.",
+        "// GENERATED by scripts/harrison_to_app.py — do not hand-edit; fix the notes and re-run.",
+        "// Tables are the condensed summary tables written in the notes (not reproductions of the book).",
+        "const HARRISON_REFERENCE = [",
+    ]
+    for r in ref:
+        lines.append(json.dumps(r, ensure_ascii=False) + ",")
+    lines.append("];")
+    REF_OUT.write_text("\n".join(lines) + "\n")
+    ns = sum(len(r["sections"]) for r in ref)
+    nt = sum(1 for r in ref for s in r["sections"] if s["hasTable"])
+    print(f"wrote {REF_OUT.relative_to(ROOT)}: {len(ref)} chapters, {ns} sections, {nt} with tables")
 
 
 if __name__ == "__main__":
