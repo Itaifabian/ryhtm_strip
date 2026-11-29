@@ -12206,4 +12206,2176 @@ const HARRISON_TOPICS = [
   }
  ]
 },
+{
+ "id": "harrison-ch0104-megaloblastic-anemias",
+ "name": "Megaloblastic Anemias (Harrison Ch 104)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 104: Megaloblastic Anemias.",
+ "chapter": "Hematology",
+ "flashcards": [
+  {
+   "front": "Core defect in megaloblastic anemia?",
+   "back": "Impaired DNA synthesis (dUMP to dTMP fails), causing ineffective erythropoiesis"
+  },
+  {
+   "front": "The two B12-dependent reactions?",
+   "back": "Methylmalonyl-CoA mutase (adenosyl-B12) and methionine synthase (methyl-B12 + 5-MTHF)"
+  },
+  {
+   "front": "MMA vs homocysteine in B12 vs folate deficiency?",
+   "back": "MMA high only in B12 deficiency; homocysteine high in both"
+  },
+  {
+   "front": "Methylfolate trap: serum vs red cell folate in B12 deficiency?",
+   "back": "Serum folate high, red cell folate low"
+  },
+  {
+   "front": "Why must B12 deficiency be excluded before high-dose folic acid?",
+   "back": "Folate corrects the anemia but the B12 neuropathy progresses"
+  },
+  {
+   "front": "B12 vs folate body stores?",
+   "back": "B12 2-3 mg (3-4 years); folate ~10 mg (3-4 months)"
+  },
+  {
+   "front": "Only dietary source of B12?",
+   "back": "Animal foods (meat, fish, dairy)"
+  },
+  {
+   "front": "B12 absorption pathway?",
+   "back": "Released from food, bound to haptocorrin, transferred to intrinsic factor (parietal cells), absorbed by ileal cubilin"
+  },
+  {
+   "front": "Why do vegans become B12 deficient more slowly than malabsorbers?",
+   "back": "Enterohepatic reabsorption of biliary B12 stays intact"
+  },
+  {
+   "front": "Subacute combined degeneration findings?",
+   "back": "Loss of vibration and proprioception, positive Romberg and Lhermitte, spastic ataxic gait"
+  },
+  {
+   "front": "B12 neuropsychiatric features besides myelopathy?",
+   "back": "Peripheral neuropathy, dementia, psychosis, depression, optic atrophy, autonomic dysfunction"
+  },
+  {
+   "front": "Nonanemic patient with neuro symptoms and borderline B12?",
+   "back": "Check smear, gastrin, IF/parietal antibodies, MMA; trial of B12 for >=3 months"
+  },
+  {
+   "front": "Peripheral smear in megaloblastic anemia?",
+   "back": "Oval macrocytes (MCV >100), hypersegmented neutrophils (>5 lobes), anisopoikilocytosis"
+  },
+  {
+   "front": "Why may megaloblastic anemia mimic hemolysis?",
+   "back": "Ineffective erythropoiesis: high unconjugated bilirubin and LDH, low haptoglobin; weak complement-only DAT"
+  },
+  {
+   "front": "Pernicious anemia lab hallmarks?",
+   "back": "High gastrin, low pepsinogen I, IF antibodies (specific), parietal cell antibodies (~90%, nonspecific)"
+  },
+  {
+   "front": "Pernicious anemia associations?",
+   "back": "Thyroid disease, vitiligo, T1DM, Addison's, hypoparathyroidism, hypogammaglobulinemia, blood group A"
+  },
+  {
+   "front": "Why endoscopy once at diagnosis of pernicious anemia?",
+   "back": "Increased risk of gastric carcinoma"
+  },
+  {
+   "front": "B12 after total vs partial gastrectomy?",
+   "back": "Total: deficiency inevitable, prophylactic B12 from surgery; partial: 10-15% become deficient"
+  },
+  {
+   "front": "Food-cobalamin malabsorption: causes and treatment?",
+   "back": "Elderly atrophic gastritis, PPIs, bariatric surgery; low-dose oral B12"
+  },
+  {
+   "front": "Length of ileal resection causing B12 malabsorption?",
+   "back": ">=1.2 m of terminal ileum"
+  },
+  {
+   "front": "Fish tapeworm causing B12 deficiency?",
+   "back": "Diphyllobothrium latum from raw fish"
+  },
+  {
+   "front": "Imerslund-Grasbeck syndrome?",
+   "back": "Autosomal recessive cubilin/AMN defect: infant B12 malabsorption with proteinuria"
+  },
+  {
+   "front": "Transcobalamin II deficiency presentation?",
+   "back": "Megaloblastic anemia within weeks of birth with normal serum B12; responds to large B12 injections"
+  },
+  {
+   "front": "Nitrous oxide and B12?",
+   "back": "Oxidizes methylcobalamin, inactivates methionine synthase; megaloblastosis and myeloneuropathy; MMA normal"
+  },
+  {
+   "front": "How does metformin lower serum B12?",
+   "back": "Lowers transcobalamin I (haptocorrin) level"
+  },
+  {
+   "front": "Main causes of folate deficiency?",
+   "back": "Poor diet (elderly, alcohol, poverty), celiac/tropical sprue, pregnancy, hemolysis, dialysis, phenytoin"
+  },
+  {
+   "front": "Anticonvulsants causing folate deficiency?",
+   "back": "Phenytoin, primidone, barbiturates"
+  },
+  {
+   "front": "DHFR inhibitors and antidote?",
+   "back": "Methotrexate, pyrimethamine, trimethoprim; folinic acid"
+  },
+  {
+   "front": "Folate needs in pregnancy and lactation?",
+   "back": "Up 50% in pregnancy (600 ug/day); lactation 500 ug/day"
+  },
+  {
+   "front": "Serum B12 level typical of megaloblastic anemia?",
+   "back": "<100 ng/L (100-200 borderline)"
+  },
+  {
+   "front": "Causes of falsely low serum B12?",
+   "back": "Folate deficiency, pregnancy, oral contraceptives, myeloma, TC I deficiency"
+  },
+  {
+   "front": "Why can B12 be falsely normal in pernicious anemia?",
+   "back": "IF antibodies interfere with binding assays (up to 50%); check MMA"
+  },
+  {
+   "front": "Serum vs red cell folate?",
+   "back": "Serum reflects recent diet; red cell folate reflects stores (also low in severe B12 deficiency)"
+  },
+  {
+   "front": "Folate deficiency without dietary cause: key test?",
+   "back": "Tissue transglutaminase antibodies (then duodenal biopsy)"
+  },
+  {
+   "front": "Combined iron and B12 deficiency in the elderly?",
+   "back": "B12 deficiency in 15-20% of IDA >60; iron deficiency masks macrocytosis; test both"
+  },
+  {
+   "front": "Macrocytosis without megaloblasts: common causes?",
+   "back": "Alcohol, liver disease, hypothyroidism, pregnancy; also MDS, myeloma, aplastic anemia, smoking"
+  },
+  {
+   "front": "Drugs causing megaloblastic change independent of B12/folate?",
+   "back": "Hydroxyurea, cytarabine, 6-mercaptopurine, thioguanine, AZT and other nucleoside analogues"
+  },
+  {
+   "front": "Severely ill with megaloblastic anemia of unknown cause?",
+   "back": "Draw B12/folate (and marrow if needed), then give both vitamins"
+  },
+  {
+   "front": "Transfusion in megaloblastic anemia?",
+   "back": "Usually unnecessary; if essential, 1-2 units slowly with heart failure treatment"
+  },
+  {
+   "front": "Rebound after B12/folate therapy needing aspirin?",
+   "back": "Platelets >800k at 1-2 weeks"
+  },
+  {
+   "front": "Hydroxocobalamin repletion and maintenance?",
+   "back": "1000 ug IM x6 at 3-7 day intervals, then every 3 months for life (cyanocobalamin monthly)"
+  },
+  {
+   "front": "Can oral B12 treat pernicious anemia?",
+   "back": "Yes, 1000-2000 ug daily (passive absorption); monitor adherence"
+  },
+  {
+   "front": "Who gets routine B12 or screening after surgery?",
+   "back": "Routine B12 after total gastrectomy or ileal resection; screen after bariatric surgery or long-term PPI"
+  },
+  {
+   "front": "Folic acid treatment dose and duration?",
+   "back": "5-15 mg orally daily for ~4 months (after excluding B12 deficiency)"
+  },
+  {
+   "front": "Long-term folic acid indications and monitoring?",
+   "back": "Chronic dialysis, chronic hemolysis, refractory celiac; check B12 yearly"
+  },
+  {
+   "front": "Standard periconceptional folic acid dose?",
+   "back": "400 ug daily before and throughout pregnancy (even with fortification)"
+  },
+  {
+   "front": "Folic acid dose after a prior NTD pregnancy or high risk?",
+   "back": "5 mg daily when pregnancy is contemplated and throughout"
+  },
+  {
+   "front": "Reduction in NTDs with periconceptional folic acid?",
+   "back": "~80%"
+  },
+  {
+   "front": "Folate for premature infants?",
+   "back": "1 mg daily if birth weight <1500 g or with exchange transfusions, infections, feeding problems"
+  },
+  {
+   "front": "Orotic aciduria treatment?",
+   "back": "Uridine"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 69-year-old woman with vitiligo and hypothyroidism has fatigue and tingling feet. Hemoglobin is 8.9 g/dL, MCV 114 fL, and the smear shows oval macrocytes and hypersegmented neutrophils. Serum B12 is 62 ng/L, and intrinsic factor antibodies are positive. Which of the following is the most appropriate treatment?",
+   "options": [
+    "Folic acid 5 mg daily",
+    "Intramuscular cobalamin injections to replete stores, then maintenance for life",
+    "A 3-month course of oral B12, then stop",
+    "Red cell transfusion of 4 units",
+    "Dietary counseling to increase meat intake"
+   ],
+   "answer": 1,
+   "explain": "Pernicious anemia (IF antibodies, associated autoimmune disease) causes severe B12 deficiency. Replete with IM cobalamin (e.g., six 1000-μg hydroxocobalamin injections) and continue maintenance injections for life. (A: Folate doesn't treat B12 deficiency and can let the neuropathy progress.) (C: The IF defect is permanent, so a short course isn't enough.) (D: Transfusion is usually unnecessary and inadvisable.) (E: Dietary B12 can't be absorbed without IF.) Source: Ch 0104, Pernicious Anemia; Treatment: Cobalamin Deficiency"
+  },
+  {
+   "q": "A 72-year-old man with macrocytic anemia was started on folic acid 5 mg daily without other testing. His hemoglobin improved, but 3 months later he has worsening numbness, a positive Romberg sign and loss of vibration sense in both feet. Which of the following best explains his findings?",
+   "options": [
+    "Folic acid toxicity",
+    "Diabetic neuropathy",
+    "Progression of an unrelated cervical myelopathy",
+    "Untreated cobalamin deficiency progressing despite the folate-driven hematologic response",
+    "Iron deficiency"
+   ],
+   "answer": 3,
+   "explain": "Large doses of folic acid can correct the anemia of B12 deficiency by overcoming the methylfolate trap, but the cobalamin neuropathy progresses. B12 deficiency must be excluded before giving folate. (A: Folic acid isn't neurotoxic.) (B: The posterior-column signs point to subacute combined degeneration, not diabetes.) (C: The timing points to B12 neuropathy.) (E: Iron deficiency doesn't cause posterior-column signs.) Source: Ch 0104, Cobalamin-Folate Relations; Treatment: Folate Deficiency"
+  },
+  {
+   "q": "A 66-year-old woman has macrocytosis, hypersegmented neutrophils, atrophic glossitis, and impaired vibration sense. Serum B12 is 410 ng/L on a competitive-binding assay. Intrinsic factor antibodies are positive and serum gastrin is elevated. Which of the following is the most appropriate next step?",
+   "options": [
+    "Measure serum methylmalonic acid",
+    "Reassure; a normal B12 excludes deficiency",
+    "Start folic acid",
+    "Bone marrow biopsy",
+    "Schilling test"
+   ],
+   "answer": 0,
+   "explain": "IF antibodies can produce falsely normal B12 results in up to 50% of PA patients on competitive-binding assays. When clinical suspicion is strong, a normal B12 doesn't exclude PA, and MMA will be elevated. (B: A normal B12 doesn't exclude PA here.) (C: Folate could mask B12 deficiency.) (D: Marrow examination isn't needed to confirm.) (E: The Schilling test is no longer performed.) Source: Ch 0104, Diagnosis: Serum Cobalamin"
+  },
+  {
+   "q": "A 58-year-old man is about to undergo total gastrectomy for gastric cancer. His blood count and B12 level are normal. Which of the following is the most appropriate plan regarding cobalamin?",
+   "options": [
+    "Check B12 yearly and treat if it becomes low",
+    "No action; body stores last a lifetime",
+    "Oral folic acid instead",
+    "Treat only if neurologic symptoms develop",
+    "Start prophylactic cobalamin therapy immediately after surgery"
+   ],
+   "answer": 4,
+   "explain": "After total gastrectomy, B12 deficiency is inevitable because IF is lost. Start prophylactic cobalamin immediately after surgery. (A: Waiting for a low level risks preventable deficiency.) (B: Stores last only about 3–4 years.) (C: Folate doesn't replace B12.) (D: Neurologic damage may be permanent.) Source: Ch 0104, Gastrectomy; Treatment"
+  },
+  {
+   "q": "A 24-year-old man has 2 months of numb hands and feet and an unsteady gait. He reports frequent recreational inhalation of \"whippets\". Exam shows loss of vibration and proprioception with brisk reflexes. Hemoglobin is 11.9 g/dL with MCV 104 fL. Which mechanism explains his findings?",
+   "options": [
+    "Autoimmune loss of intrinsic factor",
+    "Ileal malabsorption of cobalamin",
+    "Nitrous oxide irreversibly oxidizing methylcobalamin, inactivating methionine synthase",
+    "Dihydrofolate reductase inhibition",
+    "Fish tapeworm sequestering dietary cobalamin"
+   ],
+   "answer": 2,
+   "explain": "Nitrous oxide irreversibly oxidizes methylcobalamin, inactivating methionine synthase. It causes a myeloneuropathy resembling cobalamin neuropathy and megaloblastic changes, without methylmalonic aciduria. (A: There's no autoimmune clue.) (B: There's no malabsorptive cause.) (D: DHFR inhibition is the mechanism of methotrexate and pyrimethamine.) (E: Tapeworm infection comes from raw fish and needs heavy infestation; the inhalant history points to N2O.) Source: Ch 0104, Acquired Abnormality of Cobalamin Metabolism: Nitrous Oxide"
+  },
+  {
+   "q": "A 30-year-old woman whose previous pregnancy was affected by spina bifida is planning to conceive again. Which of the following is the most appropriate folic acid regimen?",
+   "options": [
+    "0.4 mg daily starting after the first prenatal visit",
+    "5 mg daily when pregnancy is contemplated and throughout the pregnancy",
+    "0.4 mg daily only in the third trimester",
+    "No supplement because the diet is fortified",
+    "15 mg daily for 2 weeks before conception only"
+   ],
+   "answer": 1,
+   "explain": "Women with a prior NTD pregnancy, or at high risk (diabetes, sickle cell), should take 5 mg daily when pregnancy is contemplated and throughout. The usual dose is 0.4 mg. (A: Starting at the first visit misses the periconceptional window.) (C: The third trimester is too late.) (D: Supplementation is advised even with fortification.) (E: Two weeks before conception only is too short.) Source: Ch 0104, Prophylactic Folic Acid: Pregnancy"
+  },
+  {
+   "q": "An 80-year-old man is admitted confused and short of breath. Hemoglobin is 5.8 g/dL, MCV 118 fL, platelets 84,000/μL, and LDH is markedly elevated. The smear shows hypersegmented neutrophils. Results for B12 and folate won't be back for 2 days. Which of the following is the most appropriate management?",
+   "options": [
+    "After drawing blood for B12 and folate (and marrow if needed), treat with both cobalamin and folic acid",
+    "Folic acid alone until results return",
+    "Rapid transfusion of 4 units of red cells",
+    "Wait for the vitamin levels before any treatment",
+    "Start prednisone for presumed autoimmune hemolysis"
+   ],
+   "answer": 0,
+   "explain": "In a severely ill patient, once samples are taken for B12 and folate (and marrow if needed), treat with both vitamins in large doses. Folate alone risks worsening B12 neuropathy. (B: Folate alone risks progression of B12 neuropathy.) (C: If transfusion is essential, give only 1–2 units slowly, with heart failure treatment.) (D: Waiting delays treatment in a severely ill patient.) (E: High LDH comes from ineffective erythropoiesis, and a weak complement-only DAT can be misleading.) Source: Ch 0104, Treatment: Cobalamin and Folate Deficiency; Ineffective Hematopoiesis"
+  },
+  {
+   "q": "A 61-year-old woman with rheumatoid arthritis on weekly methotrexate is accidentally given it daily for a week. She develops mucositis, pancytopenia and megaloblastic changes. Which agent should be given?",
+   "options": [
+    "Cyanocobalamin",
+    "High-dose folic acid alone",
+    "Iron sucrose",
+    "Folinic acid",
+    "Uridine"
+   ],
+   "answer": 3,
+   "explain": "Folinic acid (5-formyl-THF) is a reduced folate that bypasses DHFR and reverses methotrexate (and trimethoprim) toxicity. (A: Cobalamin doesn't bypass the DHFR block.) (B: Folic acid needs DHFR to be activated.) (C: Iron doesn't treat methotrexate toxicity.) (E: Uridine treats orotic aciduria.) Source: Ch 0104, Antifolate Drugs; Folinic Acid"
+  },
+  {
+   "q": "A 71-year-old woman newly diagnosed with pernicious anemia (B12 55 ng/L, IF antibody positive) has a hemoglobin of 9.6 g/dL but an MCV of only 88 fL. Which additional evaluation is most important?",
+   "options": [
+    "JAK2 mutation testing",
+    "Hemoglobin electrophoresis",
+    "Iron studies, since coexisting iron deficiency can mask macrocytosis",
+    "Serum erythropoietin level",
+    "Direct antiglobulin test"
+   ],
+   "answer": 2,
+   "explain": "Atrophic gastritis can cause occult blood loss and iron deficiency, which blunts macrocytosis. B12 deficiency accompanies iron deficiency in 15–20% of people >60, so check iron in patients with B12 deficiency. (A: Nothing suggests a myeloproliferative disorder.) (B: There's no clue to a hemoglobinopathy.) (D: EPO doesn't explain the normal MCV.) (E: A weakly positive DAT may occur and mislead, but it doesn't explain the MCV.) Source: Ch 0104, Tests for the Cause of Cobalamin Deficiency"
+  },
+  {
+   "q": "A 27-year-old woman has fatigue, bloating and diarrhea. Hemoglobin is 10.1 g/dL with MCV 108 fL. Serum and red cell folate are low, and B12 is normal. She eats a varied diet. Which test is most appropriate to find the cause?",
+   "options": [
+    "Schilling test",
+    "Serum gastrin",
+    "Intrinsic factor antibodies",
+    "Bone marrow biopsy",
+    "Tissue transglutaminase antibodies"
+   ],
+   "answer": 4,
+   "explain": "For folate deficiency, take a diet history and test tissue transglutaminase antibodies to look for gluten-induced enteropathy (duodenal biopsy if positive). (A: The Schilling test is obsolete and assessed B12.) (B: Gastrin is for pernicious anemia.) (C: IF antibodies are for pernicious anemia.) (D: Marrow examination doesn't identify the cause.) Source: Ch 0104, Tests for the Cause of Folate Deficiency"
+  },
+  {
+   "q": "A 52-year-old man has an MCV of 105 fL with round macrocytes and no hypersegmented neutrophils. B12, folate and TSH are normal. He drinks a bottle of whiskey a day, and GGT is elevated. Which of the following is the most likely cause of his macrocytosis?",
+   "options": [
+    "Pernicious anemia",
+    "Alcohol",
+    "Folate deficiency",
+    "Hereditary spherocytosis",
+    "Fish tapeworm infection"
+   ],
+   "answer": 1,
+   "explain": "Alcohol is among the most frequent causes of macrocytosis without megaloblastic change, even with normal folate. (A: B12 is normal.) (C: Folate is normal.) (D: Spherocytosis isn't macrocytic.) (E: Tapeworm causes B12 deficiency.) Source: Ch 0104, Megaloblastic Anemia Not Due to Cobalamin or Folate Deficiency; Antifolate Drugs (alcohol)"
+  },
+  {
+   "q": "A 63-year-old man has a serum B12 of 165 ng/L found on routine testing. He has a normal MCV, no hypersegmented neutrophils, no neurologic symptoms, normal GI function, and negative intrinsic factor antibodies. Methylmalonic acid testing isn't available. Which of the following is the most appropriate next step?",
+   "options": [
+    "Bone marrow examination",
+    "Start lifelong IM cobalamin now",
+    "Upper endoscopy with gastric biopsy",
+    "Start folic acid 5 mg daily",
+    "Repeat serum B12 in 6–12 months to decide on therapy"
+   ],
+   "answer": 4,
+   "explain": "A subnormal B12 with a normal MCV, no hypersegmentation and negative IF antibodies is problematic; perhaps 15% are TC I (haptocorrin) deficiency. Without MMA or homocysteine, repeating the B12 in 6–12 months helps decide on therapy. (A: There's no hematologic abnormality to investigate.) (B: Lifelong therapy isn't justified on this evidence.) (C: Endoscopy is for diagnosed PA.) (D: Folate doesn't treat B12 deficiency.) Source: Ch 0104, Treatment: Cobalamin Deficiency (subnormal serum cobalamin)"
+  },
+  {
+   "q": "A 45-year-old man on long-term phenytoin has megaloblastic anemia with low serum and red cell folate. Serum B12 and MMA are normal. Which of the following is the most appropriate treatment?",
+   "options": [
+    "Intramuscular cobalamin",
+    "Folinic acid IV for 3 days",
+    "Oral folic acid 5 mg daily for about 4 months",
+    "Stop phenytoin and observe without supplementation",
+    "Red cell transfusion"
+   ],
+   "answer": 2,
+   "explain": "Folate deficiency (common with phenytoin) is treated with oral folic acid 5–15 mg daily for about 4 months, after B12 deficiency has been excluded (normal B12 and MMA here). (A: B12 is normal.) (B: Folinic acid is for DHFR-inhibitor toxicity.) (D: Supplementation corrects the deficiency.) (E: Transfusion is usually unnecessary.) Source: Ch 0104, Antifolate Drugs; Treatment: Folate Deficiency"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0105-hemolytic-anemias",
+ "name": "Hemolytic Anemias (Harrison Ch 105)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 105: Hemolytic Anemias.",
+ "chapter": "Hematology",
+ "flashcards": [
+  {
+   "front": "Labs of extravascular vs intravascular hemolysis?",
+   "back": "Both: high retics, unconjugated bilirubin, LDH; intravascular adds hemoglobinemia, hemoglobinuria, hemosiderinuria, absent haptoglobin, LDH up to 10x"
+  },
+  {
+   "front": "Two exceptions to inherited = intracorpuscular / acquired = extracorpuscular?",
+   "back": "aHUS (inherited, extracorpuscular complement defect) and PNH (acquired, intracorpuscular PIGA mutation)"
+  },
+  {
+   "front": "Triggers that decompensate chronic hemolysis?",
+   "back": "Pregnancy, folate deficiency, renal failure, infection; parvovirus B19 aplastic crisis"
+  },
+  {
+   "front": "Iron balance in chronic intravascular vs extravascular hemolysis?",
+   "back": "Intravascular: iron loss in urine; extravascular/transfused: iron overload (erythroferrone suppresses hepcidin)"
+  },
+  {
+   "front": "Most common gene in hereditary spherocytosis?",
+   "back": "Ankyrin (ANK1); band 3 ~25%"
+  },
+  {
+   "front": "CBC clues to hereditary spherocytosis?",
+   "back": "MCHC >34, RDW >14, normal or low MCV, spherocytes, DAT negative"
+  },
+  {
+   "front": "HS diagnostic tests when family history is negative?",
+   "back": "Osmotic fragility, acid glycerol lysis, EMA binding, SDS-PAGE, ektacytometry, gene testing"
+  },
+  {
+   "front": "Timing of splenectomy in hereditary spherocytosis?",
+   "back": "Severe 4-6 years; moderate at puberty; mild avoid"
+  },
+  {
+   "front": "Mandatory step before splenectomy?",
+   "back": "Vaccinate against N. meningitidis and S. pneumoniae"
+  },
+  {
+   "front": "Cholecystectomy at splenectomy for HS?",
+   "back": "Only if clinically indicated (symptomatic gallstones)"
+  },
+  {
+   "front": "Hereditary elliptocytosis: morphology vs severity?",
+   "back": "No correlation; many with ~100% elliptocytes are asymptomatic"
+  },
+  {
+   "front": "Southeast Asian ovalocytosis?",
+   "back": "Band 3 nine-amino-acid deletion; asymptomatic in heterozygotes; malaria protection"
+  },
+  {
+   "front": "Hereditary pyropoikilocytosis?",
+   "back": "Biallelic spectrin defect; MCV 50-60, bizarre poikilocytes; splenectomy helps"
+  },
+  {
+   "front": "Dehydrated hereditary stomatocytosis (xerocytosis)?",
+   "back": "PIEZO1 or Gardos (KCNN4); macrocytic, MCHC >36, pseudohyperkalemia"
+  },
+  {
+   "front": "Splenectomy in stomatocytosis?",
+   "back": "Contraindicated: severe thromboembolic complications"
+  },
+  {
+   "front": "Rank of red cell enzyme deficiencies by frequency?",
+   "back": "G6PD > pyruvate kinase > pyrimidine 5'-nucleotidase > glucose-6-phosphate isomerase"
+  },
+  {
+   "front": "When to suspect a red cell enzymopathy?",
+   "back": "Chronic Coombs-negative hemolysis with little abnormal morphology"
+  },
+  {
+   "front": "Why is PK-deficiency anemia well tolerated?",
+   "back": "Increased 2,3-BPG enhances O2 delivery"
+  },
+  {
+   "front": "PK deficiency treatment options?",
+   "back": "Folic acid, transfusion, chelation, splenectomy, mitapivat (PK activator), BMT"
+  },
+  {
+   "front": "Hallmark smear finding of P5N deficiency (and its mimic)?",
+   "back": "Basophilic stippling; lead poisoning"
+  },
+  {
+   "front": "G6PD inheritance and female phenotype?",
+   "back": "X-linked; heterozygous females are mosaics, some as affected as males"
+  },
+  {
+   "front": "WHO G6PD classes?",
+   "back": "A <20% chronic hemolysis; B <45% neonatal jaundice + triggered hemolysis; C >60% none; U uncertain"
+  },
+  {
+   "front": "G6PD neonatal jaundice: timing and aggravating factors?",
+   "back": "Peaks days 2-3; prematurity, infection, naphthalene mothballs, UGT1A1 (Gilbert) variants"
+  },
+  {
+   "front": "Three triggers of G6PD acute hemolysis?",
+   "back": "Fava beans, infections, drugs"
+  },
+  {
+   "front": "High-risk drugs in G6PD deficiency?",
+   "back": "Primaquine, tafenoquine, dapsone, rasburicase, pegloticase, methylene blue, toluidine blue"
+  },
+  {
+   "front": "Do fava pollen or other beans cause favism?",
+   "back": "No"
+  },
+  {
+   "front": "Smear in G6PD hemolysis?",
+   "back": "Bite/blister cells, hemighosts, Heinz bodies (methyl violet)"
+  },
+  {
+   "front": "Most serious adult complication of G6PD acute hemolysis?",
+   "back": "Acute kidney injury"
+  },
+  {
+   "front": "Why can G6PD screening be falsely normal after hemolysis?",
+   "back": "Old deficient cells destroyed, young cells have more enzyme; use quantitative assay"
+  },
+  {
+   "front": "Mandatory test before rasburicase or pegloticase?",
+   "back": "G6PD (hydrogen peroxide generation, fatal hemolysis)"
+  },
+  {
+   "front": "Primaquine and G6PD?",
+   "back": "Single low dose (0.25 mg/kg) for falciparum gametocytes is safe; test before 14-day course for vivax"
+  },
+  {
+   "front": "aHUS mechanism and treatment?",
+   "back": "Inherited alternative complement dysregulation (CFH, CFI, CD46, C3, CFB); eculizumab"
+  },
+  {
+   "front": "Infectious causes of intravascular hemolysis?",
+   "back": "Malaria, Shiga toxin E. coli O157:H7 HUS, Clostridium perfringens sepsis (lecithinase)"
+  },
+  {
+   "front": "Prosthetic valve hemolysis worsening anemia?",
+   "back": "Look for paravalvular leak; reintervention if more than mild anemia"
+  },
+  {
+   "front": "March hemoglobinuria?",
+   "back": "Mechanical intravascular hemolysis from marathon running, ritual dancing, bongo drums"
+  },
+  {
+   "front": "Drug-immune hemolysis: penicillin vs methyldopa?",
+   "back": "Penicillin: hapten (stops with drug); methyldopa: induces true anti-e autoantibody (AIHA)"
+  },
+  {
+   "front": "Most common current drugs causing immune hemolysis?",
+   "back": "Cefotetan, ceftriaxone, piperacillin, fludarabine"
+  },
+  {
+   "front": "Warm AIHA antibody and site of destruction?",
+   "back": "IgG reacting at 37C (often Rh/anti-e); Fc-receptor macrophages, mainly spleen"
+  },
+  {
+   "front": "Conditions associated with warm AIHA?",
+   "back": "SLE, CLL, lymphoma, CVID, post-HSCT/transplant, checkpoint inhibitors, drugs"
+  },
+  {
+   "front": "Evans syndrome?",
+   "back": "AIHA + autoimmune thrombocytopenia; high risk; consider CVID/primary immunodeficiency"
+  },
+  {
+   "front": "Positive DAT: significance and false positives?",
+   "back": "Almost diagnostic of AIHA; false positive after transfusion, transplant, ALG or IVIG"
+  },
+  {
+   "front": "Can AIHA be Coombs negative?",
+   "back": "Yes; high-avidity antibodies at low density; may be severe"
+  },
+  {
+   "front": "Life-threatening AIHA with incompatible crossmatch?",
+   "back": "Transfuse ABO-matched incompatible blood (destroyed no faster than own cells)"
+  },
+  {
+   "front": "First-line warm AIHA treatment?",
+   "back": "Prednisone 1 mg/kg/day +/- low-dose rituximab 100 mg/week x4; withhold transfusion if not life-threatening"
+  },
+  {
+   "front": "Relapsed/refractory warm AIHA options?",
+   "back": "Splenectomy or rituximab; azathioprine, cyclophosphamide, cyclosporine, MMF, IVIG; fostamatinib; alemtuzumab"
+  },
+  {
+   "front": "Cold agglutinin disease antibody and mechanism?",
+   "back": "Monoclonal IgM anti-I; complement activation: intravascular + liver C3b clearance"
+  },
+  {
+   "front": "Cold agglutinin disease vs Waldenstrom genetics?",
+   "back": "CAD lacks MYD88; KMT2D mutation common"
+  },
+  {
+   "front": "First-line CAD treatment and what doesn't work?",
+   "back": "Rituximab (~60% respond); prednisone and splenectomy ineffective"
+  },
+  {
+   "front": "Transfusing a CAD patient?",
+   "back": "Warm the blood and the patient's extremities"
+  },
+  {
+   "front": "Paroxysmal cold hemoglobinuria?",
+   "back": "Children after viral infection; Donath-Landsteiner anti-P antibody; intravascular; self-limited"
+  },
+  {
+   "front": "PNH triad?",
+   "back": "Intravascular hemolysis, cytopenias (marrow failure), venous thrombosis (e.g., Budd-Chiari)"
+  },
+  {
+   "front": "PNH molecular defect?",
+   "back": "Somatic PIGA mutation; no GPI anchor; loss of CD55 and CD59"
+  },
+  {
+   "front": "PNH diagnostic test and thresholds?",
+   "back": "Flow cytometry for CD59/CD55-negative cells (>=5% RBC, >=20% granulocytes); Ham test reliable"
+  },
+  {
+   "front": "PNH and aplastic anemia?",
+   "back": "Closely linked; GPI-negative clone escapes T-cell attack; consider BMT or ATG/cyclosporine for PNH-AA"
+  },
+  {
+   "front": "Anti-C5 drugs for PNH and dosing interval?",
+   "back": "Eculizumab every 14 days; ravulizumab every 8 weeks"
+  },
+  {
+   "front": "Residual hemolysis on anti-C5 therapy in PNH?",
+   "back": "C3-mediated extravascular hemolysis (DAT positive); switch to pegcetacoplan (C3) or iptacopan (factor B)"
+  },
+  {
+   "front": "Supportive PNH care?",
+   "back": "Folic acid >=3 mg/day, iron as needed, leukodepleted transfusion, anticoagulation after thrombosis; no long-term steroids"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 5-year-old boy with hereditary spherocytosis has a baseline hemoglobin of 6.8 g/dL. He has needed several transfusions and has splenomegaly. His parents agree to splenectomy. Which of the following must be done before the operation?",
+   "options": [
+    "Vaccination against Neisseria meningitidis and Streptococcus pneumoniae",
+    "Routine prophylactic cholecystectomy at the same time",
+    "Start lifelong prednisone",
+    "Hemoglobin electrophoresis",
+    "Test for G6PD deficiency"
+   ],
+   "answer": 0,
+   "explain": "Severe HS benefits from splenectomy at age 4–6. Vaccination against encapsulated bacteria (N. meningitidis, S. pneumoniae) before splenectomy is imperative. (B: Cholecystectomy should be done only when clinically indicated, not automatically.) (C: Steroids don't treat HS.) (D: The diagnosis is already known.) (E: The diagnosis is already known.) Source: Ch 0105, Treatment: Hereditary Spherocytosis"
+  },
+  {
+   "q": "A 19-year-old woman has mild jaundice, splenomegaly and gallstones. Hemoglobin is 10.9 g/dL, MCV 84 fL, MCHC 36.1 g/dL, RDW 16%, and reticulocytes 8%. The smear shows spherocytes. The direct antiglobulin test is negative. Neither parent has anemia. Which test best supports the diagnosis?",
+   "options": [
+    "Hemoglobin electrophoresis",
+    "Flow cytometry for CD55/CD59",
+    "Eosin-5′-maleimide (EMA) binding test or osmotic fragility",
+    "Donath-Landsteiner test",
+    "Bone marrow biopsy"
+   ],
+   "answer": 2,
+   "explain": "DAT-negative spherocytic hemolysis with MCHC >34 and RDW >14 suggests HS. A negative family history can reflect a de novo mutation or recessive inheritance; EMA binding, osmotic fragility, acid glycerol lysis or genetics confirm it. (A: HPLC detects hemoglobinopathies.) (B: CD55/CD59 flow cytometry diagnoses PNH.) (D: The Donath-Landsteiner test diagnoses PCH.) (E: Marrow biopsy isn't needed.) Source: Ch 0105, Hereditary Spherocytosis"
+  },
+  {
+   "q": "A 6-year-old boy of Sardinian descent has abdominal pain and dark urine 1 day after eating fava beans. Hemoglobin is 6.4 g/dL, LDH is markedly elevated, haptoglobin is undetectable, and the smear shows bite cells and hemighosts. A G6PD screening test sent during the episode is reported as normal. Which of the following is the most appropriate next step to establish the diagnosis?",
+   "options": [
+    "Accept the normal result and look for another cause",
+    "Direct antiglobulin test as the definitive diagnostic test",
+    "Osmotic fragility",
+    "Bone marrow aspirate",
+    "A quantitative G6PD assay, since screening tests can be falsely normal after a hemolytic attack"
+   ],
+   "answer": 4,
+   "explain": "After a hemolytic attack the oldest, most deficient cells are destroyed and young cells with higher G6PD activity remain. Screening tests can mislead, and only a quantitative assay is definitive. (A: The clinical picture (favism, bite cells) strongly suggests G6PD deficiency despite the screen.) (B: G6PD hemolysis isn't antibody-mediated.) (C: Osmotic fragility tests for membrane disorders.) (D: Marrow aspirate isn't diagnostic.) Source: Ch 0105, G6PD Deficiency: Laboratory Diagnosis"
+  },
+  {
+   "q": "A 52-year-old man of West African ancestry with high-grade lymphoma is starting chemotherapy and is at high risk of tumor lysis syndrome. Rasburicase is being considered. Which of the following should be done first?",
+   "options": [
+    "Check serum ferritin",
+    "Test for G6PD deficiency",
+    "Hemoglobin electrophoresis",
+    "Direct antiglobulin test",
+    "Measure methemoglobin"
+   ],
+   "answer": 1,
+   "explain": "Rasburicase generates hydrogen peroxide and has caused fatal hemolysis in G6PD-deficient patients with tumor lysis. G6PD testing ought to be mandatory before rasburicase or pegloticase. (A: Ferritin isn't relevant.) (C: Electrophoresis doesn't assess G6PD.) (D: The DAT doesn't assess G6PD.) (E: Methemoglobin doesn't assess G6PD.) Source: Ch 0105, G6PD Deficiency: Clinical Manifestations; Table 105-6"
+  },
+  {
+   "q": "A 34-year-old woman has 5 days of fatigue and jaundice. Hemoglobin is 6.2 g/dL, reticulocytes 14%, and the smear shows many spherocytes. The direct antiglobulin test is positive for IgG. She is hemodynamically stable without chest pain or confusion. Which of the following is the most appropriate initial treatment?",
+   "options": [
+    "Emergency splenectomy",
+    "Transfuse 3 units immediately",
+    "Eculizumab",
+    "Prednisone 1 mg/kg/day, with consideration of low-dose rituximab",
+    "Plasma exchange"
+   ],
+   "answer": 3,
+   "explain": "Warm AIHA (IgG DAT, spherocytes, abrupt onset). When anemia isn't immediately life-threatening, withhold transfusion and start prednisone 1 mg/kg/day; low-dose rituximab with prednisone is increasingly used first line and lowers relapse. (A: Splenectomy is for relapsed or refractory disease.) (B: Compatibility problems grow with each unit, so transfusion is withheld when not life-threatening.) (C: Eculizumab is for PNH and aHUS.) (E: Plasma exchange isn't standard for warm AIHA.) Source: Ch 0105, Treatment: Warm Antibody AIHA"
+  },
+  {
+   "q": "A 58-year-old man with warm autoimmune hemolytic anemia has hemoglobin 3.9 g/dL, chest pain, and new ischemic ECG changes. The blood bank reports that all crossmatched units are incompatible because of a panreactive autoantibody. Which of the following is the most appropriate action?",
+   "options": [
+    "Transfuse ABO-matched red cells despite the incompatible crossmatch, in close liaison with the blood bank",
+    "Withhold transfusion until compatible blood is found",
+    "Give IV iron",
+    "Start erythropoietin and wait",
+    "Splenectomy today"
+   ],
+   "answer": 0,
+   "explain": "In severe life-threatening AIHA with incompatible crossmatches, transfusing ABO-matched but incompatible blood is often correct. The donor cells are destroyed no faster than the patient's own, and the patient stays alive. (B: Waiting risks death.) (C: Iron doesn't treat immune hemolysis.) (D: EPO is too slow.) (E: Emergency splenectomy isn't the immediate rescue.) Source: Ch 0105, Treatment: Warm Antibody AIHA"
+  },
+  {
+   "q": "A 71-year-old woman has chronic anemia that worsens in winter, with painful bluish fingertips in the cold. The direct antiglobulin test is positive for C3 only, and a high-titer IgM anti-I cold agglutinin is found. A small IgM monoclonal spike is present. Which of the following is the most appropriate first-line therapy?",
+   "options": [
+    "Prednisone 1 mg/kg/day",
+    "Splenectomy",
+    "Rituximab",
+    "IV immunoglobulin",
+    "Eculizumab"
+   ],
+   "answer": 2,
+   "explain": "Cold agglutinin disease (IgM anti-I, monoclonal B-cell clone, C3 DAT, worse in the cold): rituximab is de facto first-line, with up to 60% responding. (A: Prednisone is ineffective in CAD.) (B: Splenectomy is ineffective in CAD.) (D: IVIG isn't the CAD therapy described.) (E: Sutimlimab (anti-C1s), not anti-C5, is the complement inhibitor studied in CAD.) Source: Ch 0105, Cold Agglutinin Disease"
+  },
+  {
+   "q": "A 5-year-old girl has dark red urine, pallor and back pain a week after an upper respiratory infection. Hemoglobin is 6.8 g/dL with free hemoglobin in plasma and hemoglobinuria. The direct antiglobulin test is weakly positive for complement. Which test confirms the most likely diagnosis?",
+   "options": [
+    "Osmotic fragility",
+    "G6PD quantitative assay",
+    "Flow cytometry for CD59",
+    "Hemoglobin HPLC",
+    "Donath-Landsteiner test"
+   ],
+   "answer": 4,
+   "explain": "Paroxysmal cold hemoglobinuria: a child after a viral infection, with acute intravascular hemolysis. The Donath-Landsteiner antibody (anti-P; binds cold, lyses at 37°C with complement) proves it. It is usually self-limited. (A: Osmotic fragility tests for membrane disorders.) (B: G6PD hemolysis follows oxidant triggers, not a viral prodrome with complement DAT.) (C: PNH is chronic and DAT negative.) (D: HPLC tests for hemoglobinopathies.) Source: Ch 0105, Paroxysmal Cold Hemoglobinuria; Table 105-7"
+  },
+  {
+   "q": "A 29-year-old man has abdominal distension and right upper quadrant pain. Doppler shows hepatic vein thrombosis. Hemoglobin is 9.1 g/dL, platelets 92,000/μL, neutrophils 1,100/μL, LDH 2,400 U/L, and haptoglobin is undetectable. The direct antiglobulin test is negative. He has no liver disease. Which test is most likely to establish the diagnosis?",
+   "options": [
+    "JAK2 V617F only",
+    "Peripheral blood flow cytometry for CD59/CD55-deficient cells",
+    "Osmotic fragility",
+    "Direct antiglobulin test with anti-IgG reagent",
+    "Antiphospholipid antibodies only"
+   ],
+   "answer": 1,
+   "explain": "Intravascular hemolysis, cytopenias and venous thrombosis at an unusual site (Budd-Chiari) form the PNH triad. Flow cytometry showing a CD59/CD55-negative population is the gold standard. (A: JAK2 testing alone misses this triad.) (C: Osmotic fragility tests for membrane disorders.) (D: PNH is DAT negative.) (E: Antiphospholipid testing doesn't explain the hemolysis.) Source: Ch 0105, Paroxysmal Nocturnal Hemoglobinuria"
+  },
+  {
+   "q": "A 36-year-old woman with paroxysmal nocturnal hemoglobinuria has received eculizumab for 1 year. Hemoglobinuria has resolved and LDH is near normal, but she still has anemia with reticulocytosis and needs occasional transfusions. Her direct antiglobulin test is now positive for C3. Which of the following best addresses her ongoing hemolysis?",
+   "options": [
+    "Add long-term prednisone",
+    "Splenectomy",
+    "Increase eculizumab to weekly",
+    "Switch to a proximal complement inhibitor such as pegcetacoplan (C3) or iptacopan (factor B)",
+    "Stop all complement inhibition"
+   ],
+   "answer": 3,
+   "explain": "C5 blockade stops MAC-mediated intravascular hemolysis, but PNH cells still bind C3 fragments, leaving extravascular hemolysis (DAT turns positive). Blocking C3 (pegcetacoplan) or factor B (iptacopan) prevents both. (A: Long-term steroids are contraindicated in PNH.) (B: Splenectomy isn't the remedy described.) (C: More anti-C5 doesn't stop C3 opsonization.) (E: Stopping blockade risks sudden massive lysis.) Source: Ch 0105, Treatment: Paroxysmal Nocturnal Hemoglobinuria; Fig 105-10"
+  },
+  {
+   "q": "A 63-year-old man with a mechanical mitral valve has worsening fatigue. Hemoglobin is 8.4 g/dL, LDH is 1,300 U/L, haptoglobin is undetectable, and the smear shows fragmented red cells. Echocardiography shows a new significant paravalvular leak. Which of the following is the most appropriate management?",
+   "options": [
+    "Evaluation for reintervention to correct the regurgitation, with iron and folate support",
+    "Prednisone",
+    "Splenectomy",
+    "Rituximab",
+    "Eculizumab"
+   ],
+   "answer": 0,
+   "explain": "Mechanical hemolysis from prosthetic valves is worse with paravalvular regurgitation. If more than mild anemia develops, reintervention may be required. Chronic intravascular hemolysis also depletes iron. (B: The hemolysis isn't immune.) (C: Splenectomy isn't indicated.) (D: The hemolysis isn't immune.) (E: The hemolysis isn't complement-mediated.) Source: Ch 0105, Mechanical Destruction of Red Cells"
+  },
+  {
+   "q": "A 24-year-old woman develops fever, hypotension and abrupt massive hemolysis with hemoglobinuria 2 days after an unsafe abortion. Which of the following is the most likely cause of her hemolysis?",
+   "options": [
+    "Warm autoimmune hemolytic anemia",
+    "G6PD deficiency",
+    "Clostridium perfringens sepsis",
+    "Paroxysmal nocturnal hemoglobinuria",
+    "Hereditary spherocytosis"
+   ],
+   "answer": 2,
+   "explain": "Clostridium perfringens sepsis causes life-threatening intravascular hemolysis through a lecithinase toxin, especially after septic abortion or open wounds. (A: The setting points to an infectious toxin.) (B: There's no oxidant trigger.) (D: PNH is chronic.) (E: HS is chronic.) Source: Ch 0105, Infection; Table 105-7"
+  },
+  {
+   "q": "A 40-year-old man who renovates old houses has abdominal pain, mild anemia and reticulocytosis. The smear shows prominent basophilic stippling. The direct antiglobulin test is negative. Which exposure most likely explains the hemolysis?",
+   "options": [
+    "Copper",
+    "Lead",
+    "Arsine",
+    "Nitrates",
+    "Snake venom"
+   ],
+   "answer": 1,
+   "explain": "Lead poisoning causes hemolytic anemia with basophilic stippling, a phenocopy of P5N deficiency, probably because lead inhibits that enzyme. (A: Copper isn't characterized by stippling.) (C: Arsine isn't characterized by stippling.) (D: Nitrates are oxidants without stippling.) (E: Venom causes acute intravascular hemolysis.) Source: Ch 0105, Hemolytic Anemia from Toxic Agents and Drugs; Pyrimidine 5′-Nucleotidase Deficiency"
+  },
+  {
+   "q": "A 34-year-old man has a lifelong, mostly compensated hemolytic anemia with macrocytosis, an MCHC of 37 g/dL, and repeatedly high potassium on samples left standing. Genetic testing confirms dehydrated hereditary stomatocytosis (PIEZO1). A surgeon suggests splenectomy as for spherocytosis. Which of the following is the most appropriate advice?",
+   "options": [
+    "Proceed with total splenectomy to cure the hemolysis",
+    "Partial splenectomy is equivalent and safe",
+    "Start mitapivat",
+    "Begin chronic transfusion",
+    "Avoid splenectomy because of a high risk of severe thromboembolic complications"
+   ],
+   "answer": 4,
+   "explain": "Splenectomy is contraindicated in stomatocytosis because of the large proportion of severe thromboembolic complications in splenectomized DHS patients. (A: Splenectomy is contraindicated.) (B: Partial splenectomy isn't described as safe here.) (C: Mitapivat treats PK deficiency.) (D: The hemolysis is mostly compensated.) Source: Ch 0105, Channelopathies"
+  },
+  {
+   "q": "A 6-year-old boy develops acute kidney injury, thrombocytopenia and microangiopathic hemolytic anemia after a respiratory infection. Stool testing for Shiga toxin is negative. Genetic testing later shows a pathogenic CFH variant. Which of the following is the most appropriate treatment?",
+   "options": [
+    "Splenectomy",
+    "Prednisone and rituximab",
+    "Antibiotics alone",
+    "Eculizumab",
+    "Iron supplementation"
+   ],
+   "answer": 3,
+   "explain": "Atypical (familial) HUS from complement dysregulation (e.g., CFH) is treated with eculizumab, which has largely replaced plasma exchange. It may be stopped after 3–6 months of full remission. (A: Splenectomy doesn't treat complement-driven HUS.) (B: This isn't autoimmune hemolysis.) (C: Shiga toxin is absent and antibiotics don't treat aHUS.) (E: Iron doesn't treat aHUS.) Source: Ch 0105, Familial (Atypical) Hemolytic-Uremic Syndrome"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0109-acute-myeloid-leukemia",
+ "name": "Acute Myeloid Leukemia (Harrison Ch 109)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 109: Acute Myeloid Leukemia.",
+ "chapter": "Hematology",
+ "flashcards": [
+  {
+   "front": "Median age at AML diagnosis and 5-year survival?",
+   "back": "69 years; ~32%"
+  },
+  {
+   "front": "CHIP genes and consequences?",
+   "back": "DNMT3A, TET2, ASXL1; 10x risk of blood cancer and higher cardiovascular mortality"
+  },
+  {
+   "front": "Inherited syndromes predisposing to AML?",
+   "back": "Fanconi, Bloom, ataxia-telangiectasia, Shwachman-Diamond, Kostmann, Down syndrome, telomere disorders; germline CEBPA, DDX41, RUNX1, GATA2"
+  },
+  {
+   "front": "Down syndrome AML in young children?",
+   "back": "Megakaryoblastic (GATA1), excellent outcome, needs chemo dose reduction"
+  },
+  {
+   "front": "Therapy-related AML after alkylators vs topo II inhibitors?",
+   "back": "Alkylators: 4-6 yr, -5/-7, TP53, poor; topo II: 1-3 yr, 11q23 (KMT2A), monocytic"
+  },
+  {
+   "front": "When is AML diagnosed below 20% blasts?",
+   "back": "With defining lesions: t(15;17), t(8;21), inv(16)/t(16;16), KMT2A rearrangement, NPM1"
+  },
+  {
+   "front": "Finding that makes AML (not ALL) certain?",
+   "back": "Auer rods"
+  },
+  {
+   "front": "t(8;21) associations?",
+   "back": "Slender Auer rods, CD19, eosinophils, myeloid sarcoma, young age; favorable"
+  },
+  {
+   "front": "inv(16) association?",
+   "back": "Abnormal marrow eosinophils; favorable (CBF)"
+  },
+  {
+   "front": "AML subtype with gingival hypertrophy and skin infiltration?",
+   "back": "Monocytic / KMT2A-rearranged"
+  },
+  {
+   "front": "Most common AML mutation and its prognosis?",
+   "back": "NPM1 (30%; 60% of normal karyotype): favorable unless FLT3-ITD"
+  },
+  {
+   "front": "FLT3-ITD significance?",
+   "back": "~30% of AML; adverse prognosis; targetable (midostaurin, quizartinib, gilteritinib)"
+  },
+  {
+   "front": "ELN favorable-risk AML?",
+   "back": "t(8;21), inv(16)/t(16;16), NPM1 without FLT3-ITD, bZIP CEBPA"
+  },
+  {
+   "front": "ELN adverse-risk AML examples?",
+   "back": "t(6;9), KMT2A-r, t(9;22), inv(3), -5/del(5q), -7, 17p, complex/monosomal karyotype, TP53, ASXL1, RUNX1"
+  },
+  {
+   "front": "Approximate cure rates by AML genetics?",
+   "back": "APL ~85%; CBF ~55%; normal karyotype ~40%; adverse ~0 without transplant"
+  },
+  {
+   "front": "Most important clinical prognostic factor in AML?",
+   "back": "Age (also antecedent MDS/cytopenias, therapy-related, PS, WBC >100k)"
+  },
+  {
+   "front": "Complete remission criteria in AML?",
+   "back": "ANC >=1000, platelets >=100k, no circulating blasts, marrow blasts <5%, no extramedullary disease"
+  },
+  {
+   "front": "Isolated myeloid sarcoma: local therapy enough?",
+   "back": "No; marrow disease follows quickly; needs systemic therapy"
+  },
+  {
+   "front": "AML back pain with leg weakness?",
+   "back": "Spine MRI for granulocytic sarcoma (especially t(8;21))"
+  },
+  {
+   "front": "Uric acid management at AML diagnosis?",
+   "back": "Allopurinol + hydration; rasburicase for severe hyperuricemia/AKI, avoid in G6PD deficiency"
+  },
+  {
+   "front": "Standard 7+3 induction?",
+   "back": "Cytarabine 100-200 mg/m2 continuous x7 days + daunorubicin 60-90 (or idarubicin 12) x3 days"
+  },
+  {
+   "front": "Gemtuzumab ozogamicin?",
+   "back": "CD33 immunoconjugate added to induction, especially CBF AML"
+  },
+  {
+   "front": "CPX-351?",
+   "back": "Liposomal cytarabine-daunorubicin for fit older patients with AML-MR"
+  },
+  {
+   "front": "Unfit or >75 AML: standard therapy?",
+   "back": "Hypomethylating agent (azacitidine/decitabine) or low-dose cytarabine + venetoclax"
+  },
+  {
+   "front": "CR rates with 7+3?",
+   "back": "60-80% younger, 33-60% older"
+  },
+  {
+   "front": "Favorable-risk AML consolidation (young)?",
+   "back": "Intermediate-dose cytarabine 1-1.5 g/m2 x2-4 cycles"
+  },
+  {
+   "front": "Who gets allogeneic HCT in CR1?",
+   "back": "Intermediate- and adverse-risk patients up to age 75 with a donor"
+  },
+  {
+   "front": "Mechanism of benefit of allogeneic HCT in AML?",
+   "back": "Graft-versus-leukemia effect"
+  },
+  {
+   "front": "Maintenance for older non-favorable AML without transplant?",
+   "back": "Oral azacitidine"
+  },
+  {
+   "front": "Relapsed AML: predictor of salvage response?",
+   "back": "First CR >12 months"
+  },
+  {
+   "front": "Targeted drugs in AML by mutation?",
+   "back": "FLT3: midostaurin, quizartinib, gilteritinib; IDH1: ivosidenib, olutasidenib; IDH2: enasidenib; KMT2A/NPM1: menin inhibitors"
+  },
+  {
+   "front": "APL low-risk induction?",
+   "back": "ATRA 45 mg/m2/d + arsenic trioxide 0.15 mg/kg/d (CR ~100%)"
+  },
+  {
+   "front": "APL high-risk definition and management?",
+   "back": "WBC >10,000; ATRA plus immediate cytoreductive chemotherapy"
+  },
+  {
+   "front": "APL differentiation syndrome features?",
+   "back": "Within 3 weeks of ATRA: fever, fluid retention, dyspnea, infiltrates, effusions, hypoxemia"
+  },
+  {
+   "front": "APL differentiation syndrome treatment?",
+   "back": "Glucocorticoids +/- cytoreduction; hold ATRA if severe (renal failure, ICU)"
+  },
+  {
+   "front": "APL bleeding complication?",
+   "back": "DIC (GI, pulmonary, intracranial hemorrhage); thrombosis also occurs"
+  },
+  {
+   "front": "APL residual disease monitoring?",
+   "back": "PML-RARA PCR; persistence or reappearance predicts relapse"
+  },
+  {
+   "front": "Platelet and Hb transfusion thresholds in AML?",
+   "back": "Platelets >=10k (higher if fever, bleeding, DIC); Hb >7-8"
+  },
+  {
+   "front": "Infection prophylaxis during AML induction?",
+   "back": "Quinolone, posaconazole, acyclovir if HSV/VZV positive"
+  },
+  {
+   "front": "Empiric monotherapy for neutropenic fever?",
+   "back": "Cefepime, ceftazidime, piperacillin-tazobactam, imipenem or meropenem"
+  },
+  {
+   "front": "When to add vancomycin in neutropenic fever?",
+   "back": "Catheter infection, gram-positive bacteremia, hypotension/shock, MRSA or resistant pneumococcus colonization"
+  },
+  {
+   "front": "Persistent neutropenic fever after 4-7 days of antibiotics?",
+   "back": "Add antifungal: echinocandin, voriconazole, isavuconazonium, or liposomal amphotericin B"
+  },
+  {
+   "front": "Role of G-CSF in AML induction?",
+   "back": "Not recommended (may help postremission)"
+  },
+  {
+   "front": "Hyperleukocytosis risks in AML?",
+   "back": "WBC >100k: CNS bleeding and pulmonary leukostasis"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 34-year-old woman has gum bleeding and ecchymoses. WBC is 3,800/μL, platelets 22,000/μL, fibrinogen 90 mg/dL, and PT is prolonged. The marrow shows heavily granulated promyelocytes with Auer rods, and PCR detects PML-RARA. Which of the following is the most appropriate induction therapy?",
+   "options": [
+    "All-trans retinoic acid plus arsenic trioxide",
+    "Cytarabine and daunorubicin (7+3) alone",
+    "Azacitidine plus venetoclax",
+    "Hydroxyurea alone",
+    "Imatinib"
+   ],
+   "answer": 0,
+   "explain": "For low-risk APL (WBC ≤10,000/μL), ATRA (45 mg/m²/d) plus arsenic trioxide (0.15 mg/kg/d) was superior to ATRA plus idarubicin and is the standard of care. CR rates approach 100%. (B: Chemotherapy alone historically caused fatal DIC.) (C: HMA plus venetoclax is for unfit non-APL AML.) (D: Hydroxyurea alone isn't curative.) (E: Imatinib targets BCR-ABL.) Source: Ch 0109, Treatment of Acute Promyelocytic Leukemia"
+  },
+  {
+   "q": "A 41-year-old man with acute promyelocytic leukemia started ATRA and arsenic trioxide 9 days ago. He now has fever, dyspnea, a 4-kg weight gain, and SpO2 of 88%. Chest x-ray shows bilateral infiltrates and pleural effusions. Blood cultures are pending. Which of the following is the most appropriate additional management?",
+   "options": [
+    "Increase the ATRA dose",
+    "Add imatinib",
+    "Start glucocorticoids",
+    "Start G-CSF",
+    "Give platelet transfusion only"
+   ],
+   "answer": 2,
+   "explain": "APL differentiation syndrome (within 3 weeks of ATRA, less often ATO): fever, fluid retention, dyspnea, infiltrates, effusions and hypoxemia. Treat with glucocorticoids ± cytoreduction, and hold ATRA temporarily if severe. (A: More ATRA worsens the syndrome.) (B: Imatinib has no role.) (D: G-CSF has no role.) (E: Platelets don't treat the syndrome.) Source: Ch 0109, Treatment of Acute Promyelocytic Leukemia"
+  },
+  {
+   "q": "A 29-year-old woman has newly diagnosed acute promyelocytic leukemia with a WBC of 38,000/μL and DIC. Which of the following is the most appropriate initial approach?",
+   "options": [
+    "ATRA alone, adding chemotherapy only if the WBC exceeds 100,000/μL",
+    "Arsenic trioxide alone",
+    "Observation until cytogenetics return",
+    "Leukapheresis alone",
+    "ATRA with immediate cytoreductive chemotherapy"
+   ],
+   "answer": 4,
+   "explain": "High-risk APL (WBC >10,000/μL) needs immediate cytoreductive chemotherapy because the WBC rises rapidly after ATRA, with life-threatening differentiation syndrome and DIC-related hemorrhage. (A: Waiting for 100,000 is too late.) (B: Arsenic alone omits cytoreduction.) (C: Delay is dangerous.) (D: Leukapheresis alone isn't the standard.) Source: Ch 0109, Treatment of Acute Promyelocytic Leukemia"
+  },
+  {
+   "q": "A 52-year-old fit man has newly diagnosed AML with a normal karyotype and wild-type NPM1 and FLT3. Which of the following is the most appropriate induction therapy?",
+   "options": [
+    "Low-dose cytarabine",
+    "Continuous-infusion cytarabine for 7 days with an anthracycline for 3 days",
+    "Hydroxyurea and supportive care",
+    "Imatinib",
+    "Immediate allogeneic transplantation without induction"
+   ],
+   "answer": 1,
+   "explain": "Fit patients get cytarabine 100–200 mg/m² by continuous infusion for 7 days plus daunorubicin 60–90 mg/m² (or idarubicin 12 mg/m²) for 3 days (7+3). (A: Low-dose cytarabine is for unfit patients.) (C: Hydroxyurea and supportive care aren't curative.) (D: Imatinib targets BCR-ABL.) (E: Transplant follows remission.) Source: Ch 0109, Induction Chemotherapy"
+  },
+  {
+   "q": "An 80-year-old woman with heart failure and limited mobility has newly diagnosed AML (complex karyotype). She wants treatment. Which of the following is the most appropriate therapy?",
+   "options": [
+    "Supportive care only, because treatment offers no benefit at her age",
+    "7+3 with daunorubicin 90 mg/m²",
+    "High-dose cytarabine",
+    "Azacitidine plus venetoclax",
+    "Autologous stem cell transplantation"
+   ],
+   "answer": 3,
+   "explain": "Patients >75 or unable to receive intensive therapy can have a hypomethylating agent (or low-dose cytarabine) plus venetoclax, with ~60% responding. Treatment is better than supportive care even for infirm older patients. (A: Treatment beats supportive care for all candidates.) (B: Daunorubicin 90 mg/m² is too toxic over 65.) (C: High-dose cytarabine is too toxic for her.) (E: Autologous transplant isn't appropriate.) Source: Ch 0109, Treatment: Acute Myeloid Leukemia"
+  },
+  {
+   "q": "A 47-year-old woman has newly diagnosed AML with an NPM1 mutation and a FLT3 internal tandem duplication. She is fit for intensive therapy. Which of the following should be added to standard 7+3 induction?",
+   "options": [
+    "Midostaurin or quizartinib",
+    "Ivosidenib",
+    "Imatinib",
+    "Arsenic trioxide",
+    "Rituximab"
+   ],
+   "answer": 0,
+   "explain": "FLT3 inhibitors (midostaurin or quizartinib) added to induction and postremission chemotherapy improve survival in FLT3-mutated AML. (B: Ivosidenib targets IDH1.) (C: Imatinib targets BCR-ABL.) (D: Arsenic is for APL.) (E: Rituximab targets CD20, not AML.) Source: Ch 0109, Classification; Postremission Therapy"
+  },
+  {
+   "q": "A 38-year-old man with AML and inv(16) achieves complete remission after 7+3 induction. Which of the following is the most appropriate postremission therapy?",
+   "options": [
+    "No further therapy",
+    "Allogeneic transplantation in first remission",
+    "Intermediate-dose cytarabine for 2–4 cycles",
+    "Oral azacitidine maintenance only",
+    "Lifelong ATRA"
+   ],
+   "answer": 2,
+   "explain": "Core binding factor AML (inv(16), t(8;21)) is favorable risk. Young favorable-risk patients get intermediate-dose cytarabine (1–1.5 g/m²) for 2–4 cycles; transplant in CR1 isn't recommended. (A: Without further therapy virtually all patients relapse.) (B: Transplant in CR1 is for non-favorable risk.) (D: Oral azacitidine is for older non-favorable patients.) (E: ATRA is for APL.) Source: Ch 0109, Postremission Therapy; Table 109-3"
+  },
+  {
+   "q": "A 55-year-old woman with AML with a complex karyotype and TP53 mutation achieves complete remission after induction. Her sister is an HLA match. Which of the following is the most appropriate postremission strategy?",
+   "options": [
+    "Intermediate-dose cytarabine consolidation, with transplant only at relapse",
+    "Allogeneic hematopoietic cell transplantation in first remission",
+    "Autologous transplantation",
+    "Observation with MRD monitoring",
+    "ATRA maintenance"
+   ],
+   "answer": 1,
+   "explain": "Adverse-risk AML (complex karyotype, TP53) has virtually no chance of cure without transplantation. Allogeneic HCT in CR1 is recommended. (A: Relapsed adverse disease is rarely salvageable.) (C: Autologous transplant isn't recommended for adverse risk.) (D: Observation risks relapse.) (E: ATRA is for APL.) Source: Ch 0109, Prognostic Factors; Postremission Therapy"
+  },
+  {
+   "q": "A 60-year-old man is on day 12 of AML induction with an absolute neutrophil count of 50/μL. He develops a temperature of 38.9°C. BP is 124/76 mmHg, his central line site is clean, and the perirectal exam is normal. Cultures are drawn. Which of the following is the most appropriate empiric therapy?",
+   "options": [
+    "Oral amoxicillin-clavulanate",
+    "Vancomycin alone",
+    "Await culture results before treating",
+    "Cefepime (or another antipseudomonal β-lactam) monotherapy",
+    "Fluconazole alone"
+   ],
+   "answer": 3,
+   "explain": "Start an antibiotic adequate for gram-negative organisms at the onset of neutropenic fever. Acceptable monotherapy includes cefepime, ceftazidime, piperacillin-tazobactam, imipenem or meropenem. (A: Oral therapy is inadequate here.) (B: Vancomycin is added only for specific indications (catheter infection, gram-positive bacteremia, shock, MRSA colonization).) (C: Waiting for cultures is dangerous.) (E: Antifungals come after 4–7 days of persistent fever.) Source: Ch 0109, Supportive Care"
+  },
+  {
+   "q": "A 58-year-old woman with neutropenia after AML induction has had fever for 6 days despite broad-spectrum antibacterials. Cultures are negative, and she is hemodynamically stable. Which of the following should be added?",
+   "options": [
+    "Vancomycin",
+    "G-CSF",
+    "Aminoglycoside",
+    "Glucocorticoids",
+    "An antifungal such as caspofungin or voriconazole"
+   ],
+   "answer": 4,
+   "explain": "When fever persists for 4–7 days on empiric antibiotics, add an antifungal (an echinocandin such as caspofungin, voriconazole, isavuconazonium, or liposomal amphotericin B). (A: Vancomycin has specific indications that aren't present.) (B: Growth factors aren't recommended in induction.) (C: An aminoglycoside doesn't address fungal infection.) (D: Steroids don't treat infection.) Source: Ch 0109, Supportive Care"
+  },
+  {
+   "q": "A 63-year-old man has newly diagnosed AML with a WBC of 48,000/μL. Uric acid is 9.2 mg/dL, creatinine is normal, and he has no G6PD testing yet. Induction will begin tomorrow. Which of the following is the most appropriate measure to prevent uric acid nephropathy?",
+   "options": [
+    "Allopurinol and hydration",
+    "Rasburicase immediately without further testing",
+    "Urine alkalinization alone",
+    "Delay chemotherapy until uric acid normalizes",
+    "Furosemide"
+   ],
+   "answer": 0,
+   "explain": "Start allopurinol and hydration immediately at diagnosis. Rasburicase is reserved for severe hyperuricemia or kidney injury and should be avoided in G6PD deficiency. (B: Rasburicase without G6PD status risks hemolysis.) (C: Alkalinization isn't the recommended measure.) (D: Chemotherapy needn't be delayed.) (E: A diuretic isn't the prophylaxis.) Source: Ch 0109, Pretreatment Evaluation"
+  },
+  {
+   "q": "A 27-year-old man with AML and t(8;21) reports new low back pain and bilateral leg weakness before therapy starts. Which of the following is the most appropriate next step?",
+   "options": [
+    "Lumbar puncture",
+    "Bone scan",
+    "Physical therapy",
+    "MRI of the spine",
+    "Start NSAIDs and reassess in 2 weeks"
+   ],
+   "answer": 3,
+   "explain": "Back pain and leg weakness in AML, especially with t(8;21), suggest spinal granulocytic (myeloid) sarcoma. Screening spine MRI is indicated. (A: LP is for symptoms of CNS involvement.) (B: A bone scan doesn't image cord compression.) (C: Delay risks permanent deficit.) (E: Delay risks permanent deficit.) Source: Ch 0109, Table 109-4; Classification"
+  },
+  {
+   "q": "A 49-year-old woman treated for lymphoma 2 years ago with a regimen including etoposide and doxorubicin now has AML with monocytic features. Which cytogenetic finding is most characteristic?",
+   "options": [
+    "Monosomy 7 arising 4–6 years after exposure",
+    "11q23 (KMT2A) rearrangement",
+    "t(15;17)",
+    "Trisomy 21 with GATA1 mutation",
+    "inv(16)"
+   ],
+   "answer": 1,
+   "explain": "AML after topoisomerase II inhibitors (etoposide, doxorubicin) occurs 1–3 years after exposure, with monocytic features and 11q23 (KMT2A) aberrations. (A: −5/−7 at 4–6 years follows alkylating agents.) (C: t(15;17) defines APL.) (D: GATA1 AML occurs in young children with Down syndrome.) (E: inv(16) is de novo CBF AML.) Source: Ch 0109, Chemical, Radiation, and Other Exposures"
+  },
+  {
+   "q": "A 66-year-old man in AML induction has a platelet count of 8,000/μL with no bleeding or fever. Which of the following is the most appropriate management?",
+   "options": [
+    "No transfusion until bleeding occurs",
+    "Transfuse only if the count falls below 2,000/μL",
+    "Give tranexamic acid instead of platelets",
+    "Platelet transfusion to keep the count at or above 10,000/μL",
+    "Give G-CSF"
+   ],
+   "answer": 3,
+   "explain": "Keep platelets ≥10,000/μL during AML therapy, and higher with fever, active bleeding or DIC. (A: Waiting for bleeding is unsafe.) (B: 2,000/μL is too low a threshold.) (C: Antifibrinolytics don't replace platelets.) (E: G-CSF doesn't raise platelets.) Source: Ch 0109, Supportive Care"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0110-chronic-myeloid-leukemia",
+ "name": "Chronic Myeloid Leukemia (Harrison Ch 110)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 110: Chronic Myeloid Leukemia.",
+ "chapter": "Hematology",
+ "flashcards": [
+  {
+   "front": "Defining lesion of CML?",
+   "back": "t(9;22) Philadelphia chromosome producing the BCR::ABL1 constitutive tyrosine kinase"
+  },
+  {
+   "front": "BCR::ABL1 protein sizes and associations?",
+   "back": "p210 typical CML; p190 two-thirds of Ph+ ALL (worse in CML); p230 indolent CML"
+  },
+  {
+   "front": "Only established environmental cause of CML?",
+   "back": "High-dose ionizing radiation (peak 5-10 years after); no benzene or familial link"
+  },
+  {
+   "front": "Survival in CML before and with TKIs?",
+   "back": "Median 3-7 years pre-TKI; 10-year survival >85% with TKIs"
+  },
+  {
+   "front": "Typical CML blood picture?",
+   "back": "Leukocytosis with left shift (myelocytes, bands), basophilia/eosinophilia, thrombocytosis, blasts <=5%"
+  },
+  {
+   "front": "CML biochemical clues?",
+   "back": "Low leukocyte alkaline phosphatase; high B12, uric acid, LDH, lysozyme"
+  },
+  {
+   "front": "Symptoms from basophilia in CML?",
+   "back": "Histamine: pruritus, flushing, diarrhea, GI ulcers"
+  },
+  {
+   "front": "Why must CML diagnosis include marrow cytogenetics?",
+   "back": "Confirms Ph, detects additional chromosomal abnormalities, quantifies blasts/basophils; FISH/PCR can mislead"
+  },
+  {
+   "front": "Ph-positive with negative routine PCR?",
+   "back": "Atypical transcript (e13a3, e14a3, e19a2) - test at diagnosis"
+  },
+  {
+   "front": "BCR::ABL1 IS equivalents of cytogenetic responses?",
+   "back": "Partial CyR ~<=10%; complete CyR ~<=1% (MR2); MMR <=0.1% (MR3); MR4 <=0.01%; MR4.5 <=0.0032%"
+  },
+  {
+   "front": "Response milestone linked to survival in CML?",
+   "back": "Complete cytogenetic response (by 12 months)"
+  },
+  {
+   "front": "Does failing to reach MMR mean TKI failure?",
+   "back": "No; not an indication to change TKI or transplant"
+  },
+  {
+   "front": "TKI resistance definition?",
+   "back": "BCR::ABL1 >10% at 6 months or >1% at >=12 months"
+  },
+  {
+   "front": "Before switching TKI for resistance?",
+   "back": "Kinase domain mutation analysis (~50% have mutations)"
+  },
+  {
+   "front": "Accelerated phase criteria?",
+   "back": "Blasts >=15%, blasts+promyelocytes >=30%, basophils >=20%, clonal evolution, platelets <100k unrelated to therapy"
+  },
+  {
+   "front": "Blast phase definition and lineages?",
+   "back": ">=30% blasts or extramedullary blast sheets; myeloid 60%, lymphoid ~25%"
+  },
+  {
+   "front": "Lymphoid blast phase CML treatment?",
+   "back": "ALL chemo (hyper-CVAD) + TKI, then allogeneic HSCT"
+  },
+  {
+   "front": "Frontline TKIs and doses?",
+   "back": "Imatinib 400 daily; dasatinib 100 (50 equally effective); nilotinib 300 BID empty stomach; bosutinib 400 (escalate)"
+  },
+  {
+   "front": "Frontline TKI choice: survival goal vs TFR goal?",
+   "back": "Survival: generic imatinib; TFR or high-risk: second-generation (e.g., dasatinib)"
+  },
+  {
+   "front": "Imatinib common side effects?",
+   "back": "Fluid retention, periorbital edema, weight gain, nausea, diarrhea, rash, muscle aches"
+  },
+  {
+   "front": "Dasatinib signature toxicities?",
+   "back": "Pleural/pericardial effusions, myelosuppression (thrombocytopenia), pulmonary hypertension"
+  },
+  {
+   "front": "Nilotinib signature toxicities?",
+   "back": "Hyperglycemia, pancreatitis, arterio-occlusive events, hyperbilirubinemia (Gilbert)"
+  },
+  {
+   "front": "Bosutinib signature toxicities?",
+   "back": "Diarrhea/colitis, liver toxicity, renal dysfunction"
+  },
+  {
+   "front": "Ponatinib signature toxicities?",
+   "back": "Hypertension (50-60%), arterio-occlusive events, pancreatitis, rash"
+  },
+  {
+   "front": "TKIs with lowest cardiovascular risk?",
+   "back": "Imatinib and bosutinib"
+  },
+  {
+   "front": "Comorbidity-based TKI avoidance?",
+   "back": "Lung disease: avoid dasatinib; diabetes/pancreatitis/vascular: avoid nilotinib; liver/renal/GI: avoid bosutinib"
+  },
+  {
+   "front": "Mild-moderate TKI toxicity in a responding patient?",
+   "back": "Reduce dose (efficacy maintained); switch only for prohibitive toxicity"
+  },
+  {
+   "front": "Dasatinib pleural effusion management?",
+   "back": "Short steroid course + dose reduction; switch TKI if recurrent"
+  },
+  {
+   "front": "Asciminib mechanism?",
+   "back": "STAMP inhibitor binding the ABL1 myristoyl pocket; active against T315I"
+  },
+  {
+   "front": "T315I mutation therapy?",
+   "back": "Ponatinib or asciminib (olverembatinib); consider allogeneic HSCT"
+  },
+  {
+   "front": "Mutations favoring dasatinib/bosutinib vs nilotinib?",
+   "back": "Y253H, E255K/V, F359V -> dasatinib/bosutinib; V299L, T315A, F317L -> nilotinib"
+  },
+  {
+   "front": "Failure of one second-generation TKI: next step?",
+   "back": "Ponatinib (switching to another second-generation TKI works poorly)"
+  },
+  {
+   "front": "Ponatinib dosing strategy to reduce toxicity?",
+   "back": "Start 45 mg, reduce to 15 mg once complete cytogenetic response"
+  },
+  {
+   "front": "Conditions for attempting treatment-free remission?",
+   "back": "First chronic phase, low/intermediate risk, typical transcript, >=5 yr TKI, DMR (MR4) >2-5 yr"
+  },
+  {
+   "front": "TFR success rates?",
+   "back": "40-60% after 2-3 years of DMR; 80%+ after 5 years"
+  },
+  {
+   "front": "When to restart TKI after stopping for TFR?",
+   "back": "BCR::ABL1 >0.1% on two tests (loss of MMR)"
+  },
+  {
+   "front": "Allo-HSCT cure rates by CML phase?",
+   "back": "Chronic 50-70%; accelerated 30-50%; second chronic 40-50%; blast <=20%"
+  },
+  {
+   "front": "Indications for allo-HSCT in CML?",
+   "back": "Resistance to a second-generation TKI, T315I, transformation to accelerated/blast phase"
+  },
+  {
+   "front": "Older CML patient with BCR::ABL1 1-10% at 2 years?",
+   "back": "May continue TKI; survival similar; avoid transplant"
+  },
+  {
+   "front": "CML and pregnancy?",
+   "back": "Stop TKI immediately (teratogenic); leukapheresis 1st trimester, hydroxyurea later; imatinib possibly after 20 weeks"
+  },
+  {
+   "front": "Hydroxyurea and busulfan roles in CML?",
+   "back": "Hydroxyurea for cytoreduction/bridging; busulfan mainly in transplant conditioning (toxic)"
+  },
+  {
+   "front": "Chronic neutrophilic leukemia mutation and therapy?",
+   "back": "CSF3R (80%); ruxolitinib; no TKI response"
+  },
+  {
+   "front": "Additional chromosomal abnormalities signaling progression?",
+   "back": "+8, double Ph, i(17q)/17p deletion, 20q-, 3q26"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 57-year-old man has early satiety. WBC is 142,000/μL with neutrophils, myelocytes, metamyelocytes, 2% blasts and 6% basophils. Platelets are 610,000/μL. The spleen is palpable 8 cm below the costal margin. Which of the following is the most appropriate next step to confirm the diagnosis?",
+   "options": [
+    "JAK2 V617F testing only",
+    "Bone marrow aspirate and biopsy with cytogenetics (and BCR::ABL1 PCR)",
+    "Leukocyte alkaline phosphatase score alone",
+    "Splenectomy",
+    "Start imatinib empirically without further testing"
+   ],
+   "answer": 1,
+   "explain": "Unexplained sustained leukocytosis with left shift, basophilia and splenomegaly should lead to a marrow exam with cytogenetics. Diagnosis rests on documenting t(9;22) and assessing blasts, basophils and additional chromosomal abnormalities. FISH and PCR can be falsely positive or negative. (A: JAK2 testing alone misses CML.) (C: A low LAP score is supportive, not diagnostic.) (D: Splenectomy has no role.) (E: The diagnosis must be confirmed before treatment.) Source: Ch 0110, Hematologic and Marrow Findings; Cytogenetic and Molecular Findings"
+  },
+  {
+   "q": "A 66-year-old man with newly diagnosed chronic-phase CML (low risk) has coronary artery disease with a prior stent, type 2 diabetes, and CKD with an eGFR of 38. His goal is long survival at affordable cost. Which of the following is the most appropriate frontline TKI?",
+   "options": [
+    "Generic imatinib 400 mg daily",
+    "Nilotinib",
+    "Ponatinib",
+    "Bosutinib",
+    "Omacetaxine"
+   ],
+   "answer": 0,
+   "explain": "All four frontline TKIs give similar survival, and generic imatinib is the good choice when survival is the goal. Imatinib (with bosutinib) has the lowest cardiovascular event rate. (B: Nilotinib should be avoided with diabetes and vascular disease.) (C: Ponatinib has the highest arterio-occlusive risk and isn't frontline.) (D: Bosutinib should be avoided with renal dysfunction.) (E: Omacetaxine is for failure of ≥2 TKIs.) Source: Ch 0110, Frontline Therapy of CML; Management of TKI Toxicities"
+  },
+  {
+   "q": "A 49-year-old woman on dasatinib 100 mg daily for chronic-phase CML is in major molecular response. She has new exertional dyspnea, and chest x-ray shows a moderate left pleural effusion. Echocardiography is normal. Which of the following is the most appropriate management?",
+   "options": [
+    "Stop all TKI therapy permanently",
+    "Allogeneic stem cell transplantation",
+    "A short course of glucocorticoids and a reduced dasatinib dose, switching TKI if effusions recur",
+    "Increase dasatinib to 140 mg daily",
+    "Add hydroxyurea"
+   ],
+   "answer": 2,
+   "explain": "Pleural effusions are most common with dasatinib. Dose reduction (dasatinib 20–50 mg) keeps efficacy in patients with a good molecular response, and effusions respond to a short course of steroids. Recurrent effusions are prohibitive and require switching TKI. (A: Permanent discontinuation isn't indicated.) (B: Transplant isn't indicated.) (D: A higher dose worsens toxicity.) (E: Hydroxyurea doesn't address the effusion.) Source: Ch 0110, Management of TKI Toxicities"
+  },
+  {
+   "q": "A 61-year-old man adherent to imatinib for chronic-phase CML has a BCR::ABL1 (IS) of 6.8% at 12 months. Which of the following should be done before changing therapy?",
+   "options": [
+    "Repeat marrow fibrosis grading",
+    "JAK2 testing",
+    "Bone scan",
+    "BCR::ABL1 kinase domain mutation analysis",
+    "Nothing; switch to any second-generation TKI immediately"
+   ],
+   "answer": 3,
+   "explain": "BCR::ABL1 >1% after ≥12 months is resistance. About 50% of resistant patients have kinase domain mutations that guide the next TKI (e.g., nilotinib vs dasatinib/bosutinib vs ponatinib for T315I). (A: Fibrosis doesn't guide the choice of TKI.) (B: JAK2 is irrelevant in Ph+ CML.) (C: A bone scan has no role.) (E: The mutation result determines which TKI will work.) Source: Ch 0110, Management of TKI Resistance"
+  },
+  {
+   "q": "A 44-year-old woman with CML lost her response to dasatinib. Kinase domain sequencing shows a T315I mutation. Which of the following is the most appropriate approach?",
+   "options": [
+    "Switch to nilotinib",
+    "Switch to bosutinib",
+    "Increase dasatinib to 140 mg daily",
+    "Return to imatinib 800 mg daily",
+    "Ponatinib or asciminib, with serious consideration of allogeneic stem cell transplantation"
+   ],
+   "answer": 4,
+   "explain": "T315I is the gatekeeper mutation that confers resistance to imatinib and the second-generation TKIs. It requires ponatinib or asciminib, with serious consideration of allogeneic HSCT. (A: Nilotinib doesn't overcome T315I.) (B: Bosutinib doesn't overcome T315I.) (C: More dasatinib doesn't overcome T315I.) (D: High-dose imatinib doesn't overcome T315I.) Source: Ch 0110, Pathophysiology; Management of TKI Resistance; Choice and Timing of Allogeneic HSCT"
+  },
+  {
+   "q": "A 52-year-old man with low-risk chronic-phase CML has taken imatinib for 7 years and has sustained BCR::ABL1 (IS) ≤0.01% (MR4) for 4 years, with a typical e14a2 transcript. He stops imatinib under close molecular monitoring. At which point should the TKI be restarted?",
+   "options": [
+    "Only when the WBC exceeds 50,000/μL",
+    "At any detectable BCR::ABL1 transcript",
+    "At 6 months regardless of results",
+    "Only when splenomegaly recurs",
+    "When BCR::ABL1 (IS) rises above 0.1% on two measurements"
+   ],
+   "answer": 4,
+   "explain": "During attempted treatment-free remission, TKIs should not be restarted unless BCR::ABL1 (IS) rises above 0.1% (loss of MMR), documented at least twice. (A: Waiting for leukocytosis means monitoring is molecular, not clinical.) (B: Low detectable levels don't require restarting.) (C: A fixed restart at 6 months isn't how TFR works.) (D: Waiting for clinical signs means monitoring is molecular, not clinical.) Source: Ch 0110, Discontinuation of TKIs and TFR"
+  },
+  {
+   "q": "A 31-year-old woman with chronic-phase CML in major molecular response on imatinib finds she is 5 weeks pregnant. Which of the following is the most appropriate management?",
+   "options": [
+    "Continue imatinib throughout pregnancy",
+    "Stop imatinib immediately; control counts with leukapheresis if needed early and hydroxyurea later in pregnancy",
+    "Switch to dasatinib",
+    "Switch to nilotinib",
+    "Recommend termination as mandatory"
+   ],
+   "answer": 1,
+   "explain": "TKIs in the first trimester cause fetal malformations, so stop immediately when pregnancy is known. Use leukapheresis for symptomatic leukocytosis in the first trimester and hydroxyurea thereafter. Imatinib may be safe after 20 weeks if needed. (A: Imatinib is teratogenic early.) (C: Dasatinib has a 10–12% malformation rate.) (D: Data on nilotinib are scant.) (E: Termination isn't mandatory.) Source: Ch 0110, Pregnancy and CML"
+  },
+  {
+   "q": "A 38-year-old man with CML on imatinib presents with fatigue and bone pain. Marrow shows 62% blasts that are TdT positive and express CD10 and CD19. Which of the following is the most appropriate treatment approach?",
+   "options": [
+    "Increase imatinib to 800 mg daily",
+    "Hydroxyurea alone",
+    "ALL-type chemotherapy (e.g., hyper-CVAD) plus a TKI, followed by allogeneic stem cell transplantation",
+    "Interferon-α",
+    "Observation with monthly PCR"
+   ],
+   "answer": 2,
+   "explain": "Lymphoid blast phase (≥30% blasts; TdT+, CD10/CD19) responds to ALL-type chemotherapy plus a TKI (CR ~70%), allowing allogeneic HSCT. (A: Single-agent TKI responses are low and transient.) (B: Hydroxyurea alone doesn't treat blast phase.) (D: Interferon doesn't treat blast phase.) (E: Observation is inappropriate.) Source: Ch 0110, Findings in CML Transformation; Treatment of Accelerated and Blastic Phases"
+  },
+  {
+   "q": "On TKI therapy, which response milestone has been most consistently associated with prolonged overall survival in CML?",
+   "options": [
+    "Major molecular response (BCR::ABL1 ≤0.1%)",
+    "MR4.5",
+    "Complete hematologic response alone",
+    "Complete cytogenetic response (≈ BCR::ABL1 ≤1%)",
+    "Undetectable transcripts by digital PCR"
+   ],
+   "answer": 3,
+   "explain": "Complete cytogenetic response (≈ BCR::ABL1 ≤1%, MR2) is the only endpoint associated with improved survival. MMR lowers relapse and transformation risk but doesn't prolong survival in patients already in CCyR. (A: MMR doesn't add survival once in CCyR.) (B: Deep responses matter for TFR, not survival.) (C: Hematologic response alone isn't enough.) (E: Deep responses matter for TFR, not survival.) Source: Ch 0110, Prognosis and CML Course"
+  },
+  {
+   "q": "A 78-year-old woman has taken imatinib for 2 years for chronic-phase CML with good adherence and tolerance. Her BCR::ABL1 (IS) has been stable at 3% with normal counts. Which of the following is the most appropriate management?",
+   "options": [
+    "Switch to ponatinib",
+    "Refer for allogeneic transplantation",
+    "Stop all therapy",
+    "Add busulfan",
+    "Continue imatinib with monitoring"
+   ],
+   "answer": 4,
+   "explain": "Older patients with persistent BCR::ABL1 of 1–10% at 2 years of imatinib have 10-year survival similar to those below 1%. They can continue TKI therapy and avoid transplant toxicity. (A: Switching adds toxicity and cost without proven benefit.) (B: Transplant risk outweighs benefit here.) (C: Stopping isn't appropriate without deep molecular response.) (D: Busulfan is rarely used now.) Source: Ch 0110, Management of TKI Resistance; Choice and Timing of Allogeneic HSCT"
+  },
+  {
+   "q": "A 63-year-old man is started on ponatinib after failing two prior TKIs. Which of the following is the most common notable toxicity to monitor for?",
+   "options": [
+    "Systemic hypertension",
+    "Pleural effusion",
+    "Hypoglycemia",
+    "Hearing loss",
+    "Peripheral neuropathy"
+   ],
+   "answer": 0,
+   "explain": "Ponatinib 45 mg causes systemic hypertension in 50–60% (severe in 20%), plus arterio-occlusive events, pancreatitis and rash. VEGFR inhibition may explain the hypertension. (B: Pleural effusion is dasatinib's signature.) (C: Nilotinib causes hyperglycemia, not hypoglycemia.) (D: Hearing loss isn't a described toxicity.) (E: Neuropathy is rare.) Source: Ch 0110, Management of TKI Toxicities; Table 110-2"
+  },
+  {
+   "q": "A 45-year-old woman has classic chronic-phase CML morphology. Marrow karyotype shows t(9;22), but routine quantitative BCR::ABL1 PCR is reported as negative. Which of the following is the most likely explanation?",
+   "options": [
+    "Laboratory contamination of the karyotype",
+    "An atypical BCR::ABL1 transcript (e.g., e13a3, e14a3, e19a2) not detected by standard probes",
+    "Spontaneous remission",
+    "The disease is chronic neutrophilic leukemia",
+    "JAK2-positive myelofibrosis"
+   ],
+   "answer": 1,
+   "explain": "Atypical rearrangements (e13a3, e14a3, e19a2) aren't detected by routine PCR probes and can give falsely \"undetectable\" results. This is why baseline PCR at diagnosis documents the transcript type. (A: Ph positivity is real.) (C: CML doesn't remit spontaneously.) (D: CNL is BCR::ABL1 negative.) (E: The karyotype shows t(9;22).) Source: Ch 0110, Pathophysiology; Cytogenetic and Molecular Findings"
+  },
+  {
+   "q": "A 68-year-old man has persistent neutrophilia (WBC 38,000/μL, mostly mature neutrophils) and splenomegaly. BCR::ABL1 is negative by karyotype, FISH and PCR. A CSF3R mutation is found. Which of the following is the most appropriate therapy?",
+   "options": [
+    "Imatinib",
+    "Dasatinib",
+    "Ruxolitinib",
+    "Asciminib",
+    "Leukapheresis alone"
+   ],
+   "answer": 2,
+   "explain": "Chronic neutrophilic leukemia (CSF3R mutation in 80%) doesn't respond to TKIs. CSF3R-mutated disease may respond to ruxolitinib (complete response 50–60%). (A: BCR::ABL1 TKIs don't work in Ph-negative disease.) (B: BCR::ABL1 TKIs don't work in Ph-negative disease.) (D: BCR::ABL1 TKIs don't work in Ph-negative disease.) (E: Leukapheresis isn't definitive therapy.) Source: Ch 0110, Pathophysiology"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0111-acute-lymphoblastic-leukemia",
+ "name": "Acute Lymphoblastic Leukemia (Harrison Ch 111)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 111: Acute Lymphoblastic Leukemia.",
+ "chapter": "Hematology",
+ "flashcards": [
+  {
+   "front": "Peak age of childhood ALL?",
+   "back": "3-4 years (most common childhood cancer)"
+  },
+  {
+   "front": "Frequency of Ph+ ALL in adults and elderly B-ALL?",
+   "back": "~25% of adult B-ALL; ~50% in elderly"
+  },
+  {
+   "front": "Down syndrome leukemia risk?",
+   "back": "20-fold; ALL in childhood, AML at older age"
+  },
+  {
+   "front": "Viruses linked to lymphoid neoplasms?",
+   "back": "EBV (endemic Burkitt); HTLV-1 (adult T-cell leukemia/lymphoma)"
+  },
+  {
+   "front": "WBC at ALL presentation?",
+   "back": "Normal or low in ~40%; >100k in 16%; 8% have no circulating blasts"
+  },
+  {
+   "front": "Definition of CNS leukemia in ALL?",
+   "back": ">=5 cells/uL with blasts in CSF"
+  },
+  {
+   "front": "Conditions for lumbar puncture in ALL and what to give?",
+   "back": "Platelets >20k, no bleeding; give intrathecal methotrexate at first LP"
+  },
+  {
+   "front": "B-ALL markers?",
+   "back": "TdT, CD19, CD79a, cytoplasmic CD22, HLA-DR"
+  },
+  {
+   "front": "Pro-B ALL features?",
+   "back": "CD10-negative; t(4;11) KMT2A-AF4; high WBC; myeloid coexpression"
+  },
+  {
+   "front": "Common ALL features?",
+   "back": "CD10+; most frequent subtype; Ph+ in about a third; IKZF1 deletion"
+  },
+  {
+   "front": "Pre-B ALL marker and translocation?",
+   "back": "Cytoplasmic Ig; t(1;19) E2A-PBX"
+  },
+  {
+   "front": "Mature B-ALL (Burkitt leukemia) features?",
+   "back": "TdT-negative, surface Ig+, t(8;14) MYC, L3 morphology, CNS/organ involvement, early relapse"
+  },
+  {
+   "front": "T-ALL markers and clinical features?",
+   "back": "CD7 + cytoplasmic CD3; young males, mediastinal mass, high WBC, CNS involvement; NOTCH1"
+  },
+  {
+   "front": "Early T-precursor (ETP) ALL immunophenotype?",
+   "back": "CD1a-, CD8-, weak CD5, plus myeloid/stem marker"
+  },
+  {
+   "front": "Ph-like ALL?",
+   "back": "BCR-ABL1-negative with Ph+ profile (IKZF1 del, CRLF2, ABL/JAK2 rearrangements); 25-30% of young adults; poor"
+  },
+  {
+   "front": "Molecular CR (MRD negativity) definition in ALL?",
+   "back": "MRD <=0.01% (<=1 leukemic cell per 10,000)"
+  },
+  {
+   "front": "Most important prognostic factor during ALL therapy?",
+   "back": "MRD after induction (DFS ~70% negative vs <40% positive)"
+  },
+  {
+   "front": "MRD-positive ALL after induction?",
+   "back": "Targeted therapy (blinatumomab) then allogeneic SCT"
+  },
+  {
+   "front": "Purpose of ALL pre-phase therapy?",
+   "back": "5-7 days of steroids +/- vincristine/cyclophosphamide: safe cytoreduction to avoid tumor lysis, time for workup"
+  },
+  {
+   "front": "ALL induction backbone?",
+   "back": "Vincristine + glucocorticoid + anthracycline +/- cyclophosphamide/cytarabine; L-asparaginase"
+  },
+  {
+   "front": "Why dexamethasone over prednisone in ALL?",
+   "back": "Better CNS penetration and acts on resting blasts"
+  },
+  {
+   "front": "Only ALL-specific drug?",
+   "back": "L-asparaginase (pegylated lasts longer)"
+  },
+  {
+   "front": "ALL CR rate with current induction?",
+   "back": "80-90% (>90% standard risk, ~60% high risk)"
+  },
+  {
+   "front": "ALL consolidation drugs for sanctuary sites?",
+   "back": "High-dose methotrexate and high-dose cytarabine"
+  },
+  {
+   "front": "ALL maintenance regimen and duration?",
+   "back": "6-MP + methotrexate + intrathecal therapy for 2-2.5 yr (Burkitt 0.5-1 yr)"
+  },
+  {
+   "front": "CNS prophylaxis options in ALL?",
+   "back": "Intrathecal MTX +/- cytarabine/steroid, systemic HD-MTX/HD-AraC, cranial RT 18-24 Gy"
+  },
+  {
+   "front": "TKIs that cross the blood-brain barrier?",
+   "back": "Dasatinib (and probably ponatinib); not imatinib or nilotinib"
+  },
+  {
+   "front": "Why give intrathecal therapy with antibody immunotherapy?",
+   "back": "Most antibodies don't enter the CNS"
+  },
+  {
+   "front": "CNS involvement at ALL diagnosis: treatment and prognosis?",
+   "back": "Add intrathecal therapy 3-5x/week until CSF clear; survival similar to CNS-negative"
+  },
+  {
+   "front": "Burkitt leukemia treatment?",
+   "back": "Short intensive chemo + rituximab; no SCT, no maintenance (OS 80-90%)"
+  },
+  {
+   "front": "AYA ALL best approach?",
+   "back": "Pediatric-inspired regimen (OS 70-80%)"
+  },
+  {
+   "front": "Elderly ALL approach?",
+   "back": "Less intensive (steroid, vincristine, asparaginase; avoid anthracyclines/alkylators) +/- immunotherapy"
+  },
+  {
+   "front": "Cure rate in childhood ALL?",
+   "back": "~90%"
+  },
+  {
+   "front": "Who gets allogeneic SCT in first CR of ALL?",
+   "back": "High-risk patients (conventional factors or MRD-positive); not standard-risk MRD-negative"
+  },
+  {
+   "front": "Only curative option for relapsed adult ALL?",
+   "back": "Allogeneic SCT"
+  },
+  {
+   "front": "Ph+ ALL management?",
+   "back": "Chemotherapy + TKI (second-generation preferred) +/- allogeneic SCT; TKI maintenance including post-SCT"
+  },
+  {
+   "front": "Chemotherapy-free regimen for Ph+ ALL?",
+   "back": "Dexamethasone + dasatinib + blinatumomab (CR 98%)"
+  },
+  {
+   "front": "Antibody targets in B-ALL?",
+   "back": "CD20 rituximab; CD22 inotuzumab ozogamicin; CD19 blinatumomab and CAR-T"
+  },
+  {
+   "front": "Blinatumomab mechanism and best use?",
+   "back": "CD19/CD3 bispecific T-cell engager; MRD-positive disease (70-80% conversion)"
+  },
+  {
+   "front": "Inotuzumab ozogamicin key toxicity?",
+   "back": "Hepatotoxicity / veno-occlusive disease, especially after allogeneic SCT"
+  },
+  {
+   "front": "Main toxicities of anti-CD19 therapies?",
+   "back": "Cytokine release syndrome and neurotoxicity (worse with CAR-T)"
+  },
+  {
+   "front": "Escape mechanism after CAR-T or blinatumomab?",
+   "back": "CD19-negative relapse"
+  },
+  {
+   "front": "T-ALL specific drug?",
+   "back": "Nelarabine"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 58-year-old man has newly diagnosed B-lineage ALL. Cytogenetics show t(9;22), and RT-PCR detects p190 BCR-ABL1. He is fit. Which of the following is the most appropriate treatment approach?",
+   "options": [
+    "Hyper-CVAD alone without targeted therapy",
+    "Imatinib monotherapy without chemotherapy or steroids",
+    "Induction chemotherapy combined with a BCR-ABL tyrosine kinase inhibitor, with allogeneic transplantation considered in first remission",
+    "Rituximab plus CHOP",
+    "All-trans retinoic acid"
+   ],
+   "answer": 2,
+   "explain": "Ph+ ALL (~25% of adult B-ALL, ~50% of elderly) is treated with chemotherapy plus a TKI, which raised CR to 80–90% and long-term survival to 50–70%. Second-generation TKIs give deeper responses, and allogeneic SCT in CR1 remains a good option. (A: Chemotherapy without a TKI performs poorly.) (B: The TKI is combined with chemotherapy or steroids.) (D: R-CHOP isn't ALL therapy.) (E: ATRA is for APL.) Source: Ch 0111, Tyrosine Kinase Inhibitors in Philadelphia-Positive ALL"
+  },
+  {
+   "q": "A 41-year-old woman with Ph-negative B-ALL achieves morphologic complete remission after induction. Marrow flow cytometry shows minimal residual disease at 0.1%. Which of the following is the most appropriate next step?",
+   "options": [
+    "Blinatumomab to clear MRD, followed by allogeneic stem cell transplantation",
+    "Proceed directly to maintenance therapy",
+    "Observation with repeat marrow in 6 months",
+    "Autologous stem cell transplantation",
+    "Stop therapy; she is in complete remission"
+   ],
+   "answer": 0,
+   "explain": "MRD after induction is the most important prognostic factor (DFS ~70% if negative vs <40% if positive). Molecular failure calls for targeted therapy (blinatumomab converts 70–80% to MRD negativity), then allogeneic SCT. (B: Maintenance alone ignores the high relapse risk.) (C: Observation ignores the high relapse risk.) (D: Autologous SCT is restricted to MRD-negative patients.) (E: MRD >0.01% isn't molecular remission.) Source: Ch 0111, Molecular Response after Induction Therapy; Anti-CD19"
+  },
+  {
+   "q": "A 24-year-old man with newly diagnosed ALL is having his first lumbar puncture. Platelets are 68,000/μL and he has no bleeding. Which of the following should be given during this procedure?",
+   "options": [
+    "Nothing; the first LP is diagnostic only",
+    "Intrathecal methotrexate",
+    "Intrathecal rituximab",
+    "Intrathecal blinatumomab",
+    "Intrathecal vincristine"
+   ],
+   "answer": 1,
+   "explain": "To eliminate blasts that may be carried into the CSF, give intrathecal methotrexate at the first lumbar puncture. LP needs platelets >20 × 10⁹/L and no bleeding. (A: Leaving out IT therapy risks seeding the CNS.) (C: Antibodies aren't given intrathecally at diagnosis.) (D: Antibodies aren't given intrathecally at diagnosis.) (E: Intrathecal vincristine isn't used.) Source: Ch 0111, Lumbar Puncture"
+  },
+  {
+   "q": "A 19-year-old man has dyspnea and facial swelling. Chest imaging shows a large anterior mediastinal mass. WBC is 120,000/μL with circulating lymphoblasts. Which immunophenotype is most likely on flow cytometry?",
+   "options": [
+    "CD10+ CD19+ with surface immunoglobulin",
+    "CD13+ CD33+ with myeloperoxidase positivity",
+    "CD20+ CD5+ CD23+ mature lymphocytes",
+    "CD7+ with cytoplasmic CD3",
+    "CD41+ CD61+"
+   ],
+   "answer": 3,
+   "explain": "T-ALL (~25% of adult ALL) affects younger patients, often with a mediastinal mass (60%), high WBC and CNS involvement. All cases express CD7 and cytoplasmic or surface CD3. (A: Surface Ig marks mature B-ALL.) (B: These are myeloid markers.) (C: This phenotype is CLL.) (E: These are megakaryoblastic markers.) Source: Ch 0111, T-Cell Lineage ALL; Table 111-2"
+  },
+  {
+   "q": "A 36-year-old man has fatigue and abdominal fullness. Marrow shows blasts with deeply basophilic, vacuolated cytoplasm that are TdT negative and express surface IgM and CD20. Cytogenetics show t(8;14). Which of the following is the most appropriate treatment strategy?",
+   "options": [
+    "Hyper-CVAD followed by 2.5 years of maintenance and allogeneic transplant",
+    "Imatinib-based therapy",
+    "Nelarabine",
+    "CAR-T cell therapy as first-line therapy",
+    "Short, intensive chemotherapy cycles combined with rituximab, without maintenance or transplant"
+   ],
+   "answer": 4,
+   "explain": "Mature B-ALL (Burkitt leukemia: TdT−, surface Ig+, t(8;14)) has 80–90% survival with short intensive chemotherapy plus rituximab, with no SCT and no maintenance. (A: Burkitt doesn't need prolonged maintenance or SCT.) (B: There's no BCR-ABL to target.) (C: Nelarabine is a T-cell drug.) (D: CAR-T isn't first-line therapy here.) Source: Ch 0111, Table 111-4; Anti-CD20"
+  },
+  {
+   "q": "A 33-year-old woman with newly diagnosed B-ALL has a WBC of 165,000/μL, uric acid of 10.1 mg/dL, and creatinine of 1.2 mg/dL. Cytogenetic results are pending. Which of the following is the most appropriate initial treatment?",
+   "options": [
+    "A 5–7-day pre-phase of glucocorticoids (± vincristine or cyclophosphamide) with tumor lysis prophylaxis",
+    "Immediate full-dose hyper-CVAD before any supportive measures",
+    "Wait for cytogenetics before any therapy",
+    "Allogeneic transplantation",
+    "Rituximab alone"
+   ],
+   "answer": 0,
+   "explain": "A 5–7-day pre-phase of glucocorticoids (prednisone 20–60 mg or dexamethasone 6–16 mg) ± vincristine or cyclophosphamide gives safe cytoreduction to avoid tumor lysis. It allows supportive care and time for cytogenetics and molecular results. (B: Full-dose chemotherapy without preparation risks tumor lysis.) (C: Treatment should start immediately.) (D: Transplant isn't initial therapy.) (E: Rituximab alone isn't induction.) Source: Ch 0111, Pre-Phase Therapy"
+  },
+  {
+   "q": "A 22-year-old man has newly diagnosed Ph-negative B-ALL with standard-risk features. Which of the following treatment approaches gives the best outcomes in his age group?",
+   "options": [
+    "Elderly-style low-intensity therapy",
+    "Immediate allogeneic transplantation in first remission regardless of MRD",
+    "A pediatric-inspired regimen with intensive glucocorticoids, vincristine and asparaginase",
+    "Imatinib plus steroids",
+    "Observation until symptomatic"
+   ],
+   "answer": 2,
+   "explain": "Pediatric-inspired regimens (higher doses of glucocorticoids, vincristine and asparaginase, fewer anthracyclines and alkylators, strict time-dose intensity) give AYAs 70–80% survival with less need for SCT. (A: Low-intensity therapy is for the elderly.) (B: SCT in CR1 isn't recommended for standard-risk patients in molecular remission.) (D: He is Ph-negative.) (E: Treatment must start immediately.) Source: Ch 0111, Pediatric-Inspired Therapies for AYAs"
+  },
+  {
+   "q": "A 35-year-old woman with B-ALL completed induction and consolidation and is MRD negative. Which of the following is the most appropriate maintenance therapy?",
+   "options": [
+    "No maintenance",
+    "Oral 6-mercaptopurine and methotrexate (with intrathecal therapy) for about 2–2.5 years",
+    "Rituximab every 3 months for 1 year only",
+    "Imatinib for 2 years",
+    "Monthly cytarabine for 6 months"
+   ],
+   "answer": 1,
+   "explain": "Maintenance is mandatory: 6-mercaptopurine and methotrexate plus intrathecal therapy for 2–2.5 years. Burkitt leukemia is the exception (0.5–1 year). (A: Maintenance is mandatory.) (C: Rituximab alone isn't maintenance.) (D: A TKI is for Ph+ disease.) (E: Cytarabine isn't maintenance.) Source: Ch 0111, Maintenance Therapy"
+  },
+  {
+   "q": "A 48-year-old man with relapsed CD22-positive B-ALL receives inotuzumab ozogamicin and then undergoes allogeneic stem cell transplantation. Three weeks after transplant he develops painful hepatomegaly, jaundice, weight gain and ascites. Which complication is most likely?",
+   "options": [
+    "Tumor lysis syndrome",
+    "Cytokine release syndrome",
+    "CNS relapse",
+    "Hepatic veno-occlusive disease",
+    "Transfusion-associated GVHD"
+   ],
+   "answer": 3,
+   "explain": "Inotuzumab ozogamicin (anti-CD22–calicheamicin) causes hepatotoxicity including veno-occlusive disease, particularly after allogeneic SCT. (A: Tumor lysis comes early with cytoreduction.) (B: CRS is linked to anti-CD19 therapies.) (C: The findings are hepatic, not neurologic.) (E: TA-GVHD presents differently.) Source: Ch 0111, Toxicities of Immunotherapies"
+  },
+  {
+   "q": "A 27-year-old woman with refractory CD19-positive B-ALL receives CD19 CAR-T cells. On day 3 she has fever of 39.8°C, hypotension and hypoxia. Cultures are drawn. Which complication of this therapy is most likely?",
+   "options": [
+    "Hepatic veno-occlusive disease",
+    "Hyperviscosity",
+    "Asparaginase-induced pancreatitis",
+    "Tumor lysis syndrome from CD20 targeting",
+    "Cytokine release syndrome"
+   ],
+   "answer": 4,
+   "explain": "Cytokine release syndrome (and neurotoxicity) are the most prominent toxicities of anti-CD19 therapy, more so with CAR-T than blinatumomab, and often need ICU care. (A: VOD is linked to inotuzumab.) (B: Hyperviscosity doesn't fit.) (C: Pancreatitis isn't from CAR-T.) (D: CAR-T here targets CD19, not CD20.) Source: Ch 0111, Toxicities of Immunotherapies"
+  },
+  {
+   "q": "A 72-year-old woman with comorbidities has newly diagnosed Ph-negative B-ALL and wants treatment. Which of the following approaches has improved outcomes in this age group?",
+   "options": [
+    "Imatinib monotherapy",
+    "Full-dose hyper-CVAD",
+    "Palliative steroids only",
+    "Myeloablative allogeneic transplantation",
+    "Less intensive regimens based on glucocorticoids, vincristine and asparaginase, avoiding anthracyclines and alkylators (± immunotherapy)"
+   ],
+   "answer": 4,
+   "explain": "Elderly-specific protocols built on glucocorticoids, vincristine and asparaginase that largely avoid anthracyclines and alkylators lowered early death to <10%, raised CR to ~90%, and improved OS to ~30 months. (A: She is Ph-negative.) (B: Intensive chemotherapy has a ~23% early death rate.) (C: Palliative regimens give survival of only a few months.) (D: Myeloablative SCT is too toxic.) Source: Ch 0111, ALL in the Elderly"
+  },
+  {
+   "q": "A 60-year-old man with Ph-positive ALL is receiving a TKI with chemotherapy. His team wants a TKI with good central nervous system penetration. Which TKI crosses the blood-brain barrier?",
+   "options": [
+    "Imatinib",
+    "Dasatinib",
+    "Nilotinib",
+    "Gefitinib",
+    "Ruxolitinib"
+   ],
+   "answer": 1,
+   "explain": "Not all TKIs cross the blood-brain barrier equally. Dasatinib (and probably ponatinib) do; imatinib and nilotinib don't. (A: Imatinib penetrates the CNS poorly.) (C: Nilotinib penetrates the CNS poorly.) (D: Gefitinib targets EGFR.) (E: Ruxolitinib is a JAK2 inhibitor.) Source: Ch 0111, Prophylaxis and Treatment of CNS Leukemia"
+  },
+  {
+   "q": "A 29-year-old man with newly diagnosed T-ALL has 40 cells/μL with leukemic blasts in the cerebrospinal fluid at diagnosis. Which of the following is the most appropriate management of his CNS disease?",
+   "options": [
+    "Cranial radiation alone, delaying systemic therapy",
+    "Palliative care because CNS involvement is incurable",
+    "Standard systemic therapy plus intrathecal chemotherapy 3–5 times per week until the CSF is cleared",
+    "Immediate allogeneic transplantation before chemotherapy",
+    "Intrathecal therapy only once, at the end of consolidation"
+   ],
+   "answer": 2,
+   "explain": "CNS involvement at diagnosis (5–10%; higher in T-ALL and mature B-ALL) is treated with standard chemotherapy plus intrathecal therapy 3–5 times weekly until the CSF clears. Survival is similar to CNS-negative patients. (A: RT alone omits systemic therapy.) (B: The outcome is similar to CNS-negative patients.) (D: Transplant isn't upfront therapy.) (E: A single late dose is inadequate.) Source: Ch 0111, Prophylaxis and Treatment of CNS Leukemia"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0112-chronic-lymphocytic-leukemia",
+ "name": "Chronic Lymphocytic Leukemia (Harrison Ch 112)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 112: Chronic Lymphocytic Leukemia.",
+ "chapter": "Hematology",
+ "flashcards": [
+  {
+   "front": "CLL diagnostic threshold?",
+   "back": "Clonal B cells >=5 x 10^9/L in blood"
+  },
+  {
+   "front": "CLL vs SLL?",
+   "back": "Same disease; SLL is tissue-based with <5 x 10^9/L blood clonal cells; managed identically"
+  },
+  {
+   "front": "Monoclonal B-cell lymphocytosis definition and progression?",
+   "back": "Clonal B <5 x 10^9/L, no nodes/organomegaly/cytopenias; high-count (0.5-5) progresses 1-2%/yr"
+  },
+  {
+   "front": "MBL follow-up focus?",
+   "back": "Vaccinations and age-appropriate cancer screening (infection/cancer risk like CLL); primary care"
+  },
+  {
+   "front": "Median age and sex ratio in CLL?",
+   "back": "71; M:F 2:1"
+  },
+  {
+   "front": "Is CLL linked to radiation?",
+   "back": "No (one of few leukemias not); Agent Orange is service-connected"
+  },
+  {
+   "front": "Familial risk in CLL?",
+   "back": "First-degree relatives 8.5-fold"
+  },
+  {
+   "front": "IGHV mutation status and prognosis?",
+   "back": "Mutated (>=2%, ~60%) indolent; unmutated (~40%) aggressive"
+  },
+  {
+   "front": "CLL FISH abnormalities from best to worst?",
+   "back": "del(13q) alone > normal > trisomy 12 > del(11q) (ATM) > del(17p) (TP53)"
+  },
+  {
+   "front": "del(11q) clinical features?",
+   "back": "ATM loss; bulky lymphadenopathy, young patients, aggressive"
+  },
+  {
+   "front": "When to repeat FISH in CLL?",
+   "back": "Before every line of therapy (clonal evolution, new del(17p))"
+  },
+  {
+   "front": "del(13q) mechanism?",
+   "back": "Loss of miR-15/16, increasing BCL2 and other antiapoptotic genes"
+  },
+  {
+   "front": "CLL-IPI factors?",
+   "back": "TP53 abnormality (4), unmutated IGHV (2), beta2-microglobulin >3.5 (2), Rai I-IV/Binet B-C (1), age >65 (1)"
+  },
+  {
+   "front": "Hypogammaglobulinemia in CLL?",
+   "back": "~85% at some point; low IgG/IgA predict infections (isolated IgM doesn't)"
+  },
+  {
+   "front": "CLL immunophenotype?",
+   "back": "CD5+, CD19+, CD20 dim, CD23+, CD200+, dim surface kappa or lambda"
+  },
+  {
+   "front": "CLL vs mantle cell lymphoma by flow?",
+   "back": "Both CD5+; MCL is CD23-negative, cyclin D1+, bright CD20/sIg"
+  },
+  {
+   "front": "First test for unexplained lymphocytosis?",
+   "back": "Peripheral blood flow cytometry"
+  },
+  {
+   "front": "Routine CT or marrow at CLL diagnosis?",
+   "back": "No; marrow before therapy or for unexplained cytopenias"
+  },
+  {
+   "front": "Rai staging?",
+   "back": "0 lymphocytosis; I-II nodes +/- organomegaly; III-IV anemia/thrombocytopenia from marrow"
+  },
+  {
+   "front": "Binet staging?",
+   "back": "A <3 nodal areas; B >=3; C Hb <=10 or platelets <100k"
+  },
+  {
+   "front": "Default management of asymptomatic CLL?",
+   "back": "Watchful waiting (no survival benefit from early therapy)"
+  },
+  {
+   "front": "Indications to treat CLL?",
+   "back": "Marrow failure, massive/progressive spleen (>=6 cm) or nodes (>=10 cm), lymphocyte doubling <6 mo, refractory autoimmune cytopenia, B symptoms"
+  },
+  {
+   "front": "Is the lymphocyte count alone an indication to treat CLL?",
+   "back": "No"
+  },
+  {
+   "front": "BTK inhibitor class toxicities?",
+   "back": "Arthralgia, rash, diarrhea, bruising/bleeding, hypertension, atrial fibrillation, ventricular arrhythmias"
+  },
+  {
+   "front": "Advantage of acalabrutinib/zanubrutinib over ibrutinib?",
+   "back": "More selective: less AF, hypertension, bleeding; zanubrutinib better PFS (ALPINE)"
+  },
+  {
+   "front": "BTK inhibitor dosing duration vs venetoclax-obinutuzumab?",
+   "back": "BTKi continuous until progression; venetoclax-obinutuzumab fixed 1 year"
+  },
+  {
+   "front": "Venetoclax mechanism and key toxicity?",
+   "back": "BCL2 inhibitor; tumor lysis syndrome (also neutropenia, GI)"
+  },
+  {
+   "front": "CLL14 result?",
+   "back": "Venetoclax-obinutuzumab PFS 76 vs 36 months vs chlorambucil-obinutuzumab"
+  },
+  {
+   "front": "Who might be cured by FCR?",
+   "back": "Mutated IGHV with favorable cytogenetics; risk 3-5% therapy-related myeloid neoplasm"
+  },
+  {
+   "front": "Sequencing targeted therapy at CLL relapse?",
+   "back": "BTKi then venetoclax, or the reverse; both acceptable"
+  },
+  {
+   "front": "Main resistance mechanism to covalent BTK inhibitors and solution?",
+   "back": "BTK C481S; pirtobrutinib (noncovalent)"
+  },
+  {
+   "front": "Curative option in relapsed CLL?",
+   "back": "Reduced-intensity allogeneic SCT (>=50% chronic GVHD)"
+  },
+  {
+   "front": "MRD negativity in CLL?",
+   "back": "<0.01% (1 in 10^4); meaningful with FCR and venetoclax, not BTKi monotherapy"
+  },
+  {
+   "front": "Leading cause of death in CLL?",
+   "back": "Infection (30-50%)"
+  },
+  {
+   "front": "Vaccines in CLL?",
+   "back": "Influenza, COVID-19, recombinant zoster, PCV20, RSV (ideally before therapy); avoid live vaccines"
+  },
+  {
+   "front": "Indications for IVIG in CLL?",
+   "back": "Hypogammaglobulinemia with recurrent infections or bronchiectasis, serious infection, IgG <300-500"
+  },
+  {
+   "front": "Second cancer risk in CLL?",
+   "back": "~3x overall; skin cancer 8-15x and aggressive: yearly skin exams + sunscreen"
+  },
+  {
+   "front": "Most common autoimmune cytopenia in CLL and treatment?",
+   "back": "Warm AIHA; glucocorticoids, cautious transfusion, rituximab, CLL therapy if refractory"
+  },
+  {
+   "front": "ITP in CLL: clues and treatment?",
+   "back": "Isolated rapid platelet fall; treat at 20-30k or bleeding with steroids, IVIG, rituximab, TPO agonists"
+  },
+  {
+   "front": "Why investigate the mechanism of cytopenia in CLL?",
+   "back": "Autoimmune vs marrow replacement are treated differently"
+  },
+  {
+   "front": "Richter transformation types and rates?",
+   "back": "DLBCL (~0.5%/yr) or Hodgkin (~0.05%/yr)"
+  },
+  {
+   "front": "Richter transformation risk factors?",
+   "back": "Bulky nodes, NOTCH1 mutation, del(17p), stereotyped IGHV"
+  },
+  {
+   "front": "Richter workup?",
+   "back": "PET-CT (SUV >5 suspicious, >=10 very concerning), then excisional biopsy (not FNA)"
+  },
+  {
+   "front": "Prognosis of clonally related vs unrelated Richter DLBCL?",
+   "back": "Related: median 6-16 months; unrelated: ~5 years"
+  },
+  {
+   "front": "CLL complete response criteria?",
+   "back": "Lymphocytes <4000, no node >1.5 cm, no organomegaly, Hb >11, platelets >100k, ANC >1500, marrow <30% lymphocytes"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 72-year-old man has a WBC of 28,000/μL with 82% small mature-appearing lymphocytes and smudge cells on routine testing. Hemoglobin and platelets are normal. He has no lymphadenopathy or splenomegaly. Which of the following is the most appropriate next step?",
+   "options": [
+    "Peripheral blood flow cytometry",
+    "Bone marrow biopsy",
+    "CT of the chest, abdomen and pelvis",
+    "Excisional lymph node biopsy",
+    "Start ibrutinib"
+   ],
+   "answer": 0,
+   "explain": "With lymphocytosis, the next step is peripheral blood flow cytometry. CLL shows CD5, CD19, CD20 (dim), CD23, CD200 and dim κ or λ. A clonal B-cell count ≥5 × 10⁹/L confirms the diagnosis without further workup. (B: Marrow is done only before therapy or for unexplained cytopenias.) (C: CT isn't routinely needed.) (D: There are no nodes to biopsy.) (E: Therapy isn't indicated.) Source: Ch 0112, Clinical Presentation and Diagnosis"
+  },
+  {
+   "q": "A 66-year-old woman has a lymphocyte count of 4,800/μL. Peripheral blood flow cytometry shows a CD5+ CD23+ clonal B-cell population of 2.1 × 10⁹/L. Exam shows no lymphadenopathy or organomegaly, and blood counts are otherwise normal. Which of the following is the most appropriate management?",
+   "options": [
+    "Start venetoclax plus obinutuzumab",
+    "Bone marrow biopsy with FISH",
+    "Periodic blood counts, with emphasis on vaccinations and age-appropriate cancer screening",
+    "Prophylactic IV immunoglobulin",
+    "No follow-up is needed"
+   ],
+   "answer": 2,
+   "explain": "Clonal B cells <5 × 10⁹/L without nodes, organomegaly or cytopenias is high-count MBL (progression 1–2%/year). Infection and second-cancer risks resemble CLL, so follow-up focuses on vaccinations and age-appropriate screening, often with the primary care physician. (A: MBL isn't treated.) (B: Marrow isn't needed.) (D: IVIG is for recurrent infections with hypogammaglobulinemia.) (E: Monitoring is warranted.) Source: Ch 0112, Monoclonal B-Cell Lymphocytosis"
+  },
+  {
+   "q": "A 69-year-old man has newly diagnosed CLL (Rai stage 0) with a lymphocyte count of 34,000/μL, normal hemoglobin and platelets, no lymphadenopathy, and no symptoms. FISH shows isolated del(13q). Which of the following is the most appropriate management?",
+   "options": [
+    "Fludarabine, cyclophosphamide and rituximab",
+    "Ibrutinib now to prevent progression",
+    "Venetoclax plus obinutuzumab now",
+    "Watchful waiting with periodic monitoring",
+    "Allogeneic stem cell transplantation"
+   ],
+   "answer": 3,
+   "explain": "Most patients are managed with watchful waiting. Earlier therapy hasn't shown a survival advantage, and therapy is reserved for symptomatic disease meeting criteria. (A: Early treatment doesn't prolong survival.) (B: Early treatment doesn't prolong survival.) (C: Early treatment doesn't prolong survival.) (E: Transplant isn't indicated.) Source: Ch 0112, Criteria for the Initiation of Therapy"
+  },
+  {
+   "q": "A 64-year-old woman with CLL followed for 3 years is asymptomatic. Which of the following findings is an indication to start therapy?",
+   "options": [
+    "A stable lymphocyte count of 65,000/μL",
+    "A lymphocyte doubling time of 4 months",
+    "A single 2-cm cervical lymph node",
+    "A serum IgG of 550 mg/dL without infections",
+    "Isolated del(13q) on FISH"
+   ],
+   "answer": 1,
+   "explain": "Treatment criteria include progressive lymphocytosis (≥50% rise over 2 months or doubling time <6 months), marrow failure, massive or progressive nodes or spleen, refractory autoimmune cytopenias and constitutional symptoms. (A: An absolute count alone isn't an indication.) (C: A small node isn't an indication.) (D: Mild hypogammaglobulinemia without infections isn't an indication.) (E: Favorable FISH isn't a reason to treat.) Source: Ch 0112, Table 112-5"
+  },
+  {
+   "q": "A 76-year-old woman with CLL now has progressive anemia (Hb 9.4 g/dL) and thrombocytopenia from marrow infiltration and needs treatment. She has atrial fibrillation on apixaban and had a major GI bleed last year. Which of the following is the most appropriate first-line therapy?",
+   "options": [
+    "Ibrutinib",
+    "Chlorambucil alone",
+    "Fludarabine, cyclophosphamide and rituximab",
+    "Ibrutinib plus apixaban with aspirin",
+    "Venetoclax plus obinutuzumab for a fixed 1-year duration"
+   ],
+   "answer": 4,
+   "explain": "BTK inhibitors cause bruising and bleeding (especially with anticoagulants) and atrial fibrillation. Fixed-duration (1-year) venetoclax plus obinutuzumab beat chlorambucil-obinutuzumab in patients with comorbidities (CLL14). (A: Ibrutinib adds bleeding risk with apixaban.) (B: Chlorambucil alone is inferior.) (C: FCR is too toxic and not for her.) (D: Adding aspirin to ibrutinib and apixaban compounds bleeding risk.) Source: Ch 0112, BTK Inhibitors; BCL2 Inhibitor"
+  },
+  {
+   "q": "A 70-year-old man with CLL and bulky lymphadenopathy is starting venetoclax-based therapy. Which complication requires specific prevention during initiation?",
+   "options": [
+    "Atrial fibrillation",
+    "Tumor lysis syndrome",
+    "Hypertensive crisis",
+    "Hepatic veno-occlusive disease",
+    "Peripheral neuropathy"
+   ],
+   "answer": 1,
+   "explain": "Venetoclax side effects include tumor lysis syndrome (especially with bulky disease), neutropenia and GI effects. Initiation requires TLS prevention. (A: AF is a BTK inhibitor toxicity.) (C: Hypertension is a BTK inhibitor toxicity.) (D: VOD is linked to inotuzumab.) (E: Neuropathy isn't a listed venetoclax toxicity.) Source: Ch 0112, BCL2 Inhibitor"
+  },
+  {
+   "q": "A 67-year-old woman with CLL responding well to ibrutinib develops new atrial fibrillation and worsening hypertension. She wishes to stay on BTK-targeted therapy. Which of the following is the most appropriate change?",
+   "options": [
+    "Switch to a more selective BTK inhibitor such as acalabrutinib or zanubrutinib",
+    "Double the ibrutinib dose",
+    "Switch to FCR chemoimmunotherapy",
+    "Add warfarin and continue ibrutinib unchanged",
+    "Stop all CLL therapy permanently"
+   ],
+   "answer": 0,
+   "explain": "Acalabrutinib and zanubrutinib are more selective than ibrutinib, with similar or better efficacy and lower rates of atrial fibrillation (and, for acalabrutinib, hypertension). (B: A higher dose worsens toxicity.) (C: Chemoimmunotherapy is inferior.) (D: Continuing ibrutinib unchanged ignores a toxicity better avoided by switching.) (E: There's no need to stop effective therapy.) Source: Ch 0112, BTK Inhibitors"
+  },
+  {
+   "q": "A 71-year-old man with untreated CLL has 2 weeks of fatigue and jaundice. Hemoglobin fell from 12.8 to 7.1 g/dL, reticulocytes are 9%, LDH is elevated, haptoglobin is undetectable, and the direct antiglobulin test is positive for IgG. Platelets are normal. Which of the following is the most appropriate initial treatment?",
+   "options": [
+    "Venetoclax plus obinutuzumab as the only therapy",
+    "Observation; this is CLL progression",
+    "Glucocorticoids, with cautious transfusion if severely symptomatic",
+    "Splenic irradiation",
+    "Fludarabine"
+   ],
+   "answer": 2,
+   "explain": "AIHA is the most common autoimmune cytopenia in CLL (reticulocytosis, hemolysis markers, warm IgG DAT). Immediate therapy is almost always needed: glucocorticoids, with cautious transfusion for severe symptomatic anemia. Rituximab or CLL-directed therapy is used for resistant cases. (A: CLL-directed therapy is for resistant cases.) (B: Hemolysis isn't progression.) (D: Splenic irradiation isn't therapy for AIHA.) (E: Fludarabine isn't initial AIHA therapy.) Source: Ch 0112, Autoimmune Complications"
+  },
+  {
+   "q": "A 68-year-old woman with stable CLL has a platelet count that fell over 2 weeks from 180,000 to 12,000/μL with gum bleeding. Hemoglobin and WBC are unchanged, and she has no new lymphadenopathy. Which of the following is the most appropriate initial treatment?",
+   "options": [
+    "Start ibrutinib",
+    "Platelet transfusion alone and observation",
+    "Splenectomy",
+    "Glucocorticoids and IV immunoglobulin",
+    "Bone marrow transplantation"
+   ],
+   "answer": 3,
+   "explain": "Isolated, rapid thrombocytopenia without other progression suggests ITP. Treat at 20,000–30,000 or with bleeding, using glucocorticoids and IVIG (rituximab and TPO agonists also work). It is often treatable without treating the CLL. (A: The mechanism is immune destruction, not marrow replacement.) (B: Transfusion alone doesn't treat ITP.) (C: Splenectomy isn't first-line.) (E: Transplant isn't indicated.) Source: Ch 0112, Autoimmune Complications (ITP)"
+  },
+  {
+   "q": "A 65-year-old man with CLL for 6 years has rapid enlargement of a left cervical node group over 4 weeks, with fevers, night sweats and weight loss. LDH is twice normal. Which of the following is the most appropriate next step?",
+   "options": [
+    "Fine-needle aspiration of the largest cervical node",
+    "Start acalabrutinib empirically",
+    "FDG-PET/CT to choose the most avid site, then excisional biopsy",
+    "Repeat peripheral blood flow cytometry only",
+    "Begin R-CHOP without tissue diagnosis"
+   ],
+   "answer": 2,
+   "explain": "Suspected Richter transformation (rapid localized node growth, B symptoms, high LDH): first FDG-PET/CT to localize the biopsy site (SUV >5 suspicious, ≥10 very concerning), then excisional biopsy. FNA should be discouraged. (A: FNA is inadequate.) (B: Empiric treatment skips the diagnosis.) (D: Blood flow cytometry doesn't assess the node.) (E: Tissue is needed before treatment.) Source: Ch 0112, Richter's Transformation"
+  },
+  {
+   "q": "A 73-year-old woman with CLL has had three episodes of pneumonia and recurrent sinusitis in the past year. Serum IgG is 290 mg/dL. Which of the following is the most appropriate intervention?",
+   "options": [
+    "Long-term ciprofloxacin",
+    "Monthly live-attenuated vaccines",
+    "Splenectomy",
+    "Immediate CLL treatment with FCR",
+    "Intravenous immunoglobulin replacement"
+   ],
+   "answer": 4,
+   "explain": "IVIG reduces minor and moderate bacterial infections and is indicated for hypogammaglobulinemia with recurrent infections, serious infection or IgG <300–500 mg/dL. It doesn't improve survival. (A: Antibiotic prophylaxis doesn't replace immunoglobulin.) (B: Live vaccines should be avoided.) (C: Splenectomy raises infection risk.) (D: FCR adds immunosuppression and isn't indicated for infections.) Source: Ch 0112, Infections"
+  },
+  {
+   "q": "A 62-year-old man with CLL asks about vaccinations. Which vaccine type should be avoided?",
+   "options": [
+    "Inactivated influenza vaccine",
+    "Recombinant zoster vaccine",
+    "20-valent pneumococcal conjugate vaccine",
+    "Live-attenuated vaccines",
+    "COVID-19 mRNA vaccine"
+   ],
+   "answer": 3,
+   "explain": "Live vaccines should be avoided in CLL because of a small risk of viral reactivation in an immunocompromised host. Inactivated influenza, recombinant zoster, pneumococcal (PCV20), COVID-19 and RSV vaccines are recommended, ideally before therapy. (A: This vaccine is recommended.) (B: This vaccine is recommended.) (C: This vaccine is recommended.) (E: This vaccine is recommended.) Source: Ch 0112, Infections"
+  },
+  {
+   "q": "A 70-year-old man with CLL that doesn't yet need therapy asks what cancer prevention measures are specifically important because of his CLL. Which of the following is most appropriate?",
+   "options": [
+    "Yearly skin examination and sun protection",
+    "Annual whole-body PET-CT",
+    "Screening colonoscopy every year",
+    "Stop age-appropriate screening at 70",
+    "Monthly CBC as cancer screening"
+   ],
+   "answer": 0,
+   "explain": "CLL patients have about 3 times the cancer risk, with skin cancers 8–15 times more common and more aggressive. Counsel sunscreen use and do skin exams at least yearly. (B: There's no indication for routine PET.) (C: Annual colonoscopy isn't specifically recommended.) (D: Screening may be extended beyond 70–75 in CLL.) (E: A CBC doesn't screen for solid cancers.) Source: Ch 0112, Secondary Malignancies"
+  },
+  {
+   "q": "A 74-year-old woman with CLL progressed on ibrutinib and later on venetoclax plus obinutuzumab. Sequencing shows a BTK C481S mutation. Which of the following is the most appropriate next targeted therapy?",
+   "options": [
+    "Zanubrutinib",
+    "Imatinib",
+    "Acalabrutinib",
+    "Chlorambucil",
+    "Pirtobrutinib"
+   ],
+   "answer": 4,
+   "explain": "Resistance to covalent BTK inhibitors is mainly the BTK C481S binding-site mutation. The noncovalent inhibitor pirtobrutinib overcomes it and is approved after both BTK and BCL2 inhibitors (ORR 82%). (A: Covalent BTK inhibitors share the C481S resistance.) (B: Imatinib targets BCR-ABL.) (C: Covalent BTK inhibitors share the C481S resistance.) (D: Chlorambucil is ineffective here.) Source: Ch 0112, Noncovalent Inhibitors of BTK"
+  }
+ ]
+},
 ];
