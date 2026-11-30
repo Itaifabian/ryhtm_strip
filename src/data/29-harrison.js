@@ -16478,4 +16478,2788 @@ const HARRISON_TOPICS = [
   }
  ]
 },
+{
+ "id": "harrison-ch0123-antiplatelet-anticoagulant-and-fibrinolytic-drugs",
+ "name": "Antiplatelet, Anticoagulant, and Fibrinolytic Drugs (Harrison Ch 123)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 123: Antiplatelet, Anticoagulant, and Fibrinolytic Drugs.",
+ "chapter": "Hematology",
+ "flashcards": [
+  {
+   "front": "Composition of arterial vs venous thrombi and the drug class each favors?",
+   "back": "Arterial: platelet-rich (white) -> antiplatelets; venous: fibrin and red cells (red) -> anticoagulants"
+  },
+  {
+   "front": "Aspirin mechanism?",
+   "back": "Irreversibly acetylates platelet COX-1, reducing thromboxane A2 (COX-2 also inhibited at ~1 g/d)"
+  },
+  {
+   "front": "Aspirin benefit in secondary prevention?",
+   "back": "25% reduction in CV death, MI or stroke"
+  },
+  {
+   "front": "When is aspirin used for primary prevention?",
+   "back": "Only if 10-yr CV risk is at least 1%/yr and bleeding risk is low"
+  },
+  {
+   "front": "Recommended aspirin dose and loading dose?",
+   "back": "75-100 mg daily for most indications; at least 160 mg when rapid inhibition is needed"
+  },
+  {
+   "front": "Aspirin major bleeding risk and effect of combination therapy?",
+   "back": "1-3%/yr; increased 2-3x with clopidogrel, ticagrelor or warfarin"
+  },
+  {
+   "front": "Does enteric-coated aspirin prevent GI side effects?",
+   "back": "No; PPI and H. pylori eradication reduce upper GI bleeding"
+  },
+  {
+   "front": "Aspirin allergy contraindication and risk groups?",
+   "back": "Bronchospasm (~0.3%); more common with asthma, nasal polyps, chronic rhinitis or chronic urticaria"
+  },
+  {
+   "front": "Causes of biochemical aspirin resistance?",
+   "back": "Poor compliance, reduced absorption, ibuprofen interaction, COX-2 overexpression"
+  },
+  {
+   "front": "Clopidogrel dosing and onset of loading dose?",
+   "back": "75 mg daily; load 300-600 mg gives ADP inhibition in 4-6 h"
+  },
+  {
+   "front": "DAPT duration after coronary stents?",
+   "back": "At least 4 weeks after bare-metal stent; at least 1 year after drug-eluting stent"
+  },
+  {
+   "front": "DAPT for minor noncardioembolic stroke/high-risk TIA?",
+   "back": "Clopidogrel or ticagrelor + aspirin for 21-30 days, then aspirin alone (up to 30% fewer events)"
+  },
+  {
+   "front": "Prasugrel contraindication and cautions?",
+   "back": "Contraindicated with prior stroke/TIA; avoid >75 yr; caution <60 kg or renal impairment"
+  },
+  {
+   "front": "Prasugrel dosing?",
+   "back": "Load 60 mg, then 10 mg daily (5 mg if >75 yr or <60 kg); reserved for PCI"
+  },
+  {
+   "front": "When to stop clopidogrel/prasugrel and ticagrelor before major surgery?",
+   "back": "Clopidogrel/prasugrel 5-7 days; ticagrelor at least 5 days"
+  },
+  {
+   "front": "CYP2C19 loss-of-function allele prevalence and implication?",
+   "back": "Up to 25% whites, 30% African Americans, 50% Asians; poor clopidogrel response -> use prasugrel or ticagrelor"
+  },
+  {
+   "front": "PPI and clopidogrel interaction?",
+   "back": "PPIs inhibit CYP2C19 and slightly reduce clopidogrel effect; clinical significance controversial"
+  },
+  {
+   "front": "Ticagrelor key properties?",
+   "back": "Reversible P2Y12 inhibitor, not a prodrug, CYP3A4 metabolized; load 180 mg then 90 mg bid; aspirin <=100 mg"
+  },
+  {
+   "front": "Ticagrelor side effects?",
+   "back": "Bleeding, dyspnea (up to 15%, mild, self-limited), asymptomatic ventricular pauses"
+  },
+  {
+   "front": "Platelet transfusion for bleeding on ticagrelor vs clopidogrel?",
+   "back": "Unlikely to help with ticagrelor (binds transfused platelets); may help with clopidogrel/prasugrel"
+  },
+  {
+   "front": "Cangrelor features?",
+   "back": "IV reversible P2Y12 inhibitor for PCI; half-life 3-5 min, offset within 1 h"
+  },
+  {
+   "front": "Transition from cangrelor to oral P2Y12 inhibitors?",
+   "back": "Ticagrelor anytime during infusion; clopidogrel 600 mg or prasugrel 60 mg only after cangrelor stops"
+  },
+  {
+   "front": "Dipyridamole mechanism and caution?",
+   "back": "Raises platelet cAMP (blocks adenosine reuptake, inhibits PDE); vasodilator, avoid in CAD"
+  },
+  {
+   "front": "Which GP IIb/IIIa antagonists need renal dose reduction?",
+   "back": "Eptifibatide (CrCl <50) and tirofiban (CrCl <30); abciximab not renally cleared"
+  },
+  {
+   "front": "Thrombocytopenia with GP IIb/IIIa antagonists?",
+   "back": "Immune; up to 5% with abciximab (~1% severe), ~1% with eptifibatide/tirofiban"
+  },
+  {
+   "front": "Vorapaxar mechanism and eligibility?",
+   "back": "Oral PAR-1 antagonist (half-life ~200 h); prior MI or PAD, age <75, no stroke/TIA/ICH, weight >60 kg"
+  },
+  {
+   "front": "Heparin mechanism and anti-Xa:IIa ratio?",
+   "back": "Pentasaccharide activates antithrombin; chains >=18 saccharides bridge thrombin; ratio 1:1"
+  },
+  {
+   "front": "Therapeutic heparin monitoring targets?",
+   "back": "aPTT 2-3x control or anti-Xa 0.3-0.7 U/mL"
+  },
+  {
+   "front": "Heparin resistance definition and management?",
+   "back": "Needing >35,000 U/d; monitor anti-Xa (high FVIII/fibrinogen shorten aPTT)"
+  },
+  {
+   "front": "Heparin nomograms for VTE vs ACS?",
+   "back": "VTE: 80 U/kg bolus + 18 U/kg/h; ACS: 70 U/kg + 12-15 U/kg/h"
+  },
+  {
+   "front": "Prophylactic heparin dose?",
+   "back": "5000 U SC two or three times daily, no monitoring"
+  },
+  {
+   "front": "Protamine dosing for heparin?",
+   "back": "1 mg per 100 U heparin; max 50 mg per dose; slow infusion (anaphylactoid risk)"
+  },
+  {
+   "front": "Long-term heparin bone effect?",
+   "back": "Osteoporosis with >1 month therapeutic dosing (up to 30%; vertebral fractures 2-3%)"
+  },
+  {
+   "front": "HIT pathogenesis?",
+   "back": "IgG against PF4-heparin complexes activates platelets via Fc receptors -> procoagulant microparticles"
+  },
+  {
+   "front": "HIT clinical features?",
+   "back": "Platelets <=100k or >=50% fall at day 5-14; UFH > LMWH; surgical, cancer, women; venous > arterial thrombosis"
+  },
+  {
+   "front": "Most specific HIT test?",
+   "back": "Serotonin release assay (ELISA is sensitive but nonspecific)"
+  },
+  {
+   "front": "HIT management steps?",
+   "back": "Stop all heparins; argatroban, bivalirudin, fondaparinux or rivaroxaban; no platelets; no warfarin until platelets recover; look for DVT"
+  },
+  {
+   "front": "Why not use LMWH in HIT?",
+   "back": "Most HIT antibodies cross-react with LMWH"
+  },
+  {
+   "front": "Vaccine-induced thrombotic thrombocytopenia?",
+   "back": "Adenoviral COVID vaccine, day 4-28; cerebral/splanchnic vein thrombosis; anti-PF4; IVIG, steroids, nonheparin anticoagulant"
+  },
+  {
+   "front": "LMWH advantages over heparin?",
+   "back": "90% SC bioavailability, longer half-life, predictable response, no routine monitoring, ~5x less HIT, less osteoporosis"
+  },
+  {
+   "front": "Indications for LMWH anti-Xa monitoring?",
+   "back": "CrCl <=30, obesity, pregnancy, mechanical valves in pregnancy, infants/children"
+  },
+  {
+   "front": "LMWH treatment doses for VTE?",
+   "back": "150-200 U/kg once daily or 100 U/kg twice daily"
+  },
+  {
+   "front": "Does protamine reverse LMWH?",
+   "back": "Partially: fully reverses anti-IIa but only partly anti-Xa activity"
+  },
+  {
+   "front": "Fondaparinux key features?",
+   "back": "Pentasaccharide, Xa only, half-life 17 h, renal (contraindicated CrCl <30), no HIT, no antidote"
+  },
+  {
+   "front": "Fondaparinux treatment dose for VTE?",
+   "back": "7.5 mg daily (5 mg if <50 kg, 10 mg if >100 kg); prophylaxis 2.5 mg"
+  },
+  {
+   "front": "Argatroban key features?",
+   "back": "Hepatic metabolism (use in renal failure), aPTT 1.5-3x (<=100 s), falsely raises INR"
+  },
+  {
+   "front": "Bivalirudin use?",
+   "back": "Short half-life (25 min) DTI; alternative to heparin in PCI; HIT patients needing PCI or bypass"
+  },
+  {
+   "front": "Warfarin mechanism?",
+   "back": "Inhibits VKORC1 -> undercarboxylated II, VII, IX, X and proteins C and S"
+  },
+  {
+   "front": "Why overlap warfarin with a parenteral anticoagulant?",
+   "back": "Early INR rise reflects FVII; antithrombotic effect needs FX (24 h) and prothrombin (72 h) to fall"
+  },
+  {
+   "front": "Warfarin-parenteral overlap rule?",
+   "back": "At least 5 days and until INR therapeutic for at least 2 consecutive days"
+  },
+  {
+   "front": "CYP2C9 variants and warfarin?",
+   "back": "*2/*3 reduce S-warfarin metabolism: lower dose, ~2x bleeding risk"
+  },
+  {
+   "front": "VKORC1 A haplotype effect on warfarin dose?",
+   "back": "25% lower (heterozygous), 50% lower (homozygous); most common in Asians"
+  },
+  {
+   "front": "Warfarin INR targets?",
+   "back": "2.0-3.0 for most; 2.5-3.5 for mechanical mitral, older ball-cage aortic, or mechanical valve with AF"
+  },
+  {
+   "front": "Warfarin high INR, no bleeding?",
+   "back": "INR 3.5-10: hold warfarin; INR >10: oral vitamin K 2.5-5 mg"
+  },
+  {
+   "front": "Warfarin with serious bleeding?",
+   "back": "Slow IV vitamin K 5-10 mg plus 4-factor PCC (faster than FFP)"
+  },
+  {
+   "front": "Bleeding on warfarin with therapeutic INR?",
+   "back": "Investigate for underlying lesion (GI or GU)"
+  },
+  {
+   "front": "Warfarin skin necrosis features and cause?",
+   "back": "Day 2-5, thighs/buttocks/breasts; protein C or S deficiency with rapid fall in protein C"
+  },
+  {
+   "front": "Warfarin skin necrosis treatment?",
+   "back": "Stop warfarin, vitamin K, heparin/LMWH; protein C concentrate (or FFP)"
+  },
+  {
+   "front": "Warfarin embryopathy?",
+   "back": "Nasal hypoplasia, stippled epiphyses (first trimester); CNS defects and fetal bleeding anytime"
+  },
+  {
+   "front": "Warfarin and breastfeeding?",
+   "back": "Safe (not in breast milk); DOACs should be avoided"
+  },
+  {
+   "front": "Warfarin target and monitoring in antiphospholipid syndrome?",
+   "back": "INR 2-3 is as effective as higher intensity; use factor X levels if lupus anticoagulant prolongs INR"
+  },
+  {
+   "front": "Procedures not requiring warfarin interruption?",
+   "back": "Dental cleaning, simple extraction, cataract surgery, skin biopsy"
+  },
+  {
+   "front": "Warfarin periprocedural management?",
+   "back": "Stop 5 days before; bridge with LMWH only if high thrombotic risk (mechanical valve); last LMWH 12-24 h before"
+  },
+  {
+   "front": "DOAC targets and renal excretion?",
+   "back": "Rivaroxaban/apixaban/edoxaban: Xa (25-35% renal); dabigatran: thrombin (80% renal, prodrug)"
+  },
+  {
+   "front": "When are DOACs not used in AF?",
+   "back": "Mechanical heart valves or severe rheumatic mitral valve disease"
+  },
+  {
+   "front": "Apixaban AF dose reduction criteria?",
+   "back": "2.5 mg bid if >=2 of: age >80, weight <60 kg, creatinine >1.5"
+  },
+  {
+   "front": "Which DOACs must be taken with food?",
+   "back": "Rivaroxaban 15/20 mg doses (absorption); dabigatran with food reduces dyspepsia"
+  },
+  {
+   "front": "All-oral DOAC regimens for VTE?",
+   "back": "Rivaroxaban 15 mg bid x21 d then 20 mg daily; apixaban 10 mg bid x7 d then 5 mg bid"
+  },
+  {
+   "front": "Which DOACs need parenteral lead-in for VTE?",
+   "back": "Dabigatran and edoxaban (at least 5 days LMWH first)"
+  },
+  {
+   "front": "Extended VTE prevention doses after 6 months?",
+   "back": "Apixaban 2.5 mg bid or rivaroxaban 10 mg daily"
+  },
+  {
+   "front": "Thromboprophylaxis duration after arthroplasty?",
+   "back": "About 30 days after hip, 10-14 days after knee replacement"
+  },
+  {
+   "front": "Lab tests for DOAC activity?",
+   "back": "PT for rivaroxaban/edoxaban; aPTT for dabigatran; anti-Xa assay needed for apixaban"
+  },
+  {
+   "front": "DOAC vs warfarin bleeding profile?",
+   "back": "Less intracranial bleeding; more GI bleeding with high-dose dabigatran, rivaroxaban, edoxaban"
+  },
+  {
+   "front": "DOAC hold before moderate/high bleeding-risk procedures?",
+   "back": "1-2 days (longer if renal impairment)"
+  },
+  {
+   "front": "DOAC bleeding: role of vitamin K and charcoal?",
+   "back": "Vitamin K no benefit; charcoal if ingested within 4 h"
+  },
+  {
+   "front": "Dabigatran reversal agent?",
+   "back": "Idarucizumab 5 g IV (antibody fragment)"
+  },
+  {
+   "front": "Factor Xa inhibitor reversal options?",
+   "back": "Andexanet alfa (also reverses heparin); 4F-PCC 25-50 U/kg if unavailable; then aPCC or rFVIIa"
+  },
+  {
+   "front": "DOACs in pregnancy?",
+   "back": "Contraindicated (cross placenta); contraception needed"
+  },
+  {
+   "front": "Regulators of fibrinolysis?",
+   "back": "PAI-1 inhibits plasminogen activators; alpha2-antiplasmin inhibits plasmin"
+  },
+  {
+   "front": "Fibrin-specific vs nonspecific fibrinolytics?",
+   "back": "Specific: alteplase, tenecteplase, reteplase; nonspecific: streptokinase, anistreplase, urokinase"
+  },
+  {
+   "front": "Streptokinase adverse effects?",
+   "back": "Antibodies reduce efficacy, allergy ~5%, hypotension (bradykinin) treated with leg elevation, fluids, low-dose pressors"
+  },
+  {
+   "front": "Tenecteplase advantages?",
+   "back": "Single bolus, more fibrin-specific, PAI-1 resistant; similar mortality to tPA, fewer noncerebral bleeds"
+  },
+  {
+   "front": "Alteplase dosing for MI/stroke?",
+   "back": "IV infusion over 60-90 min, total usually 90-100 mg"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 66-year-old man on unfractionated heparin for postoperative DVT has a platelet count fall from 240,000 to 95,000/μL on day 7. The left leg is swelling more. A PF4-heparin ELISA is positive. Which of the following is the most appropriate next step?",
+   "options": [
+    "Switch to enoxaparin and transfuse platelets",
+    "Continue heparin and start warfarin",
+    "Stop all heparin and start argatroban",
+    "Stop heparin and give no anticoagulation until platelets recover",
+    "Give protamine sulfate and observe"
+   ],
+   "answer": 2,
+   "explain": "HIT requires stopping all heparins and giving an alternative anticoagulant (argatroban, bivalirudin, fondaparinux or rivaroxaban) to treat or prevent thrombosis. (A: LMWH cross-reacts with HIT antibodies, and platelet transfusions aren't given.) (B: Warfarin shouldn't be given until platelets recover.) (D: Stopping heparin alone leaves the patient at high risk of thrombosis.) (E: Protamine doesn't treat HIT.) Source: Ch 0123, Thrombocytopenia (heparin); Tables 123-3 and 123-4"
+  },
+  {
+   "q": "A 72-year-old man with atrial fibrillation on warfarin has an INR of 6.2 on routine testing. He has no bleeding and feels well. Which of the following is the most appropriate management?",
+   "options": [
+    "Withhold warfarin until the INR returns to the therapeutic range",
+    "Give 4-factor prothrombin complex concentrate",
+    "Give IV vitamin K 10 mg",
+    "Transfuse fresh-frozen plasma",
+    "Continue warfarin at the same dose and recheck in 4 weeks"
+   ],
+   "answer": 0,
+   "explain": "In asymptomatic patients with an INR between 3.5 and 10, warfarin is withheld until the INR returns to the therapeutic range. (B: PCC is for serious bleeding.) (C: IV vitamin K is for serious bleeding; oral vitamin K is reserved for INR >10.) (D: FFP is slower than PCC and not indicated here.) (E: Continuing the same dose ignores a supratherapeutic INR.) Source: Ch 0123, Warfarin — Bleeding"
+  },
+  {
+   "q": "A 58-year-old woman with a history of a transient ischemic attack 2 years ago presents with an NSTEMI and is going for PCI. Which P2Y12 inhibitor is contraindicated in her?",
+   "options": [
+    "Clopidogrel",
+    "Ticagrelor",
+    "Cangrelor",
+    "All P2Y12 inhibitors equally",
+    "Prasugrel"
+   ],
+   "answer": 4,
+   "explain": "Prasugrel caused more fatal and life-threatening bleeding and is contraindicated in patients with prior stroke or TIA. (A: Clopidogrel isn't contraindicated by prior TIA.) (B: Ticagrelor isn't contraindicated by prior TIA.) (C: Cangrelor isn't contraindicated by prior TIA.) (D: The contraindication is specific to prasugrel.) Source: Ch 0123, Thienopyridines — Indications"
+  },
+  {
+   "q": "A 64-year-old man started ticagrelor and aspirin after PCI for an acute coronary syndrome. Three days later he reports mild breathlessness at rest with a normal exam, oxygen saturation, ECG and chest radiograph. Which of the following is the most likely explanation?",
+   "options": [
+    "Bronchospasm from aspirin allergy",
+    "A common, usually self-limited side effect of ticagrelor",
+    "Stent thrombosis",
+    "Pulmonary hemorrhage from dual antiplatelet therapy",
+    "Heparin-induced thrombocytopenia"
+   ],
+   "answer": 1,
+   "explain": "Dyspnea occurs in up to 15% of patients on ticagrelor, usually soon after starting. It is typically mild and self-limited. (A: Aspirin-induced bronchospasm would cause wheeze and abnormal findings.) (C: Stent thrombosis presents as ACS with ECG changes.) (D: A normal exam and chest film argue against hemorrhage.) (E: HIT causes thrombocytopenia and thrombosis, not isolated dyspnea.) Source: Ch 0123, Ticagrelor — Side Effects"
+  },
+  {
+   "q": "A 70-year-old man taking dabigatran for atrial fibrillation presents with a large GI bleed and hypotension despite fluids and transfusion. His last dose was 3 hours ago. Which of the following is the most appropriate specific reversal agent?",
+   "options": [
+    "Andexanet alfa",
+    "IV vitamin K",
+    "Protamine sulfate",
+    "Idarucizumab",
+    "Fresh-frozen plasma alone"
+   ],
+   "answer": 3,
+   "explain": "Idarucizumab, an antibody fragment, binds dabigatran almost irreversibly. It is licensed for life-threatening bleeding or urgent surgery (5 g IV). (A: Andexanet reverses factor Xa inhibitors, not dabigatran.) (B: Vitamin K has no effect on DOACs.) (C: Protamine reverses heparin.) (E: FFP alone doesn't reverse dabigatran.) Source: Ch 0123, Direct Oral Anticoagulants — Management of Bleeding"
+  },
+  {
+   "q": "A 34-year-old woman with a mechanical mitral valve on warfarin learns she is 6 weeks pregnant. Which of the following is the most appropriate anticoagulation plan?",
+   "options": [
+    "Switch to LMWH with anti–factor Xa monitoring",
+    "Continue warfarin throughout pregnancy",
+    "Switch to apixaban",
+    "Stop anticoagulation until the second trimester",
+    "Switch to aspirin alone"
+   ],
+   "answer": 0,
+   "explain": "Warfarin crosses the placenta (embryopathy, CNS defects, fetal bleeding). LMWH is used in pregnancy, with anti-Xa monitoring for mechanical valves because dose needs change. (B: Warfarin is contraindicated in pregnancy.) (C: DOACs cross the placenta and are contraindicated.) (D: A mechanical valve can't go unanticoagulated.) (E: Aspirin alone isn't adequate for a mechanical valve.) Source: Ch 0123, Warfarin — Pregnancy; LMWH — Monitoring"
+  },
+  {
+   "q": "A 52-year-old woman with a newly diagnosed proximal DVT is started on warfarin and enoxaparin. On day 4 her INR is 2.3. When can enoxaparin be stopped?",
+   "options": [
+    "Today, because the INR is therapeutic",
+    "Once the INR exceeds 3.0",
+    "After at least 5 days of overlap and once the INR has been therapeutic for at least 2 consecutive days",
+    "After 10 days, regardless of INR",
+    "Enoxaparin should be continued indefinitely with warfarin"
+   ],
+   "answer": 2,
+   "explain": "The early INR rise reflects falling factor VII. Factor X and prothrombin fall more slowly, so parenteral therapy continues for at least 5 days and until the INR has been therapeutic for 2 consecutive days. (A: Stopping today is too early.) (B: The target INR is 2–3, not above 3.) (D: Overlap depends on both duration and INR, not a fixed 10 days.) (E: Indefinite overlap isn't needed.) Source: Ch 0123, Warfarin — Dosing"
+  },
+  {
+   "q": "A 45-year-old woman with known protein C deficiency is started on warfarin alone for a DVT. On day 3 she develops painful, well-demarcated erythematous lesions on her thighs and breasts that become necrotic centrally. Which of the following is the best explanation?",
+   "options": [
+    "Heparin-induced thrombocytopenia",
+    "Warfarin allergy (drug eruption)",
+    "Calciphylaxis",
+    "Cholesterol emboli",
+    "A rapid fall in protein C before factor X and prothrombin fall"
+   ],
+   "answer": 4,
+   "explain": "Warfarin-induced skin necrosis occurs 2–5 days after starting warfarin in people with protein C or S deficiency. Protein C falls before the antithrombotic effect (lower FX and prothrombin), causing microvascular thrombosis. (A: She received no heparin.) (B: A drug eruption doesn't produce demarcated necrosis with microvascular thrombi.) (C: Calciphylaxis is seen in ESRD, not acutely after warfarin.) (D: Cholesterol emboli follow vascular procedures.) Source: Ch 0123, Warfarin — Skin Necrosis"
+  },
+  {
+   "q": "A 76-year-old man in the ICU is on unfractionated heparin for PE and needs 40,000 units/day without reaching a therapeutic aPTT. His fibrinogen and factor VIII levels are high (acute-phase response). Which of the following is the most appropriate next step?",
+   "options": [
+    "Switch to warfarin alone",
+    "Monitor with anti–factor Xa levels",
+    "Keep raising the heparin dose until the aPTT is therapeutic",
+    "Add aspirin",
+    "Switch to dabigatran immediately"
+   ],
+   "answer": 1,
+   "explain": "Heparin resistance (>35,000 U/d) is often a dissociation: high acute-phase FVIII and fibrinogen shorten the aPTT, but the anti-Xa level is therapeutic. Anti-Xa monitoring is preferred. (A: Warfarin alone isn't appropriate for acute PE.) (C: Escalating the dose risks overdose.) (D: Aspirin isn't the fix.) (E: There's no reason for an abrupt switch.) Source: Ch 0123, Heparin — Monitoring the Anticoagulant Effect"
+  },
+  {
+   "q": "A 60-year-old woman with end-stage renal disease on hemodialysis develops HIT with thrombosis. Which alternative anticoagulant is most appropriate because it isn't renally cleared?",
+   "options": [
+    "Fondaparinux",
+    "Enoxaparin",
+    "Bivalirudin",
+    "Argatroban",
+    "Dabigatran"
+   ],
+   "answer": 3,
+   "explain": "Argatroban is metabolized in the liver. It is most useful in HIT with severe kidney disease, unlike fondaparinux and bivalirudin. (A: Fondaparinux is renally cleared and contraindicated when CrCl is <30.) (B: LMWH cross-reacts with HIT antibodies.) (C: Bivalirudin is partly renal.) (E: Dabigatran is 80% renally excreted.) Source: Ch 0123, Argatroban; Table 123-7"
+  },
+  {
+   "q": "A 68-year-old woman taking apixaban for atrial fibrillation is scheduled for a colonoscopy with possible polypectomy (moderate bleeding risk). Her renal function is normal. Which of the following is the most appropriate periprocedural plan?",
+   "options": [
+    "Continue apixaban without interruption",
+    "Stop apixaban 2 weeks before and bridge with enoxaparin",
+    "Switch to warfarin 5 days before the procedure",
+    "Give andexanet alfa immediately before the procedure",
+    "Hold apixaban for 1–2 days before the procedure"
+   ],
+   "answer": 4,
+   "explain": "DOACs are held for 1–2 days before procedures with moderate or high bleeding risk (longer if renal function is impaired). Their rapid offset makes bridging unnecessary. (A: A moderate-risk procedure needs interruption.) (B: Bridging isn't needed with a DOAC.) (C: Switching to warfarin is unnecessary.) (D: Andexanet is for life-threatening bleeding.) Source: Ch 0123, Direct Oral Anticoagulants — Periprocedural Management"
+  },
+  {
+   "q": "A 59-year-old man with an acute STEMI receives streptokinase. During the infusion his blood pressure falls to 84/50 mmHg without signs of bleeding or anaphylaxis. Which of the following is the most appropriate management?",
+   "options": [
+    "Leg elevation and IV fluids, with low-dose vasopressor if needed",
+    "Stop the infusion and give protamine",
+    "Give tranexamic acid",
+    "Give epinephrine and high-dose steroids",
+    "Switch to a second dose of streptokinase"
+   ],
+   "answer": 0,
+   "explain": "Transient hypotension is common with streptokinase (plasmin-mediated bradykinin release). It usually responds to leg elevation, IV fluids and low-dose vasopressors. (B: Protamine reverses heparin.) (C: There's no bleeding.) (D: There's no anaphylaxis.) (E: Re-dosing makes no sense.) Source: Ch 0123, Streptokinase"
+  },
+  {
+   "q": "A 55-year-old man of East Asian ancestry with a CYP2C19 loss-of-function allele (*2/*2) has an ACS and is going for PCI. Which statement about antiplatelet choice is most accurate?",
+   "options": [
+    "Clopidogrel at standard doses is preferred",
+    "Doubling the aspirin dose overcomes the problem",
+    "Prasugrel or ticagrelor is a better choice than clopidogrel",
+    "A proton pump inhibitor will improve clopidogrel activation",
+    "Dipyridamole plus aspirin is the preferred alternative"
+   ],
+   "answer": 2,
+   "explain": "Carriers of the CYP2C19 loss-of-function allele (up to 50% of Asians) activate clopidogrel poorly and have more CV events. CYP2C19 matters less for prasugrel, and ticagrelor isn't a prodrug. (A: Standard clopidogrel works poorly in these patients.) (B: Aspirin dose doesn't address P2Y12.) (D: PPIs inhibit CYP2C19, making it worse.) (E: Dipyridamole isn't used for ACS/PCI.) Source: Ch 0123, Thienopyridine Resistance"
+  },
+  {
+   "q": "A 47-year-old woman with heparin-treated VTE has major bleeding 1 hour after an IV bolus of 5000 units of unfractionated heparin. What dose of protamine sulfate will neutralize this bolus?",
+   "options": [
+    "5 mg",
+    "50 mg",
+    "100 mg",
+    "500 mg",
+    "Protamine does not reverse unfractionated heparin"
+   ],
+   "answer": 1,
+   "explain": "About 1 mg of protamine neutralizes 100 units of heparin, so 5000 U needs ~50 mg (also the 50 mg per-dose maximum). (A: 5 mg is too little.) (C: 100 mg exceeds the per-dose maximum.) (D: 500 mg exceeds the per-dose maximum.) (E: Protamine fully reverses UFH (only partly LMWH).) Source: Ch 0123, Heparin — Bleeding"
+  },
+  {
+   "q": "A 79-year-old woman, 55 kg, with a serum creatinine of 1.7 mg/dL, is starting apixaban for nonvalvular atrial fibrillation. Which dose is appropriate?",
+   "options": [
+    "5 mg twice daily",
+    "10 mg twice daily for 7 days, then 5 mg twice daily",
+    "20 mg once daily with food",
+    "2.5 mg twice daily",
+    "Apixaban is contraindicated; use warfarin"
+   ],
+   "answer": 3,
+   "explain": "For AF, apixaban 5 mg bid drops to 2.5 mg bid with at least two \"ABC\" criteria (age >80, weight <60 kg, creatinine >1.5). She has two (weight and creatinine). (A: 5 mg bid is the unadjusted dose.) (B: 10 mg bid × 7 days is the VTE loading regimen.) (C: 20 mg once daily with food is rivaroxaban.) (E: Apixaban isn't contraindicated here.) Source: Ch 0123, Direct Oral Anticoagulants — Dosing"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0127-approach-to-the-acutely-ill-infected-febrile-patient",
+ "name": "Approach to the Acutely Ill Infected Febrile Patient (Harrison Ch 127)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 127: Approach to the Acutely Ill Infected Febrile Patient.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "Patients who may be afebrile despite serious infection?",
+   "back": "Elderly; uremia; cirrhosis; glucocorticoid or NSAID use"
+  },
+  {
+   "front": "Prognostic meaning of hypothermia in sepsis?",
+   "back": "High risk of organ failure and death; mortality falls as presenting temperature rises"
+  },
+  {
+   "front": "How many blood cultures for possible acute endocarditis?",
+   "back": "Three sets"
+  },
+  {
+   "front": "Blood smear indications in febrile patients?",
+   "back": "Malaria, babesiosis (quantify parasitemia), ehrlichiosis/anaplasmosis"
+  },
+  {
+   "front": "Suspected meningitis with focal signs or papilledema: order of steps?",
+   "back": "Blood cultures -> antibiotics (+ dexamethasone) -> imaging -> LP"
+  },
+  {
+   "front": "Yield of blood cultures when CSF culture is negative in meningitis?",
+   "back": "50-70%"
+  },
+  {
+   "front": "Infections where surgery supersedes other diagnostics?",
+   "back": "Necrotizing fasciitis and clostridial myonecrosis"
+  },
+  {
+   "front": "Dexamethasone timing in bacterial meningitis?",
+   "back": "Before or with first antibiotic dose (10 mg q6h x4 days); not for Listeria"
+  },
+  {
+   "front": "Infections where glucocorticoids may be harmful?",
+   "back": "Cerebral malaria and viral hepatitis"
+  },
+  {
+   "front": "Empirical regimen for septic shock without focus?",
+   "back": "Vancomycin + piperacillin-tazobactam or cefepime (extended infusion); carbapenem/aminoglycoside if high MDR risk"
+  },
+  {
+   "front": "Vancomycin loading dose in critical illness?",
+   "back": "20-25 mg/kg; daptomycin is an alternative"
+  },
+  {
+   "front": "Overwhelming post-splenectomy infection: timing and main organism?",
+   "back": "Median 4-6 yr after splenectomy, lifelong risk; S. pneumoniae 40-70%"
+  },
+  {
+   "front": "Other organisms causing severe sepsis in asplenia?",
+   "back": "H. influenzae, N. meningitidis, Capnocytophaga, Babesia, Plasmodium, E. coli, S. aureus"
+  },
+  {
+   "front": "Post-splenectomy sepsis empirical therapy?",
+   "back": "Ceftriaxone + vancomycin"
+  },
+  {
+   "front": "Babesiosis vector, co-infections and high-risk hosts?",
+   "back": "Ixodes scapularis (also Lyme, Anaplasma); asplenia, age >60, HIV, malignancy"
+  },
+  {
+   "front": "Babesiosis treatment?",
+   "back": "Atovaquone + azithromycin; severe nonresponse: clindamycin + quinine; consider doxycycline for co-infection"
+  },
+  {
+   "front": "Babesia divergens vs B. microti?",
+   "back": "B. divergens (Europe) more fulminant: hemolysis, renal failure, up to 40% mortality"
+  },
+  {
+   "front": "Tularemia exposures?",
+   "back": "Wild rabbits, ticks, horse/deer flies; typhoidal form >30% mortality"
+  },
+  {
+   "front": "Petechiae limited to SVC distribution?",
+   "back": "Rarely associated with severe disease"
+  },
+  {
+   "front": "Meningococcemia rash evolution?",
+   "back": "Pink blanching maculopapular -> petechiae at ankles, wrists, axillae, conjunctivae, pressure points -> purpura"
+  },
+  {
+   "front": "Fulminant meningococcemia frequency and mortality?",
+   "back": "10-20% of cases; 50-60% die; survivors may need amputation"
+  },
+  {
+   "front": "Household contact risk of meningococcal disease?",
+   "back": "400-800 times the general population"
+  },
+  {
+   "front": "Meningococcal contact prophylaxis?",
+   "back": "Ciprofloxacin 500 mg once, rifampin 600 mg q12h x2 days, or ceftriaxone"
+  },
+  {
+   "front": "Meningococcal vaccine schedule?",
+   "back": "MenACWY at 11-12 yr with booster at 16; MenB for high risk >=10 yr and optionally ages 16-23"
+  },
+  {
+   "front": "Pre-hospital antibiotics in suspected meningococcemia?",
+   "back": "Office antibiotics before transfer may improve prognosis"
+  },
+  {
+   "front": "RMSF rash pattern?",
+   "back": "Wrists and ankles -> legs and trunk -> palms/soles late; 10-15% never get a rash"
+  },
+  {
+   "front": "RMSF mortality with delayed vs early treatment?",
+   "back": "20-35% if delayed vs ~4% with doxycycline within 5 days"
+  },
+  {
+   "front": "Rickettsial disease treatment in children?",
+   "back": "Doxycycline (treatment of choice for adults and children)"
+  },
+  {
+   "front": "Empirical therapy when both RMSF and meningococcemia are possible?",
+   "back": "Ceftriaxone + doxycycline"
+  },
+  {
+   "front": "Scrub typhus features?",
+   "back": "Orientia, chiggers, Southeast Asia/W Pacific; eschar; severe: doxycycline + azithromycin"
+  },
+  {
+   "front": "Epidemic typhus setting?",
+   "back": "Rickettsia prowazekii via lice; war, refugee camps, poverty, disasters"
+  },
+  {
+   "front": "Purpura fulminans organisms?",
+   "back": "Mainly N. meningitidis; in asplenia S. pneumoniae, H. influenzae, S. aureus"
+  },
+  {
+   "front": "Ecthyma gangrenosum lesion and hosts?",
+   "back": "Hemorrhagic vesicle with erythematous rim and central necrosis; P. aeruginosa; neutropenia, burns, hypogammaglobulinemia"
+  },
+  {
+   "front": "Vibrio vulnificus risk and presentation?",
+   "back": "Raw oysters/seawater in liver disease, iron overload, alcohol; sepsis with hemorrhagic leg bullae"
+  },
+  {
+   "front": "Vibrio vulnificus treatment?",
+   "back": "Fluoroquinolone +/- cephalosporin, or tetracycline-containing regimen"
+  },
+  {
+   "front": "Capnocytophaga canimorsus?",
+   "back": "Dog bite in asplenic or cirrhotic patient -> septic shock, DIC, gangrene"
+  },
+  {
+   "front": "TSS rash and early clue?",
+   "back": "Diffuse sunburn-like erythroderma desquamating at 1-2 wk; early renal failure may precede hypotension"
+  },
+  {
+   "front": "Staphylococcal vs streptococcal TSS?",
+   "back": "Staph: colonization (vaginal, wound), more erythroderma; strep: soft tissue infection, more bacteremia, higher mortality"
+  },
+  {
+   "front": "TSS mortality by type?",
+   "back": "Menstrual 5%, nonmenstrual 10-15%, streptococcal 30-70%, obstetric C. sordellii up to 90%"
+  },
+  {
+   "front": "Clostridium sordellii TSS?",
+   "back": "Postpartum or black-tar heroin; typically afebrile; very high mortality"
+  },
+  {
+   "front": "Empirical TSS therapy?",
+   "back": "Vancomycin + clindamycin; debride source; IVIG in severe cases"
+  },
+  {
+   "front": "Dengue severe disease triad?",
+   "back": "Hemorrhagic manifestations, plasma leakage, platelets <100,000"
+  },
+  {
+   "front": "Ebola incubation and fatality?",
+   "back": "2-21 days (most within 9); ~50% case fatality; volume replacement key"
+  },
+  {
+   "front": "Necrotizing fasciitis early clue?",
+   "back": "Severe pain and fever out of proportion to mild erythema and edema"
+  },
+  {
+   "front": "Necrotizing fasciitis skin progression?",
+   "back": "Blue-gray patches ~36 h, bullae and necrosis at 3-5 days; decreasing pain is ominous"
+  },
+  {
+   "front": "Gas in necrotizing fasciitis?",
+   "back": "Mixed aerobic/anaerobic flora, not group A streptococcus"
+  },
+  {
+   "front": "Necrotizing fasciitis empirical therapy?",
+   "back": "Vancomycin + piperacillin-tazobactam + clindamycin plus urgent surgery"
+  },
+  {
+   "front": "Clostridial myonecrosis signs?",
+   "back": "Bronze-brown skin, serosanguineous bullae with sweet/mousy odor, crepitus, toxicity out of proportion"
+  },
+  {
+   "front": "Spontaneous clostridial myonecrosis?",
+   "back": "C. septicum or C. tertium with underlying malignancy; >65% mortality"
+  },
+  {
+   "front": "Clostridial myonecrosis treatment?",
+   "back": "Penicillin + clindamycin plus urgent surgery"
+  },
+  {
+   "front": "Adult bacterial meningitis organisms?",
+   "back": "S. pneumoniae 30-60%, N. meningitidis 10-35%; Listeria with impaired cell-mediated immunity"
+  },
+  {
+   "front": "Papilledema at presentation of meningitis suggests?",
+   "back": "Another diagnosis such as an intracranial mass lesion"
+  },
+  {
+   "front": "Effect of treatment delay in bacterial meningitis?",
+   "back": "Odds of unfavorable outcome may rise 30% per hour"
+  },
+  {
+   "front": "Empirical meningitis regimen for age >50?",
+   "back": "Ceftriaxone + vancomycin + ampicillin (Listeria)"
+  },
+  {
+   "front": "Subdural empyema source and organisms?",
+   "back": "Paranasal sinuses (60-70%); microaerophilic streptococci and staphylococci; 75% focal signs"
+  },
+  {
+   "front": "Septic cavernous sinus thrombosis?",
+   "back": "After facial/sphenoid sinus infection; 70% staph; unilateral then bilateral periorbital edema, ptosis, proptosis, ophthalmoplegia"
+  },
+  {
+   "front": "Brain abscess presentation?",
+   "back": "Half afebrile; headache/altered mental status 70%, focal signs 50%, papilledema 25%"
+  },
+  {
+   "front": "Brain abscess empirical therapy?",
+   "back": "Vancomycin + metronidazole + ceftriaxone plus surgical evaluation"
+  },
+  {
+   "front": "Cerebral malaria features and treatment?",
+   "back": "P. falciparum; symmetric encephalopathy, seizures, rare meningismus; IV artesunate, avoid steroids"
+  },
+  {
+   "front": "Spinal epidural abscess presentation and organism?",
+   "back": "Fever, focal spinal tenderness, back pain; staphylococci (hematogenous)"
+  },
+  {
+   "front": "Spinal epidural abscess poor prognostic factors?",
+   "back": "MRSA, higher vertebral level, dorsal location, neurologic deficit at presentation"
+  },
+  {
+   "front": "Lemierre syndrome?",
+   "back": "Septic jugular thrombophlebitis from Fusobacterium necrophorum with septic lung emboli"
+  },
+  {
+   "front": "Rhinocerebral mucormycosis signs?",
+   "back": "Diabetes/immunosuppression; black necrotic turbinates or palate lesion respecting midline, proptosis, chemosis"
+  },
+  {
+   "front": "Acute endocarditis complications?",
+   "back": "Rapid aortic valve destruction -> pulmonary edema; septal abscess -> heart block; major emboli"
+  },
+  {
+   "front": "Inhalational anthrax imaging?",
+   "back": "Mediastinal widening, pulmonary infiltrates, pleural effusions; hemorrhagic meningitis in 38%"
+  },
+  {
+   "front": "Hantavirus pulmonary syndrome features and management?",
+   "back": "Rodent exposure, Southwest U.S.; early thrombocytopenia; myocardial depression and capillary leak; careful fluids, pressors, ECMO"
+  },
+  {
+   "front": "COVID-19 inpatient therapy?",
+   "back": "Dexamethasone 6 mg for hypoxemia; IL-6 inhibitor if rapidly rising O2 needs; no routine antibacterials"
+  },
+  {
+   "front": "MERS features?",
+   "back": "Camel exposure, Arabian Peninsula; inefficient transmission; ~35% mortality"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 24-year-old man has fever, severe headache and confusion. On exam he is drowsy with nuchal rigidity and papilledema. Which of the following is the most appropriate sequence of management?",
+   "options": [
+    "Lumbar puncture, then CT head, then antibiotics",
+    "Blood cultures, then dexamethasone and empirical antibiotics, then CT head before lumbar puncture",
+    "CT head, then lumbar puncture, then antibiotics once CSF results return",
+    "Empirical antibiotics, then dexamethasone 6 hours later",
+    "Lumbar puncture immediately, as papilledema rules out meningitis"
+   ],
+   "answer": 1,
+   "explain": "With depressed mental status or papilledema, imaging should precede LP (herniation risk), but blood cultures are drawn and antibiotics given before imaging. Dexamethasone must be given before or with the first antibiotic dose. (A: LP before imaging risks herniation with papilledema.) (C: Delaying antibiotics for CSF results worsens outcomes.) (D: Dexamethasone given hours after antibiotics is unlikely to help.) (E: Papilledema suggests an intracranial lesion; it doesn't rule out meningitis.) Source: Ch 0127, Diagnostic Workup; Bacterial Meningitis"
+  },
+  {
+   "q": "A 35-year-old woman develops fever, vomiting, diarrhea, confusion and a diffuse sunburn-like rash during menses. Blood pressure is 78/40 mmHg and creatinine is rising. A retained tampon is found. In addition to removing the tampon and giving fluids, which antibiotic regimen is most appropriate?",
+   "options": [
+    "Ceftriaxone alone",
+    "Doxycycline alone",
+    "Piperacillin-tazobactam alone",
+    "Vancomycin plus clindamycin",
+    "Metronidazole plus ciprofloxacin"
+   ],
+   "answer": 3,
+   "explain": "TSS is treated with vancomycin plus clindamycin, switching to penicillin or oxacillin once susceptibility is known. Clindamycin improves outcomes; the source is debrided or removed, and IVIG can be used in severe cases. (A: Ceftriaxone alone lacks antitoxin and MRSA coverage.) (B: Doxycycline is for rickettsiae.) (C: Pip-tazo alone lacks antitoxin and MRSA coverage.) (E: Metronidazole/ciprofloxacin don't target staph or strep TSS.) Source: Ch 0127, Erythroderma; Table 127-1"
+  },
+  {
+   "q": "A 41-year-old man who had a splenectomy after trauma 6 years ago presents with 12 hours of fever and rigors, and now has hypotension and early purpura. Which organism is most likely?",
+   "options": [
+    "Streptococcus pneumoniae",
+    "Pseudomonas aeruginosa",
+    "Listeria monocytogenes",
+    "Bartonella henselae",
+    "Enterococcus faecalis"
+   ],
+   "answer": 0,
+   "explain": "S. pneumoniae causes 40–70% of overwhelming post-splenectomy infections. Risk is lifelong (median 4–6 years after splenectomy). (B: Pseudomonas isn't the typical asplenia pathogen.) (C: Listeria isn't the typical asplenia pathogen.) (D: Bartonella isn't the typical asplenia pathogen.) (E: Enterococcus isn't the typical asplenia pathogen.) Source: Ch 0127, Overwhelming Infection in Asplenic Patients"
+  },
+  {
+   "q": "A 9-year-old girl from North Carolina has had fever, headache and myalgias for 4 days after a camping trip. A blanching macular rash began on her wrists and ankles and is spreading to the trunk. Which of the following is the most appropriate treatment?",
+   "options": [
+    "Amoxicillin",
+    "Azithromycin",
+    "Ceftriaxone alone",
+    "Await serologic confirmation before treatment",
+    "Doxycycline"
+   ],
+   "answer": 4,
+   "explain": "Suspected RMSF calls for immediate doxycycline in adults and children. Mortality is 20–35% with delayed treatment vs ~4% when treated within 5 days. (A: Amoxicillin is ineffective against rickettsiae.) (B: Azithromycin isn't the RMSF treatment.) (C: Ceftriaxone alone is ineffective against rickettsiae.) (D: Waiting for serology increases mortality.) Source: Ch 0127, Rocky Mountain Spotted Fever; Table 127-1"
+  },
+  {
+   "q": "A 52-year-old man with alcoholic cirrhosis develops fever, hypotension and painful hemorrhagic bullae on both legs 24 hours after eating raw oysters in Louisiana. Which organism is most likely?",
+   "options": [
+    "Pasteurella multocida",
+    "Group A Streptococcus",
+    "Vibrio vulnificus",
+    "Aeromonas hydrophila from fresh water",
+    "Clostridium perfringens"
+   ],
+   "answer": 2,
+   "explain": "V. vulnificus causes sepsis with hemorrhagic bullae on the legs after eating raw shellfish (typically Gulf Coast oysters) in people with chronic liver disease. Mortality is 35–60%. (A: Pasteurella follows cat or dog bites.) (B: Group A strep has no seafood link.) (D: Aeromonas follows freshwater lacerations.) (E: C. perfringens follows trauma or surgery.) Source: Ch 0127, Other Infections Associated with Rash"
+  },
+  {
+   "q": "A 19-year-old college freshman living in a dormitory is admitted with meningococcemia. His roommate is well. Which of the following is the most appropriate action for the roommate?",
+   "options": [
+    "Observation only, with return precautions",
+    "A single dose of ciprofloxacin 500 mg",
+    "Meningococcal vaccine alone",
+    "A 10-day course of amoxicillin",
+    "Lumbar puncture to exclude early meningitis"
+   ],
+   "answer": 1,
+   "explain": "Close contacts of meningococcal disease need chemoprophylaxis with ciprofloxacin (single 500-mg dose), rifampin or ceftriaxone. Household-type contacts have 400–800× the risk. (A: Observation alone isn't enough.) (C: Vaccine alone doesn't give immediate protection.) (D: Amoxicillin isn't a prophylaxis regimen.) (E: LP isn't indicated in a well contact.) Source: Ch 0127, Meningococcemia; Table 127-1"
+  },
+  {
+   "q": "A 47-year-old man with diabetes has fever and severe pain in his thigh after a minor muscle strain. The skin shows only mild erythema and edema, but he is tachycardic and the pain is out of proportion to the exam. CK is elevated. Which of the following is the most important next step?",
+   "options": [
+    "MRI of the thigh before any other intervention",
+    "Oral cephalexin and outpatient follow-up",
+    "Doppler ultrasound for DVT",
+    "Hyperbaric oxygen therapy",
+    "Urgent surgical exploration with broad-spectrum antibiotics"
+   ],
+   "answer": 4,
+   "explain": "Pain and toxicity out of proportion to skin findings suggest necrotizing fasciitis or myonecrosis. Rapid surgical intervention supersedes other diagnostic or therapeutic steps. (A: Imaging shouldn't delay surgery.) (B: Oral therapy is inappropriate.) (C: A DVT workup misses the diagnosis.) (D: Hyperbaric oxygen shouldn't delay debridement.) Source: Ch 0127, Treatment; Necrotizing Fasciitis"
+  },
+  {
+   "q": "A 67-year-old man with fever, headache and confusion is diagnosed with bacterial meningitis. Which empirical regimen is most appropriate?",
+   "options": [
+    "Ceftriaxone plus vancomycin plus ampicillin, with dexamethasone given before or with the first antibiotic dose",
+    "Ceftriaxone plus vancomycin, with dexamethasone started after cultures return",
+    "Ampicillin alone",
+    "Vancomycin plus metronidazole",
+    "Ceftriaxone alone"
+   ],
+   "answer": 0,
+   "explain": "For adults >50 or with comorbidities, add ampicillin for Listeria to ceftriaxone plus vancomycin. Dexamethasone must be given before or with the first antibiotic dose. (B: Dexamethasone started late is unlikely to help.) (C: Ampicillin alone misses resistant pneumococci and meningococci.) (D: Vancomycin + metronidazole is a brain abscess combination (with ceftriaxone).) (E: Ceftriaxone alone misses resistant pneumococci and Listeria.) Source: Ch 0127, Bacterial Meningitis; Table 127-1"
+  },
+  {
+   "q": "A 30-year-old man returning from Ghana has fever, then seizures and coma. A blood smear shows Plasmodium falciparum with 8% parasitemia. Which of the following is the most appropriate management?",
+   "options": [
+    "Oral chloroquine",
+    "IV artesunate plus dexamethasone",
+    "Oral primaquine",
+    "IV artesunate, avoiding glucocorticoids",
+    "Mefloquine plus prednisone"
+   ],
+   "answer": 3,
+   "explain": "Cerebral malaria is treated with IV artesunate. Glucocorticoids are avoided because they are harmful in cerebral malaria. (A: Oral agents are inappropriate for comatose patients.) (B: Steroids are contraindicated.) (C: Primaquine is inappropriate here.) (E: Steroids are contraindicated, and mefloquine is oral.) Source: Ch 0127, Cerebral Malaria; Treatment (adjunctive therapies)"
+  },
+  {
+   "q": "A 58-year-old woman with acute myeloid leukemia and neutropenia after chemotherapy develops fever, hypotension and a painless lesion on her thigh: a hemorrhagic vesicle with an erythematous rim that has ulcerated with a black necrotic center. Which organism is most likely?",
+   "options": [
+    "Streptococcus pyogenes",
+    "Neisseria meningitidis",
+    "Pseudomonas aeruginosa",
+    "Rickettsia rickettsii",
+    "Vibrio vulnificus"
+   ],
+   "answer": 2,
+   "explain": "Ecthyma gangrenosum (hemorrhagic vesicles with a rim of erythema and central necrosis) is associated with P. aeruginosa septic shock. It is most common in neutropenia, burns and hypogammaglobulinemia. (A: Group A strep causes cellulitis or necrotizing fasciitis instead.) (B: Meningococcemia causes petechiae and purpura.) (D: RMSF causes petechiae and purpura.) (E: Vibrio follows seafood exposure in liver disease.) Source: Ch 0127, Ecthyma Gangrenosum"
+  },
+  {
+   "q": "A 61-year-old man had a splenectomy for ITP years ago. He presents in septic shock 2 days after being bitten by his dog. Which organism is most likely?",
+   "options": [
+    "Capnocytophaga canimorsus",
+    "Bartonella henselae",
+    "Francisella tularensis",
+    "Pseudomonas aeruginosa",
+    "Coxiella burnetii"
+   ],
+   "answer": 0,
+   "explain": "C. canimorsus causes septic shock, DIC and gangrene after dog bites in asplenic or cirrhotic patients. (B: Bartonella follows cat scratches and causes indolent disease.) (C: Tularemia comes from rabbits and ticks.) (D: Pseudomonas isn't linked to dog bites.) (E: Coxiella comes from livestock.) Source: Ch 0127, Other Infections Associated with Rash"
+  },
+  {
+   "q": "A 56-year-old woman with poorly controlled diabetes presents in diabetic ketoacidosis with facial pain, diplopia, proptosis and a black necrotic lesion on the hard palate that stops at the midline. Which of the following is the most appropriate management?",
+   "options": [
+    "IV vancomycin and ceftriaxone with outpatient ENT follow-up",
+    "Oral fluconazole",
+    "High-dose glucocorticoids for orbital inflammation",
+    "Biopsy and await results before treatment",
+    "Urgent surgical debridement plus antifungal therapy and correction of the ketoacidosis"
+   ],
+   "answer": 4,
+   "explain": "Rhinocerebral mucormycosis in diabetes needs rapid recognition, surgical intervention and antifungal therapy; mortality is 50–85% or higher. Uncontrolled diabetes is a negative prognostic factor. (A: Antibacterials miss the diagnosis.) (B: Fluconazole doesn't cover Mucorales.) (C: Steroids worsen the infection.) (D: Waiting for biopsy results loses time.) Source: Ch 0127, Rhinocerebral Mucormycosis"
+  },
+  {
+   "q": "A 72-year-old man presents with fever, severe midthoracic back pain and focal spinal tenderness 3 weeks after an epidural steroid injection. Which organism most commonly causes this condition?",
+   "options": [
+    "Mycobacterium tuberculosis",
+    "Staphylococcus species",
+    "Candida albicans",
+    "Streptococcus pneumoniae",
+    "Escherichia coli"
+   ],
+   "answer": 1,
+   "explain": "Spinal epidural abscesses usually arise by hematogenous seeding, with staphylococci the most common cause. Risks include diabetes, IVDU, and spinal procedures or epidural injections. (A: TB isn't the typical acute cause.) (C: Fungal abscess has been linked to contaminated glucocorticoid injections, but staph is most common overall.) (D: S. pneumoniae isn't the typical cause.) (E: E. coli isn't the typical cause.) Source: Ch 0127, Intracranial and Spinal Epidural Abscesses"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0129-immunization-principles-and-vaccine-use",
+ "name": "Immunization Principles and Vaccine Use (Harrison Ch 129)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 129: Immunization Principles and Vaccine Use.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "Herd immunity threshold for measles vs polio?",
+   "back": "Measles ~95%; polio ~80%"
+  },
+  {
+   "front": "Elimination vs eradication?",
+   "back": "Elimination: no indigenous transmission in an area; eradication: global, sustained without interventions"
+  },
+  {
+   "front": "Only vaccine-preventable human disease eradicated?",
+   "back": "Smallpox"
+  },
+  {
+   "front": "Diseases with indigenous transmission eliminated in the U.S.?",
+   "back": "Measles, rubella, poliomyelitis, diphtheria"
+  },
+  {
+   "front": "Where does wild poliovirus type 1 persist?",
+   "back": "Afghanistan and Pakistan (types 2 and 3 eradicated)"
+  },
+  {
+   "front": "Case of a disease targeted for elimination?",
+   "back": "Sentinel event; report promptly to public health"
+  },
+  {
+   "front": "Four causes of vaccine-preventable disease outbreaks with examples?",
+   "back": "Low coverage (measles), pathogen escape (non-vaccine pneumococci), waning immunity (pertussis), large inoculum (foodborne hepatitis A)"
+  },
+  {
+   "front": "Effect of pediatric pneumococcal conjugate vaccine?",
+   "back": "96% reduction in invasive disease in children <5 plus adult herd protection"
+  },
+  {
+   "front": "Examples of routine/risk-based ACIP recommendations?",
+   "back": "Recombinant zoster at >=50; hepatitis B for ages 19-59"
+  },
+  {
+   "front": "Examples of shared clinical decision-making vaccines?",
+   "back": "HPV at 27-45; MenB at 16-23"
+  },
+  {
+   "front": "Contraindication vs precaution?",
+   "back": "Contraindication: don't vaccinate (serious reaction risk); precaution: usually defer but may vaccinate if benefit outweighs risk"
+  },
+  {
+   "front": "Contraindication and precaution that apply to all vaccines?",
+   "back": "Contraindication: anaphylaxis to prior dose/component; precaution: moderate or severe acute illness"
+  },
+  {
+   "front": "Common conditions that are NOT contraindications?",
+   "back": "Mild illness with or without fever; mild-moderate local reaction to prior dose"
+  },
+  {
+   "front": "Latex allergy and vaccines?",
+   "back": "Only anaphylactic natural-rubber latex allergy matters; glove contact allergy is not a contraindication"
+  },
+  {
+   "front": "Vaccine components most likely to cause severe allergy?",
+   "back": "Egg protein, gelatin, yeast"
+  },
+  {
+   "front": "Egg allergy and influenza vaccine?",
+   "back": "Any licensed inactivated or recombinant influenza vaccine can be given regardless of severity"
+  },
+  {
+   "front": "Tdap-specific contraindication?",
+   "back": "Encephalopathy within 7 days of a pertussis-containing vaccine without other cause"
+  },
+  {
+   "front": "Td/Tdap precautions?",
+   "back": "GBS within 6 wk of tetanus dose; Arthus reaction (wait 10 yr); unstable neurologic disorder (Tdap)"
+  },
+  {
+   "front": "MMR contraindications?",
+   "back": "Pregnancy, severe immunodeficiency, gelatin/neomycin anaphylaxis, family history of congenital immunodeficiency unless verified"
+  },
+  {
+   "front": "MMR precautions?",
+   "back": "Antibody-containing blood product within 11 months; history of thrombocytopenia; need for TB testing"
+  },
+  {
+   "front": "Varicella vaccine precautions?",
+   "back": "Blood products within 11 months; acyclovir/famciclovir/valacyclovir within 24 h; aspirin use"
+  },
+  {
+   "front": "HPV vaccine contraindications?",
+   "back": "Yeast hypersensitivity; pregnancy (vaccinate after)"
+  },
+  {
+   "front": "LAIV contraindications?",
+   "back": "Pregnancy, immunosuppression, contact of BMT-unit patients, recent antivirals, CSF leak, cochlear implant, asplenia/sickle cell"
+  },
+  {
+   "front": "Antiviral windows before LAIV?",
+   "back": "Oseltamivir/zanamivir 48 h, peramivir 5 days, baloxavir 17 days"
+  },
+  {
+   "front": "Hepatitis B vaccines not recommended in pregnancy?",
+   "back": "Heplisav-B and PreHevbrio"
+  },
+  {
+   "front": "COVID-19 vaccine precautions?",
+   "back": "Nonsevere allergy to prior dose, myocarditis/pericarditis within 3 wk of a dose, MIS-C/MIS-A"
+  },
+  {
+   "front": "Zoster vaccine precaution?",
+   "back": "Current herpes zoster infection"
+  },
+  {
+   "front": "Vaccines recommended in pregnancy?",
+   "back": "Tdap, inactivated influenza, COVID-19, RSV (or infant nirsevimab), hepatitis B if unvaccinated"
+  },
+  {
+   "front": "Tdap timing in pregnancy?",
+   "back": "Every pregnancy at 27-36 weeks, preferably early, regardless of history"
+  },
+  {
+   "front": "Maternal RSV vaccine timing?",
+   "back": "32-36 weeks gestation during September-January (alternative: infant nirsevimab)"
+  },
+  {
+   "front": "Vaccines to delay until after pregnancy?",
+   "back": "HPV and recombinant zoster; live vaccines (MMR, varicella, LAIV) contraindicated"
+  },
+  {
+   "front": "Why are live vaccines contraindicated in severe immunosuppression?",
+   "back": "Enhanced vaccine-virus replication can cause disseminated infection"
+  },
+  {
+   "front": "MMR in HIV?",
+   "back": "Allowed if CD4 >=15% and >=200/uL"
+  },
+  {
+   "front": "Immunocompromised vaccine adjustments?",
+   "back": "Earlier pneumococcal/zoster (age >=19), extra COVID doses, meningococcal for complement deficiency"
+  },
+  {
+   "front": "Older adult-specific vaccines?",
+   "back": "Zoster >=50, pneumococcal conjugate >=50, RSV >=75 (or 60-74 at risk), higher-dose influenza >=65"
+  },
+  {
+   "front": "Influenza vaccine choice for age >=65?",
+   "back": "High-dose, adjuvanted or recombinant rather than standard dose"
+  },
+  {
+   "front": "Occupational meningococcal vaccine?",
+   "back": "Laboratory personnel handling N. meningitidis isolates"
+  },
+  {
+   "front": "Standards for Adult Immunization Practice?",
+   "back": "Assess status every visit, strongly recommend, administer or refer, document"
+  },
+  {
+   "front": "Most effective recommendation style?",
+   "back": "Presumptive ('You're due for the flu shot today'); providers are the most trusted source"
+  },
+  {
+   "front": "Standing orders?",
+   "back": "Allow nurses/licensed staff to vaccinate without a specific physician order; raise coverage"
+  },
+  {
+   "front": "What law mandates Vaccine Information Statements?",
+   "back": "National Childhood Vaccine Injury Act (1986) for VICP-covered vaccines"
+  },
+  {
+   "front": "Vaccine storage temperatures?",
+   "back": "Refrigerator 2-8 C (inactivated, LAIV); freezer -15 C or colder (lyophilized MMR, varicella)"
+  },
+  {
+   "front": "Recommended vaccine storage units?",
+   "back": "Stand-alone units; never dormitory-style combination refrigerator/freezers"
+  },
+  {
+   "front": "How often to check vaccine storage temperatures?",
+   "back": "At least twice each workday (continuous monitoring ideal)"
+  },
+  {
+   "front": "Time limits after reconstitution?",
+   "back": "Varicella 30 min; recombinant zoster 6 h; MMR 8 h; protect from light"
+  },
+  {
+   "front": "Can vaccine diluents be interchanged?",
+   "back": "No; use only the manufacturer's specific diluent"
+  },
+  {
+   "front": "IM vaccine site and SC technique in adults?",
+   "back": "IM deltoid; SC 5/8-inch needle in upper outer triceps"
+  },
+  {
+   "front": "IM needle length by weight?",
+   "back": "<70 kg: 1 inch; women 70-90 or men 70-118 kg: 1-1.5 inch; women >90 or men >118 kg: 1.5 inch"
+  },
+  {
+   "front": "Is aspiration needed before vaccine injection?",
+   "back": "No; no large vessels at recommended sites"
+  },
+  {
+   "front": "Simultaneous administration of vaccines?",
+   "back": "Encouraged; same limb sites 1-2 inches apart; immune globulin at a separate site"
+  },
+  {
+   "front": "Interrupted vaccine series?",
+   "back": "Don't restart or add doses (except oral typhoid)"
+  },
+  {
+   "front": "Postvaccination syncope precautions?",
+   "back": "Seat or lay patient; observe 15 minutes, especially adolescents"
+  },
+  {
+   "front": "Emergency supply required at vaccination sites?",
+   "back": "Aqueous epinephrine for anaphylaxis"
+  },
+  {
+   "front": "Required vaccine documentation?",
+   "back": "Date, vaccine, lot number and manufacturer, site, VIS edition and date, administrator"
+  },
+  {
+   "front": "Vaccine trial phases?",
+   "back": "Phase 1 <100 (safety); phase 2 hundreds (immunogenicity, dose); phase 3 hundreds to thousands (efficacy)"
+  },
+  {
+   "front": "VAERS limitations?",
+   "back": "Passive; can't determine if events exceed expected rates; incomplete and biased; report doesn't prove causation"
+  },
+  {
+   "front": "Who can file a VAERS report?",
+   "back": "Anyone: providers, manufacturers, recipients, parents"
+  },
+  {
+   "front": "Vaccine Safety Datalink?",
+   "back": "CDC active surveillance in 11 managed-care organizations comparing vaccinated and unvaccinated people"
+  },
+  {
+   "front": "Laws removing vaccine cost barriers for adults?",
+   "back": "ACA (no cost-sharing in-network); Inflation Reduction Act (Medicare Part D and Medicaid)"
+  },
+  {
+   "front": "Most effective approach to raise adult vaccine coverage?",
+   "back": "Multiple combined strategies (consumer, provider, system); demand campaigns alone don't work"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 29-year-old woman at 30 weeks' gestation in her third pregnancy got Tdap during her last pregnancy 2 years ago. Which of the following is the most appropriate recommendation about Tdap?",
+   "options": [
+    "Not needed, since she received it within the past 10 years",
+    "Give Tdap postpartum only",
+    "Give Td instead of Tdap",
+    "Give Tdap now, as it is recommended during every pregnancy at 27–36 weeks",
+    "Give Tdap only if she has never had pertussis"
+   ],
+   "answer": 3,
+   "explain": "Tdap is recommended at 27–36 weeks of every pregnancy (preferably early in that window), regardless of prior vaccination, to prevent pertussis in young infants. (A: The 10-year interval doesn't apply in pregnancy.) (B: Postpartum-only dosing misses passive infant protection.) (C: Td lacks pertussis.) (E: Prior pertussis doesn't exempt her.) Source: Ch 0129, Pregnant Persons"
+  },
+  {
+   "q": "A 31-year-old woman comes for routine care and wants the MMR vaccine because she has no record of immunity. A urine pregnancy test is positive. Which of the following is most appropriate?",
+   "options": [
+    "Defer MMR until after pregnancy",
+    "Give MMR now, as the benefit outweighs the risk",
+    "Give a half dose of MMR now",
+    "Give MMR with immune globulin",
+    "Recommend pregnancy termination before vaccination"
+   ],
+   "answer": 0,
+   "explain": "Live-virus vaccines such as MMR are contraindicated in pregnancy because of the theoretical risk of congenital infection. Vaccinate after pregnancy. (B: Live vaccines aren't given in pregnancy.) (C: Partial doses aren't used.) (D: Immune globulin interferes with MMR response.) (E: Termination is not a vaccine indication.) Source: Ch 0129, Pregnant Persons; Table 129-3"
+  },
+  {
+   "q": "A 45-year-old man has a temperature of 37.9°C (100.2°F) from a mild upper respiratory infection at a visit where he is due for influenza and Tdap vaccines. Which of the following is the most appropriate action?",
+   "options": [
+    "Defer all vaccines until 4 weeks after symptoms resolve",
+    "Give only the influenza vaccine",
+    "Give both vaccines today",
+    "Give the vaccines after a course of antibiotics",
+    "Check a CBC before deciding"
+   ],
+   "answer": 2,
+   "explain": "Mild acute illness with or without fever isn't a contraindication. Only moderate or severe acute illness is a precaution that warrants deferral. Giving all needed vaccines at one visit is encouraged. (A: Deferral misses an opportunity.) (B: There's no reason to withhold Tdap.) (D: Antibiotics are irrelevant.) (E: Labs aren't needed.) Source: Ch 0129, Assessing Contraindications and Precautions"
+  },
+  {
+   "q": "A 68-year-old woman with a history of hives after eating eggs asks whether she can get the influenza vaccine. Which of the following is the most appropriate recommendation?",
+   "options": [
+    "Influenza vaccination is contraindicated",
+    "Give only the live attenuated nasal vaccine",
+    "Refer for egg skin testing before any influenza vaccine",
+    "Give the vaccine only in a hospital ICU setting",
+    "Give an age-appropriate high-dose, adjuvanted or recombinant inactivated vaccine, as egg allergy of any severity isn't a barrier"
+   ],
+   "answer": 4,
+   "explain": "ACIP recommends that any licensed, appropriate inactivated or recombinant influenza vaccine may be given to people with egg allergy of any severity. Adults ≥65 should get a high-dose, adjuvanted or recombinant vaccine. (A: Egg allergy isn't a contraindication.) (B: LAIV isn't for age ≥50.) (C: Skin testing isn't required.) (D: An ICU setting isn't required.) Source: Ch 0129, Table 129-3 footnote b; Older Adults"
+  },
+  {
+   "q": "A 34-year-old man with HIV has a CD4 count of 350/μL (22%) and lacks evidence of measles immunity. Which of the following is the most appropriate recommendation about MMR vaccine?",
+   "options": [
+    "MMR is contraindicated in all HIV-infected persons",
+    "Give MMR, since his CD4 count and percentage are above the thresholds",
+    "Give measles immune globulin instead",
+    "Wait until his viral load is undetectable for 5 years",
+    "Give MMR only if his CD4 count rises above 500/μL"
+   ],
+   "answer": 1,
+   "explain": "MMR may be given to HIV-infected people with a CD4 percentage ≥15% and a count ≥200/μL. Live vaccines are contraindicated only with severe immunosuppression. (A: MMR isn't contraindicated in all HIV.) (C: Immune globulin isn't a substitute.) (D: No 5-year undetectable requirement exists.) (E: The threshold isn't 500.) Source: Ch 0129, Immunocompromised Persons"
+  },
+  {
+   "q": "A 7-year-old with sickle cell disease (functional asplenia) comes for an influenza vaccine. Which formulation should be avoided?",
+   "options": [
+    "Inactivated injectable influenza vaccine",
+    "Recombinant influenza vaccine",
+    "High-dose inactivated influenza vaccine",
+    "Live attenuated (nasal spray) influenza vaccine",
+    "No formulation needs to be avoided"
+   ],
+   "answer": 3,
+   "explain": "LAIV is contraindicated in anatomic or functional asplenia, including sickle cell disease. (A: The inactivated injectable vaccine is appropriate.) (B: The recombinant vaccine is appropriate.) (C: The high-dose inactivated vaccine is appropriate.) (E: LAIV must be avoided.) Source: Ch 0129, Table 129-3 (influenza, live attenuated)"
+  },
+  {
+   "q": "A 66-year-old man who had a probable anaphylactic reaction to his first dose of a vaccine wants to know whether he can receive the second dose of the same vaccine. Which of the following is correct?",
+   "options": [
+    "A severe allergic reaction to a previous dose is a contraindication to further doses",
+    "Premedicate with antihistamines and give the second dose",
+    "Give the second dose at a different injection site",
+    "A previous reaction is only a precaution, so vaccinate",
+    "Give a half dose of the vaccine"
+   ],
+   "answer": 0,
+   "explain": "A history of anaphylaxis after a prior dose or to a vaccine component is a contraindication to further doses of that vaccine. (B: Premedication doesn't remove the contraindication.) (C: A different site doesn't remove the contraindication.) (D: Anaphylaxis is a contraindication, not a precaution.) (E: A half dose doesn't remove the contraindication.) Source: Ch 0129, Assessing Contraindications and Precautions; Table 129-3"
+  },
+  {
+   "q": "A 17-year-old girl gets her HPV and MenACWY vaccines and stands up immediately to leave. Which of the following is the most appropriate practice?",
+   "options": [
+    "Let her leave immediately, as vaccine reactions are delayed",
+    "Observe her standing for 5 minutes",
+    "Have her seated or lying down and observe for 15 minutes",
+    "Give an antihistamine prophylactically",
+    "Observe for 2 hours for anaphylaxis"
+   ],
+   "answer": 2,
+   "explain": "Syncope after vaccination is common in adolescents and has caused serious injuries. They should be seated or lying down, with observation for 15 minutes (most syncope occurs within 15 minutes). (A: Immediate departure risks injury.) (B: Standing observation for 5 minutes is too short and still risky.) (D: Antihistamines don't prevent syncope.) (E: 2 hours is unnecessary.) Source: Ch 0129, Administration of Vaccines"
+  },
+  {
+   "q": "A 50-year-old woman got the first dose of a 3-dose hepatitis B vaccine series 14 months ago and never returned. Which of the following is the most appropriate action?",
+   "options": [
+    "Restart the series from dose 1",
+    "Check hepatitis B surface antibody and restart if negative",
+    "Give two additional doses beyond the original three",
+    "The series can't be completed; switch to immune globulin",
+    "Continue the series with dose 2 without restarting"
+   ],
+   "answer": 4,
+   "explain": "With some exceptions (e.g., oral typhoid vaccine), an interrupted schedule doesn't require restarting the series or adding extra doses. (A: Restarting isn't needed.) (B: Checking titers isn't needed before continuing.) (C: Extra doses aren't needed.) (D: The series can be completed.) Source: Ch 0129, Administration of Vaccines"
+  },
+  {
+   "q": "A 72-year-old man asks which influenza vaccine he should receive this fall. Which of the following is the most appropriate recommendation?",
+   "options": [
+    "Standard-dose inactivated vaccine",
+    "A high-dose, adjuvanted or recombinant influenza vaccine",
+    "Live attenuated nasal vaccine",
+    "No influenza vaccine is needed after age 70",
+    "Two doses of standard-dose vaccine 4 weeks apart"
+   ],
+   "answer": 1,
+   "explain": "Adults ≥65 are recommended to get a higher-dose influenza vaccine (high-dose, adjuvanted or recombinant) rather than standard dose, because of immunosenescence. (A: Standard dose is less preferred at this age.) (C: LAIV is for ages 2–49.) (D: Annual vaccination continues.) (E: Two doses aren't used in adults.) Source: Ch 0129, Older Adults"
+  },
+  {
+   "q": "A clinic notes a rise in pertussis cases among adolescents who completed their childhood DTaP series. Which mechanism best explains this pattern?",
+   "options": [
+    "Point-source introduction of a large inoculum",
+    "Pathogen escape through new serotypes not covered by vaccine",
+    "Vaccine storage failures in the clinic",
+    "Waning of vaccine-induced immunity",
+    "Low childhood immunization rates"
+   ],
+   "answer": 3,
+   "explain": "Waning vaccine-induced immunity is the cited example of pertussis rising among adolescents and adults vaccinated in early childhood. (A: A point-source inoculum fits foodborne hepatitis A.) (B: Pathogen escape fits non-vaccine pneumococcal serotypes.) (C: Nothing suggests a storage failure.) (E: Low coverage fits measles in vaccine abstainers, not completed series.) Source: Ch 0129, Epidemic and Pandemic Preparedness and Response"
+  },
+  {
+   "q": "A family physician reports a VAERS case of Bell's palsy 3 days after an influenza vaccine. Which statement about VAERS is most accurate?",
+   "options": [
+    "A VAERS report establishes that the vaccine caused the event",
+    "Only physicians may submit VAERS reports",
+    "VAERS can't determine whether an event occurs more often than expected after vaccination",
+    "VAERS actively compares vaccinated and unvaccinated groups",
+    "Only events occurring within 24 hours may be reported"
+   ],
+   "answer": 2,
+   "explain": "VAERS is a passive system: events are merely reported, so it can't assess whether an event occurs more often than expected. Reporting is also incomplete and biased. (A: A report doesn't prove causation.) (B: Anyone may report.) (D: Active comparisons are done by the Vaccine Safety Datalink.) (E: There's no 24-hour limit.) Source: Ch 0129, Postlicensure Monitoring of Vaccine Safety"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0131-pneumonia",
+ "name": "Pneumonia (Harrison Ch 131)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 131: Pneumonia.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "Why was healthcare-associated pneumonia (HCAP) dropped?",
+   "back": "Didn't predict resistant pathogens and increased broad-spectrum use; assess resistance risk individually"
+  },
+  {
+   "front": "Stages of lobar pneumococcal pneumonia?",
+   "back": "Edema -> red hepatization -> gray hepatization (neutrophils, fibrin) -> resolution (macrophages)"
+  },
+  {
+   "front": "CAP pathogens in ICU patients?",
+   "back": "S. pneumoniae, S. aureus, Legionella, gram-negative bacilli, H. influenzae, viruses"
+  },
+  {
+   "front": "Why do atypical organisms need non-beta-lactam therapy?",
+   "back": "Intrinsically resistant to beta-lactams; need macrolide, fluoroquinolone or tetracycline"
+  },
+  {
+   "front": "When do anaerobes matter in aspiration pneumonia?",
+   "back": "Poor dentition, lung abscess, necrotizing pneumonia, empyema"
+  },
+  {
+   "front": "CA-MRSA pneumonia features?",
+   "back": "Post-influenza or healthy hosts; necrotizing pneumonia, gross hemoptysis; SCCmec IV, Panton-Valentine leukocidin"
+  },
+  {
+   "front": "CAP pathogens with alcoholism?",
+   "back": "S. pneumoniae, oral anaerobes, Klebsiella pneumoniae, Acinetobacter, TB"
+  },
+  {
+   "front": "CAP pathogens with COPD/smoking?",
+   "back": "H. influenzae, P. aeruginosa, Legionella, S. pneumoniae, Moraxella, C. pneumoniae"
+  },
+  {
+   "front": "CAP pathogens with bronchiectasis?",
+   "back": "P. aeruginosa, Burkholderia cepacia, S. aureus"
+  },
+  {
+   "front": "Hotel or cruise ship stay within 2 weeks suggests?",
+   "back": "Legionella"
+  },
+  {
+   "front": "Exposure to sheep, goats or parturient cats suggests?",
+   "back": "Coxiella burnetii (Q fever)"
+  },
+  {
+   "front": "Bird exposure pneumonia pathogens?",
+   "back": "Histoplasma capsulatum, Chlamydia psittaci"
+  },
+  {
+   "front": "Travel associations: Ohio/St. Lawrence valleys, Southwest U.S., Southeast Asia?",
+   "back": "Histoplasma; Coccidioides/hantavirus; Burkholderia pseudomallei/avian influenza"
+  },
+  {
+   "front": "Legionella risk factors?",
+   "back": "Diabetes, hematologic malignancy, cancer, severe renal disease, HIV, smoking, male, hotel/cruise travel"
+  },
+  {
+   "front": "CAP mortality outpatient vs inpatient?",
+   "back": "<5% outpatient vs 12-40% hospitalized; 18% readmitted within a month"
+  },
+  {
+   "front": "CAP presentation in the elderly?",
+   "back": "May have only new or worsening confusion or decompensated chronic illness"
+  },
+  {
+   "front": "Adequate sputum sample criteria?",
+   "back": ">25 neutrophils and <10 squamous epithelial cells per low-power field"
+  },
+  {
+   "front": "Who should get sputum Gram stain/culture in CAP?",
+   "back": "Hospitalized patients, especially severe or with MRSA/Pseudomonas risk"
+  },
+  {
+   "front": "Blood culture yield and indications in CAP?",
+   "back": "5-14%; severe CAP, MRSA/Pseudomonas risk, neutropenia, asplenia, complement deficiency, chronic liver disease"
+  },
+  {
+   "front": "Legionella urine antigen characteristics?",
+   "back": "Detects serogroup 1 only; sensitivity 70%, specificity 99%; positive after antibiotics"
+  },
+  {
+   "front": "Pneumococcal urine antigen characteristics?",
+   "back": "Sensitivity 70%, specificity >90%; positive after antibiotics; false positive in colonized children"
+  },
+  {
+   "front": "Can procalcitonin be used to withhold initial CAP antibiotics?",
+   "back": "No; insufficiently accurate; use for stewardship with other data"
+  },
+  {
+   "front": "PSI class mortality rates?",
+   "back": "I 0.1%, II 0.6%, III 2.8%, IV 8.2%, V 29.2%"
+  },
+  {
+   "front": "CURB-65 components?",
+   "back": "Confusion, urea >7 mmol/L, RR >=30, SBP <=90 or DBP <=60, age >=65"
+  },
+  {
+   "front": "CURB-65 management by score?",
+   "back": "0: outpatient; 1-2: admit unless due to age; >=3: 22% mortality, consider ICU"
+  },
+  {
+   "front": "Absolute indications to hospitalize CAP regardless of score?",
+   "back": "Can't maintain oral intake, compliance concerns (cognition, homelessness), SpO2 <92% on room air"
+  },
+  {
+   "front": "Major criteria for severe CAP?",
+   "back": "Respiratory failure needing mechanical ventilation; septic shock needing vasopressors"
+  },
+  {
+   "front": "Minor criteria for severe CAP (need 3)?",
+   "back": "RR >=30, PaO2/FiO2 <=250, multilobar, confusion, BUN >=20, WBC <4000, platelets <100k, temp <36 C, hypotension needing aggressive fluids"
+  },
+  {
+   "front": "U.S. pneumococcal macrolide resistance and implication?",
+   "back": "~40%; no empirical macrolide monotherapy where resistance >=25%"
+  },
+  {
+   "front": "Most important risk factor for resistant pneumococcus?",
+   "back": "Use of a specific antibiotic in prior 3 months; choose a different class"
+  },
+  {
+   "front": "Pneumococcal resistance to fluoroquinolones and ceftriaxone?",
+   "back": "Fluoroquinolones <2%; ceftriaxone/cefotaxime 0.6%; doxycycline susceptible 87.5%"
+  },
+  {
+   "front": "MRSA pneumonia risk factors?",
+   "back": "Colonization or prior infection, GPC in clusters, recent antibiotics/hospitalization, influenza, cavitation, empyema"
+  },
+  {
+   "front": "Outpatient CAP, no comorbidities?",
+   "back": "Amoxicillin 1 g tid +/- macrolide or doxycycline; or doxycycline; macrolide alone only if resistance <25%"
+  },
+  {
+   "front": "Outpatient CAP with comorbidities?",
+   "back": "Amoxicillin-clavulanate or cefpodoxime/cefuroxime + macrolide or doxycycline; or respiratory fluoroquinolone"
+  },
+  {
+   "front": "Comorbidities that change outpatient CAP therapy?",
+   "back": "Chronic heart, lung, liver or kidney disease; diabetes; alcoholism; malignancy; asplenia"
+  },
+  {
+   "front": "Inpatient nonsevere CAP without MRSA/PsA risk?",
+   "back": "Beta-lactam + macrolide or respiratory fluoroquinolone alone"
+  },
+  {
+   "front": "Inpatient severe CAP without MRSA/PsA risk?",
+   "back": "Beta-lactam + macrolide (preferred) or beta-lactam + respiratory fluoroquinolone"
+  },
+  {
+   "front": "Beta-lactam monotherapy for inpatient CAP?",
+   "back": "Higher mortality than beta-lactam + macrolide or fluoroquinolone alone"
+  },
+  {
+   "front": "Strongest risk factor for MRSA/Pseudomonas CAP?",
+   "back": "Prior respiratory isolation within past year (stronger than recent hospitalization/antibiotics)"
+  },
+  {
+   "front": "Nonsevere CAP with only recent hospitalization + IV antibiotics?",
+   "back": "Standard therapy; culture and nasal MRSA PCR; add coverage only if positive"
+  },
+  {
+   "front": "MRSA CAP de-escalation rule?",
+   "back": "Stop if cultures and nasal/BAL MRSA PCR negative and improving at 48 h"
+  },
+  {
+   "front": "Is hospitalization alone a risk factor for MRSA/Pseudomonas CAP?",
+   "back": "No"
+  },
+  {
+   "front": "CAP with proven influenza?",
+   "back": "Oseltamivir plus antibacterials; watch for MRSA superinfection; stop antibacterials if no bacterial pathogen"
+  },
+  {
+   "front": "Criteria for IV-to-oral switch in CAP?",
+   "back": "Can ingest/absorb, hemodynamically stable, clinically improving"
+  },
+  {
+   "front": "Duration of therapy for uncomplicated CAP?",
+   "back": "5 days (3 days in select stable patients); longer for bacteremia, metastatic infection, Pseudomonas/MRSA"
+  },
+  {
+   "front": "Steroids in CAP?",
+   "back": "Benefit in severe CAP, especially CRP >15 mg/dL; 8-14 days"
+  },
+  {
+   "front": "CAP failure to improve: when and what?",
+   "back": "Reassess ~day 3; mimics, resistance, empyema/abscess, wrong drug/dose, TB/fungi/MRSA, superinfection"
+  },
+  {
+   "front": "Parapneumonic effusion drainage criteria?",
+   "back": "pH <7.2, glucose <2.2 mmol/L, LDH >1000 U/L, or bacteria seen/cultured"
+  },
+  {
+   "front": "Cardiovascular complications after CAP?",
+   "back": "HF, arrhythmia, MI, stroke; acute or up to >=1 year"
+  },
+  {
+   "front": "Time course of CAP resolution?",
+   "back": "Fever/WBC 2-4 days; chest radiograph 4-12 weeks"
+  },
+  {
+   "front": "Follow-up chest radiograph after CAP?",
+   "back": "Inpatients ~4-6 wk; outpatients not needed if nonsmoker, well, resolved in 5-7 days"
+  },
+  {
+   "front": "Recurrent pneumonia in the same segment suggests?",
+   "back": "Underlying neoplasm or local abnormality (focal bronchiectasis)"
+  },
+  {
+   "front": "VAP definition and time course?",
+   "back": "Onset >=48 h after intubation; highest hazard first 5 days; cumulative up to 70% at 30 days"
+  },
+  {
+   "front": "Three factors in VAP pathogenesis?",
+   "back": "Oropharyngeal colonization, aspiration around tube, impaired host defense"
+  },
+  {
+   "front": "Biggest risk factor for oropharyngeal colonization with pathogens in ICU?",
+   "back": "Antibiotic exposure (Pseudomonas almost never without prior antibiotics)"
+  },
+  {
+   "front": "MDR VAP pathogens?",
+   "back": "P. aeruginosa, MRSA, Acinetobacter, ESBL/carbapenem-resistant Enterobacterales, Legionella, B. cepacia, Aspergillus"
+  },
+  {
+   "front": "Quantitative culture thresholds for VAP?",
+   "back": "Endotracheal aspirate 10^6 cfu/mL; protected specimen brush 10^3 cfu/mL"
+  },
+  {
+   "front": "Effect of a new antibiotic before VAP sampling?",
+   "back": "False-negative quantitative cultures within 24-48 h"
+  },
+  {
+   "front": "Meaning of no bacteria on endotracheal aspirate Gram stain?",
+   "back": "Pneumonia unlikely cause of fever/infiltrate"
+  },
+  {
+   "front": "VAP empirical therapy without MDR risk?",
+   "back": "Monotherapy: piperacillin-tazobactam, cefepime or levofloxacin"
+  },
+  {
+   "front": "VAP empirical therapy with MDR risk and high mortality risk?",
+   "back": "Two antipseudomonal agents of different classes + linezolid or vancomycin"
+  },
+  {
+   "front": "MRSA risk factors in HAP/VAP?",
+   "back": "Prior antibiotics or hospitalization, known MRSA colonization, chronic hemodialysis, local MRSA rate >10% or unknown"
+  },
+  {
+   "front": "Agents for carbapenem-resistant Enterobacterales?",
+   "back": "Ceftazidime-avibactam, imipenem-relebactam, meropenem-vaborbactam"
+  },
+  {
+   "front": "Agents for Stenotrophomonas and Acinetobacter?",
+   "back": "Cefiderocol (both); sulbactam-durlobactam for Acinetobacter"
+  },
+  {
+   "front": "VAP treatment duration?",
+   "back": "7-8 days as effective as 14 with less resistance"
+  },
+  {
+   "front": "Combination therapy for Pseudomonas VAP after susceptibilities?",
+   "back": "Not continued; de-escalate to a single agent"
+  },
+  {
+   "front": "MRSA VAP vancomycin vs linezolid?",
+   "back": "Vancomycin 40% failure; linezolid ~15% more effective, preferred in renal insufficiency or high MIC"
+  },
+  {
+   "front": "Pseudomonas VAP failure rate?",
+   "back": "40-50% regardless of regimen"
+  },
+  {
+   "front": "VAP response timing and chest radiograph?",
+   "back": "Improvement in 48-72 h (oxygenation); radiograph may worsen initially"
+  },
+  {
+   "front": "Most important VAP prevention measures?",
+   "back": "Avoid intubation (NIV), daily sedation holds, weaning protocols, head of bed 30-45 degrees, subglottic suction tubes"
+  },
+  {
+   "front": "Ventilator circuit and HME changes?",
+   "back": "Circuits only when soiled or new patient; HME every 5-7 days"
+  },
+  {
+   "front": "HAP vs VAP differences?",
+   "back": "More non-MDR pathogens, more monotherapy, anaerobes more relevant, blood cultures <15% positive, lower mortality"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 34-year-old healthy man has 3 days of fever, productive cough and a right lower lobe infiltrate. He is alert, RR 20, BP 124/78 mmHg and SpO2 96% on room air, with normal BUN. He has taken no recent antibiotics. Local pneumococcal macrolide resistance is 40%. Which of the following is the most appropriate management?",
+   "options": [
+    "Outpatient amoxicillin plus doxycycline (or a macrolide)",
+    "Outpatient azithromycin monotherapy",
+    "Admission for IV ceftriaxone and azithromycin",
+    "Outpatient levofloxacin plus amoxicillin-clavulanate",
+    "Outpatient linezolid"
+   ],
+   "answer": 0,
+   "explain": "He has CURB-65 of 0 and no comorbidities or resistance risk, so outpatient care is appropriate. Amoxicillin plus a macrolide or doxycycline (or doxycycline alone) fits. Macrolide monotherapy is reserved for local resistance <25%. (B: Macrolide monotherapy is inappropriate with 40% resistance.) (C: Admission isn't needed.) (D: Combining a fluoroquinolone with amoxicillin-clavulanate is unnecessary.) (E: Linezolid isn't indicated.) Source: Ch 0131, Site of Care; Table 131-4"
+  },
+  {
+   "q": "A 70-year-old man with CAP is alert and oriented. RR is 24/min, BP 128/76 mmHg, BUN 15 mg/dL (urea <7 mmol/L) and SpO2 95% on room air. He lives with his wife and eats well. Which of the following is most appropriate?",
+   "options": [
+    "ICU admission",
+    "Admission to a medical ward for IV therapy",
+    "Bronchoscopy before deciding the site of care",
+    "Observation unit for 72 hours",
+    "Outpatient treatment may be reasonable, since his only CURB-65 point is age"
+   ],
+   "answer": 4,
+   "explain": "With CURB-65 of 1–2, hospitalize unless the score is entirely or partly due to age ≥65; then admission may not be needed. He eats well, has support and SpO2 is ≥92%. (A: He meets no ICU criteria.) (B: Ward admission isn't required by the score here.) (C: Bronchoscopy isn't needed to decide the site of care.) (D: Observation is suggested for PSI class III, not this case.) Source: Ch 0131, Site of Care"
+  },
+  {
+   "q": "A 68-year-old woman with CAP has RR 32/min, PaO2/FiO2 of 220, new confusion and multilobar infiltrates. She isn't intubated and BP is 104/62 mmHg. Which of the following is the most appropriate site of care?",
+   "options": [
+    "Outpatient with close follow-up",
+    "Medical ward with telemetry",
+    "ICU or high-level monitoring unit",
+    "Observation unit pending cultures",
+    "Long-term acute care facility"
+   ],
+   "answer": 2,
+   "explain": "She meets ≥3 minor criteria (RR ≥30, PaO2/FiO2 ≤250, confusion, multilobar infiltrates). These patients should go to an ICU or high-level monitoring unit; late ICU transfer raises mortality. (A: She is too sick for outpatient care.) (B: A ward risks deterioration.) (D: An observation unit risks deterioration.) (E: A long-term facility is inappropriate.) Source: Ch 0131, Site of Care; Table 131-3"
+  },
+  {
+   "q": "A 62-year-old man with COPD and diabetes has CAP and will be treated as an outpatient. He took no antibiotics in the past 3 months. Which regimen is most appropriate?",
+   "options": [
+    "Azithromycin alone",
+    "Amoxicillin-clavulanate plus azithromycin",
+    "Amoxicillin alone",
+    "Doxycycline alone",
+    "Cephalexin alone"
+   ],
+   "answer": 1,
+   "explain": "Outpatients with comorbidities (COPD, diabetes) should get amoxicillin-clavulanate or cefpodoxime/cefuroxime plus a macrolide or doxycycline, or a respiratory fluoroquinolone alone. (A: Monotherapy isn't recommended with comorbidities.) (C: Amoxicillin alone is for patients without comorbidities.) (D: Doxycycline alone is for patients without comorbidities.) (E: Cephalexin isn't a CAP drug.) Source: Ch 0131, Table 131-4"
+  },
+  {
+   "q": "A 58-year-old man hospitalized on the ward with nonsevere CAP has no prior MRSA or Pseudomonas isolation, but was hospitalized 6 weeks ago and received IV antibiotics. Which of the following is the most appropriate initial approach?",
+   "options": [
+    "Add vancomycin and cefepime empirically",
+    "Respiratory fluoroquinolone plus vancomycin",
+    "Linezolid plus meropenem",
+    "Ceftriaxone plus azithromycin; obtain cultures and nasal MRSA PCR, and add coverage only if positive",
+    "Ceftriaxone alone"
+   ],
+   "answer": 3,
+   "explain": "For nonsevere inpatient CAP whose only risks are recent hospitalization and IV antibiotics, start standard therapy, obtain cultures (or nasal MRSA PCR), and add MRSA/Pseudomonas coverage only if they are positive. (A: Empirical broad coverage isn't indicated here.) (B: Empirical broad coverage isn't indicated here.) (C: Empirical broad coverage isn't indicated here.) (E: Ceftriaxone alone lacks atypical coverage, and β-lactam monotherapy has higher mortality.) Source: Ch 0131, Inpatients; Table 131-5; Fig 131-1"
+  },
+  {
+   "q": "A 72-year-old woman with severe CAP is admitted to the ICU on vasopressors. Sputum grew P. aeruginosa 8 months ago during a COPD exacerbation. Which of the following is the most appropriate empirical regimen?",
+   "options": [
+    "Ceftriaxone plus azithromycin",
+    "Levofloxacin alone",
+    "Ampicillin-sulbactam plus doxycycline",
+    "Ertapenem plus azithromycin",
+    "An antipseudomonal β-lactam plus a second antipseudomonal agent of a different class, plus a macrolide"
+   ],
+   "answer": 4,
+   "explain": "Prior respiratory isolation of Pseudomonas (within the past year) is the strongest risk factor, so add antipseudomonal coverage. The authors use two antipseudomonal agents of different classes, on top of standard severe-CAP atypical coverage. (A: Doesn't cover Pseudomonas.) (B: Doesn't cover Pseudomonas adequately.) (C: Doesn't cover Pseudomonas.) (D: Ertapenem lacks Pseudomonas activity.) Source: Ch 0131, Nonsevere and Severe, with Risk Factors; Table 131-5"
+  },
+  {
+   "q": "A 55-year-old man with CAP has a large left pleural effusion. Thoracentesis shows pH 7.05, glucose 1.6 mmol/L (29 mg/dL) and LDH 1400 U/L, with no organisms on Gram stain. Which of the following is the most appropriate next step?",
+   "options": [
+    "Pleural space drainage",
+    "Continue antibiotics and repeat the chest film in 2 weeks",
+    "Add a macrolide",
+    "Repeat thoracentesis only if fever persists for 2 more weeks",
+    "Start glucocorticoids"
+   ],
+   "answer": 0,
+   "explain": "A significant parapneumonic effusion with pH <7.2, glucose <2.2 mmol/L, LDH >1000 U/L, or visible or cultured bacteria needs drainage. (B: Watching delays source control.) (C: More antibiotics alone don't drain the space.) (D: Waiting delays source control.) (E: Steroids don't treat a complicated effusion.) Source: Ch 0131, Complications"
+  },
+  {
+   "q": "A 61-year-old man has been in the ICU for 4 days on mechanical ventilation and develops fever, purulent secretions and a new infiltrate. He has had no antibiotics during this admission, and the ICU's MDR rates are low. Which of the following is the most appropriate empirical therapy?",
+   "options": [
+    "Meropenem plus amikacin plus linezolid",
+    "Piperacillin-tazobactam monotherapy",
+    "Colistin plus vancomycin",
+    "Azithromycin alone",
+    "No antibiotics until quantitative cultures return"
+   ],
+   "answer": 1,
+   "explain": "Early VAP without MDR risk factors (no prior antibiotics, low local MDR rates) can be treated with a single agent such as pip-tazo, cefepime or levofloxacin. Mortality is lower with monotherapy in low-risk patients. (A: Triple therapy is for MDR risk with high mortality risk.) (C: Colistin is for carbapenem resistance.) (D: Atypical pathogens are rare in VAP.) (E: Treatment starts once specimens are obtained, not after results.) Source: Ch 0131, Treatment: Ventilator-Associated Pneumonia; Table 131-8"
+  },
+  {
+   "q": "A 49-year-old man with severe CAP returned 10 days ago from a Mediterranean cruise. He has diarrhea, confusion and hyponatremia. Which test is most useful for rapid identification of the likely pathogen?",
+   "options": [
+    "Serum cold agglutinins",
+    "Sputum Gram stain for gram-positive diplococci",
+    "Urine Legionella antigen",
+    "Acute and convalescent Mycoplasma serology",
+    "Blood smear"
+   ],
+   "answer": 2,
+   "explain": "A hotel or cruise ship stay within 2 weeks suggests Legionella. The urine antigen (serogroup 1, sensitivity 70%, specificity 99%) gives a rapid diagnosis, even after antibiotics are started. (A: Cold agglutinins aren't recommended.) (B: Legionella isn't seen on Gram stain.) (D: Serology is delayed and out of favor.) (E: A smear is for parasites.) Source: Ch 0131, Table 131-2; Urinary Antigen Tests"
+  },
+  {
+   "q": "A 66-year-old woman hospitalized with CAP is improving on ceftriaxone and azithromycin. She has been afebrile and hemodynamically stable for 48 hours and is eating well. No bacteremia or complications occurred. Which of the following is the most appropriate plan?",
+   "options": [
+    "Continue IV antibiotics for 14 days",
+    "Switch to oral therapy for a total of 21 days",
+    "Keep her hospitalized until the chest radiograph clears",
+    "Switch to oral therapy for a total course of about 5 days",
+    "Stop all antibiotics today and repeat the CT in 1 week"
+   ],
+   "answer": 3,
+   "explain": "Switch to oral therapy once the patient can eat, is hemodynamically stable and is improving. A 5-day course is usually enough for uncomplicated CAP. (A: 14 days is unnecessarily long.) (B: 21 days is unnecessarily long.) (C: CXR clearance takes 4–12 weeks.) (E: Stopping with a CT in a week isn't the approach.) Source: Ch 0131, Initial Antibiotic Management"
+  },
+  {
+   "q": "A 63-year-old smoker was hospitalized with right upper lobe CAP and recovered. When should a follow-up chest radiograph be obtained?",
+   "options": [
+    "About 4–6 weeks after treatment",
+    "No follow-up imaging is needed",
+    "On the day of discharge",
+    "Only if symptoms recur",
+    "In 1 year"
+   ],
+   "answer": 0,
+   "explain": "For hospitalized patients, a follow-up radiograph ~4–6 weeks later is recommended (radiographs clear in 4–12 weeks). Recurrence in the same segment raises concern for neoplasm. (B: Skipping follow-up applies only to well nonsmoker outpatients whose symptoms resolved in 5–7 days.) (C: Discharge-day films are too early.) (D: Waiting for symptoms misses a neoplasm.) (E: 1 year is too late.) Source: Ch 0131, Follow-up"
+  },
+  {
+   "q": "A 74-year-old man has had VAP for 3 days, with MRSA isolated from bronchoalveolar lavage. His creatinine has risen to 2.4 mg/dL on vancomycin and he isn't improving. Which change is most appropriate?",
+   "options": [
+    "Add rifampin to vancomycin",
+    "Switch to daptomycin",
+    "Add gentamicin",
+    "Continue vancomycin with a higher target trough",
+    "Switch to linezolid"
+   ],
+   "answer": 4,
+   "explain": "MRSA VAP has a 40% clinical failure rate with standard vancomycin. Linezolid is ~15% more effective and is preferred in renal insufficiency and with high-MIC isolates. (A: Rifampin isn't recommended.) (B: Daptomycin isn't among the chapter's MRSA VAP options (linezolid or adjusted-dose vancomycin).) (C: Gentamicin adds nephrotoxicity.) (D: A higher trough worsens renal toxicity.) Source: Ch 0131, Failure to Improve (VAP)"
+  },
+  {
+   "q": "A 38-year-old woman has hypoxemia, high fever and a necrotizing cavitary pneumonia with gross hemoptysis 5 days after influenza. Sputum Gram stain shows gram-positive cocci in clusters. In addition to oseltamivir, which agent should be part of empirical therapy?",
+   "options": [
+    "Azithromycin alone",
+    "Linezolid (or vancomycin)",
+    "Ceftriaxone alone",
+    "Doxycycline alone",
+    "Metronidazole"
+   ],
+   "answer": 1,
+   "explain": "Necrotizing pneumonia with hemoptysis after influenza, with GPC in clusters, suggests CA-MRSA. Add linezolid or vancomycin (the authors prefer linezolid for toxin inhibition and lung penetration). (A: Azithromycin misses MRSA.) (C: Ceftriaxone misses MRSA.) (D: Doxycycline alone is inadequate.) (E: Metronidazole misses MRSA.) Source: Ch 0131, CA-MRSA; Nonsevere and Severe, with Risk Factors"
+  },
+  {
+   "q": "A ventilated patient's endotracheal aspirate Gram stain shows no bacteria and few neutrophils, and no new antibiotic was started in the previous 72 hours. He has fever and a new infiltrate. Which conclusion is most appropriate?",
+   "options": [
+    "Start broad-spectrum MDR coverage for VAP",
+    "The aspirate is inadequate; repeat daily until positive",
+    "Start antifungal therapy",
+    "VAP is unlikely; look for alternative causes of fever and infiltrates",
+    "Diagnose VAP and treat for 14 days"
+   ],
+   "answer": 3,
+   "explain": "The absence of bacteria on a Gram-stained endotracheal aspirate (without a recent antibiotic change) makes pneumonia an unlikely cause of fever or infiltrates. Look for alternatives (e.g., ARDS, pulmonary edema or infarction, central line infection, sinusitis, drug fever). (A: Treating as VAP overtreats.) (B: The sample's negativity is informative, not inadequate.) (C: Nothing points to fungal infection.) (E: Treating as VAP overtreats.) Source: Ch 0131, Clinical Approach (VAP diagnosis)"
+  },
+  {
+   "q": "A 77-year-old woman with dementia is found to have aspirated vomitus and develops a right lower lobe infiltrate 24 hours later. Her dentition is good and there is no cavitation or effusion. She lives at home. Which statement about antibiotic coverage is most accurate?",
+   "options": [
+    "Metronidazole must be added for anaerobic coverage",
+    "Clindamycin monotherapy is the treatment of choice",
+    "Routine anaerobic coverage isn't needed; treat with a standard CAP regimen",
+    "No antibiotics are ever indicated after aspiration",
+    "Meropenem plus vancomycin is required"
+   ],
+   "answer": 2,
+   "explain": "Community aspiration pneumonia usually involves CAP pathogens. Routine anaerobic coverage is unnecessary unless dentition is poor or there is a lung abscess, necrotizing pneumonia or empyema. (A: Metronidazole isn't routinely needed.) (B: Clindamycin isn't the standard.) (D: An infiltrate with symptoms warrants treatment.) (E: MDR coverage isn't indicated.) Source: Ch 0131, Etiology; Initial Antibiotic Management"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0133-infective-endocarditis",
+ "name": "Infective Endocarditis (Harrison Ch 133)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 133: Infective Endocarditis.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "Most common organism causing IE in developed countries?",
+   "back": "Staphylococcus aureus"
+  },
+  {
+   "front": "Shift in IE predisposition in developed countries?",
+   "back": "From rheumatic heart disease to injection drug use, degenerative valve disease and intracardiac devices"
+  },
+  {
+   "front": "Portals of entry: viridans strep, staph, HACEK, enterococci?",
+   "back": "Oral cavity; skin; upper respiratory tract; genitourinary tract"
+  },
+  {
+   "front": "Streptococcus gallolyticus endocarditis association?",
+   "back": "GI origin; colonic polyps and tumors (colonoscopy)"
+  },
+  {
+   "front": "IE rate with catheter-associated S. aureus bacteremia?",
+   "back": "8-25%"
+  },
+  {
+   "front": "Early PVE (<2 months) organisms?",
+   "back": "S. aureus, coagulase-negative staph, gram-negative bacilli, diphtheroids, fungi (nosocomial)"
+  },
+  {
+   "front": "PVE risk: bioprosthetic vs mechanical; timing?",
+   "back": "Higher with bioprosthetic; greatest in first year"
+  },
+  {
+   "front": "Organism more frequent in TAVR-PVE?",
+   "back": "Enterococci"
+  },
+  {
+   "front": "IE in people who inject drugs?",
+   "back": "Tricuspid S. aureus (often MRSA); left-sided more varied (gram-negatives, Pseudomonas, Candida)"
+  },
+  {
+   "front": "Causes of culture-negative IE?",
+   "back": "Prior antibiotics (1/3-1/2); fastidious organisms: NVS, HACEK, Coxiella, Bartonella, T. whipplei, Brucella"
+  },
+  {
+   "front": "Noninfectious mimics of culture-negative IE?",
+   "back": "Atrial myxoma, marantic endocarditis, antiphospholipid syndrome"
+  },
+  {
+   "front": "Coxiella burnetii IE predilection?",
+   "back": "Prosthetic valves"
+  },
+  {
+   "front": "Mycobacterium chimaera endocarditis source?",
+   "back": "Aerosols from contaminated heater-cooler units during bypass"
+  },
+  {
+   "front": "Nonbacterial thrombotic endocarditis?",
+   "back": "Platelet-fibrin thrombus on injured endothelium that bacteria seed; also marantic (malignancy), SLE, APS"
+  },
+  {
+   "front": "Why is prolonged therapy needed in IE?",
+   "back": "Organisms deep in vegetations are nongrowing and resist killing; host defenses deficient"
+  },
+  {
+   "front": "Organisms causing acute vs subacute IE?",
+   "back": "Acute: S. aureus, beta-hemolytic strep, pneumococci; subacute: viridans strep, enterococci, CoNS, HACEK"
+  },
+  {
+   "front": "Most common cardiac complication of IE?",
+   "back": "Congestive heart failure (30-40%) from valve dysfunction"
+  },
+  {
+   "front": "Why does aortic IE cause heart block?",
+   "back": "Perivalvular abscess extends into upper septum and conduction system"
+  },
+  {
+   "front": "Frequency of classic peripheral IE lesions?",
+   "back": "Only 2-15% (Osler, Janeway, splinters, Roth); septic emboli mimic them in acute S. aureus"
+  },
+  {
+   "front": "Risk factors for embolization in IE?",
+   "back": "S. aureus, mobile vegetation >10 mm, anterior mitral leaflet involvement"
+  },
+  {
+   "front": "Stroke risk timing in IE?",
+   "back": "Highest before diagnosis; falls rapidly on therapy; only 3% after 1 week"
+  },
+  {
+   "front": "Do late emboli mean antibiotic failure?",
+   "back": "No"
+  },
+  {
+   "front": "Renal lesion of IE?",
+   "back": "Immune-complex hypocomplementemic glomerulonephritis, improves with antibiotics"
+  },
+  {
+   "front": "Tricuspid IE presentation in IVDU?",
+   "back": "Fever, faint/no murmur, no peripheral signs; septic pulmonary emboli with nodular infiltrates"
+  },
+  {
+   "front": "Duke-ISCVID definite IE?",
+   "back": "Pathologic proof or 2 major, 1 major + 3 minor, or 5 minor"
+  },
+  {
+   "front": "Duke-ISCVID possible IE?",
+   "back": "1 major + 1 minor or 3 minor"
+  },
+  {
+   "front": "Blood culture major criterion?",
+   "back": "Typical organism in >=2 sets; nontypical organism in >=3 sets"
+  },
+  {
+   "front": "Typical IE organisms in Duke-ISCVID?",
+   "back": "S. aureus, S. lugdunensis, E. faecalis, all strep except S. pneumoniae/S. pyogenes, NVS, HACEK"
+  },
+  {
+   "front": "Coxiella major criterion?",
+   "back": "PCR, single positive culture, or phase I IgG >=1:800"
+  },
+  {
+   "front": "Is a new murmur alone a major imaging criterion?",
+   "back": "No; new regurgitation requires echocardiographic evidence"
+  },
+  {
+   "front": "Blood culture collection for suspected IE?",
+   "back": "Three 2-bottle sets (10 mL/bottle) from separate sites; 2-3 more if negative at 48-72 h"
+  },
+  {
+   "front": "When to withhold empirical IE therapy?",
+   "back": "Stable subacute presentation, especially with antibiotics in prior 2 weeks"
+  },
+  {
+   "front": "TTE vs TEE sensitivity in IE?",
+   "back": "TTE misses 20-35% (vegetations <2 mm); TEE detects >90%"
+  },
+  {
+   "front": "Negative TEE with high suspicion of IE?",
+   "back": "Repeat TEE in 7-10 days"
+  },
+  {
+   "front": "Best imaging for perivalvular abscess or pseudoaneurysm?",
+   "back": "Cardiac CTA (also assesses coronaries); TEE with color Doppler is standard for abscess"
+  },
+  {
+   "front": "Role of FDG-PET/CT in IE?",
+   "back": "Suspected PVE, TAVR-PVE, aortic grafts, CIED pockets/leads; false positives <3 months post-op"
+  },
+  {
+   "front": "Echo in S. aureus bacteremia?",
+   "back": "All patients; TEE if any high-risk feature"
+  },
+  {
+   "front": "S. aureus bacteremia features prompting TEE?",
+   "back": "Device, valve disease, IVDU, emboli, meningitis, persistent bacteremia >=72 h, vertebral osteomyelitis, community acquisition"
+  },
+  {
+   "front": "IE frequency with E. faecalis, non-beta-hemolytic strep and S. aureus bacteremia?",
+   "back": "12-17%; 7%; 8-14%"
+  },
+  {
+   "front": "Imaging for neurologic symptoms or back pain in IE?",
+   "back": "Brain MRI/MRA for neurologic signs or unusual headache; spine MRI for back pain/tenderness"
+  },
+  {
+   "front": "From when is IE treatment duration counted?",
+   "back": "From the first negative blood culture"
+  },
+  {
+   "front": "Penicillin-susceptible strep NVE options?",
+   "back": "Penicillin G or ceftriaxone x4 wk; or 2 wk beta-lactam + gentamicin (not for PVE/abscess)"
+  },
+  {
+   "front": "Treatment for Granulicatella/Abiotrophia/Gemella IE?",
+   "back": "Moderately resistant strep regimen: penicillin or ceftriaxone + gentamicin x6 weeks"
+  },
+  {
+   "front": "Why combine drugs for enterococcal IE?",
+   "back": "Cell wall agents only inhibit; killing requires synergy (gentamicin or ceftriaxone with ampicillin)"
+  },
+  {
+   "front": "High-level gentamicin resistance definition?",
+   "back": "Growth at gentamicin >=500 ug/mL"
+  },
+  {
+   "front": "Preferred E. faecalis IE regimen with nephrotoxicity risk?",
+   "back": "Ampicillin + ceftriaxone for 6 weeks"
+  },
+  {
+   "front": "Non-bactericidal combinations for E. faecalis?",
+   "back": "Vancomycin + ceftriaxone and gentamicin + ceftriaxone"
+  },
+  {
+   "front": "MSSA native-valve IE treatment?",
+   "back": "Nafcillin/oxacillin or cefazolin 4-6 wk; no gentamicin"
+  },
+  {
+   "front": "Cefazolin concern in MSSA IE?",
+   "back": "Inactivation by type A/C beta-lactamases in high-inoculum infection"
+  },
+  {
+   "front": "MRSA native-valve IE treatment?",
+   "back": "Vancomycin (trough 15-20 or AUC:MIC >400) or daptomycin 8-10 mg/kg x4-6 wk; no routine rifampin"
+  },
+  {
+   "front": "Daptomycin side effects?",
+   "back": "Myositis, rarely eosinophilic pneumonitis (less nephrotoxic than vancomycin)"
+  },
+  {
+   "front": "VISA vs hVISA?",
+   "back": "VISA: vancomycin MIC 4-8; hVISA: MIC 2 with resistant subpopulations"
+  },
+  {
+   "front": "Uncomplicated right-sided MSSA IE?",
+   "back": "2 weeks nafcillin/oxacillin (not vancomycin); full course if fever >=5 days or multiple septic emboli"
+  },
+  {
+   "front": "Staphylococcal PVE regimen?",
+   "back": "Beta-lactam or vancomycin 6-8 wk + gentamicin 2 wk + rifampin after bacteremia clears"
+  },
+  {
+   "front": "Why delay rifampin in staphylococcal PVE?",
+   "back": "Prevent resistance; start after other agents clear bacteremia and susceptibility known"
+  },
+  {
+   "front": "HACEK IE treatment?",
+   "back": "Ceftriaxone 4 weeks (or ampicillin-sulbactam; ciprofloxacin if susceptible)"
+  },
+  {
+   "front": "Coxiella IE treatment?",
+   "back": "Doxycycline + hydroxychloroquine >=18 months native, 24 months prosthetic; follow serology"
+  },
+  {
+   "front": "Bartonella IE treatment?",
+   "back": "Doxycycline 6 weeks + gentamicin 2 weeks"
+  },
+  {
+   "front": "Candida IE treatment?",
+   "back": "Lipid amphotericin B +/- flucytosine or high-dose echinocandin; early surgery if PVE/valve dysfunction; long-term azole"
+  },
+  {
+   "front": "Empirical therapy for acute IE?",
+   "back": "Vancomycin + gentamicin or cefepime"
+  },
+  {
+   "front": "Empirical therapy for early PVE (<=1 year)?",
+   "back": "Vancomycin + gentamicin + cefepime"
+  },
+  {
+   "front": "Empirical therapy for culture-negative subacute NVE?",
+   "back": "Vancomycin + ampicillin-sulbactam or ceftriaxone + doxycycline (Bartonella)"
+  },
+  {
+   "front": "CIED-IE management?",
+   "back": "Remove entire device and leads; 4-6 wk therapy; reimplant at new site after >=10-14 days"
+  },
+  {
+   "front": "Generator pocket infection without bacteremia?",
+   "back": "Device removal plus 10-14 days of antibiotics"
+  },
+  {
+   "front": "Partial oral therapy for IE?",
+   "back": "Stable left-sided strep, enterococcal or MSSA IE after >=10 d IV (noninferior); not studied in MRSA"
+  },
+  {
+   "front": "Time to sterile cultures in IE?",
+   "back": "Viridans strep, E. faecalis, HACEK ~2 days; MSSA on beta-lactam 3-5 days; MRSA longer"
+  },
+  {
+   "front": "Fever persisting 7 days on IE therapy?",
+   "back": "Evaluate for perivalvular abscess, extracardiac abscess (spleen, kidney), emboli"
+  },
+  {
+   "front": "Anticoagulation/antiplatelets to prevent IE emboli?",
+   "back": "Not effective in NVE; give only for other indications; prefer UFH/LMWH; reverse after stroke/ICH"
+  },
+  {
+   "front": "Major indication for IE surgery?",
+   "back": "Moderate-severe heart failure from valve dysfunction (don't delay)"
+  },
+  {
+   "front": "IE surgery indications (required)?",
+   "back": "HF from valve dysfunction, perivalvular abscess/fistula/block, persistent bacteremia >7-10 d, no effective drug, dehisced prosthesis"
+  },
+  {
+   "front": "Vegetation size thresholds for surgery?",
+   "back": ">10 mm with emboli and significant valve dysfunction; >30 mm"
+  },
+  {
+   "front": "Emergent same-day IE surgery indications?",
+   "back": "Valve dysfunction with pulmonary edema or shock, acute AR with mitral preclosure, sinus of Valsalva rupture, pericardial rupture"
+  },
+  {
+   "front": "Perivalvular infection frequency NVE vs PVE?",
+   "back": "10-15% NVE; 45-60% PVE"
+  },
+  {
+   "front": "Surgery timing after embolic stroke or ICH?",
+   "back": "Urgent: early if no hemorrhage; nonurgent: 2-3 wk after large infarct, 4 wk after significant hemorrhage"
+  },
+  {
+   "front": "Ruptured mycotic aneurysm and cardiac surgery?",
+   "back": "Treat the aneurysm before cardiac surgery"
+  },
+  {
+   "front": "Post-op antibiotic duration after IE surgery?",
+   "back": "Uncomplicated NVE: total pre+post = full course; full post-op course if abscess, partly treated PVE or culture-positive valve"
+  },
+  {
+   "front": "IE in PWID: key additional treatment?",
+   "back": "Treat opioid use disorder (start medication in hospital, continue at discharge)"
+  },
+  {
+   "front": "Splenic abscess in IE?",
+   "back": "3-5%; percutaneous drainage or splenectomy"
+  },
+  {
+   "front": "IE survival by organism?",
+   "back": "Viridans strep/HACEK/enterococci 85-90%; S. aureus NVE 55-70% (non-PWID), 85-90% PWID"
+  },
+  {
+   "front": "PVE mortality early vs late?",
+   "back": "Early 40-50%; late 10-20%"
+  },
+  {
+   "front": "High-risk lesions for IE prophylaxis?",
+   "back": "Prosthetic valve/material, LVAD, prior IE, unrepaired cyanotic CHD, repaired CHD <6 mo or residual defect, pulmonary valve/conduit, transplant valvulopathy"
+  },
+  {
+   "front": "Procedures requiring IE prophylaxis in high-risk patients?",
+   "back": "Dental work manipulating gingiva/periapical region or perforating mucosa; respiratory tract surgery; not GI/GU"
+  },
+  {
+   "front": "Standard IE prophylaxis regimen?",
+   "back": "Amoxicillin 2 g PO 1 h before (ampicillin 2 g IV/IM if NPO)"
+  },
+  {
+   "front": "IE prophylaxis with penicillin allergy?",
+   "back": "Cephalexin 2 g (not with immediate allergy), azithromycin/clarithromycin 500 mg or doxycycline 100 mg"
+  },
+  {
+   "front": "Why is clindamycin no longer recommended for IE prophylaxis?",
+   "back": "Fatal/nonfatal adverse reactions including C. difficile infection"
+  },
+  {
+   "front": "Preventing Coxiella IE after acute Q fever?",
+   "back": "12 months doxycycline + hydroxychloroquine if valve regurgitation or prosthesis"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 68-year-old man has 6 weeks of low-grade fever and fatigue. Two of three blood culture sets grow Streptococcus gallolyticus (formerly S. bovis biotype 1). TEE shows a 7-mm mitral vegetation. In addition to antibiotics, which evaluation is most important?",
+   "options": [
+    "Dental panoramic radiograph",
+    "Abdominal ultrasound for splenic abscess",
+    "Urine culture and renal ultrasound",
+    "Skin examination for an entry site",
+    "Colonoscopy"
+   ],
+   "answer": 4,
+   "explain": "S. gallolyticus originates in the GI tract and is associated with colonic polyps and tumors, so colonoscopy is needed. (A: Dental imaging is for viridans streptococci.) (B: A splenic workup doesn't find the source.) (C: The GU tract is the enterococcal portal.) (D: Skin is the staphylococcal portal.) Source: Ch 0133, Etiology"
+  },
+  {
+   "q": "A 54-year-old woman has fever and a new murmur. She is hemodynamically stable with a subacute course. She took amoxicillin for sinusitis 8 days ago. Three blood culture sets have been drawn. Which of the following is the most appropriate next step?",
+   "options": [
+    "Start empirical vancomycin and ceftriaxone immediately",
+    "Withhold antibiotics while further blood cultures are obtained",
+    "Start oral amoxicillin pending results",
+    "Obtain a single additional culture and start daptomycin",
+    "Start empirical vancomycin, gentamicin and cefepime"
+   ],
+   "answer": 1,
+   "explain": "In a stable patient with suspected subacute IE, especially with antibiotics in the past 2 weeks, empirical therapy is withheld so additional cultures can be obtained without the confounding effect of treatment. (A: Immediate therapy is for septic or unstable patients.) (C: Oral therapy would confound cultures.) (D: A single culture and daptomycin isn't the approach.) (E: That empirical regimen is for early PVE.) Source: Ch 0133, Blood Cultures"
+  },
+  {
+   "q": "A 47-year-old man with MSSA bacteremia from a skin abscess has persistently positive blood cultures at 72 hours despite drainage and appropriate therapy. TTE shows no vegetation. Which of the following is the most appropriate next step?",
+   "options": [
+    "Stop antibiotics after 14 days total",
+    "Repeat TTE in 6 weeks",
+    "Switch to vancomycin",
+    "TEE",
+    "Remove all peripheral IV lines and observe"
+   ],
+   "answer": 3,
+   "explain": "S. aureus bacteremia needs echocardiography in all patients. Persistent bacteremia ≥72 hours is a high-risk feature that strongly indicates early TEE; TTE misses 20–35% of vegetations. (A: Stopping at 14 days ignores the risk of IE.) (B: Waiting 6 weeks delays the diagnosis.) (C: Vancomycin is inferior for MSSA.) (E: Removing lines alone doesn't address possible IE.) Source: Ch 0133, Cardiac Imaging; Table 133-4"
+  },
+  {
+   "q": "A 61-year-old woman with mitral valve E. faecalis endocarditis has CKD with a creatinine of 2.1 mg/dL. Her isolate shows high-level gentamicin resistance. Which regimen is most appropriate?",
+   "options": [
+    "Ampicillin plus ceftriaxone for 6 weeks",
+    "Vancomycin plus ceftriaxone for 6 weeks",
+    "Ampicillin plus gentamicin for 6 weeks",
+    "Ceftriaxone monotherapy for 4 weeks",
+    "Nafcillin plus gentamicin for 4 weeks"
+   ],
+   "answer": 0,
+   "explain": "High-dose ampicillin plus ceftriaxone is used for E. faecalis IE with or without high-level gentamicin resistance, and in patients at risk of aminoglycoside nephrotoxicity. (B: Vancomycin + ceftriaxone isn't bactericidal for E. faecalis.) (C: Gentamicin offers no synergy with high-level resistance and harms the kidneys.) (D: Enterococci are cephalosporin-resistant.) (E: Enterococci are resistant to nafcillin.) Source: Ch 0133, Enterococci; Table 133-5"
+  },
+  {
+   "q": "A 29-year-old man who injects heroin has MSSA tricuspid valve endocarditis. He has no pulmonary emboli, no extrapulmonary infection, and defervesces within 3 days on nafcillin. Which of the following is correct about treatment duration?",
+   "options": [
+    "6 weeks of vancomycin is required",
+    "4 weeks of nafcillin plus gentamicin",
+    "A 2-week course of nafcillin may be effective",
+    "Surgery is required for tricuspid IE",
+    "Oral linezolid for 7 days is sufficient"
+   ],
+   "answer": 2,
+   "explain": "Uncomplicated MSSA IE limited to the tricuspid or pulmonic valve can often be treated with 2 weeks of oxacillin or nafcillin (not vancomycin). Prolonged fever (≥5 days) or multiple septic emboli mandate standard duration. (A: Vancomycin is inferior, and 6 weeks isn't required.) (B: Gentamicin isn't recommended for MSSA NVE.) (D: Isolated tricuspid S. aureus IE rarely needs surgery.) (E: Oral linezolid for 7 days is inadequate.) Source: Ch 0133, Staphylococci"
+  },
+  {
+   "q": "A 63-year-old man has aortic valve S. aureus endocarditis. On day 5 of therapy his ECG shows a new first-degree AV block progressing to second-degree block, and he has persistent fever. What does this most likely indicate?",
+   "options": [
+    "Drug-induced conduction block from nafcillin",
+    "Perivalvular (aortic root) abscess extending into the conduction system",
+    "Coronary embolus causing inferior MI",
+    "Mitral valve abscess",
+    "Hyperkalemia from renal infarction"
+   ],
+   "answer": 1,
+   "explain": "Aortic perivalvular infection can burrow into the upper septum and interrupt the conduction system. New conduction disturbances and persistent fever suggest an abscess; this requires surgery and rhythm monitoring. (A: Nafcillin doesn't cause heart block.) (C: An embolic MI would cause ischemic findings.) (D: Mitral abscesses rarely affect conduction.) (E: Renal infarcts rarely cause renal dysfunction.) Source: Ch 0133, Cardiac Manifestations; Paravalvular Infection"
+  },
+  {
+   "q": "A 58-year-old woman with mitral valve endocarditis develops acute severe mitral regurgitation with pulmonary edema and cardiogenic shock on day 2 of antibiotics. Which of the following is the most appropriate management?",
+   "options": [
+    "Continue antibiotics and plan surgery after 6 weeks",
+    "Add gentamicin and diuretics and reassess in 1 week",
+    "Start heparin to prevent further emboli",
+    "Repeat TEE in 7–10 days before deciding",
+    "Emergent (same-day) cardiac surgery"
+   ],
+   "answer": 4,
+   "explain": "Valve dysfunction with pulmonary edema or cardiogenic shock is an indication for emergent surgery. The survival benefit is inversely related to the severity of preoperative heart failure, so surgery shouldn't be delayed. (A: Delay worsens survival.) (B: Delay worsens survival.) (C: Anticoagulation doesn't prevent emboli in NVE.) (D: Repeat TEE wastes time.) Source: Ch 0133, Surgical Treatment; Table 133-7"
+  },
+  {
+   "q": "A 66-year-old man with native mitral valve endocarditis due to viridans streptococci, and no other indication for anticoagulation, asks whether aspirin or heparin should be started to prevent emboli. Which of the following is the most appropriate response?",
+   "options": [
+    "Start aspirin 325 mg daily",
+    "Start therapeutic heparin until the vegetation resolves",
+    "Start warfarin with target INR 2–3",
+    "Antithrombotic therapy doesn't reduce emboli in NVE and isn't indicated for that purpose",
+    "Start apixaban for 6 weeks"
+   ],
+   "answer": 3,
+   "explain": "Neither anticoagulant nor antiplatelet therapy reduces emboli in NVE. Antithrombotics can make hemorrhagic transformation or aneurysm rupture catastrophic. They're given only for other indications (mechanical valve, AF, DVT). (A: Not indicated for emboli prevention.) (B: Not indicated for emboli prevention.) (C: Not indicated for emboli prevention.) (E: Not indicated for emboli prevention.) Source: Ch 0133, Antithrombotic Therapy"
+  },
+  {
+   "q": "A 70-year-old man with a dual-chamber pacemaker has MSSA bacteremia. TEE shows a vegetation on the right ventricular lead with normal valves. Which of the following is the most appropriate management?",
+   "options": [
+    "Complete device and lead removal plus 4–6 weeks of antistaphylococcal therapy",
+    "Six weeks of IV nafcillin with the device left in place",
+    "Generator replacement at the same site with lead retention",
+    "Lifelong oral suppressive therapy",
+    "Two weeks of cefazolin, then reassess"
+   ],
+   "answer": 0,
+   "explain": "CIED-IE requires complete removal of the device and leads, plus 4–6 weeks of organism-directed therapy. Removal during the first hospitalization improves survival. (B: Antibiotic salvage with the device in place usually fails.) (C: Partial hardware removal leaves infection behind.) (D: Suppression is only for patients who can't have removal.) (E: Two weeks is too short.) Source: Ch 0133, CIED-IE"
+  },
+  {
+   "q": "A 34-year-old woman with a prosthetic aortic valve (placed 3 years ago) is scheduled for a dental extraction. She has no drug allergies. Which of the following is the most appropriate prophylaxis?",
+   "options": [
+    "No prophylaxis is indicated",
+    "Clindamycin 600 mg PO 1 hour before",
+    "Amoxicillin 2 g PO 1 hour before the procedure",
+    "Vancomycin 1 g IV for 3 days after",
+    "Amoxicillin 500 mg daily for 1 week after"
+   ],
+   "answer": 2,
+   "explain": "Prosthetic valves are high-risk lesions. Dental extraction (gingival manipulation) warrants amoxicillin 2 g PO 1 hour before. (A: She qualifies for prophylaxis.) (B: Clindamycin is no longer recommended (C. difficile).) (D: Prophylaxis is a single pre-procedure dose.) (E: Prophylaxis is a single pre-procedure dose.) Source: Ch 0133, Prevention; Tables 133-8 and 133-9"
+  },
+  {
+   "q": "A 25-year-old man with mitral valve prolapse with mild regurgitation will have a colonoscopy and an elective dental cleaning that involves gingival manipulation. Which of the following is correct regarding endocarditis prophylaxis?",
+   "options": [
+    "Prophylaxis for both procedures",
+    "Prophylaxis for the colonoscopy only",
+    "Clindamycin for the dental procedure",
+    "No prophylaxis for either procedure",
+    "Prophylaxis for the dental procedure only"
+   ],
+   "answer": 3,
+   "explain": "MVP with regurgitation isn't a highest-risk lesion, so no prophylaxis is advised before dental procedures. Prophylaxis isn't advised for GI or GU procedures in anyone. (A: He doesn't qualify for prophylaxis.) (B: GI procedures never warrant prophylaxis.) (C: Clindamycin isn't recommended.) (E: He isn't high-risk.) Source: Ch 0133, Prevention; Table 133-9"
+  },
+  {
+   "q": "A 52-year-old farmer with a prosthetic mitral valve has 4 months of fever, weight loss and splenomegaly. Repeated blood cultures are negative and he took no prior antibiotics. Phase I IgG against Coxiella burnetii is 1:3200. Which of the following is the most appropriate treatment?",
+   "options": [
+    "Ceftriaxone plus gentamicin for 6 weeks",
+    "Doxycycline plus hydroxychloroquine for at least 24 months",
+    "Vancomycin plus rifampin for 6 weeks",
+    "Doxycycline alone for 6 weeks",
+    "Azithromycin for 3 months"
+   ],
+   "answer": 1,
+   "explain": "Coxiella IE (phase I IgG ≥1:800, with a predilection for prosthetic valves) is treated with doxycycline plus hydroxychloroquine for ≥18 months (native) or 24 months (prosthetic), monitoring serology. (A: Standard bacterial regimens don't cover Coxiella.) (C: Standard bacterial regimens don't cover Coxiella.) (D: 6 weeks of doxycycline alone is inadequate.) (E: Azithromycin is inadequate.) Source: Ch 0133, Table 133-5; Duke criteria (Table 133-3)"
+  },
+  {
+   "q": "A 42-year-old woman with MRSA native aortic valve endocarditis is started on vancomycin. Her physician wants to add gentamicin and rifampin to improve outcomes. Which of the following is the most appropriate response?",
+   "options": [
+    "Add both, since triple therapy is standard for all staphylococcal IE",
+    "Add gentamicin only, for the first 2 weeks",
+    "Add rifampin immediately to penetrate the vegetation",
+    "Switch to cefazolin plus rifampin",
+    "Routine addition isn't recommended for native-valve MRSA IE; continue vancomycin or daptomycin monotherapy"
+   ],
+   "answer": 4,
+   "explain": "For native-valve MRSA IE, vancomycin or daptomycin is recommended, with no routine rifampin. Adding gentamicin to left-sided NVE regimens hasn't improved survival and causes nephrotoxicity. Triple therapy is for prosthetic valves. (A: Triple therapy is for PVE, not NVE.) (B: Gentamicin adds nephrotoxicity without benefit.) (C: Rifampin isn't routine in NVE.) (D: Cefazolin doesn't treat MRSA.) Source: Ch 0133, Staphylococci; Table 133-5"
+  },
+  {
+   "q": "A 59-year-old man with mitral valve endocarditis on appropriate antibiotics has a large nonhemorrhagic embolic stroke on day 3. TEE shows severe mitral regurgitation with moderate, compensated heart failure; surgery is indicated but not emergent. Which approach to timing is most appropriate?",
+   "options": [
+    "Delay nonurgent surgery for about 2–3 weeks after the infarct",
+    "Operate immediately, regardless of stroke size",
+    "Never operate after an embolic stroke",
+    "Start full anticoagulation and operate in 6 months",
+    "Delay surgery for 6 months"
+   ],
+   "answer": 0,
+   "explain": "Nonurgent cardiac surgery should be delayed 2–3 weeks after a large nonhemorrhagic embolic infarct (4 weeks after significant hemorrhage). Urgent surgery can proceed early when hemorrhage is excluded. (B: Immediate surgery ignores the neurologic risk of a large infarct.) (C: Stroke doesn't rule out surgery.) (D: Anticoagulation should be reversed after a stroke.) (E: Six months is too long.) Source: Ch 0133, Timing of Cardiac Surgery"
+  },
+  {
+   "q": "A 72-year-old woman with blood cultures growing E. faecalis has had symptoms for 10 days. She has a murmur, no known focus, and 3 of 3 positive culture sets. TTE is unrevealing. Which of the following is the most appropriate next step?",
+   "options": [
+    "No further cardiac evaluation; treat for 2 weeks",
+    "Repeat TTE after therapy",
+    "TEE, since she has multiple features linked to a high frequency of IE",
+    "Cardiac MRI",
+    "Abdominal CT only"
+   ],
+   "answer": 2,
+   "explain": "In monomicrobial E. faecalis bacteremia, any three listed features (symptoms ≥7 days, ≥2 positive cultures, unknown origin, murmur, emboli, valve disease) carry a significant IE frequency. TEE is indicated (number needed to test 2.4). (A: Skipping evaluation misses IE.) (B: Repeating TTE later delays the diagnosis.) (D: Cardiac MRI isn't the recommended next step.) (E: Abdominal CT alone doesn't evaluate the valves.) Source: Ch 0133, Cardiac Imaging; Table 133-4"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0134-infections-of-the-skin-muscles-and-soft-tissues",
+ "name": "Infections of the Skin, Muscles, and Soft Tissues (Harrison Ch 134)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 134: Infections of the Skin, Muscles, and Soft Tissues.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "Skin layer of infection: erysipelas, cellulitis, necrotizing fasciitis?",
+   "back": "Erysipelas: epidermis/lymphatics; cellulitis: dermis/subcutaneous fat; necrotizing fasciitis: deep fascia"
+  },
+  {
+   "front": "Skin signs mandating exploration for deep infection?",
+   "back": "Edema with purple bullae, ecchymosis and cutaneous anesthesia"
+  },
+  {
+   "front": "Clone behind the rise in skin infection admissions (2000-2004)?",
+   "back": "MRSA USA300"
+  },
+  {
+   "front": "Varicella vs zoster distribution?",
+   "back": "Varicella: centripetal 'dewdrop' vesicles in crops; zoster: single dermatome preceded by pain"
+  },
+  {
+   "front": "Herpes gladiatorum vs herpetic whitlow?",
+   "back": "Gladiatorum: head/neck of wrestlers; whitlow: fingers of health care workers"
+  },
+  {
+   "front": "Orf?",
+   "back": "Parapoxvirus infection of fingers in goat and sheep handlers"
+  },
+  {
+   "front": "Rickettsialpox lesion?",
+   "back": "R. akari mite bite: papulovesicle -> painless black eschar with halo and adenopathy"
+  },
+  {
+   "front": "Blistering distal dactylitis?",
+   "back": "Painful vesicular infection of distal finger pulps; S. aureus or group A strep"
+  },
+  {
+   "front": "Mpox vs smallpox?",
+   "back": "Similar rash timing but milder, lower fatality (1-10%); mostly <40 yr (no smallpox vaccine)"
+  },
+  {
+   "front": "SSSS vs TEN?",
+   "back": "SSSS: neonates, S. aureus exfoliatin, split in stratum corneum; TEN: adults, drugs, split at stratum germinativum, higher mortality"
+  },
+  {
+   "front": "Test distinguishing SSSS from TEN?",
+   "back": "Punch biopsy with frozen section"
+  },
+  {
+   "front": "Halophilic Vibrio clue and treatment?",
+   "back": "Gulf/Atlantic water or raw seafood in cirrhosis; fulminant; highly tetracycline-susceptible"
+  },
+  {
+   "front": "Impetigo contagiosa vs bullous impetigo organisms?",
+   "back": "Contagiosa: S. pyogenes; bullous: S. aureus; golden-brown crusts"
+  },
+  {
+   "front": "Complication of streptococcal impetigo (and one that doesn't occur)?",
+   "back": "Poststreptococcal glomerulonephritis; rheumatic fever does NOT follow skin infection"
+  },
+  {
+   "front": "Ringworm diagnosis and mimics?",
+   "back": "KOH scraping; blastomycosis, sporotrichosis, disseminated cocci can mimic (biopsy/culture)"
+  },
+  {
+   "front": "Most common cause of localized folliculitis?",
+   "back": "Staphylococcus aureus"
+  },
+  {
+   "front": "Hot-tub folliculitis?",
+   "back": "P. aeruginosa in poorly chlorinated water at 37-40 C; usually self-limited"
+  },
+  {
+   "front": "Swimmer's itch?",
+   "back": "Avian schistosome cercariae in fresh water penetrate skin and die -> intense itching"
+  },
+  {
+   "front": "Mycobacterium marinum exposure and treatment?",
+   "back": "Fish tanks/pools; nodules or cellulitis; clarithromycin or azithromycin + ethambutol"
+  },
+  {
+   "front": "Nontuberculous mycobacteria after cosmetic procedures?",
+   "back": "M. abscessus after laser surgery; M. chelonae after tattooing"
+  },
+  {
+   "front": "Cutaneous larva migrans?",
+   "back": "Ancylostoma braziliense (dog/cat hookworm) from feces-contaminated soil; serpiginous burrows"
+  },
+  {
+   "front": "Onchocerca volvulus skin and eye findings?",
+   "back": "Subcutaneous nodules with adult worms; microfilariae cause blindness; Simulium flies"
+  },
+  {
+   "front": "HPV types for common warts vs anogenital warts?",
+   "back": "Verruca vulgaris 1, 2, 4; condylomata acuminata 6, 11, 16, 18"
+  },
+  {
+   "front": "Cutaneous anthrax evolution?",
+   "back": "Pruritic papule -> ulcer with vesicles and edema -> black eschar"
+  },
+  {
+   "front": "Painful vs painless genital ulcer?",
+   "back": "Painful: chancroid (H. ducreyi); painless: primary syphilis"
+  },
+  {
+   "front": "Shin ulcer that must be distinguished from infection by biopsy?",
+   "back": "Pyoderma gangrenosum"
+  },
+  {
+   "front": "Erysipelas features?",
+   "back": "S. pyogenes; fiery-red, painful, sharply demarcated raised margins (nasolabial fold); infants and elderly"
+  },
+  {
+   "front": "Erysipelas treatment and course?",
+   "back": "Penicillin; swelling may progress despite treatment; desquamation at 5-10 days"
+  },
+  {
+   "front": "Purulent vs nonpurulent cellulitis organisms?",
+   "back": "Purulent (abscess, furuncle, wound): S. aureus; nonpurulent (diffuse, lymphangitis): S. pyogenes"
+  },
+  {
+   "front": "Yield of needle aspiration or punch biopsy in cellulitis?",
+   "back": "Positive in only ~20%"
+  },
+  {
+   "front": "Recurrent leg cellulitis causes?",
+   "back": "Group A, C, G strep with venous stasis, saphenous venectomy (CABG), lymphedema"
+  },
+  {
+   "front": "Recurrent staphylococcal skin infections associations?",
+   "back": "Job syndrome (hyper-IgE) and staphylococcal nasal carriage"
+  },
+  {
+   "front": "Group B strep cellulitis hosts?",
+   "back": "Elderly, diabetes, peripheral vascular disease"
+  },
+  {
+   "front": "Cat bite organism and drug resistance?",
+   "back": "Pasteurella multocida; resistant to dicloxacillin, nafcillin, cephalexin, clindamycin"
+  },
+  {
+   "front": "Animal bite prophylaxis or early infection?",
+   "back": "Amoxicillin-clavulanate (alternative doxycycline)"
+  },
+  {
+   "front": "Established animal bite infection IV therapy?",
+   "back": "Ampicillin-sulbactam (alternative clindamycin + ciprofloxacin or cefoxitin)"
+  },
+  {
+   "front": "Human bite organism and its resistance?",
+   "back": "Eikenella corrodens; resistant to clindamycin, nafcillin, metronidazole; sensitive to TMP-SMX, fluoroquinolones"
+  },
+  {
+   "front": "Freshwater laceration cellulitis?",
+   "back": "Aeromonas hydrophila; resistant to ampicillin; aminoglycosides, fluoroquinolones, TMP-SMX, 3rd-gen cephalosporins"
+  },
+  {
+   "front": "Nail-through-shoe puncture infection?",
+   "back": "P. aeruginosa; surgical inspection/drainage plus antipseudomonal agent"
+  },
+  {
+   "front": "Three P. aeruginosa soft tissue infections?",
+   "back": "Ecthyma gangrenosum (neutropenia), hot-tub folliculitis, cellulitis after penetrating injury"
+  },
+  {
+   "front": "Erysipelothrix rhusiopathiae?",
+   "back": "Gram-positive rod from fish/swine; fishmongers, bone renderers; resistant to vancomycin, susceptible to penicillin"
+  },
+  {
+   "front": "Types of necrotizing fasciitis?",
+   "back": "Group A strep, mixed aerobic-anaerobic (Fournier), clostridial, PVL-producing MRSA"
+  },
+  {
+   "front": "Fournier gangrene?",
+   "back": "Mixed aerobic-anaerobic necrotizing fasciitis of scrotum/penis/perineum from GI/GU mucosal breach"
+  },
+  {
+   "front": "Necrotizing fasciitis skin progression?",
+   "back": "Pain/fever -> brawny edema -> dark-red induration with purple bullae -> friable maroon-black skin"
+  },
+  {
+   "front": "GAS necrotizing fasciitis without portal of entry?",
+   "back": "Starts deep at minor nonpenetrating injury (bruise, strain); severe pain and fever; often misdiagnosed"
+  },
+  {
+   "front": "Gas in tissue in necrotizing fasciitis?",
+   "back": "Mixed aerobic-anaerobic; usually absent with group A strep or MRSA"
+  },
+  {
+   "front": "Role of imaging in necrotizing fasciitis?",
+   "back": "Shows depth, abscess or gas but may show only swelling in GAS; never delay surgery"
+  },
+  {
+   "front": "Best diagnostic step for necrotizing soft tissue infection?",
+   "back": "Open surgical exploration with debridement and Gram stain/culture"
+  },
+  {
+   "front": "Pyomyositis?",
+   "back": "S. aureus; tropics (PVL-MRSA in U.S. children); at site of blunt trauma/strain; localized"
+  },
+  {
+   "front": "Traumatic gas gangrene organisms?",
+   "back": "C. perfringens, C. septicum, C. histolyticum; deep wounds with soil"
+  },
+  {
+   "front": "Spontaneous gas gangrene organism and associations?",
+   "back": "C. septicum; neutropenia, GI malignancy, diverticulosis, abdominal radiation"
+  },
+  {
+   "front": "Postpartum Clostridium sordellii infection?",
+   "back": "Little/no fever, no discharge, refractory hypotension, edema, hemoconcentration, very high WBC; often fatal"
+  },
+  {
+   "front": "Infections causing rhabdomyolysis?",
+   "back": "Clostridial and streptococcal myositis; influenza, echovirus, coxsackie, EBV, Legionella"
+  },
+  {
+   "front": "Pleurodynia cause?",
+   "back": "Coxsackievirus B (severe muscle pain)"
+  },
+  {
+   "front": "GAS necrotizing fasciitis and gas gangrene antibiotics?",
+   "back": "Clindamycin + penicillin G"
+  },
+  {
+   "front": "Mixed aerobic-anaerobic necrotizing fasciitis antibiotics?",
+   "back": "Ampicillin + clindamycin + ciprofloxacin (or vancomycin + metronidazole + ciprofloxacin)"
+  },
+  {
+   "front": "Why add clindamycin in invasive GAS?",
+   "back": "Superior efficacy (toxin suppression) in models; better survival in pediatric data"
+  },
+  {
+   "front": "Alternative to clindamycin for resistant GAS or penicillin allergy?",
+   "back": "Linezolid or tedizolid"
+  },
+  {
+   "front": "IVIG in invasive GAS infection?",
+   "back": "Lowers 30/90-day mortality (with clindamycin); give early, more than one dose"
+  },
+  {
+   "front": "Hyperbaric oxygen in necrotizing infection?",
+   "back": "May help clostridial gas gangrene; unproven for GAS; never delay debridement"
+  },
+  {
+   "front": "MRSA skin infection IV therapy?",
+   "back": "Vancomycin (alternatives linezolid, daptomycin, tigecycline)"
+  },
+  {
+   "front": "Furuncle/abscess management by size?",
+   "back": "<2.5 cm: moist heat; larger: drainage; with fever/chills/leukocytosis: drainage + antibiotics"
+  },
+  {
+   "front": "Oral antibiotics after MRSA abscess drainage?",
+   "back": "TMP-SMX or clindamycin 7-10 days: higher cure, fewer recurrences"
+  },
+  {
+   "front": "Herpes zoster treatment in immunocompetent >50?",
+   "back": "Acyclovir 800 mg 5x/day 7-10 d, or valacyclovir 1 g tid 7 d, or famciclovir"
+  },
+  {
+   "front": "When to stop antibiotics in necrotizing infection?",
+   "back": "Systemic toxicity resolved, devitalized tissue removed, granulation tissue present"
+  },
+  {
+   "front": "Erythromycin resistance in GAS and clindamycin susceptibility of S. aureus?",
+   "back": "GAS ~5% in U.S. (70-100% elsewhere); ~90% of S. aureus clindamycin-sensitive"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 32-year-old woman is bitten on the hand by her cat. Twelve hours later she has rapidly spreading erythema and swelling around the puncture wounds. Which oral antibiotic is most appropriate?",
+   "options": [
+    "Dicloxacillin",
+    "Cephalexin",
+    "Amoxicillin-clavulanate",
+    "Clindamycin",
+    "Erythromycin"
+   ],
+   "answer": 2,
+   "explain": "P. multocida, common after cat bites, is resistant to dicloxacillin, nafcillin, cephalexin and clindamycin. Amoxicillin-clavulanate is the primary treatment for early animal-bite infection or prophylaxis. (A: Pasteurella is resistant to dicloxacillin.) (B: Pasteurella is resistant to cephalexin.) (D: Pasteurella is resistant to clindamycin.) (E: Table 134-2 lists Pasteurella as erythromycin-resistant.) Source: Ch 0134, Cellulitis; Table 134-2"
+  },
+  {
+   "q": "A 41-year-old man has fever and severe calf pain 2 days after a minor bruise playing soccer. There was no break in the skin. The calf looks only mildly swollen, but pain is extreme, creatinine is rising and CK is elevated. MRI shows only soft tissue swelling without gas. Which of the following is the most appropriate next step?",
+   "options": [
+    "Immediate surgical exploration down to fascia and muscle, with clindamycin plus penicillin",
+    "Repeat MRI in 24 hours, as there is no gas",
+    "Venous Doppler and anticoagulation for presumed thrombophlebitis",
+    "Oral cephalexin and NSAIDs",
+    "Hyperbaric oxygen before considering surgery"
+   ],
+   "answer": 0,
+   "explain": "GAS necrotizing fasciitis without a portal of entry starts deep at a minor nonpenetrating injury and is often misdiagnosed. Imaging may show only swelling (no gas with GAS), and renal impairment can precede shock. Prompt surgical exploration plus clindamycin and a β-lactam is essential. (B: Waiting for repeat imaging is dangerous.) (C: Thrombophlebitis is the classic misdiagnosis.) (D: Outpatient oral therapy is dangerous here.) (E: Hyperbaric oxygen must never delay debridement.) Source: Ch 0134, Necrotizing Fasciitis; Diagnosis; Treatment"
+  },
+  {
+   "q": "A 26-year-old man has an 8-cm fluctuant MRSA abscess on his thigh with surrounding erythema and a temperature of 38.6°C (101.5°F). Which of the following is the most appropriate management?",
+   "options": [
+    "Moist heat compresses only",
+    "Oral cephalexin without drainage",
+    "Incision and drainage alone",
+    "Incision and drainage plus a 7- to 10-day course of trimethoprim-sulfamethoxazole or clindamycin",
+    "IV vancomycin for 4 weeks"
+   ],
+   "answer": 3,
+   "explain": "Larger abscesses need drainage; with fever, chills or leukocytosis, drainage plus antibiotics is needed. A 7- to 10-day course of TMP-SMX or clindamycin gave higher cure and fewer recurrences in MRSA abscesses. (A: Moist heat is for furuncles <2.5 cm.) (B: Cephalexin doesn't cover MRSA, and drainage is needed.) (C: Drainage alone is less effective when there are systemic signs.) (E: Four weeks of IV vancomycin is excessive.) Source: Ch 0134, Treatment"
+  },
+  {
+   "q": "A 3-week-old infant has fever, diffuse tender erythema and large areas of superficial skin peeling with gentle pressure; the mucosa is spared. A frozen-section punch biopsy shows a cleavage plane in the stratum corneum. Which diagnosis is most likely?",
+   "options": [
+    "Toxic epidermal necrolysis",
+    "Staphylococcal scalded-skin syndrome",
+    "Bullous impetigo from group A Streptococcus",
+    "Necrotizing fasciitis",
+    "Pemphigus vulgaris"
+   ],
+   "answer": 1,
+   "explain": "SSSS in neonates is caused by exfoliatin from S. aureus. The cleavage plane is the stratum corneum, whereas TEN (adults, drug-induced) cleaves at the stratum germinativum. (A: TEN cleaves deeper, at the stratum germinativum.) (C: Bullous impetigo is due to S. aureus.) (D: Necrotizing fasciitis is a deep infection.) (E: Pemphigus isn't infectious.) Source: Ch 0134, Infections Associated with Bullae"
+  },
+  {
+   "q": "A 55-year-old fishmonger has a violaceous, painful cellulitis on his hand after a cut while cleaning fish. He was started on vancomycin in the emergency department and is getting worse. Culture grows a gram-positive rod. Which organism is most likely, and what change is needed?",
+   "options": [
+    "Mycobacterium marinum; add ethambutol",
+    "Vibrio vulnificus; add doxycycline",
+    "Aeromonas hydrophila; add ciprofloxacin",
+    "Pasteurella multocida; switch to amoxicillin-clavulanate",
+    "Erysipelothrix rhusiopathiae; switch to penicillin, as it is intrinsically resistant to vancomycin"
+   ],
+   "answer": 4,
+   "explain": "E. rhusiopathiae, a gram-positive rod from fish and swine, causes cellulitis in fishmongers and bone renderers. It is unusually resistant to vancomycin (which may be used empirically) but susceptible to penicillin. (A: M. marinum isn't a routine-culture gram-positive rod and causes indolent nodules.) (B: Vibrio is gram-negative.) (C: Aeromonas is gram-negative.) (D: Pasteurella is gram-negative and follows bites.) Source: Ch 0134, Cellulitis"
+  },
+  {
+   "q": "A 7-year-old has honey-colored crusted lesions around the nose and mouth. Culture grows Streptococcus pyogenes. Which complication is the family most important to watch for?",
+   "options": [
+    "Poststreptococcal glomerulonephritis",
+    "Acute rheumatic fever",
+    "Endocarditis",
+    "Toxic epidermal necrolysis",
+    "Staphylococcal scalded-skin syndrome"
+   ],
+   "answer": 0,
+   "explain": "Impetigo contagiosa from S. pyogenes matters because of its link to poststreptococcal glomerulonephritis. Rheumatic fever isn't a complication of streptococcal skin infection. (B: Rheumatic fever doesn't follow skin infection.) (C: Endocarditis isn't a typical complication.) (D: TEN is drug-induced.) (E: SSSS is staphylococcal.) Source: Ch 0134, Infections Associated with Crusted Lesions"
+  },
+  {
+   "q": "A 66-year-old woman with recurrent episodes of cellulitis in her left leg had saphenous vein harvesting for CABG on that leg 3 years ago. Which organisms most likely cause her recurrent episodes?",
+   "options": [
+    "Pseudomonas aeruginosa",
+    "Methicillin-resistant S. aureus only",
+    "Streptococci of groups A, C or G",
+    "Pasteurella multocida",
+    "Anaerobic gram-negative rods"
+   ],
+   "answer": 2,
+   "explain": "Recurrent lower-extremity streptococcal cellulitis (groups A, C or G) is associated with chronic venous stasis and saphenous venectomy for CABG. (A: Pseudomonas follows penetrating injury or hot tubs.) (B: Recurrent staphylococcal infection is linked to Job syndrome and nasal carriage.) (D: Pasteurella requires an animal bite.) (E: Anaerobes aren't the typical cause.) Source: Ch 0134, Cellulitis"
+  },
+  {
+   "q": "A 61-year-old man with no history of trauma presents with sudden, severe pain and swelling in his thigh with crepitus, fever and hypotension. Imaging shows gas in the muscle. Blood cultures grow Clostridium septicum. In addition to emergent debridement and antibiotics, which evaluation is most important?",
+   "options": [
+    "Echocardiography for endocarditis",
+    "HIV testing",
+    "Testing for diabetes",
+    "Bone marrow biopsy",
+    "Colonoscopy to look for gastrointestinal malignancy"
+   ],
+   "answer": 4,
+   "explain": "Spontaneous, nontraumatic gas gangrene is caused mainly by C. septicum (aerotolerant) in patients with neutropenia, GI malignancy, diverticulosis or abdominal radiation. Look for a colon cancer. (A: Endocarditis isn't the classic association.) (B: HIV isn't the classic association.) (C: Diabetes isn't the classic association.) (D: Marrow biopsy isn't the first evaluation; occult GI malignancy is the key association to exclude.) Source: Ch 0134, Myositis and Myonecrosis"
+  },
+  {
+   "q": "A 23-year-old man develops an itchy rash of small red pustules on his trunk under his swimsuit 2 days after a weekend at a hotel hot tub. He is otherwise well. Which organism is most likely?",
+   "options": [
+    "Staphylococcus aureus",
+    "Avian schistosome cercariae",
+    "Mycobacterium marinum",
+    "Pseudomonas aeruginosa",
+    "Candida albicans"
+   ],
+   "answer": 3,
+   "explain": "Hot-tub folliculitis is caused by P. aeruginosa in insufficiently chlorinated water at 37–40°C. It is usually self-limited. (A: S. aureus causes localized, not diffuse hot-tub, folliculitis.) (B: Swimmer's itch comes from fresh water with avian schistosomes.) (C: M. marinum causes aquarium nodules.) (E: Candida isn't the hot-tub cause.) Source: Ch 0134, Folliculitis"
+  },
+  {
+   "q": "A 50-year-old man stepped on a nail through his sneaker 5 days ago and now has a red, swollen, painful foot with drainage from the puncture site. Which organism is most characteristic, and what is key to management?",
+   "options": [
+    "Pasteurella multocida; amoxicillin-clavulanate",
+    "Pseudomonas aeruginosa; surgical inspection and drainage plus an antipseudomonal agent",
+    "Group A Streptococcus; oral penicillin",
+    "Clostridium tetani; tetanus immune globulin only",
+    "Erysipelothrix; penicillin"
+   ],
+   "answer": 1,
+   "explain": "P. aeruginosa is introduced into deep tissues by penetrating injuries such as stepping on a nail. Treatment includes surgical inspection and drainage (especially if bone or joint is involved) and an antipseudomonal agent. (A: Pasteurella follows animal bites.) (C: Strep doesn't fit the nail-through-shoe setting.) (D: Tetanus prophylaxis is separate and doesn't treat cellulitis.) (E: Erysipelothrix comes from fish and swine.) Source: Ch 0134, Cellulitis"
+  },
+  {
+   "q": "A 35-year-old woman develops fever, hypotension, marked peripheral edema, hemoconcentration and a WBC of 66,000/μL 4 days after a vaginal delivery. She has no fever spike and no purulent discharge. Which organism is most likely?",
+   "options": [
+    "Clostridium sordellii",
+    "Staphylococcus aureus (TSST-1)",
+    "Group B Streptococcus",
+    "Escherichia coli",
+    "Listeria monocytogenes"
+   ],
+   "answer": 0,
+   "explain": "Postpartum C. sordellii infection presents with little or no fever, no purulent discharge, refractory hypotension, extensive edema and effusions, hemoconcentration and a markedly elevated WBC. It is often rapidly fatal. (B: Staph TSS has fever and erythroderma.) (C: These don't produce the leukemoid, afebrile, capillary-leak picture.) (D: These don't produce the leukemoid, afebrile, capillary-leak picture.) (E: These don't produce the leukemoid, afebrile, capillary-leak picture.) Source: Ch 0134, Myositis and Myonecrosis"
+  },
+  {
+   "q": "A 48-year-old woman has group A streptococcal necrotizing fasciitis and streptococcal toxic shock syndrome. She had extensive debridement and is on penicillin plus clindamycin. Which additional therapy has the best supporting evidence for lowering mortality?",
+   "options": [
+    "Hyperbaric oxygen before further debridement",
+    "High-dose glucocorticoids",
+    "Switching penicillin to vancomycin",
+    "Intravenous immune globulin",
+    "Adding metronidazole"
+   ],
+   "answer": 3,
+   "explain": "Recent prospective studies and a meta-analysis show IVIG (often with clindamycin) significantly lowers 30- and 90-day mortality in invasive GAS infection. It may neutralize circulating toxins. (A: Hyperbaric oxygen is unproven for GAS and must never delay debridement.) (B: Steroids aren't discussed as beneficial.) (C: Vancomycin is inferior to penicillin for susceptible GAS.) (E: Metronidazole adds nothing for GAS.) Source: Ch 0134, Treatment"
+  }
+ ]
+},
 ];
