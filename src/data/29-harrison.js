@@ -14378,4 +14378,2104 @@ const HARRISON_TOPICS = [
   }
  ]
 },
+{
+ "id": "harrison-ch0113-non-hodgkin-s-lymphoma",
+ "name": "Non-Hodgkin's Lymphoma (Harrison Ch 113)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 113: Non-Hodgkin's Lymphoma.",
+ "chapter": "Hematology",
+ "flashcards": [
+  {
+   "front": "Fraction of NHL that is B-cell?",
+   "back": "~90%"
+  },
+  {
+   "front": "Immunodeficiency states predisposing to NHL?",
+   "back": "HIV, organ transplant (~100x, first year, EBV), Wiskott-Aldrich, ataxia-telangiectasia, CVID, XLP"
+  },
+  {
+   "front": "Autoimmune diseases linked to lymphoma?",
+   "back": "Sjogren and Hashimoto (MALT), celiac (EATL), RA, SLE"
+  },
+  {
+   "front": "EBV-associated lymphomas?",
+   "back": "Endemic Burkitt, post-transplant, primary CNS DLBCL, Hodgkin, nasal NK/T"
+  },
+  {
+   "front": "HHV-8-associated disorders?",
+   "back": "Primary effusion lymphoma; multicentric Castleman disease"
+  },
+  {
+   "front": "HCV-associated lymphomas?",
+   "back": "Lymphoplasmacytic lymphoma and splenic marginal zone lymphoma"
+  },
+  {
+   "front": "Infections driving MALT lymphoma by site?",
+   "back": "Stomach H. pylori; skin Borrelia; ocular C. psittaci; small bowel C. jejuni"
+  },
+  {
+   "front": "Translocation: Burkitt, follicular, mantle, MALT, ALCL?",
+   "back": "Burkitt t(8;14) MYC; FL t(14;18) BCL2; MCL t(11;14) cyclin D1; MALT t(11;18) API2-MALT1; ALCL t(2;5) NPM-ALK"
+  },
+  {
+   "front": "DLBCL GCB vs ABC subtype?",
+   "back": "GCB (CD10, BCL6) better prognosis; ABC/non-GCB (MUM1) worse"
+  },
+  {
+   "front": "Double-hit lymphoma?",
+   "back": "MYC + BCL2 rearrangement; median OS 12-18 months"
+  },
+  {
+   "front": "NHL baseline labs?",
+   "back": "CBC, chemistries, LFTs, uric acid, calcium, SPEP, beta2-microglobulin, LDH; HIV, HBV, HCV"
+  },
+  {
+   "front": "Why screen for hepatitis B before lymphoma therapy?",
+   "back": "Anti-CD20 therapy can cause fatal HBV reactivation"
+  },
+  {
+   "front": "CT vs PET in lymphoma staging?",
+   "back": "CT for indolent; PET for aggressive (DLBCL, Burkitt, HL), suspected transformation, end-of-therapy response"
+  },
+  {
+   "front": "Timing of end-of-treatment PET?",
+   "back": ">=3 weeks (ideally 6-8) after chemo; 8-12 after RT; no surveillance PET"
+  },
+  {
+   "front": "Sites conferring high CNS-relapse risk in DLBCL?",
+   "back": "Testis, breast, kidney, adrenal, paranasal sinus, epidural space, extensive marrow"
+  },
+  {
+   "front": "Ann Arbor staging?",
+   "back": "I single region/site; II >=2 regions same side of diaphragm; III both sides; IV disseminated extranodal; B = symptoms"
+  },
+  {
+   "front": "Lymphoma B symptoms?",
+   "back": "Fever, night sweats, weight loss >10% in 6 months"
+  },
+  {
+   "front": "International Prognostic Index factors?",
+   "back": "Age >=60, high LDH, ECOG >=2, stage III-IV, >1 extranodal site"
+  },
+  {
+   "front": "FLIPI factors?",
+   "back": "Age >60, stage III-IV, >4 nodal sites, high LDH, Hb <12"
+  },
+  {
+   "front": "Burkitt lymphoma: presentations?",
+   "back": "Endemic jaw/facial tumor (EBV+); sporadic abdominal mass; immunodeficiency nodal/leukemic"
+  },
+  {
+   "front": "Burkitt histology and phenotype?",
+   "back": "Starry sky; CD10+, BCL6+, BCL2-negative; Ki-67 ~100%; doubling <24 h"
+  },
+  {
+   "front": "Burkitt treatment?",
+   "back": "Urgent intensive cyclophosphamide-based regimen (Magrath, DA-EPOCH-R) + CNS prophylaxis + TLS prevention (80-90% cure)"
+  },
+  {
+   "front": "Most common NHL and its cure rate with R-CHOP?",
+   "back": "DLBCL (~one-third); ~65-70% cured"
+  },
+  {
+   "front": "DLBCL first-line options?",
+   "back": "R-CHOP; pola-R-CHP for IPI >=2; limited stage R-CHOP x4 or 3-4 cycles + RT"
+  },
+  {
+   "front": "Relapsed DLBCL <12 months or primary refractory?",
+   "back": "CD19 CAR-T (axi-cel, liso-cel)"
+  },
+  {
+   "front": "Relapsed DLBCL >12 months?",
+   "back": "Salvage chemo then high-dose chemo + autologous SCT if chemosensitive (40-50% long-term)"
+  },
+  {
+   "front": "Follicular lymphoma phenotype?",
+   "back": "CD10+, BCL6+, BCL2+ (t(14;18) >85%), CD5-negative, CD23-negative"
+  },
+  {
+   "front": "Follicular lymphoma grading?",
+   "back": "Centroblasts/hpf: I 0-5, II 6-15, III >15; grade IIIb/FLBCL treated as DLBCL"
+  },
+  {
+   "front": "Early-stage follicular lymphoma treatment?",
+   "back": "Involved-field RT 24-30 Gy (potentially curative) or observation"
+  },
+  {
+   "front": "Asymptomatic advanced follicular lymphoma?",
+   "back": "Watch and wait (early treatment doesn't improve survival)"
+  },
+  {
+   "front": "Follicular lymphoma needing treatment: options?",
+   "back": "Low volume rituximab alone; higher volume bendamustine-rituximab, obinutuzumab-chemo or rituximab-lenalidomide; rituximab maintenance"
+  },
+  {
+   "front": "Follicular lymphoma transformation rate and clues?",
+   "back": "~3%/yr; rapid localized growth, B symptoms, high LDH; PET-guided biopsy"
+  },
+  {
+   "front": "Gastric MALT with H. pylori, localized?",
+   "back": "H. pylori eradication (RT alternative)"
+  },
+  {
+   "front": "Splenic MZL features?",
+   "back": "Older, HCV-associated, splenomegaly, villous lymphocytes; CD25/CD103-negative (vs hairy cell); rituximab or splenectomy"
+  },
+  {
+   "front": "Lymphoma subtype where BTK inhibitors work well (unlike FL)?",
+   "back": "Marginal zone lymphoma (also Waldenstrom, mantle cell)"
+  },
+  {
+   "front": "Waldenstrom/lymphoplasmacytic lymphoma hallmark mutation?",
+   "back": "MYD88 L265P (>90%)"
+  },
+  {
+   "front": "Waldenstrom hyperviscosity treatment?",
+   "back": "Plasmapheresis (85% of IgM intravascular)"
+  },
+  {
+   "front": "Caution with rituximab alone in Waldenstrom?",
+   "back": "Transient IgM flare can worsen hyperviscosity"
+  },
+  {
+   "front": "Mantle cell lymphoma phenotype and GI finding?",
+   "back": "CD5+, CD23-negative, cyclin D1+ t(11;14); lymphomatous polyposis"
+  },
+  {
+   "front": "Mantle cell lymphoma relapse therapy?",
+   "back": "BTK inhibitors (pirtobrutinib after covalent), CAR-T, venetoclax, lenalidomide"
+  },
+  {
+   "front": "Mycosis fungoides course and Sezary syndrome?",
+   "back": "Eczematous patches to plaques to tumors; Sezary = erythroderma + circulating cells"
+  },
+  {
+   "front": "Angioimmunoblastic T-cell lymphoma clues?",
+   "back": "Nodes, HSM, B symptoms, rash, polyarthritis, Coombs+ hemolysis, polyclonal hypergammaglobulinemia; TET2/IDH2"
+  },
+  {
+   "front": "ALCL hallmarks and prognosis?",
+   "back": "CD30+ horseshoe cells; ALK+ young (8-yr OS 82%) vs ALK- (49%)"
+  },
+  {
+   "front": "Frontline therapy for CD30+ T-cell lymphoma/ALCL?",
+   "back": "Brentuximab vedotin + CHP"
+  },
+  {
+   "front": "Enteropathy-associated T-cell lymphoma?",
+   "back": "Celiac (HLA-DQ2); preventable with gluten-free diet; perforation; median OS 10 months"
+  },
+  {
+   "front": "Hepatosplenic gamma-delta T-cell lymphoma?",
+   "back": "Sinusoidal liver/spleen/marrow infiltration without masses; isochromosome 7q; poor"
+  },
+  {
+   "front": "ATLL features?",
+   "back": "HTLV-1 (Japan, Caribbean); flower cells CD4+ CD25+ CD7-; hypercalcemia, lytic bones, skin lesions"
+  },
+  {
+   "front": "Extranodal NK/T-cell lymphoma, nasal type?",
+   "back": "EBV, Asia/Peru; upper aerodigestive mass; localized chemo + RT; advanced SMILE (asparaginase)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 58-year-old man has dyspepsia. Endoscopy shows a gastric ulcerated lesion. Biopsy shows extranodal marginal zone lymphoma (MALT type) with lymphoepithelial lesions and Helicobacter pylori organisms. Staging shows disease confined to the stomach. Which of the following is the most appropriate initial treatment?",
+   "options": [
+    "H. pylori eradication therapy",
+    "R-CHOP chemotherapy",
+    "Total gastrectomy",
+    "CD19 CAR-T cell therapy",
+    "Autologous stem cell transplantation"
+   ],
+   "answer": 0,
+   "explain": "Gastric MALT lymphoma is driven by chronic antigenic stimulation from H. pylori. It usually presents at stage I–II, and eradicating the infection with antibiotics leads to regression. Radiation is an alternative. (B: Chemotherapy is for advanced disease.) (C: Gastrectomy isn't needed.) (D: CAR-T isn't indicated.) (E: SCT isn't indicated.) Source: Ch 0113, Marginal Zone Lymphoma (MALT); Table 113-2"
+  },
+  {
+   "q": "A 62-year-old woman has painless cervical, axillary and inguinal lymphadenopathy (largest node 2.5 cm). Biopsy shows grade 1–2 follicular lymphoma, and staging shows stage III disease. She has no B symptoms, cytopenias or organ compromise, and LDH is normal. Which of the following is the most appropriate management?",
+   "options": [
+    "Bendamustine plus rituximab",
+    "R-CHOP",
+    "Autologous stem cell transplantation",
+    "Involved-field radiation to all sites",
+    "Observation with treatment reserved for symptoms or organ impairment"
+   ],
+   "answer": 4,
+   "explain": "Treating asymptomatic follicular lymphoma doesn't improve survival compared with close observation. Treatment is reserved for symptoms or organ impairment. (A: Chemoimmunotherapy is for symptomatic, higher-volume disease.) (B: Chemoimmunotherapy is for symptomatic, higher-volume disease.) (C: SCT is for relapsed disease.) (D: RT can cure only disease that fits one radiation field.) Source: Ch 0113, Follicular Lymphoma"
+  },
+  {
+   "q": "A 57-year-old man with follicular lymphoma has developed bulky abdominal adenopathy causing early ureteral compression and night sweats. Biopsy of the most FDG-avid site confirms follicular lymphoma grade 2 without transformation. Which of the following is the most appropriate initial systemic therapy?",
+   "options": [
+    "Observation",
+    "Single-agent rituximab for 4 weeks only",
+    "Bendamustine plus rituximab",
+    "Ibrutinib monotherapy",
+    "Splenectomy"
+   ],
+   "answer": 2,
+   "explain": "Medium- to high-volume follicular lymphoma needing treatment: bendamustine-rituximab gives longer responses with less toxicity than R-CHOP and is the standard first-line therapy (obinutuzumab-chemo or rituximab-lenalidomide are alternatives). (A: Organ compromise is an indication to treat.) (B: Single-agent rituximab is for low-volume disease.) (D: BTK inhibitors are disappointing in FL.) (E: Splenectomy is for splenic MZL.) Source: Ch 0113, Follicular Lymphoma"
+  },
+  {
+   "q": "A 64-year-old woman has stage III diffuse large B-cell lymphoma (GCB subtype) with an elevated LDH. Ejection fraction is normal. Which of the following is the standard curative-intent first-line therapy?",
+   "options": [
+    "Rituximab monotherapy",
+    "R-CHOP chemotherapy",
+    "Involved-field radiation alone",
+    "Observation until symptomatic",
+    "Bendamustine plus rituximab"
+   ],
+   "answer": 1,
+   "explain": "R-CHOP is curative-intent therapy for DLBCL at any stage, curing ~65–70%. Polatuzumab-R-CHP is an alternative for IPI ≥2. (A: Rituximab alone isn't curative.) (C: RT alone isn't for stage III.) (D: DLBCL is aggressive.) (E: BR is for indolent lymphoma.) Source: Ch 0113, Diffuse Large B-Cell Lymphoma"
+  },
+  {
+   "q": "A 70-year-old man with newly diagnosed follicular lymphoma is about to begin rituximab-based therapy. Which screening test must be done before starting treatment?",
+   "options": [
+    "JAK2 mutation analysis",
+    "Bone scan",
+    "Serum IgE level",
+    "Hepatitis B serologies",
+    "Lumbar puncture"
+   ],
+   "answer": 3,
+   "explain": "New NHL patients should be screened for HIV, HBV and HCV, because treatment can cause life-threatening hepatitis B reactivation. (A: JAK2 isn't relevant.) (B: A bone scan isn't relevant.) (C: IgE isn't relevant.) (E: LP is for high-CNS-risk histologies.) Source: Ch 0113, Approach to the Patient"
+  },
+  {
+   "q": "A 19-year-old man has 2 weeks of rapidly enlarging abdominal distension and ascites. CT shows a large ileocecal mass. Biopsy shows monotonous medium-sized cells with a \"starry sky\" pattern. They are CD20+, CD10+, BCL2−, with Ki-67 near 100% and t(8;14). Uric acid and creatinine are rising. Which of the following is the most appropriate management?",
+   "options": [
+    "Urgent intensive cyclophosphamide-based chemoimmunotherapy with CNS prophylaxis and tumor lysis prevention",
+    "Observation with repeat imaging in 3 months",
+    "Single-agent rituximab",
+    "Surgical resection only",
+    "Involved-field radiation alone"
+   ],
+   "answer": 0,
+   "explain": "Burkitt lymphoma (sporadic abdominal form, starry sky, MYC translocation) has a doubling time under 24 hours. Treat promptly with intensive cyclophosphamide-based regimens (modified Magrath, DA-EPOCH-R), mandatory CNS prophylaxis and tumor lysis prevention. 80–90% are cured. (B: Delay is dangerous.) (C: Rituximab alone is inadequate.) (D: Local therapy alone is inadequate.) (E: Local therapy alone is inadequate.) Source: Ch 0113, Burkitt's Lymphoma"
+  },
+  {
+   "q": "A 55-year-old woman with DLBCL completed six cycles of R-CHOP 4 months ago. PET-CT now shows new FDG-avid disease, and biopsy confirms relapsed DLBCL. She is fit. Which of the following is the most appropriate next therapy?",
+   "options": [
+    "Repeat R-CHOP",
+    "Rituximab maintenance",
+    "CD19 CAR-T cell therapy",
+    "Palliative radiation only",
+    "Observation"
+   ],
+   "answer": 2,
+   "explain": "For primary refractory or early relapse (<12 months) DLBCL, CD19 CAR-T cells (axi-cel, liso-cel) beat salvage chemotherapy plus autologous SCT (ZUMA-7, TRANSFORM). (A: Repeating R-CHOP is ineffective.) (B: Maintenance isn't therapy for relapse.) (D: She is fit for curative therapy.) (E: She is fit for curative therapy.) Source: Ch 0113, Diffuse Large B-Cell Lymphoma (relapsed)"
+  },
+  {
+   "q": "A 52-year-old man with DLBCL achieved complete remission with R-CHOP. He now relapses 3 years later. He is fit. Which of the following is the most appropriate strategy?",
+   "options": [
+    "Observation",
+    "Single-agent rituximab",
+    "Repeat R-CHOP alone",
+    "Watch and wait until symptomatic",
+    "Salvage chemotherapy followed by high-dose chemotherapy and autologous stem cell transplantation if chemosensitive"
+   ],
+   "answer": 4,
+   "explain": "For late relapse (>12 months), salvage chemotherapy identifies chemosensitive disease. High-dose chemotherapy with autologous SCT then gives long-term disease-free survival in ~40–50%. (A: Relapsed DLBCL needs treatment.) (B: Rituximab alone isn't curative.) (C: R-CHOP alone isn't curative here.) (D: Relapsed DLBCL needs treatment.) Source: Ch 0113, Diffuse Large B-Cell Lymphoma (relapsed)"
+  },
+  {
+   "q": "A 64-year-old woman with untreated follicular lymphoma, observed for 4 years, has had 6 weeks of rapid enlargement of one inguinal node group, fevers, night sweats and weight loss. LDH has doubled. Which of the following is the most appropriate next step?",
+   "options": [
+    "Start bendamustine plus rituximab",
+    "PET-CT to guide biopsy of the most avid site",
+    "Repeat CT in 3 months",
+    "Single-agent rituximab",
+    "Splenectomy"
+   ],
+   "answer": 1,
+   "explain": "Transformation of FL to DLBCL (~3%/year) is heralded by rapid localized nodal growth, B symptoms and rising LDH. Transformed disease is more FDG-avid, so PET guides biopsy. Chemo-naive transformation is treated with R-CHOP. (A: Therapy depends on whether transformation is confirmed.) (C: Waiting is inappropriate.) (D: Therapy depends on whether transformation is confirmed.) (E: Splenectomy has no role.) Source: Ch 0113, Follicular Lymphoma (transformation)"
+  },
+  {
+   "q": "A 68-year-old man with lymphoplasmacytic lymphoma has 3 days of headache, blurred vision, epistaxis and confusion. Funduscopy shows dilated, tortuous retinal veins with hemorrhages. Serum IgM is markedly elevated. Which of the following is the most appropriate immediate treatment?",
+   "options": [
+    "Single-agent rituximab",
+    "High-dose methotrexate",
+    "Red cell transfusion",
+    "Plasmapheresis",
+    "Splenectomy"
+   ],
+   "answer": 3,
+   "explain": "Hyperviscosity from high IgM in Waldenström macroglobulinemia is relieved acutely by plasmapheresis, because ~85% of IgM is intravascular. (A: Rituximab alone can transiently raise IgM and worsen hyperviscosity.) (B: Methotrexate has no role.) (C: Transfusion can worsen viscosity.) (E: Splenectomy doesn't help.) Source: Ch 0113, Lymphoplasmacytic Lymphoma"
+  },
+  {
+   "q": "A 66-year-old woman with chronic hepatitis C has splenomegaly and lymphocytosis with villous lymphocytes. Flow cytometry shows CD19+ CD20+ B cells that are CD5−, CD10−, CD25− and CD103−. Biopsy confirms splenic marginal zone lymphoma. She has mild symptoms. Which of the following can lead to regression of the lymphoma?",
+   "options": [
+    "Treatment of the hepatitis C infection",
+    "H. pylori eradication",
+    "Gluten-free diet",
+    "Zidovudine plus interferon",
+    "Imatinib"
+   ],
+   "answer": 0,
+   "explain": "Hepatitis C is a risk factor for splenic MZL, and treating the HCV can make the lymphoma regress. The CD25/CD103 negativity distinguishes it from hairy cell leukemia. (B: H. pylori eradication treats gastric MALT.) (C: A gluten-free diet prevents EATL.) (D: Zidovudine-interferon is for ATLL.) (E: Imatinib has no role.) Source: Ch 0113, Marginal Zone Lymphoma (splenic)"
+  },
+  {
+   "q": "A 59-year-old woman from Jamaica has hypercalcemia, lytic bone lesions, skin lesions and lymphocytosis. The smear shows lymphocytes with multilobulated \"flower-shaped\" nuclei that are CD4+ and CD25+ and lack CD7. Which virus drives this disease?",
+   "options": [
+    "Epstein-Barr virus",
+    "Human T-lymphotropic virus 1",
+    "Human herpesvirus 8",
+    "Hepatitis C virus",
+    "HIV"
+   ],
+   "answer": 1,
+   "explain": "Adult T-cell leukemia/lymphoma is driven by HTLV-1 (Japan, Caribbean; often acquired from breast milk). It shows CD4+ CD25+ CD7− \"flower cells\", hypercalcemia, lytic lesions and skin involvement. (A: EBV causes other lymphomas (Table 113-2).) (C: HHV-8 causes other lymphomas (Table 113-2).) (D: HCV causes other lymphomas (Table 113-2).) (E: HIV causes other lymphomas (Table 113-2).) Source: Ch 0113, Adult T-Cell Leukemia/Lymphoma; Table 113-2"
+  },
+  {
+   "q": "A 28-year-old man has rapidly growing lymphadenopathy and fevers. Biopsy shows large cells with horseshoe-shaped nuclei in the nodal sinuses that are CD30+ and CD15−. Immunostaining is positive for ALK. Which of the following is an approved frontline regimen?",
+   "options": [
+    "Rituximab plus bendamustine",
+    "Imatinib",
+    "Brentuximab vedotin plus cyclophosphamide, doxorubicin and prednisone",
+    "Observation",
+    "Ibrutinib"
+   ],
+   "answer": 2,
+   "explain": "CD30+ ALCL (ALK+ in younger patients, with a better prognosis) can be treated frontline with brentuximab plus CHP, which improved PFS over CHOP in CD30+ T-cell lymphomas. (A: BR is a B-cell regimen.) (B: Imatinib isn't an ALCL therapy.) (D: The disease is aggressive.) (E: BTK inhibitors are for B-cell disease.) Source: Ch 0113, Anaplastic Large-Cell Lymphoma"
+  },
+  {
+   "q": "A 66-year-old man has generalized lymphadenopathy, splenomegaly and multiple colonic polyps on colonoscopy. Lymph node cells are CD19+, CD20+ and CD5+, CD23− and CD10−, with cyclin D1 overexpression. Which translocation is characteristic?",
+   "options": [
+    "t(8;14)",
+    "t(14;18)",
+    "t(2;5)",
+    "t(11;18)",
+    "t(11;14)"
+   ],
+   "answer": 4,
+   "explain": "Mantle cell lymphoma: CD5+, CD23−, cyclin D1 overexpression from t(11;14) (>90%). It often involves the GI tract as lymphomatous polyposis. (A: t(8;14) is Burkitt.) (B: t(14;18) is follicular.) (C: t(2;5) is ALCL.) (D: t(11;18) is MALT.) Source: Ch 0113, Mantle Cell Lymphoma; Table 113-4"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0114-hodgkin-s-lymphoma",
+ "name": "Hodgkin's Lymphoma (Harrison Ch 114)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 114: Hodgkin's Lymphoma.",
+ "chapter": "Hematology",
+ "flashcards": [
+  {
+   "front": "Cell of origin and cure rate of Hodgkin lymphoma?",
+   "back": "B cell; >85% cured"
+  },
+  {
+   "front": "Classical HL subtypes?",
+   "back": "Nodular sclerosis, mixed cellularity, lymphocyte-rich, lymphocyte-depleted (NS + MC ~95%)"
+  },
+  {
+   "front": "HL subtype in young U.S. patients vs elderly/HIV/developing countries?",
+   "back": "Young: nodular sclerosis; elderly/HIV/developing: mixed cellularity or lymphocyte-depleted"
+  },
+  {
+   "front": "HL age distribution?",
+   "back": "Bimodal: 20s and 80s"
+  },
+  {
+   "front": "EBV in Hodgkin lymphoma?",
+   "back": "20-40% overall; nearly all HIV-associated cHL (LMP-1)"
+  },
+  {
+   "front": "Reed-Sternberg cell immunophenotype?",
+   "back": "CD30+ (100%), CD15+ (85%), PAX5+, CD19/CD20 low or absent"
+  },
+  {
+   "front": "Genetic basis for PD-1 inhibitor efficacy in HL?",
+   "back": "9p24.1 PD-L1 locus alterations in 97% of HRS cells"
+  },
+  {
+   "front": "Typical HL presentation?",
+   "back": "Painless neck/supraclavicular/axillary nodes; mediastinal mass in >50%; B symptoms in one-third"
+  },
+  {
+   "front": "Pel-Ebstein fever?",
+   "back": "Fevers for days-weeks alternating with afebrile intervals (HL)"
+  },
+  {
+   "front": "Unusual manifestations of HL?",
+   "back": "Pruritus, node pain with alcohol, erythema nodosum, cerebellar degeneration, nephrotic syndrome, immune cytopenias, hypercalcemia"
+  },
+  {
+   "front": "HL biopsy differential?",
+   "back": "Inflammation, mononucleosis, NHL, phenytoin-induced adenopathy, other cancers"
+  },
+  {
+   "front": "HL staging modality and marrow assessment?",
+   "back": "PET-CT (more accurate than marrow biopsy; marrow involvement patchy)"
+  },
+  {
+   "front": "Ann Arbor stage IV in HL?",
+   "back": "Extranodal beyond E, >1 extranodal deposit, or any liver or marrow involvement"
+  },
+  {
+   "front": "HL B symptoms definition?",
+   "back": "Weight loss >10% in 6 months, fever >38C, drenching night sweats (past month)"
+  },
+  {
+   "front": "How does HL spread?",
+   "back": "Contiguously from one node group to the next"
+  },
+  {
+   "front": "Unfavorable factors in early-stage HL?",
+   "back": "Bulky disease, many node areas, ESR >50 (>30 with B symptoms), age"
+  },
+  {
+   "front": "International Prognostic Score factors (advanced HL)?",
+   "back": "Male, age >45, stage IV, albumin <4, Hb <10.5, WBC >=15k, lymphocytes <600 or <8%"
+  },
+  {
+   "front": "ABVD components?",
+   "back": "Doxorubicin, bleomycin, vinblastine, dacarbazine"
+  },
+  {
+   "front": "Favorable early-stage HL options?",
+   "back": "ABVD x4-6 alone or ABVD x4 + IFRT 30 Gy (same OS); very favorable ABVD x2 + 20 Gy"
+  },
+  {
+   "front": "Role of interim PET in early-stage HL?",
+   "back": "PET-negative after 2-3 cycles allows omitting radiation"
+  },
+  {
+   "front": "Advanced-stage HL frontline therapy?",
+   "back": "Brentuximab vedotin + AVD (PFS and OS better than ABVD) or ABVD; no RT after CR"
+  },
+  {
+   "front": "Brentuximab vedotin mechanism?",
+   "back": "Anti-CD30 antibody conjugated to MMAE (microtubule inhibitor)"
+  },
+  {
+   "front": "Relapsed HL curative approach?",
+   "back": "Salvage (ICE/GND +/- PD-1 inhibitor or brentuximab) then autologous SCT (cures >half)"
+  },
+  {
+   "front": "Maintenance after ASCT for high-risk HL?",
+   "back": "Brentuximab (AETHERA)"
+  },
+  {
+   "front": "Leukemia risk after HL therapy?",
+   "back": "Within 10 yr; higher with alkylators (MOPP/BEACOPP) + RT, repeated exposure, age >60"
+  },
+  {
+   "front": "Breast screening after chest RT for HL in young women?",
+   "back": "Mammography or breast MRI starting 5-10 years after treatment"
+  },
+  {
+   "front": "Cardiovascular late effects of HL radiation?",
+   "back": "Mediastinal RT accelerates CAD; neck RT increases carotid disease and stroke"
+  },
+  {
+   "front": "Thyroid late effect after chest/neck RT?",
+   "back": "Hypothyroidism (very common); periodic TSH; also thyroid cancer"
+  },
+  {
+   "front": "Lhermitte sign after thoracic RT?",
+   "back": "Electric shock down legs on neck flexion (~15%)"
+  },
+  {
+   "front": "Fertility after HL therapy?",
+   "back": "Alkylators: permanent infertility in nearly all men; rare with ABVD"
+  },
+  {
+   "front": "NLPHL popcorn cell phenotype?",
+   "back": "CD20+, CD19, CD45, CD79a, BCL2+; CD15-negative and CD30-negative"
+  },
+  {
+   "front": "NLPHL behavior and transformation?",
+   "back": "Chronic relapsing like indolent NHL; may transform to T-cell/histiocyte-rich DLBCL"
+  },
+  {
+   "front": "Early-stage NLPHL treatment?",
+   "back": "Definitive radiotherapy (15-yr nonrelapse survival 82%)"
+  },
+  {
+   "front": "Advanced NLPHL options?",
+   "back": "Observation if asymptomatic; ABVD or R-CHOP"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 23-year-old woman has a painless left supraclavicular mass and a dry cough. Chest imaging shows an anterior mediastinal mass. Excisional node biopsy shows bands of collagen around nodules containing scattered large binucleate cells with prominent nucleoli in a mixed inflammatory background. Which immunophenotype do the large cells most likely have?",
+   "options": [
+    "CD20+, CD15−, CD30−",
+    "CD5+, CD23+, cyclin D1−",
+    "CD15+, CD30+, with weak or absent CD20",
+    "CD3+, CD4+, CD25+",
+    "CD10+, BCL6+, BCL2−"
+   ],
+   "answer": 2,
+   "explain": "The Reed-Sternberg cell of classical HL (nodular sclerosis is typical in young people with mediastinal disease) is CD30+ (100%) and CD15+ (85%), PAX5+, with low or absent CD19/CD20. (A: This is the NLPHL popcorn cell.) (B: This is CLL.) (D: This is ATLL.) (E: This is Burkitt.) Source: Ch 0114, Epidemiology and Etiology; Table 114-1"
+  },
+  {
+   "q": "A 27-year-old man has biopsy-proven classical Hodgkin lymphoma of the cervical nodes. Which of the following is the most appropriate staging study?",
+   "options": [
+    "PET-CT",
+    "Bilateral bone marrow biopsies as the primary staging test",
+    "Staging laparotomy",
+    "Lymphangiography",
+    "Gallium scan"
+   ],
+   "answer": 0,
+   "explain": "PET-CT is used for staging and is more accurate than marrow biopsy for marrow disease, because HL marrow involvement is patchy. (B: Marrow biopsy is less accurate.) (C: Laparotomy isn't part of current staging.) (D: Lymphangiography isn't part of current staging.) (E: Gallium scanning isn't part of current staging.) Source: Ch 0114, Approach to the Patient"
+  },
+  {
+   "q": "A 25-year-old woman has stage IA classical Hodgkin lymphoma in two adjacent cervical node areas. She has no bulky disease, her ESR is 18 mm/h, and she has no B symptoms. She wishes to avoid radiation. Which of the following is an appropriate treatment?",
+   "options": [
+    "Escalated BEACOPP for 8 cycles",
+    "Autologous stem cell transplantation",
+    "Observation",
+    "ABVD for 4–6 cycles without radiation",
+    "Rituximab monotherapy"
+   ],
+   "answer": 3,
+   "explain": "For favorable early-stage HL, ABVD for 4–6 cycles alone gives PFS of 88–92% and OS of 97–100%. Omitting RT slightly raises relapse risk but doesn't change survival, because salvage works and RT has late toxicity. (A: Escalated BEACOPP doesn't improve outcomes in early disease.) (B: SCT is for relapse.) (C: HL needs treatment.) (E: Rituximab isn't cHL therapy.) Source: Ch 0114, Early-Stage Disease"
+  },
+  {
+   "q": "A 34-year-old man has stage IVB classical Hodgkin lymphoma with liver and marrow involvement. Echocardiogram and pulmonary function tests are normal. Which of the following frontline regimens improved overall survival compared with ABVD?",
+   "options": [
+    "Escalated BEACOPP plus radiation",
+    "Brentuximab vedotin plus doxorubicin, vinblastine and dacarbazine (A-AVD)",
+    "R-CHOP",
+    "Stanford V",
+    "Involved-field radiation alone"
+   ],
+   "answer": 1,
+   "explain": "ECHELON-1 showed both PFS and OS benefit with brentuximab-AVD over ABVD in advanced cHL. (A: Escalated BEACOPP adds toxicity without OS gain, and RT doesn't help after CR.) (C: R-CHOP is NHL therapy.) (D: Stanford V adds toxicity without OS gain.) (E: Advanced disease needs chemotherapy.) Source: Ch 0114, Advanced-Stage Disease"
+  },
+  {
+   "q": "A 29-year-old woman with stage IIIA classical Hodgkin lymphoma completes six cycles of brentuximab-AVD. End-of-treatment PET-CT shows a complete metabolic response. Which of the following is the most appropriate next step?",
+   "options": [
+    "Consolidative radiation to all initially involved sites",
+    "Autologous stem cell transplantation in first remission",
+    "Two additional cycles of chemotherapy",
+    "Maintenance nivolumab for 2 years",
+    "Observation with follow-up"
+   ],
+   "answer": 4,
+   "explain": "Advanced-stage patients in complete response after chemotherapy don't benefit from added radiation. RT is reserved for the <10% with persistent PET-positive disease. (A: RT adds nothing after CR.) (B: ASCT is for relapse.) (C: Extra chemotherapy isn't needed.) (D: Maintenance nivolumab isn't standard.) Source: Ch 0114, Advanced-Stage Disease"
+  },
+  {
+   "q": "A 31-year-old man with classical Hodgkin lymphoma relapses 14 months after ABVD. He is fit. Which of the following offers the best chance of cure?",
+   "options": [
+    "Repeat ABVD",
+    "Palliative radiation only",
+    "Salvage therapy (e.g., ICE or GND, often with a PD-1 inhibitor or brentuximab) followed by autologous stem cell transplantation",
+    "Single-agent rituximab",
+    "Observation"
+   ],
+   "answer": 2,
+   "explain": "Relapsed HL isn't curable with standard-dose chemotherapy alone. Salvage therapy (chemo-immunotherapy combinations have largely replaced plain ICE/GND) documents chemosensitivity, then autologous SCT cures over half. (A: Standard chemotherapy alone isn't curative after relapse.) (B: Radiation alone isn't curative here.) (D: Rituximab isn't cHL therapy.) (E: Observation forgoes cure.) Source: Ch 0114, Relapsed Disease"
+  },
+  {
+   "q": "A 35-year-old woman with relapsed classical Hodgkin lymphoma achieves complete response to salvage therapy and undergoes autologous stem cell transplantation. She has high-risk features for relapse. Which of the following is supported as post-transplant maintenance?",
+   "options": [
+    "Brentuximab vedotin",
+    "Rituximab",
+    "Lenalidomide",
+    "Imatinib",
+    "Interferon-α"
+   ],
+   "answer": 0,
+   "explain": "Brentuximab maintenance after successful autologous SCT is supported by the randomized AETHERA trial. (B: Rituximab isn't supported here.) (C: Lenalidomide isn't supported here.) (D: Imatinib isn't supported here.) (E: Interferon isn't supported here.) Source: Ch 0114, Relapsed Disease"
+  },
+  {
+   "q": "A 33-year-old woman was treated at age 19 with chemotherapy and mediastinal radiation for Hodgkin lymphoma and has remained in remission. Which of the following screening measures is specifically recommended because of her treatment?",
+   "options": [
+    "Annual chest CT starting now",
+    "Colonoscopy at age 30",
+    "No extra screening; she is cured",
+    "Breast cancer screening with mammography or breast MRI, beginning 5–10 years after treatment",
+    "Annual bone marrow examination"
+   ],
+   "answer": 3,
+   "explain": "Solid tumors arise ≥10 years after radiotherapy. Young women treated with thoracic RT should start mammography or breast MRI 5–10 years after treatment, and all should avoid smoking. (A: There's no recommendation for annual CT.) (B: Early colonoscopy isn't specified.) (C: Late-effect screening matters despite cure.) (E: Marrow biopsy isn't screening.) Source: Ch 0114, Survivorship"
+  },
+  {
+   "q": "A 40-year-old man treated with mediastinal and neck radiation for Hodgkin lymphoma 12 years ago reports fatigue, cold intolerance and weight gain. Which complication is most likely, and what monitoring would have detected it early?",
+   "options": [
+    "Radiation pneumonitis; serial chest x-rays",
+    "Secondary AML; annual marrow biopsy",
+    "Constrictive pericarditis; annual echocardiogram",
+    "Adrenal insufficiency; annual cortisol",
+    "Hypothyroidism; periodic TSH measurement"
+   ],
+   "answer": 4,
+   "explain": "Thoracic and neck radiotherapy put patients at very high risk of hypothyroidism. Intermittent TSH testing finds it before symptoms. (A: The symptoms fit hypothyroidism.) (B: The symptoms fit hypothyroidism.) (C: The symptoms fit hypothyroidism.) (D: Adrenal insufficiency isn't a listed late effect.) Source: Ch 0114, Survivorship"
+  },
+  {
+   "q": "A 36-year-old man has a single enlarged right inguinal lymph node. Biopsy shows a nodular infiltrate of small lymphocytes with scattered large \"popcorn\" cells that are CD20+ and CD45+ but CD15− and CD30−. Staging shows stage IA disease. Which of the following is the most appropriate treatment?",
+   "options": [
+    "Brentuximab plus AVD",
+    "Definitive radiotherapy alone",
+    "Autologous stem cell transplantation",
+    "Escalated BEACOPP",
+    "Nivolumab"
+   ],
+   "answer": 1,
+   "explain": "NLPHL (popcorn cells CD20+, CD15−, CD30−) usually presents early. Early-stage disease is treated with definitive radiotherapy (15-year nonrelapse survival 82%). (A: A-AVD is cHL therapy.) (C: ASCT isn't indicated.) (D: Escalated BEACOPP isn't indicated.) (E: PD-1 blockade is for relapsed cHL.) Source: Ch 0114, Nodular Lymphocyte-Predominant Hodgkin's Lymphoma"
+  },
+  {
+   "q": "A 28-year-old woman has 3 months of generalized itching, night sweats, and pain in her neck lymph nodes after drinking wine. Which of the following diagnoses do these features most suggest?",
+   "options": [
+    "Chronic lymphocytic leukemia",
+    "Multiple myeloma",
+    "Hodgkin lymphoma",
+    "Sarcoidosis",
+    "Infectious mononucleosis"
+   ],
+   "answer": 2,
+   "explain": "Hodgkin lymphoma can present with severe unexplained itching, B symptoms and lymph node pain after alcohol ingestion. (A: Alcohol-induced node pain isn't a described feature.) (B: Alcohol-induced node pain isn't a described feature.) (D: Alcohol-induced node pain isn't a described feature.) (E: Alcohol-induced node pain isn't a described feature.) Source: Ch 0114, Approach to the Patient"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0116-plasma-cell-disorders",
+ "name": "Plasma Cell Disorders (Harrison Ch 116)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 116: Plasma Cell Disorders.",
+ "chapter": "Hematology",
+ "flashcards": [
+  {
+   "front": "SPEP vs immunofixation roles?",
+   "back": "SPEP quantifies the M spike (needs >=0.5 g/dL); immunofixation identifies heavy/light chain type"
+  },
+  {
+   "front": "Myeloma isotype frequencies?",
+   "back": "IgG 53%, IgA 25%, light chain only ~20%, IgD 1%"
+  },
+  {
+   "front": "Why are urine dipsticks unreliable in myeloma?",
+   "back": "They don't detect light chains (heat test misses ~50% too); use UPEP/IFE and serum FLC"
+  },
+  {
+   "front": "Non-plasma-cell conditions with M proteins?",
+   "back": "CLL/lymphoma, CML, breast/colon cancer, cirrhosis, sarcoidosis, Gaucher, RA, myasthenia, cold agglutinin disease, transplant"
+  },
+  {
+   "front": "Myeloma epidemiology?",
+   "back": "Median age 69; male; Black patients ~2x incidence"
+  },
+  {
+   "front": "Most common symptom of myeloma?",
+   "back": "Bone pain (~70%)"
+  },
+  {
+   "front": "Why is bone scan poor and alkaline phosphatase normal in myeloma?",
+   "back": "Lesions are purely lytic; osteoblasts suppressed (DKK-1)"
+  },
+  {
+   "front": "Common infections in myeloma?",
+   "back": "Pneumonia (pneumococcus, S. aureus, Klebsiella) and pyelonephritis (E. coli)"
+  },
+  {
+   "front": "Most common cause of renal failure in myeloma?",
+   "back": "Hypercalcemia (also cast nephropathy, amyloid, NSAIDs, contrast, dehydration)"
+  },
+  {
+   "front": "Earliest light-chain tubular injury in myeloma?",
+   "back": "Acquired Fanconi syndrome (type 2 proximal RTA)"
+  },
+  {
+   "front": "Proteinuria pattern in myeloma kidney?",
+   "back": "Light chains with little albumin, no hypertension"
+  },
+  {
+   "front": "Electrolyte clues in myeloma?",
+   "back": "Low anion gap (cationic M protein) and pseudohyponatremia"
+  },
+  {
+   "front": "Hyperviscosity thresholds by isotype?",
+   "back": "Symptoms >4 cP: IgM ~4 g/dL, IgG3 ~5 g/dL, IgA ~7 g/dL"
+  },
+  {
+   "front": "MGUS definition?",
+   "back": "M protein <3 g/dL, marrow clonal plasma cells <10%, no myeloma-defining events"
+  },
+  {
+   "front": "MGUS prevalence and progression?",
+   "back": "1% >50 yr, 10% >75 yr; ~1%/yr to myeloma"
+  },
+  {
+   "front": "High-risk MGUS features?",
+   "back": "Non-IgG, abnormal FLC ratio, M protein >1.5 g/dL"
+  },
+  {
+   "front": "Smoldering myeloma definition?",
+   "back": "M protein >=3 g/dL (urine >=500 mg/24h) and/or marrow 10-60%; no myeloma-defining events"
+  },
+  {
+   "front": "CRAB criteria?",
+   "back": "Ca >11; CrCl <40 or Cr >2; Hb <10; >=1 lytic lesion"
+  },
+  {
+   "front": "SLiM myeloma-defining biomarkers?",
+   "back": "Marrow plasma cells >=60%; involved/uninvolved FLC ratio >=100; >1 focal MRI lesion"
+  },
+  {
+   "front": "Solitary bone vs extramedullary plasmacytoma?",
+   "back": "Bone may progress to myeloma; extramedullary (nasopharynx/sinus) rarely; both treated with ~40 Gy RT"
+  },
+  {
+   "front": "Myeloma imaging?",
+   "back": "Skeletal survey or PET-CT; PET-CT or MRI for smoldering MM and plasmacytoma"
+  },
+  {
+   "front": "Single most powerful prognostic marker in myeloma?",
+   "back": "Serum beta2-microglobulin"
+  },
+  {
+   "front": "ISS stages and median survival?",
+   "back": "I: B2M <3.5 + albumin >=3.5 (62 mo); II: between (44 mo); III: B2M >5.5 (29 mo)"
+  },
+  {
+   "front": "High-risk myeloma cytogenetics?",
+   "back": "del(17p)/TP53, t(4;14), t(14;16), t(14;20) with 1q gain/1p del"
+  },
+  {
+   "front": "Standard-risk myeloma cytogenetics?",
+   "back": "t(11;14), del(13), hyperdiploidy"
+  },
+  {
+   "front": "MGUS management?",
+   "back": "No therapy; yearly follow-up (6-monthly if high risk)"
+  },
+  {
+   "front": "Smoldering myeloma management?",
+   "back": "Observe; treat when myeloma-defining events appear (lenalidomide can delay high-risk progression)"
+  },
+  {
+   "front": "Transplant-eligible myeloma pathway?",
+   "back": "4-drug anti-CD38 induction (Dara/Isa + R + V/K + d) -> stem cell collection -> high-dose melphalan ASCT -> lenalidomide maintenance"
+  },
+  {
+   "front": "Why collect stem cells early in lenalidomide-treated myeloma?",
+   "back": "Prolonged lenalidomide impairs stem cell mobilization (collect within 6 months)"
+  },
+  {
+   "front": "Transplant-ineligible myeloma induction?",
+   "back": "Daratumumab-lenalidomide-dex (DRd) or VRd-lite"
+  },
+  {
+   "front": "Myeloma drug classes?",
+   "back": "IMiDs (thalidomide, lenalidomide, pomalidomide); PIs (bortezomib, carfilzomib, ixazomib); anti-CD38 (daratumumab, isatuximab); anti-SLAMF7 (elotuzumab)"
+  },
+  {
+   "front": "Belantamab mafodotin target and toxicity?",
+   "back": "BCMA antibody-drug conjugate; ocular toxicity"
+  },
+  {
+   "front": "BCMA-directed cellular and bispecific therapies?",
+   "back": "CAR-T ide-cel, cilta-cel; bispecifics teclistamab, elranatamab (talquetamab targets GPRC5D)"
+  },
+  {
+   "front": "Toxicities of CAR-T and bispecifics in myeloma?",
+   "back": "Cytokine release syndrome, neurotoxicity, infections/hypogammaglobulinemia (IVIG)"
+  },
+  {
+   "front": "Deepest response endpoint in myeloma?",
+   "back": "MRD negativity at 10^-6 (predicts PFS and OS)"
+  },
+  {
+   "front": "Prophylaxis with bortezomib or anti-CD38?",
+   "back": "Herpes zoster (acyclovir/valacyclovir); SC weekly bortezomib reduces neuropathy"
+  },
+  {
+   "front": "Prophylaxis with lenalidomide?",
+   "back": "VTE prophylaxis: aspirin (LMWH, warfarin or DOAC if high risk)"
+  },
+  {
+   "front": "Bisphosphonate regimen in myeloma and risks?",
+   "back": "Pamidronate 90 or zoledronate 4 mg monthly x12-24 mo then q2-3 mo; ONJ and renal toxicity; denosumab 120 mg alternative"
+  },
+  {
+   "front": "Protecting kidneys in myeloma?",
+   "back": "High fluid intake; avoid NSAIDs and contrast; bortezomib-based therapy improves function in >half"
+  },
+  {
+   "front": "Myeloma cord compression management?",
+   "back": "Emergency MRI, glucocorticoids, local RT; surgery if deficit progresses"
+  },
+  {
+   "front": "Pneumococcal vaccine in myeloma?",
+   "back": "Conjugate vaccines (polysaccharide responses poor)"
+  },
+  {
+   "front": "Waldenstrom vs myeloma clinical differences?",
+   "back": "WM: nodes, HSM, hyperviscosity; no lytic lesions, no hypercalcemia, renal disease uncommon"
+  },
+  {
+   "front": "Waldenstrom mutations and ibrutinib response?",
+   "back": "MYD88 L265P >90%; CXCR4 mutation lowers/delays ibrutinib response"
+  },
+  {
+   "front": "Anti-MAG neuropathy?",
+   "back": "IgM against myelin-associated glycoprotein; sensory demyelinating neuropathy in WM/IgM MGUS"
+  },
+  {
+   "front": "Handling suspected cryoglobulin samples?",
+   "back": "Draw into warm syringe and transport in warm water"
+  },
+  {
+   "front": "WM first-line treatment options?",
+   "back": "BTK inhibitor, bendamustine, cyclophosphamide or PI, usually with rituximab; plasmapheresis for hyperviscosity"
+  },
+  {
+   "front": "POEMS syndrome components?",
+   "back": "Polyneuropathy, organomegaly, endocrinopathy, M protein, skin changes + sclerotic lesions/Castleman/high VEGF"
+  },
+  {
+   "front": "POEMS with isolated sclerotic lesion?",
+   "back": "Radiotherapy (plasmapheresis doesn't help)"
+  },
+  {
+   "front": "Gamma heavy chain disease clue?",
+   "back": "Palatal edema (Waldeyer's ring), lymphadenopathy, RA association"
+  },
+  {
+   "front": "Alpha heavy chain disease / IPSID?",
+   "back": "Most common HCD; small-bowel lymphoplasmacytic infiltrate, diarrhea, malabsorption; C. jejuni; early stage antibiotics"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 67-year-old man has an IgG kappa M protein of 0.8 g/dL found while evaluating a high total protein. Bone marrow shows 4% clonal plasma cells. Hemoglobin, calcium and creatinine are normal, and imaging shows no lytic lesions. The serum free light chain ratio is normal. Which of the following is the most appropriate management?",
+   "options": [
+    "Start lenalidomide and dexamethasone",
+    "Autologous stem cell transplantation",
+    "No therapy; periodic monitoring about once a year",
+    "Monthly zoledronic acid",
+    "Plasmapheresis"
+   ],
+   "answer": 2,
+   "explain": "MGUS (M protein <3 g/dL, marrow <10%, no myeloma-defining events) needs no specific intervention. Yearly or less frequent follow-up is enough; high-risk MGUS is checked every 6 months. (A: Treatment isn't indicated.) (B: SCT isn't indicated.) (D: Bisphosphonates aren't indicated.) (E: Plasmapheresis isn't indicated.) Source: Ch 0116, Diagnosis and Staging; MGUS, SMM, and Solitary Plasmacytoma; Table 116-1"
+  },
+  {
+   "q": "A 61-year-old woman has an IgA M protein of 2.8 g/dL. Bone marrow biopsy shows 65% clonal plasma cells. Hemoglobin, calcium and creatinine are normal, and PET-CT shows no lytic lesions. Which of the following is the most appropriate classification and management?",
+   "options": [
+    "MGUS; observe yearly",
+    "Smoldering myeloma; observe every 3 months",
+    "Solitary plasmacytoma; local radiation",
+    "Waldenström macroglobulinemia; ibrutinib",
+    "Multiple myeloma (≥60% clonal plasma cells is myeloma-defining); start therapy"
+   ],
+   "answer": 4,
+   "explain": "Clonal marrow plasma cells ≥60% is a myeloma-defining biomarker even without CRAB features, so this is active myeloma requiring therapy. (A: The ≥60% plasma cell biomarker defines active myeloma.) (B: The ≥60% plasma cell biomarker defines active myeloma.) (C: This isn't a solitary lesion.) (D: This is an IgA plasma cell disorder, not IgM WM.) Source: Ch 0116, Table 116-1"
+  },
+  {
+   "q": "A 70-year-old man has back pain, anemia (Hb 9.6 g/dL), a creatinine of 2.3 mg/dL, and a low anion gap. Urine dipstick is negative for protein. Which of the following is the best next step to look for a monoclonal light chain?",
+   "options": [
+    "Serum protein electrophoresis with immunofixation and serum free light chain assay",
+    "Repeat urine dipstick on a concentrated sample",
+    "Urine heat test for Bence Jones protein",
+    "Kidney biopsy",
+    "Bone scan"
+   ],
+   "answer": 0,
+   "explain": "Dipsticks don't reliably detect light chains, and the heat test misses ~50% of light-chain myeloma. SPEP with immunofixation plus serum free light chains (and 24-hour UPEP/IFE) detects them. (B: A repeat dipstick still won't detect light chains.) (C: The heat test is unreliable.) (D: Biopsy isn't the first step.) (E: A bone scan doesn't detect M protein.) Source: Ch 0116, Laboratory Investigation; Table 116-2"
+  },
+  {
+   "q": "A 66-year-old woman has newly diagnosed multiple myeloma. Which imaging study is most appropriate to evaluate for lytic bone disease?",
+   "options": [
+    "Radionuclide bone scan",
+    "PET-CT (or skeletal survey)",
+    "Bone densitometry",
+    "Ultrasound of the long bones",
+    "Serum alkaline phosphatase as a surrogate"
+   ],
+   "answer": 1,
+   "explain": "Myeloma lesions are purely lytic with suppressed osteoblasts (DKK-1), so bone scans are less useful. A skeletal survey or PET-CT evaluates the bones, and PET-CT also shows extramedullary disease. (A: Bone scans miss lytic lesions.) (C: DXA doesn't map lesions.) (D: Ultrasound isn't used.) (E: Alkaline phosphatase is usually normal.) Source: Ch 0116, Pathogenesis and Clinical Manifestations; Laboratory Investigation"
+  },
+  {
+   "q": "A 58-year-old fit man has newly diagnosed IgG multiple myeloma with lytic lesions and anemia. He is transplant eligible. Which of the following is the most appropriate overall plan?",
+   "options": [
+    "Melphalan plus prednisone, then observation",
+    "Thalidomide monotherapy",
+    "Allogeneic transplantation as initial therapy",
+    "Anti-CD38 antibody–based 4-drug induction (e.g., daratumumab-lenalidomide-bortezomib-dexamethasone), stem cell collection, high-dose melphalan with autologous transplant, then lenalidomide maintenance",
+    "Radiation to all lytic lesions only"
+   ],
+   "answer": 3,
+   "explain": "For transplant-eligible patients, 4–6 cycles of a 4-drug anti-CD38–based induction precede high-dose melphalan with autologous transplant. Stem cells should be collected within 6 months of lenalidomide exposure, and lenalidomide maintenance prolongs remission. (A: MP regimens are no longer used.) (B: Monotherapy is inadequate.) (C: Allogeneic transplant is rarely used.) (E: RT alone isn't systemic therapy.) Source: Ch 0116, Symptomatic MM; High-Dose Therapy with ASCT; Fig 116-6"
+  },
+  {
+   "q": "An 81-year-old woman with heart failure and limited mobility has symptomatic multiple myeloma and is not a transplant candidate. Which of the following is an appropriate standard induction regimen?",
+   "options": [
+    "Daratumumab, lenalidomide and dexamethasone",
+    "High-dose melphalan with autologous transplant",
+    "Melphalan plus prednisone alone",
+    "Observation",
+    "Teclistamab"
+   ],
+   "answer": 0,
+   "explain": "For transplant-ineligible patients, DRd (ORR 93%) or modified RVD-lite are standard, with doses adjusted for age and frailty. (B: She isn't a transplant candidate.) (C: MP-based regimens are no longer used.) (D: Symptomatic myeloma needs treatment.) (E: Bispecifics are for relapsed/refractory disease after 4 lines.) Source: Ch 0116, Symptomatic MM"
+  },
+  {
+   "q": "A 64-year-old man with multiple myeloma is starting lenalidomide and dexamethasone. He has no history of thrombosis. Which of the following prophylactic measures is required?",
+   "options": [
+    "Acyclovir only",
+    "IV immunoglobulin",
+    "Aspirin for venous thromboembolism prophylaxis",
+    "Ciprofloxacin",
+    "No prophylaxis"
+   ],
+   "answer": 2,
+   "explain": "Lenalidomide requires DVT prophylaxis with aspirin, or warfarin, LMWH or a DOAC for higher-risk patients. (A: Zoster prophylaxis is for bortezomib and anti-CD38 therapy.) (B: IVIG is for recurrent infections or after BCMA therapies.) (D: Routine antibiotic prophylaxis isn't warranted.) (E: Thromboprophylaxis is required.) Source: Ch 0116, Supportive Therapy"
+  },
+  {
+   "q": "A 59-year-old woman with myeloma is starting a bortezomib-based regimen. Which of the following prophylactic medications is indicated?",
+   "options": [
+    "Warfarin",
+    "Fluconazole",
+    "Trimethoprim-sulfamethoxazole for all patients",
+    "Allopurinol for life",
+    "Acyclovir (or valacyclovir) for herpes zoster prophylaxis"
+   ],
+   "answer": 4,
+   "explain": "Bortezomib predisposes to herpesvirus reactivation, so herpes zoster prophylaxis is indicated. (A: Anticoagulation is for IMiD-related VTE risk.) (B: Antifungals aren't routine.) (C: TMP-SMX isn't routine.) (D: Lifelong allopurinol isn't routine.) Source: Ch 0116, Supportive Therapy"
+  },
+  {
+   "q": "A 63-year-old man with multiple myeloma has multiple lytic lesions and a creatinine clearance of 70 mL/min. Which of the following reduces skeletal-related events?",
+   "options": [
+    "Calcium and vitamin D alone",
+    "Monthly IV zoledronic acid (or pamidronate)",
+    "Sodium fluoride",
+    "Androgen therapy",
+    "Calcitonin as monotherapy"
+   ],
+   "answer": 1,
+   "explain": "Bisphosphonates (pamidronate 90 mg or zoledronate 4 mg monthly for 12–24 months, then every 2–3 months) reduce bone complications and preserve performance status. Watch for osteonecrosis of the jaw and renal toxicity; denosumab is an alternative. (A: These skeleton-strengthening measures aren't proven.) (C: Fluoride isn't proven.) (D: Androgens aren't proven.) (E: Calcitonin is only occasionally added for hypercalcemia.) Source: Ch 0116, Supportive Therapy"
+  },
+  {
+   "q": "A 69-year-old woman with myeloma has 4 days of worsening midthoracic back pain, new leg weakness and urinary retention. Which of the following is the most appropriate immediate management?",
+   "options": [
+    "NSAIDs and physical therapy",
+    "Bone scan in 2 weeks",
+    "Increase oral opioids and reassess at the next visit",
+    "Emergency MRI of the spine with glucocorticoids and local radiation (surgical decompression if the deficit progresses)",
+    "Start zoledronic acid alone"
+   ],
+   "answer": 3,
+   "explain": "Leg weakness, severe localized back pain and bladder dysfunction need emergency MRI. Cord compression is treated with glucocorticoids and local radiation, with surgical decompression for substantial or progressive deficits. (A: Delay risks permanent paralysis.) (B: Delay risks permanent paralysis.) (C: Delay risks permanent paralysis.) (E: Bisphosphonates don't relieve compression.) Source: Ch 0116, Supportive Therapy"
+  },
+  {
+   "q": "A 52-year-old man has a painful lytic lesion in a rib. Biopsy shows clonal plasma cells. Bone marrow from a separate site is normal, MRI of the spine and pelvis shows no other lesions, and he has no anemia, hypercalcemia or renal dysfunction. Which of the following is the most appropriate treatment?",
+   "options": [
+    "Local radiation therapy (~40 Gy)",
+    "Autologous stem cell transplantation",
+    "4-drug myeloma induction",
+    "Observation without treatment",
+    "Rib resection followed by lenalidomide maintenance"
+   ],
+   "answer": 0,
+   "explain": "Solitary bone plasmacytoma (single lytic lesion, normal marrow and imaging, no CRAB) is highly responsive to local radiation (~40 Gy), giving prolonged disease-free survival. (B: Systemic therapy is for myeloma.) (C: Systemic therapy is for myeloma.) (D: The lesion needs treatment.) (E: Surgery plus maintenance isn't the standard.) Source: Ch 0116, MGUS, SMM, and Solitary Plasmacytoma"
+  },
+  {
+   "q": "A 72-year-old man with IgG myeloma (M protein 7.8 g/dL) has a serum sodium of 129 mEq/L reported by the lab with normal measured osmolality, and an anion gap of 3. Which of the following best explains these findings?",
+   "options": [
+    "SIADH from the tumor",
+    "Adrenal insufficiency",
+    "Pseudohyponatremia and a low anion gap from the high cationic paraprotein",
+    "Diuretic-induced hyponatremia",
+    "Renal tubular acidosis type 4"
+   ],
+   "answer": 2,
+   "explain": "Myeloma patients have a low anion gap because the M component is cationic and causes chloride retention. High protein reduces serum water, producing pseudohyponatremia. (A: SIADH would lower osmolality.) (B: Adrenal insufficiency doesn't fit.) (D: Diuretics don't fit.) (E: Type 4 RTA doesn't fit.) Source: Ch 0116, Pathogenesis and Clinical Manifestations"
+  },
+  {
+   "q": "A 66-year-old woman with Waldenström macroglobulinemia has symptomatic disease and a serum IgM of 5.8 g/dL with mild visual blurring. Rituximab-based therapy is planned. Which of the following should be done first?",
+   "options": [
+    "Start single-agent rituximab immediately",
+    "Red cell transfusion",
+    "Bone scan",
+    "Autologous stem cell transplantation",
+    "Plasmapheresis (or withhold rituximab initially), because rituximab can cause an IgM flare"
+   ],
+   "answer": 4,
+   "explain": "Rituximab can produce an IgM flare, so plasmapheresis should be done first, or rituximab withheld initially, in patients with high IgM levels. (A: Rituximab alone risks worsening hyperviscosity.) (B: Transfusion can raise viscosity.) (C: WM doesn't cause lytic lesions.) (D: ASCT is no longer recommended in WM.) Source: Ch 0116, Treatment: Waldenström's Macroglobulinemia"
+  },
+  {
+   "q": "A 47-year-old man has a progressive sensorimotor polyneuropathy, hepatosplenomegaly, gynecomastia, skin hyperpigmentation with hypertrichosis, and a small lambda M protein. Imaging shows a single sclerotic lesion in the iliac bone. VEGF is markedly elevated. Which of the following is the most appropriate treatment?",
+   "options": [
+    "Plasmapheresis",
+    "Radiation therapy to the sclerotic lesion",
+    "IVIG",
+    "Observation",
+    "Rituximab monotherapy"
+   ],
+   "answer": 1,
+   "explain": "POEMS syndrome (polyneuropathy, organomegaly, endocrinopathy, M protein, skin changes, sclerotic lesion, high VEGF). An isolated sclerotic lesion can be treated with local radiotherapy, with resolution of the neuropathy. (A: Plasmapheresis doesn't help in POEMS.) (C: IVIG isn't the treatment described.) (D: The neuropathy is progressive.) (E: Rituximab isn't the treatment described.) Source: Ch 0116, POEMS Syndrome"
+  },
+  {
+   "q": "A 26-year-old man from a region where intestinal parasites are common has chronic diarrhea, malabsorption, weight loss and mesenteric adenopathy. Small-bowel biopsy shows lymphoplasmacytic infiltration of the lamina propria, and truncated alpha heavy chains without light chains are found. Disease is early stage. Which of the following is the most appropriate initial therapy?",
+   "options": [
+    "Gluten-free diet",
+    "Autologous transplantation",
+    "Plasmapheresis",
+    "Antibiotics",
+    "Ibrutinib"
+   ],
+   "answer": 3,
+   "explain": "Alpha heavy chain disease/IPSID (linked to Campylobacter jejuni) in early stage responds to antibiotics (30–70% CR). Chemotherapy is used if it doesn't respond. (A: A gluten-free diet is for celiac disease.) (B: Transplant isn't indicated.) (C: Hyperviscosity is uncommon.) (E: Ibrutinib is for WM.) Source: Ch 0116, Alpha Heavy Chain Disease"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0120-disorders-of-platelets-and-vessel-wall",
+ "name": "Disorders of Platelets and Vessel Wall (Harrison Ch 120)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 120: Disorders of Platelets and Vessel Wall.",
+ "chapter": "Hematology",
+ "flashcards": [
+  {
+   "front": "Normal platelet count and life span?",
+   "back": "150,000-450,000/uL; 7-10 days"
+  },
+  {
+   "front": "Regulation of thrombopoietin?",
+   "back": "Made in liver (up with IL-6); cleared by platelet/megakaryocyte mass"
+  },
+  {
+   "front": "Fraction of platelets in the spleen; lowest count from hypersplenism?",
+   "back": "~One-third; rarely <40,000"
+  },
+  {
+   "front": "Petechiae vs wet purpura significance?",
+   "back": "Petechiae: low platelet number (ankles first); wet purpura (oral blood blisters): risk of life-threatening bleeding"
+  },
+  {
+   "front": "First step with unexplained low platelets?",
+   "back": "Smear for clumping (pseudothrombocytopenia); recount in citrate or heparin tube"
+  },
+  {
+   "front": "Three mechanisms of thrombocytopenia?",
+   "back": "Decreased production, splenic sequestration, increased destruction"
+  },
+  {
+   "front": "Most common cause of thrombocytopenia (overall and non-iatrogenic)?",
+   "back": "Drugs; infection"
+  },
+  {
+   "front": "Drugs classically causing drug-dependent antibody thrombocytopenia?",
+   "back": "Quinine and sulfonamides (also vancomycin, piperacillin, carbamazepine, phenytoin)"
+  },
+  {
+   "front": "Timing of drug-induced thrombocytopenia?",
+   "back": "~21 days after exposure (or on re-exposure); recovers 7-10 days after stopping; GpIIb/IIIa inhibitors within 24 h"
+  },
+  {
+   "front": "When to do marrow in isolated thrombocytopenia?",
+   "back": "Age >60 or no response to initial therapy (rule out MDS)"
+  },
+  {
+   "front": "MYH9 disorders?",
+   "back": "Autosomal dominant macrothrombocytopenias (May-Hegglin) with large platelets"
+  },
+  {
+   "front": "HIT pathogenesis?",
+   "back": "Antibodies to heparin/PF4 activate platelets via FcgRIIa: thrombosis, not bleeding"
+  },
+  {
+   "front": "Typical HIT platelet nadir?",
+   "back": "Rarely <20,000"
+  },
+  {
+   "front": "HIT timing?",
+   "back": "Days 5-14 of heparin; earlier if heparin within ~100 days"
+  },
+  {
+   "front": "HIT 4Ts?",
+   "back": "Thrombocytopenia, Timing, Thrombosis/skin lesions, no oTher cause"
+  },
+  {
+   "front": "HIT tests: sensitivity vs specificity?",
+   "back": "PF4 ELISA sensitive but nonspecific (~50% positive after bypass); serotonin release assay specific"
+  },
+  {
+   "front": "HIT treatment?",
+   "back": "Stop all heparin; argatroban (acute); fondaparinux or DOAC when stable; leg duplex; no LMWH"
+  },
+  {
+   "front": "Duration of anticoagulation in HIT?",
+   "back": "3-6 months if thrombosis; at least until platelet recovery if none"
+  },
+  {
+   "front": "Why not start warfarin alone in acute HIT?",
+   "back": "Low protein C/S causes venous limb gangrene; start after platelet recovery with overlap"
+  },
+  {
+   "front": "VITT?",
+   "back": "Post-adenoviral COVID vaccine PF4 antibodies: cerebral venous sinus thrombosis, very high D-dimer; IVIG + non-heparin anticoagulant"
+  },
+  {
+   "front": "ITP children vs adults?",
+   "back": "Children: acute, post-viral, self-limited; adults: chronic"
+  },
+  {
+   "front": "Secondary causes of ITP?",
+   "back": "SLE, HIV, hepatitis C (H. pylori in some regions)"
+  },
+  {
+   "front": "ITP smear?",
+   "back": "Isolated thrombocytopenia with large platelets, otherwise normal"
+  },
+  {
+   "front": "ITP workup?",
+   "back": "HIV, HCV; consider SLE serology, SPEP, immunoglobulins, H. pylori; DAT if anemic (Evans)"
+  },
+  {
+   "front": "Platelet level in ITP above which mortality isn't increased?",
+   "back": ">30,000/uL"
+  },
+  {
+   "front": "ITP first-line outpatient therapy?",
+   "back": "Prednisone 1 mg/kg or dexamethasone 40 mg x4 days; anti-D (Rh+ only) or IVIG 1-2 g/kg"
+  },
+  {
+   "front": "Anti-Rh(D) in ITP: requirement and risk?",
+   "back": "Rh-positive patients only; monitor 8 h for intravascular hemolysis"
+  },
+  {
+   "front": "IVIG side effects?",
+   "back": "Volume-related; aseptic meningitis, renal failure"
+  },
+  {
+   "front": "Severe ITP with bleeding?",
+   "back": "Admit; high-dose glucocorticoids + IVIG or anti-D; platelets for active bleeding"
+  },
+  {
+   "front": "Chronic ITP preferred second-line therapy?",
+   "back": "TPO receptor agonists (romiplostim, eltrombopag, avatrombopag); rituximab ~30% durable"
+  },
+  {
+   "front": "Vaccines before splenectomy?",
+   "back": "Pneumococcus, meningococcus, H. influenzae"
+  },
+  {
+   "front": "Coagulation tests in TTP/HUS vs DIC?",
+   "back": "Normal PT/aPTT in TTP/HUS; prolonged in DIC"
+  },
+  {
+   "front": "TTP mechanism and diagnostic level?",
+   "back": "ADAMTS13 deficiency/inhibitor leaves ultralarge VWF; activity <10% diagnostic"
+  },
+  {
+   "front": "Drugs associated with TMA?",
+   "back": "Ticlopidine/clopidogrel (antibody); cyclosporine, tacrolimus, gemcitabine, mitomycin (endothelial)"
+  },
+  {
+   "front": "TTP treatment?",
+   "back": "Urgent plasma exchange (until platelets normal and hemolysis resolved >=2 days) + steroids; rituximab and caplacizumab if ADAMTS13 <10%"
+  },
+  {
+   "front": "TTP mortality with plasma exchange and early relapse rate?",
+   "back": "10-30% (from 85-100%); 25-45% relapse within 30 days"
+  },
+  {
+   "front": "Diarrhea-associated HUS management and outcome?",
+   "back": "Supportive (~40% dialysis); mortality <5%; plasma exchange no benefit"
+  },
+  {
+   "front": "Atypical HUS treatment?",
+   "back": "Anti-complement therapy (plasma exchange only until ADAMTS13 known)"
+  },
+  {
+   "front": "Causes of thrombocytosis?",
+   "back": "Iron deficiency, reactive (inflammation, cancer, infection), MPN (ET, PV), 5q- MDS"
+  },
+  {
+   "front": "Bleeding with platelets >1.5 million?",
+   "back": "Acquired von Willebrand disease (VWF bound and cleared)"
+  },
+  {
+   "front": "Glanzmann vs Bernard-Soulier?",
+   "back": "Glanzmann: no GpIIb/IIIa; Bernard-Soulier: no GpIb-IX-V; both recessive; rFVIIa approved"
+  },
+  {
+   "front": "Uremic bleeding treatment?",
+   "back": "Dialysis best; Hct 27-32%, DDAVP 0.3 ug/kg, conjugated estrogens"
+  },
+  {
+   "front": "Most common inherited bleeding disorder and type?",
+   "back": "von Willebrand disease; type 1 (>=80%)"
+  },
+  {
+   "front": "Two functions of VWF?",
+   "back": "Platelet adhesion to subendothelium; carrier protecting factor VIII"
+  },
+  {
+   "front": "VWD subtypes 2A, 2B, 2M, 2N?",
+   "back": "2A loss of high/intermediate multimers; 2B gain of function with thrombocytopenia; 2M dysfunctional normal multimers; 2N low FVIII binding (autosomal hemophilia)"
+  },
+  {
+   "front": "Type 3 VWD?",
+   "back": "Absent VWF, FVIII <10%, joint bleeding; may develop anti-VWF antibodies"
+  },
+  {
+   "front": "Blood group effect on VWF?",
+   "back": "Type O has ~half the VWF of AB; diagnose mild deficiency only with bleeding or family history"
+  },
+  {
+   "front": "Acquired von Willebrand syndrome causes?",
+   "back": "MGUS, myeloma, Waldenstrom; aortic stenosis (Heyde, reverses with valve replacement)"
+  },
+  {
+   "front": "DDAVP in VWD: dose, test, side effect?",
+   "back": "0.3 ug/kg IV or nasal spray; test response first; hyponatremia (restrict fluids 24 h); tachyphylaxis"
+  },
+  {
+   "front": "VWF replacement product of choice?",
+   "back": "Virally inactivated plasma-derived or recombinant VWF concentrate (safer than cryoprecipitate)"
+  },
+  {
+   "front": "Tranexamic acid dose for heavy menstrual bleeding; contraindication?",
+   "back": "1300 mg every 8 h; contraindicated in upper urinary tract bleeding"
+  },
+  {
+   "front": "IgA vasculitis (HSP) features?",
+   "back": "Post-URI child; extensor palpable purpura, arthritis, abdominal pain, hematuria; normal coagulation"
+  },
+  {
+   "front": "Scurvy bleeding?",
+   "back": "Perifollicular hemorrhages; vitamin C needed for collagen hydroxyproline"
+  },
+  {
+   "front": "HHT features?",
+   "back": "Mucosal telangiectasias, epistaxis from ~12 (>95% by middle age), GI bleeding after 50, lung/brain/liver AVMs"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A healthy 34-year-old man has a platelet count of 32,000/μL on a pre-employment CBC drawn in an EDTA tube. He has no bleeding or bruising, hemoglobin and WBC are normal, and the exam is normal. Which of the following is the most appropriate next step?",
+   "options": [
+    "Bone marrow biopsy",
+    "Review the smear for clumping and repeat the count in a citrate or heparin tube",
+    "Start prednisone 1 mg/kg",
+    "Test for antiplatelet antibodies",
+    "Splenectomy evaluation"
+   ],
+   "answer": 1,
+   "explain": "An unexplained low count in an EDTA tube should first raise pseudothrombocytopenia (EDTA-dependent clumping). Review the smear and recount in citrate or heparin, or use a fingerstick smear. (A: Invasive workup is premature.) (C: Treatment is premature.) (D: Antibody testing is unhelpful.) (E: Invasive workup is premature.) Source: Ch 0120, Thrombocytopenia; Fig 120-1B; Fig 120-2"
+  },
+  {
+   "q": "A 66-year-old man is on day 7 of unfractionated heparin after hip replacement. His platelet count fell from 260,000 to 105,000/μL, and he has new left calf swelling. Duplex shows a femoral DVT. He has had no other new medications. Which of the following is the most appropriate management?",
+   "options": [
+    "Switch to enoxaparin",
+    "Continue heparin and transfuse platelets",
+    "Start warfarin alone",
+    "Stop all heparin and start a non-heparin anticoagulant such as argatroban",
+    "Stop heparin and give no anticoagulation because the platelet count is low"
+   ],
+   "answer": 3,
+   "explain": "HIT typically occurs on days 5–14 of heparin and causes thrombosis rather than bleeding. Stop all heparin and start an alternative such as argatroban (acutely ill), with fondaparinux or a DOAC later. (A: LMWH cross-reacts with HIT antibodies.) (B: Continuing heparin perpetuates HIT.) (C: Warfarin alone can precipitate venous gangrene.) (E: Anticoagulation is needed despite the low count.) Source: Ch 0120, Heparin-Induced Thrombocytopenia; Fig 120-3"
+  },
+  {
+   "q": "A 59-year-old woman with heparin-induced thrombocytopenia and thrombosis is on argatroban. Her platelet count is 48,000/μL and rising. Which of the following should be avoided?",
+   "options": [
+    "Starting warfarin alone at this point, without an overlapping non-heparin anticoagulant",
+    "Continuing argatroban",
+    "Transitioning to a DOAC once she is stable and platelets have recovered",
+    "Leg duplex imaging",
+    "Anticoagulating for 3–6 months"
+   ],
+   "answer": 0,
+   "explain": "Starting warfarin alone in HIT can precipitate thrombosis, especially venous gangrene, because protein C and S levels are low. Warfarin should begin only after the platelet count recovers, overlapped with a DTI, fondaparinux or a DOAC. (B: Continuing argatroban is appropriate.) (C: Transitioning to a DOAC when stable is appropriate.) (D: Leg duplex is appropriate.) (E: Anticoagulation for 3–6 months is appropriate when thrombosis is present.) Source: Ch 0120, Treatment: Heparin-Induced Thrombocytopenia"
+  },
+  {
+   "q": "A 72-year-old man who had coronary artery bypass surgery 6 days ago has a platelet fall from 210,000 to 90,000/μL. The 4Ts score is intermediate, and the PF4-heparin ELISA is weakly positive. Which test best confirms clinically significant HIT?",
+   "options": [
+    "Repeat platelet count in EDTA tube",
+    "Bone marrow biopsy",
+    "Antinuclear antibodies",
+    "ADAMTS13 activity",
+    "Serotonin release (platelet activation) assay"
+   ],
+   "answer": 4,
+   "explain": "PF4 immunoassays are sensitive but nonspecific, with ~50% positive after cardiopulmonary bypass. The serotonin release assay is more specific. HIT remains a clinical diagnosis. (A: Pseudothrombocytopenia isn't the question here.) (B: Marrow biopsy doesn't diagnose HIT.) (C: ANA isn't relevant.) (D: ADAMTS13 is for TTP.) Source: Ch 0120, Laboratory Testing for HIT"
+  },
+  {
+   "q": "A 28-year-old woman has 1 week of petechiae on her legs and gum oozing when brushing. Platelets are 18,000/μL. Hemoglobin and WBC are normal, and the smear shows a few large platelets with otherwise normal morphology. HIV and HCV tests are negative. She has no wet purpura or retinal hemorrhages. Which of the following is the most appropriate initial treatment?",
+   "options": [
+    "Splenectomy",
+    "Platelet transfusion only",
+    "Prednisone 1 mg/kg (or a 4-day course of dexamethasone 40 mg/d)",
+    "Plasma exchange",
+    "Romiplostim as first-line therapy"
+   ],
+   "answer": 2,
+   "explain": "ITP without significant bleeding, platelets above 5,000, or warning signs can be treated as an outpatient with a single agent: prednisone 1 mg/kg or dexamethasone 40 mg/d for 4 days (anti-D or IVIG are alternatives). (A: Splenectomy isn't first-line.) (B: Transfusion is for serious bleeding.) (D: Plasma exchange is for TTP.) (E: TPO agonists are for chronic ITP.) Source: Ch 0120, Treatment: Immune Thrombocytopenic Purpura"
+  },
+  {
+   "q": "A 45-year-old man with known ITP has a platelet count of 3,000/μL, melena, and oral blood blisters. Which of the following is the most appropriate management?",
+   "options": [
+    "Outpatient prednisone and follow-up in 1 week",
+    "Hospital admission with high-dose glucocorticoids plus IVIG (or anti-D), with platelet transfusion for active bleeding",
+    "Observation",
+    "Elective splenectomy next month",
+    "Rituximab alone as an outpatient"
+   ],
+   "answer": 1,
+   "explain": "Severe ITP with bleeding (and wet purpura heralding serious bleeding) requires admission and combined therapy: high-dose glucocorticoids with IVIG or anti-D, plus more immunosuppression as needed. (A: Outpatient care undertreats a dangerous situation.) (C: Observation undertreats a dangerous situation.) (D: Splenectomy is elective and slow.) (E: Rituximab acts too slowly.) Source: Ch 0120, Treatment: Immune Thrombocytopenic Purpura"
+  },
+  {
+   "q": "A 31-year-old man has a platelet count of 22,000/μL with petechiae and an otherwise normal blood count and smear. Which of the following tests should be included in the initial evaluation of presumed ITP?",
+   "options": [
+    "Bone marrow biopsy in all patients",
+    "Platelet-associated IgG assay",
+    "ADAMTS13 activity",
+    "Serotonin release assay",
+    "HIV and hepatitis C testing"
+   ],
+   "answer": 4,
+   "explain": "Evaluate for secondary ITP, including HIV and hepatitis C (plus SLE serology, SPEP, immunoglobulins or H. pylori as indicated, and a DAT if anemic). (A: Marrow is reserved for atypical features or nonresponse.) (B: Antibody tests have low sensitivity and specificity.) (C: ADAMTS13 is for TTP.) (D: The serotonin release assay is for HIT.) Source: Ch 0120, Laboratory Testing in ITP"
+  },
+  {
+   "q": "A 68-year-old woman has a platelet count of 41,000/μL found on routine testing. Hemoglobin and WBC are normal and she is otherwise well. A smear shows no clumping or schistocytes. Which of the following is the most appropriate next step?",
+   "options": [
+    "Bone marrow examination",
+    "Splenectomy",
+    "Platelet transfusion",
+    "No evaluation needed",
+    "Start eltrombopag empirically"
+   ],
+   "answer": 0,
+   "explain": "Myelodysplasia can present as isolated thrombocytopenia. The marrow should be examined in patients older than 60 with isolated thrombocytopenia or who don't respond to initial therapy. (B: Splenectomy is premature.) (C: Transfusion isn't indicated.) (D: The cause still needs evaluation.) (E: Empiric eltrombopag is premature.) Source: Ch 0120, Approach to the Patient: Thrombocytopenia"
+  },
+  {
+   "q": "A 39-year-old woman with chronic ITP has a stable platelet count of 45,000/μL. She has no bleeding and needs no procedures. Which of the following is the most appropriate management?",
+   "options": [
+    "Start rituximab",
+    "Splenectomy",
+    "Continuous prednisone",
+    "Observation",
+    "IVIG every month"
+   ],
+   "answer": 3,
+   "explain": "Patients with ITP and platelets above 30,000/μL don't appear to have increased mortality from the thrombocytopenia, so treatment isn't mandatory without bleeding. (A: Treatment adds side effects without benefit.) (B: Treatment adds side effects without benefit.) (C: Treatment adds side effects without benefit.) (E: Treatment adds side effects without benefit.) Source: Ch 0120, Treatment: Immune Thrombocytopenic Purpura"
+  },
+  {
+   "q": "A 36-year-old woman has confusion, fever and petechiae. Hemoglobin is 8.1 g/dL with many schistocytes, platelets 14,000/μL, LDH 1,450 U/L, haptoglobin undetectable, and creatinine 1.4 mg/dL. PT, aPTT and fibrinogen are normal, and the DAT is negative. ADAMTS13 results are pending. Which of the following is the most appropriate immediate management?",
+   "options": [
+    "Platelet transfusion and observation",
+    "Wait for the ADAMTS13 result before treatment",
+    "Urgent therapeutic plasma exchange with glucocorticoids",
+    "Heparin infusion",
+    "Splenectomy"
+   ],
+   "answer": 2,
+   "explain": "MAHA with thrombocytopenia, neurologic findings and normal PT/aPTT suggests TTP. Plasma exchange is the mainstay and should start promptly, with glucocorticoids as an adjunct. Add caplacizumab and rituximab if ADAMTS13 is <10%. (A: TTP is lethal without plasma exchange.) (B: Treatment shouldn't wait for ADAMTS13.) (D: Heparin isn't therapy for TTP.) (E: Splenectomy isn't initial therapy.) Source: Ch 0120, Thrombotic Thrombocytopenic Purpura"
+  },
+  {
+   "q": "A 4-year-old boy develops oliguria, pallor and petechiae 6 days after bloody diarrhea. Labs show schistocytes, thrombocytopenia, an elevated LDH and acute kidney injury. Stool tests positive for E. coli O157:H7. Which of the following is the mainstay of management?",
+   "options": [
+    "Supportive care, including dialysis if needed",
+    "Plasma exchange",
+    "Platelet transfusions to keep platelets above 100,000/μL",
+    "IV immunoglobulin",
+    "High-dose glucocorticoids"
+   ],
+   "answer": 0,
+   "explain": "Diarrhea-associated HUS (E. coli O157:H7) is treated supportively. About 40% of children need dialysis, mortality is <5%, and plasma exchange doesn't change the course. (B: Plasma exchange doesn't change the course.) (C: Transfusing to a target isn't indicated.) (D: IVIG isn't indicated.) (E: Steroids aren't indicated.) Source: Ch 0120, Hemolytic-Uremic Syndrome"
+  },
+  {
+   "q": "A 19-year-old woman with type 1 von Willebrand disease responded well to a DDAVP test dose and will receive DDAVP before a dental extraction. Which of the following counseling is most important?",
+   "options": [
+    "Avoid acetaminophen for 1 week",
+    "Increase fluid intake for 24 hours",
+    "Take iron supplements the day before",
+    "Avoid tranexamic acid",
+    "Restrict fluids for 24 hours because of the risk of hyponatremia"
+   ],
+   "answer": 4,
+   "explain": "DDAVP's major side effect is hyponatremia from decreased free water clearance. All patients should restrict fluids for 24 hours after each dose. (A: Acetaminophen is fine.) (B: Extra fluids increase hyponatremia risk.) (C: Iron isn't relevant.) (D: TXA is useful adjunct therapy for dental extractions.) Source: Ch 0120, Treatment: Von Willebrand Disease"
+  },
+  {
+   "q": "A 61-year-old man on hemodialysis has prolonged bleeding after line placement. Platelet count and coagulation tests are normal, and hematocrit is 24%. Which of the following measures improves uremic platelet dysfunction?",
+   "options": [
+    "Platelet transfusion as first-line",
+    "Vitamin K",
+    "Fresh frozen plasma",
+    "Dialysis, with DDAVP 0.3 μg/kg and raising the hematocrit to 27–32% as adjuncts",
+    "Aspirin"
+   ],
+   "answer": 3,
+   "explain": "Uremic platelet dysfunction improves most with dialysis. Raising the hematocrit to 27–32%, DDAVP 0.3 μg/kg and conjugated estrogens also help. (A: Platelets aren't first-line for uremic bleeding.) (B: Vitamin K doesn't address the defect.) (C: FFP doesn't address the defect.) (E: Aspirin worsens bleeding.) Source: Ch 0120, Acquired Disorders of Platelet Function"
+  },
+  {
+   "q": "A 58-year-old woman with essential thrombocythemia and a platelet count of 1.8 million/μL has recurrent nosebleeds and gum bleeding. Which of the following best explains her bleeding?",
+   "options": [
+    "Acquired von Willebrand disease from platelet binding and clearance of VWF",
+    "Thrombotic thrombocytopenic purpura",
+    "Vitamin K deficiency",
+    "Factor IX inhibitor",
+    "Glanzmann thrombasthenia"
+   ],
+   "answer": 0,
+   "explain": "Markedly elevated platelet counts (>1.5 million), usually from a myeloproliferative disorder, raise bleeding risk through acquired VWD as platelets bind and clear VWF. (B: TTP causes thrombocytopenia.) (C: Vitamin K deficiency doesn't fit.) (D: A factor IX inhibitor doesn't fit.) (E: Glanzmann is an inherited disorder.) Source: Ch 0120, Thrombocytosis"
+  },
+  {
+   "q": "A 44-year-old man with type 1 von Willebrand disease has painless gross hematuria from a renal (upper tract) source. Which of the following agents is contraindicated?",
+   "options": [
+    "DDAVP",
+    "Factor concentrate",
+    "Tranexamic acid",
+    "Platelet transfusion",
+    "Saline hydration"
+   ],
+   "answer": 2,
+   "explain": "Antifibrinolytics (tranexamic acid, ε-aminocaproic acid) are contraindicated with upper urinary tract bleeding because of the risk of ureteral obstruction from clots. (A: DDAVP isn't contraindicated.) (B: Factor replacement isn't contraindicated.) (D: Platelets aren't contraindicated.) (E: Hydration isn't contraindicated.) Source: Ch 0120, Treatment: Von Willebrand Disease"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0121-coagulation-disorders",
+ "name": "Coagulation Disorders (Harrison Ch 121)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 121: Coagulation Disorders.",
+ "chapter": "Hematology",
+ "flashcards": [
+  {
+   "front": "Isolated prolonged PT suggests?",
+   "back": "Factor VII deficiency (or early vitamin K deficiency/warfarin)"
+  },
+  {
+   "front": "Isolated prolonged aPTT causes with and without bleeding?",
+   "back": "Bleeding: VIII, IX, XI; no bleeding: XII, prekallikrein, HMWK"
+  },
+  {
+   "front": "Both PT and aPTT prolonged suggests?",
+   "back": "Deficiency of II, V, X or fibrinogen (or multiple factors)"
+  },
+  {
+   "front": "Mixing study interpretation?",
+   "back": "Corrects: factor deficiency; doesn't correct: inhibitor or anticoagulant"
+  },
+  {
+   "front": "Factor deficiency with normal PT and aPTT?",
+   "back": "Factor XIII (treat with cryoprecipitate or FXIII concentrate)"
+  },
+  {
+   "front": "Inheritance of clotting factor deficiencies?",
+   "back": "Hemophilia A and B X-linked; others autosomal recessive"
+  },
+  {
+   "front": "Why can platelets treat factor V deficiency?",
+   "back": "Platelets contain factor V"
+  },
+  {
+   "front": "4-factor PCC contents?",
+   "back": "Factors II, VII, IX, X plus proteins C and S"
+  },
+  {
+   "front": "Hemophilia prevalence and A:B ratio?",
+   "back": "1 in 10,000 males; hemophilia A 80%"
+  },
+  {
+   "front": "Most common mutation in severe hemophilia A?",
+   "back": "Intron 22 inversion (~40%)"
+  },
+  {
+   "front": "Hemophilia severity by factor level?",
+   "back": "Severe <1%; moderate 1-5%; mild 6-30%"
+  },
+  {
+   "front": "Classic hemophilia bleeding sites?",
+   "back": "Hemarthroses (knee, elbow, ankle) -> target joint; muscle hematomas (compartment syndrome); retroperitoneal (femoral nerve, pseudotumor)"
+  },
+  {
+   "front": "Why exclude VWD in suspected mild hemophilia A?",
+   "back": "VWF stabilizes FVIII (half-life ~12 h vs 25-30 min); VWD lowers FVIII"
+  },
+  {
+   "front": "FVIII dosing rule?",
+   "back": "1 U/kg raises FVIII ~2%; 70 kg from <1% to 100% ~3500 U"
+  },
+  {
+   "front": "FIX vs FVIII dosing difference?",
+   "back": "FIX recovery ~50% of predicted (needs roughly double per kg); half-life ~24 h vs 8-12 h"
+  },
+  {
+   "front": "Factor targets in hemophilia bleeds?",
+   "back": "Mild hemarthrosis 30-50%; deep muscle >=50%; CNS/oropharynx/retroperitoneum 50-100% x7-10 days; surgery 100% x7-10 days"
+  },
+  {
+   "front": "Hemophilia with head trauma and headache?",
+   "back": "Give factor immediately (before imaging)"
+  },
+  {
+   "front": "Prophylaxis goal in severe hemophilia?",
+   "back": "Keep factor >=1% (FVIII 3x/week, FIX 2x/week) to prevent arthropathy"
+  },
+  {
+   "front": "DDAVP in hemophilia?",
+   "back": "Raises FVIII/VWF 2-3x (not FIX); mild/moderate A only after test dose; tachyphylaxis after 3 doses"
+  },
+  {
+   "front": "Antifibrinolytic use and restriction in hemophilia?",
+   "back": "Gum, GI, oral surgery bleeding (TXA 25 mg/kg 3-4x/day); not for hematuria"
+  },
+  {
+   "front": "Inhibitor frequency in hemophilia?",
+   "back": "~30% severe A, 10% non-severe A, 3-5% hemophilia B"
+  },
+  {
+   "front": "Inhibitor risk factors?",
+   "back": "Severe disease, family history of inhibitor, African descent, large deletions; median age 2, ~10 exposure days"
+  },
+  {
+   "front": "Treating bleeds in hemophilia with inhibitors?",
+   "back": "Low responder (<5 BU): high-dose FVIII; high responder (>5 BU): aPCC or rFVIIa"
+  },
+  {
+   "front": "Inhibitor eradication in congenital hemophilia?",
+   "back": "Immune tolerance induction (daily factor >1 yr, ~60%); immunosuppression alone ineffective"
+  },
+  {
+   "front": "Emicizumab mechanism and use?",
+   "back": "Bispecific FIXa-FX antibody mimicking FVIII; SC weekly then monthly; severe A with or without inhibitors"
+  },
+  {
+   "front": "Emicizumab cautions?",
+   "back": "aPCC/rFVIIa for breakthrough bleeds can cause thrombosis/TMA; aPTT and one-stage FVIII invalid (use chromogenic bovine assay)"
+  },
+  {
+   "front": "Hemophilia carrier postpartum management?",
+   "back": "Factor to 50-70% for 3 days (vaginal) or 5 days (cesarean); DDAVP/antifibrinolytic if mild"
+  },
+  {
+   "front": "Factor XI deficiency features?",
+   "back": "Ashkenazi/Iraqi Jews; bleeding after surgery/trauma in fibrinolysis-rich tissue; level poorly predicts bleeding"
+  },
+  {
+   "front": "Factor XI deficiency treatment?",
+   "back": "FFP (U.S.), antifibrinolytics, or low-dose rFVIIa + antifibrinolytic before surgery"
+  },
+  {
+   "front": "Rare factor deficiencies typical bleeding?",
+   "back": "Mucosal and umbilical stump bleeding; hemarthroses rare"
+  },
+  {
+   "front": "Factor VII deficiency treatment?",
+   "back": "Recombinant FVIIa"
+  },
+  {
+   "front": "Most common causes of DIC?",
+   "back": "Sepsis, trauma, obstetric (abruption, amniotic fluid embolism), cancer (mucinous adenocarcinoma, APL)"
+  },
+  {
+   "front": "Kasabach-Merritt syndrome?",
+   "back": "Giant hemangioma causing chronic DIC"
+  },
+  {
+   "front": "Purpura fulminans?",
+   "back": "Severe skin-thrombosis DIC in children with protein C pathway defects; neonatal homozygous protein C deficiency"
+  },
+  {
+   "front": "ISTH overt DIC score components?",
+   "back": "Platelets, D-dimer, PT prolongation, fibrinogen; >=5 overt"
+  },
+  {
+   "front": "Chronic DIC lab pattern?",
+   "back": "High D-dimer with normal/high PT, aPTT, fibrinogen; mild or no thrombocytopenia"
+  },
+  {
+   "front": "Factor VIII in liver disease vs DIC?",
+   "back": "Normal or high in liver disease; low suggests DIC"
+  },
+  {
+   "front": "DIC transfusion thresholds?",
+   "back": "Only for bleeding/procedures: platelets <10-20k; fibrinogen >150 mg/dL; PT <3 s above normal"
+  },
+  {
+   "front": "When is heparin used in DIC?",
+   "back": "Low-grade DIC with solid tumors, APL, thrombosis, purpura fulminans (not acute hemorrhagic DIC)"
+  },
+  {
+   "front": "Causes of vitamin K deficiency in adults?",
+   "back": "Broad-spectrum antibiotics, malabsorption/bile disorders, cholestatic liver disease"
+  },
+  {
+   "front": "Earliest lab sign of vitamin K deficiency and why?",
+   "back": "Prolonged PT (factor VII has shortest half-life)"
+  },
+  {
+   "front": "Vitamin K repletion and timing?",
+   "back": "10 mg parenteral corrects in 8-10 h; FFP or PCC for faster"
+  },
+  {
+   "front": "Warfarin over-anticoagulation without bleeding?",
+   "back": "Vitamin K 1 mg oral or IV"
+  },
+  {
+   "front": "Warfarin with life-threatening bleeding?",
+   "back": "4-factor PCC + IV vitamin K"
+  },
+  {
+   "front": "Factor V vs VII in liver disease vs vitamin K deficiency?",
+   "back": "Low FV = liver failure (not vitamin K dependent); normal FV + low FVII = vitamin K deficiency"
+  },
+  {
+   "front": "Dysfibrinogenemia lab clue?",
+   "back": "Prolonged TT with normal fibrinogen and D-dimer"
+  },
+  {
+   "front": "Coagulopathy management in stable cirrhosis?",
+   "back": "Rebalanced hemostasis: don't treat labs without bleeding; 4F-PCC preferred over FFP if bleeding; platelets <50k before procedures"
+  },
+  {
+   "front": "Thrombosis in cirrhosis?",
+   "back": "VTE risk 1.5-2x, portal vein thrombosis; LMWH/DOAC safe, avoid warfarin outpatient"
+  },
+  {
+   "front": "Acquired hemophilia A features?",
+   "back": "Older adults or postpartum; soft tissue/GI bleeding, rare hemarthrosis; aPTT not correcting; mortality 8-22%"
+  },
+  {
+   "front": "Acquired hemophilia A treatment?",
+   "back": "Bleeding: aPCC, rFVIIa or porcine FVIII; eradicate with steroids +/- cyclophosphamide (~70%)"
+  },
+  {
+   "front": "Bovine thrombin coagulopathy?",
+   "back": "Antibodies to FV/thrombin after topical sealant; platelets for FV; immunosuppression; avoid future topical thrombin"
+  },
+  {
+   "front": "Lupus anticoagulant vs specific factor inhibitor?",
+   "back": "LA: dRVVT/hexagonal phase positive, many factors low, thrombosis; inhibitor: single factor, dRVVT negative, bleeding"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 2-year-old boy has a swollen, painful right knee after a minor fall and bled excessively after circumcision. The aPTT is prolonged, and the PT, platelet count and thrombin time are normal. A 1:1 mixing study corrects the aPTT. Which of the following is the most appropriate next step?",
+   "options": [
+    "Lupus anticoagulant testing",
+    "Bethesda assay",
+    "Bone marrow biopsy",
+    "Factor VIII and factor IX activity assays",
+    "Platelet aggregation studies"
+   ],
+   "answer": 3,
+   "explain": "An isolated prolonged aPTT that corrects on mixing indicates an intrinsic factor deficiency, most commonly FVIII or FIX (hemophilia), shown by hemarthrosis and circumcision bleeding. Individual factor assays follow. (A: Lupus anticoagulant doesn't correct on mixing.) (B: The Bethesda assay is for inhibitors.) (C: Marrow biopsy isn't relevant.) (E: Platelet studies don't fit this pattern.) Source: Ch 0121, Introduction; Fig 121-1; Hemophilia A and B"
+  },
+  {
+   "q": "A 45-year-old woman has a markedly prolonged aPTT found before elective cholecystectomy. She has had two cesarean sections and several dental extractions without abnormal bleeding. The mixing study corrects. Factor XII activity is <1%, and factors VIII, IX and XI are normal. Which of the following is the most appropriate management?",
+   "options": [
+    "Proceed with surgery without factor replacement",
+    "FFP before surgery",
+    "Recombinant factor VIIa before surgery",
+    "Cancel surgery",
+    "Cryoprecipitate"
+   ],
+   "answer": 0,
+   "explain": "Factor XII deficiency markedly prolongs the aPTT but carries no bleeding risk, so treatment isn't indicated. (B: There's no bleeding risk.) (C: There's no bleeding risk.) (D: Surgery is safe.) (E: There's no bleeding risk.) Source: Ch 0121, Table 121-1; Rare Bleeding Disorders"
+  },
+  {
+   "q": "A 70-kg man with severe hemophilia A (FVIII <1%) needs FVIII raised to 100% before emergency surgery. Approximately how many units of FVIII are needed?",
+   "options": [
+    "700 units",
+    "1,400 units",
+    "2,000 units",
+    "7,000 units",
+    "3,500 units"
+   ],
+   "answer": 4,
+   "explain": "One unit of FVIII per kg raises the level by 2%. A 70-kg patient needs 0.5 × 70 × 100 ≈ 3,500 units to reach 100%. (A: 700 units is too little.) (B: 1,400 units is too little.) (C: 2,000 units is too little.) (D: 7,000 units is the FIX-type calculation (FIX recovery ~50%).) Source: Ch 0121, Treatment: Hemophilia"
+  },
+  {
+   "q": "A 9-year-old boy with severe hemophilia A hits his head on a playground and now has a headache. He is alert with a normal neurologic exam. Which of the following is the most appropriate first step?",
+   "options": [
+    "CT of the head, then decide on treatment based on the result",
+    "Infuse factor VIII to raise the level to ~100% immediately, then obtain imaging",
+    "DDAVP intranasally",
+    "Observation at home with acetaminophen",
+    "Oral tranexamic acid"
+   ],
+   "answer": 1,
+   "explain": "Factor replacement should start promptly because symptoms often precede objective evidence of bleeding, especially headache or trauma. Serious bleeds (CNS) need 50–100% levels sustained for 7–10 days. (A: Delaying factor while imaging risks harm.) (C: DDAVP doesn't work in severe hemophilia A.) (D: Home observation is unsafe.) (E: Antifibrinolytics alone are inadequate.) Source: Ch 0121, Treatment: Hemophilia"
+  },
+  {
+   "q": "A 30-year-old man with mild hemophilia A (FVIII 18%) needs a dental extraction. He previously had a good laboratory response to a DDAVP test dose. Which of the following is the most appropriate regimen?",
+   "options": [
+    "Cryoprecipitate",
+    "Recombinant factor VIIa",
+    "DDAVP 0.3 μg/kg plus an oral antifibrinolytic",
+    "Platelet transfusion",
+    "No treatment"
+   ],
+   "answer": 2,
+   "explain": "DDAVP raises FVIII 2–3× in mild or moderate hemophilia A (after a test dose). Oral surgery also benefits from antifibrinolytics. (A: Cryoprecipitate is for emergencies without concentrate.) (B: rFVIIa is for inhibitors.) (D: Platelets aren't indicated.) (E: An extraction needs coverage.) Source: Ch 0121, Nontransfusion Therapy in Hemophilia"
+  },
+  {
+   "q": "A 15-year-old boy with severe hemophilia A has a large thigh hematoma that isn't responding to his usual FVIII doses. The Bethesda assay shows an inhibitor titer of 22 BU. Which of the following is the most appropriate treatment for this bleed?",
+   "options": [
+    "A bypassing agent such as activated PCC or recombinant factor VIIa",
+    "Double the FVIII dose",
+    "DDAVP",
+    "Cryoprecipitate",
+    "Fresh frozen plasma"
+   ],
+   "answer": 0,
+   "explain": "High-responder inhibitors (>5 BU) don't respond to FVIII. Bleeds are controlled with bypassing agents (aPCC, rFVIIa); low responders (<5 BU) can get high-dose FVIII. (B: More FVIII won't overcome a high titer.) (C: DDAVP won't help.) (D: Cryoprecipitate won't overcome a high titer.) (E: FFP won't overcome a high titer.) Source: Ch 0121, Inhibitor Formation"
+  },
+  {
+   "q": "A 12-year-old boy with severe hemophilia A receives emicizumab prophylaxis. Before surgery, his team wants to measure the effect of infused FVIII. Which test is required?",
+   "options": [
+    "Standard one-stage aPTT-based FVIII assay",
+    "Prothrombin time",
+    "Bethesda assay",
+    "Chromogenic FVIII activity assay using bovine reagents",
+    "Thrombin time"
+   ],
+   "answer": 3,
+   "explain": "Emicizumab makes routine aPTT and one-stage FVIII assays inaccurate. A chromogenic FVIII assay with bovine factor substrates is needed. (A: The one-stage assay is invalid with emicizumab.) (B: PT doesn't measure FVIII.) (C: The Bethesda assay titers inhibitors.) (E: TT doesn't measure FVIII.) Source: Ch 0121, Other Therapeutic Approaches (emicizumab)"
+  },
+  {
+   "q": "A 72-year-old woman with no prior bleeding history has large spontaneous bruises on her arms and flank and a drop in hemoglobin. The aPTT is prolonged and doesn't correct on mixing. PT, thrombin time and platelets are normal, and FVIII activity is 2%. The dRVVT is negative. Which of the following is the most appropriate management?",
+   "options": [
+    "High-dose FVIII concentrate alone",
+    "DDAVP",
+    "A bypassing agent (aPCC or rFVIIa) or recombinant porcine FVIII for bleeding, plus glucocorticoids ± cyclophosphamide",
+    "Warfarin",
+    "Observation; the inhibitor resolves spontaneously"
+   ],
+   "answer": 2,
+   "explain": "Acquired hemophilia A: older patient, soft-tissue bleeding, aPTT that doesn't correct, low FVIII, negative LA testing. Control bleeding with aPCC, rFVIIa or recombinant porcine FVIII, and eradicate with glucocorticoids ± cyclophosphamide (~70% effective). (A: FVIII is neutralized.) (B: DDAVP is ineffective.) (D: Anticoagulation is wrong.) (E: Untreated mortality is 8–22%.) Source: Ch 0121, Acquired Inhibitors of Coagulation Factors"
+  },
+  {
+   "q": "A 56-year-old man with gram-negative sepsis is oozing from line sites and has hematuria. Platelets are 18,000/μL, PT is 7 seconds above normal, fibrinogen is 80 mg/dL, and D-dimer is markedly elevated. Which of the following is the most appropriate management in addition to treating the infection?",
+   "options": [
+    "Full-dose heparin infusion",
+    "Platelet transfusion and cryoprecipitate (or fibrinogen concentrate) to keep fibrinogen above 150 mg/dL",
+    "Tranexamic acid infusion as the main therapy",
+    "No transfusion; treat sepsis only",
+    "Activated protein C"
+   ],
+   "answer": 1,
+   "explain": "In bleeding DIC, give platelets for counts <10,000–20,000/μL and replace fibrinogen with cryoprecipitate or concentrate to keep it >150 mg/dL (plus FFP for PT), while treating the cause. (A: Heparin worsens acute hemorrhagic DIC.) (C: Antifibrinolytics are for hyperfibrinolytic states only.) (D: Active bleeding needs support.) (E: Activated protein C was withdrawn.) Source: Ch 0121, Treatment: Disseminated Intravascular Coagulation"
+  },
+  {
+   "q": "A 64-year-old man in the ICU on broad-spectrum antibiotics for 2 weeks, with poor oral intake, has an INR of 3.1 with a normal aPTT. He isn't bleeding and no procedure is planned. Which of the following is the most appropriate treatment?",
+   "options": [
+    "4-factor PCC",
+    "FFP 4 units",
+    "Observation only",
+    "Recombinant factor VIIa",
+    "Vitamin K 10 mg IV or SC"
+   ],
+   "answer": 4,
+   "explain": "Vitamin K deficiency is common with broad-spectrum antibiotics and poor intake, and the PT prolongs first. Parenteral vitamin K 10 mg restores factors within 8–10 hours. PCC or FFP is for urgent correction. (A: PCC isn't needed without bleeding.) (B: FFP isn't needed without bleeding.) (C: The deficiency should be corrected.) (D: rFVIIa isn't indicated.) Source: Ch 0121, Vitamin K Deficiency"
+  },
+  {
+   "q": "A 78-year-old woman on warfarin for atrial fibrillation (INR 3.4) has a large intracerebral hemorrhage. Which of the following is the most appropriate reversal strategy?",
+   "options": [
+    "4-factor PCC plus IV vitamin K",
+    "Oral vitamin K 1 mg alone",
+    "Hold warfarin and recheck INR tomorrow",
+    "Platelet transfusion",
+    "Protamine"
+   ],
+   "answer": 0,
+   "explain": "Emergent warfarin reversal for life-threatening bleeding uses 4-factor PCC (standard of care) with vitamin K. (B: Low-dose oral vitamin K is for asymptomatic over-anticoagulation.) (C: Waiting is unsafe.) (D: Platelets don't reverse warfarin.) (E: Protamine reverses heparin.) Source: Ch 0121, Vitamin K Deficiency (warfarin reversal)"
+  },
+  {
+   "q": "A 59-year-old man with stable cirrhosis needs a diagnostic paracentesis. INR is 1.8, platelets are 72,000/μL, fibrinogen is 190 mg/dL, and he has no bleeding. Which of the following is the most appropriate management?",
+   "options": [
+    "FFP to normalize the INR before the procedure",
+    "Platelet transfusion to above 100,000/μL",
+    "Cryoprecipitate",
+    "Proceed without transfusion",
+    "Vitamin K and delay until the INR normalizes"
+   ],
+   "answer": 3,
+   "explain": "Stable cirrhosis has rebalanced hemostasis. Don't treat abnormal labs in a patient who isn't bleeding. Platelets are given before an invasive procedure only if <50,000/μL. (A: FFP for lab correction isn't indicated.) (B: Platelets above 50,000 are sufficient.) (C: Fibrinogen is adequate.) (E: Vitamin K and delay are unnecessary.) Source: Ch 0121, Coagulation Disorders Associated with Liver Failure"
+  },
+  {
+   "q": "A 61-year-old man with alcohol-related cirrhosis develops pneumonia and new oozing. PT, aPTT and D-dimer rise over 24 hours, platelets fall, and factor VIII activity is low. Which of the following best explains the change?",
+   "options": [
+    "Stable rebalanced hemostasis of cirrhosis",
+    "Vitamin K deficiency alone",
+    "Dysfibrinogenemia",
+    "Acquired hemophilia A",
+    "Superimposed disseminated intravascular coagulation"
+   ],
+   "answer": 4,
+   "explain": "FVIII is normal or elevated in liver failure, so a low level suggests superimposed DIC. Rapidly changing labs also favor DIC over stable liver disease. (A: Stable cirrhosis labs don't change quickly.) (B: Vitamin K deficiency spares FVIII.) (C: Dysfibrinogenemia causes an isolated TT prolongation.) (D: Acquired hemophilia doesn't raise PT or D-dimer.) Source: Ch 0121, DIC Differential Diagnosis; Coagulation Disorders Associated with Liver Failure"
+  },
+  {
+   "q": "A 34-year-old woman with SLE has a prolonged aPTT that doesn't correct on mixing. She has no bleeding history but had a DVT last year. The dilute Russell viper venom time is prolonged, and several intrinsic factor assays (VIII, IX, XI, XII) are low. Which of the following is the most likely explanation?",
+   "options": [
+    "Acquired factor VIII inhibitor",
+    "Hemophilia B carrier",
+    "Lupus anticoagulant",
+    "Factor XI deficiency",
+    "Vitamin K deficiency"
+   ],
+   "answer": 2,
+   "explain": "Lupus anticoagulant gives a non-correcting aPTT, a positive dRVVT, interference with several factor assays, and thrombosis. Acquired inhibitors are specific to one factor and dRVVT-negative. (A: A FVIII inhibitor affects a single factor and is dRVVT-negative.) (B: A carrier would correct on mixing.) (D: FXI deficiency would correct on mixing.) (E: Vitamin K deficiency prolongs the PT.) Source: Ch 0121, Acquired Inhibitors (lupus anticoagulant)"
+  },
+  {
+   "q": "A 42-year-old Ashkenazi Jewish woman has a prolonged aPTT. Factor XI activity is 4%, and she had prolonged bleeding after a tonsillectomy as a child. She now needs a hysterectomy in the United States. Which of the following is the most appropriate perioperative approach?",
+   "options": [
+    "DDAVP",
+    "Fresh frozen plasma (or low-dose rFVIIa) with an antifibrinolytic",
+    "Factor VIII concentrate",
+    "Cryoprecipitate",
+    "No replacement because factor XI deficiency doesn't cause surgical bleeding"
+   ],
+   "answer": 1,
+   "explain": "Severe FXI deficiency (common in Ashkenazi Jews) needs replacement for major surgery. In the U.S. the source is FFP (15–20 mL/kg); a single low dose of rFVIIa plus an antifibrinolytic is an alternative. (A: DDAVP doesn't raise FXI.) (C: FVIII concentrate doesn't raise FXI.) (D: Cryoprecipitate isn't the FXI source the chapter names.) (E: Postoperative bleeding is common, and a negative history doesn't exclude risk.) Source: Ch 0121, Factor XI Deficiency"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0122-arterial-and-venous-thrombosis",
+ "name": "Arterial and Venous Thrombosis (Harrison Ch 122)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 122: Arterial and Venous Thrombosis.",
+ "chapter": "Hematology",
+ "flashcards": [
+  {
+   "front": "Arterial vs venous thrombosis drivers?",
+   "back": "Arterial: platelets and vessel wall (atherosclerosis, shear); venous: coagulation (tissue factor/thrombin) with stasis or hypercoagulability"
+  },
+  {
+   "front": "Platelet alpha vs dense granule contents?",
+   "back": "Alpha: coagulation proteins, adhesion molecules, growth factors, cytokines; dense: ADP, serotonin"
+  },
+  {
+   "front": "Platelet adhesion receptor for VWF?",
+   "back": "GPIb-IX-V"
+  },
+  {
+   "front": "Platelet thrombin receptors?",
+   "back": "PAR1 and PAR4 (cleaved N-terminus acts as ligand)"
+  },
+  {
+   "front": "ADP receptors and their drugs?",
+   "back": "P2Y1 and P2Y12 needed for ADP aggregation; clopidogrel and prasugrel block P2Y12"
+  },
+  {
+   "front": "What mediates platelet aggregation?",
+   "back": "Activated GPIIb/IIIa (platelet-specific) binding fibrinogen"
+  },
+  {
+   "front": "Platelet-leukocyte link in thrombosis?",
+   "back": "Platelet P-selectin binds leukocyte PSGL-1; induces monocyte tissue factor"
+  },
+  {
+   "front": "Infection and arterial events?",
+   "back": "Acute respiratory infections transiently increase MI and stroke risk (platelet TLR activation)"
+  },
+  {
+   "front": "Arterial thrombosis risk factors beyond classic CV ones?",
+   "back": "Diabetes, pregnancy, chemotherapy, stillbirth/pregnancy loss, HRT, SLE, RA, antiphospholipid syndrome"
+  },
+  {
+   "front": "Clopidogrel pharmacogenetics?",
+   "back": "Prodrug activated by CYP450; CYP2C19 loss-of-function (*2) reduces effect; explains 5-12% of variability"
+  },
+  {
+   "front": "Genetics and prasugrel/ticagrelor outcomes?",
+   "back": "No significant genetic effect on outcomes"
+  },
+  {
+   "front": "Genotyping for aspirin resistance?",
+   "back": "No clinical indication"
+  },
+  {
+   "front": "Annual VTE incidence and deaths in the U.S.?",
+   "back": "~1-2 per 1000/yr (300,000-600,000 cases); 60,000-80,000 deaths"
+  },
+  {
+   "front": "VTE outcomes?",
+   "back": "Up to 30% die within 30 days; one-fifth sudden death from PE; 30% recur within 10 yr"
+  },
+  {
+   "front": "28-day fatality of DVT, PE, PE with cancer?",
+   "back": "DVT 9%, PE 15%, PE with cancer 25%"
+  },
+  {
+   "front": "VTE incidence by age?",
+   "back": "2-3 per 10,000/yr at 30-49; 20 per 10,000/yr at 70-79"
+  },
+  {
+   "front": "Initiator of the coagulation cascade?",
+   "back": "Tissue factor exposed at vascular injury binding FVIIa"
+  },
+  {
+   "front": "Prothrombinase complex?",
+   "back": "Factor Xa with cofactor Va converting prothrombin to thrombin"
+  },
+  {
+   "front": "Natural anticoagulants?",
+   "back": "Antithrombin, TFPI, heparin cofactor II, protein C/protein S"
+  },
+  {
+   "front": "Acquired VTE risk factors?",
+   "back": "Major surgery, trauma, cancer, hospitalization/infection, APS, pregnancy, OCP/HRT, obesity, long travel, MPN"
+  },
+  {
+   "front": "VTE risk with cancer?",
+   "back": "About fourfold; VTE worsens survival"
+  },
+  {
+   "front": "VTE risk with pregnancy/postpartum?",
+   "back": "Relative risk 4.3 (absolute ~200 per 100,000 woman-years)"
+  },
+  {
+   "front": "VTE risk with air travel?",
+   "back": "Doubles after ~4 h flights; absolute ~1 in 6000"
+  },
+  {
+   "front": "Independent predictors of VTE recurrence?",
+   "back": "Older age, obesity, malignancy, acute extremity paresis"
+  },
+  {
+   "front": "Prevalence of genetic VTE risk factors?",
+   "back": "5-8% of the U.S. population"
+  },
+  {
+   "front": "Factor V Leiden mechanism?",
+   "back": "R506Q mutation makes FVa resistant to activated protein C"
+  },
+  {
+   "front": "Inherited thrombophilias with significantly increased risk?",
+   "back": "Heterozygous antithrombin deficiency and homozygous factor V Leiden"
+  },
+  {
+   "front": "Protein C/S deficiency: heterozygous vs homozygous?",
+   "back": "Heterozygous: moderate VTE risk; homozygous: neonatal purpura fulminans"
+  },
+  {
+   "front": "Do FVL and prothrombin G20210A cause ACS?",
+   "back": "Not clinically important risk factors for arterial events"
+  },
+  {
+   "front": "Fibrinolytic abnormalities linked to thrombosis?",
+   "back": "Elevated PAI-1 (4G/5G) and elevated TAFI"
+  },
+  {
+   "front": "Metabolic syndrome prothrombotic hallmark?",
+   "back": "Elevated plasma PAI-1 (hypofibrinolysis) plus platelet activation"
+  },
+  {
+   "front": "Shared risk factors for arterial and venous thrombosis?",
+   "back": "Age, obesity, smoking, diabetes, hypertension, hyperlipidemia, metabolic syndrome"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 61-year-old man has stent thrombosis 3 weeks after PCI despite documented adherence to aspirin and clopidogrel. Platelet function testing shows high residual ADP-induced aggregation. Which mechanism most likely explains his poor response to clopidogrel?",
+   "options": [
+    "Loss-of-function CYP2C19 allele (e.g., CYP2C19*2) reducing conversion of the prodrug to its active metabolite",
+    "Gain-of-function mutation in the COX1 gene",
+    "Antibodies against GPIIb/IIIa",
+    "Factor V Leiden mutation",
+    "Increased hepatic clearance of aspirin"
+   ],
+   "answer": 0,
+   "explain": "Clopidogrel is a prodrug that needs hepatic CYP450 activation. Carriers of loss-of-function CYP2C19 alleles (notably *2) have more platelet aggregability. This is the strongest single genetic factor, though it explains only 5–12% of variability. (B: COX1 is aspirin's target, and no proven genetic effect exists.) (C: GPIIb/IIIa antibodies are unrelated.) (D: FVL is a venous risk factor.) (E: Aspirin clearance doesn't explain clopidogrel failure.) Source: Ch 0122, Genetics of Arterial Thrombosis; Table 122-2"
+  },
+  {
+   "q": "A 58-year-old woman on low-dose aspirin after an ischemic stroke read about \"aspirin resistance\" and asks for genetic testing to see whether aspirin works for her. Which of the following is the most appropriate response?",
+   "options": [
+    "Order COX1 genotyping and switch drugs if positive",
+    "There is currently no clinical indication for genotyping to optimize aspirin therapy",
+    "Order CYP2C19 genotyping to guide aspirin dosing",
+    "Double the aspirin dose empirically",
+    "Stop aspirin and use clopidogrel"
+   ],
+   "answer": 1,
+   "explain": "Tests of residual platelet responsiveness haven't shown a firm pharmacogenetic interaction between aspirin and COX1. There is no clinical indication for genotyping to optimize aspirin. (A: COX1 genotyping isn't indicated.) (C: CYP2C19 matters for clopidogrel, not aspirin.) (D: Empiric changes aren't supported by this.) (E: Empiric changes aren't supported by this.) Source: Ch 0122, Genetics of Arterial Thrombosis"
+  },
+  {
+   "q": "A 38-year-old man who smokes and has untreated hyperlipidemia has an acute ST-elevation MI. His family asks whether he should be tested for factor V Leiden and the prothrombin G20210A mutation to explain the MI. Which of the following is most accurate?",
+   "options": [
+    "Both mutations are major causes of acute coronary syndromes and should be tested",
+    "A positive result would mandate lifelong warfarin",
+    "These thrombophilias haven't been found to be clinically important risk factors for arterial events such as ACS; focus on his vascular risk factors",
+    "Testing should be done during the acute event",
+    "Antithrombin deficiency is the most common cause of MI in young people"
+   ],
+   "answer": 2,
+   "explain": "Factor V Leiden and prothrombin G20210A are risk factors for venous thrombosis, but they haven't been found to be clinically important risk factors for arterial events such as ACS. (A: The evidence doesn't support them as major ACS causes.) (B: Lifelong warfarin isn't implied.) (D: The chapter doesn't recommend acute testing.) (E: Antithrombin deficiency isn't presented as an MI cause.) Source: Ch 0122, The Distinction Between Arterial and Venous Thrombosis"
+  },
+  {
+   "q": "A 29-year-old woman has a DVT while taking an oral contraceptive. Testing shows heterozygous factor V Leiden. By what mechanism does this mutation promote thrombosis?",
+   "options": [
+    "Deficiency of antithrombin",
+    "Increased tissue factor expression",
+    "Elevated PAI-1 activity",
+    "Resistance of factor Va to inactivation by activated protein C",
+    "Loss of von Willebrand factor cleavage"
+   ],
+   "answer": 3,
+   "explain": "Activated protein C normally degrades FVa. The factor V Leiden point mutation makes FVa resistant to activated protein C, so procoagulant activity persists. (A: Antithrombin deficiency is a different thrombophilia.) (B: Tissue factor isn't the mechanism.) (C: PAI-1 isn't the mechanism.) (E: VWF cleavage relates to TTP.) Source: Ch 0122, Genetics of Venous Thrombosis"
+  },
+  {
+   "q": "Which of the following inherited abnormalities carries a significantly increased risk of venous thrombosis, as opposed to the moderate risk of heterozygous protein C or S deficiency?",
+   "options": [
+    "Heterozygous MTHFR C677T polymorphism",
+    "Heterozygous factor XII deficiency",
+    "Isolated mildly elevated factor VIII",
+    "Low-normal tissue factor pathway inhibitor",
+    "Heterozygous antithrombin deficiency"
+   ],
+   "answer": 4,
+   "explain": "Heterozygous antithrombin deficiency (and homozygous factor V Leiden) significantly raise venous thrombosis risk. Heterozygous protein C/S deficiency carries moderate risk. (A: MTHFR associations are mild and being questioned.) (B: FXII deficiency doesn't cause thrombosis.) (C: High procoagulant levels and low TFPI add only mild risk.) (D: High procoagulant levels and low TFPI add only mild risk.) Source: Ch 0122, Genetics of Venous Thrombosis"
+  },
+  {
+   "q": "A newborn develops widespread purpuric skin necrosis on day 2 of life with laboratory evidence of DIC. Both parents have a history of venous thrombosis. Which inherited defect is most likely?",
+   "options": [
+    "Homozygous protein C deficiency",
+    "Heterozygous factor V Leiden",
+    "Hemophilia A",
+    "Glanzmann thrombasthenia",
+    "von Willebrand disease type 3"
+   ],
+   "answer": 0,
+   "explain": "Homozygous protein C (or S) deficiency is rare and can cause fatal neonatal purpura fulminans. (B: Heterozygous FVL causes adult VTE.) (C: Hemophilia causes bleeding, not necrosis.) (D: Glanzmann causes bleeding, not necrosis.) (E: VWD causes bleeding, not necrosis.) Source: Ch 0122, Genetics of Venous Thrombosis"
+  },
+  {
+   "q": "A 45-year-old healthy man asks about his risk of blood clots on an upcoming 12-hour flight. Which statement about air travel and VTE is correct?",
+   "options": [
+    "Air travel doesn't change VTE risk",
+    "Flights longer than ~4 hours roughly double the risk, though the absolute risk remains low (~1 in 6000)",
+    "All travelers on long flights need therapeutic anticoagulation",
+    "The relative risk is about 20-fold",
+    "Risk is increased only in people with factor V Leiden"
+   ],
+   "answer": 1,
+   "explain": "The risk of a VTE event roughly doubles after air travel lasting 4 hours, but the absolute risk remains low (about 1 in 6000). (A: Risk does increase.) (C: Anticoagulation isn't indicated by these data.) (D: The relative risk is about 2-fold, not 20.) (E: The increase isn't limited to FVL carriers.) Source: Ch 0122, Risk Factors for Venous Thrombosis"
+  },
+  {
+   "q": "A 63-year-old woman with newly diagnosed metastatic pancreatic cancer asks about her risk of blood clots. Compared with the general population, approximately how much higher is the VTE risk in patients with cancer?",
+   "options": [
+    "No increase",
+    "About 1.2-fold",
+    "About fourfold",
+    "About 100-fold",
+    "Increased only during surgery"
+   ],
+   "answer": 2,
+   "explain": "Patients with cancer have about a fourfold higher VTE risk than the general population, and those with VTE have shorter survival. (A: The risk is increased.) (B: The increase is larger than 1.2-fold.) (D: 100-fold overstates it.) (E: The risk extends beyond surgery.) Source: Ch 0122, Risk Factors for Venous Thrombosis"
+  },
+  {
+   "q": "During arterial thrombus formation, which interaction directly bridges activated platelets to each other to form an aggregate?",
+   "options": [
+    "GPIb-IX-V binding to von Willebrand factor",
+    "Collagen binding to GPVI",
+    "P-selectin binding to PSGL-1",
+    "Activated GPIIb/IIIa binding to fibrinogen",
+    "Thrombin cleavage of PAR1"
+   ],
+   "answer": 3,
+   "explain": "After activation, GPIIb/IIIa (expressed only on platelets) changes to a high-affinity state and binds fibrinogen, which links platelets into an aggregate. (A: GPIb-VWF mediates adhesion and activation.) (B: Collagen-GPVI mediates adhesion and activation.) (C: P-selectin–PSGL-1 links platelets to leukocytes.) (E: PAR1 cleavage activates platelets.) Source: Ch 0122, Platelet Aggregation; Fig 122-1"
+  },
+  {
+   "q": "A 52-year-old man with central obesity, hypertension, dyslipidemia and insulin resistance has an elevated risk of atherothrombosis. Which fibrinolytic abnormality is most frequently documented in this syndrome?",
+   "options": [
+    "Low PAI-1",
+    "Excess tissue plasminogen activator activity causing bleeding",
+    "Factor XIII deficiency",
+    "Low TAFI",
+    "Elevated plasma PAI-1 (hypofibrinolysis)"
+   ],
+   "answer": 4,
+   "explain": "Metabolic syndrome is accompanied by a procoagulant, hypofibrinolytic state. The most frequently documented abnormality is a high plasma PAI-1 level. (A: PAI-1 is increased, not decreased.) (B: Excess tPA activity with bleeding isn't described.) (C: FXIII deficiency is unrelated.) (D: High (not low) TAFI is linked to thrombosis.) Source: Ch 0122, Fibrinolysis and Thrombosis"
+  }
+ ]
+},
 ];
