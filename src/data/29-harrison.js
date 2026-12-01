@@ -19262,4 +19262,3516 @@ const HARRISON_TOPICS = [
   }
  ]
 },
+{
+ "id": "harrison-ch0135-infectious-arthritis",
+ "name": "Infectious Arthritis (Harrison Ch 135)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 135: Infectious Arthritis.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "Synovial WBC typical of acute bacterial arthritis?",
+   "back": "~100,000/uL (25,000-250,000) with >90% neutrophils"
+  },
+  {
+   "front": "Synovial WBC in crystal/RA vs mycobacterial/fungal arthritis?",
+   "back": "Crystal/RA <30,000-50,000; mycobacterial/fungal 10,000-30,000 with 50-70% PMNs"
+  },
+  {
+   "front": "Normal synovial fluid cell count?",
+   "back": "<180 cells/uL, mostly mononuclear"
+  },
+  {
+   "front": "Why examine septic joint fluid for crystals?",
+   "back": "Gout/pseudogout mimic infection and can coexist"
+  },
+  {
+   "front": "Serum procalcitonin in septic arthritis?",
+   "back": "Only ~50% sensitive; don't use to rule out infection"
+  },
+  {
+   "front": "How fast does septic arthritis destroy cartilage?",
+   "back": "Degradation begins within 48 h"
+  },
+  {
+   "front": "Septic arthritis organisms in children <5 years?",
+   "back": "S. aureus, group A strep, Kingella kingae"
+  },
+  {
+   "front": "Septic arthritis organisms in infants?",
+   "back": "Group B strep, gram-negative enteric bacilli, S. aureus"
+  },
+  {
+   "front": "Most common septic arthritis organism in young adults/adolescents?",
+   "back": "Neisseria gonorrhoeae"
+  },
+  {
+   "front": "Most common nongonococcal septic arthritis organism in adults?",
+   "back": "S. aureus (including MRSA)"
+  },
+  {
+   "front": "Coagulase-negative staph septic arthritis setting?",
+   "back": "Prosthetic joints or after arthroscopy"
+  },
+  {
+   "front": "Patients with highest incidence of septic arthritis?",
+   "back": "Rheumatoid arthritis (mostly S. aureus); often polyarticular, mimics flare"
+  },
+  {
+   "front": "Arthritis with primary immunoglobulin deficiency?",
+   "back": "Mycoplasma arthritis; treat promptly with tetracycline + IVIG"
+  },
+  {
+   "front": "Joint distribution of nongonococcal septic arthritis?",
+   "back": "~90% monoarticular; knee > hip > shoulder, wrist, elbow"
+  },
+  {
+   "front": "Septic arthritis sites in IV drug users?",
+   "back": "Spine, sacroiliac and sternoclavicular joints"
+  },
+  {
+   "front": "Exam distinguishing septic arthritis from cellulitis/bursitis?",
+   "back": "Septic joint: circumferential swelling and loss of passive motion; cellulitis/bursitis preserve passive ROM"
+  },
+  {
+   "front": "Radiographic sign of advanced septic arthritis?",
+   "back": "Joint-space narrowing and bony erosions (poor prognosis)"
+  },
+  {
+   "front": "Blood culture yield in S. aureus septic arthritis?",
+   "back": "50-70%"
+  },
+  {
+   "front": "Empiric therapy for GPC on synovial Gram stain?",
+   "back": "IV vancomycin (cefazolin/oxacillin/nafcillin if MRSA unlikely)"
+  },
+  {
+   "front": "Empiric therapy for GNB on synovial Gram stain?",
+   "back": "Ceftriaxone/cefotaxime; cefepime or ceftazidime if Pseudomonas risk"
+  },
+  {
+   "front": "Are intra-articular antibiotics needed?",
+   "back": "No; IV antibiotics reach adequate synovial levels"
+  },
+  {
+   "front": "Duration for staphylococcal septic arthritis?",
+   "back": "4 weeks (IV 7-14 d then oral if no endocarditis)"
+  },
+  {
+   "front": "Duration for streptococcal/pneumococcal septic arthritis?",
+   "back": "2 weeks (penicillin G if susceptible)"
+  },
+  {
+   "front": "Drainage approach for septic knee vs hip?",
+   "back": "Knee: needle aspiration (arthroscopy if fails); hip: arthrotomy, especially children"
+  },
+  {
+   "front": "Mobility in septic arthritis?",
+   "back": "No immobilization beyond pain control; avoid weight bearing; frequent passive motion"
+  },
+  {
+   "front": "Risk factors for disseminated gonococcal infection?",
+   "back": "Female (menses, pregnancy), terminal complement deficiency, eculizumab"
+  },
+  {
+   "front": "DGI arthritis-dermatitis features?",
+   "back": "Fever, tenosynovitis, migratory arthritis, few hemorrhagic pustules on extensor distal limbs"
+  },
+  {
+   "front": "DGI culture yield?",
+   "back": "Synovial cultures negative; blood <45%; culture/NAAT mucosal sites"
+  },
+  {
+   "front": "True gonococcal septic arthritis features?",
+   "back": "Follows DGI; single joint; WBC >50,000; synovial culture <40%; blood cultures negative"
+  },
+  {
+   "front": "Clinical clue supporting DGI when cultures negative?",
+   "back": "Dramatic improvement within 12-24 h of antibiotics"
+  },
+  {
+   "front": "DGI treatment?",
+   "back": "Ceftriaxone 1 g IV/IM daily, complete 7 days; doxycycline if chlamydia not excluded; treat partners"
+  },
+  {
+   "front": "Gonococcal culture medium?",
+   "back": "Thayer-Martin agar in 5% CO2"
+  },
+  {
+   "front": "Patterns of untreated Lyme arthritis?",
+   "back": "50% intermittent large-joint mono/oligoarthritis; 20% arthralgias; 10% chronic erosive synovitis"
+  },
+  {
+   "front": "Lyme arthritis diagnosis?",
+   "back": "IgG serology >90% positive; synovial PCR 85%"
+  },
+  {
+   "front": "Lyme arthritis treatment?",
+   "back": "Doxycycline or amoxicillin 28 days, or ceftriaxone 2-4 wk"
+  },
+  {
+   "front": "Refractory Lyme arthritis after antibiotics?",
+   "back": "Anti-inflammatories or synovectomy; associated with HLA-DR4 and OspA reactivity"
+  },
+  {
+   "front": "Clutton's joints?",
+   "back": "Late congenital syphilis (age 8-15): painless effusions of knees/elbows"
+  },
+  {
+   "front": "Parrot's pseudoparalysis?",
+   "back": "Early congenital syphilis osteochondritis with limb immobility"
+  },
+  {
+   "front": "Charcot joint in syphilis?",
+   "back": "Tertiary (tabes dorsalis) sensory loss; penicillin doesn't help"
+  },
+  {
+   "front": "Tuberculous arthritis joints and course?",
+   "back": "Chronic monoarthritis of hips, knees, ankles over months-years; half have systemic symptoms"
+  },
+  {
+   "front": "Tuberculous arthritis diagnostic yield?",
+   "back": "Fluid AFB smear <1/3, culture 80%; synovial biopsy culture ~90% with granulomas"
+  },
+  {
+   "front": "Poncet's disease?",
+   "back": "Reactive symmetric polyarthritis in visceral/disseminated TB; no mycobacteria in joint"
+  },
+  {
+   "front": "Atypical mycobacterial arthritis?",
+   "back": "Small joints, tendon sheaths after water/soil trauma (M. marinum etc.); biopsy and culture"
+  },
+  {
+   "front": "Sporotrichosis arthritis risk?",
+   "back": "Gardeners, sphagnum moss; men; polyarticular in alcoholics"
+  },
+  {
+   "front": "Fungal arthritis outbreak from contaminated steroid injections?",
+   "back": "Exserohilum rostratum (methylprednisolone, 2012)"
+  },
+  {
+   "front": "Fungal prosthetic joint infection management?",
+   "back": "Remove all prosthetic material plus antifungal"
+  },
+  {
+   "front": "Parvovirus B19 arthritis?",
+   "back": "Small-joint polyarthritis in ~60% of women (10% children); resolves in weeks"
+  },
+  {
+   "front": "Hepatitis B arthritis?",
+   "back": "Serum sickness-like rash, urticaria, arthritis ~2 wk before jaundice; resolves with jaundice"
+  },
+  {
+   "front": "Rubella arthritis?",
+   "back": "Women; within 3 days of rash or 2-6 wk after vaccine; fingers, wrists, knees"
+  },
+  {
+   "front": "Organisms triggering reactive arthritis?",
+   "back": "Yersinia, Shigella, Campylobacter, C. difficile, Salmonella; chlamydial urethritis"
+  },
+  {
+   "front": "Reactive arthritis pattern?",
+   "back": "Asymmetric oligoarthritis of knees, ankles, feet; dactylitis, enthesitis, conjunctivitis; HLA-B27"
+  },
+  {
+   "front": "Reactive arthritis treatment and course?",
+   "back": "NSAIDs; most recover in 6 months; recurrent after chlamydia"
+  },
+  {
+   "front": "Poststreptococcal reactive arthritis vs acute rheumatic fever?",
+   "back": "Not migratory, lasts >3 weeks, poor aspirin response"
+  },
+  {
+   "front": "Prosthetic joint infection incidence?",
+   "back": "0.5-2%; knee > hip; mostly perioperative"
+  },
+  {
+   "front": "Indolent PJI organisms and presentation?",
+   "back": "CoNS, Cutibacterium, enterococci, diphtheroids; chronic pain, loosening, raised ESR/CRP"
+  },
+  {
+   "front": "Technique improving PJI culture yield?",
+   "back": "Sonication of explanted prosthesis (disrupts biofilm)"
+  },
+  {
+   "front": "Standard PJI treatment?",
+   "back": "Remove prosthesis, IV antibiotics 4-6 wk, delayed reimplantation"
+  },
+  {
+   "front": "When can a prosthesis be retained?",
+   "back": "Early strep infection without loosening with prompt drainage; short-duration staph with rifampin combination 3-6 mo"
+  },
+  {
+   "front": "Why rifampin in staphylococcal PJI?",
+   "back": "Kills organisms adherent to foreign material and in stationary phase"
+  },
+  {
+   "front": "Antibiotic prophylaxis before dental work with prosthetic joint?",
+   "back": "Not routinely recommended (ADA/AAOS)"
+  },
+  {
+   "front": "Urologic procedure prophylaxis with prosthetic joint?",
+   "back": "Only high bacteremia-risk procedures (lithotripsy, bowel segments), especially immunocompromised"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 67-year-old man with rheumatoid arthritis on prednisone has 2 days of a hot, swollen right knee. He is afebrile. Arthrocentesis shows 85,000 WBC/μL with 94% neutrophils and gram-positive cocci in clusters on Gram stain; no crystals. MRSA is common locally. Which of the following is the most appropriate management?",
+   "options": [
+    "IV vancomycin plus joint drainage",
+    "Intra-articular glucocorticoid injection",
+    "Oral cephalexin and outpatient follow-up",
+    "Intra-articular vancomycin injection",
+    "Colchicine and repeat aspiration in 1 week"
+   ],
+   "answer": 0,
+   "explain": "GPC on synovial Gram stain should prompt empirical IV vancomycin where MRSA is common. Timely drainage is required, and RA patients have the highest incidence of septic arthritis (most often S. aureus). Fever is frequently absent with RA or steroids. (B: Steroids would worsen the infection.) (C: Oral therapy is inadequate initially.) (D: Intra-articular antibiotics aren't needed.) (E: There are no crystals; this is infection.) Source: Ch 0135, Treatment: Nongonococcal Bacterial Arthritis; Epidemiology"
+  },
+  {
+   "q": "A 22-year-old woman has fever, migratory pain in her wrists and ankles, tenosynovitis of the dorsum of the hand, and a few hemorrhagic pustules on her distal extremities. Her period began 3 days ago. Synovial fluid culture is negative. Which test is most likely to identify the organism?",
+   "options": [
+    "Synovial fluid Gram stain",
+    "Antistreptolysin O titer",
+    "NAAT or culture of cervical, rectal and pharyngeal specimens",
+    "Rheumatoid factor",
+    "Lyme serology"
+   ],
+   "answer": 2,
+   "explain": "In DGI, synovial cultures are consistently negative and blood cultures are positive in <45%. Specimens from potentially infected mucosal sites (culture or NAAT) are most likely to yield the organism. (A: The gonococcus is rarely seen on synovial smears.) (B: ASO tests for strep.) (D: RF doesn't identify an organism.) (E: The picture isn't Lyme.) Source: Ch 0135, Gonococcal Arthritis — Clinical Manifestations and Laboratory Findings"
+  },
+  {
+   "q": "In the patient from Question 2, which initial regimen is most appropriate?",
+   "options": [
+    "Oral penicillin V for 10 days",
+    "Ceftriaxone 1 g IV daily, plus doxycycline if chlamydia hasn't been excluded",
+    "Vancomycin for 4 weeks",
+    "Azithromycin 1 g once",
+    "Arthroscopic lavage and NSAIDs alone"
+   ],
+   "answer": 1,
+   "explain": "DGI is treated initially with ceftriaxone 1 g IV/IM daily, completing 7 days once improving. CDC recommends doxycycline 100 mg bid × 7 days when chlamydia hasn't been excluded. (A: Oral penicillin risks resistance.) (C: Vancomycin is the wrong drug.) (D: A single azithromycin dose is inadequate.) (E: DGI needs antibiotics.) Source: Ch 0135, Treatment: Gonococcal Arthritis"
+  },
+  {
+   "q": "A 34-year-old man who injects drugs has fever and a painful, swollen area over his left sternoclavicular joint. Which statement about septic arthritis in people who inject drugs is most accurate?",
+   "options": [
+    "Infection of the knee is far more common than any axial site",
+    "Coagulase-negative staphylococci are the most common pathogens",
+    "The disease is typically polyarticular",
+    "Fungal infection is never seen",
+    "Spine, sacroiliac and sternoclavicular joints are involved more often than in other patients"
+   ],
+   "answer": 4,
+   "explain": "Among IV drug users, infections of the spine, sacroiliac and sternoclavicular joints are more common than infections of the appendicular skeleton. They acquire staph, strep, Pseudomonas and other gram-negatives (and Candida). (A: Axial sites are relatively more common in IVDU.) (B: CoNS is unusual except with prostheses.) (C: Polyarticular disease is typical of RA.) (D: Candida does occur in IVDU.) Source: Ch 0135, Clinical Manifestations; Fungal Arthritis"
+  },
+  {
+   "q": "A 6-year-old girl has fever and refuses to bear weight on her right leg. Ultrasound shows a hip effusion, and aspirate shows 120,000 WBC/μL with 95% neutrophils. Which drainage approach is preferred?",
+   "options": [
+    "Single needle aspiration only",
+    "Antibiotics alone without drainage",
+    "Open arthrotomy",
+    "Immobilization in a spica cast for 6 weeks",
+    "Intra-articular antibiotic instillation"
+   ],
+   "answer": 2,
+   "explain": "Septic arthritis of the hip is best managed with arthrotomy, particularly in young children, in whom infection threatens the femoral head. (A: Needle aspiration is adequate for accessible joints like the knee.) (B: Drainage is required.) (D: Immobilization isn't indicated beyond pain control.) (E: Intra-articular antibiotics aren't needed.) Source: Ch 0135, Treatment: Nongonococcal Bacterial Arthritis"
+  },
+  {
+   "q": "A 41-year-old man from Connecticut has had intermittent swelling of his right knee for 6 months. Each episode lasts weeks. He recalls a rash last summer. IgG Western blot for Borrelia burgdorferi is positive. Which of the following is the most appropriate treatment?",
+   "options": [
+    "Oral doxycycline for 28 days",
+    "Intra-articular glucocorticoids",
+    "Oral doxycycline for 7 days",
+    "IV vancomycin for 6 weeks",
+    "Arthroscopic synovectomy as first-line therapy"
+   ],
+   "answer": 0,
+   "explain": "Lyme arthritis responds to oral doxycycline (or amoxicillin) for 28 days, or ceftriaxone for 2–4 weeks. Synovectomy or anti-inflammatories are reserved for failure after 2 months of oral or 1 month of IV therapy. (B: Steroids are inappropriate first-line.) (C: 7 days is too short.) (D: Vancomycin is the wrong drug.) (E: Synovectomy is for refractory disease.) Source: Ch 0135, Treatment: Lyme Arthritis"
+  },
+  {
+   "q": "A 58-year-old woman had a total knee arthroplasty 2 years ago. She has 8 months of increasing knee pain without fever. ESR and CRP are elevated, and a radiograph shows loosening of the prosthesis. Which organism is most likely?",
+   "options": [
+    "Streptococcus pyogenes",
+    "Coagulase-negative staphylococci or Cutibacterium",
+    "Neisseria gonorrhoeae",
+    "Escherichia coli",
+    "Pasteurella multocida"
+   ],
+   "answer": 1,
+   "explain": "Indolent PJI with months of pain, no fever, elevated inflammatory markers and loosening is caused by less virulent organisms (CoNS, Cutibacterium, enterococci, diphtheroids), usually acquired at implantation. (A: S. pyogenes causes acute presentations.) (C: The gonococcus isn't a PJI pathogen.) (D: E. coli causes acute presentations.) (E: Pasteurella requires a bite.) Source: Ch 0135, Infections in Prosthetic Joints"
+  },
+  {
+   "q": "A 70-year-old man with a total hip replacement asks whether he needs antibiotics before a routine dental cleaning. Which of the following is the most appropriate response?",
+   "options": [
+    "Amoxicillin 2 g 1 hour before every dental visit",
+    "Clindamycin before dental work",
+    "Prophylaxis only for the first 2 years after surgery",
+    "Antibiotic prophylaxis isn't routinely recommended for dental procedures in patients with prosthetic joints",
+    "Lifelong daily suppressive antibiotics"
+   ],
+   "answer": 3,
+   "explain": "Prophylaxis for hematogenous PJI after dental procedures hasn't been shown to work, and oral flora rarely cause PJI. The ADA and AAOS don't recommend routine prophylaxis. (A: Routine amoxicillin isn't recommended.) (B: Clindamycin isn't recommended.) (C: There is no 2-year window.) (E: Suppression isn't indicated.) Source: Ch 0135, Prevention (prosthetic joints)"
+  },
+  {
+   "q": "A 26-year-old man develops painful, asymmetric swelling of his left knee and right ankle, heel pain and conjunctivitis 3 weeks after a bout of bloody diarrhea from Campylobacter. Synovial fluid cultures are negative. Which of the following is the most appropriate management?",
+   "options": [
+    "IV ceftriaxone for 2 weeks",
+    "Arthrotomy",
+    "Prolonged ciprofloxacin for 3 months as standard care",
+    "Intravenous immunoglobulin",
+    "NSAIDs for symptom relief"
+   ],
+   "answer": 4,
+   "explain": "Reactive arthritis after enteric infection (Campylobacter, Shigella, Yersinia, Salmonella, C. difficile) causes asymmetric oligoarthritis with enthesitis and conjunctivitis. NSAIDs relieve symptoms; prolonged antibiotics are controversial. Most recover within 6 months. (A: The joint isn't infected.) (B: The joint isn't infected.) (C: Prolonged antibiotics aren't standard.) (D: IVIG has no role.) Source: Ch 0135, Postinfectious or Reactive Arthritis"
+  },
+  {
+   "q": "A 50-year-old woman develops symmetric pain and stiffness of the small joints of her hands 1 week after her child had erythema infectiosum (\"slapped cheek\"). Which organism is most likely responsible?",
+   "options": [
+    "Parvovirus B19",
+    "Hepatitis C virus",
+    "Rubella virus",
+    "Borrelia burgdorferi",
+    "Group A Streptococcus"
+   ],
+   "answer": 0,
+   "explain": "About 60% of women develop small-joint polyarthritis or arthralgia after parvovirus B19 (the cause of erythema infectiosum). It usually resolves within weeks. (B: HCV is chronic and not linked to the child's illness.) (C: Rubella follows its own rash or vaccine.) (D: Lyme doesn't fit.) (E: Group A strep doesn't fit.) Source: Ch 0135, Viral Arthritis"
+  },
+  {
+   "q": "A 45-year-old man has a 2-year history of progressive swelling and pain in his right knee, with weight loss in recent months. Synovial fluid shows 20,000 WBC/μL with 50% neutrophils; AFB smear and routine cultures are negative. His chest radiograph is normal. Which test is most likely to establish the diagnosis?",
+   "options": [
+    "Repeat synovial fluid AFB smear",
+    "Synovial biopsy for histology and mycobacterial culture",
+    "Serum procalcitonin",
+    "Interferon-γ release assay alone",
+    "MRI of the knee"
+   ],
+   "answer": 1,
+   "explain": "In tuberculous arthritis, synovial fluid AFB smears are positive in fewer than one-third and cultures in 80%. Synovial biopsy culture is positive in ~90% and shows granulomas. Coexisting pulmonary TB is unusual. (A: Repeat smears have low yield.) (C: Procalcitonin is nonspecific.) (D: An IGRA can't confirm joint disease.) (E: MRI lacks specificity.) Source: Ch 0135, Mycobacterial Arthritis"
+  },
+  {
+   "q": "A 30-year-old woman with paroxysmal nocturnal hemoglobinuria on eculizumab develops fever, a pustular rash and tenosynovitis. Which organism is she at particular risk for?",
+   "options": [
+    "Staphylococcus aureus",
+    "Mycoplasma hominis",
+    "Kingella kingae",
+    "Neisseria gonorrhoeae",
+    "Borrelia burgdorferi"
+   ],
+   "answer": 3,
+   "explain": "Terminal complement deficiency predisposes to recurrent neisserial bacteremia, and eculizumab (anti-C5) has been associated with disseminated gonococcal infection. (A: These pathogens aren't linked to complement blockade here.) (B: Mycoplasma arthritis is linked to immunoglobulin deficiency.) (C: Kingella affects young children.) (E: These pathogens aren't linked to complement blockade here.) Source: Ch 0135, Gonococcal Arthritis — Epidemiology"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0136-osteomyelitis",
+ "name": "Osteomyelitis (Harrison Ch 136)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 136: Osteomyelitis.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "Three mechanisms of osteomyelitis?",
+   "back": "Hematogenous; contiguous after trauma/surgery; vascular insufficiency/neuropathy (diabetic foot)"
+  },
+  {
+   "front": "Hematogenous osteomyelitis site in children vs adults?",
+   "back": "Children: long bones; adults: vertebral column"
+  },
+  {
+   "front": "What distinguishes acute from chronic osteomyelitis for management?",
+   "back": "Bone necrosis (sequestra): acute without necrosis -> antibiotics alone; chronic -> debridement + antibiotics"
+  },
+  {
+   "front": "Pathogenesis of vertebral osteomyelitis in adults?",
+   "back": "Avascular disk; seeding of endplates via segmental arteries, then spread into disk"
+  },
+  {
+   "front": "Most common primary foci for vertebral osteomyelitis?",
+   "back": "Urinary tract, skin/soft tissue, IV catheter sites, endocarditis (found in only half)"
+  },
+  {
+   "front": "Endocarditis frequency in vertebral osteomyelitis?",
+   "back": "~10% overall; ~half when due to viridans streptococci"
+  },
+  {
+   "front": "Acute vertebral osteomyelitis microbiology?",
+   "back": "S. aureus 40-50%, strep 12%, gram-negatives 20% (E. coli 9%, Pseudomonas 6%)"
+  },
+  {
+   "front": "Subacute vertebral osteomyelitis causes?",
+   "back": "M. tuberculosis, Brucella (endemic areas), viridans strep (endocarditis)"
+  },
+  {
+   "front": "Candida vertebral osteomyelitis risk?",
+   "back": "IV drug users with nonsterile paraphernalia; diagnosis often delayed"
+  },
+  {
+   "front": "Vertebral osteomyelitis symptoms?",
+   "back": "Back pain >85%; fever only ~half; neurologic deficit ~1/3"
+  },
+  {
+   "front": "Spinal level distribution in pyogenic vs TB osteomyelitis?",
+   "back": "Pyogenic: lumbar 60%, thoracic 30%, cervical 10%; TB: thoracic in two-thirds"
+  },
+  {
+   "front": "Main cause of neurologic deficit in vertebral osteomyelitis?",
+   "back": "Spinal epidural abscess"
+  },
+  {
+   "front": "Early vs late implant-associated spine infection?",
+   "back": "Early <=30 d: S. aureus, wound issues, fever; late >30 d: CoNS/C. acnes, rare fever, sinus tract 1/4"
+  },
+  {
+   "front": "ESR/CRP sensitivity in vertebral osteomyelitis?",
+   "back": "ESR 98%, CRP 100%: useful to exclude; WBC only 65%"
+  },
+  {
+   "front": "Antibiotic timing in stable vertebral osteomyelitis?",
+   "back": "Withhold until pathogen identified (blood culture or biopsy) unless septic"
+  },
+  {
+   "front": "Next step if blood cultures negative in vertebral osteomyelitis?",
+   "back": "CT-guided or open biopsy for aerobic, anaerobic, fungal culture and histology (+ TB/Brucella if subacute)"
+  },
+  {
+   "front": "Gold standard imaging for vertebral osteomyelitis?",
+   "back": "MRI (urgently with neurologic impairment); FDG-PET if MRI contraindicated"
+  },
+  {
+   "front": "Most common MRI mimic of vertebral osteomyelitis?",
+   "back": "Erosive osteochondrosis"
+  },
+  {
+   "front": "Is IV therapy required for osteomyelitis?",
+   "back": "No; oral noninferior if bioavailable, effective, gut working (short IV beta-lactam may limit quinolone resistance)"
+  },
+  {
+   "front": "Duration for pyogenic vertebral osteomyelitis?",
+   "back": "6 weeks (= 12 weeks); longer for undrained abscess or spinal implants"
+  },
+  {
+   "front": "Role of follow-up MRI in vertebral osteomyelitis?",
+   "back": "Only for pyogenic complications; correlates poorly with healing"
+  },
+  {
+   "front": "Management of early (<=30 d) spinal implant infection?",
+   "back": "Debridement, implant retention, 3 months antibiotics"
+  },
+  {
+   "front": "Management of late (>30 d) spinal implant infection?",
+   "back": "Implant removal plus 6 weeks antibiotics"
+  },
+  {
+   "front": "Epidural abscess frequency in vertebral osteomyelitis?",
+   "back": "15-20%; cervical 30% vs lumbar 12%"
+  },
+  {
+   "front": "Persistent back pain with normal CRP after vertebral osteomyelitis?",
+   "back": "Mechanical complication (osteonecrosis, instability) -> orthopedic surgeon"
+  },
+  {
+   "front": "MSSA osteomyelitis regimen without implant?",
+   "back": "Nafcillin/oxacillin IV then rifampin + levofloxacin PO; total 6 weeks"
+  },
+  {
+   "front": "MRSA osteomyelitis regimen?",
+   "back": "Vancomycin (trough 15-20) or daptomycin 8-10 mg/kg then rifampin + levofloxacin, TMP-SMX or fusidic acid"
+  },
+  {
+   "front": "Pseudomonas osteomyelitis regimen?",
+   "back": "Cefepime/ceftazidime or pip-tazo (+/- aminoglycoside) 2-4 wk then ciprofloxacin"
+  },
+  {
+   "front": "Why start ciprofloxacin only after a beta-lactam in Pseudomonas osteomyelitis?",
+   "back": "Heavy bacterial load raises risk of quinolone resistance"
+  },
+  {
+   "front": "Quinolone-resistant/ESBL Enterobacteriaceae osteomyelitis?",
+   "back": "Carbapenem (imipenem or meropenem)"
+  },
+  {
+   "front": "Infection risk after closed vs open fracture fixation?",
+   "back": "Closed <1%; open 2-30%"
+  },
+  {
+   "front": "Organisms in osteomyelitis after open fracture?",
+   "back": "Gram-negative bacilli or polymicrobial"
+  },
+  {
+   "front": "Second most common cause of implant-associated osteomyelitis?",
+   "back": "Coagulase-negative staphylococci (after S. aureus)"
+  },
+  {
+   "front": "Fracture-fixation infection timing categories?",
+   "back": "Early <3 wk, delayed 3-10 wk, late (chronic)"
+  },
+  {
+   "front": "Brodie's abscess?",
+   "back": "Subacute osteomyelitis of tibia/femur in young males; pain 98%, median 3-month diagnostic delay"
+  },
+  {
+   "front": "Three-phase bone scan after surgery?",
+   "back": "Not useful for at least 1 year (remodeling)"
+  },
+  {
+   "front": "Clue to implant infection after fixation?",
+   "back": "CRP fails to normalize or rises after initial fall"
+  },
+  {
+   "front": "Acute hematogenous long-bone osteomyelitis treatment?",
+   "back": "4-6 weeks antibiotics; no surgery if no sequestra/implant and good soft tissue"
+  },
+  {
+   "front": "Fracture-fixation implant retention success by timing?",
+   "back": "Early 86-100%, delayed 82-89%, late 67%"
+  },
+  {
+   "front": "Early staph implant infection cure with quinolone + rifampin?",
+   "back": ">90%; rifampin active on biofilms <=3 weeks old; total 3 months"
+  },
+  {
+   "front": "Rifampin-resistant staph fracture-device infection?",
+   "back": "Remove hardware after fracture consolidation; suppress until then"
+  },
+  {
+   "front": "Why must rifampin be combined?",
+   "back": "Rapid emergence of resistance"
+  },
+  {
+   "front": "PJI risk by joint (first 2 years)?",
+   "back": "Hip/knee 0.3-1.5%; ankle/elbow 4-10%"
+  },
+  {
+   "front": "PJI risk during S. aureus bacteremia?",
+   "back": "30-40%"
+  },
+  {
+   "front": "PJI microbiology?",
+   "back": "Staph 50-70%, strep 6-10%, GNB 4-10%; C. acnes up to 1/3 of shoulder PJI"
+  },
+  {
+   "front": "Therapeutic PJI classification?",
+   "back": "Acute hematogenous (<3 wk symptoms), early postinterventional (<1 mo), chronic (>3 wk)"
+  },
+  {
+   "front": "Synovial WBC thresholds for PJI?",
+   "back": "Knee >1700/uL; hip >4200/uL"
+  },
+  {
+   "front": "Alpha-defensin in PJI?",
+   "back": "Highly specific (confirm), limited sensitivity and expensive (not for screening)"
+  },
+  {
+   "front": "Intraoperative sampling for PJI?",
+   "back": "At least 3, optimally 6 tissue samples; sonicate removed hardware"
+  },
+  {
+   "front": "FDG-PET/CT role in PJI?",
+   "back": "Good sensitivity, low specificity: only for excluding PJI"
+  },
+  {
+   "front": "Four curative surgical options for PJI?",
+   "back": "DAIR, one-stage exchange, two-stage exchange, removal without replacement"
+  },
+  {
+   "front": "Conditions for successful DAIR (>80%)?",
+   "back": "Acute infection, stable implant, organism susceptible to biofilm-active drug, good soft tissue"
+  },
+  {
+   "front": "Biofilm-active drugs for staph and gram-negatives?",
+   "back": "Rifampin (staph) and fluoroquinolones (gram-negatives)"
+  },
+  {
+   "front": "Poststernotomy osteomyelitis risk factors?",
+   "back": "Diabetes, obesity, CKD, emergency surgery, bilateral IMA grafts, re-exploration for bleeding"
+  },
+  {
+   "front": "Poststernotomy osteomyelitis organisms?",
+   "back": "CoNS 40-60%, S. aureus 10-20%, GNB 5-15%, C. acnes 2-10%"
+  },
+  {
+   "front": "Mediastinitis frequency with sternal osteomyelitis?",
+   "back": "10-30%"
+  },
+  {
+   "front": "Sampling in sternal wound infection?",
+   "back": "At least 3 deep biopsies; superficial swabs mislead"
+  },
+  {
+   "front": "Duration for sternal osteomyelitis with vs without wires?",
+   "back": "6 weeks without hardware; 3 months with retained wires"
+  },
+  {
+   "front": "Hematogenous sternal osteomyelitis special organisms?",
+   "back": "Pseudomonas (IVDU), Salmonella (sickle cell), TB (endemic, after blunt trauma)"
+  },
+  {
+   "front": "Surgery in primary vs secondary sternal osteomyelitis?",
+   "back": "Primary usually no surgery; secondary always debridement"
+  },
+  {
+   "front": "Diabetic foot ulcer and osteomyelitis rates?",
+   "back": "34% of diabetics get ulcer; 5%/yr progress to osteomyelitis"
+  },
+  {
+   "front": "Probe-to-bone test value?",
+   "back": "PPV ~90% in high pretest probability"
+  },
+  {
+   "front": "Imaging for diabetic foot osteomyelitis with low pretest probability?",
+   "back": "MRI (sensitivity 80-100%, specificity 80-90%)"
+  },
+  {
+   "front": "Swab vs bone culture in diabetic foot?",
+   "back": "Correlation poor; base therapy on bone biopsy culture"
+  },
+  {
+   "front": "Organisms selected by prior antibiotics in diabetic foot?",
+   "back": "Pseudomonas, MRSA, enterococci"
+  },
+  {
+   "front": "Empiric diabetic foot infection therapy without recent antibiotics?",
+   "back": "Gram-positive coverage (clindamycin, ampicillin-sulbactam)"
+  },
+  {
+   "front": "Empiric diabetic foot therapy with antibiotics in past month?",
+   "back": "Add gram-negative coverage (clindamycin + fluoroquinolone)"
+  },
+  {
+   "front": "Pseudomonas risk factors in diabetic foot?",
+   "back": "Prior colonization, warm climate, frequent foot exposure to water"
+  },
+  {
+   "front": "Diabetic foot osteomyelitis duration?",
+   "back": "No resection: 6 wk = 12 wk; after debridement 3 wk noninferior to 6; residual bone 4-6 wk"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 72-year-old man has 5 weeks of worsening lumbar back pain with a temperature of 37.8°C. CRP is 86 mg/L. MRI shows L3–L4 spondylodiscitis without abscess or neurologic findings. Two sets of blood cultures are negative and he hasn't received antibiotics. He is hemodynamically stable. Which of the following is the most appropriate next step?",
+   "options": [
+    "Empirical vancomycin plus cefepime for 6 weeks",
+    "Surgical debridement and fusion",
+    "Repeat MRI in 4 weeks",
+    "CT-guided biopsy of the disk space for culture and histology before starting antibiotics",
+    "Oral NSAIDs and physical therapy"
+   ],
+   "answer": 3,
+   "explain": "In stable patients without sepsis, antibiotics should be withheld until a pathogen is identified. With negative blood cultures, CT-guided (or open) biopsy is needed for culture and histopathology. (A: Empirical therapy reduces the yield and isn't needed in a stable patient.) (B: Acute hematogenous vertebral osteomyelitis rarely needs surgery.) (C: Repeat imaging delays the diagnosis.) (E: The infection needs treatment.) Source: Ch 0136, Vertebral Osteomyelitis — Diagnosis; Treatment"
+  },
+  {
+   "q": "A 65-year-old woman has pyogenic vertebral osteomyelitis due to MSSA without abscess or implant. She is improving on therapy. What total duration of antibiotics is appropriate?",
+   "options": [
+    "2 weeks",
+    "6 weeks",
+    "12 weeks",
+    "6 months",
+    "Lifelong suppression"
+   ],
+   "answer": 1,
+   "explain": "A randomized trial showed 6 weeks is noninferior to 12 weeks (cure 90.9% in both). Prolonged therapy is reserved for undrained abscesses or spinal implants. (A: 2 weeks is too short.) (C: 12 weeks is unnecessary.) (D: 6 months is unnecessary.) (E: Suppression is unnecessary.) Source: Ch 0136, Treatment: Vertebral Osteomyelitis"
+  },
+  {
+   "q": "A 58-year-old man with known L4 spondylodiscitis on treatment develops new leg weakness and urinary retention. Which of the following is the most appropriate next step?",
+   "options": [
+    "Increase the antibiotic dose and reassess in 48 hours",
+    "Lumbar puncture",
+    "CT-guided disk biopsy",
+    "Bone scan",
+    "Urgent MRI and surgical evaluation for epidural abscess"
+   ],
+   "answer": 4,
+   "explain": "Neurologic deficits in vertebral osteomyelitis are mostly due to spinal epidural abscess, which progresses to bowel/bladder dysfunction and paralysis. MRI should be done expeditiously. (A: Delay risks permanent paralysis.) (B: LP isn't indicated.) (C: Biopsy doesn't address cord compression.) (D: A bone scan doesn't address cord compression.) Source: Ch 0136, Clinical Manifestations; Diagnosis; Complications"
+  },
+  {
+   "q": "A 44-year-old man had posterior spinal instrumentation 3 years ago. He now has 6 months of increasing back pain without fever and a small draining sinus over the incision. Cultures grow Cutibacterium acnes. Which of the following is the most appropriate management?",
+   "options": [
+    "Removal of the implant and about 6 weeks of antibiotics",
+    "Debridement with implant retention and 3 months of antibiotics",
+    "Oral doxycycline alone for 2 weeks",
+    "Observation, since C. acnes is a contaminant",
+    "Fluoroquinolone monotherapy for 6 months with implant retention"
+   ],
+   "answer": 0,
+   "explain": "Late implant-associated spinal infection (>30 days, low-virulence organisms such as C. acnes, often with a sinus tract) requires implant removal and a 6-week course. Retention with 3 months of therapy applies only to early infections (≤30 days). (B: Retention is for early infection.) (C: Short oral therapy fails.) (D: C. acnes is a true pathogen with implants.) (E: Retention fails in late infection.) Source: Ch 0136, Clinical Manifestations; Treatment: Vertebral Osteomyelitis"
+  },
+  {
+   "q": "A 60-year-old man with long-standing diabetes has a chronic plantar ulcer under the first metatarsal head. A sterile metal probe touches bone at the base of the ulcer. Which of the following is the best next step to guide therapy?",
+   "options": [
+    "Superficial wound swab culture",
+    "Three-phase bone scan",
+    "Bone biopsy for culture and histology",
+    "Empirical vancomycin and observation",
+    "Amputation without further testing"
+   ],
+   "answer": 2,
+   "explain": "A positive probe-to-bone test has a PPV of ~90% in high-pretest-probability patients. Swab cultures correlate poorly with bone, so treatment should be based on bone biopsy culture. (A: Swabs mislead.) (B: A bone scan isn't needed and is nonspecific.) (D: Empirical vancomycin may miss gram-negatives.) (E: Debridement and antibiotics avoid amputation in about two-thirds.) Source: Ch 0136, Foot Osteomyelitis — Diagnosis; Treatment"
+  },
+  {
+   "q": "In a diabetic patient with a clinically infected foot ulcer who took ciprofloxacin 2 weeks ago, and who has no Pseudomonas or MRSA risk factors, which empirical regimen is most appropriate while bone cultures are pending?",
+   "options": [
+    "Dicloxacillin alone",
+    "Cephalexin alone",
+    "Vancomycin alone",
+    "Metronidazole alone",
+    "A regimen covering gram-positive cocci and gram-negative bacilli, such as clindamycin plus a fluoroquinolone"
+   ],
+   "answer": 4,
+   "explain": "If the patient received antibiotics within the past month, empirical coverage should include gram-negative bacilli (e.g., clindamycin plus a fluoroquinolone). Without recent antibiotics, gram-positive coverage suffices. (A: Lacks gram-negative coverage.) (B: Lacks gram-negative coverage.) (C: Lacks gram-negative coverage.) (D: Metronidazole covers only anaerobes.) Source: Ch 0136, Treatment: Foot Osteomyelitis"
+  },
+  {
+   "q": "A 66-year-old woman with a total knee replacement placed 5 years ago develops S. aureus bacteremia from a hand cellulitis. Ten days later she has new knee pain. Approximately what proportion of patients with prosthetic joints develop secondary PJI during S. aureus bacteremia?",
+   "options": [
+    "<1%",
+    "3–5%",
+    "10%",
+    "30–40%",
+    ">80%"
+   ],
+   "answer": 3,
+   "explain": "The risk of secondary PJI during S. aureus bacteremia is 30–40%. Hematogenous seeding can occur throughout life, so infections elsewhere should be treated promptly. (A: Underestimates the risk.) (B: Underestimates the risk.) (C: Underestimates the risk.) (E: Overestimates the risk.) Source: Ch 0136, Periprosthetic Joint Infection — Epidemiology"
+  },
+  {
+   "q": "A 70-year-old woman has a painful total hip replacement 14 months after surgery. Hip aspirate shows 6200 leukocytes/μL with 82% neutrophils. Which interpretation is most accurate?",
+   "options": [
+    "The count is below the threshold for hip PJI",
+    "The count is above the hip PJI threshold (~4200/μL) and supports infection",
+    "A synovial count can't be interpreted after arthroplasty",
+    "Only a bone scan can confirm infection at 14 months",
+    "α-Defensin must be normal to confirm infection"
+   ],
+   "answer": 1,
+   "explain": "Synovial cell counts are ~90% sensitive and specific, with thresholds of 1700/μL for knee and 4200/μL for hip PJI. (A: 6200 exceeds the hip threshold.) (C: The count is interpretable.) (D: A bone scan is nonspecific.) (E: α-Defensin is a specific confirmatory test; a normal result isn't required.) Source: Ch 0136, Periprosthetic Joint Infection — Diagnosis"
+  },
+  {
+   "q": "A 69-year-old man develops acute S. aureus (MSSA) infection of a well-fixed total knee replacement 2 years after surgery, with 5 days of symptoms and healthy surrounding soft tissue. The isolate is rifampin-susceptible. Which management offers a good chance of cure with the least invasive approach?",
+   "options": [
+    "Debridement with implant retention, then a rifampin-based combination",
+    "Two-stage exchange with a 6-week antibiotic-free interval",
+    "Oral antibiotics alone without surgery",
+    "Amputation",
+    "Rifampin monotherapy for 3 months"
+   ],
+   "answer": 0,
+   "explain": "Implant retention gives >80% infection-free survival when infection is acute, the implant is stable, the pathogen is susceptible to a biofilm-active agent (rifampin for staph), and soft tissue is healthy. Rifampin must be combined with another drug. (B: Exchange is more invasive than needed.) (C: Antibiotics without surgery only suppress.) (D: Amputation is unwarranted.) (E: Rifampin monotherapy breeds resistance.) Source: Ch 0136, Treatment: Periprosthetic Joint Infection"
+  },
+  {
+   "q": "A 74-year-old man develops fever, sternal pain, purulent discharge and an unstable sternum 3 weeks after CABG with bilateral internal mammary artery grafts. Which organism is most commonly responsible for poststernotomy osteomyelitis?",
+   "options": [
+    "Pseudomonas aeruginosa",
+    "Streptococcus pyogenes",
+    "Coagulase-negative staphylococci",
+    "Salmonella species",
+    "Candida albicans"
+   ],
+   "answer": 2,
+   "explain": "Poststernotomy osteomyelitis is caused by CoNS in 40–60%, S. aureus in 10–20%, GNB in 5–15% and C. acnes in 2–10%. Bilateral IMA grafts are a risk factor. (A: Pseudomonas is linked to hematogenous sternal osteomyelitis in IVDU.) (B: Strep pyogenes isn't a typical cause.) (D: Salmonella is linked to hematogenous disease in sickle cell.) (E: Candida isn't a typical cause.) Source: Ch 0136, Sternal Osteomyelitis — Microbiology"
+  },
+  {
+   "q": "A 19-year-old man has 3 months of localized pain in the distal tibia without trauma. He has a low-grade fever and an elevated CRP. Which diagnosis should be specifically considered and worked up with imaging?",
+   "options": [
+    "Shin splints",
+    "Osgood-Schlatter disease",
+    "Stress fracture only",
+    "Charcot arthropathy",
+    "Brodie abscess"
+   ],
+   "answer": 4,
+   "explain": "Brodie abscess is subacute osteomyelitis, mainly in young males, involving the tibia or femur. It causes pain, swelling, fever and raised inflammatory markers, with a median diagnostic delay of 3 months. Image young patients with unexplained localized pain. (A: Doesn't explain fever and raised CRP.) (B: Doesn't explain fever and raised CRP.) (C: Doesn't explain fever and raised CRP.) (D: Charcot arthropathy requires neuropathy.) Source: Ch 0136, Osteomyelitis in Long Bones — Clinical Manifestations"
+  },
+  {
+   "q": "A 36-year-old man had an open tibial fracture fixed with a plate 2 weeks ago and now has wound erythema and drainage. Cultures grow MSSA susceptible to rifampin and levofloxacin. The plate is stable. Which approach is most appropriate?",
+   "options": [
+    "Immediate removal of the plate and external fixation",
+    "Debridement with plate retention and a rifampin plus fluoroquinolone regimen (after initial IV therapy) for a total of 3 months",
+    "Oral cephalexin for 10 days",
+    "Rifampin monotherapy until the fracture heals",
+    "Hyperbaric oxygen only"
+   ],
+   "answer": 1,
+   "explain": "Stable fixation devices can be retained in early infection (success 86–100%). Fluoroquinolone plus rifampin cures >90% of early staphylococcal implant infections, after a short initial IV β-lactam course, for a total of 3 months. (A: Unnecessary while the plate is stable and infection is early.) (C: 10 days of cephalexin is inadequate.) (D: Rifampin monotherapy breeds resistance.) (E: Hyperbaric oxygen isn't a treatment.) Source: Ch 0136, Treatment: Osteomyelitis in Long Bones; Table 136-2"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0138-acute-infectious-diarrheal-diseases-and-bacterial-food-poisoning",
+ "name": "Acute Infectious Diarrheal Diseases and Bacterial Food Poisoning (Harrison Ch 138)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 138: Acute Infectious Diarrheal Diseases and Bacterial Food Poisoning.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "Enteric pathogens with very low infectious dose (10-100)?",
+   "back": "Shigella, enterohemorrhagic E. coli, Giardia, Entamoeba (person-to-person spread)"
+  },
+  {
+   "front": "Infectious dose of Vibrio cholerae?",
+   "back": "10^5-10^8 organisms"
+  },
+  {
+   "front": "Cholera toxin mechanism?",
+   "back": "B subunit binds GM1; A subunit ADP-ribosylates G protein -> adenylate cyclase -> cAMP -> Cl secretion, less Na absorption"
+  },
+  {
+   "front": "ETEC toxins and second messengers?",
+   "back": "Heat-labile LT (cAMP, like cholera toxin); heat-stable ST (cGMP)"
+  },
+  {
+   "front": "Cytotoxin-producing enteric pathogens?",
+   "back": "Shigella dysenteriae type 1, Shiga toxin E. coli, V. parahaemolyticus, C. difficile"
+  },
+  {
+   "front": "Organisms causing enteric fever by penetrating Peyer patches?",
+   "back": "Salmonella Typhi and Yersinia enterocolitica"
+  },
+  {
+   "front": "Enteric fever features?",
+   "back": "Fever, headache, relative bradycardia, abdominal pain, splenomegaly, leukopenia"
+  },
+  {
+   "front": "Acid-stable enteric pathogens?",
+   "back": "Shigella and rotavirus"
+  },
+  {
+   "front": "Antimotility agents in Shigella and opioids in Salmonella?",
+   "back": "Lomotil prolongs fever/shedding in Shigella; opioids increase Salmonella bacteremia"
+  },
+  {
+   "front": "Blood group associated with diarrheal susceptibility?",
+   "back": "Group O: cholera, Shigella, E. coli O157, norovirus"
+  },
+  {
+   "front": "Enteric infections with cell-mediated immune defects?",
+   "back": "Salmonella, Listeria, Cryptosporidium"
+  },
+  {
+   "front": "Enteric infections with hypogammaglobulinemia?",
+   "back": "C. difficile, Giardia, chronic norovirus"
+  },
+  {
+   "front": "Noninflammatory diarrhea features and site?",
+   "back": "Proximal small bowel enterotoxin; watery, no fecal leukocytes, little lactoferrin"
+  },
+  {
+   "front": "Inflammatory diarrhea features and site?",
+   "back": "Colon/distal small bowel; dysentery, fecal PMNs, high lactoferrin"
+  },
+  {
+   "front": "Definition of diarrhea and chronic diarrhea?",
+   "back": ">=3 loose stools in 24 h; >2 weeks = chronic"
+  },
+  {
+   "front": "Bloody stool without fecal leukocytes suggests?",
+   "back": "Shiga toxin-producing enterohemorrhagic E. coli"
+  },
+  {
+   "front": "Appendicitis-like syndrome with diarrhea?",
+   "back": "Yersinia enterocolitica (culture with cold enrichment)"
+  },
+  {
+   "front": "Best way to find a common food source?",
+   "back": "Ask whether anyone else is sick"
+  },
+  {
+   "front": "Signs of moderate dehydration?",
+   "back": "Orthostatic hypotension, skin tenting, sunken eyes/fontanelle"
+  },
+  {
+   "front": "Fecal lactoferrin vs fecal leukocytes?",
+   "back": "Lactoferrin more sensitive marker of inflammatory diarrhea"
+  },
+  {
+   "front": "Postdiarrheal complications?",
+   "back": "Chronic diarrhea, IBD flare, IBS (~10% of travelers), reactive arthritis, HUS, Guillain-Barre"
+  },
+  {
+   "front": "Guillain-Barre is particularly linked to which enteric infection?",
+   "back": "Campylobacter"
+  },
+  {
+   "front": "HUS follows which infections?",
+   "back": "Shiga toxin producers: S. dysenteriae type 1, enterohemorrhagic E. coli"
+  },
+  {
+   "front": "Traveler's diarrhea incidence, onset and duration?",
+   "back": "20-50% of travelers; usually days 3-5; lasts 1-5 days"
+  },
+  {
+   "front": "Single most important cause of traveler's diarrhea?",
+   "back": "Enterotoxigenic E. coli (then enteroaggregative E. coli)"
+  },
+  {
+   "front": "Traveler's diarrhea pathogen more common in Asia?",
+   "back": "Campylobacter jejuni (often fluoroquinolone-resistant)"
+  },
+  {
+   "front": "Diarrhea pathogen resistant to chlorination?",
+   "back": "Cryptosporidium"
+  },
+  {
+   "front": "Most common agent of gastroenteritis outbreaks (cruise ships, closed settings)?",
+   "back": "Norovirus"
+  },
+  {
+   "front": "Main cause of nosocomial diarrhea in adults?",
+   "back": "Clostridioides difficile"
+  },
+  {
+   "front": "Antibiotic-associated hemorrhagic colitis organism?",
+   "back": "Klebsiella oxytoca"
+  },
+  {
+   "front": "Food poisoning with 1-6 h incubation?",
+   "back": "S. aureus (ham, poultry, potato/egg salad, mayonnaise, cream pastries) and B. cereus emetic (fried rice)"
+  },
+  {
+   "front": "Food poisoning with 8-16 h incubation?",
+   "back": "C. perfringens (beef, poultry, legumes, gravy) and B. cereus diarrheal form; vomiting rare"
+  },
+  {
+   "front": "Staphylococcal food poisoning features?",
+   "back": "Preformed toxin from human carriers; vomiting, cramps, no fever, lasts <12 h"
+  },
+  {
+   "front": "Why does B. cereus survive in fried rice?",
+   "back": "Spores survive boiling, germinate in unrefrigerated rice; heat-stable toxin survives frying"
+  },
+  {
+   "front": "C. perfringens food poisoning mechanism?",
+   "back": "Heat-resistant spores in undercooked meat; toxin produced in gut; cramps, diarrhea, <24 h"
+  },
+  {
+   "front": "EHEC common food sources?",
+   "back": "Ground beef, roast beef, salami, raw milk, raw vegetables, apple juice"
+  },
+  {
+   "front": "Campylobacter food sources?",
+   "back": "Poultry, raw milk"
+  },
+  {
+   "front": "Vibrio parahaemolyticus food source and syndrome?",
+   "back": "Mollusks and crustaceans; dysentery"
+  },
+  {
+   "front": "Selective medium for cholera?",
+   "back": "TCBS agar"
+  },
+  {
+   "front": "Campylobacter culture conditions?",
+   "back": "42 C, microaerophilic, selective medium"
+  },
+  {
+   "front": "E. coli O157:H7 identification?",
+   "back": "Sorbitol nonfermenter (white colonies) on sorbitol-MacConkey or Shiga toxin PCR"
+  },
+  {
+   "front": "Community fever plus inflammatory diarrhea workup?",
+   "back": "Test for Salmonella, Shigella, Campylobacter"
+  },
+  {
+   "front": "Positive multiplex PCR for bacterial enteric pathogen?",
+   "back": "Follow with culture for susceptibility and outbreak typing (CDC)"
+  },
+  {
+   "front": "Why ORS works in cholera?",
+   "back": "Glucose-facilitated Na and water absorption remains intact; mortality >50% -> <1%"
+  },
+  {
+   "front": "WHO reduced-osmolarity ORS composition per liter?",
+   "back": "NaCl 2.6 g, trisodium citrate 2.9 g, KCl 1.5 g, glucose 13.5 g"
+  },
+  {
+   "front": "Mild traveler's diarrhea with distressing symptoms?",
+   "back": "Bismuth subsalicylate or loperamide (4 mg then 2 mg per stool, max 16 mg/d)"
+  },
+  {
+   "front": "Traveler's diarrhea with dysentery or fever?",
+   "back": "Antibiotic: fluoroquinolone or azithromycin (azithromycin in SE Asia and children)"
+  },
+  {
+   "front": "Rifaximin limitation in traveler's diarrhea?",
+   "back": "Not for dysentery"
+  },
+  {
+   "front": "When is loperamide contraindicated?",
+   "back": "Fever or dysentery (may prolong invasive infection)"
+  },
+  {
+   "front": "Shigellosis treatment duration?",
+   "back": "3-7 days"
+  },
+  {
+   "front": "Preferred antibiotic for severe Campylobacter?",
+   "back": "Macrolide (azithromycin or erythromycin) due to fluoroquinolone resistance"
+  },
+  {
+   "front": "Who gets antibiotics for nontyphoidal Salmonella?",
+   "back": "Infants, age >50, prosthetic devices, immunocompromised (antibiotics prolong carriage)"
+  },
+  {
+   "front": "Why avoid antibiotics in EHEC?",
+   "back": "Induce Shiga toxin phage; up to 20-fold higher HUS risk"
+  },
+  {
+   "front": "Clinical clue to EHEC?",
+   "back": "Bloody diarrhea with low-grade or no fever"
+  },
+  {
+   "front": "Bismuth subsalicylate prophylaxis dose and adverse effects?",
+   "back": "2 tablets qid up to 3 weeks; black tongue, constipation, tinnitus"
+  },
+  {
+   "front": "Who should get antibiotic prophylaxis for traveler's diarrhea?",
+   "back": "Only immunosuppressed or high-risk travelers; rifaximin"
+  },
+  {
+   "front": "Available enteric vaccines?",
+   "back": "Rotavirus, cholera (incomplete, short-lived), typhoid conjugate; none for ETEC, Shigella, Campylobacter, norovirus"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Several guests at a picnic develop severe nausea, vomiting and abdominal cramps about 3 hours after eating potato salad and cream pastries that sat in the sun. None has fever. Which organism is most likely responsible?",
+   "options": [
+    "Clostridium perfringens",
+    "Salmonella enteritidis",
+    "Staphylococcus aureus",
+    "Enterohemorrhagic E. coli",
+    "Campylobacter jejuni"
+   ],
+   "answer": 2,
+   "explain": "Staphylococcal food poisoning comes from preformed enterotoxin in foods left at room temperature (potato salad, mayonnaise, cream pastries). It has the shortest incubation (1–6 h), prominent vomiting and rarely fever. (A: C. perfringens has an 8–16 h incubation and rare vomiting.) (B: Salmonella takes >16 h.) (D: EHEC takes >16 h.) (E: Campylobacter takes >16 h.) Source: Ch 0138, Bacterial Food Poisoning; Table 138-4"
+  },
+  {
+   "q": "A 6-year-old boy has 3 days of bloody diarrhea and abdominal cramps after eating an undercooked hamburger. He is afebrile. Stool shows few leukocytes. Which of the following is the most appropriate management?",
+   "options": [
+    "Ciprofloxacin",
+    "Azithromycin",
+    "Trimethoprim-sulfamethoxazole",
+    "Loperamide plus azithromycin",
+    "Supportive care with hydration, avoiding antibiotics, and monitoring for HUS"
+   ],
+   "answer": 4,
+   "explain": "Bloody diarrhea with low-grade or no fever after ground beef suggests EHEC. Antibiotics induce Shiga toxin production and may raise the risk of HUS 20-fold, so they should be avoided, especially in children. (A: Antibiotics raise HUS risk.) (B: Antibiotics raise HUS risk.) (C: Antibiotics raise HUS risk.) (D: Antimotility agents plus antibiotics are inappropriate.) Source: Ch 0138, Treatment: Infectious Diarrhea or Bacterial Food Poisoning"
+  },
+  {
+   "q": "A 24-year-old woman develops watery diarrhea on her fourth day in Mexico. She has 4 unformed stools daily with cramps but no fever or blood. Which organism is the single most likely cause?",
+   "options": [
+    "Enterotoxigenic E. coli",
+    "Shigella",
+    "Giardia lamblia",
+    "Entamoeba histolytica",
+    "Norovirus"
+   ],
+   "answer": 0,
+   "explain": "ETEC (10–45%) is the single most important cause of classic secretory traveler's diarrhea, followed by enteroaggregative E. coli. (B: Shigella causes dysentery.) (C: Giardia is less common.) (D: Amebiasis is <1%.) (E: Norovirus is linked to cruise ships.) Source: Ch 0138, Travel History; Table 138-3"
+  },
+  {
+   "q": "A 30-year-old man develops fever of 38.9°C and bloody diarrhea while traveling in Thailand. Which antibiotic is most appropriate?",
+   "options": [
+    "Ciprofloxacin",
+    "Rifaximin",
+    "Loperamide alone",
+    "Azithromycin",
+    "No antibiotics; oral rehydration only"
+   ],
+   "answer": 3,
+   "explain": "Dysentery or fever in traveler's diarrhea warrants an antibacterial drug. After travel to Southeast Asia, quinolone-resistant Campylobacter is likely, so azithromycin is recommended. (A: Ciprofloxacin risks resistance in Southeast Asia.) (B: Rifaximin isn't recommended for dysentery.) (C: Loperamide is contraindicated with fever or dysentery.) (E: Dysentery with fever warrants antibiotics.) Source: Ch 0138, Table 138-5"
+  },
+  {
+   "q": "A 35-year-old healthy woman has 3 days of fever, cramps and diarrhea after eating undercooked eggs. Stool culture grows nontyphoidal Salmonella. She is improving and tolerating fluids. Which of the following is the most appropriate management?",
+   "options": [
+    "Ciprofloxacin for 7 days",
+    "Supportive care without antibiotics",
+    "Azithromycin for 3 days",
+    "Ceftriaxone for 14 days",
+    "Loperamide and opioids for symptom control"
+   ],
+   "answer": 1,
+   "explain": "Antibiotics often prolong intestinal Salmonella carriage. They're reserved for high-risk patients (infants, age >50, prosthetic devices, immunocompromised), which this patient isn't. (A: Antibiotics aren't indicated in a healthy, improving adult.) (C: Antibiotics aren't indicated in a healthy, improving adult.) (D: Antibiotics aren't indicated in a healthy, improving adult.) (E: Opioids increase Salmonella bacteremia.) Source: Ch 0138, Treatment; Intestinal Motility"
+  },
+  {
+   "q": "A 41-year-old man has bloody diarrhea, fever and tenesmus with Shigella on culture. He asks for something to stop the diarrhea. Which statement about antimotility agents is most accurate?",
+   "options": [
+    "Loperamide is the preferred first-line treatment for shigellosis",
+    "Antimotility agents shorten fecal shedding",
+    "Antimotility agents may prolong fever and shedding and shouldn't be used with fever or dysentery",
+    "Antimotility agents prevent HUS",
+    "Opioids reduce the risk of bacteremia"
+   ],
+   "answer": 2,
+   "explain": "Diphenoxylate-atropine in shigellosis can prolong fever and shedding. Loperamide shouldn't be used with fever or dysentery. (A: Antibiotics (3–7 days) are the treatment for shigellosis.) (B: Antimotility agents prolong shedding.) (D: They don't prevent HUS.) (E: Opioids increase Salmonella bacteremia.) Source: Ch 0138, Intestinal Motility; Table 138-5 footnote"
+  },
+  {
+   "q": "Six people develop vomiting within 2 hours of eating fried rice from the same restaurant. Which organism is most likely?",
+   "options": [
+    "Clostridium perfringens",
+    "Vibrio parahaemolyticus",
+    "Enterotoxigenic E. coli",
+    "Shigella sonnei",
+    "Bacillus cereus"
+   ],
+   "answer": 4,
+   "explain": "The emetic form of B. cereus food poisoning (1–6 h) comes from fried rice. Heat-resistant spores survive boiling, germinate in unrefrigerated rice, and the preformed heat-stable toxin survives frying. (A: C. perfringens causes diarrhea at 8–16 h.) (B: V. parahaemolyticus comes from shellfish (>16 h).) (C: ETEC takes >16 h.) (D: Shigella takes >16 h.) Source: Ch 0138, Bacterial Food Poisoning"
+  },
+  {
+   "q": "A 68-year-old man hospitalized for 6 days for pneumonia develops diarrhea. Which stool test is the most appropriate initial evaluation?",
+   "options": [
+    "Clostridioides difficile testing",
+    "Routine stool culture for Salmonella, Shigella and Campylobacter",
+    "Ova and parasites on three samples",
+    "Fecal leukocyte smear",
+    "Rotavirus antigen"
+   ],
+   "answer": 0,
+   "explain": "Evaluation of nosocomial diarrhea should focus on C. difficile. Stool culture for other pathogens in hospital is extremely low-yield and not cost-effective. (B: Low-yield in hospital-onset diarrhea.) (C: Low-yield in hospital-onset diarrhea.) (D: Low-yield in hospital-onset diarrhea.) (E: Low-yield in hospital-onset diarrhea.) Source: Ch 0138, Laboratory Evaluation"
+  },
+  {
+   "q": "A 29-year-old woman develops diarrhea 10 days after Campylobacter infection, followed by ascending symmetric leg weakness and areflexia. Which complication has she most likely developed?",
+   "options": [
+    "Reactive arthritis",
+    "Hemolytic-uremic syndrome",
+    "Botulism",
+    "Guillain-Barré syndrome",
+    "Irritable bowel syndrome"
+   ],
+   "answer": 3,
+   "explain": "Guillain-Barré syndrome is particularly likely after Campylobacter infection. (A: Reactive arthritis affects joints.) (B: HUS follows Shiga toxin infection.) (C: Botulism is a descending paralysis from toxin.) (E: IBS doesn't cause weakness.) Source: Ch 0138, Table 138-2"
+  },
+  {
+   "q": "Several people develop abdominal cramps and watery diarrhea without vomiting or fever about 10 hours after eating beef stew and gravy that was cooked the day before and left to cool slowly. Which organism is most likely?",
+   "options": [
+    "Staphylococcus aureus",
+    "Bacillus cereus emetic toxin",
+    "Clostridium perfringens",
+    "Vibrio cholerae",
+    "Shigella"
+   ],
+   "answer": 2,
+   "explain": "C. perfringens food poisoning (8–16 h) follows survival of heat-resistant spores in inadequately cooked or slowly cooled meat, poultry, gravy or legumes. It causes cramps and diarrhea; vomiting and fever are rare, and illness lasts <24 h. (A: S. aureus causes vomiting at 1–6 h.) (B: B. cereus emetic toxin causes vomiting at 1–6 h.) (D: Cholera comes from shellfish or water.) (E: Shigella causes dysentery after >16 h.) Source: Ch 0138, Bacterial Food Poisoning; Table 138-4"
+  },
+  {
+   "q": "A child with severe dehydration from cholera can drink. Why is oral rehydration solution effective despite cholera toxin?",
+   "options": [
+    "Cholera toxin is neutralized by glucose",
+    "Glucose-facilitated sodium and water absorption in the small intestine remains intact",
+    "ORS kills Vibrio cholerae",
+    "ORS blocks GM1 receptors",
+    "ORS increases cAMP degradation"
+   ],
+   "answer": 1,
+   "explain": "ORS works because glucose-facilitated absorption of sodium and water in the small intestine stays intact despite cholera toxin. It cut cholera mortality from >50% to <1%. (A: Glucose doesn't neutralize the toxin.) (C: ORS isn't antibacterial.) (D: ORS doesn't block GM1 receptors.) (E: ORS doesn't affect cAMP.) Source: Ch 0138, Treatment: Infectious Diarrhea or Bacterial Food Poisoning"
+  },
+  {
+   "q": "A healthy 45-year-old woman with no chronic illnesses plans a 2-week trip to Peru. Which recommendation about traveler's diarrhea prophylaxis is most appropriate?",
+   "options": [
+    "Daily ciprofloxacin throughout the trip",
+    "Daily azithromycin throughout the trip",
+    "Daily doxycycline throughout the trip",
+    "Routine antibiotic prophylaxis isn't recommended; advise food and water precautions, and consider bismuth subsalicylate",
+    "Daily rifaximin, as it is required for all international travelers"
+   ],
+   "answer": 3,
+   "explain": "Prophylactic antibiotics aren't generally recommended unless travelers are immunosuppressed or have underlying illness placing them at high risk (then rifaximin). Food and water precautions and bismuth subsalicylate (up to 3 weeks) are reasonable. (A: Routine antibiotic prophylaxis isn't recommended.) (B: Routine antibiotic prophylaxis isn't recommended.) (C: Routine antibiotic prophylaxis isn't recommended.) (E: Rifaximin is only for high-risk travelers.) Source: Ch 0138, Prophylaxis"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0139-clostridioides-difficile-infection-including-pseudomembranous-colitis",
+ "name": "Clostridioides difficile Infection, Including Pseudomembranous Colitis (Harrison Ch 139)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 139: Clostridioides difficile Infection, Including Pseudomembranous Colitis.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "C. difficile organism characteristics?",
+   "back": "Obligately anaerobic, gram-positive, spore-forming bacillus"
+  },
+  {
+   "front": "Most common health care-associated infection in the U.S.?",
+   "back": "Clostridioides difficile infection"
+  },
+  {
+   "front": "Antibiotics most associated with CDI?",
+   "back": "Clindamycin, ampicillin, 2nd/3rd-gen cephalosporins, fluoroquinolones"
+  },
+  {
+   "front": "Antibiotic class with lower CDI risk?",
+   "back": "Penicillin/beta-lactamase inhibitors (e.g., piperacillin-tazobactam)"
+  },
+  {
+   "front": "Can vancomycin cause CDI?",
+   "back": "Yes; all antibiotics carry risk"
+  },
+  {
+   "front": "C. difficile colonization rates hospital vs community?",
+   "back": ">=20% after >2 weeks hospitalization vs 1-3% in community"
+  },
+  {
+   "front": "Why don't colonized infants get CDI?",
+   "back": "Lack suitable mucosal toxin receptors"
+  },
+  {
+   "front": "Risk of CDI in colonized patients without prior CDI?",
+   "back": "Decreased (often nontoxigenic strains)"
+  },
+  {
+   "front": "Non-antibiotic CDI risk factors?",
+   "back": "Older age, severe illness, GI surgery, electronic rectal thermometers, enteral feeding, antacids; PPIs modest"
+  },
+  {
+   "front": "C. difficile toxins and mechanism?",
+   "back": "Toxin A (enterotoxin) and toxin B (cytotoxin) glucosylate Rho GTPases -> cytoskeletal disruption"
+  },
+  {
+   "front": "Which C. difficile toxin is more important?",
+   "back": "Toxin B (A-negative strains cause disease; B-negative don't)"
+  },
+  {
+   "front": "Three-event model of CDI?",
+   "back": "Antibiotic exposure, toxigenic C. difficile exposure, inadequate anamnestic anti-toxin antibody"
+  },
+  {
+   "front": "NAP1/BI/027 strain features?",
+   "back": "16-23x more toxin, binary toxin CDT, high-level fluoroquinolone resistance"
+  },
+  {
+   "front": "Intervention that nearly eliminated NAP1/BI/027 in England?",
+   "back": "Fluoroquinolone restriction"
+  },
+  {
+   "front": "Most common community C. difficile strain in U.S. now?",
+   "back": "Ribotype 106"
+  },
+  {
+   "front": "Pseudomembrane appearance and distribution?",
+   "back": "1-2 mm yellow-white plaques becoming confluent; whole colon, 10% rectal sparing"
+  },
+  {
+   "front": "CDI stool character?",
+   "back": "Soft to watery or mucoid, characteristic odor, almost never grossly bloody"
+  },
+  {
+   "front": "Frequency of fever, pain and leukocytosis in CDI?",
+   "back": "Fever 28%, abdominal pain 22%, leukocytosis 50%"
+  },
+  {
+   "front": "Clue to CDI in a patient with ileus and no diarrhea?",
+   "back": "Unexplained WBC >=15,000/uL"
+  },
+  {
+   "front": "CDI recurrence rate?",
+   "back": "15-30%"
+  },
+  {
+   "front": "Clinical diarrhea criterion for CDI diagnosis?",
+   "back": ">=3 unformed stools per 24 h for >=2 days with no other cause"
+  },
+  {
+   "front": "Limitation of C. difficile NAAT/PCR?",
+   "back": "May detect colonization with toxigenic strain in diarrhea from another cause"
+  },
+  {
+   "front": "GDH antigen test characteristics?",
+   "back": "Sensitive, nonspecific (nontoxigenic strains too); confirm with toxin test"
+  },
+  {
+   "front": "Toxin EIA characteristics?",
+   "back": "Rapid and specific but less sensitive"
+  },
+  {
+   "front": "Endoscopy in CDI?",
+   "back": "Pseudomembranes in only ~50%; specific but insensitive; useful with acute abdomen without diarrhea"
+  },
+  {
+   "front": "Test of cure after CDI?",
+   "back": "Not recommended; >50% remain positive; doesn't predict recurrence"
+  },
+  {
+   "front": "Should asymptomatic patients be tested for C. difficile?",
+   "back": "No (except epidemiologic study)"
+  },
+  {
+   "front": "First step in managing CDI?",
+   "back": "Stop the inciting antibiotic if possible; hydrate; avoid antiperistaltics/opiates"
+  },
+  {
+   "front": "Is IV vancomycin effective for CDI?",
+   "back": "No"
+  },
+  {
+   "front": "Preferred treatment for initial CDI (IDSA/SHEA 2021)?",
+   "back": "Fidaxomicin 200 mg bid x10 d; alternative oral vancomycin 125 mg qid x10 d"
+  },
+  {
+   "front": "When is metronidazole used for CDI?",
+   "back": "Only mild-moderate initial CDI when vancomycin/fidaxomicin unavailable; not for recurrence"
+  },
+  {
+   "front": "Vancomycin vs metronidazole cure rate?",
+   "back": "81% vs 73% (vancomycin superior)"
+  },
+  {
+   "front": "Fidaxomicin vs vancomycin?",
+   "back": "Similar cure (~90%); fewer recurrences with fidaxomicin"
+  },
+  {
+   "front": "Minimum time before declaring CDI treatment failure?",
+   "back": "At least 6 days"
+  },
+  {
+   "front": "Markers of severe CDI?",
+   "back": "WBC >=15,000/uL or creatinine >=1.5 mg/dL"
+  },
+  {
+   "front": "Definition of fulminant CDI?",
+   "back": "Severe CDI plus hypotension, shock, ileus or toxic megacolon"
+  },
+  {
+   "front": "Fulminant CDI regimen?",
+   "back": "Vancomycin 500 mg PO/NG + IV metronidazole 500 mg q8h +/- rectal vancomycin enema"
+  },
+  {
+   "front": "Colectomy timing in fulminant CDI?",
+   "back": "If no response, ideally before lactate reaches 5 mmol/L; alternative loop ileostomy with vancomycin lavage"
+  },
+  {
+   "front": "Fulminant CDI diagnosis without diarrhea?",
+   "back": "CT (colon thickening, ascites) and cautious endoscopy; consider if antibiotics in past 2 months"
+  },
+  {
+   "front": "First CDI recurrence treatment?",
+   "back": "Fidaxomicin (fewer further recurrences) or vancomycin 10 d or vancomycin taper-pulse"
+  },
+  {
+   "front": "Vancomycin taper-and-pulse regimen?",
+   "back": "After 10 d: 125 mg bid x1 wk, daily x1 wk, then every 2-3 days for 2-8 wk"
+  },
+  {
+   "front": "Multiple CDI recurrence options?",
+   "back": "Vancomycin taper-pulse, extended fidaxomicin, vancomycin then rifaximin, fecal microbiota therapy"
+  },
+  {
+   "front": "Approved microbiota replacement products and timing?",
+   "back": "Rebyota (enema) and Vowst (oral spores) after antibiotic treatment of recurrent CDI"
+  },
+  {
+   "front": "Bezlotoxumab?",
+   "back": "Anti-toxin B monoclonal antibody 10 mg/kg IV during antibiotics; ~10% absolute recurrence reduction"
+  },
+  {
+   "front": "Risk factors for recurrent CDI (bezlotoxumab criteria)?",
+   "back": "Age >65, immunocompromised, severe CDI, prior CDI within 6 months"
+  },
+  {
+   "front": "Risk of serious complications with recurrent CDI?",
+   "back": "~11% (shock, megacolon, perforation, colectomy, death)"
+  },
+  {
+   "front": "CDI attributable mortality?",
+   "back": "0.6-3.5%, up to 6.9% in outbreaks; rises with age"
+  },
+  {
+   "front": "Hand hygiene for C. difficile?",
+   "back": "Soap and water; alcohol gels are not sporicidal"
+  },
+  {
+   "front": "Environmental cleaning for C. difficile?",
+   "back": "Hypochlorite (bleach) solution"
+  },
+  {
+   "front": "Most effective CDI outbreak control?",
+   "back": "Restricting clindamycin, 2nd/3rd-gen cephalosporins, fluoroquinolones"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 66-year-old woman develops 5 watery stools daily for 3 days, starting 1 week into ceftriaxone for pneumonia. WBC is 11,000/μL and creatinine 0.9 mg/dL. Stool PCR for toxigenic C. difficile and toxin EIA are positive. Ceftriaxone has been completed. Which treatment is preferred?",
+   "options": [
+    "IV vancomycin for 10 days",
+    "Oral metronidazole for 14 days",
+    "Loperamide and observation",
+    "Oral rifaximin for 14 days",
+    "Oral fidaxomicin for 10 days"
+   ],
+   "answer": 4,
+   "explain": "The 2021 IDSA/SHEA update suggests oral fidaxomicin as first-line for an initial episode, with oral vancomycin an acceptable alternative. Fidaxomicin has fewer recurrences. (A: IV vancomycin is ineffective for CDI.) (B: Metronidazole is only for mild-moderate disease when vancomycin or fidaxomicin isn't available.) (C: Antiperistaltics should be avoided and treatment is needed.) (D: Rifaximin isn't first-line.) Source: Ch 0139, Primary CDI; Table 139-2"
+  },
+  {
+   "q": "A 78-year-old man with CDI has a WBC of 24,000/μL, creatinine 2.1 mg/dL (baseline 1.0), hypotension, abdominal distension and absent bowel sounds. CT shows colonic dilation and wall thickening. Which regimen is most appropriate?",
+   "options": [
+    "Oral or nasogastric vancomycin 500 mg plus IV metronidazole, with consideration of rectal vancomycin and surgical consultation",
+    "Oral fidaxomicin alone",
+    "IV vancomycin plus IV metronidazole",
+    "Oral metronidazole alone",
+    "Fecal microbiota therapy as initial treatment"
+   ],
+   "answer": 0,
+   "explain": "Fulminant CDI (hypotension, ileus, megacolon) is treated with high-dose vancomycin orally or by NG tube plus IV metronidazole, with rectal vancomycin considered because ileus impairs delivery. Colectomy may be lifesaving. (B: Fidaxomicin alone isn't the fulminant regimen.) (C: IV vancomycin doesn't reach the colon.) (D: Metronidazole alone is inadequate.) (E: FMT is for recurrent disease after antibiotics.) Source: Ch 0139, Severe Complicated or Fulminant CDI; Table 139-2"
+  },
+  {
+   "q": "A 59-year-old woman treated with oral vancomycin for CDI 4 weeks ago has recurrent diarrhea, and C. difficile toxin is positive. This is her first recurrence. Which treatment is most likely to reduce further recurrences?",
+   "options": [
+    "Oral metronidazole",
+    "IV vancomycin",
+    "Oral fidaxomicin",
+    "Repeat 10-day vancomycin, then stool testing to confirm cure",
+    "Probiotics alone"
+   ],
+   "answer": 2,
+   "explain": "Fidaxomicin is superior to vancomycin in reducing further recurrences after a first recurrence. (A: Metronidazole isn't recommended for recurrent CDI.) (B: IV vancomycin is ineffective.) (D: Tests of cure aren't recommended.) (E: Probiotics alone aren't adequate treatment.) Source: Ch 0139, Recurrent CDI; Table 139-2"
+  },
+  {
+   "q": "A 71-year-old man completed treatment for CDI and his diarrhea resolved 1 week ago. The nursing home asks for a negative stool test before readmitting him. Which response is most appropriate?",
+   "options": [
+    "Repeat PCR, and readmit only if negative",
+    "Test-of-cure isn't recommended; many patients remain positive after cure, and results don't predict recurrence",
+    "Repeat toxin EIA weekly until negative",
+    "Repeat colonoscopy to confirm pseudomembranes have resolved",
+    "Extend vancomycin until the stool test is negative"
+   ],
+   "answer": 1,
+   "explain": "Tests of cure aren't recommended: >50% of patients still harbor the organism and toxin after diarrhea stops, and results don't predict recurrence. They shouldn't restrict nursing-home placement. (A: A test of cure is inappropriate.) (C: A test of cure is inappropriate.) (D: Repeat colonoscopy isn't needed.) (E: Extending therapy for a negative test is inappropriate.) Source: Ch 0139, Diagnosis"
+  },
+  {
+   "q": "A postoperative 64-year-old man in the ICU on cefepime has no bowel movements for 2 days, abdominal distension, and an unexplained rise in WBC to 22,000/μL. No other infection source is found. Which diagnosis must be considered even without diarrhea?",
+   "options": [
+    "Postoperative ileus only",
+    "Small-bowel obstruction from adhesions",
+    "Ogilvie syndrome unrelated to infection",
+    "C. difficile infection with ileus",
+    "Mesenteric ischemia only"
+   ],
+   "answer": 3,
+   "explain": "When adynamic ileus stops stool passage, CDI is often overlooked. Unexplained leukocytosis (≥15,000/μL) is a clue, and these patients risk toxic megacolon and sepsis. (A: These alone don't explain marked leukocytosis after antibiotics.) (B: These alone don't explain marked leukocytosis after antibiotics.) (C: These alone don't explain marked leukocytosis after antibiotics.) (E: These alone don't explain marked leukocytosis after antibiotics.) Source: Ch 0139, Clinical Manifestations"
+  },
+  {
+   "q": "A 70-year-old woman has her third episode of CDI in 6 months, having been treated with vancomycin and then fidaxomicin. Which management option is recommended?",
+   "options": [
+    "Oral metronidazole for 14 days",
+    "IV vancomycin",
+    "Oral vancomycin until stool testing becomes negative",
+    "Colectomy",
+    "A vancomycin taper-and-pulse regimen, or fecal microbiota therapy after antibiotic treatment"
+   ],
+   "answer": 4,
+   "explain": "For multiple recurrences, options include vancomycin taper-and-pulse, extended fidaxomicin, vancomycin then rifaximin, or fecal microbiota replacement after antibiotic treatment. (A: Metronidazole isn't recommended for recurrences.) (B: IV vancomycin is ineffective.) (C: Treating until a negative test is wrong.) (D: Colectomy is for fulminant disease.) Source: Ch 0139, Recurrent CDI; Table 139-2"
+  },
+  {
+   "q": "An outbreak of CDI occurs on a hospital ward. Which hand-hygiene practice is recommended for staff caring for affected patients?",
+   "options": [
+    "Soap-and-water handwashing, as alcohol gels don't kill spores",
+    "Alcohol-based gel only",
+    "Chlorhexidine wipes only",
+    "No change in hand hygiene; gloves alone are enough",
+    "Iodine scrub before each contact"
+   ],
+   "answer": 0,
+   "explain": "Hand washing is recommended in CDI outbreaks because alcohol hand gels aren't sporicidal. Gloves and bleach environmental cleaning also prevent transmission. (B: Gels don't kill spores.) (C: Chlorhexidine wipes aren't the recommendation.) (D: Gloves don't replace hand hygiene.) (E: An iodine scrub isn't the recommendation.) Source: Ch 0139, Prevention and Control"
+  },
+  {
+   "q": "A 68-year-old immunocompromised kidney transplant recipient is starting oral vancomycin for a second CDI episode within 6 months. Which adjunctive therapy given during antibiotic treatment reduces recurrence risk?",
+   "options": [
+    "Monoclonal antibody against toxin A alone",
+    "Bezlotoxumab, a monoclonal antibody against toxin B",
+    "C. difficile vaccine",
+    "Oral cholestyramine with vancomycin",
+    "IV immunoglobulin"
+   ],
+   "answer": 1,
+   "explain": "Bezlotoxumab (anti-toxin B) reduced recurrence by ~10% absolute when given during standard antibiotics to high-risk patients (age >65, immunocompromised, severe CDI, prior CDI within 6 months). (A: Anti-toxin A alone was ineffective.) (C: Vaccines have been unsuccessful.) (D: Not recommended.) (E: Not recommended.) Source: Ch 0139, Recurrent CDI; Pathology and Pathogenesis"
+  },
+  {
+   "q": "Which statement about NAAT (PCR) testing for C. difficile is most accurate?",
+   "options": [
+    "It is insensitive and misses most cases",
+    "A positive result proves that toxin is present in the stool",
+    "It may detect colonization with toxigenic C. difficile in patients whose diarrhea has another cause",
+    "It should be used to screen asymptomatic hospitalized patients",
+    "It is the best test of cure"
+   ],
+   "answer": 2,
+   "explain": "NAATs are rapid and sensitive, but PCR may detect colonization with toxigenic C. difficile in patients with another cause of diarrhea. Adding a stool toxin test is recommended in some settings. (A: NAATs are sensitive.) (B: A positive NAAT detects the gene, not toxin.) (D: Asymptomatic testing isn't recommended.) (E: Tests of cure aren't recommended.) Source: Ch 0139, Diagnosis; Table 139-1"
+  },
+  {
+   "q": "A hospital wants to reduce its CDI rate after a cluster due to a fluoroquinolone-resistant strain. Which intervention has been most strongly associated with controlling such outbreaks?",
+   "options": [
+    "Universal PPI discontinuation alone",
+    "Daily alcohol-gel hand rubs",
+    "Prophylactic oral vancomycin for all inpatients",
+    "Restricting the use of specific antibiotics such as fluoroquinolones, clindamycin and cephalosporins",
+    "Testing all patients at admission"
+   ],
+   "answer": 3,
+   "explain": "CDI outbreaks have been best controlled by restricting specific antibiotics. In England, fluoroquinolone restriction nearly eliminated the fluoroquinolone-resistant NAP1/BI/027 strain. (A: PPI risk is modest.) (B: Gels aren't sporicidal.) (C: Prophylactic vancomycin isn't recommended.) (E: Asymptomatic testing isn't recommended.) Source: Ch 0139, Prevention and Control; Global Considerations"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0140-urinary-tract-infections-cystitis-prostatitis-and-pyelonephritis",
+ "name": "Urinary Tract Infections: Cystitis, Prostatitis, and Pyelonephritis (Harrison Ch 140)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 140: Urinary Tract Infections: Cystitis, Prostatitis, and Pyelonephritis.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "UTI vs asymptomatic bacteriuria?",
+   "back": "UTI requires symptoms; ASB is bacteria (often with pyuria) without symptoms"
+  },
+  {
+   "front": "When should ASB be screened for and treated?",
+   "back": "Pregnancy and before urologic procedures with mucosal injury (TURP, lithotripsy)"
+  },
+  {
+   "front": "Consequences of untreated ASB in pregnancy?",
+   "back": "Pyelonephritis, preterm delivery, low birth weight"
+  },
+  {
+   "front": "Uncomplicated vs complicated UTI (current definition)?",
+   "back": "Uncomplicated: bladder only, no catheter; complicated: prostatitis, pyelonephritis, bacteremia or CAUTI"
+  },
+  {
+   "front": "ASB prevalence in elderly?",
+   "back": "40-50% of elderly women and men"
+  },
+  {
+   "front": "Lifetime UTI risk women vs men?",
+   "back": "Up to 80% of women; ~14% of men"
+  },
+  {
+   "front": "Recurrence within 2 weeks of UTI suggests?",
+   "back": "Relapse; evaluate for sequestered focus"
+  },
+  {
+   "front": "Most consistent risk factors for recurrent UTI in women?",
+   "back": "Frequent intercourse and spermicide use (also new partner, first UTI <15, maternal history)"
+  },
+  {
+   "front": "Diabetes and UTI risk?",
+   "back": "2-3x higher ASB/UTI, especially insulin-treated; SGLT2 inhibitor FDA warning"
+  },
+  {
+   "front": "Causes of acute cystitis?",
+   "back": "E. coli 75-90%, S. saprophyticus 5-15% (young women), other Enterobacterales"
+  },
+  {
+   "front": "Additional CAUTI pathogens?",
+   "back": "Pseudomonas, enterococci, S. aureus, Candida"
+  },
+  {
+   "front": "S. aureus or Salmonella in urine suggests?",
+   "back": "Hematogenous spread; consider concomitant bacteremia"
+  },
+  {
+   "front": "Candiduria in non-instrumented immunocompetent patient?",
+   "back": "Genital contamination or possible disseminated infection"
+  },
+  {
+   "front": "E. coli adhesins in bladder vs kidney infection?",
+   "back": "Type 1 pili (mannose) for cystitis; P fimbriae for pyelonephritis and bacteremia"
+  },
+  {
+   "front": "Why do spermicides increase UTI?",
+   "back": "Nonoxynol-9 kills vaginal lactobacilli, allowing E. coli colonization"
+  },
+  {
+   "front": "Estrogen for recurrent UTI in postmenopausal women?",
+   "back": "Topical vaginal estrogen reduces recurrences; oral estrogen should not be used"
+  },
+  {
+   "front": "Symptoms inconsistent with uncomplicated cystitis?",
+   "back": "Fever, rigors, flank or back pain"
+  },
+  {
+   "front": "Probability of UTI in woman with symptoms, no discharge, risk factors?",
+   "back": "~90%; treat without dipstick or culture"
+  },
+  {
+   "front": "When is urine culture specifically needed for cystitis in women?",
+   "back": "Pregnancy, recurrent UTI, suspected resistant organism"
+  },
+  {
+   "front": "Dysuria with vaginal discharge?",
+   "back": "Consider STI/vaginitis (chlamydia, gonorrhea, trichomonas, Candida, HSV)"
+  },
+  {
+   "front": "Why culture all male UTIs?",
+   "back": "Distinguish bacterial prostatitis from chronic pelvic pain syndrome (no bacteriuria)"
+  },
+  {
+   "front": "Imaging for febrile UTI in men?",
+   "back": "CT or ultrasound, even at first episode, to find obstruction or abnormality"
+  },
+  {
+   "front": "Chronic bacterial prostatitis presentation?",
+   "back": "Recurrent cystitis in men, often afebrile, +/- perineal pain"
+  },
+  {
+   "front": "Causes of papillary necrosis?",
+   "back": "Pyelonephritis (esp. obstruction/diabetes), sickle cell disease, analgesic nephropathy"
+  },
+  {
+   "front": "Emphysematous pyelonephritis host and treatment?",
+   "back": "Poorly controlled diabetes; percutaneous drainage +/- nephrectomy"
+  },
+  {
+   "front": "Xanthogranulomatous pyelonephritis?",
+   "back": "Chronic obstruction (staghorn) + infection; lipid-laden macrophages; mimics cancer; often nephrectomy"
+  },
+  {
+   "front": "CAUTI definition?",
+   "back": "Symptoms plus pyuria and bacteriuria >=10^3 CFU/mL, other causes excluded"
+  },
+  {
+   "front": "Does degree of pyuria distinguish UTI from ASB?",
+   "back": "No; high pyuria is common with stasis, ESRD, catheters"
+  },
+  {
+   "front": "Elderly patient with isolated delirium and bacteriuria?",
+   "back": "Check for sepsis, collateral history, rule out other delirium causes; avoid premature UTI diagnosis"
+  },
+  {
+   "front": "Nitrite test limitations?",
+   "back": "Only Enterobacterales; false negative with other organisms or frequent voiding"
+  },
+  {
+   "front": "Dipstick negative for nitrite and leukocyte esterase?",
+   "back": "Consider other diagnoses (small false-negative rate)"
+  },
+  {
+   "front": "Can dipstick screen for ASB in pregnancy?",
+   "back": "No; use urine culture"
+  },
+  {
+   "front": "Colony count threshold for cystitis in symptomatic women?",
+   "back": ">10^2 CFU/mL (95% sensitive) better than 10^5"
+  },
+  {
+   "front": "Mixed bacterial growth on urine culture?",
+   "back": "Usually contamination unless long-term catheter, retention or fistula"
+  },
+  {
+   "front": "UTI drugs with minimal collateral damage?",
+   "back": "Nitrofurantoin, fosfomycin, pivmecillinam"
+  },
+  {
+   "front": "Preferred agents for uncomplicated cystitis?",
+   "back": "Nitrofurantoin, TMP-SMX, fosfomycin, pivmecillinam"
+  },
+  {
+   "front": "Nitrofurantoin dosing and limitations?",
+   "back": "100 mg bid 5-7 d; avoid CrCl <30; no tissue levels (not for pyelonephritis/prostatitis)"
+  },
+  {
+   "front": "Organisms intrinsically resistant to nitrofurantoin?",
+   "back": "Proteus, Providencia, Morganella, Pseudomonas, Serratia (some Klebsiella/Enterobacter)"
+  },
+  {
+   "front": "Long-term nitrofurantoin risk?",
+   "back": "Pulmonary toxicity (sometimes irreversible)"
+  },
+  {
+   "front": "TMP-SMX duration for cystitis?",
+   "back": "Women 3 days; men 7 days"
+  },
+  {
+   "front": "Fosfomycin dosing?",
+   "back": "3 g single sachet (women); every other day x3 doses (men)"
+  },
+  {
+   "front": "Fluoroquinolones for uncomplicated cystitis?",
+   "back": "FDA advises against if alternatives exist (tendon rupture, neuropathy, aortic dissection)"
+  },
+  {
+   "front": "Fluoroquinolone with poor urinary levels?",
+   "back": "Moxifloxacin"
+  },
+  {
+   "front": "Why are beta-lactams less effective for cystitis?",
+   "back": "Fail to eradicate vaginal reservoir; need 5-7 days, higher relapse"
+  },
+  {
+   "front": "Cystitis treatment duration in men?",
+   "back": "7 days; use fluoroquinolone or TMP-SMX if prostate possibly involved"
+  },
+  {
+   "front": "Acute bacterial prostatitis treatment?",
+   "back": "Fluoroquinolone or TMP-SMX 2-4 weeks after cultures; abscess -> urology"
+  },
+  {
+   "front": "Chronic bacterial prostatitis treatment?",
+   "back": "4-6 weeks; up to 12 weeks for recurrence"
+  },
+  {
+   "front": "Inpatient pyelonephritis empiric therapy?",
+   "back": "IV beta-lactam (ceftriaxone, cefepime, pip-tazo, carbapenem) per prior isolates and antibiogram"
+  },
+  {
+   "front": "Outpatient pyelonephritis therapy?",
+   "back": "TMP-SMX, ciprofloxacin or levofloxacin per antibiogram, ideally after initial parenteral dose; urine culture"
+  },
+  {
+   "front": "Pyelonephritis treatment duration?",
+   "back": "Fluoroquinolone 5-7 d; TMP-SMX 7-14 d; stop at 7 d if responding"
+  },
+  {
+   "front": "Drugs never used for pyelonephritis?",
+   "back": "Nitrofurantoin, fosfomycin, pivmecillinam"
+  },
+  {
+   "front": "Pyelonephritis not improving by 72 h?",
+   "back": "Evaluate for obstruction, papillary necrosis, abscess"
+  },
+  {
+   "front": "When to hospitalize pyelonephritis?",
+   "back": "Can't tolerate oral meds or unreliable follow-up"
+  },
+  {
+   "front": "CAUTI management?",
+   "back": "Exchange/remove catheter before culture; treat 7-14 days"
+  },
+  {
+   "front": "Urine culture at catheter insertion or removal?",
+   "back": "Not needed if asymptomatic"
+  },
+  {
+   "front": "Best CAUTI prevention?",
+   "back": "Avoid unnecessary catheters and remove early; antimicrobial catheters don't help"
+  },
+  {
+   "front": "Drugs of choice for UTI in pregnancy?",
+   "back": "Aminopenicillins and cephalosporins (guided by culture)"
+  },
+  {
+   "front": "TMP-SMX in pregnancy?",
+   "back": "Avoid in first trimester (teratogenic) and near term (kernicterus)"
+  },
+  {
+   "front": "Fluoroquinolones in pregnancy?",
+   "back": "Avoid (fetal cartilage)"
+  },
+  {
+   "front": "Duration for ASB/cystitis in pregnancy?",
+   "back": "5-7 days"
+  },
+  {
+   "front": "Pyelonephritis in pregnancy therapy?",
+   "back": "Parenteral beta-lactam +/- aminoglycoside"
+  },
+  {
+   "front": "Asymptomatic candiduria management?",
+   "back": "Remove catheter; don't treat (except neutropenia, urologic procedure, low-birth-weight infant)"
+  },
+  {
+   "front": "Treatment of symptomatic Candida UTI?",
+   "back": "Fluconazole 200-400 mg/d for 7-14 days"
+  },
+  {
+   "front": "Initial evaluation of recurrent cystitis?",
+   "back": "Confirm diagnosis, image for stones/nidus, assess for retention"
+  },
+  {
+   "front": "Nonantibiotic prevention of recurrent UTI?",
+   "back": "Fluids, methenamine hippurate, cranberry, vaginal estrogen (postmenopausal), intravaginal lactobacilli"
+  },
+  {
+   "front": "Antibiotic prophylaxis strategies for recurrent UTI?",
+   "back": "Continuous low-dose (6 months), postcoital single dose, patient-initiated therapy"
+  },
+  {
+   "front": "Do recurrent UTIs cause renal failure?",
+   "back": "Not without anatomic abnormalities (obstructing stones accelerate damage)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "An 82-year-old woman in a nursing home has a urine culture sent during a routine check. It grows >10⁵ CFU/mL E. coli with pyuria (60 WBC/HPF). She has no urinary symptoms, fever or change in mental status. Which of the following is the most appropriate management?",
+   "options": [
+    "Nitrofurantoin for 5 days",
+    "No antibiotic treatment",
+    "Ciprofloxacin for 3 days",
+    "Repeat culture and treat if pyuria persists",
+    "Daily prophylactic TMP-SMX"
+   ],
+   "answer": 1,
+   "explain": "Asymptomatic bacteriuria is common in elderly people (40–50%) and shouldn't be treated except in pregnancy or before urologic procedures. The degree of pyuria doesn't change this. (A: Treatment isn't indicated.) (C: Treatment isn't indicated.) (D: Pyuria doesn't distinguish ASB from UTI.) (E: Prophylaxis isn't indicated.) Source: Ch 0140, Definitions; Asymptomatic Bacteriuria"
+  },
+  {
+   "q": "A 26-year-old woman has 2 days of dysuria, frequency and urgency without fever, flank pain or vaginal discharge. She isn't pregnant and has had no recent antibiotics. Local E. coli resistance to TMP-SMX is 28%. Which of the following is the most appropriate management?",
+   "options": [
+    "Urine culture and wait for results before treating",
+    "Ciprofloxacin for 3 days",
+    "Amoxicillin for 7 days",
+    "Nitrofurantoin for 5 days, without further testing",
+    "Urinalysis and CT of the abdomen"
+   ],
+   "answer": 3,
+   "explain": "Women with typical cystitis symptoms, no vaginal discharge and no complicating factors can be treated on history alone (~90% probability). Nitrofurantoin for 5 days is a preferred agent with low collateral damage; TMP-SMX is less suitable with >20% local resistance. (A: Delaying treatment for culture is unnecessary.) (B: The FDA advises against fluoroquinolones for uncomplicated cystitis when alternatives exist.) (C: Amoxicillin resistance is widespread.) (E: Imaging isn't indicated.) Source: Ch 0140, History; Cystitis; Table 140-1"
+  },
+  {
+   "q": "A 24-year-old woman at 12 weeks' gestation has a routine urine culture growing >10⁵ CFU/mL E. coli susceptible to cephalexin. She has no symptoms. Which of the following is the most appropriate management?",
+   "options": [
+    "Treat with cephalexin for 5–7 days",
+    "No treatment, as she is asymptomatic",
+    "Ciprofloxacin for 3 days",
+    "TMP-SMX for 3 days",
+    "Repeat culture in the third trimester"
+   ],
+   "answer": 0,
+   "explain": "ASB in pregnancy is screened for and treated (risk of pyelonephritis, preterm delivery, low birth weight), guided by culture. β-lactams are drugs of choice, for 5–7 days. (B: ASB in pregnancy needs treatment.) (C: Fluoroquinolones are avoided in pregnancy.) (D: TMP-SMX is avoided in the first trimester.) (E: Deferring treatment is wrong.) Source: Ch 0140, Definitions; UTI in Pregnant Patients"
+  },
+  {
+   "q": "A 35-year-old man has fever of 39°C, chills, dysuria, perineal pain and a tender, boggy prostate. Urine and blood cultures are obtained. Which treatment is most appropriate for a susceptible organism?",
+   "options": [
+    "Nitrofurantoin for 7 days",
+    "Fosfomycin single dose",
+    "Cephalexin for 5 days",
+    "Amoxicillin for 7 days",
+    "A fluoroquinolone or TMP-SMX for 2–4 weeks"
+   ],
+   "answer": 4,
+   "explain": "Acute bacterial prostatitis is treated with a fluoroquinolone or TMP-SMX (prostatic penetration) for at least 2 and up to 4 weeks after cultures. (A: Nitrofurantoin doesn't reach prostatic tissue.) (B: Fosfomycin is inadequate here.) (C: Short β-lactam courses are inadequate.) (D: Short β-lactam courses are inadequate.) Source: Ch 0140, Prostatitis (treatment)"
+  },
+  {
+   "q": "A 31-year-old woman has fever of 38.8°C, right flank pain and nausea but tolerates oral fluids. Local fluoroquinolone resistance is <10%. Urine culture is sent. Which outpatient regimen is most appropriate?",
+   "options": [
+    "Nitrofurantoin for 7 days",
+    "Fosfomycin 3 g single dose",
+    "Ciprofloxacin for 5–7 days, ideally after an initial parenteral dose of ceftriaxone",
+    "Amoxicillin-clavulanate for 3 days",
+    "Pivmecillinam for 3 days"
+   ],
+   "answer": 2,
+   "explain": "Outpatient pyelonephritis can be treated with TMP-SMX, ciprofloxacin or levofloxacin per the local antibiogram (fluoroquinolone 5–7 days), ideally after an initial IV/IM β-lactam or aminoglycoside dose, with a urine culture. (A: Nitrofurantoin doesn't reach renal tissue.) (B: Fosfomycin doesn't reach renal tissue.) (D: Three days is too short, and oral β-lactams are less effective.) (E: Pivmecillinam isn't used for pyelonephritis.) Source: Ch 0140, Pyelonephritis (treatment)"
+  },
+  {
+   "q": "A 62-year-old man with poorly controlled diabetes presents with fever, flank pain and hypotension. CT shows gas in the right renal parenchyma and perinephric space. In addition to IV antibiotics, which intervention is most appropriate initially?",
+   "options": [
+    "Intravenous fluids and antibiotics alone for 6 weeks",
+    "Immediate bilateral nephrectomy",
+    "Cystoscopy",
+    "Percutaneous drainage, with nephrectomy considered depending on course",
+    "Ureteral stent alone"
+   ],
+   "answer": 3,
+   "explain": "Emphysematous pyelonephritis (almost always in poorly controlled diabetes) can be managed initially with percutaneous drainage, followed by elective nephrectomy as needed. (A: Antibiotics alone are inadequate.) (B: Bilateral nephrectomy isn't indicated.) (C: Cystoscopy doesn't address the kidney.) (E: A stent alone doesn't drain gas or pus.) Source: Ch 0140, Pyelonephritis"
+  },
+  {
+   "q": "A 76-year-old man with a long-term indwelling urinary catheter develops fever of 38.6°C without another source. Urinalysis shows pyuria and bacteriuria. Which step should be taken before sending the urine culture?",
+   "options": [
+    "Replace (or remove) the catheter, then collect the specimen",
+    "Collect urine from the drainage bag",
+    "Start antibiotics, then culture urine 48 hours later",
+    "Irrigate the catheter with antibiotic solution",
+    "No culture is needed, since bacteriuria is expected"
+   ],
+   "answer": 0,
+   "explain": "During CAUTI treatment the catheter should be exchanged or removed, ideally before cultures, so results reflect bladder rather than biofilm microbiology. (B: Bag urine reflects contamination.) (C: Antibiotics before culture obscure results.) (D: Antibiotic irrigation isn't recommended.) (E: A symptomatic patient needs a culture to guide therapy.) Source: Ch 0140, Catheter-Associated UTI"
+  },
+  {
+   "q": "A 70-year-old woman with dementia is brought in with increased confusion over 1 day. She has no fever, hemodynamic instability, or urinary symptoms reported by caregivers. Urinalysis shows pyuria and bacteria. Which of the following is the most appropriate approach?",
+   "options": [
+    "Start ceftriaxone, as pyuria confirms UTI",
+    "Base the decision on the degree of pyuria",
+    "Start nitrofurantoin empirically and discharge",
+    "Order a urine culture only if confusion persists for 1 week",
+    "Evaluate for sepsis and other causes of delirium, get collateral history, and avoid premature attribution to UTI"
+   ],
+   "answer": 4,
+   "explain": "In an older patient with isolated altered mentation, establish whether there's sepsis, seek collateral history, and rule out other causes of delirium. Pyuria and bacteriuria may simply be ASB. (A: Pyuria doesn't confirm UTI.) (B: The degree of pyuria doesn't distinguish ASB from UTI.) (C: Empirical treatment and discharge risk missing the real cause.) (D: Waiting a week is wrong.) Source: Ch 0140, Asymptomatic Bacteriuria (clinical)"
+  },
+  {
+   "q": "A 52-year-old woman with CKD (creatinine clearance 25 mL/min) has acute uncomplicated cystitis. Which agent should be avoided?",
+   "options": [
+    "Fosfomycin",
+    "Nitrofurantoin",
+    "Cephalexin",
+    "TMP-SMX with dose adjustment",
+    "Pivmecillinam"
+   ],
+   "answer": 1,
+   "explain": "Nitrofurantoin shouldn't be used when creatinine clearance is <30 mL/min. (A: Fosfomycin remains an option.) (C: Cephalexin remains an option.) (D: Dose-adjusted TMP-SMX remains an option.) (E: Pivmecillinam remains an option.) Source: Ch 0140, Cystitis (treatment)"
+  },
+  {
+   "q": "A 58-year-old man has had three episodes of E. coli cystitis in the past year, each responding to short antibiotic courses, without fever. Which diagnosis should be specifically evaluated?",
+   "options": [
+    "Chronic pelvic pain syndrome",
+    "Interstitial cystitis",
+    "Chronic bacterial prostatitis",
+    "Gonococcal urethritis",
+    "Asymptomatic bacteriuria"
+   ],
+   "answer": 2,
+   "explain": "Chronic bacterial prostatitis presents as recurrent cystitis in men, often without systemic signs. Men with recurrent cystitis should be evaluated for a prostatic focus and retention. (A: CPPS has no bacteriuria.) (B: Interstitial cystitis has no bacteriuria.) (D: Gonococcal urethritis isn't recurrent E. coli.) (E: He was symptomatic.) Source: Ch 0140, Prostatitis"
+  },
+  {
+   "q": "A 67-year-old man in the ICU has an indwelling catheter and Candida albicans in his urine. He is asymptomatic and not neutropenic, with no planned urologic procedure. Which of the following is the most appropriate management?",
+   "options": [
+    "Remove the catheter if possible and don't give antifungal therapy",
+    "Fluconazole for 14 days",
+    "Amphotericin B bladder irrigation",
+    "IV micafungin",
+    "Replace the catheter and start fluconazole"
+   ],
+   "answer": 0,
+   "explain": "Catheter removal resolves candiduria in more than a third of asymptomatic cases. Treating asymptomatic candiduria doesn't reduce recurrence or infection, except in high-risk groups (neutropenia, urologic manipulation, low-birth-weight infants). (B: Antifungals aren't indicated.) (C: Bladder irrigation isn't recommended.) (D: Antifungals aren't indicated.) (E: Antifungals aren't indicated.) Source: Ch 0140, Candiduria"
+  },
+  {
+   "q": "A 29-year-old woman has 4 episodes of uncomplicated cystitis per year, temporally related to intercourse. She wants a nonantibiotic preventive option first. Which option has evidence of benefit comparable to antibiotic prophylaxis?",
+   "options": [
+    "Oral estrogen",
+    "Daily ibuprofen",
+    "Oral mannose",
+    "Methenamine hippurate",
+    "Silver-coated catheters"
+   ],
+   "answer": 3,
+   "explain": "Two recent trials found methenamine hippurate (converted to formaldehyde in the bladder) well tolerated and possibly as effective as antibiotic prophylaxis. (A: Oral estrogen shouldn't be used.) (B: NSAIDs aren't preventive.) (C: Mannose results are mixed.) (E: Silver catheters are irrelevant.) Source: Ch 0140, Prevention of Recurrent UTI in Women"
+  },
+  {
+   "q": "A 63-year-old postmenopausal woman has recurrent cystitis. Imaging shows no stones and post-void residual is normal. Which hormonal option reduces recurrences?",
+   "options": [
+    "Oral conjugated estrogens",
+    "Oral contraceptive pills",
+    "Testosterone patch",
+    "No hormonal option is effective",
+    "Vaginal (topical) estrogen"
+   ],
+   "answer": 4,
+   "explain": "Topical estrogen reduces recurrent UTI in postmenopausal women by restoring vaginal ecology, without changing systemic hormone levels. Oral estrogens shouldn't be used to prevent UTI. (A: Oral estrogen isn't used for UTI prevention.) (B: Not indicated.) (C: Not indicated.) (D: Vaginal estrogen is effective.) Source: Ch 0140, Vaginal Ecology"
+  },
+  {
+   "q": "A 44-year-old woman with pyelonephritis remains febrile with flank pain after 72 hours of appropriate IV antibiotics for a susceptible organism. Which of the following is the most appropriate next step?",
+   "options": [
+    "Add a second antibiotic empirically",
+    "Imaging to look for obstruction, papillary necrosis or abscess",
+    "Switch to oral nitrofurantoin",
+    "Continue the same therapy for 3 more weeks",
+    "Repeat the urine dipstick"
+   ],
+   "answer": 1,
+   "explain": "Patients with pyelonephritis not responding within 72 hours should be evaluated for an uncontrolled source (obstruction, papillary necrosis, abscess) that may need drainage. (A: Adding antibiotics without a source evaluation misses the problem.) (C: Nitrofurantoin doesn't reach renal tissue.) (D: Continuing without a source evaluation misses the problem.) (E: A dipstick adds nothing.) Source: Ch 0140, Pyelonephritis (treatment)"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0141-sexually-transmitted-infections-overview-and-clinical-approach",
+ "name": "Sexually Transmitted Infections: Overview and Clinical Approach (Harrison Ch 141)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 141: Sexually Transmitted Infections: Overview and Clinical Approach.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "Most common STI in the U.S.?",
+   "back": "Genital HPV"
+  },
+  {
+   "front": "Most common cause of genital ulcers in U.S. and worldwide?",
+   "back": "Herpes simplex virus"
+  },
+  {
+   "front": "The 4 Cs of STI prevention after treatment?",
+   "back": "Contact tracing, compliance, counseling, condoms"
+  },
+  {
+   "front": "HIV screening recommendation for adults?",
+   "back": "At least once for all adults; more often if at risk"
+  },
+  {
+   "front": "Causes of male urethritis?",
+   "back": "Gonorrhea, chlamydia, M. genitalium, Trichomonas, HSV, adenovirus"
+  },
+  {
+   "front": "Objective evidence of urethritis on Gram stain?",
+   "back": ">=2 neutrophils per 1000x field"
+  },
+  {
+   "front": "Sensitivity of urethral Gram stain for gonorrhea?",
+   "back": "98% (absence of GNID -> presumptive NGU)"
+  },
+  {
+   "front": "First-catch urine specimen for NAAT?",
+   "back": "First 10-15 mL; no voiding for prior 2 h"
+  },
+  {
+   "front": "Gonorrhea treatment?",
+   "back": "Ceftriaxone 500 mg IM once (1 g if >=150 kg)"
+  },
+  {
+   "front": "Why not oral cephalosporins, fluoroquinolones or azithromycin for gonorrhea?",
+   "back": "Resistance; azithromycin no longer recommended as co-therapy"
+  },
+  {
+   "front": "Preferred chlamydia treatment?",
+   "back": "Doxycycline 100 mg bid for 7 days"
+  },
+  {
+   "front": "Partner window for urethritis treatment?",
+   "back": "Partners within past 60 days tested and given same regimen"
+  },
+  {
+   "front": "Most common cause of persistent urethritis after treatment?",
+   "back": "Mycoplasma genitalium (azithromycin then moxifloxacin)"
+  },
+  {
+   "front": "Ureaplasma testing in urethritis?",
+   "back": "Not recommended (testing or presumptive treatment)"
+  },
+  {
+   "front": "Testicular torsion features?",
+   "back": "Sudden pain in 2nd-3rd decade, high-riding testis, absent Doppler flow -> surgical emergency"
+  },
+  {
+   "front": "Epididymitis causes by age/risk?",
+   "back": "<35 sexually active: chlamydia > gonorrhea; older/instrumentation or insertive anal sex: enteric organisms"
+  },
+  {
+   "front": "Epididymitis treatment (STI)?",
+   "back": "Ceftriaxone 500 mg IM once + doxycycline 100 mg bid x10 days"
+  },
+  {
+   "front": "Epididymitis treatment when enterics suspected?",
+   "back": "Ceftriaxone + levofloxacin 500 mg daily x10 days"
+  },
+  {
+   "front": "Persistent epididymitis after therapy?",
+   "back": "Consider testicular tumor or TB"
+  },
+  {
+   "front": "Urethral syndrome in women?",
+   "back": "Internal dysuria, pyuria, <10^2 uropathogens/mL; chlamydia or gonorrhea"
+  },
+  {
+   "front": "Internal vs external dysuria?",
+   "back": "Internal: urethritis/cystitis; external: vulvar HSV or candidiasis"
+  },
+  {
+   "front": "Vaginal pH: candidiasis, trichomoniasis, BV?",
+   "back": "Candida <=4.5; trichomoniasis >=5; BV >4.5"
+  },
+  {
+   "front": "Strawberry cervix?",
+   "back": "Trichomoniasis"
+  },
+  {
+   "front": "Saline microscopy sensitivity for trichomonas?",
+   "back": "Detects fewer than half; NAAT more sensitive"
+  },
+  {
+   "front": "Trichomoniasis treatment?",
+   "back": "Oral metronidazole (7-day course preferred) or tinidazole; treat partner"
+  },
+  {
+   "front": "Is metronidazole gel effective for trichomoniasis?",
+   "back": "No, unreliable; use systemic therapy"
+  },
+  {
+   "front": "Metronidazole in pregnancy for trichomoniasis?",
+   "back": "Systemic metronidazole recommended throughout pregnancy"
+  },
+  {
+   "front": "Amsel criteria for BV?",
+   "back": "3 of 4: homogeneous discharge, pH >4.5, fishy amine odor with KOH, clue cells"
+  },
+  {
+   "front": "BV treatment?",
+   "back": "Metronidazole 500 mg bid x7 d, metronidazole gel or clindamycin cream; secnidazole"
+  },
+  {
+   "front": "Partner treatment in BV?",
+   "back": "Not recommended; doesn't reduce recurrence"
+  },
+  {
+   "front": "BV screening in pregnancy?",
+   "back": "USPSTF recommends against routine screening (treatment didn't reduce preterm birth)"
+  },
+  {
+   "front": "BV-associated organisms?",
+   "back": "Gardnerella, Mycoplasma hominis, anaerobes (Mobiluncus, Prevotella, Atopobium); loss of H2O2 lactobacilli"
+  },
+  {
+   "front": "BV recurrence prevention?",
+   "back": "Twice-weekly metronidazole gel; vaginal L. crispatus (LACTIN-V)"
+  },
+  {
+   "front": "Uncomplicated vulvovaginal candidiasis treatment?",
+   "back": "Topical azole 3-7 d or fluconazole 150 mg once"
+  },
+  {
+   "front": "Complicated vulvovaginal candidiasis?",
+   "back": ">=4 episodes/yr, severe, non-albicans, uncontrolled diabetes, immunosuppression, pregnancy"
+  },
+  {
+   "front": "Candida species associated with azole resistance?",
+   "back": "Candida glabrata"
+  },
+  {
+   "front": "Who should self-treat yeast vaginitis?",
+   "back": "Only women with classic pruritus and prior clinician-documented episodes"
+  },
+  {
+   "front": "Signs of mucopurulent cervicitis?",
+   "back": "Yellow endocervical mucopus, easily induced bleeding, edematous ectopy; >=20 PMNs/1000x field"
+  },
+  {
+   "front": "Mucopurulent cervicitis empiric treatment?",
+   "back": "Chlamydia therapy if risk (age <25, new/multiple partners); add gonorrhea if prevalent"
+  },
+  {
+   "front": "Cervical ectopy management?",
+   "back": "Normal in adolescents; no cauterization"
+  },
+  {
+   "front": "PID organisms?",
+   "back": "Gonorrhea, chlamydia, M. genitalium, BV anaerobes"
+  },
+  {
+   "front": "PID risk factors?",
+   "back": "Cervicitis, BV, prior salpingitis, douching, recent IUD insertion, menses"
+  },
+  {
+   "front": "Factors lowering PID risk?",
+   "back": "Oral contraceptives, tubal ligation"
+  },
+  {
+   "front": "CDC criteria to start empiric PID treatment?",
+   "back": "At-risk woman with pelvic pain, no other cause, and cervical motion, uterine or adnexal tenderness"
+  },
+  {
+   "front": "Fever frequency in acute salpingitis?",
+   "back": "Only ~1/3 have T >38 C"
+  },
+  {
+   "front": "Fitz-Hugh-Curtis syndrome?",
+   "back": "Perihepatitis with pleuritic RUQ pain in PID; now mostly chlamydial; normal LFTs/US"
+  },
+  {
+   "front": "Test required whenever PID is considered?",
+   "back": "Beta-hCG (ectopic pregnancy)"
+  },
+  {
+   "front": "Features favoring appendicitis over PID?",
+   "back": "Early anorexia/vomiting, onset after day 14 of cycle, unilateral pain"
+  },
+  {
+   "front": "Outpatient PID regimen?",
+   "back": "Ceftriaxone 500 mg IM + doxycycline bid x14 d + metronidazole bid x14 d"
+  },
+  {
+   "front": "Inpatient PID regimens?",
+   "back": "Cefotetan/cefoxitin + doxycycline, or clindamycin + gentamicin; oral after 48 h improvement to 14 d"
+  },
+  {
+   "front": "Indications to hospitalize PID?",
+   "back": "Uncertain diagnosis, pregnancy, TOA, severe illness/vomiting, HIV, can't follow outpatient regimen, outpatient failure"
+  },
+  {
+   "front": "PEACH trial result?",
+   "back": "Outpatient = inpatient treatment for mild-moderate PID"
+  },
+  {
+   "front": "Follow-up after outpatient PID treatment?",
+   "back": "Reassess within 72 h"
+  },
+  {
+   "front": "Infertility risk after PID episodes?",
+   "back": "11% after one, 23% after two, 54% after three or more"
+  },
+  {
+   "front": "Effect of chlamydia screening on PID?",
+   "back": "56% lower PID rate"
+  },
+  {
+   "front": "Chlamydia screening recommendation?",
+   "back": "Sexually active women <=25 annually; vaginal swab preferred"
+  },
+  {
+   "front": "Syphilis chancre features?",
+   "back": "Single, painless, indurated, clean base; firm nontender bilateral nodes"
+  },
+  {
+   "front": "Chancroid features?",
+   "back": "Multiple very painful undermined purulent ulcers; tender suppurative unilateral nodes"
+  },
+  {
+   "front": "Donovanosis features?",
+   "back": "Painless beefy-red velvety ulcer that bleeds; pseudobuboes"
+  },
+  {
+   "front": "Proportion of chancres seronegative initially?",
+   "back": "~30%; treat presumptively if high risk and repeat serology"
+  },
+  {
+   "front": "Tests for every patient with a genital ulcer?",
+   "back": "Syphilis serology and HIV test"
+  },
+  {
+   "front": "Primary/early syphilis treatment?",
+   "back": "Benzathine penicillin G 2.4 million units IM once"
+  },
+  {
+   "front": "Chancroid treatment?",
+   "back": "Ciprofloxacin 500 mg once, ceftriaxone IM once, or azithromycin 1 g once"
+  },
+  {
+   "front": "When to biopsy a genital ulcer?",
+   "back": "Persists beyond natural history and doesn't respond to syndromic therapy (donovanosis, cancer)"
+  },
+  {
+   "front": "Causes of STI proctitis?",
+   "back": "HSV, gonorrhea, chlamydia (incl. LGV), syphilis"
+  },
+  {
+   "front": "Proctitis with severe pain and fever?",
+   "back": "HSV or LGV (HSV may cause sacral radiculopathy)"
+  },
+  {
+   "front": "LGV proctitis histology and treatment?",
+   "back": "Crohn's-like crypt abscesses/granulomas; doxycycline 100 mg bid x21 days"
+  },
+  {
+   "front": "Empiric STI proctitis treatment?",
+   "back": "Ceftriaxone 500 mg IM + doxycycline 100 mg bid x7 d"
+  },
+  {
+   "front": "Doxy-PEP?",
+   "back": "Doxycycline 200 mg within 72 h of condomless sex; MSM and transgender women; not effective in cisgender women"
+  },
+  {
+   "front": "Partner notification windows?",
+   "back": "Gonorrhea 1 month, chlamydia 1-2 months, early syphilis up to 3 months"
+  },
+  {
+   "front": "Expedited partner therapy?",
+   "back": "Patient delivers treatment to partners; reduces gonorrhea/chlamydia reinfection"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 23-year-old man has 3 days of dysuria and purulent urethral discharge. Gram stain of the discharge shows many neutrophils with intracellular gram-negative diplococci. Chlamydia NAAT is pending. Which treatment is most appropriate?",
+   "options": [
+    "Oral cefixime alone",
+    "Azithromycin 1 g orally alone",
+    "Ceftriaxone 500 mg IM once, plus doxycycline 100 mg bid for 7 days unless chlamydia is excluded",
+    "Ciprofloxacin 500 mg once",
+    "Ceftriaxone 500 mg IM plus azithromycin 1 g"
+   ],
+   "answer": 2,
+   "explain": "Gonococcal urethritis is treated with ceftriaxone 500 mg IM. Doxycycline is the preferred drug for possible chlamydial co-infection when chlamydia hasn't been excluded. (A: Oral cephalosporins aren't recommended for gonorrhea.) (B: Azithromycin is no longer recommended (resistance), alone or as co-therapy.) (D: Fluoroquinolones aren't recommended for gonorrhea.) (E: Azithromycin is no longer recommended as co-therapy.) Source: Ch 0141, Treatment: Urethritis in Men; Epididymitis; Table 141-4"
+  },
+  {
+   "q": "A 28-year-old woman has a thin, gray, homogeneous discharge with a fishy odor, especially after intercourse. There is no vulvar inflammation. Vaginal pH is 5.0, the whiff test is positive, and saline microscopy shows clue cells. Which treatment is most appropriate?",
+   "options": [
+    "Metronidazole 500 mg orally bid for 7 days, without routine partner treatment",
+    "Fluconazole 150 mg single dose",
+    "Metronidazole for her and her male partner",
+    "Ceftriaxone plus doxycycline",
+    "Clotrimazole vaginal tablets for 7 days"
+   ],
+   "answer": 0,
+   "explain": "This is BV by Amsel criteria (homogeneous discharge, pH >4.5, positive whiff test, clue cells). Treatment is metronidazole 500 mg bid for 7 days. Treating male partners doesn't reduce recurrence. (B: Antifungals treat candidiasis.) (C: Partner treatment isn't recommended for BV.) (D: Ceftriaxone plus doxycycline treats cervicitis, not BV.) (E: Antifungals treat candidiasis.) Source: Ch 0141, Bacterial Vaginosis; Table 141-5"
+  },
+  {
+   "q": "A 30-year-old woman has a profuse, frothy yellow discharge with vulvar irritation. Exam shows punctate cervical hemorrhages. Vaginal pH is 6.0, and saline microscopy shows motile flagellated organisms. Which of the following is the most appropriate management?",
+   "options": [
+    "Metronidazole vaginal gel for 5 days",
+    "Fluconazole 150 mg single dose",
+    "Clindamycin cream for 7 days",
+    "Treat her alone; partners don't need treatment",
+    "Oral metronidazole (preferably a 7-day course), plus treatment of her sexual partner"
+   ],
+   "answer": 4,
+   "explain": "This is trichomoniasis (profuse yellow discharge, strawberry cervix, pH ≥5, motile trichomonads). Only nitroimidazoles cure it, and a weeklong metronidazole course is preferred over a single dose. Treating the partner is standard of care. (A: Vaginal metronidazole gel is unreliable for trichomoniasis.) (B: Fluconazole doesn't treat trichomoniasis.) (C: Clindamycin doesn't treat trichomoniasis.) (D: Partners need treatment.) Source: Ch 0141, Vaginal Trichomoniasis; Treatment"
+  },
+  {
+   "q": "A 21-year-old woman has 4 days of bilateral lower abdominal pain. Exam shows mucopurulent cervical discharge with cervical motion, uterine and adnexal tenderness. Temperature is 37.8°C and β-hCG is negative. She tolerates oral intake, and no abscess is suspected. Which regimen is most appropriate?",
+   "options": [
+    "Admission for IV clindamycin and gentamicin",
+    "Oral azithromycin alone",
+    "Oral metronidazole alone",
+    "Ceftriaxone 500 mg IM once plus doxycycline and metronidazole for 14 days, with reassessment within 72 hours",
+    "Laparoscopy before any antibiotics"
+   ],
+   "answer": 3,
+   "explain": "Mild to moderate PID can be treated as an outpatient (PEACH trial). The regimen is ceftriaxone plus doxycycline plus metronidazole for 14 days, with clinical reassessment within 72 hours. (A: Hospitalization isn't required here.) (B: Azithromycin alone is inadequate.) (C: Metronidazole alone is inadequate.) (E: Antibiotics shouldn't be withheld for laparoscopy.) Source: Ch 0141, Treatment: Pelvic Inflammatory Disease; Table 141-6"
+  },
+  {
+   "q": "A 26-year-old woman being treated for PID develops sharp right upper quadrant pain that is worse with breathing. LFTs and gallbladder ultrasound are normal. Which organism is most commonly associated with this complication today?",
+   "options": [
+    "Neisseria gonorrhoeae",
+    "Chlamydia trachomatis",
+    "Escherichia coli",
+    "Mycoplasma hominis",
+    "Actinomyces israelii"
+   ],
+   "answer": 1,
+   "explain": "This is Fitz-Hugh–Curtis perihepatitis (pleuritic RUQ pain with normal LFTs and ultrasound). It was historically linked to gonorrhea but is now mostly caused by chlamydia. (A: Gonorrhea was the historical association, not the most common cause today.) (C: E. coli isn't a typical cause.) (D: M. hominis isn't a typical cause.) (E: Actinomyces isn't a typical cause.) Source: Ch 0141, Perihepatitis and Periappendicitis"
+  },
+  {
+   "q": "A 32-year-old man who has sex with men has a single painless, indurated, clean-based penile ulcer with firm, nontender bilateral inguinal adenopathy. It appeared 3 weeks after he had a new partner. The RPR is nonreactive. Which of the following is the most appropriate management?",
+   "options": [
+    "Reassure him, since the RPR is negative",
+    "Acyclovir for 7 days",
+    "Benzathine penicillin G 2.4 million units IM now, with repeat serology in 1–2 weeks",
+    "Azithromycin 1 g once for chancroid",
+    "Biopsy before any treatment"
+   ],
+   "answer": 2,
+   "explain": "A painless, indurated chancre with firm, nontender nodes suggests primary syphilis. About 30% of chancres are seronegative at first, and treatment shouldn't be withheld in high-risk patients such as MSM. Repeat serology 1–2 weeks after treatment usually shows seroconversion. (A: A negative RPR doesn't exclude primary syphilis.) (B: Acyclovir treats herpes, which causes painful vesicles and shallow ulcers.) (D: Chancroid causes painful ulcers.) (E: Biopsy is reserved for ulcers that persist despite syndromic therapy.) Source: Ch 0141, Ulcerative Genital or Perianal Lesions; Tables 141-7 and 141-8"
+  },
+  {
+   "q": "A 25-year-old man who recently returned from East Africa has several very painful, ragged, undermined ulcers with a purulent base and a tender, fluctuant unilateral inguinal lymph node. Which organism is most likely?",
+   "options": [
+    "Treponema pallidum",
+    "Herpes simplex virus type 2",
+    "Klebsiella granulomatis",
+    "Chlamydia trachomatis serovar L",
+    "Haemophilus ducreyi"
+   ],
+   "answer": 4,
+   "explain": "Chancroid (H. ducreyi) causes multiple very painful, undermined, purulent ulcers with tender, suppurative unilateral adenopathy, especially after exposure in an endemic area. (A: Syphilis ulcers are painless.) (B: Herpes ulcers are shallow and arise from vesicles.) (C: Donovanosis is painless and beefy red.) (D: The primary LGV lesion is usually inapparent.) Source: Ch 0141, Table 141-7"
+  },
+  {
+   "q": "A 19-year-old man has sudden, severe right testicular pain that began 2 hours ago during sleep, with nausea. The right testis lies high with a horizontal lie, and Doppler shows absent blood flow. Which of the following is the most appropriate next step?",
+   "options": [
+    "Emergency surgical exploration",
+    "Ceftriaxone plus doxycycline",
+    "Urine NAAT and reassess tomorrow",
+    "Levofloxacin for 10 days",
+    "Scrotal elevation and NSAIDs"
+   ],
+   "answer": 0,
+   "explain": "Testicular torsion (sudden pain in the 2nd–3rd decade, high-riding testis, absent Doppler flow) is a surgical emergency and must be distinguished from epididymitis. (B: Antibiotics treat epididymitis, not torsion.) (C: Delay risks losing the testis.) (D: Antibiotics treat epididymitis, not torsion.) (E: Conservative care risks losing the testis.) Source: Ch 0141, Epididymitis"
+  },
+  {
+   "q": "A 64-year-old man has acute unilateral epididymal pain and swelling 1 week after cystoscopy. Urinalysis shows bacteriuria, and there is no urethral discharge. Which organisms most likely cause this?",
+   "options": [
+    "Chlamydia trachomatis",
+    "Neisseria gonorrhoeae",
+    "Mycoplasma genitalium",
+    "Enteric gram-negative urinary pathogens",
+    "Treponema pallidum"
+   ],
+   "answer": 3,
+   "explain": "Epididymitis in older men or after urinary instrumentation is usually caused by urinary pathogens. These patients have bacteriuria but no urethritis. (A: Chlamydia predominates in sexually active men <35.) (B: Gonorrhea predominates in sexually active men <35.) (C: M. genitalium isn't typical in this setting.) (E: Syphilis isn't typical in this setting.) Source: Ch 0141, Epididymitis"
+  },
+  {
+   "q": "A 27-year-old man was treated with ceftriaxone and doxycycline for urethritis 3 weeks ago and took all of the medication. He reports no new sexual exposure but has persistent discharge with urethral neutrophils. Gonorrhea and chlamydia NAATs were negative. Which organism is the most common cause of persistent urethritis like this?",
+   "options": [
+    "Ureaplasma parvum",
+    "Candida albicans",
+    "Mycoplasma genitalium",
+    "Resistant gonorrhea",
+    "Herpes simplex virus"
+   ],
+   "answer": 2,
+   "explain": "When urethritis persists after adherent treatment without reexposure, M. genitalium is the most common cause. It is often resistant to doxycycline and azithromycin; moxifloxacin is an option. (A: Testing for or treating Ureaplasma isn't recommended.) (B: Candida isn't a typical cause.) (D: The gonorrhea NAAT was negative.) (E: HSV isn't a typical cause.) Source: Ch 0141, Treatment: Urethritis in Men; Table 141-4"
+  },
+  {
+   "q": "A 35-year-old man who has receptive anal sex with men has severe anorectal pain, fever, tenesmus, bloody discharge and tender inguinal nodes. Rectal biopsy shows crypt abscesses and granulomas resembling Crohn's disease. NAAT for C. trachomatis is positive. Which treatment is most appropriate?",
+   "options": [
+    "Doxycycline 100 mg bid for 7 days",
+    "Doxycycline 100 mg bid for 21 days",
+    "Ceftriaxone 500 mg IM alone",
+    "Mesalamine",
+    "Infliximab"
+   ],
+   "answer": 1,
+   "explain": "LGV proctocolitis causes severe pain, fever and Crohn's-like histology. The recommended treatment is doxycycline 100 mg bid for 21 days. (A: 7 days is the regimen for non-LGV chlamydia.) (C: Ceftriaxone doesn't treat chlamydia.) (D: Treating this as IBD misses a curable infection.) (E: Treating this as IBD misses a curable infection.) Source: Ch 0141, Proctitis; Treatment"
+  },
+  {
+   "q": "A 22-year-old sexually active woman comes for a routine visit and has no symptoms. Which screening is recommended?",
+   "options": [
+    "Annual herpes simplex type 2 serology",
+    "Pap testing every year starting at sexual debut",
+    "Screening for bacterial vaginosis",
+    "No STI screening is indicated without symptoms",
+    "Annual Chlamydia trachomatis NAAT (vaginal swab preferred)"
+   ],
+   "answer": 4,
+   "explain": "The USPSTF and CDC recommend annual chlamydia screening for sexually active women ≤25. A vaginal swab is the preferred specimen. (A: HSV-2 serology isn't routine.) (B: Pap testing isn't done annually from sexual debut.) (C: BV screening isn't recommended.) (D: She should be screened even without symptoms.) Source: Ch 0141, STI Risk Assessment; Prevention (PID)"
+  },
+  {
+   "q": "A 29-year-old man who has sex with men and takes HIV PrEP asks about preventing bacterial STIs after condomless sex. Which recommendation reflects current evidence?",
+   "options": [
+    "Doxycycline 200 mg once within 72 hours after condomless sex",
+    "Daily azithromycin prophylaxis",
+    "Weekly ceftriaxone injections",
+    "Doxycycline prophylaxis is equally effective in cisgender women",
+    "Prophylactic amoxicillin after each exposure"
+   ],
+   "answer": 0,
+   "explain": "Doxy-PEP (200 mg within 72 hours of condomless sex, maximum 200 mg/day) reduces chlamydia, syphilis and possibly gonorrhea in MSM and transgender women. (B: Azithromycin prophylaxis isn't supported.) (C: Ceftriaxone prophylaxis isn't supported.) (D: Trials in cisgender women didn't show efficacy.) (E: Amoxicillin prophylaxis isn't supported.) Source: Ch 0141, Prevention and Control of STIs"
+  },
+  {
+   "q": "A 24-year-old woman has vulvar itching and a thick white clumpy discharge, with vulvar erythema and fissures. Vaginal pH is 4.2, and KOH prep shows pseudohyphae. This is her first episode this year. Which of the following is the most appropriate treatment?",
+   "options": [
+    "Metronidazole 500 mg bid for 7 days",
+    "Treatment of her male partner",
+    "Clindamycin vaginal cream",
+    "Fluconazole 150 mg orally as a single dose",
+    "Fluconazole weekly for 6 months"
+   ],
+   "answer": 3,
+   "explain": "This is uncomplicated vulvovaginal candidiasis (itch, clumped white discharge, pH ≤4.5, pseudohyphae). Treat with a short topical azole course or a single 150 mg dose of oral fluconazole. Partners don't need routine treatment. (A: Metronidazole treats BV or trichomoniasis.) (B: Partner treatment isn't routinely indicated.) (C: Clindamycin cream treats BV.) (E: Suppressive therapy is for complicated, recurrent disease.) Source: Ch 0141, Vulvovaginal Pruritus; Table 141-5"
+  },
+  {
+   "q": "A 31-year-old woman at 14 weeks' gestation asks to be screened for bacterial vaginosis to prevent preterm delivery. She has no symptoms. Which response reflects USPSTF guidance?",
+   "options": [
+    "Screen and treat with oral metronidazole",
+    "Screen and treat with clindamycin cream",
+    "Routine screening of asymptomatic pregnant women for BV isn't recommended",
+    "Screen only if she has had a prior preterm birth, then treat",
+    "Screen in every trimester"
+   ],
+   "answer": 2,
+   "explain": "BV in pregnancy raises the risk of preterm delivery, but treating it hasn't reduced preterm birth, even in women with a prior preterm birth. The USPSTF recommends against routine screening. (A: Screening isn't recommended.) (B: Screening isn't recommended.) (D: Treatment didn't help even after a prior preterm birth.) (E: Screening isn't recommended.) Source: Ch 0141, Bacterial Vaginosis (treatment)"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0143-acute-meningitis",
+ "name": "Acute Meningitis (Harrison Ch 143)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 143: Acute Meningitis.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "Causes of community-acquired bacterial meningitis (U.S.)?",
+   "back": "S. pneumoniae ~50%, N. meningitidis ~25%, GBS ~15%, Listeria ~10%, Hib <10%"
+  },
+  {
+   "front": "Most common cause of meningitis in adults >20?",
+   "back": "Streptococcus pneumoniae (mortality ~20%)"
+  },
+  {
+   "front": "Risk factors for pneumococcal meningitis?",
+   "back": "Pneumococcal pneumonia, otitis/sinusitis, alcoholism, diabetes, splenectomy, hypogammaglobulinemia, complement deficiency, basilar skull fracture with CSF leak"
+  },
+  {
+   "front": "Who should receive meningococcal vaccines before therapy?",
+   "back": "Patients starting complement inhibitors (and those with complement deficiencies): MenACWY + MenB or pentavalent"
+  },
+  {
+   "front": "Do MenB vaccines reduce nasopharyngeal carriage?",
+   "back": "No (conjugate ACWY vaccines do)"
+  },
+  {
+   "front": "Listeria meningitis risk groups?",
+   "back": "Neonates, pregnancy, age >60, impaired cell-mediated immunity"
+  },
+  {
+   "front": "Foods associated with Listeria?",
+   "back": "Soft cheese, deli meat, uncooked hot dogs, coleslaw, milk"
+  },
+  {
+   "front": "Meningitis organisms after shunts or Ommaya reservoirs?",
+   "back": "S. aureus and coagulase-negative staphylococci"
+  },
+  {
+   "front": "Gram-negative bacillary meningitis risk factors?",
+   "back": "Diabetes, cirrhosis, alcoholism, UTI, neurosurgery, head trauma with CSF leak"
+  },
+  {
+   "front": "Why can neurologic injury progress after CSF sterilization?",
+   "back": "Damage is driven by host inflammatory response (TNF-alpha, IL-1beta)"
+  },
+  {
+   "front": "Frequency of classic meningitis signs?",
+   "back": "Fever, headache, nuchal rigidity each >80%; decreased consciousness >75%"
+  },
+  {
+   "front": "Kernig's sign?",
+   "back": "Supine, hip and knee flexed; pain on passive knee extension"
+  },
+  {
+   "front": "Brudzinski's sign?",
+   "back": "Passive neck flexion causes hip and knee flexion"
+  },
+  {
+   "front": "Seizures in bacterial meningitis: frequency and causes?",
+   "back": "15-40%; focal from ischemia/venous thrombosis; generalized from hyponatremia, anoxia, drug toxicity"
+  },
+  {
+   "front": "Opening pressure in bacterial meningitis?",
+   "back": ">180 mmH2O in >90%; >400 in 20%"
+  },
+  {
+   "front": "Cushing reflex?",
+   "back": "Bradycardia, hypertension, irregular respirations (raised ICP)"
+  },
+  {
+   "front": "Goal time to antibiotics in bacterial meningitis?",
+   "back": "Within 60 minutes of arrival"
+  },
+  {
+   "front": "When can LP be done without imaging?",
+   "back": "Immunocompetent, no recent head trauma, normal consciousness, no papilledema or focal deficit"
+  },
+  {
+   "front": "Does antibiotic pretreatment for a few hours ruin the CSF?",
+   "back": "No; cell count, glucose, Gram stain and PCR largely preserved"
+  },
+  {
+   "front": "Classic CSF in bacterial meningitis?",
+   "back": "PMN pleocytosis, glucose <40 mg/dL (ratio <0.4), protein >45 mg/dL, high opening pressure"
+  },
+  {
+   "front": "CSF/serum glucose ratio suggestive of bacterial meningitis?",
+   "back": "<0.4 (also fungal, TB, carcinomatous)"
+  },
+  {
+   "front": "Effect of D50 just before LP on CSF glucose?",
+   "back": "Minimal unless hours pass (equilibration takes 30 min to hours)"
+  },
+  {
+   "front": "Limitations of multiplex CSF PCR panel?",
+   "back": "Misses staphylococci and many gram-negatives; can't replace culture (susceptibility)"
+  },
+  {
+   "front": "MRI finding distinguishing HSV encephalitis from bacterial meningitis?",
+   "back": "T2/FLAIR lesions in orbitofrontal, anterior and medial temporal lobes"
+  },
+  {
+   "front": "CSF HSV PCR performance?",
+   "back": "96% sensitive, 99% specific"
+  },
+  {
+   "front": "Ehrlichiosis/anaplasmosis lab clues?",
+   "back": "Leukopenia, thrombocytopenia, anemia, elevated transaminases"
+  },
+  {
+   "front": "Empiric meningitis therapy, adults <55 immunocompetent?",
+   "back": "Ceftriaxone, cefotaxime or cefepime + vancomycin (+ dexamethasone, acyclovir)"
+  },
+  {
+   "front": "When to add ampicillin to empiric meningitis therapy?",
+   "back": "Age <3 months, >55, alcoholism/debility, pregnancy, transplant, malignancy, immunosuppression"
+  },
+  {
+   "front": "Empiric therapy for post-neurosurgical or hospital-acquired meningitis?",
+   "back": "Vancomycin + ceftazidime or meropenem (+ ampicillin if needed)"
+  },
+  {
+   "front": "When to add metronidazole for meningitis?",
+   "back": "Otitis, sinusitis or mastoiditis (gram-negative anaerobes)"
+  },
+  {
+   "front": "Why add doxycycline to empiric meningitis therapy?",
+   "back": "Tick season (RMSF, ehrlichiosis)"
+  },
+  {
+   "front": "Cefepime CNS adverse effects?",
+   "back": "Seizures, myoclonus, encephalopathy"
+  },
+  {
+   "front": "Can meropenem be used alone for meningitis?",
+   "back": "No"
+  },
+  {
+   "front": "Meningococcal meningitis treatment and duration?",
+   "back": "Penicillin G if susceptible (ceftriaxone if resistant); 7 days"
+  },
+  {
+   "front": "Meningococcal chemoprophylaxis options?",
+   "back": "Rifampin 600 mg q12h x2 d (not in pregnancy), azithromycin 500 mg once, ceftriaxone 250 mg IM once"
+  },
+  {
+   "front": "Definition of close meningococcal contact?",
+   "back": "Contact with oral secretions (kissing, shared drinks, toys, cigarettes)"
+  },
+  {
+   "front": "Pneumococcal cephalosporin MIC cutoffs in meningitis?",
+   "back": "<=0.5 susceptible (ceftriaxone alone); >1 -> vancomycin-based"
+  },
+  {
+   "front": "Pneumococcal meningitis duration and follow-up?",
+   "back": "2 weeks IV; repeat LP at 24-36 h; persistent organisms suggest resistance"
+  },
+  {
+   "front": "Rifampin role in pneumococcal meningitis?",
+   "back": "Synergistic add-on to vancomycin; never monotherapy"
+  },
+  {
+   "front": "Listeria meningitis treatment?",
+   "back": "Ampicillin >=3 weeks (+ gentamicin if critically ill); TMP-SMX if penicillin-allergic"
+  },
+  {
+   "front": "Gram-negative bacillary meningitis treatment and duration?",
+   "back": "3rd-gen cephalosporin (ceftazidime/meropenem for Pseudomonas); 3 weeks"
+  },
+  {
+   "front": "Dexamethasone dosing in bacterial meningitis?",
+   "back": "10 mg IV 15-20 min before or with first antibiotic, then q6h for 4 days"
+  },
+  {
+   "front": "Why give dexamethasone before antibiotics?",
+   "back": "It blocks TNF-alpha production only before macrophage/microglia activation"
+  },
+  {
+   "front": "Benefit of dexamethasone in adult meningitis?",
+   "back": "Unfavorable outcome 15 vs 25%, death 7 vs 15%; greatest in pneumococcal"
+  },
+  {
+   "front": "Dexamethasone started >6 h after antibiotics?",
+   "back": "Unlikely to help"
+  },
+  {
+   "front": "Vancomycin dose with dexamethasone in meningitis?",
+   "back": "45-60 mg/kg/day (dexamethasone reduces CSF penetration)"
+  },
+  {
+   "front": "Where is dexamethasone not recommended for meningitis?",
+   "back": "Low-income countries/sub-Saharan Africa with negative Gram stain and culture"
+  },
+  {
+   "front": "Emergency treatment of raised ICP?",
+   "back": "Head of bed 30-45 degrees, intubation, hyperventilation PaCO2 25-30, mannitol"
+  },
+  {
+   "front": "Bacterial meningitis mortality by organism?",
+   "back": "Hib/meningococcus/GBS 3-7%, Listeria 15%, pneumococcus 20%"
+  },
+  {
+   "front": "Common sequelae of bacterial meningitis?",
+   "back": "~25%: cognitive impairment, seizures, hearing loss, gait disturbance"
+  },
+  {
+   "front": "Features that argue against simple viral meningitis?",
+   "back": "Stupor, coma, seizures, focal signs (suggest encephalitis)"
+  },
+  {
+   "front": "Typical CSF in viral meningitis?",
+   "back": "Lymphocytic pleocytosis 25-500, normal glucose, protein 20-80"
+  },
+  {
+   "front": "Viral causes of early CSF neutrophilia?",
+   "back": "Echovirus 9, West Nile (45%), EEE, mumps"
+  },
+  {
+   "front": "Viral causes of low CSF glucose?",
+   "back": "Mumps and LCMV (10-30%)"
+  },
+  {
+   "front": "Lymphocytic pleocytosis with low glucose suggests?",
+   "back": "TB, fungal meningitis, Listeria, sarcoid, neoplastic meningitis"
+  },
+  {
+   "front": "Most common cause of viral meningitis?",
+   "back": "Enteroviruses (>85% of identified cases); summer-fall"
+  },
+  {
+   "front": "Diagnostic test of choice for enteroviral meningitis?",
+   "back": "CSF RT-PCR (>95% sensitive, best within 48 h)"
+  },
+  {
+   "front": "Best test for West Nile neuroinvasive disease?",
+   "back": "CSF IgM (PCR only ~70% sensitive)"
+  },
+  {
+   "front": "HSV meningitis features?",
+   "back": "HSV-2; with primary genital herpes in 25-35% of women; 20% recur; most recurrent (Mollaret) meningitis"
+  },
+  {
+   "front": "HSV type causing most HSV encephalitis?",
+   "back": "HSV-1 (90%)"
+  },
+  {
+   "front": "HIV meningitis features?",
+   "back": "5-10% of primary HIV; cranial nerve V, VII, VIII palsies; seroconversion may be delayed"
+  },
+  {
+   "front": "Mumps meningitis clues?",
+   "back": "Late winter/spring, males 3:1, parotitis/orchitis/pancreatitis, low glucose 10-30%"
+  },
+  {
+   "front": "LCMV meningitis clues?",
+   "back": "Fall/winter, house mice or pet rodents, leukopenia, thrombocytopenia, CSF >1000, low glucose"
+  },
+  {
+   "front": "Bacterial meningitis score (children) low-risk criteria?",
+   "back": "Negative Gram stain, CSF ANC <1000, CSF protein <80, blood ANC <10,000, no seizures"
+  },
+  {
+   "front": "Outpatient management criteria for viral meningitis?",
+   "back": "Immunocompetent, no focal signs or altered consciousness, classic CSF, reliable follow-up"
+  },
+  {
+   "front": "HSV meningitis treatment?",
+   "back": "IV acyclovir 15-30 mg/kg/d if ill, then oral (valacyclovir 1 g tid) for 7-14 days"
+  },
+  {
+   "front": "Viral meningitis in agammaglobulinemia?",
+   "back": "Give IVIG (chronic enteroviral infection)"
+  },
+  {
+   "front": "Causes of subacute meningitis?",
+   "back": "TB, Cryptococcus, Histoplasma, Coccidioides, Treponema pallidum"
+  },
+  {
+   "front": "CSF in tuberculous meningitis?",
+   "back": "Lymphocytes 10-500, protein 100-500 mg/dL, glucose 20-40 mg/dL, high pressure"
+  },
+  {
+   "front": "Best CSF sample for AFB smear?",
+   "back": "Last tube or the pellicle/clot; smear positive only 10-40%; culture ~50% in 4-8 weeks"
+  },
+  {
+   "front": "TB meningitis treatment?",
+   "back": "INH + RIF + PZA + EMB + pyridoxine; dexamethasone 12-16 mg/d x3 wk then taper (HIV-negative)"
+  },
+  {
+   "front": "Duration of TB meningitis therapy?",
+   "back": "PZA 8 weeks; INH/RIF for 6-12 months total (9-12 if slow response)"
+  },
+  {
+   "front": "Diagnostic test for cryptococcal meningitis?",
+   "back": "CSF cryptococcal antigen (highly sensitive and specific)"
+  },
+  {
+   "front": "CSF eosinophils suggest which fungal meningitis?",
+   "back": "Coccidioides immitis"
+  },
+  {
+   "front": "Coccidioidal meningitis diagnosis and treatment?",
+   "back": "CSF complement fixation antibody; high-dose fluconazole or AmB (+/- intrathecal), lifelong fluconazole"
+  },
+  {
+   "front": "What to follow during cryptococcal therapy?",
+   "back": "CSF cultures (not antigen titers)"
+  },
+  {
+   "front": "Most common complication of fungal meningitis?",
+   "back": "Hydrocephalus (ventriculostomy then VP shunt)"
+  },
+  {
+   "front": "Neurosyphilis CSF test interpretation?",
+   "back": "Positive CSF VDRL diagnostic; negative VDRL doesn't exclude; negative CSF FTA-ABS excludes"
+  },
+  {
+   "front": "Syphilitic meningitis treatment and follow-up?",
+   "back": "Aqueous penicillin G 3-4 MU IV q4h x10-14 d; repeat CSF every 6 months for 2 years"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 34-year-old man has 12 hours of fever, severe headache and neck stiffness. He is alert and oriented, with no papilledema or focal deficits, and no history of immunosuppression or head trauma. Blood cultures have been drawn. Which of the following is the most appropriate next step?",
+   "options": [
+    "CT of the head, then lumbar puncture, then antibiotics",
+    "MRI of the brain before any further management",
+    "Antibiotics only after CSF results return",
+    "Dexamethasone and empirical antibiotics with lumbar puncture without prior imaging",
+    "Observation with repeat examination in 6 hours"
+   ],
+   "answer": 3,
+   "explain": "LP without prior imaging is safe in an immunocompetent patient with no recent head trauma, normal consciousness, and no papilledema or focal deficits. Blood cultures, dexamethasone and empirical antibiotics shouldn't be delayed; the goal is antibiotics within 60 minutes. (A: Imaging isn't needed here and delays care.) (B: Imaging isn't needed here and delays care.) (C: Waiting for CSF results delays treatment.) (E: Observation is dangerous.) Source: Ch 0143, Diagnosis; Empirical Antimicrobial Therapy"
+  },
+  {
+   "q": "A 40-year-old woman with suspected community-acquired bacterial meningitis is immunocompetent and has no risk factors for Listeria. Which empirical antibiotic regimen is most appropriate, in addition to dexamethasone (and acyclovir pending HSV testing)?",
+   "options": [
+    "Ampicillin alone",
+    "Ceftriaxone plus vancomycin",
+    "Meropenem alone",
+    "Penicillin G plus gentamicin",
+    "Ceftriaxone alone"
+   ],
+   "answer": 1,
+   "explain": "Community-acquired meningitis in immunocompetent adults <55 is treated with a third- or fourth-generation cephalosporin plus vancomycin, because of penicillin- and cephalosporin-resistant pneumococci. (A: Ampicillin alone misses resistant pneumococci.) (C: Meropenem should never be used alone.) (D: Penicillin plus gentamicin misses resistant pneumococci.) (E: Ceftriaxone alone misses resistant pneumococci.) Source: Ch 0143, Empirical Antimicrobial Therapy; Table 143-1"
+  },
+  {
+   "q": "A 68-year-old man with diabetes has fever, confusion and nuchal rigidity. CSF shows 2200 WBC/μL (90% neutrophils), glucose 25 mg/dL and protein 240 mg/dL. Gram stain is pending. Which empirical regimen is most appropriate?",
+   "options": [
+    "Ceftriaxone plus vancomycin",
+    "Vancomycin plus metronidazole",
+    "Ampicillin plus gentamicin",
+    "Cefepime alone",
+    "Ampicillin plus ceftriaxone plus vancomycin, with dexamethasone"
+   ],
+   "answer": 4,
+   "explain": "Adults >55 and those with debilitating illness need ampicillin added for Listeria, plus a cephalosporin and vancomycin, with dexamethasone. (A: Ceftriaxone plus vancomycin misses Listeria.) (B: Vancomycin plus metronidazole is incomplete.) (C: Ampicillin plus gentamicin is incomplete.) (D: Cefepime alone misses Listeria and resistant pneumococci.) Source: Ch 0143, Table 143-1"
+  },
+  {
+   "q": "A 52-year-old woman develops fever and meningismus 5 days after craniotomy for a meningioma. Which empirical regimen is most appropriate?",
+   "options": [
+    "Vancomycin plus ceftazidime or meropenem (plus ampicillin if Listeria risk)",
+    "Ceftriaxone plus vancomycin",
+    "Penicillin G",
+    "Ceftriaxone plus metronidazole",
+    "Meropenem alone"
+   ],
+   "answer": 0,
+   "explain": "After neurosurgery, staphylococci and gram-negatives including Pseudomonas predominate. Vancomycin plus ceftazidime or meropenem is used, because ceftriaxone and cefotaxime don't adequately cover CNS Pseudomonas. (B: Ceftriaxone doesn't cover Pseudomonas.) (C: Penicillin G is inadequate.) (D: Ceftriaxone doesn't cover Pseudomonas.) (E: Meropenem shouldn't be used alone.) Source: Ch 0143, Empirical Antimicrobial Therapy; Table 143-1"
+  },
+  {
+   "q": "In a patient with suspected pneumococcal meningitis, when should dexamethasone be given for maximum benefit?",
+   "options": [
+    "After CSF culture confirms S. pneumoniae",
+    "24 hours after starting antibiotics, if the patient deteriorates",
+    "15–20 minutes before, or with, the first antibiotic dose, then every 6 hours for 4 days",
+    "Only if the CSF opening pressure exceeds 400 mmH2O",
+    "6–12 hours after the first antibiotic dose"
+   ],
+   "answer": 2,
+   "explain": "Dexamethasone inhibits TNF-α production only if given before macrophages are activated. The regimen is 10 mg 15–20 minutes before (or with) the first antibiotic dose, then every 6 hours for 4 days. It is unlikely to help if started >6 hours after antibiotics. (A: Too late to block cytokine production.) (B: Too late to block cytokine production.) (D: Opening pressure doesn't determine use.) (E: Too late to block cytokine production.) Source: Ch 0143, Adjunctive Therapy"
+  },
+  {
+   "q": "A 19-year-old college student is admitted with meningococcal meningitis. His roommate is well. Which chemoprophylaxis is appropriate for the roommate?",
+   "options": [
+    "No prophylaxis; observation only",
+    "Penicillin V for 10 days",
+    "Meningococcal vaccine alone",
+    "Vancomycin for 2 days",
+    "Rifampin 600 mg every 12 hours for 2 days, or a single dose of ciprofloxacin, azithromycin or IM ceftriaxone"
+   ],
+   "answer": 4,
+   "explain": "Close contacts (exposure to oral secretions) should receive chemoprophylaxis: rifampin 600 mg every 12 hours for 2 days, a single dose of azithromycin, or IM ceftriaxone. (Single-dose ciprofloxacin is listed in Ch 127.) (A: Contacts need prophylaxis.) (B: Penicillin V isn't a prophylaxis regimen.) (C: Vaccine alone doesn't give immediate protection.) (D: Vancomycin isn't used.) Source: Ch 0143, Meningococcal Meningitis; Ch 0127, Table 127-1"
+  },
+  {
+   "q": "A 47-year-old man with pneumococcal meningitis is improving clinically on ceftriaxone and vancomycin. The isolate's ceftriaxone MIC is 0.25 μg/mL. Which change is most appropriate?",
+   "options": [
+    "Add rifampin",
+    "Switch to meropenem",
+    "Continue both drugs for 4 weeks",
+    "Continue ceftriaxone alone to complete about 2 weeks of IV therapy",
+    "Switch to oral amoxicillin"
+   ],
+   "answer": 3,
+   "explain": "Pneumococci with cephalosporin MICs ≤0.5 μg/mL are susceptible, and ceftriaxone alone is adequate. Pneumococcal meningitis is treated with 2 weeks of IV therapy. (A: Rifampin is added to vancomycin only for resistant strains.) (B: No need to switch.) (C: Vancomycin isn't needed, and 4 weeks is too long.) (E: Oral therapy isn't appropriate.) Source: Ch 0143, Pneumococcal Meningitis"
+  },
+  {
+   "q": "A 72-year-old woman on prednisone for polymyalgia rheumatica has meningitis. CSF grows gram-positive rods identified as Listeria monocytogenes. Which treatment is most appropriate?",
+   "options": [
+    "Ampicillin for at least 3 weeks, adding gentamicin if critically ill",
+    "Ceftriaxone for 2 weeks",
+    "Vancomycin for 2 weeks",
+    "Meropenem for 7 days",
+    "Ciprofloxacin for 3 weeks"
+   ],
+   "answer": 0,
+   "explain": "Listeria meningitis is treated with ampicillin for at least 3 weeks, adding gentamicin in critically ill patients. TMP-SMX is an alternative for penicillin allergy. (B: Cephalosporins don't cover Listeria.) (C: Vancomycin isn't recommended for Listeria.) (D: Meropenem has in vitro activity, but 7 days is too short and it isn't the regimen of choice.) (E: Ciprofloxacin isn't recommended for Listeria.) Source: Ch 0143, Listeria Meningitis; Table 143-3"
+  },
+  {
+   "q": "A 28-year-old woman has fever, headache, photophobia and mild neck stiffness. She is alert without focal signs. She has painful genital ulcers from her first genital herpes episode, diagnosed last week. CSF shows 180 WBC/μL (92% lymphocytes), normal glucose and protein 70 mg/dL. Which organism is most likely?",
+   "options": [
+    "Enterovirus",
+    "Herpes simplex virus type 2",
+    "Listeria monocytogenes",
+    "Treponema pallidum",
+    "Cryptococcus neoformans"
+   ],
+   "answer": 1,
+   "explain": "HSV meningitis occurs in 25–35% of women with primary genital herpes and is mostly due to HSV-2. The CSF shows a lymphocytic pleocytosis with normal glucose. (A: Enterovirus is possible but less likely given active primary herpes.) (C: Listeria usually lowers glucose or causes neutrophilia.) (D: Syphilis doesn't fit primary genital ulcers this painful.) (E: Cryptococcus is subacute with low glucose.) Source: Ch 0143, HSV Meningitis"
+  },
+  {
+   "q": "A 38-year-old woman has had headache and confusion for 3 days. She then develops word-finding difficulty and a focal seizure. MRI shows T2/FLAIR hyperintensity in the left medial temporal lobe. CSF shows 90 lymphocytes/μL with normal glucose. Which test best confirms the likely diagnosis?",
+   "options": [
+    "CSF Gram stain",
+    "CSF VDRL",
+    "CSF HSV PCR",
+    "Blood cultures",
+    "Serum Lyme antibodies"
+   ],
+   "answer": 2,
+   "explain": "HSV encephalitis causes focal deficits, seizures and medial temporal lesions on MRI. CSF HSV PCR is 96% sensitive and 99% specific. (A: Gram stain is for bacterial meningitis.) (B: CSF VDRL is for neurosyphilis.) (D: Blood cultures are for bacterial meningitis.) (E: Lyme serology doesn't fit.) Source: Ch 0143, Differential Diagnosis (bacterial meningitis)"
+  },
+  {
+   "q": "A 45-year-old man from India has 3 weeks of headache, night sweats, low-grade fever and a new sixth nerve palsy. CSF shows 220 WBC/μL (lymphocytic), protein 280 mg/dL and glucose 30 mg/dL. HIV test is negative. Which of the following is the most appropriate management?",
+   "options": [
+    "Await CSF culture results before treating",
+    "Ceftriaxone and vancomycin only",
+    "Amphotericin B plus flucytosine",
+    "Acyclovir",
+    "Isoniazid, rifampin, pyrazinamide, ethambutol and pyridoxine, plus dexamethasone"
+   ],
+   "answer": 4,
+   "explain": "This is suspected TB meningitis: a subacute course, cranial nerve palsy, lymphocytic CSF, high protein and low glucose. Treat empirically with four drugs plus pyridoxine, and add dexamethasone in HIV-negative patients. Culture takes 4–8 weeks. (A: Waiting for culture delays treatment.) (B: Bacterial coverage alone misses TB.) (C: Antifungals don't fit this picture.) (D: Acyclovir doesn't fit this picture.) Source: Ch 0143, Subacute Meningitis — Laboratory Diagnosis; Treatment"
+  },
+  {
+   "q": "A 33-year-old man with untreated HIV (CD4 40/μL) has 2 weeks of headache and fever. Opening pressure is 38 cmH2O, and CSF shows 20 lymphocytes/μL with low glucose. Which test is most useful to establish the diagnosis rapidly?",
+   "options": [
+    "CSF AFB smear",
+    "CSF VDRL",
+    "CSF HSV PCR",
+    "CSF cryptococcal antigen",
+    "CSF Histoplasma antigen"
+   ],
+   "answer": 3,
+   "explain": "The CSF cryptococcal polysaccharide antigen test is highly sensitive and specific. A reactive result establishes the diagnosis of cryptococcal meningitis, which classically comes with high opening pressure in advanced HIV. (A: AFB smear is insensitive.) (B: CSF VDRL is for neurosyphilis.) (C: HSV PCR doesn't fit this picture.) (E: Histoplasma antigen isn't specific.) Source: Ch 0143, Subacute Meningitis — Laboratory Diagnosis"
+  },
+  {
+   "q": "A 6-year-old has fever, headache and meningismus in August. Several children at the same day camp have similar illnesses, and some have rashes and mouth sores. CSF shows 300 WBC/μL, mostly lymphocytes, normal glucose, mildly raised protein and a negative Gram stain. Which test is the diagnostic procedure of choice?",
+   "options": [
+    "CSF viral culture",
+    "CSF enterovirus RT-PCR",
+    "Stool enterovirus culture alone",
+    "Serum enterovirus serology",
+    "CSF bacterial antigen panel"
+   ],
+   "answer": 1,
+   "explain": "Enteroviruses cause >85% of identified viral meningitis, especially in summer and fall. CSF RT-PCR is the diagnostic procedure of choice: >95% sensitive, best within 48 hours of onset. (A: Viral culture is insensitive.) (C: Stool shedding persists for weeks and isn't diagnostic alone.) (D: Serology isn't the test of choice.) (E: A bacterial antigen panel doesn't diagnose a virus.) Source: Ch 0143, Enteroviruses; Polymerase Chain Reaction"
+  },
+  {
+   "q": "A 41-year-old man with secondary syphilis has a reactive serum FTA-ABS. He develops headache and facial weakness. CSF shows 60 lymphocytes/μL and a reactive CSF VDRL. Which treatment is most appropriate?",
+   "options": [
+    "Aqueous penicillin G 3–4 million units IV every 4 hours for 10–14 days",
+    "Benzathine penicillin G 2.4 million units IM once",
+    "Doxycycline 100 mg bid for 14 days",
+    "Ceftriaxone 250 mg IM once",
+    "Azithromycin 2 g once"
+   ],
+   "answer": 0,
+   "explain": "Syphilitic meningitis (a reactive CSF VDRL is diagnostic) is treated with aqueous penicillin G 3–4 MU IV every 4 hours for 10–14 days, followed by weekly benzathine penicillin for 3 weeks. Repeat CSF every 6 months. (B: Benzathine alone is inadequate for neurosyphilis.) (C: Doxycycline isn't the standard.) (D: Single-dose ceftriaxone is inadequate.) (E: Azithromycin is inadequate.) Source: Ch 0143, Treatment: Subacute Meningitis"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0183-tuberculosis",
+ "name": "Tuberculosis (Harrison Ch 183)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 183: Tuberculosis.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "Definition of MDR-TB?",
+   "back": "Resistance to at least isoniazid and rifampin"
+  },
+  {
+   "front": "Pre-XDR vs XDR-TB?",
+   "back": "Pre-XDR: MDR/RR + fluoroquinolone resistance; XDR: plus resistance to another group A drug (bedaquiline or linezolid)"
+  },
+  {
+   "front": "Most infectious forms of TB?",
+   "back": "Cavitary pulmonary or laryngeal TB with smear-positive sputum"
+  },
+  {
+   "front": "Is extrapulmonary TB infectious?",
+   "back": "Essentially no (culture-negative pulmonary also noninfectious)"
+  },
+  {
+   "front": "Lifetime risk of TB after infection?",
+   "back": "~10%, half within the first 18 months"
+  },
+  {
+   "front": "Most potent risk factor for progression to active TB?",
+   "back": "HIV infection (RR 21->30)"
+  },
+  {
+   "front": "High-risk conditions for TB reactivation?",
+   "back": "Silicosis, jejunoileal bypass, transplant, CKD/dialysis, IVDU, immunosuppression, TNF inhibitors, diabetes, gastrectomy"
+  },
+  {
+   "front": "Untreated TB mortality?",
+   "back": "One-third die within 1 year; 55% of smear-positive within 5 years"
+  },
+  {
+   "front": "Ghon complex?",
+   "back": "Peripheral lower/middle-zone Ghon focus with hilar/paratracheal adenopathy (+/- pleural reaction)"
+  },
+  {
+   "front": "Hypersensitivity manifestations of primary TB?",
+   "back": "Erythema nodosum, phlyctenular conjunctivitis"
+  },
+  {
+   "front": "Location of adult-type (postprimary) TB?",
+   "back": "Apical-posterior upper lobes and superior lower-lobe segments (high O2 tension)"
+  },
+  {
+   "front": "Causes of hemoptysis in TB?",
+   "back": "Cavity vessel erosion, Rasmussen aneurysm, aspergilloma"
+  },
+  {
+   "front": "Electrolyte abnormality in TB?",
+   "back": "Hyponatremia from SIADH"
+  },
+  {
+   "front": "Most common extrapulmonary TB site?",
+   "back": "Lymph nodes (scrofula; posterior cervical/supraclavicular)"
+  },
+  {
+   "front": "Tuberculous lymphadenitis diagnosis?",
+   "back": "FNA (up to 80%) or excision; culture 70-80%"
+  },
+  {
+   "front": "Tuberculous pleural fluid features?",
+   "back": "Lymphocytic exudate, high ADA, few mesothelial cells, smear/culture often negative"
+  },
+  {
+   "front": "Best test to confirm pleural TB?",
+   "back": "Pleural biopsy (granulomas/culture up to 80%); Xpert on fluid not recommended"
+  },
+  {
+   "front": "Tuberculous empyema?",
+   "back": "Cavity rupture with bronchopleural fistula; drainage +/- decortication"
+  },
+  {
+   "front": "Genitourinary TB clue?",
+   "back": "Sterile pyuria in acidic urine; 3 morning urine cultures ~90% diagnostic"
+  },
+  {
+   "front": "Genital TB in men?",
+   "back": "Epididymal mass with draining sinus"
+  },
+  {
+   "front": "Pott disease features?",
+   "back": "Two adjacent vertebrae, disk spared until late, gibbus, cold paravertebral/psoas abscess"
+  },
+  {
+   "front": "Pott disease emergency?",
+   "back": "Paraplegia/paraparesis from abscess: rapid drainage"
+  },
+  {
+   "front": "Spinal TB level in children vs adults?",
+   "back": "Children upper thoracic; adults lower thoracic/upper lumbar"
+  },
+  {
+   "front": "TB meningitis features?",
+   "back": "Weeks of prodrome, basilar exudate with cranial nerve (oculomotor) palsies, infarcts, hydrocephalus"
+  },
+  {
+   "front": "Initial test for suspected TB meningitis?",
+   "back": "Xpert MTB/RIF on CSF (up to 80%); treat if positive; culture is gold standard"
+  },
+  {
+   "front": "Steroids in TB meningitis?",
+   "back": "Adjunctive dexamethasone/prednisolone tapered 6-8 weeks (WHO); benefit unclear in PLWH"
+  },
+  {
+   "front": "GI TB site and mimic?",
+   "back": "Terminal ileum and cecum; mimics Crohn disease or appendicitis"
+  },
+  {
+   "front": "Diagnosis of tuberculous peritonitis?",
+   "back": "Lymphocytic exudative ascites; laparoscopic peritoneal biopsy"
+  },
+  {
+   "front": "Tuberculous pericarditis complication?",
+   "back": "Constrictive pericarditis"
+  },
+  {
+   "front": "Pathognomonic finding in miliary TB?",
+   "back": "Choroidal tubercles (up to 30%)"
+  },
+  {
+   "front": "Diagnosis of miliary TB?",
+   "back": "Bone marrow or liver biopsy, BAL/transbronchial biopsy; TST negative in up to half"
+  },
+  {
+   "front": "Post-TB cavity complication mimicking relapse?",
+   "back": "Aspergilloma/chronic pulmonary aspergillosis (Aspergillus IgG precipitins)"
+  },
+  {
+   "front": "TB pattern in HIV with CD4 <200?",
+   "back": "Primary-like: lower/interstitial infiltrates, no cavity, adenopathy, effusion; extrapulmonary 40-60%"
+  },
+  {
+   "front": "Urine LF-LAM indication?",
+   "back": "PLWH inpatients with symptoms/advanced HIV/CD4 <=200; outpatients with symptoms or CD4 <100"
+  },
+  {
+   "front": "TB-IRIS timing and risk factors?",
+   "back": "1-3 months after ART; low CD4, extrapulmonary TB, early ART; ~10%"
+  },
+  {
+   "front": "Management of TB-IRIS?",
+   "back": "Exclude failure/other infection; mild symptomatic; severe prednisolone 1.5 mg/kg x2 wk then half x2 wk"
+  },
+  {
+   "front": "First-line diagnostic test for active TB (WHO)?",
+   "back": "Rapid NAAT (Xpert MTB/RIF): TB + rifampin resistance in <2 h"
+  },
+  {
+   "front": "Xpert MTB/RIF sensitivity?",
+   "back": "85% overall; 98% smear-positive, ~70% smear-negative; specificity 98%"
+  },
+  {
+   "front": "Why not monitor TB treatment with Xpert?",
+   "back": "Detects DNA from nonviable bacilli"
+  },
+  {
+   "front": "AFB smear limitations?",
+   "back": "Sensitivity 40-60%; can't distinguish TB from NTM"
+  },
+  {
+   "front": "Definitive diagnosis of TB?",
+   "back": "Culture (liquid MGIT 10 d-3 wk; solid 4-8 wk)"
+  },
+  {
+   "front": "Universal DST standard?",
+   "back": "At least rifampin susceptibility on all isolates (proxy for MDR)"
+  },
+  {
+   "front": "Rifampin resistance gene?",
+   "back": "rpoB (95%)"
+  },
+  {
+   "front": "Diagnosis of pulmonary TB in young children?",
+   "back": "Induced sputum or early-morning gastric aspirates (Xpert/culture)"
+  },
+  {
+   "front": "Clues favoring NTM over TB with positive AFB?",
+   "back": "No TB risk factors plus underlying chronic lung disease"
+  },
+  {
+   "front": "Limitations of TST and IGRA?",
+   "back": "Can't distinguish infection from disease; poor prediction of progression; reduced sensitivity if immunosuppressed"
+  },
+  {
+   "front": "Causes of false-positive TST?",
+   "back": "BCG vaccination and nontuberculous mycobacteria"
+  },
+  {
+   "front": "Boosting phenomenon?",
+   "back": "Larger TST 1-5 weeks after initial test; use two-step testing for serial screening"
+  },
+  {
+   "front": "IGRA vs TST preference in U.S.?",
+   "back": "IGRA preferred for age >5 (BCG not an issue); TST preferred for age <5"
+  },
+  {
+   "front": "How to read a TST?",
+   "back": "Induration (not erythema) at 48-72 h after 5 TU intradermal"
+  },
+  {
+   "front": "First-line TB drug adult doses?",
+   "back": "INH 5 mg/kg (300), RIF 10 mg/kg (600), PZA 25 mg/kg (2 g), EMB 15 mg/kg"
+  },
+  {
+   "front": "Standard drug-susceptible TB regimen?",
+   "back": "2HRZE/4HR daily (>90% cure)"
+  },
+  {
+   "front": "Why daily rather than intermittent TB dosing?",
+   "back": "Intermittent regimens increase failure, relapse and resistance"
+  },
+  {
+   "front": "4-month TB regimen for age >=12?",
+   "back": "2HPMZ/2HPM (rifapentine 1200 + moxifloxacin); not if <40 kg, severe extrapulmonary, CD4 <100, pregnancy"
+  },
+  {
+   "front": "TB regimen in pregnancy (U.S.)?",
+   "back": "2 months HRE then 7 months HR (PZA avoided in U.S.)"
+  },
+  {
+   "front": "Contraindicated TB drug in pregnancy?",
+   "back": "Streptomycin (fetal CN VIII damage); also avoid thioamides, bedaquiline, delamanid"
+  },
+  {
+   "front": "Isoniazid-resistant, rifampin-susceptible TB regimen?",
+   "back": "Rifampin, ethambutol, pyrazinamide + levofloxacin for 6 months"
+  },
+  {
+   "front": "Extended TB therapy indications?",
+   "back": "CNS TB (continuation 7-10 mo), pediatric bone/meningeal/miliary up to 12 mo, silicotuberculosis +2 mo"
+  },
+  {
+   "front": "Who needs pyridoxine with isoniazid?",
+   "back": "Alcohol use, malnutrition, pregnancy/lactation, CKD, diabetes, HIV"
+  },
+  {
+   "front": "Rifampin administration?",
+   "back": "Empty stomach, without meals"
+  },
+  {
+   "front": "Recommended adherence approach?",
+   "back": "DOT (community/home-based) or video-observed therapy; fixed-dose combinations"
+  },
+  {
+   "front": "Expected sputum culture conversion?",
+   "back": ">80% negative by 2 months; nearly all by 3 months"
+  },
+  {
+   "front": "Positive culture at 2 months with cavitary disease?",
+   "back": "Retest for drug resistance; consider regimen change/extension"
+  },
+  {
+   "front": "Definition of TB treatment failure?",
+   "back": "Cultures positive at >=3 months despite adherence"
+  },
+  {
+   "front": "Rule for changing a failing TB regimen?",
+   "back": "Never add a single drug; add 2-3 (empiric MDR regimen) pending DST"
+  },
+  {
+   "front": "When to stop TB drugs for hepatotoxicity?",
+   "back": "Symptomatic with AST/ALT >=3x ULN or asymptomatic >=5x ULN; reintroduce one at a time"
+  },
+  {
+   "front": "Who needs monthly LFTs on TB therapy?",
+   "back": "Older patients, liver disease (esp. HCV), daily alcohol, comorbidities"
+  },
+  {
+   "front": "Pyrazinamide adverse effects?",
+   "back": "Hyperuricemia/arthralgia (aspirin); stop if gouty arthritis; hepatotoxicity"
+  },
+  {
+   "front": "Ethambutol adverse effect?",
+   "back": "Optic neuritis -> permanent discontinuation"
+  },
+  {
+   "front": "Rifampin immune thrombocytopenia?",
+   "back": "Never give rifampin again"
+  },
+  {
+   "front": "TB treatment in renal failure?",
+   "back": "Avoid aminoglycosides; ethambutol only with levels; adjust PZA"
+  },
+  {
+   "front": "Is breastfeeding allowed during TB treatment?",
+   "back": "Yes"
+  },
+  {
+   "front": "BPaLM regimen?",
+   "back": "Bedaquiline, pretomanid, linezolid 600, moxifloxacin x6 mo for MDR/RR-TB age >=14; not in pregnancy or CNS/disseminated/bone TB"
+  },
+  {
+   "front": "MDR-TB regimen usable in pregnancy and children?",
+   "back": "BDLLfxCfz (bedaquiline, delamanid, linezolid, levofloxacin, clofazimine) x6 months"
+  },
+  {
+   "front": "WHO group A MDR-TB drugs?",
+   "back": "Levofloxacin/moxifloxacin, bedaquiline, linezolid"
+  },
+  {
+   "front": "Monitoring with QT-prolonging MDR-TB drugs?",
+   "back": "ECGs; avoid if QTc >500 ms (bedaquiline, delamanid, clofazimine, fluoroquinolones)"
+  },
+  {
+   "front": "Injectables no longer used for MDR-TB?",
+   "back": "Kanamycin and capreomycin"
+  },
+  {
+   "front": "ART timing in HIV-associated TB?",
+   "back": "Within 2 weeks of TB treatment (especially CD4 <50); delay 8 weeks for TB meningitis"
+  },
+  {
+   "front": "ART with rifampin?",
+   "back": "Double-dose dolutegravir (50 mg bid) or raltegravir, or efavirenz; rifabutin with protease inhibitors"
+  },
+  {
+   "front": "How long until TB patient noninfectious on therapy?",
+   "back": "Usually 2-4 weeks of effective treatment"
+  },
+  {
+   "front": "BCG efficacy and best use?",
+   "back": "0-80%; best against childhood meningitis and miliary TB"
+  },
+  {
+   "front": "BCG contraindications?",
+   "back": "HIV infection, infants of HIV-positive mothers, immunodeficiency (disseminated BCG)"
+  },
+  {
+   "front": "TST >=5 mm positive groups?",
+   "back": "HIV, recent contacts, transplant, fibrotic CXR lesions, immunosuppression (steroids, TNF inhibitors), silicosis, dialysis"
+  },
+  {
+   "front": "TST >=10 mm positive groups?",
+   "back": "Immigrants <=5 yr from high-prevalence countries, IVDU, lab staff, congregate settings, children <5"
+  },
+  {
+   "front": "TST >=15 mm?",
+   "back": "Low-risk persons (generally shouldn't be tested)"
+  },
+  {
+   "front": "Who gets TPT regardless of TST/IGRA result?",
+   "back": "Child contacts <5 and PLWH >1 yr exposed, after excluding active TB"
+  },
+  {
+   "front": "Symptom screen to exclude TB before TPT in PLWH?",
+   "back": "Cough, fever, weight loss, night sweats (any -> evaluate)"
+  },
+  {
+   "front": "3HP preventive regimen?",
+   "back": "Weekly INH 900 + rifapentine 900 x12 wk; = 9H with better completion, less hepatotoxicity; not <2 yr or pregnancy"
+  },
+  {
+   "front": "Other TPT regimens?",
+   "back": "INH 6-9 mo, 3HR, 4R (covers INH-resistant), 1HP (age >13)"
+  },
+  {
+   "front": "TPT for contacts of MDR-TB?",
+   "back": "Levofloxacin daily for 6 months"
+  },
+  {
+   "front": "Efficacy of isoniazid preventive therapy?",
+   "back": "Up to 90% risk reduction (optimal ~9 months)"
+  },
+  {
+   "front": "TB infection-control measures?",
+   "back": "Respiratory isolation, ventilation, UV irradiation, respirators, staff screening"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 44-year-old man from the Philippines has 3 months of productive cough, night sweats and weight loss. CXR shows a right upper lobe cavity. Which test is recommended as the initial diagnostic test?",
+   "options": [
+    "Tuberculin skin test",
+    "Interferon-γ release assay",
+    "Xpert MTB/RIF (rapid NAAT) on sputum, along with smear and culture",
+    "Serum TB antibody test",
+    "CT of the chest"
+   ],
+   "answer": 2,
+   "explain": "The WHO recommends a rapid NAAT (Xpert MTB/RIF) as the first-line test for anyone with signs or symptoms of TB. It detects TB and rifampin resistance in <2 hours. Culture remains the definitive test. (A: The TST can't diagnose active TB.) (B: An IGRA can't diagnose active TB.) (D: Serologic tests aren't recommended.) (E: CT doesn't confirm TB.) Source: Ch 0183, Nucleic Acid Amplification Technology"
+  },
+  {
+   "q": "A 38-year-old woman has drug-susceptible pulmonary TB confirmed. She is HIV-negative and not pregnant. Which regimen is standard?",
+   "options": [
+    "Isoniazid, rifampin and pyrazinamide 3 times weekly for 6 months",
+    "Isoniazid and rifampin daily for 9 months",
+    "Isoniazid alone for 9 months",
+    "Rifampin and ethambutol for 4 months",
+    "Isoniazid, rifampin, pyrazinamide and ethambutol daily for 2 months, then isoniazid and rifampin daily for 4 months"
+   ],
+   "answer": 4,
+   "explain": "The regimen of choice for drug-susceptible TB is 2HRZE/4HR, given daily, which cures >90%. Intermittent dosing raises the risk of failure, relapse and resistance. (A: Intermittent dosing is inferior.) (B: 9 months of HR is used when pyrazinamide is omitted.) (C: Monotherapy is for preventive treatment only.) (D: Too few drugs.) Source: Ch 0183, Six-month regimen; Table 183-4"
+  },
+  {
+   "q": "A 52-year-old man on standard four-drug TB therapy has fatigue, nausea and dark urine at week 5. AST is 410 U/L (ULN 40) and bilirubin is mildly raised. Which of the following is the most appropriate next step?",
+   "options": [
+    "Stop the TB drugs, and reintroduce them one at a time once liver tests normalize",
+    "Continue all drugs and recheck LFTs in 1 month",
+    "Stop pyrazinamide only and continue the others",
+    "Halve all doses",
+    "Add N-acetylcysteine and continue therapy"
+   ],
+   "answer": 0,
+   "explain": "Symptomatic hepatitis with AST ≥3× ULN warrants stopping treatment. Drugs are reintroduced one at a time after liver tests normalize. (B: Continuing risks liver failure.) (C: The culprit isn't yet known.) (D: Dose reduction isn't the approach.) (E: NAC isn't standard care.) Source: Ch 0183, Monitoring Treatment Response and Drug Toxicity"
+  },
+  {
+   "q": "A 29-year-old woman at 16 weeks' gestation in the United States is diagnosed with drug-susceptible pulmonary TB. Which drug is contraindicated in her treatment?",
+   "options": [
+    "Isoniazid",
+    "Rifampin",
+    "Ethambutol",
+    "Streptomycin",
+    "Pyridoxine"
+   ],
+   "answer": 3,
+   "explain": "Streptomycin causes fetal eighth cranial nerve damage and is contraindicated in pregnancy. The U.S. regimen is HRE for 2 months, then HR for 7 months. (A: Isoniazid is part of the pregnancy regimen.) (B: Rifampin is part of the pregnancy regimen.) (C: Ethambutol is part of the pregnancy regimen.) (E: Pyridoxine is recommended in pregnancy.) Source: Ch 0183, Special Clinical Situations; Table 183-4"
+  },
+  {
+   "q": "A 34-year-old man with newly diagnosed HIV (CD4 35/μL) and drug-susceptible pulmonary TB starts four-drug TB therapy. When should ART be started?",
+   "options": [
+    "After TB treatment is complete",
+    "Within 2 weeks of starting TB treatment",
+    "After 8 weeks of TB treatment",
+    "Only once CD4 rises above 200/μL",
+    "Before TB treatment begins"
+   ],
+   "answer": 1,
+   "explain": "ART should start as soon as possible, and within the first 2 weeks of TB therapy, especially with CD4 <50. Early ART cuts mortality by 34–68%. Only CNS TB warrants delaying ART for 8 weeks. (A: Delay increases mortality.) (C: An 8-week delay is only for TB meningitis.) (D: There's no CD4 threshold for starting.) (E: TB treatment comes first.) Source: Ch 0183, HIV-Associated TB (treatment)"
+  },
+  {
+   "q": "Three weeks after starting ART, a patient with HIV and pulmonary TB who is adherent to TB therapy develops new fever, enlarging lymph nodes and worsening infiltrates. Sputum shows TB that is rifampin-susceptible on rapid testing, and no other infection is found. Which diagnosis is most likely?",
+   "options": [
+    "Multidrug-resistant TB",
+    "Treatment failure from malabsorption",
+    "Immune reconstitution inflammatory syndrome",
+    "Drug fever from rifampin",
+    "Pneumocystis pneumonia"
+   ],
+   "answer": 2,
+   "explain": "IRIS (paradoxical worsening of fever, nodes and infiltrates) occurs in ~10% of HIV-TB patients, usually 1–3 months after starting ART, especially with low CD4. TB treatment failure and other infections must be excluded first. (A: Rapid testing shows rifampin susceptibility.) (B: He is adherent and the timing fits IRIS.) (D: Doesn't fit the infiltrates and nodes.) (E: No other infection was found.) Source: Ch 0183, HIV-Associated TB"
+  },
+  {
+   "q": "A 26-year-old health care worker who received BCG as an infant needs TB infection screening before employment in the United States. Which test is preferred?",
+   "options": [
+    "Interferon-γ release assay",
+    "Tuberculin skin test with a 15-mm cutoff",
+    "Chest radiograph only",
+    "Sputum Xpert MTB/RIF",
+    "No testing, since BCG provides immunity"
+   ],
+   "answer": 0,
+   "explain": "IGRAs use antigens (ESAT-6, CFP-10) that are absent from BCG, so they aren't affected by prior vaccination. In the U.S., an IGRA is preferred over the TST for most people over age 5. (B: The TST can be falsely positive after BCG.) (C: A CXR doesn't detect infection.) (D: Xpert is for active disease.) (E: BCG doesn't preclude infection.) Source: Ch 0183, Diagnosis of M. tuberculosis Infection"
+  },
+  {
+   "q": "A 45-year-old man has HIV. His TST shows 7 mm of induration. He has no symptoms and a normal chest radiograph. Which of the following is the most appropriate management?",
+   "options": [
+    "No treatment, as the TST is negative",
+    "Repeat TST in 1 year",
+    "Four-drug therapy for active TB",
+    "BCG vaccination",
+    "TB preventive treatment, since ≥5 mm is positive in HIV"
+   ],
+   "answer": 4,
+   "explain": "For people with HIV, induration ≥5 mm is a positive TST and warrants preventive treatment once active TB is excluded. (A: 7 mm is positive in HIV.) (B: Delay risks progression.) (C: He has no active disease.) (D: BCG is contraindicated in HIV.) Source: Ch 0183, TB Preventive Treatment; Table 183-5"
+  },
+  {
+   "q": "A 31-year-old man has latent TB infection (positive IGRA, normal CXR, no symptoms) and wants the shortest regimen with the best completion rate. He isn't on antiretrovirals or other interacting drugs. Which option is appropriate?",
+   "options": [
+    "Isoniazid daily for 12 months",
+    "Isoniazid plus pyrazinamide for 2 months",
+    "Standard four-drug therapy",
+    "Isoniazid plus rifapentine once weekly for 12 weeks",
+    "Ethambutol for 6 months"
+   ],
+   "answer": 3,
+   "explain": "Weekly isoniazid plus rifapentine for 12 weeks (3HP) is as effective as 9 months of isoniazid, with higher completion (82% vs 69%) and less hepatotoxicity. (A: Too long.) (B: INH plus pyrazinamide isn't a recommended regimen.) (C: Four drugs is treatment for active TB.) (E: Ethambutol alone isn't a preventive regimen.) Source: Ch 0183, TB Preventive Treatment; Table 183-6"
+  },
+  {
+   "q": "A 58-year-old man has subacute back pain and weight loss. MRI shows destruction of T11 and T12 with relative disk preservation and a large paravertebral (psoas) abscess. He develops new leg weakness. Which statement is most accurate?",
+   "options": [
+    "This is likely pyogenic osteomyelitis because the disk is spared",
+    "Progressive paraparesis from the abscess is an emergency requiring rapid drainage, plus TB therapy",
+    "Steroids alone should be given before biopsy",
+    "Antibiotics for 2 weeks are sufficient",
+    "Observation is appropriate because Pott disease is self-limited"
+   ],
+   "answer": 1,
+   "explain": "Pott disease involves adjacent vertebral bodies with late disk involvement (unlike pyogenic osteomyelitis) and cold abscesses. Paraparesis from a large abscess is a medical emergency requiring rapid drainage. (A: Disk sparing favors TB, not pyogenic infection.) (C: Steroids alone are inappropriate.) (D: TB requires months of therapy.) (E: Observation is inappropriate.) Source: Ch 0183, Skeletal TB"
+  },
+  {
+   "q": "A 40-year-old woman has a unilateral exudative pleural effusion. The fluid is lymphocytic with high adenosine deaminase and few mesothelial cells. AFB smear and culture of the fluid are negative. Which test is most likely to confirm tuberculous pleurisy?",
+   "options": [
+    "Repeat thoracentesis for AFB smear",
+    "Xpert MTB/RIF on pleural fluid",
+    "Pleural biopsy for histology and culture",
+    "Serum procalcitonin",
+    "Interferon-γ release assay"
+   ],
+   "answer": 2,
+   "explain": "Smears and cultures of TB pleural fluid are often negative. Needle biopsy of the pleura (granulomas or positive culture in up to 80%) is recommended over fluid analysis. (A: Repeat fluid testing has low yield.) (B: Xpert on pleural fluid has low sensitivity and isn't recommended.) (D: Procalcitonin is nonspecific.) (E: An IGRA doesn't confirm pleural disease.) Source: Ch 0183, Pleural TB"
+  },
+  {
+   "q": "A patient with cavitary pulmonary TB is adherent to 2HRZE but remains culture-positive at the end of month 3. Which of the following is the most appropriate action?",
+   "options": [
+    "Urgently retest drug susceptibility, and if changing therapy, add at least two new drugs",
+    "Add levofloxacin alone to the current regimen",
+    "Stop all drugs and observe",
+    "Extend the current regimen to 12 months without testing",
+    "Switch to monthly Xpert testing to monitor response"
+   ],
+   "answer": 0,
+   "explain": "Persistently positive cultures at ≥3 months despite adherence suggest failure from drug resistance. Retest susceptibility urgently, and never add a single drug to a failing regimen; add two or three. (B: Adding a single drug breeds resistance.) (C: Stopping is dangerous.) (D: Extending without testing ignores resistance.) (E: Xpert detects dead bacilli and isn't for monitoring.) Source: Ch 0183, Treatment Failure and Relapse"
+  },
+  {
+   "q": "A 66-year-old woman develops gouty arthritis 6 weeks into TB therapy. Which drug is most likely responsible and should be stopped?",
+   "options": [
+    "Isoniazid",
+    "Rifampin",
+    "Ethambutol",
+    "Levofloxacin",
+    "Pyrazinamide"
+   ],
+   "answer": 4,
+   "explain": "Pyrazinamide causes hyperuricemia and arthralgia, which can be managed with aspirin. It should be stopped if gouty arthritis develops. (A: Isoniazid causes hepatitis and neuropathy.) (B: Rifampin causes hepatitis and immune thrombocytopenia.) (C: Ethambutol causes optic neuritis.) (D: Levofloxacin isn't part of the standard regimen.) Source: Ch 0183, Monitoring Treatment Response and Drug Toxicity"
+  },
+  {
+   "q": "A 3-year-old child lives with her father, who has smear-positive pulmonary TB. She is asymptomatic, has a normal chest radiograph, and has a negative TST. Which of the following is the most appropriate management?",
+   "options": [
+    "No treatment because the TST is negative",
+    "TB preventive treatment, with repeat TST 2–3 months after contact ends",
+    "BCG vaccination only",
+    "Four-drug active TB therapy",
+    "Repeat TST in 1 year"
+   ],
+   "answer": 1,
+   "explain": "Child contacts <5 years old should receive TPT even with a negative test once active TB is excluded. TST-negative child contacts get prophylaxis and a repeat TST 2–3 months after contact ends. (A: Young children progress rapidly and need protection.) (C: BCG doesn't replace preventive treatment.) (D: She has no active disease.) (E: Waiting a year risks progression.) Source: Ch 0183, TB Preventive Treatment; Table 183-5 footnote"
+  },
+  {
+   "q": "A 32-year-old man has rifampin-resistant pulmonary TB on Xpert. Fluoroquinolone susceptibility is confirmed. He has no prior exposure to second-line drugs and isn't pregnant. Which regimen does the WHO prefer?",
+   "options": [
+    "Standard 2HRZE/4HR",
+    "Isoniazid, ethambutol and pyrazinamide for 12 months",
+    "Kanamycin-containing 18-month regimen",
+    "A 6-month all-oral regimen of bedaquiline, pretomanid, linezolid and moxifloxacin (BPaLM)",
+    "Rifampin plus levofloxacin for 6 months"
+   ],
+   "answer": 3,
+   "explain": "The WHO prefers the 6-month all-oral BPaLM regimen for MDR/RR-TB in patients ≥14 years without prior exposure to these drugs. Moxifloxacin is kept when the strain is fluoroquinolone-susceptible. It isn't used in pregnancy. (A: Rifampin resistance makes standard therapy fail.) (B: Inadequate for MDR/RR-TB.) (C: Kanamycin is no longer recommended.) (E: The strain is rifampin-resistant.) Source: Ch 0183, RR-, MDR-TB; Table 183-4"
+  }
+ ]
+},
 ];
