@@ -24918,4 +24918,2348 @@ const HARRISON_TOPICS = [
   }
  ]
 },
+{
+ "id": "harrison-ch0247-electrocardiography",
+ "name": "Electrocardiography (Harrison Ch 247)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 247: Electrocardiography.",
+ "chapter": "Cardiology",
+ "flashcards": [
+  {
+   "front": "Normal PR, QRS and upper QTc limits?",
+   "back": "PR 120–200 ms; QRS ≤100–110 ms; QTc ~460 ms women, ~450 ms men"
+  },
+  {
+   "front": "Heart rate from the ECG at 25 mm/s?",
+   "back": "300 ÷ large boxes between R waves (or 1500 ÷ small boxes)"
+  },
+  {
+   "front": "Normal QRS axis range?",
+   "back": "−30° to +100°"
+  },
+  {
+   "front": "Causes of left axis deviation?",
+   "back": "LVH, left anterior fascicular block (axis beyond −45°; most common cause of marked LAD), inferior MI"
+  },
+  {
+   "front": "Causes of right axis deviation?",
+   "back": "Normal in young people, limb lead reversal, RV overload, lateral MI, dextrocardia, left pneumothorax, left posterior fascicular block"
+  },
+  {
+   "front": "Which factors widen the QRS by slowing phase 0?",
+   "back": "Hyperkalemia and Na-channel blockers (flecainide, class 1 drugs, TCAs, phenothiazines)"
+  },
+  {
+   "front": "Which factors shorten the QT?",
+   "back": "Hypercalcemia and digoxin"
+  },
+  {
+   "front": "Prominent U waves suggest what?",
+   "back": "Hypokalemia or drugs (dofetilide, amiodarone, sotalol, quinidine); torsades risk"
+  },
+  {
+   "front": "Right atrial overload P wave?",
+   "back": "Tall P ≥2.5 mm (P-pulmonale)"
+  },
+  {
+   "front": "Left atrial abnormality P wave?",
+   "back": "Biphasic P in V1 with broad negative terminal part, or broad (≥120 ms) notched P in limb leads"
+  },
+  {
+   "front": "ECG features of RVH from a pressure load?",
+   "back": "R ≥ S in V1 (or qR), right axis deviation, right precordial ST-T strain"
+  },
+  {
+   "front": "Secundum ASD ECG pattern?",
+   "back": "Incomplete or complete RBBB with rightward axis"
+  },
+  {
+   "front": "Most common arrhythmia in acute PE?",
+   "back": "Sinus tachycardia (S1Q3T3 and right axis shift may occur; ECG may be normal)"
+  },
+  {
+   "front": "ECG in emphysema?",
+   "back": "Low voltage and slow R-wave progression, not classic RVH"
+  },
+  {
+   "front": "Example LVH voltage criteria?",
+   "back": "SV1 + RV5/RV6 >35 mm; RaVL + SV3 >20 mm women, >28 mm men"
+  },
+  {
+   "front": "RBBB vs LBBB morphology?",
+   "back": "RBBB: rSR′ in V1, wide S in V6; LBBB: wide QS in V1, monophasic R in V6; QRS ≥120 ms"
+  },
+  {
+   "front": "LBBB is usually a marker of which four conditions?",
+   "back": "CAD, hypertensive heart disease, aortic valve disease (incl. after TAVR), cardiomyopathy"
+  },
+  {
+   "front": "Which conditions mask ischemic ECG changes?",
+   "back": "LBBB, ventricular pacing, WPW preexcitation"
+  },
+  {
+   "front": "Transmural vs subendocardial ischemia ST changes?",
+   "back": "Transmural: ST elevation (hyperacute T early); subendocardial: ST depression (with ST elevation in aVR)"
+  },
+  {
+   "front": "Leads for anterior, inferior, posterior and RV infarction?",
+   "back": "Anterior V1–V6, I, aVL; inferior II, III, aVF; posterior reciprocal ST depression V1–V3 (V7–V9); RV right-sided V3R–V6R"
+  },
+  {
+   "front": "Wellens pattern?",
+   "back": "Deep precordial T inversions V1–V4 (± I, aVL) after chest pain → critical LAD stenosis"
+  },
+  {
+   "front": "ST elevation persisting weeks after Q-wave MI suggests?",
+   "back": "Severe wall motion abnormality or ventricular aneurysm"
+  },
+  {
+   "front": "Transient ST elevation without Q waves suggests?",
+   "back": "Coronary vasospasm (Prinzmetal angina)"
+  },
+  {
+   "front": "Differential of ST elevation (Table 247-1)?",
+   "back": "MI/ischemia, post-MI aneurysm, pericarditis, myocarditis, early repolarization, LVH/LBBB, Brugada, hypothermia, tumor/trauma"
+  },
+  {
+   "front": "Hyperkalemia ECG sequence?",
+   "back": "Peaked T waves → AV block, P-wave loss, wide QRS → sine wave → asystole"
+  },
+  {
+   "front": "Calcium effect on QT?",
+   "back": "Hypocalcemia prolongs QT (ST segment); hypercalcemia shortens it"
+  },
+  {
+   "front": "Digoxin effect on ECG?",
+   "back": "Short QT with scooped ST-T (digitalis effect)"
+  },
+  {
+   "front": "Hypothermia ECG?",
+   "back": "Bradycardia, long QT, Osborn (J) wave"
+  },
+  {
+   "front": "TCA overdose ECG?",
+   "back": "Sinus tachycardia, wide QRS, long QT"
+  },
+  {
+   "front": "ECG in subarachnoid hemorrhage?",
+   "back": "Deep, wide T inversions and marked QT prolongation (CVA T waves)"
+  },
+  {
+   "front": "Definition and causes of low QRS voltage?",
+   "back": "≤5 mm limb leads and/or ≤10 mm chest leads; effusions, COPD, amyloid, anasarca"
+  },
+  {
+   "front": "ECG triad of pericardial tamponade?",
+   "back": "Sinus tachycardia, low voltage, total electrical alternans"
+  },
+  {
+   "front": "Significance of ST-T or U-wave alternans?",
+   "back": "Electrical instability; may precede ventricular tachyarrhythmias"
+  },
+  {
+   "front": "Can a normal ECG exclude ACS?",
+   "back": "No, but a persistently normal ECG during MI is uncommon; prolonged pain without ECG changes → seek noncoronary causes"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 64-year-old man on hemodialysis missed two sessions. ECG shows tall, narrow, peaked T waves, low-amplitude P waves and a QRS duration of 130 ms. Which electrolyte abnormality is most likely?",
+   "options": [
+    "Hyperkalemia",
+    "Hypokalemia",
+    "Hypercalcemia",
+    "Hypomagnesemia",
+    "Hyponatremia"
+   ],
+   "answer": 0,
+   "explain": "Hyperkalemia first causes narrow, peaked (tented) T waves. Higher levels cause AV conduction disturbances, loss of P-wave amplitude, QRS widening, and finally a sine-wave pattern and asystole. (B: Hypokalemia causes prominent U waves and long repolarization.) (C: Hypercalcemia shortens the QT.) (D: Hypomagnesemia doesn't produce this sequence.) (E: Hyponatremia doesn't produce this sequence.) Source: Ch 0247, Metabolic Factors and Drug Effects; Fig 247-14"
+  },
+  {
+   "q": "A 58-year-old man had 30 minutes of chest pressure yesterday that has resolved. Today's ECG shows deep, symmetric T-wave inversions in V1–V4 and in I and aVL, without Q waves. Which finding is most likely on coronary angiography?",
+   "options": [
+    "Normal coronary arteries with vasospasm",
+    "Occlusion of the right coronary artery",
+    "Severe stenosis of the left anterior descending artery",
+    "Left circumflex occlusion with posterior infarction",
+    "Isolated stenosis of a diagonal branch"
+   ],
+   "answer": 2,
+   "explain": "Deep T-wave inversions in multiple precordial leads (V1–V4, sometimes I and aVL) after ischemic chest pain (the Wellens pattern) typically indicate severe obstruction of the LAD. (A: Vasospasm causes transient ST elevation.) (B: RCA disease affects the inferior leads.) (D: Posterior infarction causes ST depression and tall R waves in V1–V3, not deep T inversions.) (E: A diagonal branch wouldn't produce this widespread pattern.) Source: Ch 0247, Myocardial Ischemia and Infarction; Fig 247-12"
+  },
+  {
+   "q": "A 66-year-old woman has 1 hour of chest pain. ECG shows ST elevation in II, III and aVF and horizontal ST depression in V1–V3. Which additional ECG step best defines the extent of the infarct?",
+   "options": [
+    "Repeat the 12-lead ECG in 24 hours",
+    "Right-sided lead V4R only",
+    "Leads at double standardization",
+    "Signal-averaged ECG",
+    "Posterior leads V7–V9"
+   ],
+   "answer": 4,
+   "explain": "Posterior wall ischemia, usually with inferior or lateral involvement, shows up as reciprocal ST depression in V1–V3 (an ST-elevation equivalent). Posterior leads V7–V9 can show the acute changes directly. (A: Delay misses the acute diagnosis.) (B: Right-sided leads assess the right ventricle, not the posterior wall.) (C: Double standardization adds nothing here.) (D: A signal-averaged ECG has no role in acute MI.) Source: Ch 0247, Myocardial Ischemia and Infarction; Fig 247-5"
+  },
+  {
+   "q": "A 70-year-old man with an acute inferior ST-elevation MI becomes hypotensive with clear lung fields and elevated jugular venous pressure. Which additional ECG leads should be obtained?",
+   "options": [
+    "Posterior leads V7–V9",
+    "Right precordial leads (V3R–V6R)",
+    "Lewis leads",
+    "Esophageal lead",
+    "Leads placed one interspace higher"
+   ],
+   "answer": 1,
+   "explain": "Right ventricular infarction complicating an inferior MI (hypotension, clear lungs, raised JVP) is detected by ST elevation in right-sided chest leads (V3R–V6R). (A: Posterior leads assess posterior infarction.) (C: Lewis leads help find atrial activity.) (D: An esophageal lead is for atrial activity.) (E: Higher placement is for Brugada evaluation.) Source: Ch 0247, ECG Leads; Myocardial Ischemia and Infarction"
+  },
+  {
+   "q": "A 49-year-old woman with metastatic breast cancer has dyspnea and hypotension. ECG shows sinus tachycardia, low QRS voltage in all leads and beat-to-beat alternation of QRS amplitude. Which diagnosis is most likely?",
+   "options": [
+    "Acute pulmonary embolism",
+    "Severe COPD exacerbation",
+    "Cardiac amyloidosis",
+    "Pericardial effusion with tamponade",
+    "Left ventricular aneurysm"
+   ],
+   "answer": 3,
+   "explain": "Sinus tachycardia, low QRS voltage and total electrical alternans form the classic triad of pericardial effusion, usually with tamponade. The triad is specific but not sensitive. (A: PE causes sinus tachycardia but not alternans with low voltage.) (B: COPD causes low voltage without alternans.) (C: Amyloid causes low voltage without alternans.) (E: An aneurysm causes persistent ST elevation.) Source: Ch 0247, Electrical Alternans Syndromes; Fig 247-17"
+  },
+  {
+   "q": "An 80-year-old man is found outdoors in winter, confused. Core temperature is 29°C. ECG shows sinus bradycardia, a prolonged QT interval and a convex hump at the J point in multiple leads. What is this finding called?",
+   "options": [
+    "Osborn wave",
+    "Delta wave",
+    "Epsilon wave",
+    "U wave",
+    "Brugada pattern"
+   ],
+   "answer": 0,
+   "explain": "Systemic hypothermia prolongs repolarization, with bradycardia and a distinctive convex elevation at the J point (the Osborn wave). (B: A delta wave indicates preexcitation.) (C: An epsilon wave is linked to arrhythmogenic RV cardiomyopathy.) (D: A U wave follows the T wave.) (E: Brugada is a right precordial ST elevation pattern.) Source: Ch 0247, Metabolic Factors and Drug Effects; Fig 247-15"
+  },
+  {
+   "q": "A 67-year-old woman with squamous cell lung cancer has confusion and constipation. ECG shows a markedly shortened QT interval with an abbreviated ST segment. Which abnormality is most likely?",
+   "options": [
+    "Hypocalcemia",
+    "Hypercalcemia",
+    "Hypokalemia",
+    "Hypothermia",
+    "Hypomagnesemia"
+   ],
+   "answer": 1,
+   "explain": "Hypercalcemia (here likely from malignancy) shortens the ST segment and QT interval. Hypocalcemia lengthens them. (A: Hypocalcemia prolongs the QT.) (C: Hypokalemia prolongs repolarization with U waves.) (D: Hypothermia prolongs the QT.) (E: Hypomagnesemia doesn't shorten the QT.) Source: Ch 0247, Metabolic Factors and Drug Effects; Fig 247-16"
+  },
+  {
+   "q": "A routine ECG in a healthy 30-year-old man shows inverted P waves, QRS complexes and T waves in lead I, with upright P waves in aVR. Precordial R-wave progression is normal. Which of the following is the most appropriate next step?",
+   "options": [
+    "Chest radiograph to confirm dextrocardia",
+    "Echocardiogram for right ventricular hypertrophy",
+    "Repeat the ECG after checking the limb electrode placement",
+    "CT pulmonary angiography",
+    "Exercise stress test"
+   ],
+   "answer": 2,
+   "explain": "Reversal of the left and right arm electrodes spuriously inverts lead I and causes apparent right axis deviation. Normal precordial R-wave progression argues against dextrocardia, so the ECG should be repeated with correct lead placement. (A: Dextrocardia would also reverse precordial progression.) (B: Nothing suggests RVH in a healthy man.) (D: Nothing suggests PE in a healthy man.) (E: A stress test isn't indicated.) Source: Ch 0247, QRS Complex (axis); Clinical Interpretation"
+  },
+  {
+   "q": "A 25-year-old woman is brought in after an intentional overdose. She is drowsy with dry skin and dilated pupils. ECG shows sinus tachycardia, QRS duration of 140 ms and a prolonged QT interval. Which drug did she most likely ingest?",
+   "options": [
+    "Acetaminophen",
+    "Metoprolol",
+    "Digoxin",
+    "Amitriptyline",
+    "Lithium"
+   ],
+   "answer": 3,
+   "explain": "Tricyclic antidepressant overdose causes sinus tachycardia with QRS and QT prolongation (sodium-channel blockade), plus anticholinergic signs. (A: Acetaminophen doesn't change the ECG early.) (B: β-blockers cause bradycardia.) (C: Digoxin shortens the QT and scoops the ST segment.) (E: Lithium isn't the classic cause.) Source: Ch 0247, Bundle Branch Blocks (extrinsic conduction delay); Fig 247-15"
+  },
+  {
+   "q": "A 52-year-old woman has a sudden, severe headache and then a decreased level of consciousness. ECG shows deep, wide, symmetric T-wave inversions in the precordial leads and marked QT prolongation. Troponin is minimally elevated. Which diagnosis best explains the ECG?",
+   "options": [
+    "Acute anterior STEMI",
+    "Hyperkalemia",
+    "Acute pericarditis",
+    "Digoxin toxicity",
+    "Subarachnoid hemorrhage"
+   ],
+   "answer": 4,
+   "explain": "Intracranial bleeds, particularly subarachnoid hemorrhage, can cause marked QT prolongation with deep, wide T-wave inversions (the \"CVA T-wave\" pattern). (A: STEMI causes ST elevation in a coronary distribution.) (B: Hyperkalemia causes peaked T waves.) (C: Pericarditis causes diffuse ST elevation.) (D: Digoxin shortens the QT.) Source: Ch 0247, Metabolic Factors and Drug Effects; Fig 247-15"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0252-the-bradyarrhythmias-disorders-of-the-av-node",
+ "name": "The Bradyarrhythmias: Disorders of the AV Node (Harrison Ch 252)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 252: The Bradyarrhythmias: Disorders of the AV Node.",
+ "chapter": "Cardiology",
+ "flashcards": [
+  {
+   "front": "Intrinsic rate of the AV node vs SA node?",
+   "back": "AV node 20–60/min; SA node 60–100/min"
+  },
+  {
+   "front": "Blood supply of the AV node?",
+   "back": "AV nodal artery from RCA in 80–90%, circumflex ~10%"
+  },
+  {
+   "front": "Which part of the conduction system is autonomically innervated?",
+   "back": "AV node; His bundle and distal system aren't influenced by autonomic tone"
+  },
+  {
+   "front": "First-degree AV block definition?",
+   "back": "PR >200 ms with every P conducted; usually AV nodal"
+  },
+  {
+   "front": "Mobitz I features and level?",
+   "back": "Progressive PR prolongation then dropped QRS, grouped beating; AV node; stable"
+  },
+  {
+   "front": "Mobitz II features and level?",
+   "back": "Fixed PR then nonconducted P, often wide QRS; infranodal; sudden death risk"
+  },
+  {
+   "front": "2:1 AV block clue for infranodal level?",
+   "back": "PR <160 ms with wide QRS"
+  },
+  {
+   "front": "Narrow vs wide escape rhythm in complete heart block?",
+   "back": "Narrow: AV node/proximal His, faster and stable; wide: distal His/bundle branches, slower and unstable"
+  },
+  {
+   "front": "Most common cause of acquired AV block?",
+   "back": "Fibrosis/sclerosis of the conduction system (~50%), e.g., Lev, Lenègre"
+  },
+  {
+   "front": "Which cardiac surgeries carry the highest risk of AV block?",
+   "back": "Aortic and tricuspid valve surgery; also TAVR, alcohol septal ablation, myectomy"
+  },
+  {
+   "front": "Drugs causing AV block?",
+   "back": "β-blockers, verapamil, diltiazem, digoxin"
+  },
+  {
+   "front": "AV block in Lyme carditis: level and course?",
+   "back": "AV node, narrow escape >40; improves within ~1 week of antibiotics"
+  },
+  {
+   "front": "New AV block in infective endocarditis suggests?",
+   "back": "Perivalvular abscess → urgent surgical consultation"
+  },
+  {
+   "front": "Infiltrative and inflammatory causes of AV block?",
+   "back": "Sarcoidosis, amyloid, hemochromatosis; SLE, RA, MCTD, scleroderma"
+  },
+  {
+   "front": "Congenital complete heart block in a structurally normal heart is linked to?",
+   "back": "Maternal SLE/autoimmune disease"
+  },
+  {
+   "front": "Neuromuscular diseases causing AV block?",
+   "back": "Myotonic dystrophy, Kearns-Sayre, muscular dystrophies"
+  },
+  {
+   "front": "AV block in inferior vs anterior MI?",
+   "back": "Inferior: AV nodal, narrow escape, reversible, usually no temporary pacer; anterior: distal, wide escape, high mortality, temporary pacing"
+  },
+  {
+   "front": "Mechanisms of AV block in MI?",
+   "back": "Direct ischemia of the conduction system or vagal (Bezold-Jarisch) reflex"
+  },
+  {
+   "front": "Pacing indications after acute MI?",
+   "back": "Persistent 2nd/3rd-degree block, or transient 2nd/3rd-degree block with bundle branch block"
+  },
+  {
+   "front": "Workup for AV block in a patient ≤60?",
+   "back": "Advanced imaging (cardiac MRI, FDG-PET) for infiltrative disease such as sarcoid"
+  },
+  {
+   "front": "Effect of atropine/exercise vs vagal maneuvers on nodal and infranodal block?",
+   "back": "Atropine/exercise improve nodal but may worsen infranodal; vagal maneuvers worsen nodal but may improve infranodal"
+  },
+  {
+   "front": "Normal AH and HV intervals?",
+   "back": "AH <130 ms; HV ≤55 ms"
+  },
+  {
+   "front": "HV interval >100 ms implies?",
+   "back": "~10%/year risk of complete heart block → pacing"
+  },
+  {
+   "front": "Acute management of symptomatic AV block?",
+   "back": "Remove AV-blocking drugs, correct electrolytes/ischemia; atropine or isoproterenol if nodal; transcutaneous then transvenous pacing"
+  },
+  {
+   "front": "Fastest method of temporary pacing?",
+   "back": "Transcutaneous pacing (limited by discomfort and loss of capture)"
+  },
+  {
+   "front": "AV block indications for permanent pacing regardless of symptoms?",
+   "back": "Acquired Mobitz II, high-grade, or third-degree block not due to reversible/physiologic causes"
+  },
+  {
+   "front": "When do first-degree and Mobitz I block warrant pacing?",
+   "back": "Symptoms correlating with block, or neuromuscular disease / lamin A/C cardiomyopathy"
+  },
+  {
+   "front": "Pacing indications in bifascicular/trifascicular block?",
+   "back": "Unexplained syncope, intermittent 3rd-degree, Mobitz II, alternating BBB, markedly prolonged HV, neuromuscular disease"
+  },
+  {
+   "front": "Why dual-chamber pacing for AV block with sinus rhythm?",
+   "back": "Maintains AV synchrony, avoiding pacemaker syndrome; reduces AF and stroke"
+  },
+  {
+   "front": "When is physiologic ventricular pacing preferred over RV pacing?",
+   "back": "LVEF <50% with expected ventricular pacing >40%: CRT, His bundle or left bundle branch area pacing"
+  },
+  {
+   "front": "Advantages of leadless pacemakers?",
+   "back": "Lower infection, no lead fracture; useful with vascular access problems"
+  },
+  {
+   "front": "Reversible causes of AV block to treat first?",
+   "back": "Drugs/toxins, electrolytes, ischemia, sleep apnea, cardiac sarcoid (immunosuppression), Lyme"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 22-year-old competitive rower has an ambulatory monitor for palpitations. During sleep it shows sinus slowing followed by progressive PR prolongation and a dropped QRS complex, repeating in groups. Daytime recordings are normal, and he has no syncope. Which of the following is the most appropriate management?",
+   "options": [
+    "Reassurance without further therapy",
+    "Permanent dual-chamber pacemaker",
+    "Electrophysiology study",
+    "Cardiac MRI for sarcoidosis",
+    "Daily theophylline"
+   ],
+   "answer": 0,
+   "explain": "High vagal tone during sleep or in well-conditioned people can cause any grade of AV block. Mobitz I at the AV node is hemodynamically stable and doesn't warrant pacing without symptoms. (B: Pacing for asymptomatic physiologic Mobitz I isn't indicated.) (C: An EP study isn't needed for clear-cut nodal block.) (D: Advanced imaging isn't indicated for physiologic vagal block.) (E: Theophylline isn't indicated.) Source: Ch 0252, Electrocardiographic Definitions; Autonomic and Functional Causes; Fig 252-2"
+  },
+  {
+   "q": "A 71-year-old woman has an incidental ECG showing intermittent nonconducted P waves preceded by a constant PR interval of 170 ms, with a QRS duration of 140 ms. She has no symptoms and takes no AV nodal blocking drugs. Electrolytes are normal. Which of the following is the most appropriate management?",
+   "options": [
+    "Repeat the ECG in 1 year",
+    "Exercise treadmill testing, and pace only if symptoms develop",
+    "Permanent pacemaker implantation",
+    "Oral theophylline",
+    "Ambulatory monitoring, and pace only for pauses >6 seconds"
+   ],
+   "answer": 2,
+   "explain": "Mobitz II (constant PR before a nonconducted P, often with a wide QRS) is infranodal, with an unreliable escape and a risk of sudden death. Acquired Mobitz II that isn't reversible warrants a permanent pacemaker regardless of symptoms. (A: Waiting risks sudden death.) (B: Pacing isn't conditional on symptoms.) (D: Theophylline isn't a treatment.) (E: Pacing isn't conditional on pauses.) Source: Ch 0252, Electrocardiographic Definitions; Permanent Pacemaker Implantation; Fig 252-5"
+  },
+  {
+   "q": "A 63-year-old man with an acute inferior STEMI undergoes successful RCA stenting. Six hours later he develops complete heart block with a narrow-QRS junctional escape rhythm at 50/min. He is alert with a blood pressure of 112/70 mm Hg. Which of the following is the most appropriate management?",
+   "options": [
+    "Immediate permanent pacemaker",
+    "Temporary transvenous pacing wire",
+    "Monitoring, with atropine if he becomes symptomatic, expecting resolution",
+    "IV amiodarone",
+    "Emergency repeat angiography"
+   ],
+   "answer": 2,
+   "explain": "High-grade block in inferior MI is usually in the AV node (~90%), with a stable narrow escape >40/min. It's often reversible and managed medically, so temporary pacing usually isn't required. (A: Permanent pacing is for persistent block.) (B: A temporary wire isn't needed with a stable narrow escape.) (D: Amiodarone would worsen conduction.) (E: The vessel has already been revascularized.) Source: Ch 0252, AV Block in the Setting of Myocardial Ischemia"
+  },
+  {
+   "q": "A 68-year-old man with an extensive anterior STEMI develops a new right bundle branch block, then Mobitz II block with a wide-QRS escape rhythm at 34/min. Which of the following is the most appropriate immediate step?",
+   "options": [
+    "Observation, since block after MI is usually transient",
+    "Oral theophylline",
+    "IV atropine as definitive therapy",
+    "Temporary pacing",
+    "Permanent pacemaker before revascularization"
+   ],
+   "answer": 3,
+   "explain": "High-grade block in anterior MI indicates extensive infarction, lies distal to the AV node, and has a wide, unstable escape and high mortality. Temporary pacing is indicated. RBBB may precede it because the proximal RBB is supplied by LAD septal perforators. (A: Distal block in anterior MI is dangerous to observe.) (B: Theophylline isn't effective.) (C: Atropine acts on the AV node, not infranodal block.) (E: The acute need is temporary pacing.) Source: Ch 0252, AV Block in the Setting of Myocardial Ischemia; Acute Management"
+  },
+  {
+   "q": "A 46-year-old woman has new third-degree AV block with a narrow escape rhythm. She takes no medications, Lyme serology is negative, electrolytes and thyroid function are normal, and echocardiography shows mild septal thinning. Which test is most appropriate to identify the cause?",
+   "options": [
+    "Coronary angiography",
+    "Tilt-table testing",
+    "Signal-averaged ECG",
+    "Repeat echocardiogram in 6 months",
+    "Cardiac MRI or FDG-PET for infiltrative disease such as sarcoidosis"
+   ],
+   "answer": 4,
+   "explain": "AV block at age ≤60 warrants advanced imaging (cardiac MRI, FDG-PET) for infiltrative disease such as sarcoidosis. Treating sarcoid (immunosuppression) may reverse the block. (A: Nothing suggests ischemia.) (B: Tilt testing doesn't explain complete heart block.) (C: A signal-averaged ECG doesn't identify infiltration.) (D: Delay misses a treatable cause.) Source: Ch 0252, Diagnostic Testing; Fig 252-3"
+  },
+  {
+   "q": "A 31-year-old man from Connecticut has fatigue and lightheadedness 4 weeks after a rash on his thigh. ECG shows complete heart block with a narrow junctional escape at 45/min. Lyme serology is positive. Which statement about his AV block is most accurate?",
+   "options": [
+    "It is typically at the AV node level and usually improves within about a week of antibiotics",
+    "It indicates infranodal block requiring a permanent pacemaker now",
+    "It rarely improves, even with treatment",
+    "It requires an electrophysiology study before antibiotics",
+    "It indicates perivalvular abscess"
+   ],
+   "answer": 0,
+   "explain": "AV block is common in Lyme carditis, typically at the AV node with a narrow junctional escape >40/min, and usually improves within about a week of antibiotics. (B: The block is usually nodal and reversible.) (C: It usually improves.) (D: An EP study isn't needed.) (E: Abscess is the concern in endocarditis.) Source: Ch 0252, Infectious Causes of AV Block"
+  },
+  {
+   "q": "A 58-year-old man with Staphylococcus aureus aortic valve endocarditis develops a new PR interval of 320 ms, progressing over the next day to Mobitz I block. Which complication is most concerning?",
+   "options": [
+    "Drug-induced AV block from vancomycin",
+    "Perivalvular abscess",
+    "Embolic stroke",
+    "Septic coronary embolism to the RCA",
+    "Increased vagal tone"
+   ],
+   "answer": 1,
+   "explain": "AV block in infective endocarditis should raise concern for a perivalvular abscess, which needs urgent surgical consultation. (A: Vancomycin doesn't cause AV block.) (C: A stroke doesn't cause a new PR prolongation.) (D: Coronary embolism is less likely than abscess with aortic valve disease.) (E: Vagal tone is an unsafe assumption here.) Source: Ch 0252, Infectious Causes of AV Block"
+  },
+  {
+   "q": "An 80-year-old woman taking metoprolol and diltiazem for hypertension has new fatigue and presyncope. ECG shows sinus rhythm with Mobitz I second-degree AV block and a ventricular rate of 42/min. Electrolytes are normal and troponin is negative. Which of the following is the most appropriate initial step?",
+   "options": [
+    "Immediate permanent pacemaker",
+    "Electrophysiology study",
+    "Stop metoprolol and diltiazem, and monitor",
+    "IV isoproterenol infusion for 72 hours",
+    "Coronary angiography"
+   ],
+   "answer": 2,
+   "explain": "The first step is to remove reversible causes, such as AV-blocking medications (β-blockers, diltiazem, verapamil, digoxin). Many patients with drug-induced block have underlying conduction disease, so monitoring continues. (A: Reversible causes come first.) (B: An EP study isn't the first step.) (D: Prolonged isoproterenol isn't indicated.) (E: Nothing suggests ischemia.) Source: Ch 0252, Iatrogenic Causes; Treatment: Acute Management"
+  },
+  {
+   "q": "A 77-year-old man has a heart rate of 30/min with complete heart block and a wide-QRS escape rhythm. He is confused, with a blood pressure of 72/40 mm Hg. Atropine has had no effect. Which of the following is the most appropriate next step?",
+   "options": [
+    "Repeat atropine every 5 minutes up to 10 doses",
+    "IV amiodarone",
+    "Permanent pacemaker within 48 hours",
+    "Transcutaneous pacing",
+    "IV adenosine"
+   ],
+   "answer": 3,
+   "explain": "An unstable patient with a wide-complex (infranodal) escape needs pacing. Transcutaneous pacing is the most expeditious technique, followed by more reliable transvenous temporary pacing. (A: Atropine works only for nodal block.) (B: Amiodarone worsens conduction.) (C: The instability is immediate.) (E: Adenosine causes AV block.) Source: Ch 0252, Treatment: Acute Management of AV Conduction Block"
+  },
+  {
+   "q": "A 74-year-old woman has had two episodes of syncope without prodrome. ECG shows right bundle branch block with left anterior fascicular block. Echocardiogram and ambulatory monitoring are unrevealing, and there's no orthostatic hypotension. Which of the following is the most appropriate management?",
+   "options": [
+    "Tilt-table testing",
+    "Observation, since bifascicular block alone has a low risk",
+    "Implantable loop recorder only, and pace if complete block is documented",
+    "Midodrine",
+    "Permanent pacemaker"
+   ],
+   "answer": 4,
+   "explain": "Patients with bifascicular or trifascicular block and syncope not attributable to other causes should have a pacemaker implanted. (A: Tilt testing doesn't address the conduction risk.) (B: Syncope with bifascicular block changes the risk.) (C: Waiting for documented block isn't the recommendation.) (D: Midodrine treats orthostatic hypotension.) Source: Ch 0252, Permanent Pacemaker Implantation (distal conduction disease)"
+  },
+  {
+   "q": "A 35-year-old man with myotonic dystrophy has an ECG showing a PR interval of 280 ms. He has no cardiac symptoms. Which of the following is the most appropriate management?",
+   "options": [
+    "Permanent pacemaker",
+    "Reassurance, since first-degree AV block is benign",
+    "Beta blocker",
+    "Repeat ECG in 5 years",
+    "Pacing only if Mobitz II develops"
+   ],
+   "answer": 0,
+   "explain": "Neuromuscular diseases with progressive conduction disease (myotonic dystrophy, Kearns-Sayre, muscular dystrophies) warrant permanent pacing even for marked first-degree or Mobitz I block. (B: The risk differs in neuromuscular disease.) (C: A β-blocker would worsen conduction.) (D: Waiting risks sudden progression.) (E: Waiting for Mobitz II risks sudden progression.) Source: Ch 0252, Acquired AV Block (neuromuscular); Permanent Pacemaker Implantation; Fig 252-5"
+  },
+  {
+   "q": "A 45-year-old man has a PR interval of 240 ms on a preoperative ECG. He has no symptoms or neuromuscular disease, a normal QRS and a normal echocardiogram. Which of the following is the most appropriate management?",
+   "options": [
+    "Permanent pacemaker",
+    "No pacing; observation",
+    "Electrophysiology study",
+    "Cardiac MRI",
+    "Temporary pacing during surgery"
+   ],
+   "answer": 1,
+   "explain": "Asymptomatic first-degree AV block without neuromuscular disease, lamin A/C disease or LV dysfunction doesn't warrant pacing. Pacing here is class III (harm). (A: Not indicated.) (C: Not indicated.) (D: Not indicated.) (E: Not indicated.) Source: Ch 0252, Permanent Pacemaker Implantation; Fig 252-5"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0256-paroxysmal-supraventricular-tachycardias",
+ "name": "Paroxysmal Supraventricular Tachycardias (Harrison Ch 256)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 256: Paroxysmal Supraventricular Tachycardias.",
+ "chapter": "Cardiology",
+ "flashcards": [
+  {
+   "front": "Most common PSVT and who gets it?",
+   "back": "AVNRT (~60%); ages 20–40s, more often women; usually no structural heart disease"
+  },
+  {
+   "front": "AVNRT circuit?",
+   "back": "Antegrade down the slow pathway, retrograde up the fast pathway"
+  },
+  {
+   "front": "ECG clue to typical AVNRT?",
+   "back": "Retrograde P at end of QRS: pseudo-r′ in V1, pseudo-S in II, III, aVF"
+  },
+  {
+   "front": "Why do AVNRT patients feel neck pounding?",
+   "back": "Simultaneous atrial and ventricular contraction → cannon A waves"
+  },
+  {
+   "front": "Long-term options for AVNRT?",
+   "back": "Vagal maneuvers, as-needed or daily β-blocker/verapamil/diltiazem, flecainide, slow-pathway ablation"
+  },
+  {
+   "front": "Slow-pathway ablation success and main risk?",
+   "back": ">95% cure; AV block needing pacemaker <1%"
+  },
+  {
+   "front": "Junctional ectopic tachycardia typical setting?",
+   "back": "Children after congenital heart surgery; narrow QRS with AV dissociation"
+  },
+  {
+   "front": "WPW ECG in sinus rhythm?",
+   "back": "Short PR (<0.12 s), delta wave, wide QRS"
+  },
+  {
+   "front": "Definition of WPW syndrome?",
+   "back": "Preexcitation on ECG plus episodes of PSVT"
+  },
+  {
+   "front": "Structural conditions associated with accessory pathways?",
+   "back": "Ebstein anomaly; HCM variants (PRKAG2, Danon, Fabry)"
+  },
+  {
+   "front": "Concealed accessory pathway?",
+   "back": "Retrograde-only conduction: no preexcitation but can cause orthodromic AVRT"
+  },
+  {
+   "front": "Orthodromic vs antidromic AVRT?",
+   "back": "Orthodromic: down AV node, up AP, narrow QRS (most common); antidromic: down AP, up AV node, wide QRS resembling VT"
+  },
+  {
+   "front": "P-wave timing in orthodromic AVRT?",
+   "back": "Always after the QRS (in ST segment), never simultaneous"
+  },
+  {
+   "front": "PJRT?",
+   "back": "Slow septal AP → long-RP, nearly incessant tachycardia → tachycardia-induced cardiomyopathy"
+  },
+  {
+   "front": "Preexcited AF ECG?",
+   "back": "Very irregular, wide, bizarre QRS varying beat to beat"
+  },
+  {
+   "front": "High-risk feature of an accessory pathway during AF?",
+   "back": "Shortest preexcited RR <250 ms (~25% of pathways)"
+  },
+  {
+   "front": "Drugs contraindicated in preexcited AF?",
+   "back": "AV nodal blockers: verapamil, diltiazem, β-blockers, IV adenosine, IV amiodarone"
+  },
+  {
+   "front": "Treatment of preexcited AF?",
+   "back": "Electrical cardioversion, IV procainamide or ibutilide"
+  },
+  {
+   "front": "Management of symptomatic WPW?",
+   "back": "EP study with catheter ablation (~95% success)"
+  },
+  {
+   "front": "Sudden death risk in asymptomatic preexcitation?",
+   "back": "~1/1000 patient-years in adults; ~2/1000 in children"
+  },
+  {
+   "front": "Who with asymptomatic preexcitation should have an EP study?",
+   "back": "High-risk occupations (pilots, police, military) or those wanting risk assessment"
+  },
+  {
+   "front": "Exercise test finding suggesting a low-risk accessory pathway?",
+   "back": "Abrupt loss of preexcitation at physiologic rates (gradual loss isn't reassuring)"
+  },
+  {
+   "front": "First steps for stable regular narrow-complex PSVT?",
+   "back": "Vagal maneuvers → IV adenosine → IV verapamil/diltiazem or β-blocker"
+  },
+  {
+   "front": "When is carotid sinus massage reasonable?",
+   "back": "Low carotid disease risk: no bruit, no prior stroke"
+  },
+  {
+   "front": "Unstable PSVT treatment?",
+   "back": "Synchronized DC cardioversion"
+  },
+  {
+   "front": "Adenosine contraindication and cautions?",
+   "back": "Contraindicated after heart transplant; may worsen bronchospasm; triggers AF in up to 15% (caution in WPW)"
+  },
+  {
+   "front": "Diagnostic value of adenosine in narrow tachycardia?",
+   "back": "Transient AV block can unmask atrial flutter or atrial tachycardia"
+  },
+  {
+   "front": "Default approach to wide-complex tachycardia?",
+   "back": "Treat as VT until proven otherwise; stable regular → adenosine trial reasonable"
+  },
+  {
+   "front": "Very irregular wide-complex tachycardia is most likely?",
+   "back": "Preexcited AF/flutter → cardioversion, procainamide or ibutilide"
+  },
+  {
+   "front": "Which test should be done in new WPW to exclude structural disease?",
+   "back": "Echocardiogram"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 28-year-old woman has sudden-onset palpitations. Heart rate is 186/min with a regular narrow-QRS tachycardia, and blood pressure is 118/74 mm Hg. She is alert and comfortable. She has no carotid bruits. Which of the following is the most appropriate first step?",
+   "options": [
+    "Synchronized cardioversion",
+    "Vagal maneuvers such as the Valsalva maneuver",
+    "IV amiodarone",
+    "IV procainamide",
+    "Oral flecainide"
+   ],
+   "answer": 1,
+   "explain": "For stable narrow-QRS PSVT, vagal maneuvers (Valsalva; carotid sinus massage if there's no bruit or prior stroke) are first-line, because most PSVTs depend on the AV node. (A: Cardioversion is for instability.) (C: Amiodarone isn't the initial choice.) (D: Procainamide is for preexcited AF.) (E: Flecainide is for chronic prevention.) Source: Ch 0256, Treatment: Paroxysmal Supraventricular Tachycardia; Fig 256-6"
+  },
+  {
+   "q": "In the patient from Question 1, the Valsalva maneuver and carotid sinus massage don't terminate the tachycardia. She has no asthma. Which of the following is the most appropriate next step?",
+   "options": [
+    "Synchronized cardioversion",
+    "IV digoxin",
+    "IV procainamide",
+    "IV adenosine",
+    "Urgent catheter ablation"
+   ],
+   "answer": 3,
+   "explain": "If vagal maneuvers fail, IV adenosine terminates most PSVT episodes by transiently blocking the AV node. Record the ECG during administration: if it unmasks flutter waves, that is diagnostic. (A: Cardioversion is for instability.) (B: Digoxin isn't part of the algorithm.) (C: Procainamide isn't part of the algorithm.) (E: Ablation is for recurrence.) Source: Ch 0256, Treatment: PSVT; Fig 256-6"
+  },
+  {
+   "q": "A 66-year-old man has a regular narrow-complex tachycardia at 210/min. He is minimally responsive, with a blood pressure of 68/40 mm Hg and labored breathing. Which of the following is the most appropriate management?",
+   "options": [
+    "Synchronized DC cardioversion",
+    "IV adenosine",
+    "IV diltiazem",
+    "Carotid sinus massage",
+    "IV metoprolol"
+   ],
+   "answer": 0,
+   "explain": "Hypotension with depressed consciousness or respiratory distress warrants QRS-synchronous DC cardioversion. (B: Drugs delay definitive treatment, and diltiazem and metoprolol may worsen hypotension.) (C: Drugs delay definitive treatment, and diltiazem and metoprolol may worsen hypotension.) (D: Vagal maneuvers delay definitive treatment.) (E: Drugs delay definitive treatment, and diltiazem and metoprolol may worsen hypotension.) Source: Ch 0256, Treatment: PSVT"
+  },
+  {
+   "q": "A 24-year-old man with palpitations has a very irregular wide-complex tachycardia at about 260/min. QRS morphology varies from beat to beat. Blood pressure is 112/70 mm Hg. A prior ECG showed a short PR interval and delta waves. Which drug is most appropriate?",
+   "options": [
+    "IV verapamil",
+    "IV adenosine",
+    "IV procainamide",
+    "IV metoprolol",
+    "IV amiodarone"
+   ],
+   "answer": 2,
+   "explain": "A very irregular wide-complex tachycardia with varying QRS morphology in a patient with WPW is preexcited AF. AV nodal blockers (verapamil, diltiazem, β-blockers, adenosine, IV amiodarone) are contraindicated because they can accelerate conduction over the pathway and cause VF. Treat with cardioversion, IV procainamide or ibutilide. (A: AV nodal blockers are contraindicated in preexcited AF.) (B: AV nodal blockers are contraindicated in preexcited AF.) (D: AV nodal blockers are contraindicated in preexcited AF.) (E: AV nodal blockers are contraindicated in preexcited AF.) Source: Ch 0256, Preexcited Tachycardias"
+  },
+  {
+   "q": "A 54-year-old man had an orthotopic heart transplant 3 years ago. He presents with a stable regular narrow-complex tachycardia that hasn't responded to vagal maneuvers. Which drug should be avoided?",
+   "options": [
+    "IV diltiazem",
+    "IV metoprolol",
+    "IV verapamil",
+    "Oral beta blocker afterward",
+    "IV adenosine"
+   ],
+   "answer": 4,
+   "explain": "Adenosine is contraindicated after cardiac transplantation because surgical denervation causes hypersensitivity. (A: IV calcium channel blockers are acceptable alternatives.) (B: β-blockers are acceptable alternatives.) (C: IV calcium channel blockers are acceptable alternatives.) (D: β-blockers are acceptable alternatives.) Source: Ch 0256, Treatment: PSVT"
+  },
+  {
+   "q": "A 33-year-old woman has a regular narrow-complex tachycardia at 170/min. P waves aren't separately visible, but there is a pseudo-r′ deflection at the end of the QRS in V1 and pseudo-S waves in II, III and aVF. She notices pounding in her neck. Which mechanism is most likely?",
+   "options": [
+    "Atrial flutter with 2:1 conduction",
+    "AV nodal reentry tachycardia",
+    "Sinus tachycardia",
+    "Multifocal atrial tachycardia",
+    "Antidromic AV reentry"
+   ],
+   "answer": 1,
+   "explain": "In typical AVNRT, atrial and ventricular activation are nearly simultaneous. The retrograde P wave falls at the end of the QRS (pseudo-r′ in V1, pseudo-S in the inferior leads). Atrial contraction against closed valves causes cannon A waves and neck pounding. (A: Flutter shows flutter waves.) (C: Sinus P waves precede the QRS.) (D: MAT is irregular with varying P waves.) (E: Antidromic AVRT is a wide-complex tachycardia.) Source: Ch 0256, Atrioventricular Nodal Reentry Tachycardia; Fig 256-1"
+  },
+  {
+   "q": "A 35-year-old woman has had 6 episodes of AV nodal reentry tachycardia in the past year, two requiring ED visits. She doesn't want daily medication. Which of the following is the most appropriate management?",
+   "options": [
+    "Daily amiodarone",
+    "Implantable cardioverter-defibrillator",
+    "Daily digoxin",
+    "Catheter ablation of the slow AV nodal pathway",
+    "Reassurance only"
+   ],
+   "answer": 3,
+   "explain": "Slow-pathway catheter ablation is recommended for recurrent or severe AVNRT, or when drugs are ineffective or not wanted. It cures >95%, with <1% risk of AV block needing a pacemaker. (A: Amiodarone is inappropriate for a young patient.) (B: An ICD has no role.) (C: Digoxin isn't recommended.) (E: Her symptoms warrant therapy.) Source: Ch 0256, Atrioventricular Nodal Reentry Tachycardia"
+  },
+  {
+   "q": "A 19-year-old man has recurrent episodes of rapid palpitations. His resting ECG shows a PR interval of 100 ms, a slurred QRS upstroke and a QRS duration of 130 ms. Which of the following is the most appropriate management?",
+   "options": [
+    "Daily digoxin",
+    "Electrophysiology study with catheter ablation",
+    "Daily verapamil indefinitely",
+    "Observation without therapy",
+    "Implantable cardioverter-defibrillator"
+   ],
+   "answer": 1,
+   "explain": "Preexcitation (short PR, delta wave, wide QRS) with arrhythmia symptoms is WPW syndrome, with a risk of AF and sudden death. EP study to assess the pathway, combined with curative ablation (~95% success), is recommended. (A: Digoxin is unsafe in WPW.) (C: Verapamil is unsafe in WPW.) (D: Symptomatic WPW warrants evaluation.) (E: An ICD isn't indicated.) Source: Ch 0256, Management of Patients with Accessory Pathways"
+  },
+  {
+   "q": "A 32-year-old commercial airline pilot has preexcitation on a routine ECG. He has never had palpitations or syncope, and an echocardiogram is normal. Which of the following is the most appropriate management?",
+   "options": [
+    "Reassurance and routine follow-up only",
+    "Daily beta blocker",
+    "Exercise restriction",
+    "Electrophysiology study to assess risk, usually combined with ablation",
+    "Implantable loop recorder"
+   ],
+   "answer": 3,
+   "explain": "In asymptomatic preexcitation (sudden death ~1/1000 patient-years), an EP study is usually advised for people whose occupation puts others at risk (police, military, pilots). (A: Routine follow-up is for people in other occupations.) (B: Drugs don't stratify risk.) (C: Exercise restriction doesn't stratify risk.) (E: A loop recorder doesn't stratify risk.) Source: Ch 0256, Management of Patients with Accessory Pathways"
+  },
+  {
+   "q": "A 26-year-old man is newly diagnosed with Wolff-Parkinson-White syndrome. Which test is reasonable to exclude associated structural heart disease?",
+   "options": [
+    "Coronary angiography",
+    "Cardiac catheterization",
+    "Echocardiography",
+    "Chest CT",
+    "Tilt-table testing"
+   ],
+   "answer": 2,
+   "explain": "An echocardiogram is reasonable to exclude Ebstein anomaly, the forms of HCM associated with accessory pathways (PRKAG2, Danon, Fabry) and tachycardia-mediated cardiomyopathy. (A: Invasive testing isn't indicated.) (B: Invasive testing isn't indicated.) (D: CT doesn't assess these lesions.) (E: Tilt testing doesn't assess these lesions.) Source: Ch 0256, Accessory Pathways; Management of Patients with Accessory Pathways"
+  },
+  {
+   "q": "A 38-year-old woman has nearly incessant palpitations for months and new dyspnea. ECG shows a regular narrow-complex tachycardia at 140/min with a long RP interval and P waves negative in II, III and aVF. Echocardiogram shows an LVEF of 30%. Which diagnosis best explains her presentation?",
+   "options": [
+    "Permanent junctional reciprocating tachycardia with tachycardia-induced cardiomyopathy",
+    "Typical AV nodal reentry",
+    "Sinus tachycardia from heart failure",
+    "Antidromic AV reentry",
+    "Junctional ectopic tachycardia"
+   ],
+   "answer": 0,
+   "explain": "A slowly conducting septal accessory pathway causes a long-RP tachycardia with negative inferior P waves. It is often nearly incessant (PJRT) and can cause tachycardia-induced cardiomyopathy. (B: Typical AVNRT has a short RP.) (C: Sinus P waves are upright inferiorly.) (D: Antidromic AVRT is wide-complex.) (E: JET is rare in adults.) Source: Ch 0256, Atrioventricular Reciprocating Tachycardia"
+  },
+  {
+   "q": "A 29-year-old woman with asymptomatic preexcitation has an exercise test. At a heart rate of 130/min the delta wave abruptly disappears and the QRS normalizes. Which interpretation is most accurate?",
+   "options": [
+    "The pathway is high risk and needs urgent ablation",
+    "The test can't be interpreted",
+    "Gradual loss of preexcitation has the same meaning",
+    "Exercise unmasks antidromic tachycardia",
+    "This suggests a low-risk accessory pathway"
+   ],
+   "answer": 4,
+   "explain": "Abrupt loss of preexcitation at physiologic heart rates suggests a low-risk pathway, though not completely reliably. Gradual loss isn't reassuring. (A: Abrupt loss argues against a high-risk pathway.) (B: The test is interpretable.) (C: Gradual loss doesn't carry the same meaning.) (D: Exercise doesn't unmask antidromic tachycardia here.) Source: Ch 0256, Management of Patients with Accessory Pathways"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0258-atrial-fibrillation",
+ "name": "Atrial Fibrillation (Harrison Ch 258)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 258: Atrial Fibrillation.",
+ "chapter": "Cardiology",
+ "flashcards": [
+  {
+   "front": "Most common sustained arrhythmia, and its share of all strokes?",
+   "back": "Atrial fibrillation; ~25% of strokes"
+  },
+  {
+   "front": "Risk factors for AF?",
+   "back": "Age, HTN, diabetes, heart disease, obesity, thyroid disease, sleep apnea, alcohol, smoking, inactivity, family history"
+  },
+  {
+   "front": "Reversible precipitants of AF?",
+   "back": "Hyperthyroidism, acute alcohol, MI, PE, pericarditis, cardiac surgery (up to 50% post-op)"
+  },
+  {
+   "front": "Paroxysmal vs persistent vs long-standing persistent AF?",
+   "back": "Paroxysmal ≤7 days; persistent >7 days to <1 year; long-standing >1 year"
+  },
+  {
+   "front": "Where do AF thrombi form?",
+   "back": "Left atrial appendage"
+  },
+  {
+   "front": "Does AF burden (paroxysmal vs persistent) change stroke risk management?",
+   "back": "No; anticoagulate by risk profile regardless of pattern"
+  },
+  {
+   "front": "Management of AF with hypotension, pulmonary edema or ischemia?",
+   "back": "Emergent synchronized cardioversion (or IV ibutilide)"
+  },
+  {
+   "front": "When should ibutilide be avoided?",
+   "back": "Prolonged QT or severe LV dysfunction (torsades risk)"
+  },
+  {
+   "front": "Cardioversion of AF <48 h in a low-risk patient?",
+   "back": "Can be done without TEE (unless prior embolism, rheumatic MS, or HCM with LA enlargement)"
+  },
+  {
+   "front": "Two strategies for cardioversion of AF >48 h or unknown duration?",
+   "back": "Anticoagulate 3 weeks before and ≥4 weeks after; or anticoagulate + TEE/cardiac CT to exclude LAA thrombus, cardiovert, then ≥4 weeks"
+  },
+  {
+   "front": "Why continue anticoagulation for 4 weeks after cardioversion?",
+   "back": "Atrial stunning delays mechanical recovery; thrombi can form in sinus rhythm"
+  },
+  {
+   "front": "Drugs for acute AF rate control?",
+   "back": "IV/oral β-blockers or verapamil/diltiazem; digoxin as add-on (no negative inotropy)"
+  },
+  {
+   "front": "Concern with chronic digoxin in AF?",
+   "back": "Increased mortality"
+  },
+  {
+   "front": "Strict vs lenient rate control targets?",
+   "back": "Strict: rest <80, light exertion <100; lenient: rest <110 — equally effective in permanent AF if asymptomatic with normal EF"
+  },
+  {
+   "front": "Ablate-and-pace strategy?",
+   "back": "AV junction ablation + permanent pacemaker (biventricular or left bundle area pacing to avoid dyssynchrony) for refractory rate"
+  },
+  {
+   "front": "CHA2DS2-VASc components?",
+   "back": "CHF 1, HTN 1, age ≥75 2, diabetes 1, stroke/TIA 2, vascular disease 1, age 65–74 1, female 1"
+  },
+  {
+   "front": "Anticoagulation threshold per Harrison's?",
+   "back": "CHA2DS2-VASc ≥1 unless the only factor is female sex"
+  },
+  {
+   "front": "Which AF patients get anticoagulation regardless of score?",
+   "back": "HCM, mitral stenosis, prior stroke"
+  },
+  {
+   "front": "HAS-BLED components?",
+   "back": "HTN, abnormal renal/liver function, stroke, bleeding, labile INR, elderly >65, drugs/alcohol"
+  },
+  {
+   "front": "Role of aspirin ± clopidogrel in AF stroke prevention?",
+   "back": "Inferior to warfarin and not safer for bleeding; insufficient alone"
+  },
+  {
+   "front": "DOACs vs warfarin in nonvalvular AF?",
+   "back": "Noninferior, slightly better pooled outcomes, less intracranial hemorrhage"
+  },
+  {
+   "front": "When is warfarin required instead of a DOAC?",
+   "back": "Rheumatic mitral stenosis and mechanical heart valves"
+  },
+  {
+   "front": "Apixaban dose-reduction criteria?",
+   "back": "2.5 mg bid if ≥2 of: age ≥80, weight ≤60 kg, creatinine ≥1.5"
+  },
+  {
+   "front": "Rivaroxaban dose reduction?",
+   "back": "15 mg daily if CrCl 15–49"
+  },
+  {
+   "front": "Dabigatran reduced dose and criteria?",
+   "back": "110 mg bid: age ≥80, verapamil, high bleeding risk"
+  },
+  {
+   "front": "Reversal agents for dabigatran and Xa inhibitors?",
+   "back": "Idarucizumab (dabigatran); andexanet alfa (Xa inhibitors)"
+  },
+  {
+   "front": "Antithrombotic regimen after PCI in AF?",
+   "back": "OAC + P2Y12 inhibitor (preferably clopidogrel); triple therapy with DOAC only for high ischemic risk, up to 30 days"
+  },
+  {
+   "front": "Indication for left atrial appendage occlusion?",
+   "back": "High stroke risk with serious bleeding risk on long-term anticoagulation"
+  },
+  {
+   "front": "Should anticoagulation stop if sinus rhythm is maintained after rhythm control?",
+   "back": "No; continue per CHA2DS2-VASc (asymptomatic AF is common)"
+  },
+  {
+   "front": "Who should get a rhythm control strategy?",
+   "back": "Symptomatic paroxysmal/recurrent persistent AF, difficult rate control, AF causing LV dysfunction/HF, younger patients"
+  },
+  {
+   "front": "Benefit of early rhythm control?",
+   "back": "Within 1 year of diagnosis: fewer CV deaths and strokes"
+  },
+  {
+   "front": "Catheter ablation in AF with HFrEF?",
+   "back": "Lower all-cause mortality vs medical rhythm control"
+  },
+  {
+   "front": "Antiarrhythmics to avoid in CAD or HF?",
+   "back": "Class IC (flecainide, propafenone); dronedarone in HF"
+  },
+  {
+   "front": "Which antiarrhythmic must be started in hospital?",
+   "back": "Dofetilide (often sotalol too): ~3% torsades"
+  },
+  {
+   "front": "Amiodarone efficacy and toxicity in AF?",
+   "back": "Keeps ~2/3 in sinus; >40% toxicity (skin, liver, lung, thyroid)"
+  },
+  {
+   "front": "First-line rhythm therapy for paroxysmal AF?",
+   "back": "Catheter ablation (pulmonary vein isolation)"
+  },
+  {
+   "front": "Single-procedure ablation success in paroxysmal AF?",
+   "back": "~80% in sinus at 1 year (>90% with repeat procedures)"
+  },
+  {
+   "front": "Major complication rate of AF ablation?",
+   "back": "2–7%: stroke 0.5–1%, tamponade 1%, phrenic palsy, groin bleeding, fluid overload"
+  },
+  {
+   "front": "Pulmonary vein stenosis after ablation presents how?",
+   "back": "Weeks–months later with dyspnea or hemoptysis"
+  },
+  {
+   "front": "Atrioesophageal fistula: timing, presentation, diagnosis?",
+   "back": "10 days–3 weeks; endocarditis and stroke; CT with water-soluble oral + IV contrast, avoid endoscopy; emergent surgery"
+  },
+  {
+   "front": "Advantage of pulsed-field ablation?",
+   "back": "Myocardium-selective: less PV stenosis, phrenic injury and esophageal fistula"
+  },
+  {
+   "front": "Lifestyle factors to treat in all AF patients?",
+   "back": "Obesity, hypertension, sleep apnea, alcohol, smoking, inactivity"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 72-year-old man presents with atrial fibrillation at 160/min, blood pressure of 78/50 mm Hg, crackles to the mid-lung fields and an oxygen saturation of 86%. Which of the following is the most appropriate immediate management?",
+   "options": [
+    "IV diltiazem",
+    "IV digoxin",
+    "Synchronized electrical cardioversion",
+    "Oral amiodarone loading",
+    "TEE before any intervention"
+   ],
+   "answer": 2,
+   "explain": "Acute AF with significant hemodynamic compromise, pulmonary edema or ischemia calls for emergent synchronized cardioversion. (A: Diltiazem worsens hypotension.) (B: Digoxin is too slow.) (D: Oral loading is too slow.) (E: TEE delays care in an unstable patient.) Source: Ch 0258, Treatment: Atrial Fibrillation"
+  },
+  {
+   "q": "A 59-year-old woman has palpitations of uncertain duration and is in atrial fibrillation at 105/min. She is hemodynamically stable and her symptoms bother her. She prefers early cardioversion. Which of the following is the most appropriate strategy?",
+   "options": [
+    "Immediate cardioversion without anticoagulation",
+    "Cardioversion now, followed by aspirin",
+    "Rate control only, as cardioversion is contraindicated",
+    "Cardioversion now, then anticoagulation for 1 week",
+    "Start anticoagulation and perform TEE; if no left atrial appendage thrombus, cardiovert and continue anticoagulation for at least 4 weeks"
+   ],
+   "answer": 4,
+   "explain": "For AF lasting >48 h or of unknown duration, either anticoagulate for 3 weeks before cardioversion, or start anticoagulation and use TEE (or cardiac CT) to exclude LAA thrombus. Then cardiovert and anticoagulate for at least 4 weeks because of atrial stunning. (A: Cardioverting without anticoagulation risks embolism.) (B: Aspirin is inadequate.) (C: Cardioversion is possible with precautions.) (D: One week is too short.) Source: Ch 0258, Cardioversion and Anticoagulation"
+  },
+  {
+   "q": "A 34-year-old man has had palpitations for 10 hours after a night of heavy drinking. ECG shows atrial fibrillation. He has no history of stroke, valve disease or cardiomyopathy, and echocardiogram is normal. He is stable but highly symptomatic. Which approach to cardioversion is most appropriate?",
+   "options": [
+    "Cardioversion now without TEE is acceptable",
+    "Anticoagulate for 3 weeks before cardioversion",
+    "Cardiac CT is required before cardioversion",
+    "Cardioversion is contraindicated within 48 hours of onset",
+    "Ablation is required before cardioversion"
+   ],
+   "answer": 0,
+   "explain": "Cardioversion within 48 h of onset without TEE is common practice in patients who aren't high risk (no prior embolism, rheumatic MS, or HCM with LA enlargement). (B: A 3-week lead-in applies when AF lasts >48 h or its duration is unknown.) (C: Imaging applies when AF lasts >48 h or its duration is unknown.) (D: Cardioversion isn't contraindicated within 48 hours.) (E: Ablation isn't required.) Source: Ch 0258, Cardioversion and Anticoagulation"
+  },
+  {
+   "q": "A 70-year-old woman with hypertension has newly diagnosed nonvalvular atrial fibrillation. She has no diabetes, heart failure, vascular disease or prior stroke. Creatinine is normal. Which stroke prevention strategy is most appropriate?",
+   "options": [
+    "No therapy",
+    "Apixaban",
+    "Aspirin",
+    "Aspirin plus clopidogrel",
+    "Left atrial appendage occlusion as first-line therapy"
+   ],
+   "answer": 1,
+   "explain": "Her CHA₂DS₂-VASc score is 3 (hypertension, age 65–74, female). Anticoagulation is recommended for a score of ≥1 unless female sex is the only factor. DOACs such as apixaban are noninferior to warfarin with less intracranial bleeding. (A: Her risk warrants therapy.) (C: Antiplatelets are inferior and not safer.) (D: Antiplatelets are inferior and not safer.) (E: LAA occlusion is for patients who can't take anticoagulation.) Source: Ch 0258, Stroke Prevention in Atrial Fibrillation; Fig 258-3"
+  },
+  {
+   "q": "A 48-year-old woman with rheumatic mitral stenosis develops atrial fibrillation. Which anticoagulant is indicated?",
+   "options": [
+    "Apixaban",
+    "Rivaroxaban",
+    "Dabigatran",
+    "Warfarin",
+    "Aspirin"
+   ],
+   "answer": 3,
+   "explain": "Warfarin is required for AF with rheumatic mitral stenosis or a mechanical valve. Rivaroxaban led to worse outcomes than warfarin in rheumatic heart disease AF. (A: Not appropriate here.) (B: Not appropriate here.) (C: Not appropriate here.) (E: Aspirin is inadequate.) Source: Ch 0258, Stroke Prevention in Atrial Fibrillation"
+  },
+  {
+   "q": "An 82-year-old woman weighing 57 kg with a serum creatinine of 1.1 mg/dL is starting apixaban for atrial fibrillation. Which dose is appropriate?",
+   "options": [
+    "5 mg twice daily",
+    "10 mg twice daily",
+    "2.5 mg twice daily",
+    "2.5 mg once daily",
+    "5 mg once daily"
+   ],
+   "answer": 2,
+   "explain": "Apixaban is reduced to 2.5 mg twice daily when at least 2 of these are present: age ≥80, weight ≤60 kg, creatinine ≥1.5 mg/dL. She meets two (age and weight). (A: The standard dose is too high with two criteria.) (B: 10 mg twice daily is a VTE loading dose.) (D: Apixaban is dosed twice daily.) (E: Apixaban is dosed twice daily.) Source: Ch 0258, Table 258-2"
+  },
+  {
+   "q": "A 76-year-old man with permanent atrial fibrillation and a normal LVEF feels well on metoprolol. His resting heart rate is 98/min. Which statement about his rate control is most accurate?",
+   "options": [
+    "He must reach a resting rate below 60/min",
+    "He needs AV node ablation",
+    "Digoxin should be added to reach a rate below 80/min",
+    "He needs immediate cardioversion",
+    "A lenient target (resting rate below 110/min) is acceptable if he remains asymptomatic, with periodic assessment of LV function"
+   ],
+   "answer": 4,
+   "explain": "In permanent AF, lenient rate control (resting rate <110/min) is as effective as strict control for cardiovascular outcomes, provided the patient is asymptomatic. LV function should be reassessed periodically for tachycardia-induced cardiomyopathy. (A: An overly strict target isn't required.) (B: Ablation is for refractory rates.) (C: Chronic digoxin is linked to higher mortality.) (D: Cardioversion isn't indicated.) Source: Ch 0258, Chronic Rate Control"
+  },
+  {
+   "q": "A 61-year-old man with heart failure with reduced ejection fraction (LVEF 30%) on guideline-directed therapy has symptomatic persistent atrial fibrillation despite rate control. Which rhythm strategy has been associated with lower all-cause mortality compared with medical rhythm control?",
+   "options": [
+    "Dronedarone",
+    "Flecainide",
+    "Catheter ablation",
+    "Digoxin",
+    "AV node ablation with RV apical pacing"
+   ],
+   "answer": 2,
+   "explain": "In heart failure with depressed LV function, a catheter ablation strategy to maintain sinus rhythm provides an all-cause mortality benefit over medical rhythm control. (A: Dronedarone increases mortality in HF.) (B: Flecainide is avoided in structural disease.) (D: Digoxin is a rate drug.) (E: RV pacing can worsen dyssynchrony.) Source: Ch 0258, Rhythm Control"
+  },
+  {
+   "q": "A 67-year-old man with a prior anterior MI and an LVEF of 40% needs an antiarrhythmic drug for symptomatic paroxysmal atrial fibrillation. Which drug should be avoided?",
+   "options": [
+    "Flecainide",
+    "Sotalol",
+    "Dofetilide",
+    "Amiodarone",
+    "Metoprolol"
+   ],
+   "answer": 0,
+   "explain": "Class IC sodium channel blockers (flecainide, propafenone) are negatively inotropic and proarrhythmic, so they're avoided in coronary disease or heart failure. (B: Sotalol can be used with CAD (in-hospital initiation advisable).) (C: Dofetilide can be used with CAD (in-hospital initiation).) (D: Amiodarone is usable in CAD and HF.) (E: Metoprolol is safe.) Source: Ch 0258, Pharmacologic Therapy for Maintaining Sinus Rhythm"
+  },
+  {
+   "q": "A 58-year-old woman had radiofrequency catheter ablation for atrial fibrillation 16 days ago. She now has fever, bacteremia and a new left-sided hemiparesis. Which diagnostic test is most appropriate for the suspected complication?",
+   "options": [
+    "Upper endoscopy",
+    "Chest CT with water-soluble oral and IV contrast",
+    "Transesophageal echocardiography",
+    "Barium swallow",
+    "Pulmonary vein venography"
+   ],
+   "answer": 1,
+   "explain": "Atrioesophageal fistula presents 10 days to 3 weeks after ablation with endocarditis and stroke. Diagnose by chest CT with water-soluble oral and IV contrast, then emergent surgery. (A: Endoscopy risks air or fluid embolism.) (C: TEE risks air or fluid embolism.) (D: Barium is inappropriate.) (E: PV venography doesn't evaluate the esophagus.) Source: Ch 0258, Catheter and Surgical Ablation"
+  },
+  {
+   "q": "An 81-year-old man with atrial fibrillation (CHA₂DS₂-VASc score of 5) has had two major GI bleeds on anticoagulation despite endoscopic treatment, with no identifiable lesion. Which option is most appropriate for stroke prevention?",
+   "options": [
+    "Aspirin alone",
+    "Aspirin plus clopidogrel",
+    "Continue a full-dose DOAC",
+    "Percutaneous left atrial appendage occlusion",
+    "No stroke prevention"
+   ],
+   "answer": 3,
+   "explain": "Percutaneous LAA occlusion is for patients at high thromboembolic risk with serious bleeding risk on long-term anticoagulation. It gives stroke prevention comparable to warfarin with less major bleeding. (A: Antiplatelets are inferior and not safer for bleeding.) (B: Antiplatelets are inferior and not safer for bleeding.) (C: Recurrent bleeding makes continued full anticoagulation hazardous.) (E: His stroke risk is high.) Source: Ch 0258, Stroke Prevention in Atrial Fibrillation"
+  },
+  {
+   "q": "A 66-year-old woman with hypertension and diabetes had successful pulmonary vein isolation for paroxysmal atrial fibrillation 6 months ago. She has had no symptoms, and ambulatory monitors show sinus rhythm. She asks to stop apixaban. Which response is most appropriate?",
+   "options": [
+    "Stop apixaban, since ablation cured the AF",
+    "Switch to aspirin",
+    "Stop if a 2-week monitor shows no AF",
+    "Reduce the apixaban dose by half",
+    "Continue anticoagulation according to her CHA₂DS₂-VASc score"
+   ],
+   "answer": 4,
+   "explain": "Even if sinus rhythm appears maintained, anticoagulation follows the CHA₂DS₂-VASc profile, because asymptomatic AF episodes are common and periodic monitoring doesn't show low risk. Her score is 3. (A: Ablation doesn't justify stopping anticoagulation.) (B: Aspirin is inadequate.) (C: A negative monitor doesn't justify stopping anticoagulation.) (D: Dose reduction isn't based on rhythm.) Source: Ch 0258, Stroke Prevention; Rhythm Control"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0264-heart-failure-pathophysiology-and-diagnosis",
+ "name": "Heart Failure: Pathophysiology and Diagnosis (Harrison Ch 264)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 264: Heart Failure: Pathophysiology and Diagnosis.",
+ "chapter": "Cardiology",
+ "flashcards": [
+  {
+   "front": "Universal definition of heart failure?",
+   "back": "HF symptoms/signs from a cardiac abnormality plus elevated natriuretic peptides or objective cardiogenic congestion"
+  },
+  {
+   "front": "LVEF cutoffs for HFrEF, HFmrEF, HFpEF?",
+   "back": "HFrEF ≤40%; HFmrEF 41–49%; HFpEF ≥50%"
+  },
+  {
+   "front": "HF with recovered EF: what happens if GDMT is stopped?",
+   "back": "Relapse (symptoms, falling EF) in up to half within 6 months"
+  },
+  {
+   "front": "Predictors of HF with recovered EF?",
+   "back": "Younger age, short duration, nonischemic cause, small LV, no fibrosis"
+  },
+  {
+   "front": "Most common cause of HF in developed countries?",
+   "back": "Coronary artery disease (~2/3); hypertension the largest attributable risk in women"
+  },
+  {
+   "front": "Which U.S. group has the highest HF incidence?",
+   "back": "Black individuals"
+  },
+  {
+   "front": "5-year survival after HF diagnosis?",
+   "back": "~50%"
+  },
+  {
+   "front": "Biochemical predictors of poor HF prognosis?",
+   "back": "Worsening renal function, hyponatremia, hyperuricemia, elevated troponin/natriuretic peptides"
+  },
+  {
+   "front": "Causes of HFpEF?",
+   "back": "Hypertension, CAD, AS/MS, HCM, restrictive CM (amyloid, sarcoid, hemochromatosis), radiation, constriction, obesity, ESRD, aging"
+  },
+  {
+   "front": "Causes of high-output HF?",
+   "back": "Thyrotoxicosis, AV fistula, obesity, cirrhosis, anemia, beriberi, lung disease, myeloproliferative disease, sepsis"
+  },
+  {
+   "front": "Does anemia alone cause high-output HF?",
+   "back": "Rarely, without underlying heart disease"
+  },
+  {
+   "front": "Pressure vs volume overload remodeling?",
+   "back": "Pressure (HTN, AS): concentric hypertrophy; volume (AR, MR): eccentric dilation"
+  },
+  {
+   "front": "Which enzyme degrades natriuretic peptides and bradykinin?",
+   "back": "Neprilysin (target of ARNI)"
+  },
+  {
+   "front": "Main driver of cardiorenal syndrome besides low output?",
+   "back": "Venous congestion and raised intra-abdominal pressure"
+  },
+  {
+   "front": "Orthopnea vs PND?",
+   "back": "Orthopnea within 1–2 min of lying down; PND wakes the patient after prolonged recumbency, needs ≥30 min upright"
+  },
+  {
+   "front": "Right HF GI symptoms that can be misdiagnosed?",
+   "back": "Bloating, anorexia, early satiety, RUQ pain with abnormal LFTs (mistaken for biliary disease)"
+  },
+  {
+   "front": "NYHA classes?",
+   "back": "I none; II ordinary activity; III less than ordinary (getting dressed); IV at rest"
+  },
+  {
+   "front": "Common precipitants of HF decompensation?",
+   "back": "Nonadherence, salt/fluid excess, alcohol, NSAIDs, CCBs, uncontrolled HTN, ischemia, AF, infection, hyperthyroidism, anemia"
+  },
+  {
+   "front": "Cardiac cachexia definition?",
+   "back": "≥5% weight loss in ≤12 months (or BMI <20) plus 3 of: weakness, fatigue, anorexia, low fat-free mass, abnormal labs"
+  },
+  {
+   "front": "How is JVP estimated?",
+   "back": "Height above sternal angle + 5 cm (normal ≤8 cm H2O)"
+  },
+  {
+   "front": "Kussmaul sign occurs in?",
+   "back": "Severe biventricular HF, constrictive pericarditis, restrictive cardiomyopathy"
+  },
+  {
+   "front": "Why may rales be absent in chronic HF?",
+   "back": "Increased lymphatic drainage"
+  },
+  {
+   "front": "Significance of an S3 in HF?",
+   "back": "Volume overload, severe hemodynamic compromise, poor prognosis"
+  },
+  {
+   "front": "Massive ascites in a patient with HF should prompt search for?",
+   "back": "Constrictive pericarditis or primary liver disease"
+  },
+  {
+   "front": "Lab pattern suggesting cardiogenic shock?",
+   "back": "Marked transaminase rise and elevated lactate"
+  },
+  {
+   "front": "Iron deficiency treatment in chronic HF?",
+   "back": "IV iron (not oral): better symptoms, exercise capacity, fewer HF hospitalizations"
+  },
+  {
+   "front": "ECG clue to amyloid cardiomyopathy?",
+   "back": "Pseudo-infarct Q waves with low QRS voltage"
+  },
+  {
+   "front": "ECG conduction disease in HF suggests?",
+   "back": "Cardiac sarcoid or Chagas"
+  },
+  {
+   "front": "Prevalence of AF in chronic HF?",
+   "back": "Up to 40%; indication for anticoagulation"
+  },
+  {
+   "front": "Key imaging test for suspected HF?",
+   "back": "Echocardiogram (LVEF ≥50% = normal systolic function)"
+  },
+  {
+   "front": "Factors raising and lowering BNP?",
+   "back": "Raised by age, female sex, CKD, AF, PE, PAH; falsely low in obesity"
+  },
+  {
+   "front": "BNP in HFrEF vs HFpEF?",
+   "back": "Higher in HFrEF"
+  },
+  {
+   "front": "Test to exclude a reversible ischemic cause of LV dysfunction?",
+   "back": "Coronary angiography"
+  },
+  {
+   "front": "Indications for endomyocardial biopsy?",
+   "back": "Myocarditis (lymphocytic, eosinophilic, giant cell, sarcoid), amyloid, chemo/immunotherapy toxicity, transplant rejection"
+  },
+  {
+   "front": "Constriction vs restriction is distinguished by?",
+   "back": "Simultaneous right and left heart catheterization"
+  },
+  {
+   "front": "Treatment of OSA in HFrEF and effect?",
+   "back": "CPAP: better QOL, BP, arrhythmias and LVEF"
+  },
+  {
+   "front": "Therapy for central sleep apnea in HF?",
+   "back": "No proven therapy beyond treating HF"
+  },
+  {
+   "front": "Diabetes drug class proven in HF?",
+   "back": "SGLT2 inhibitors: fewer HF hospitalizations and deaths"
+  },
+  {
+   "front": "Depression in HF?",
+   "back": "Independent risk factor; screen with PHQ; SSRIs safe but don't change outcomes"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 71-year-old man with HFrEF (LVEF 30%), stable for a year on guideline-directed therapy, presents with 1 week of worsening dyspnea, orthopnea and 3 kg weight gain. He reports good adherence and a stable diet. Two weeks ago he began taking a new over-the-counter medication for knee osteoarthritis. ECG is unchanged and troponin is normal. Which precipitant is most likely?",
+   "options": [
+    "Acute myocardial infarction",
+    "Hyperthyroidism",
+    "A nonsteroidal anti-inflammatory drug",
+    "Pulmonary embolism",
+    "Atrial fibrillation"
+   ],
+   "answer": 2,
+   "explain": "NSAIDs cause salt and water retention and are a common provider-related precipitant of decompensated HF. A specific precipitant is found in 50–90% of admissions. (A: The unchanged ECG and normal troponin make ischemia unlikely.) (B: Nothing suggests thyrotoxicosis.) (D: Nothing suggests PE.) (E: The ECG is unchanged.) Source: Ch 0264, Precipitating Factors; Table 264-5"
+  },
+  {
+   "q": "A 44-year-old woman was diagnosed with nonischemic cardiomyopathy (LVEF 25%) 2 years ago. On sacubitril-valsartan, carvedilol, spironolactone and dapagliflozin, her LVEF is now 55% and she is asymptomatic. She asks to stop her medications. Which response is most appropriate?",
+   "options": [
+    "Continue therapy, since withdrawal leads to relapse in up to half of patients within 6 months",
+    "Stop all medications, since her EF has normalized",
+    "Stop all medications and repeat echocardiography in 2 years",
+    "Stop the beta blocker only",
+    "Replace all medications with a diuretic as needed"
+   ],
+   "answer": 0,
+   "explain": "HF with recovered EF still carries risk. In asymptomatic patients, withdrawing disease-modifying therapy leads to recurrent symptoms and a falling EF in up to half within 6 months. (B: Withdrawal risks relapse.) (C: Withdrawal risks relapse.) (D: Withdrawal risks relapse.) (E: Withdrawal risks relapse.) Source: Ch 0264, HF with Recovered EF"
+  },
+  {
+   "q": "A 66-year-old man with ischemic cardiomyopathy is comfortable at rest but becomes short of breath while getting dressed or walking across a room. What is his NYHA functional class?",
+   "options": [
+    "Class I",
+    "Class II",
+    "Stage C",
+    "Class III",
+    "Class IV"
+   ],
+   "answer": 3,
+   "explain": "NYHA class III means comfortable at rest, with symptoms on less-than-ordinary activity such as getting dressed. (A: Class I has no limitation.) (B: Class II has symptoms with ordinary activity.) (C: \"Stage\" refers to ACC/AHA staging, not NYHA class.) (E: Class IV has symptoms at rest.) Source: Ch 0264, Table 264-4"
+  },
+  {
+   "q": "A 62-year-old woman with a BMI of 44 has exertional dyspnea, orthopnea and leg edema. Echocardiography shows an LVEF of 60% with elevated filling pressures. Her NT-proBNP is in the normal range. Which statement best explains the BNP result?",
+   "options": [
+    "A normal NT-proBNP excludes heart failure in all patients",
+    "Female sex lowers natriuretic peptide levels",
+    "HFpEF never raises natriuretic peptides",
+    "Chronic kidney disease lowers natriuretic peptides",
+    "Natriuretic peptide levels may be falsely low in obesity"
+   ],
+   "answer": 4,
+   "explain": "Natriuretic peptides may be falsely low in obesity, and are generally lower in HFpEF than HFrEF. A very low level helps exclude HF only in nonobese patients. (A: A normal level doesn't exclude HF in obesity.) (B: Female sex raises levels.) (C: HFpEF does raise levels, just less than HFrEF.) (D: CKD raises levels.) Source: Ch 0264, Biomarkers; Differential Diagnosis"
+  },
+  {
+   "q": "A 59-year-old man with HFrEF (NYHA class II) on optimal therapy has persistent fatigue. Hemoglobin is 12.6 g/dL, ferritin 45 ng/mL and transferrin saturation 14%. Which treatment improves symptoms and reduces HF hospitalizations?",
+   "options": [
+    "Oral ferrous sulfate",
+    "Intravenous iron",
+    "Erythropoietin",
+    "Red blood cell transfusion",
+    "No therapy, since he isn't anemic enough"
+   ],
+   "answer": 1,
+   "explain": "Iron deficiency is common in chronic HF with or without anemia. IV iron (not oral) improves symptoms and exercise capacity and reduces HF hospitalizations; the survival effect is uncertain. (A: Oral iron doesn't give this benefit.) (C: EPO isn't the recommendation here.) (D: Transfusion isn't indicated.) (E: Iron deficiency is treated even without anemia.) Source: Ch 0264, Routine Laboratories (anemia and iron deficiency)"
+  },
+  {
+   "q": "A 58-year-old man treated for presumed HF has massive ascites and marked JVP elevation that rises further with inspiration. Echocardiographic LVEF is 60%, and he had mediastinal radiation for lymphoma 20 years ago. Which diagnosis should specifically be considered?",
+   "options": [
+    "Cirrhosis due to alcohol",
+    "Constrictive pericarditis",
+    "Hepatic vein thrombosis only",
+    "Nephrotic syndrome",
+    "Superior vena cava syndrome"
+   ],
+   "answer": 1,
+   "explain": "Massive ascites should prompt a search for constrictive pericarditis (here after mediastinal radiation) or primary liver disease. Kussmaul sign occurs with constriction. Simultaneous right and left heart catheterization can distinguish constriction from restriction. (A: Nothing supports alcohol-related cirrhosis.) (C: Doesn't explain the JVP and Kussmaul sign.) (D: Doesn't explain the JVP and Kussmaul sign.) (E: SVC syndrome doesn't cause ascites.) Source: Ch 0264, Abdomen and Extremities; Jugular Venous Pulse; Invasive Studies"
+  },
+  {
+   "q": "A 54-year-old man on hemodialysis via a large upper-arm arteriovenous fistula has worsening edema and dyspnea. His hemoglobin is 7.8 g/dL. Echocardiography shows mild LVH, normal LVEF and an elevated cardiac output. Which mechanism best explains his heart failure?",
+   "options": [
+    "High-output state from the fistula and anemia",
+    "Restrictive cardiomyopathy",
+    "Diastolic dysfunction from hypertension alone",
+    "Constrictive pericarditis",
+    "Low-output failure from ischemia"
+   ],
+   "answer": 0,
+   "explain": "High-output HF with low SVR occurs in ESRD when chronic anemia combines with flow through an AV fistula, usually on top of underlying heart disease. (B: Restriction doesn't raise cardiac output.) (C: HTN alone doesn't explain high output.) (D: Constriction doesn't raise cardiac output.) (E: Output is high, not low.) Source: Ch 0264, High-Output States; Table 264-2"
+  },
+  {
+   "q": "A 73-year-old man has HFpEF with progressive dyspnea. ECG shows low QRS voltage with Q waves in V1–V3, but there is no history of MI. Echocardiography shows thick ventricular walls. Which cause is most likely?",
+   "options": [
+    "Hypertensive heart disease",
+    "Prior silent anterior MI",
+    "Cardiac amyloidosis",
+    "Hypertrophic cardiomyopathy",
+    "Constrictive pericarditis"
+   ],
+   "answer": 2,
+   "explain": "Q waves with reduced QRS voltage (a pseudo-infarct pattern) and thick walls suggest an infiltrative cardiomyopathy such as amyloid. (A: Hypertensive LVH and HCM raise voltage.) (B: There's no history of MI.) (D: Hypertensive LVH and HCM raise voltage.) (E: Constriction doesn't thicken walls.) Source: Ch 0264, Electrocardiogram; Table 264-2"
+  },
+  {
+   "q": "A 61-year-old man with diabetes, hypertension and smoking has newly diagnosed HF with an LVEF of 28% and exertional chest pressure. Which test is indicated to evaluate a potentially reversible cause of his LV dysfunction?",
+   "options": [
+    "Endomyocardial biopsy",
+    "Serum free light chains",
+    "Cardiopulmonary exercise test",
+    "Coronary angiography",
+    "Genetic testing"
+   ],
+   "answer": 3,
+   "explain": "Coronary angiography is indicated to exclude ischemic heart disease as a potentially reversible cause of LV dysfunction, especially with angina or risk factors. (A: Biopsy is for specific myocarditis or infiltrative questions.) (B: Free light chains are targeted tests.) (C: CPET is for transplant or LVAD evaluation.) (E: Genetic testing is targeted.) Source: Ch 0264, Invasive Studies; Fig 264-8"
+  },
+  {
+   "q": "A 64-year-old obese man with HFrEF (LVEF 32%) has loud snoring and witnessed apneas. Polysomnography shows predominantly obstructive sleep apnea. Which treatment has been shown to improve LVEF, blood pressure and arrhythmias in this setting?",
+   "options": [
+    "Supplemental oxygen only",
+    "Acetazolamide",
+    "Adaptive servo-ventilation for central apneas",
+    "Benzodiazepine at night",
+    "Continuous positive airway pressure"
+   ],
+   "answer": 4,
+   "explain": "In HFrEF with obstructive sleep apnea, CPAP improves quality of life, lowers blood pressure and arrhythmias, and increases LVEF. Central sleep apnea has no proven therapy beyond treating the HF. (A: Oxygen alone doesn't treat obstruction.) (B: Acetazolamide doesn't treat obstruction.) (C: The apneas are obstructive.) (D: Benzodiazepines worsen apnea.) Source: Ch 0264, Sleep Apnea"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0265-heart-failure-management",
+ "name": "Heart Failure: Management (Harrison Ch 265)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 265: Heart Failure: Management.",
+ "chapter": "Cardiology",
+ "flashcards": [
+  {
+   "front": "Four pillars of HFrEF therapy?",
+   "back": "ARNI (or ACEi/ARB), evidence-based β-blocker, MRA, SGLT2 inhibitor"
+  },
+  {
+   "front": "ACEi effect on HFrEF mortality, and added β-blocker effect?",
+   "back": "ACEi −23% mortality; adding β-blocker a further −35%"
+  },
+  {
+   "front": "ARB role in HFrEF?",
+   "back": "Alternative when ACEi causes cough or angioedema"
+  },
+  {
+   "front": "Does it matter whether ACEi or β-blocker is started first?",
+   "back": "No (CIBIS III); titrate both to target promptly"
+  },
+  {
+   "front": "Which β-blockers are proven in HFrEF?",
+   "back": "Carvedilol, bisoprolol, metoprolol succinate"
+  },
+  {
+   "front": "Dose principle for neurohormonal antagonists?",
+   "back": "Higher (target) doses beat lower doses; uptitrate about every 2 weeks if tolerated"
+  },
+  {
+   "front": "PARADIGM-HF result?",
+   "back": "Sacubitril-valsartan vs enalapril: −20% CV death/HF hospitalization, −16% all-cause mortality"
+  },
+  {
+   "front": "ARNI vs ACEi adverse effects?",
+   "back": "Less hyperkalemia and renal decline; more symptomatic hypotension"
+  },
+  {
+   "front": "ARNI contraindication and switching rule?",
+   "back": "Prior angioedema; start ≥36 h after stopping an ACEi"
+  },
+  {
+   "front": "Why is ACEi + neprilysin inhibition dangerous?",
+   "back": "Excess bradykinin → angioedema (omapatrilat)"
+  },
+  {
+   "front": "Why avoid ACEi + ARB + MRA?",
+   "back": "Hyperkalemia and renal dysfunction without added benefit"
+  },
+  {
+   "front": "Main risks of MRAs?",
+   "back": "Hyperkalemia and worsening renal function → monitor K and creatinine"
+  },
+  {
+   "front": "Spironolactone gynecomastia — what to switch to?",
+   "back": "Eplerenone (no antiandrogen effect)"
+  },
+  {
+   "front": "SGLT2 inhibitor benefit in HFrEF?",
+   "back": "~25% fewer CV deaths/HF events regardless of diabetes (DAPA-HF, EMPEROR-Reduced)"
+  },
+  {
+   "front": "SGLT2 inhibitors in HFpEF/HFmrEF?",
+   "back": "Reduce CV death/HF hospitalization (DELIVER, EMPEROR-Preserved) — foundational regardless of EF"
+  },
+  {
+   "front": "When is hydralazine-isosorbide dinitrate used?",
+   "back": "RAAS-intolerant patients (renal failure, hyperkalemia); added to GDMT in African Americans with advanced HFrEF (A-HeFT)"
+  },
+  {
+   "front": "Ivabradine indications?",
+   "back": "Symptomatic HFrEF on GDMT, sinus rhythm, HR >70 despite max β-blocker"
+  },
+  {
+   "front": "Digoxin in HFrEF?",
+   "back": "Fewer HF hospitalizations, no mortality benefit; worse in women; low dose, late-line"
+  },
+  {
+   "front": "Loop diuretics in chronic HF?",
+   "back": "For congestion; no survival benefit; use lowest effective dose; torsemide not better than furosemide"
+  },
+  {
+   "front": "Which CCBs to avoid in HFrEF?",
+   "back": "Verapamil and diltiazem (negative inotropes); amlodipine/felodipine are safe but neutral"
+  },
+  {
+   "front": "Drugs that worsen HF?",
+   "back": "NSAIDs, thiazolidinediones, TNF inhibitors, nondihydropyridine CCBs, dronedarone, some cancer drugs, decongestants"
+  },
+  {
+   "front": "Statins in nonischemic HF?",
+   "back": "No routine benefit (CORONA, GISSI-HF); use for atherosclerotic indications"
+  },
+  {
+   "front": "Anticoagulation in HFrEF with sinus rhythm?",
+   "back": "Only if prior thromboembolism or LV thrombus (WARCEF: no net benefit)"
+  },
+  {
+   "front": "Antiplatelet recommended in ischemic cardiomyopathy?",
+   "back": "Aspirin"
+  },
+  {
+   "front": "Iron deficiency definition and treatment in HF?",
+   "back": "Ferritin <100, or 100–300 with TSAT <20% → IV iron (oral ineffective)"
+  },
+  {
+   "front": "Erythropoietin analogs in HF?",
+   "back": "No benefit; more thromboembolism (RED-HF)"
+  },
+  {
+   "front": "Adaptive servo-ventilation in HFrEF with central sleep apnea?",
+   "back": "Increased mortality → avoid"
+  },
+  {
+   "front": "Antiarrhythmics allowed for AF in HFrEF?",
+   "back": "Amiodarone or dofetilide; dronedarone increases mortality"
+  },
+  {
+   "front": "Preferred rhythm strategy for AF in HFrEF?",
+   "back": "Catheter ablation (CASTLE-AF: less death/hospitalization)"
+  },
+  {
+   "front": "Who benefits most from CRT?",
+   "back": "Symptomatic HFrEF on GDMT with LBBB and QRS >149 ms"
+  },
+  {
+   "front": "Primary prevention ICD criteria?",
+   "back": "NYHA II–III with LVEF ≤35% on optimal therapy; post-MI LVEF ≤30% even if asymptomatic"
+  },
+  {
+   "front": "ICD timing after MI?",
+   "back": "No primary-prevention ICD within 40 days of MI; reassess LVEF on GDMT"
+  },
+  {
+   "front": "When is an ICD not appropriate?",
+   "back": "Life expectancy <6 months or refractory NYHA IV not eligible for transplant/LVAD"
+  },
+  {
+   "front": "Implantable PA pressure monitoring effect?",
+   "back": "CardioMEMS reduced HF hospitalizations (~39% in CHAMPION)"
+  },
+  {
+   "front": "CABG in ischemic cardiomyopathy (STICH)?",
+   "back": "Lower CV and all-cause death at 10 years; viability testing didn't predict benefit"
+  },
+  {
+   "front": "Transcatheter edge-to-edge mitral repair in HFrEF?",
+   "back": "For moderate–severe secondary MR after GDMT/CRT; COAPT showed fewer deaths and HF hospitalizations"
+  },
+  {
+   "front": "Exercise training in HF?",
+   "back": "Safe, improves well-being and VO2 → recommended (HF-ACTION)"
+  },
+  {
+   "front": "First step in acute decompensated HF?",
+   "back": "Identify and treat the precipitant"
+  },
+  {
+   "front": "Indications for pulmonary artery catheter in ADHF?",
+   "back": "Shock/low output, diuretic-refractory disease, unclear cardiorenal status, PAH — not routine"
+  },
+  {
+   "front": "Poor prognostic markers in ADHF?",
+   "back": "BUN >43, SBP <115, creatinine >2.75, elevated natriuretic peptides/troponin"
+  },
+  {
+   "front": "Treatment of diuretic resistance in ADHF?",
+   "back": "Add thiazide (metolazone/chlorothiazide) for sequential nephron blockade; watch hypokalemia"
+  },
+  {
+   "front": "Role of ultrafiltration in ADHF?",
+   "back": "Not first-line (CARRESS-HF: higher creatinine, more adverse events); rescue only"
+  },
+  {
+   "front": "Nitroglycerin vs nitroprusside in ADHF?",
+   "back": "NTG: mainly venous/preload; nitroprusside: arterial + venous, needs arterial line, thiocyanate toxicity in renal failure"
+  },
+  {
+   "front": "Dobutamine vs milrinone?",
+   "back": "Dobutamine short-acting, less effective on β-blockers; milrinone more vasodilation/hypotension, renally cleared, works despite β-blockers"
+  },
+  {
+   "front": "Role of inotropes in HF?",
+   "back": "Short-term for shock or low output, bridge to LVAD/transplant, or palliation; routine/chronic use increases mortality"
+  },
+  {
+   "front": "Discharge strategy after HF hospitalization?",
+   "back": "Start GDMT before discharge, follow up within ~2 weeks with rapid uptitration (STRONG-HF)"
+  },
+  {
+   "front": "HFpEF management principles?",
+   "back": "Diuretics (avoid overdiuresis), BP control, AF rate/rhythm control + anticoagulation, treat comorbidities, SGLT2i, GLP-1 RA if obese"
+  },
+  {
+   "front": "Failed therapies in HFpEF?",
+   "back": "Sildenafil, isosorbide mononitrate, inorganic nitrite, ACEi/ARB for outcomes, digoxin"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 63-year-old man with HFrEF (LVEF 30%, NYHA class II) takes enalapril 10 mg twice daily, metoprolol succinate, spironolactone and dapagliflozin. Blood pressure is 118/72 mm Hg and potassium 4.6 mEq/L. He is to be switched to sacubitril-valsartan. Which of the following is the most appropriate way to make the switch?",
+   "options": [
+    "Stop enalapril and start sacubitril-valsartan after a 36-hour washout",
+    "Start sacubitril-valsartan today and stop enalapril in 1 week",
+    "Take both drugs together at half doses",
+    "Stop enalapril and start sacubitril-valsartan the same evening",
+    "Stop spironolactone before starting sacubitril-valsartan"
+   ],
+   "answer": 0,
+   "explain": "Because combined ACE and neprilysin inhibition raises the angioedema risk (excess bradykinin), patients moving from an ACEi should start the ARNI only after a 36-hour gap. (B: Any overlap raises the angioedema risk.) (C: Taking both together raises the angioedema risk.) (D: The washout is missing.) (E: The MRA should continue.) Source: Ch 0265, Novel Neurohormonal Antagonists"
+  },
+  {
+   "q": "A 58-year-old woman with HFrEF (LVEF 25%) developed angioedema of the lips and tongue on lisinopril 2 years ago. Which agent is contraindicated?",
+   "options": [
+    "Valsartan",
+    "Sacubitril-valsartan",
+    "Carvedilol",
+    "Spironolactone",
+    "Empagliflozin"
+   ],
+   "answer": 1,
+   "explain": "ARNI is contraindicated in patients with a history of angioedema. An ARB alone leaves bradykinin breakdown intact and is the usual alternative after ACEi intolerance. (A: An ARB is a suitable alternative.) (C: Carvedilol isn't contraindicated.) (D: Spironolactone isn't contraindicated.) (E: Empagliflozin isn't contraindicated.) Source: Ch 0265, Neurohormonal Antagonism; Novel Neurohormonal Antagonists"
+  },
+  {
+   "q": "A 66-year-old man with newly diagnosed HFrEF (LVEF 28%) is euvolemic on lisinopril. A beta blocker is to be added. Which agent has been proven to improve survival in HFrEF?",
+   "options": [
+    "Atenolol",
+    "Metoprolol tartrate",
+    "Metoprolol succinate",
+    "Propranolol",
+    "Nebivolol"
+   ],
+   "answer": 2,
+   "explain": "β-blocker benefit in HFrEF isn't a class effect. Use should be restricted to carvedilol, bisoprolol and metoprolol succinate, the agents proven to improve survival. (A: Not one of the proven agents.) (B: Not one of the proven agents.) (D: Not one of the proven agents.) (E: Nebivolol isn't one of the three agents recommended.) Source: Ch 0265, Class Effect and Sequence of Administration"
+  },
+  {
+   "q": "A 61-year-old woman with HFrEF (LVEF 32%, NYHA class II) without diabetes takes sacubitril-valsartan, carvedilol and spironolactone at target doses. Blood pressure is 112/70 mm Hg, eGFR 55 mL/min and potassium 4.4 mEq/L. Which additional medication is recommended to reduce cardiovascular death and HF hospitalization?",
+   "options": [
+    "Digoxin",
+    "Amlodipine",
+    "Ivabradine",
+    "Dapagliflozin",
+    "Warfarin"
+   ],
+   "answer": 3,
+   "explain": "SGLT2 inhibitors (dapagliflozin, empagliflozin) reduce CV death and HF hospitalization in HFrEF regardless of diabetes and are foundational therapy alongside ARNI, β-blockers and MRAs. (A: Digoxin doesn't reduce mortality and is late-line.) (B: Amlodipine is neutral.) (C: Ivabradine is for HR >70 on a maximal β-blocker.) (E: Warfarin isn't indicated in sinus rhythm.) Source: Ch 0265, SGLT-2 Inhibition"
+  },
+  {
+   "q": "A 70-year-old man with HFrEF has painful gynecomastia on spironolactone 25 mg daily. His potassium is 4.5 mEq/L and eGFR 60 mL/min. Which of the following is the most appropriate change?",
+   "options": [
+    "Stop the mineralocorticoid receptor antagonist permanently",
+    "Increase the spironolactone dose",
+    "Switch to amiloride",
+    "Add tamoxifen",
+    "Switch to eplerenone"
+   ],
+   "answer": 4,
+   "explain": "Eplerenone lacks the antiandrogen effects of spironolactone and is a suitable alternative for patients with gynecomastia, erectile dysfunction or reduced libido. It preserves the MRA's mortality benefit. (A: Losing the MRA benefit is unnecessary.) (B: A higher dose worsens gynecomastia.) (C: Amiloride isn't an MRA.) (D: Tamoxifen isn't appropriate.) Source: Ch 0265, Mineralocorticoid Receptor Antagonists"
+  },
+  {
+   "q": "A 54-year-old self-identified African American man has HFrEF (LVEF 25%) with NYHA class III symptoms despite target doses of lisinopril, carvedilol, spironolactone and empagliflozin. Blood pressure is 128/80 mm Hg. Which addition improves survival in this population?",
+   "options": [
+    "Fixed-dose hydralazine plus isosorbide dinitrate",
+    "Amlodipine",
+    "Diltiazem",
+    "Losartan added to lisinopril",
+    "Aliskiren"
+   ],
+   "answer": 0,
+   "explain": "In A-HeFT, fixed-dose isosorbide dinitrate plus hydralazine added to standard therapy in self-identified African Americans with advanced HFrEF improved survival and reduced HF admissions. (B: Amlodipine is neutral.) (C: Diltiazem is harmful in HFrEF.) (D: Adding an ARB to an ACEi brings adverse effects without benefit.) (E: Aliskiren brings adverse effects without benefit.) Source: Ch 0265, Alternative Vasodilators"
+  },
+  {
+   "q": "A 59-year-old woman with HFrEF (LVEF 30%) hospitalized for HF 3 months ago remains NYHA class II on target doses of an ARNI, MRA and SGLT2 inhibitor. She takes the maximally tolerated dose of metoprolol succinate (limited by fatigue). She is in sinus rhythm at 82/min. Which agent is most appropriate to add?",
+   "options": [
+    "Diltiazem",
+    "Digoxin at a high target level",
+    "Dronedarone",
+    "Ivabradine",
+    "Atenolol"
+   ],
+   "answer": 3,
+   "explain": "Ivabradine is considered for HFrEF patients who remain symptomatic on GDMT, are in sinus rhythm, and have a resting HR >70/min despite a maximally tolerated β-blocker. It reduced CV death and HF hospitalization in SHIFT. (A: Diltiazem is negatively inotropic.) (B: High-dose digoxin exceeds the safety index.) (C: Dronedarone increases mortality in HF.) (E: Atenolol isn't an evidence-based β-blocker.) Source: Ch 0265, Heart Rate Modification"
+  },
+  {
+   "q": "A 57-year-old man had an anterior STEMI treated with primary PCI 3 weeks ago. Echocardiography shows an LVEF of 25%. He is on GDMT and has had no ventricular arrhythmias. Which of the following is the most appropriate plan regarding an ICD?",
+   "options": [
+    "Implant an ICD now",
+    "Wearable defibrillator is required for life",
+    "ICD is never indicated after PCI",
+    "Electrophysiology study now to decide",
+    "Continue GDMT and reassess LVEF after the 40-day post-MI window before deciding on an ICD"
+   ],
+   "answer": 4,
+   "explain": "There is no benefit to an ICD within 40 days of MI except for secondary prevention. LVEF should be re-evaluated on optimal medical therapy or after revascularization. A post-MI LVEF ≤30% at that point warrants an ICD. (A: Too early.) (B: A lifelong wearable defibrillator isn't required.) (C: An ICD may well be indicated later.) (D: An EP study isn't the deciding test.) Source: Ch 0265, Sudden Cardiac Death Prevention; Table 265-3"
+  },
+  {
+   "q": "A 68-year-old woman with nonischemic cardiomyopathy (LVEF 28%) has NYHA class III symptoms despite 6 months of optimal GDMT. ECG shows sinus rhythm with left bundle branch block and a QRS of 165 ms. Which device is most appropriate?",
+   "options": [
+    "Single-chamber ICD",
+    "Cardiac resynchronization therapy with defibrillator (CRT-D)",
+    "Dual-chamber pacemaker",
+    "Cardiac contractility modulation",
+    "Implantable loop recorder"
+   ],
+   "answer": 1,
+   "explain": "CRT improves symptoms and reduces mortality in symptomatic HFrEF on GDMT with a wide QRS. The greatest benefit is with LBBB and QRS >149 ms. An LVEF ≤35% with NYHA III also meets primary-prevention ICD criteria, so CRT-D is appropriate. (A: An ICD alone omits resynchronization.) (C: A pacemaker alone omits resynchronization.) (D: CCM is for narrow-QRS patients and isn't guideline-endorsed.) (E: A loop recorder isn't therapy.) Source: Ch 0265, Cardiac Resynchronization Therapy; Sudden Cardiac Death Prevention"
+  },
+  {
+   "q": "A 72-year-old man with HFrEF (LVEF 30%) and hypertension takes lisinopril, carvedilol, spironolactone and diltiazem. He reports worsening dyspnea. Which medication should be discontinued?",
+   "options": [
+    "Lisinopril",
+    "Carvedilol",
+    "Diltiazem",
+    "Spironolactone",
+    "None, since all are guideline-recommended"
+   ],
+   "answer": 2,
+   "explain": "First-generation CCBs (verapamil, diltiazem) are negatively inotropic and can destabilize HFrEF, so they're discouraged. Amlodipine or felodipine can be used for BP. (A: Guideline therapy to continue.) (B: Guideline therapy to continue.) (D: Guideline therapy to continue.) (E: Diltiazem isn't guideline-recommended in HFrEF.) Source: Ch 0265, Calcium Channel Antagonists"
+  },
+  {
+   "q": "A 69-year-old man hospitalized with acute decompensated HF remains volume overloaded after 3 days of high-dose IV furosemide, with minimal urine output. Blood pressure is 124/76 mm Hg, potassium 4.1 mEq/L and creatinine stable. Which of the following is the most appropriate next step?",
+   "options": [
+    "Add metolazone, with close monitoring of potassium",
+    "Start ultrafiltration as first-line therapy",
+    "Stop diuretics and start dopamine at renal dose",
+    "Start tolvaptan to improve mortality",
+    "Start nesiritide"
+   ],
+   "answer": 0,
+   "explain": "For patients refractory to loop diuretics alone, adding a thiazide (metolazone or chlorothiazide) provides sequential nephron blockade and enhances natriuresis, but raises the risk of significant hypokalemia. (B: Ultrafiltration isn't first-line (CARRESS-HF: higher creatinine and more adverse events).) (C: Renal-dose dopamine adds nothing.) (D: Tolvaptan doesn't improve mortality.) (E: Nesiritide has no benefit.) Source: Ch 0265, Intravenous Diuretic Agents; Ultrafiltration; Table 265-1"
+  },
+  {
+   "q": "A 64-year-old woman with HFrEF on carvedilol presents with cool extremities, confusion, blood pressure of 92/68 mm Hg, rising creatinine and lactate, and congestion. A low-output state is confirmed. Which inotrope retains its effectiveness in the presence of beta blockade?",
+   "options": [
+    "Dobutamine",
+    "Low-dose dopamine",
+    "Nitroprusside",
+    "Milrinone",
+    "Nesiritide"
+   ],
+   "answer": 3,
+   "explain": "Milrinone (a PDE3 inhibitor) acts downstream of the β1 receptor, so it keeps its effectiveness in patients on β-blockers. It causes more vasodilation and hypotension, and its dose is reduced in renal insufficiency. (A: Dobutamine needs higher doses with β-blockade.) (B: Low-dose dopamine has no inotropic benefit.) (C: Nitroprusside is a vasodilator.) (E: Nesiritide is a vasodilator.) Source: Ch 0265, Inotropic Therapy; Table 265-1"
+  },
+  {
+   "q": "A 74-year-old woman with symptomatic heart failure and an LVEF of 58% has elevated natriuretic peptides and has had one HF hospitalization this year. Her blood pressure is controlled. Which medication has been shown to reduce the composite of cardiovascular death or HF hospitalization in this population?",
+   "options": [
+    "Lisinopril",
+    "Sildenafil",
+    "Isosorbide mononitrate",
+    "Digoxin",
+    "Empagliflozin"
+   ],
+   "answer": 4,
+   "explain": "SGLT2 inhibitors (empagliflozin in EMPEROR-Preserved, dapagliflozin in DELIVER) reduced CV death or HF hospitalization in HF with LVEF >40% and are foundational regardless of EF. (A: ACEi/ARB haven't improved outcomes in HFpEF.) (B: Sildenafil failed (RELAX).) (C: Nitrates reduced activity (NEAT).) (D: Digoxin didn't improve outcomes.) Source: Ch 0265, Clinical Trials in HFpEF"
+  },
+  {
+   "q": "A 60-year-old man with nonischemic HFrEF (LVEF 25%) is in sinus rhythm. Echocardiography shows no LV thrombus, and he has no history of thromboembolism. He asks whether he needs a blood thinner. Which recommendation is most appropriate?",
+   "options": [
+    "Warfarin with INR 2–3",
+    "No routine anticoagulation",
+    "Low-dose rivaroxaban 2.5 mg daily",
+    "Full-dose apixaban",
+    "Aspirin plus clopidogrel"
+   ],
+   "answer": 1,
+   "explain": "Anticoagulation in HFrEF is established for AF, prior thromboembolism or LV thrombus. In sinus rhythm without these, warfarin (WARCEF) and low-dose rivaroxaban gave no net benefit. Aspirin is supported in ischemic cardiomyopathy. (A: Not indicated in sinus rhythm without thrombus or prior embolism.) (C: Low-dose rivaroxaban gave no reduction in stroke or ischemic events.) (D: Not indicated in sinus rhythm without thrombus or prior embolism.) (E: Dual antiplatelet therapy isn't indicated.) Source: Ch 0265, Anticoagulation and Antiplatelet Therapy"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0272-aortic-stenosis",
+ "name": "Aortic Stenosis (Harrison Ch 272)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 272: Aortic Stenosis.",
+ "chapter": "Cardiology",
+ "flashcards": [
+  {
+   "front": "Most common chronic valve lesion in adults?",
+   "back": "Aortic stenosis"
+  },
+  {
+   "front": "Causes of aortic stenosis?",
+   "back": "Bicuspid/unicuspid valve, degenerative calcific disease, rheumatic fever, radiation"
+  },
+  {
+   "front": "Risk factors for calcific AS?",
+   "back": "HTN, LDL, Lp(a), diabetes, smoking, CKD, metabolic syndrome"
+  },
+  {
+   "front": "Rheumatic AS is almost always accompanied by?",
+   "back": "Mitral valve disease and AR"
+  },
+  {
+   "front": "Bicuspid aortic valve: prevalence, associations, family screening?",
+   "back": "0.5–1.4%, male predominance, Turner syndrome; aortopathy in 30–40%; ~10% of first-degree relatives affected"
+  },
+  {
+   "front": "Echo definition of severe AS?",
+   "back": "AVA <1.0 cm² (<0.6 cm²/m²), mean gradient >40 mmHg, Vmax ≥4 m/s"
+  },
+  {
+   "front": "AVA thresholds for mild, moderate, severe AS?",
+   "back": "Mild 1.6–2.0; moderate 1.0–1.5; severe <1.0 cm²"
+  },
+  {
+   "front": "Why does AF cause rapid decompensation in AS?",
+   "back": "Loss of atrial contribution to filling of the stiff hypertrophied LV"
+  },
+  {
+   "front": "Cardinal symptoms of AS?",
+   "back": "Exertional dyspnea, angina, exertional syncope"
+  },
+  {
+   "front": "Untreated survival after AS symptoms?",
+   "back": "Angina ~3 yr, syncope ~3 yr, dyspnea ~2 yr, HF 1.5–2 yr"
+  },
+  {
+   "front": "Sudden death risk in asymptomatic severe AS?",
+   "back": "~1% per year"
+  },
+  {
+   "front": "Annual AS progression rates?",
+   "back": "AVA −0.1 cm², Vmax +0.3 m/s, mean gradient +7 mmHg per year"
+  },
+  {
+   "front": "Carotid pulse in severe AS?",
+   "back": "Pulsus parvus et tardus (slow, delayed upstroke)"
+  },
+  {
+   "front": "S2 in severe AS?",
+   "back": "Soft/absent A2, paradoxical splitting"
+  },
+  {
+   "front": "AS murmur?",
+   "back": "Harsh crescendo-decrescendo midsystolic murmur at 2nd right ICS radiating to carotids; may be soft in low-output severe AS"
+  },
+  {
+   "front": "Gallavardin effect?",
+   "back": "AS murmur radiating to the apex, mimicking MR"
+  },
+  {
+   "front": "Echo follow-up intervals in AS?",
+   "back": "Mild every 3–5 yr; moderate every 1–2 yr; severe asymptomatic every 6–12 months"
+  },
+  {
+   "front": "Test for low-flow low-gradient AS with reduced EF?",
+   "back": "Dobutamine stress echo (flow reserve = ≥20% rise in stroke volume)"
+  },
+  {
+   "front": "Approach to low-flow low-gradient AS with normal EF?",
+   "back": "Control hypertension, repeat echo; DSE not advised; CT calcium score if uncertain"
+  },
+  {
+   "front": "When is catheterization used in AS?",
+   "back": "Discordant clinical/noninvasive findings, multivalve disease, young congenital AS, suspected sub/supravalvular obstruction"
+  },
+  {
+   "front": "Do statins or ACEi slow AS progression?",
+   "back": "No; statins only for ASCVD indications"
+  },
+  {
+   "front": "Activity advice in severe AS?",
+   "back": "Avoid strenuous activity and competitive sports; avoid dehydration"
+  },
+  {
+   "front": "Class I indications for AVR in AS?",
+   "back": "Symptomatic severe AS; asymptomatic severe AS with LVEF <50%; severe AS needing other cardiac surgery; moderate/severe AS at CABG"
+  },
+  {
+   "front": "Reasonable AVR indications in asymptomatic severe AS?",
+   "back": "Abnormal exercise test, Vmax ≥5 m/s, BNP >3× normal, rapid progression, falling EF <60% — if low surgical risk"
+  },
+  {
+   "front": "BAV aortic diameter threshold for surgery?",
+   "back": ">5.5 cm; 4.5–5.0 cm if family history of dissection or growth >0.5 cm/yr"
+  },
+  {
+   "front": "How soon after symptom onset should AVR occur?",
+   "back": "Promptly, within 1–3 months"
+  },
+  {
+   "front": "Is age a contraindication to AVR?",
+   "back": "No; assess frailty and organ function"
+  },
+  {
+   "front": "Bioprosthetic vs mechanical valve choice?",
+   "back": "Bioprosthesis generally >65; 10–20% bioprosthetic failure by 15 yr; mechanical needs lifelong warfarin"
+  },
+  {
+   "front": "Role of balloon valvuloplasty in adult calcific AS?",
+   "back": "Bridge only (80% restenosis within 1 year); preferred in young noncalcific congenital AS"
+  },
+  {
+   "front": "TAVI vs SAVR by age?",
+   "back": "<65 SAVR; 65–80 shared decision; >80 transfemoral TAVI"
+  },
+  {
+   "front": "TAVI advantages over SAVR?",
+   "back": "Fewer periprocedural deaths, less stroke, bleeding, AF; shorter stay"
+  },
+  {
+   "front": "SAVR advantages over TAVI?",
+   "back": "Fewer pacemakers, less paravalvular leak, leaflet thrombosis, vascular complications"
+  },
+  {
+   "front": "Factors favoring SAVR?",
+   "back": "Younger age, bicuspid/rheumatic valve, aortic dilation, severe primary MR, CAD needing CABG, septal myectomy, low coronary ostia"
+  },
+  {
+   "front": "Factors favoring TAVI?",
+   "back": "Older age, porcelain aorta, prior chest radiation, prior CABG with at-risk grafts, severe lung/liver/renal disease"
+  },
+  {
+   "front": "Factors favoring palliation in AS?",
+   "back": "Life expectancy <1 yr post-TAVI, prohibitive risk, severe dementia, severe frailty unlikely to improve"
+  },
+  {
+   "front": "Endocarditis prophylaxis in AS?",
+   "back": "Only with prior endocarditis"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 71-year-old man has a systolic murmur. Echocardiography shows a calcified trileaflet aortic valve with a peak velocity of 4.2 m/s, mean gradient of 44 mm Hg, aortic valve area of 0.8 cm² and LVEF of 62%. He denies symptoms and walks 3 miles daily without limitation. Which of the following is the most appropriate management?",
+   "options": [
+    "Aortic valve replacement now",
+    "Clinical follow-up with repeat echocardiography every 6–12 months, and avoidance of strenuous competitive exertion",
+    "Start a high-intensity statin to slow valve progression",
+    "Repeat echocardiography in 3–5 years",
+    "Percutaneous balloon valvuloplasty"
+   ],
+   "answer": 1,
+   "explain": "Asymptomatic severe AS (stage C1, Vmax ≥4 m/s) with normal EF is followed closely for symptoms and LV dysfunction, with echocardiography every 6–12 months. Strenuous activity and competitive sports should be avoided. (A: AVR isn't a class I indication without symptoms or EF <50%.) (C: Statins don't slow progression.) (D: 3–5 years is the interval for mild disease.) (E: Valvuloplasty isn't definitive in adults.) Source: Ch 0272, Surgical Treatment; Table 272-2; Medical Treatment"
+  },
+  {
+   "q": "A 76-year-old woman has passed out twice while climbing stairs. Echocardiography shows severe calcific aortic stenosis (mean gradient 52 mm Hg, valve area 0.7 cm²) with an LVEF of 60%. Which of the following is the most appropriate management?",
+   "options": [
+    "Aortic valve replacement",
+    "Tilt-table testing",
+    "Beta blocker and repeat echocardiogram in 6 months",
+    "Implantable loop recorder",
+    "Avoid exertion and observe"
+   ],
+   "answer": 0,
+   "explain": "Exertional syncope is a cardinal symptom of severe AS. Once symptoms occur, valve replacement is indicated (average survival after syncope is ~3 years without it). (B: Tilt testing delays definitive treatment.) (C: Medical therapy and observation delay definitive treatment.) (D: A loop recorder delays definitive treatment.) (E: Observation delays definitive treatment.) Source: Ch 0272, Symptoms; Natural History; Surgical Treatment"
+  },
+  {
+   "q": "A 68-year-old man without symptoms has severe aortic stenosis (peak velocity 4.4 m/s). Over the past year his LVEF has fallen from 60% to 45% with no other explanation. Coronary angiography shows no significant disease. Which of the following is the most appropriate management?",
+   "options": [
+    "Repeat echocardiography in 12 months",
+    "Start an ACE inhibitor and observe",
+    "Exercise treadmill testing before deciding",
+    "Cardiac MRI and observe",
+    "Aortic valve replacement"
+   ],
+   "answer": 4,
+   "explain": "Severe AS with LV systolic dysfunction (EF <50%) is an indication for AVR even without symptoms. (A: Waiting allows irreversible fibrosis.) (B: Medical therapy doesn't fix the valve.) (C: Testing delays an established indication.) (D: Testing delays an established indication.) Source: Ch 0272, Surgical Treatment; Fig 272-4"
+  },
+  {
+   "q": "A 74-year-old man with dyspnea has an LVEF of 28%. Echocardiography shows a heavily calcified aortic valve with a calculated valve area of 0.8 cm², a mean gradient of 26 mm Hg and a low stroke volume index. Which test is most appropriate to clarify the severity of his aortic stenosis?",
+   "options": [
+    "Cardiac catheterization crossing the aortic valve",
+    "Transesophageal echocardiography",
+    "Low-dose dobutamine stress echocardiography",
+    "Exercise treadmill testing",
+    "Repeat transthoracic echo in 1 year"
+   ],
+   "answer": 2,
+   "explain": "In low-flow, low-gradient AS with reduced EF, dobutamine stress echocardiography helps distinguish true severe AS from pseudo-severe AS and shows flow reserve (≥20% rise in stroke volume). (A: Crossing the valve risks cerebral embolism and is for discordant findings.) (B: TEE isn't routinely required.) (D: Exercise testing is for asymptomatic patients.) (E: Delay is unsafe.) Source: Ch 0272, Echocardiogram; Surgical Treatment"
+  },
+  {
+   "q": "A 79-year-old woman with poorly controlled hypertension (blood pressure 178/94 mm Hg) has mild exertional dyspnea. Echocardiography shows a small, thick-walled LV with an LVEF of 65%, calculated aortic valve area of 0.9 cm², mean gradient of 32 mm Hg and stroke volume index of 31 mL/m². Which of the following is the most appropriate next step?",
+   "options": [
+    "Dobutamine stress echocardiography",
+    "Immediate TAVI",
+    "Balloon valvuloplasty",
+    "Optimize blood pressure control, then repeat Doppler echocardiography",
+    "Reassure her that the aortic stenosis is mild"
+   ],
+   "answer": 3,
+   "explain": "In low-flow, low-gradient AS with normal EF, patients are often hypertensive. Blood pressure should be optimized before repeating Doppler echocardiography. Dobutamine stress echo isn't advised in this setting. (A: DSE isn't advised in paradoxical low-flow AS.) (B: Severity hasn't been confirmed.) (C: Valvuloplasty isn't definitive.) (E: The AS may be severe.) Source: Ch 0272, Echocardiogram"
+  },
+  {
+   "q": "An 84-year-old man with symptomatic severe calcific trileaflet aortic stenosis has suitable iliofemoral anatomy for transcatheter access. He prefers a less invasive procedure. Which intervention is recommended?",
+   "options": [
+    "Transfemoral transcatheter aortic valve implantation",
+    "Surgical mechanical valve replacement",
+    "Ross procedure",
+    "Balloon valvuloplasty as definitive therapy",
+    "Medical therapy only"
+   ],
+   "answer": 0,
+   "explain": "For patients over 80 with an indication for AVR and anatomy suitable for transfemoral access, transfemoral TAVI is recommended (class 1). (B: A mechanical valve isn't favored at this age.) (C: The Ross procedure is for younger adults.) (D: Valvuloplasty restenoses.) (E: He has symptomatic severe AS.) Source: Ch 0272, Transcatheter Aortic Valve Implantation; Fig 272-7"
+  },
+  {
+   "q": "A 58-year-old man has exertional angina and severe aortic stenosis of a trileaflet valve with an LVEF of 60%. Coronary angiography shows no CAD. He is at low surgical risk. Which approach is recommended?",
+   "options": [
+    "Transfemoral TAVI",
+    "Balloon valvuloplasty",
+    "Medical therapy with nitrates",
+    "Observation until LVEF falls",
+    "Surgical aortic valve replacement"
+   ],
+   "answer": 4,
+   "explain": "Patients under 65 with an indication for AVR are recommended to have SAVR, given scant randomized data on longer-term TAVI outcomes in this age group. (A: TAVI isn't recommended under 65.) (B: Not definitive.) (C: Not definitive.) (D: Symptoms already mandate AVR.) Source: Ch 0272, Transcatheter Aortic Valve Implantation; Fig 272-7; Table 272-3"
+  },
+  {
+   "q": "A 46-year-old man with a known bicuspid aortic valve has moderate aortic stenosis and no symptoms. CT angiography shows an ascending aortic diameter of 5.6 cm. Which of the following is the most appropriate management?",
+   "options": [
+    "Repeat imaging in 2 years",
+    "Surgical repair of the ascending aorta (with aortic valve surgery)",
+    "Start a beta blocker and observe",
+    "TAVI",
+    "Observation until the aortic stenosis becomes severe"
+   ],
+   "answer": 1,
+   "explain": "In BAV disease, operation is indicated for an aneurysmal root or ascending aorta >5.5 cm (or 4.5–5.0 cm with a family history or rapid growth), independent of valve severity. (A: Delay risks dissection.) (C: Medical therapy and observation are inadequate at 5.6 cm.) (D: TAVI doesn't address the aorta, and SAVR is favored with aortic dilation.) (E: Delay risks dissection.) Source: Ch 0272, Surgical Treatment; Bicuspid Aortic Valve Disease; Table 272-3"
+  },
+  {
+   "q": "A 70-year-old woman with moderate calcific aortic stenosis and an LDL of 118 mg/dL asks whether a statin will slow progression of her valve disease. She has no ASCVD and a low calculated risk. Which response is most accurate?",
+   "options": [
+    "Statins halt progression of calcific aortic stenosis",
+    "An ACE inhibitor slows progression instead",
+    "Statins don't slow aortic stenosis progression; their use should follow ASCVD prevention guidelines",
+    "Statins are contraindicated in aortic stenosis",
+    "Lp(a)-lowering therapy is standard care"
+   ],
+   "answer": 2,
+   "explain": "Neither statins nor RAAS inhibitors slow AS progression. Statin use should be driven by primary or secondary ASCVD prevention. Lp(a)-targeted agents are under study. (A: Statins don't halt progression.) (B: ACE inhibitors don't slow progression either.) (D: Statins aren't contraindicated.) (E: Lp(a) lowering is investigational.) Source: Ch 0272, Medical Treatment"
+  },
+  {
+   "q": "An 88-year-old woman with severe calcific aortic stenosis presents in cardiogenic shock with an LVEF of 20%. She is too unstable for immediate valve replacement. Which statement about balloon aortic valvuloplasty is most accurate?",
+   "options": [
+    "It is definitive therapy in adults with calcific aortic stenosis",
+    "Restenosis is rare",
+    "It is contraindicated in shock",
+    "It can serve as a bridge to valve replacement, but restenosis occurs in ~80% within 1 year",
+    "It is preferred to TAVI in older adults"
+   ],
+   "answer": 3,
+   "explain": "Balloon valvuloplasty isn't definitive in adults with calcific AS (80% restenosis within 1 year, plus procedural risk). It has been used as a bridge to surgery or TAVI in severe LV dysfunction or shock. (A: It isn't definitive.) (B: Restenosis is common.) (C: Shock is one of its bridging uses.) (E: TAVI is preferred.) Source: Ch 0272, Percutaneous Aortic Balloon Valvuloplasty"
+  },
+  {
+   "q": "A 67-year-old man with three-vessel coronary disease is scheduled for CABG. Echocardiography shows moderate aortic stenosis (valve area 1.2 cm², mean gradient 28 mm Hg). He has no valve-related symptoms. Which of the following is the most appropriate management of his aortic valve?",
+   "options": [
+    "Aortic valve replacement at the time of CABG",
+    "CABG alone, with valve follow-up every 3–5 years",
+    "TAVI 1 year after CABG",
+    "Balloon valvuloplasty during CABG",
+    "No intervention unless symptoms develop"
+   ],
+   "answer": 0,
+   "explain": "Patients with asymptomatic moderate or severe AS who are referred for CABG should also have AVR, avoiding a later reoperation. (B: Deferring the valve risks reoperation.) (C: Deferring the valve risks reoperation.) (D: Valvuloplasty isn't definitive.) (E: Deferring the valve risks reoperation.) Source: Ch 0272, Surgical Treatment"
+  },
+  {
+   "q": "A 77-year-old man has a harsh late-peaking systolic murmur at the right upper sternal border radiating to the neck. Which physical finding most strongly suggests the stenosis is severe?",
+   "options": [
+    "Wide pulse pressure",
+    "Loud, widely split S2",
+    "Early systolic ejection click",
+    "Bounding carotid pulse",
+    "Slow-rising, delayed carotid upstroke (pulsus parvus et tardus)"
+   ],
+   "answer": 4,
+   "explain": "Severe AS produces a slow-rising, delayed carotid pulse (pulsus parvus et tardus), a soft or paradoxically split S2, and a late-peaking murmur. A narrow pulse pressure appears late. (A: Wide pulse pressure suggests AR.) (B: Severe AS softens A2 and may cause paradoxical splitting.) (C: An ejection click is heard in young people with pliable bicuspid valves and disappears with calcification.) (D: A bounding pulse suggests AR.) Source: Ch 0272, Physical Findings; Auscultation"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0273-aortic-regurgitation",
+ "name": "Aortic Regurgitation (Harrison Ch 273)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 273: Aortic Regurgitation.",
+ "chapter": "Cardiology",
+ "flashcards": [
+  {
+   "front": "Valvular causes of aortic regurgitation?",
+   "back": "Bicuspid valve, endocarditis, rheumatic, myxomatous prolapse (VSD), radiation, trauma, syphilis, ankylosing spondylitis"
+  },
+  {
+   "front": "Aortic root causes of AR?",
+   "back": "Marfan/medial degeneration, idiopathic dilation, severe HTN, dissection, BAV aortopathy, aortitis (syphilis, Takayasu, GCA)"
+  },
+  {
+   "front": "Most common serious valve lesion after nonpenetrating chest trauma?",
+   "back": "Aortic cusp rupture/avulsion (acute AR)"
+  },
+  {
+   "front": "LV adaptation in chronic AR?",
+   "back": "Dilation with eccentric hypertrophy; increased preload and afterload"
+  },
+  {
+   "front": "Does LV dysfunction precede symptoms in chronic AR?",
+   "back": "Often yes — hence serial echo"
+  },
+  {
+   "front": "Hemodynamics of acute severe AR?",
+   "back": "Sharp LVEDP rise, premature mitral closure, pulmonary edema, shock"
+  },
+  {
+   "front": "Early symptoms of chronic severe AR?",
+   "back": "Uncomfortable heartbeat awareness lying down, palpitations, head pounding; later dyspnea, nocturnal angina"
+  },
+  {
+   "front": "Peripheral signs of chronic severe AR?",
+   "back": "Wide pulse pressure, water-hammer/Corrigan pulse, Quincke, Traube, Duroziez, head bobbing, bisferiens pulse"
+  },
+  {
+   "front": "AR murmur and how to hear it?",
+   "back": "High-pitched blowing decrescendo diastolic murmur at 3rd left ICS; sitting up, leaning forward, held expiration"
+  },
+  {
+   "front": "AR murmur louder at right sternal border suggests?",
+   "back": "Aortic root dilation"
+  },
+  {
+   "front": "Austin Flint murmur?",
+   "back": "Mid-late diastolic apical rumble from the AR jet on the anterior mitral leaflet; no true MS"
+  },
+  {
+   "front": "Systolic ejection murmur in isolated AR means?",
+   "back": "High flow; doesn't imply AS"
+  },
+  {
+   "front": "Maneuver that intensifies AR murmur?",
+   "back": "Sustained handgrip (↑ afterload)"
+  },
+  {
+   "front": "Exam findings in acute severe AR?",
+   "back": "Tachycardia, pulse pressure not wide, soft S1, short soft early diastolic murmur"
+  },
+  {
+   "front": "Echo criteria for severe AR?",
+   "back": "Jet >65% LVOT, vena contracta >0.6 cm, RVol ≥60 mL, RF ≥50%, ERO ≥0.3 cm², holodiastolic descending aortic flow reversal"
+  },
+  {
+   "front": "Echo finding in acute AR?",
+   "back": "Rapid deceleration time of AR jet; anterior mitral leaflet fluttering"
+  },
+  {
+   "front": "Management of acute severe AR?",
+   "back": "Diuretics + nitroprusside to temporize; urgent surgery (usually within 24 h)"
+  },
+  {
+   "front": "What is contraindicated in acute AR?",
+   "back": "Intra-aortic balloon pump; avoid β-blockers"
+  },
+  {
+   "front": "Role of vasodilators in chronic AR?",
+   "back": "Temporizing before surgery or to treat HTN (SBP >140); don't delay surgery in asymptomatic patients"
+  },
+  {
+   "front": "Medical therapy to slow root growth in Marfan?",
+   "back": "β-blocker or losartan (equivalent)"
+  },
+  {
+   "front": "Treatment for syphilitic aortitis?",
+   "back": "Full course of penicillin"
+  },
+  {
+   "front": "Exercise advice in severe AR?",
+   "back": "Avoid isometric exercise, especially with aortopathy"
+  },
+  {
+   "front": "Follow-up of asymptomatic severe AR without surgical indication?",
+   "back": "Clinical exam and echo every 6–12 months"
+  },
+  {
+   "front": "Class I AVR indications in chronic severe AR?",
+   "back": "Symptoms (any EF); asymptomatic LVEF ≤55%; other cardiac surgery planned"
+  },
+  {
+   "front": "LV dimension thresholds for AVR in asymptomatic severe AR?",
+   "back": "LVESD >50 mm (>25 mm/m²) reasonable; EDD >65 mm with low risk"
+  },
+  {
+   "front": "TAVI for AR?",
+   "back": "Not recommended in surgical candidates (annular dilation, little calcium)"
+  },
+  {
+   "front": "Surgical options for AR from root aneurysm?",
+   "back": "Valve-sparing root reimplantation or composite valve-graft"
+  },
+  {
+   "front": "Operative mortality for isolated AVR in AR?",
+   "back": "~1–2% (doubles with aortic surgery); 5–10% with marked LV dysfunction"
+  },
+  {
+   "front": "Should patients with advanced LV dysfunction from AR be offered surgery?",
+   "back": "Yes; medical prognosis is worse"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 42-year-old man who injects drugs has Staphylococcus aureus bacteremia and develops sudden severe dyspnea. Blood pressure is 88/50 mm Hg and heart rate 128/min. Echocardiography shows a perforated aortic leaflet with severe aortic regurgitation and a rapid deceleration time. IV nitroprusside and furosemide are started. Which of the following is the most appropriate definitive management?",
+   "options": [
+    "Urgent aortic valve surgery, usually within 24 hours",
+    "Six weeks of IV antibiotics, then elective surgery",
+    "Intra-aortic balloon pump as a bridge",
+    "IV metoprolol to control the heart rate",
+    "Transcatheter aortic valve implantation"
+   ],
+   "answer": 0,
+   "explain": "Acute severe AR (here from endocarditis) causes a rapid rise in LV diastolic pressure, pulmonary edema and shock. Diuretics and vasodilators give only short-lived stabilization, and surgery is usually needed within 24 hours. (B: Delaying surgery is fatal.) (C: An IABP is contraindicated.) (D: β-blockers slow the compensatory tachycardia.) (E: TAVI isn't recommended for AR, especially with endocarditis.) Source: Ch 0273, Acute Aortic Regurgitation"
+  },
+  {
+   "q": "A 64-year-old man with a type A aortic dissection has acute severe aortic regurgitation and hypotension while awaiting emergency surgery. Which intervention is contraindicated?",
+   "options": [
+    "IV nitroprusside with arterial line monitoring",
+    "IV diuretics",
+    "Intra-aortic balloon counterpulsation",
+    "Emergency surgical repair",
+    "Transesophageal echocardiography"
+   ],
+   "answer": 2,
+   "explain": "Intra-aortic balloon counterpulsation is contraindicated in acute severe AR because diastolic inflation increases regurgitation. (A: Vasodilators are temporizing measures.) (B: Diuretics are temporizing measures.) (D: Surgery is definitive.) (E: TEE defines the anatomy.) Source: Ch 0273, Acute Aortic Regurgitation"
+  },
+  {
+   "q": "A 55-year-old woman with chronic severe aortic regurgitation from a bicuspid valve has no symptoms on careful questioning and exercise testing. Serial echocardiograms show LVEF declining from 62% to 50%, with an LV end-systolic dimension of 46 mm. Which of the following is the most appropriate management?",
+   "options": [
+    "Start an ACE inhibitor to delay surgery",
+    "Repeat echocardiography in 12 months",
+    "Start a beta blocker",
+    "TAVI",
+    "Aortic valve replacement"
+   ],
+   "answer": 4,
+   "explain": "In asymptomatic severe AR, AVR is indicated for LV systolic dysfunction (EF ≤55% on serial studies). Delays beyond 1 year after dysfunction may prevent LV recovery. (A: Vasodilators don't delay surgery in chronic AR.) (B: Waiting risks irreversible LV dysfunction.) (C: A β-blocker doesn't address the indication.) (D: TAVI isn't recommended for surgical candidates with AR.) Source: Ch 0273, Surgical Treatment; Fig 273-2"
+  },
+  {
+   "q": "A 49-year-old man with chronic severe aortic regurgitation has no symptoms, an LVEF of 60% and an LV end-systolic dimension of 53 mm. He is at low surgical risk. Which of the following is the most appropriate management?",
+   "options": [
+    "Observation with echocardiography every 3–5 years",
+    "Start nifedipine to delay surgery",
+    "TAVI",
+    "Aortic valve replacement",
+    "Wait until symptoms develop"
+   ],
+   "answer": 3,
+   "explain": "An LV end-systolic dimension >50 mm (>25 mm/m²) in asymptomatic severe AR is a reasonable indication for AVR in patients at low surgical risk. (A: Severe AR needs 6–12-month follow-up at minimum, and the dimension already meets the threshold.) (B: Vasodilators don't delay surgery.) (C: TAVI isn't recommended for AR.) (E: Waiting for symptoms risks irreversible dysfunction.) Source: Ch 0273, Surgical Treatment; Fig 273-2"
+  },
+  {
+   "q": "A 38-year-old woman has chronic severe aortic regurgitation with no symptoms, an LVEF of 63%, an LV end-systolic dimension of 38 mm and blood pressure of 124/62 mm Hg. Which of the following is the most appropriate management?",
+   "options": [
+    "Aortic valve replacement now",
+    "Clinical and echocardiographic follow-up every 6–12 months",
+    "Start an ACE inhibitor to delay the need for surgery",
+    "Endocarditis prophylaxis and no further follow-up",
+    "Exercise restriction from all aerobic activity"
+   ],
+   "answer": 1,
+   "explain": "Severe AR without symptoms, LV dysfunction or significant dilation can be followed with clinical and echocardiographic examination every 6–12 months. Surgery is deferred while the patient is asymptomatic with normal LV function. (A: No indication yet.) (C: Vasodilators don't extend the compensated phase; they're for SBP >140.) (D: Follow-up is required.) (E: Only isometric exercise needs to be avoided.) Source: Ch 0273, Chronic Aortic Regurgitation; Surgical Treatment"
+  },
+  {
+   "q": "A 66-year-old man has a decrescendo diastolic murmur that is louder along the right sternal border than the left. Which underlying cause of aortic regurgitation does this suggest?",
+   "options": [
+    "Aneurysmal dilation of the aortic root",
+    "Rheumatic leaflet disease",
+    "Bicuspid aortic valve",
+    "Endocarditis with leaflet perforation",
+    "Myxomatous cusp prolapse"
+   ],
+   "answer": 0,
+   "explain": "When the AR murmur is louder along the right sternal border than the left, the cause is aneurysmal dilation of the aortic root. Primary valve disease is louder on the left. (B: Primary leaflet disease is louder on the left.) (C: Primary leaflet disease is louder on the left.) (D: Primary leaflet disease is louder on the left.) (E: Primary leaflet disease is louder on the left.) Source: Ch 0273, Auscultation"
+  },
+  {
+   "q": "A 59-year-old man with chronic severe aortic regurgitation has a decrescendo diastolic murmur at the left sternal border and a separate low-pitched mid-to-late diastolic rumble at the apex. Echocardiography shows normal mitral leaflets without commissural fusion. What is the apical rumble?",
+   "options": [
+    "Rheumatic mitral stenosis",
+    "Tricuspid stenosis",
+    "Mitral regurgitation",
+    "Mitral annular calcification with stenosis",
+    "Austin Flint murmur"
+   ],
+   "answer": 4,
+   "explain": "The Austin Flint murmur is a soft, low-pitched mid-to-late diastolic rumble at the apex in severe AR. It comes from the regurgitant jet displacing the anterior mitral leaflet and doesn't indicate hemodynamically significant mitral obstruction. (A: The mitral leaflets are normal.) (B: Tricuspid murmurs aren't apical.) (C: MR is systolic.) (D: There's no annular stenosis.) Source: Ch 0273, Auscultation"
+  },
+  {
+   "q": "A 19-year-old man with Marfan syndrome has an aortic root diameter of 4.3 cm and mild aortic regurgitation. Which medical therapy can slow the rate of aortic root enlargement?",
+   "options": [
+    "Hydralazine",
+    "Nifedipine",
+    "Furosemide",
+    "A beta blocker or losartan",
+    "Digoxin"
+   ],
+   "answer": 3,
+   "explain": "β-blockers and the ARB losartan can slow aortic root enlargement in young patients with Marfan syndrome, with equal efficacy in a randomized trial. (A: No effect on root growth.) (B: No effect on root growth.) (C: No effect on root growth.) (E: No effect on root growth.) Source: Ch 0273, Chronic Aortic Regurgitation"
+  },
+  {
+   "q": "A 62-year-old man with chronic severe aortic regurgitation and a dilated annulus has NYHA class II dyspnea. He is a good surgical candidate. Which statement about transcatheter aortic valve implantation (TAVI) is most accurate?",
+   "options": [
+    "TAVI is preferred for all patients with aortic regurgitation over age 60",
+    "TAVI isn't recommended for surgical candidates with severe aortic regurgitation; surgical AVR is indicated",
+    "TAVI works better in regurgitation than in stenosis",
+    "TAVI is indicated only if LVEF is normal",
+    "Heavy annular calcification is typical in aortic regurgitation and helps TAVI anchoring"
+   ],
+   "answer": 1,
+   "explain": "Symptomatic severe AR is an indication for AVR. TAVI isn't recommended for surgical candidates with severe AR, because annular dilation and scant valvular calcium limit success. (A: TAVI isn't preferred in AR.) (C: TAVI works less well in regurgitation.) (D: LVEF doesn't decide TAVI suitability here.) (E: Calcium is typically scant in AR.) Source: Ch 0273, Surgical Treatment"
+  },
+  {
+   "q": "A 70-year-old man has aortic regurgitation from a dilated ascending aorta. His treponemal test is positive, and the RPR is reactive at 1:16. Which treatment must be included in his management?",
+   "options": [
+    "Doxycycline for 7 days only",
+    "Single-dose benzathine penicillin only if symptomatic",
+    "A full course of penicillin therapy, in addition to cardiac management",
+    "No antibiotics, since the aortic damage is permanent",
+    "Ceftriaxone single dose"
+   ],
+   "answer": 2,
+   "explain": "Patients with syphilitic aortitis should receive a full course of penicillin therapy alongside management of the AR and aortic disease. (A: Short courses are inadequate for late syphilis.) (B: Treatment doesn't depend on symptoms.) (D: Antibiotics are still indicated.) (E: Single-dose ceftriaxone is inadequate for late syphilis.) Source: Ch 0273, Chronic Aortic Regurgitation; Etiology"
+  }
+ ]
+},
 ];
