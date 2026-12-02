@@ -27262,4 +27262,2476 @@ const HARRISON_TOPICS = [
   }
  ]
 },
+{
+ "id": "harrison-ch0274-mitral-stenosis",
+ "name": "Mitral Stenosis (Harrison Ch 274)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 274: Mitral Stenosis.",
+ "chapter": "Cardiology",
+ "flashcards": [
+  {
+   "front": "Leading cause of mitral stenosis?",
+   "back": "Rheumatic fever"
+  },
+  {
+   "front": "Non-rheumatic causes of MS?",
+   "back": "Congenital (parachute valve, cor triatriatum), severe mitral annular calcification, SLE, RA, LA myxoma, IE with large vegetations"
+  },
+  {
+   "front": "Normal and severe mitral valve area?",
+   "back": "Normal 4–6 cm²; severe ≤1.5 cm² (very severe <1 cm²)"
+  },
+  {
+   "front": "Why does tachycardia worsen MS?",
+   "back": "Shortens diastole → higher transmitral gradient and LA pressure"
+  },
+  {
+   "front": "Precipitants of dyspnea in MS?",
+   "back": "Exertion, fever, anemia, rapid AF, pregnancy, thyrotoxicosis, sexual intercourse"
+  },
+  {
+   "front": "Mechanisms of pulmonary hypertension in MS?",
+   "back": "Passive back-pressure, reactive arteriolar constriction, interstitial edema, obliterative vascular change"
+  },
+  {
+   "front": "Significance of new persistent AF in MS?",
+   "back": "Turning point with accelerated symptom progression"
+  },
+  {
+   "front": "Ortner syndrome?",
+   "back": "Hoarseness from enlarged LA compressing the left recurrent laryngeal nerve"
+  },
+  {
+   "front": "Systemic embolism incidence in MS?",
+   "back": "10–20%; more with AF, age >65, low CO; can occur in mild MS"
+  },
+  {
+   "front": "Opening snap and severity?",
+   "back": "Shorter A2–OS interval = more severe MS"
+  },
+  {
+   "front": "MS murmur?",
+   "back": "Low-pitched apical diastolic rumble after OS, left lateral decubitus, accentuated by exercise; presystolic accentuation in sinus rhythm"
+  },
+  {
+   "front": "Carvallo sign?",
+   "back": "Functional TR murmur louder with inspiration"
+  },
+  {
+   "front": "Graham Steell murmur?",
+   "back": "High-pitched decrescendo diastolic PR murmur from pulmonary hypertension"
+  },
+  {
+   "front": "CXR findings in MS?",
+   "back": "Straight left heart border, prominent PAs, upper-lobe redistribution, posterior esophageal displacement, Kerley B lines (LA >20 mmHg)"
+  },
+  {
+   "front": "Role of TEE in MS?",
+   "back": "Exclude LA thrombus before PMBC; when TTE inadequate"
+  },
+  {
+   "front": "MS vs ASD?",
+   "back": "ASD: no LA enlargement or Kerley lines, fixed split S2, midsystolic murmur, incomplete RBBB"
+  },
+  {
+   "front": "LA myxoma clues?",
+   "back": "Fever, weight loss, anemia, emboli, high IgG/IL-6, murmur changes with position"
+  },
+  {
+   "front": "Anticoagulation in MS?",
+   "back": "Warfarin INR 2–3 indefinitely for AF, prior embolism, or LA thrombus; rivaroxaban worse than VKA"
+  },
+  {
+   "front": "Rate control drugs in MS with AF?",
+   "back": "β-blockers, verapamil/diltiazem, digoxin"
+  },
+  {
+   "front": "Secondary prevention in rheumatic MS?",
+   "back": "Penicillin prophylaxis against group A strep"
+  },
+  {
+   "front": "PMBC criteria?",
+   "back": "Symptomatic severe MS (≤1.5 cm²), pliable leaflets, little calcium/subvalvular disease, no LA thrombus, MR ≤2+"
+  },
+  {
+   "front": "Definition of successful commissurotomy?",
+   "back": "50% fall in mean gradient and doubling of MVA"
+  },
+  {
+   "front": "When is commissurotomy done in asymptomatic MS?",
+   "back": "Recurrent embolism or severe pulmonary HTN (PASP >50 rest or >60 exercise)"
+  },
+  {
+   "front": "MS in pregnancy refractory to medical therapy?",
+   "back": "PMBC with TEE guidance and minimal radiation"
+  },
+  {
+   "front": "Indications for mitral valve replacement in MS?",
+   "back": "Significant associated MR, severely distorted/calcified valve, failed commissurotomy; severe MS with NYHA III"
+  },
+  {
+   "front": "Echo score for PMBC?",
+   "back": "Leaflet thickening, calcification, mobility, subvalvular thickening; lower score = better outcome"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 27-year-old woman from India at 24 weeks' gestation has known rheumatic mitral stenosis (valve area 1.0 cm², pliable leaflets, no left atrial thrombus, trivial MR). She has worsening dyspnea and pulmonary congestion despite a beta blocker, salt restriction and diuretics. Which of the following is the most appropriate next step?",
+   "options": [
+    "Termination of pregnancy",
+    "Surgical mitral valve replacement",
+    "Continue medical therapy until delivery",
+    "Percutaneous mitral balloon commissurotomy",
+    "Digoxin added to her regimen"
+   ],
+   "answer": 3,
+   "explain": "In a pregnant patient with MS, commissurotomy should be done if pulmonary congestion persists despite intensive medical treatment. PMBC is the preferred strategy and can be performed with TEE guidance and minimal radiation. (A: Termination isn't required.) (B: Valve replacement is riskier and unnecessary with a pliable valve.) (C: Congestion is refractory to medical therapy.) (E: Digoxin won't relieve the obstruction.) Source: Ch 0274, Mitral Commissurotomy"
+  },
+  {
+   "q": "A 38-year-old woman has NYHA class II dyspnea. Echocardiography shows rheumatic mitral stenosis with a valve area of 1.1 cm², pliable noncalcified leaflets, minimal subvalvular thickening and mild (1+) MR. TEE shows no left atrial thrombus. Which of the following is the most appropriate management?",
+   "options": [
+    "Percutaneous mitral balloon commissurotomy",
+    "Surgical mitral valve replacement",
+    "Diuretics alone, deferring intervention until NYHA class IV",
+    "Open surgical commissurotomy as first-line therapy",
+    "Transcatheter edge-to-edge repair"
+   ],
+   "answer": 0,
+   "explain": "PMBC is indicated for symptomatic severe MS (MVA ≤1.5 cm²) with pliable leaflets, little commissural calcium or subvalvular disease, no LA thrombus and MR ≤2+. It's the procedure of choice at experienced centers. (B: Replacement is for unsuitable valves or significant MR.) (C: Intervention is indicated at NYHA II–IV.) (D: Open commissurotomy is for when PMBC isn't possible.) (E: TEER treats MR.) Source: Ch 0274, Mitral Commissurotomy; Fig 274-2"
+  },
+  {
+   "q": "A 52-year-old woman with moderate rheumatic mitral stenosis develops persistent atrial fibrillation. Which anticoagulant strategy is most appropriate?",
+   "options": [
+    "Aspirin",
+    "Rivaroxaban",
+    "Warfarin targeted to an INR of 2–3",
+    "Apixaban",
+    "No anticoagulation, since her CHA₂DS₂-VASc score is 1"
+   ],
+   "answer": 2,
+   "explain": "A vitamin K antagonist (INR 2–3) should be given indefinitely to patients with MS and AF. In rheumatic MS with AF, rivaroxaban led to more deaths than a VKA. (A: Aspirin is inadequate.) (B: DOACs aren't used in rheumatic MS.) (D: DOACs aren't used in rheumatic MS.) (E: CHA₂DS₂-VASc doesn't govern anticoagulation in MS.) Source: Ch 0274, Treatment: Mitral Stenosis"
+  },
+  {
+   "q": "Two patients with rheumatic mitral stenosis are examined. Which auscultatory feature indicates more severe stenosis?",
+   "options": [
+    "A softer first heart sound",
+    "A shorter diastolic rumble",
+    "Absence of presystolic accentuation in sinus rhythm",
+    "A widely split S2",
+    "A shorter interval between A2 and the opening snap"
+   ],
+   "answer": 4,
+   "explain": "The interval between A2 and the opening snap varies inversely with MS severity: higher LA pressure opens the valve earlier. A longer diastolic rumble also suggests more severe stenosis. (A: Doesn't reliably indicate greater severity.) (B: A shorter rumble suggests milder stenosis.) (C: Doesn't reliably indicate greater severity.) (D: S2 is closely split.) Source: Ch 0274, Auscultation"
+  },
+  {
+   "q": "A 44-year-old woman with known moderate mitral stenosis presents with acute dyspnea and new atrial fibrillation at 142/min. Blood pressure is 118/76 mm Hg. Which mechanism explains her decompensation, and which initial therapy addresses it?",
+   "options": [
+    "Loss of LV contractility; start dobutamine",
+    "Shortened diastolic filling time raising the transmitral gradient; slow the ventricular rate with a beta blocker or calcium channel blocker",
+    "Acute MR from chordal rupture; start nitroprusside",
+    "Pulmonary embolism; start thrombolysis",
+    "Increased afterload; start hydralazine"
+   ],
+   "answer": 1,
+   "explain": "Tachycardia, including rapid AF, shortens diastole and raises the transmitral gradient and LA pressure. Slowing the ventricular rate (β-blocker, verapamil/diltiazem, digoxin) is key. (A: LV function is normal in isolated MS.) (C: Nothing suggests acute MR.) (D: Nothing suggests PE.) (E: Afterload isn't the issue.) Source: Ch 0274, Pathophysiology; Symptoms; Treatment"
+  },
+  {
+   "q": "A 22-year-old man with rheumatic mitral stenosis (valve area 1.8 cm²) has no symptoms and normal pulmonary pressures. He had acute rheumatic fever 6 years ago. Which intervention is most important?",
+   "options": [
+    "Penicillin prophylaxis for secondary prevention of rheumatic fever",
+    "Percutaneous balloon commissurotomy now",
+    "Surgical commissurotomy now",
+    "Daily warfarin",
+    "Annual antibiotic prophylaxis before dental cleaning"
+   ],
+   "answer": 0,
+   "explain": "Penicillin prophylaxis against group A streptococcal infection (secondary prevention of rheumatic fever) is important in at-risk patients with rheumatic MS. Commissurotomy isn't recommended for asymptomatic patients with MVA >1.5 cm². (B: Intervention isn't indicated.) (C: Intervention isn't indicated.) (D: Warfarin is for AF, embolism or thrombus.) (E: IE prophylaxis is restricted to high-risk patients such as those with prior IE.) Source: Ch 0274, Treatment; Mitral Commissurotomy"
+  },
+  {
+   "q": "A 41-year-old woman with symptomatic severe rheumatic mitral stenosis is scheduled for percutaneous balloon commissurotomy. Which test should be done before the procedure?",
+   "options": [
+    "Cardiac MRI",
+    "Coronary angiography in all patients",
+    "Transesophageal echocardiography to exclude left atrial thrombus",
+    "Exercise treadmill test",
+    "Right heart catheterization only"
+   ],
+   "answer": 2,
+   "explain": "TEE is performed routinely before PMBC to exclude LA thrombus and assess the degree of MR. (A: MRI isn't routine before PMBC.) (B: Angiography is only for appropriate patients.) (D: An exercise test isn't routine before PMBC.) (E: Right heart catheterization alone doesn't exclude thrombus.) Source: Ch 0274, Echocardiogram; Mitral Commissurotomy"
+  },
+  {
+   "q": "A 46-year-old woman has 3 months of fever, weight loss, fatigue and dyspnea. She has a diastolic murmur at the apex that changes markedly with body position, and her toe recently became cyanotic and painful. ESR and IgG are elevated. Which diagnosis is most likely?",
+   "options": [
+    "Rheumatic mitral stenosis",
+    "Atrial septal defect",
+    "Infective endocarditis of the aortic valve",
+    "Left atrial myxoma",
+    "Constrictive pericarditis"
+   ],
+   "answer": 3,
+   "explain": "Left atrial myxoma can mimic MS but often has systemic features (weight loss, fever, anemia, systemic emboli, elevated IgG and IL-6). The auscultatory findings may change with position. TTE shows the mass. (A: Rheumatic MS lacks the systemic features.) (B: ASD has a fixed split S2 and lacks the systemic features.) (C: Aortic IE doesn't cause an apical diastolic rumble that changes with position.) (E: Constriction doesn't cause this murmur.) Source: Ch 0274, Differential Diagnosis"
+  },
+  {
+   "q": "A 49-year-old woman with long-standing severe mitral stenosis and a markedly enlarged left atrium develops progressive hoarseness. Laryngoscopy shows left vocal cord paralysis. What is the most likely mechanism?",
+   "options": [
+    "Laryngeal involvement by rheumatic fever",
+    "Vocal cord nodule from chronic coughing",
+    "Aspiration from esophageal compression",
+    "Embolic stroke of the brainstem",
+    "Compression of the left recurrent laryngeal nerve by the enlarged left atrium"
+   ],
+   "answer": 4,
+   "explain": "Ortner (cardiovocal) syndrome is hoarseness from compression of the left recurrent laryngeal nerve by a markedly enlarged left atrium. (A: The nerve is compressed, not the larynx.) (B: The nerve is compressed, not the larynx.) (C: Aspiration doesn't cause cord paralysis.) (D: A stroke would cause other deficits.) Source: Ch 0274, Symptoms"
+  },
+  {
+   "q": "A 58-year-old woman with rheumatic mitral valve disease has NYHA class III symptoms. Echocardiography shows severe mitral stenosis (valve area 0.9 cm²) with heavily calcified leaflets and 3+ mitral regurgitation. Which intervention is most appropriate?",
+   "options": [
+    "Percutaneous mitral balloon commissurotomy",
+    "Mitral valve replacement",
+    "Continued medical therapy only",
+    "Transcatheter edge-to-edge repair",
+    "Closed surgical commissurotomy"
+   ],
+   "answer": 1,
+   "explain": "Mitral valve replacement is needed with MS and significant associated MR, or with a severely distorted or calcified valve that commissurotomy can't improve. It's done in severe MS with NYHA class III symptoms. (A: PMBC requires MR ≤2+ and pliable leaflets.) (C: She's symptomatic with severe disease.) (D: TEER isn't for MS.) (E: Commissurotomy can't fix calcified leaflets with significant MR.) Source: Ch 0274, Mitral Commissurotomy (MVR)"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0275-mitral-regurgitation",
+ "name": "Mitral Regurgitation (Harrison Ch 275)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 275: Mitral Regurgitation.",
+ "chapter": "Cardiology",
+ "flashcards": [
+  {
+   "front": "Acute causes of MR?",
+   "back": "IE, post-MI papillary muscle rupture, chordal rupture/flail, blunt trauma"
+  },
+  {
+   "front": "Which papillary muscle ruptures most after MI and why?",
+   "back": "Posteromedial — single blood supply"
+  },
+  {
+   "front": "Primary vs secondary MR?",
+   "back": "Primary: leaflet/chordal disease (MVP, rheumatic); secondary: LV/LA remodeling with normal leaflets (ischemic/dilated CM, atrial functional MR)"
+  },
+  {
+   "front": "MR in HOCM?",
+   "back": "Dynamic, from systolic anterior motion of the anterior leaflet"
+  },
+  {
+   "front": "Congenital MR with primum ASD?",
+   "back": "Cleft anterior mitral leaflet"
+  },
+  {
+   "front": "Why is EF <60% concerning in severe MR?",
+   "back": "EF should be supranormal (low afterload); <60% means significant contractile dysfunction"
+  },
+  {
+   "front": "Echo criteria for severe MR?",
+   "back": "RVol ≥60 mL, RF ≥50%, ERO ≥0.40 cm², vena contracta ≥0.7 cm"
+  },
+  {
+   "front": "Acute vs chronic severe MR murmur?",
+   "back": "Acute: early decrescendo, ends before S2; chronic: holosystolic plateau, apex to axilla"
+  },
+  {
+   "front": "Acute severe MR exam?",
+   "back": "Low BP, narrow pulse pressure, nondisplaced apex, pulmonary edema, S4"
+  },
+  {
+   "front": "Main symptom of chronic severe MR?",
+   "back": "Fatigue from low forward output; dyspnea, orthopnea; AF common"
+  },
+  {
+   "front": "Posterior leaflet flail murmur radiation?",
+   "back": "To the base (anterior jet) — mimics AS"
+  },
+  {
+   "front": "Maneuvers for non-MVP MR murmur?",
+   "back": "Louder with handgrip, softer with Valsalva strain"
+  },
+  {
+   "front": "Asymmetric pulmonary edema on CXR suggests?",
+   "back": "Acute MR with jet toward an upper-lobe pulmonary vein"
+  },
+  {
+   "front": "Anticoagulation for AF with MR?",
+   "back": "Per CHA2DS2-VASc; DOACs OK unless moderate/severe rheumatic MS or mechanical valve"
+  },
+  {
+   "front": "Vasodilators in chronic primary MR?",
+   "back": "No proven role without hypertension"
+  },
+  {
+   "front": "First treatment for secondary MR?",
+   "back": "GDMT for HF ± CRT"
+  },
+  {
+   "front": "Acute severe MR management?",
+   "back": "Diuretics, IV nitroprusside, mechanical support → emergent surgery for papillary rupture"
+  },
+  {
+   "front": "Repair vs replacement for primary MR?",
+   "back": "Repair strongly preferred: lower mortality (1.2% vs 4.5%), preserves LV function, no prosthesis issues"
+  },
+  {
+   "front": "Surgical indications in severe primary MR?",
+   "back": "Symptoms (any LV function); asymptomatic with LVEF ≤60% or LVESD ≥40 mm"
+  },
+  {
+   "front": "When is early repair reasonable in asymptomatic severe MR with normal LV?",
+   "back": ">95% likelihood of durable repair, <1% risk, at a valve center"
+  },
+  {
+   "front": "TEER for primary MR?",
+   "back": "Symptomatic, high/prohibitive surgical risk, favorable anatomy, life expectancy >1 yr"
+  },
+  {
+   "front": "TEER for secondary MR (COAPT criteria)?",
+   "back": "Persistent symptoms on optimal GDMT, LVEF 20–50%, LVESD ≤70 mm, PASP ≤70 → fewer HF hospitalizations and deaths"
+  },
+  {
+   "front": "Ischemic MR surgery preference?",
+   "back": "Chord-sparing replacement may be preferred over repair (less recurrence)"
+  },
+  {
+   "front": "Concomitant procedure for AF during mitral surgery?",
+   "back": "Maze/PV isolation + LAA amputation"
+  },
+  {
+   "front": "Exercise advice for asymptomatic severe MR?",
+   "back": "Avoid isometric exercise"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 66-year-old man is 4 days after an inferior STEMI. He develops sudden severe dyspnea and hypotension (86/58 mm Hg). There is a new soft early systolic murmur at the apex. Echocardiography shows a flail mitral leaflet with severe MR and a hyperdynamic LV. Which of the following is the most appropriate management?",
+   "options": [
+    "IV nitroprusside and diuretics (with mechanical support if needed) as a bridge to emergency mitral surgery",
+    "Elective mitral repair in 6 weeks",
+    "Beta blocker and repeat echocardiography in 48 hours",
+    "Transcatheter edge-to-edge repair after 3 months of medical therapy",
+    "Thrombolytic therapy"
+   ],
+   "answer": 0,
+   "explain": "Acute MR from post-MI papillary muscle rupture (usually posteromedial, typical after inferior MI) causes pulmonary edema and shock with a soft, early decrescendo murmur. Stabilize with diuretics, IV nitroprusside and mechanical support as needed, then perform emergency surgery. (B: Delay is fatal.) (C: Delay is fatal.) (D: Delay is fatal.) (E: Lytics don't fix a mechanical complication.) Source: Ch 0275, Etiology; Medical Treatment; Surgical Treatment"
+  },
+  {
+   "q": "A 54-year-old man with mitral valve prolapse and a flail posterior leaflet has severe primary MR. He has no symptoms. LVEF is 57% and the LV end-systolic dimension is 41 mm. He is at low surgical risk. Which of the following is the most appropriate management?",
+   "options": [
+    "Repeat echocardiography in 1 year",
+    "Mitral valve surgery, preferably repair",
+    "Start an ACE inhibitor to delay surgery",
+    "Transcatheter edge-to-edge repair",
+    "Beta blocker and avoidance of exercise"
+   ],
+   "answer": 1,
+   "explain": "Asymptomatic severe primary MR with LV dysfunction (LVEF ≤60% or LVESD ≥40 mm) is a class I indication for surgery. Repair is strongly preferred. (A: Waiting allows further LV decline.) (C: Vasodilators have no proven role in chronic primary MR.) (D: TEER is for high or prohibitive surgical risk.) (E: Medical therapy doesn't address the indication.) Source: Ch 0275, Surgical Treatment; Fig 275-2"
+  },
+  {
+   "q": "An 86-year-old woman with severe degenerative MR from a flail posterior leaflet has NYHA class III symptoms. She has severe COPD on home oxygen and frailty, and is judged to be at prohibitive surgical risk. TEE shows favorable anatomy, and her life expectancy exceeds 1 year. Which treatment is most appropriate?",
+   "options": [
+    "Surgical mitral valve replacement",
+    "Vasodilator therapy alone",
+    "Transcatheter edge-to-edge repair",
+    "Mitral balloon valvuloplasty",
+    "Hospice only"
+   ],
+   "answer": 2,
+   "explain": "TEER is reserved for symptomatic degenerative MR in patients at high or prohibitive surgical risk with favorable anatomy on TEE and life expectancy >1 year. (A: Surgery is prohibitive.) (B: Vasodilators aren't effective therapy.) (D: Balloon valvuloplasty is for MS.) (E: She's a candidate for therapy.) Source: Ch 0275, Transcatheter Mitral Valve Repair; Fig 275-2"
+  },
+  {
+   "q": "A 61-year-old man with ischemic cardiomyopathy (LVEF 30%) and newly identified severe secondary MR has NYHA class III symptoms. He takes only furosemide. His QRS is 100 ms. Which of the following is the most appropriate next step?",
+   "options": [
+    "Surgical mitral valve replacement",
+    "Transcatheter edge-to-edge repair now",
+    "Cardiac resynchronization therapy",
+    "Initiate and optimize guideline-directed medical therapy for HFrEF",
+    "Mitral annuloplasty alone"
+   ],
+   "answer": 3,
+   "explain": "Secondary MR in cardiomyopathy may lessen with aggressive GDMT (and CRT when indicated). Interventions are considered only for persistent symptoms on optimal therapy. (A: Premature before GDMT.) (B: TEER requires optimized GDMT first.) (C: A QRS of 100 ms doesn't meet CRT criteria.) (E: Premature before GDMT.) Source: Ch 0275, Medical Treatment; Fig 275-3"
+  },
+  {
+   "q": "A 48-year-old woman with Barlow-type myxomatous mitral valve disease and severe MR is referred for surgery. Which surgical approach is preferred?",
+   "options": [
+    "Mechanical mitral valve replacement",
+    "Bioprosthetic mitral valve replacement",
+    "Chord-sacrificing valve replacement",
+    "Transcatheter mitral valve replacement",
+    "Mitral valve repair"
+   ],
+   "answer": 4,
+   "explain": "Mitral repair is strongly preferred for primary MR whenever feasible. It has lower operative mortality (1.2% vs 4.5% for replacement), preserves LV function through the subvalvular apparatus, and avoids prosthesis complications. It succeeds in up to 95% of degenerative disease at high-volume centers. (A: Replacement has higher mortality and prosthesis complications.) (B: Replacement has higher mortality and prosthesis complications.) (C: Sacrificing the chords impairs LV function.) (D: Transcatheter replacement is investigational.) Source: Ch 0275, Surgical Treatment; Table 275-2"
+  },
+  {
+   "q": "A 70-year-old man has a holosystolic murmur that radiates to the base of the heart and carotid area, initially thought to be aortic stenosis. Echocardiography shows a normal aortic valve. Which mitral lesion best explains this radiation pattern?",
+   "options": [
+    "Posterior leaflet prolapse or flail with an anteriorly directed jet",
+    "Anterior leaflet flail",
+    "Rheumatic restriction of both leaflets",
+    "Atrial functional MR",
+    "Papillary muscle dysfunction with a central jet"
+   ],
+   "answer": 0,
+   "explain": "With posterior leaflet prolapse or flail (or ruptured chordae), the jet is eccentric and anteriorly directed toward the aortic root. The murmur radiates to the base and can mimic AS. (B: Anterior leaflet lesions radiate to the axilla.) (C: These cause apex-to-axilla radiation.) (D: These cause apex-to-axilla radiation.) (E: These cause apex-to-axilla radiation.) Source: Ch 0275, Auscultation"
+  },
+  {
+   "q": "A patient has chronic MR not due to mitral valve prolapse. Which maneuver decreases the intensity of the murmur?",
+   "options": [
+    "Sustained isometric handgrip",
+    "Strain phase of the Valsalva maneuver",
+    "Squatting",
+    "Passive leg raise",
+    "Transient arterial occlusion of both arms"
+   ],
+   "answer": 1,
+   "explain": "The murmur of chronic MR not due to MVP decreases during the Valsalva strain phase (lower preload) and increases with isometric handgrip (higher afterload). (A: Handgrip intensifies it.) (C: Raises preload or afterload, which wouldn't decrease it.) (D: Raises preload or afterload, which wouldn't decrease it.) (E: Raises preload or afterload, which wouldn't decrease it.) Source: Ch 0275, Auscultation"
+  },
+  {
+   "q": "A 72-year-old woman with severe degenerative MR (no mitral stenosis, native valve) develops persistent atrial fibrillation. She has hypertension and diabetes. Which anticoagulant option is appropriate?",
+   "options": [
+    "Aspirin alone",
+    "No anticoagulation, since MR is valvular AF",
+    "Apixaban",
+    "Warfarin is the only acceptable option",
+    "Clopidogrel plus aspirin"
+   ],
+   "answer": 2,
+   "explain": "AF complicating MR is anticoagulated per CHA₂DS₂-VASc with warfarin or a DOAC. DOACs are avoided only with moderate or severe rheumatic MS or mechanical valves. Her score is at least 4. (A: Antiplatelets are inadequate.) (B: Her risk warrants anticoagulation.) (D: A DOAC is acceptable.) (E: Antiplatelets are inadequate.) Source: Ch 0275, Medical Treatment"
+  },
+  {
+   "q": "A 58-year-old man with chronic severe primary MR and no symptoms has an LVEF of 58%. How should this LVEF be interpreted?",
+   "options": [
+    "Normal; no concern",
+    "Supranormal, indicating good contractility",
+    "Falsely low from measurement error",
+    "Already reflects significant LV contractile dysfunction, because EF should be supranormal with severe MR",
+    "Irrelevant in MR"
+   ],
+   "answer": 3,
+   "explain": "Because LV afterload is reduced in MR, EF rises when LV function is normal. Even a modest reduction (<60%) reflects significant contractile dysfunction, and ≤60% is a surgical trigger. (A: It isn't normal in this context.) (B: It isn't supranormal.) (C: There's no reason to call it measurement error.) (E: EF is central to timing surgery in MR.) Source: Ch 0275, Pathophysiology; Surgical Treatment"
+  },
+  {
+   "q": "A 67-year-old woman with nonischemic HFrEF (LVEF 32%) has moderate-to-severe secondary MR and NYHA class III symptoms despite target doses of ARNI, beta blocker, MRA and SGLT2 inhibitor, plus CRT. LV end-systolic dimension is 60 mm, PA systolic pressure 50 mm Hg, and mitral anatomy is favorable. Which intervention has been shown to reduce HF hospitalizations and mortality in this population?",
+   "options": [
+    "Surgical mitral annuloplasty",
+    "Increasing the furosemide dose only",
+    "Adding digoxin",
+    "Coronary sinus annuloplasty device",
+    "Transcatheter edge-to-edge mitral repair"
+   ],
+   "answer": 4,
+   "explain": "In symptomatic HFrEF with at least moderately severe secondary MR despite optimized GDMT (LVEF 20–50%, LVESD ≤70 mm, PASP ≤70), adding TEER reduced HF hospitalizations and all-cause mortality through 5 years. (A: Surgical repair for DCM-related MR hasn't improved survival.) (B: Diuretics alone don't address the MR.) (C: Digoxin doesn't address the MR.) (D: Coronary sinus devices have limited applicability.) Source: Ch 0275, Transcatheter Mitral Valve Repair; Fig 275-3"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0281-pericardial-disease",
+ "name": "Pericardial Disease (Harrison Ch 281)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 281: Pericardial Disease.",
+ "chapter": "Cardiology",
+ "flashcards": [
+  {
+   "front": "Time course classification of pericarditis?",
+   "back": "Acute <6 weeks; subacute 6 wk–6 mo; chronic >6 months"
+  },
+  {
+   "front": "Drug causes of pericarditis?",
+   "back": "Procainamide, hydralazine, phenytoin, isoniazid (drug-induced lupus)"
+  },
+  {
+   "front": "Pericarditis pain features?",
+   "back": "Sharp, pleuritic, radiates to trapezius ridge; worse supine, better sitting forward"
+  },
+  {
+   "front": "When is pericardial pain often absent?",
+   "back": "TB, radiation, neoplastic, uremic pericarditis"
+  },
+  {
+   "front": "Frequency of pericardial friction rub?",
+   "back": "~85% at some point; up to 3 components"
+  },
+  {
+   "front": "ECG stages of acute pericarditis?",
+   "back": "1: diffuse concave ST↑ + PR↓ (reciprocal only aVR); 2: ST normalizes; 3: T inversion; 4: normal"
+  },
+  {
+   "front": "Pericarditis vs MI ECG?",
+   "back": "Pericarditis: concave diffuse ST↑, PR↓, reciprocal only aVR; MI: convex regional ST↑, reciprocal changes, Q waves"
+  },
+  {
+   "front": "Troponin in pericarditis?",
+   "back": "May rise modestly (epicardial involvement), small relative to ST changes"
+  },
+  {
+   "front": "Timing clue for viral pericarditis vs MI?",
+   "back": "Pericarditis: fever and pain together 10–12 days after viral illness; MI: pain precedes fever"
+  },
+  {
+   "front": "Ewart sign?",
+   "back": "Dullness, fremitus, egophony below left scapula from large effusion"
+  },
+  {
+   "front": "First-line imaging for pericardial effusion?",
+   "back": "Echocardiography"
+  },
+  {
+   "front": "Treatment of acute idiopathic pericarditis?",
+   "back": "Aspirin 2–4 g/d or NSAID (ibuprofen 600–800 tid) + PPI 1–2 weeks then taper, plus colchicine 3 months"
+  },
+  {
+   "front": "Colchicine dosing and contraindications in pericarditis?",
+   "back": "0.5–0.6 mg daily (<70 kg) or bid (>70 kg) for 3 months; avoid with hepatic/renal dysfunction"
+  },
+  {
+   "front": "Glucocorticoids in pericarditis?",
+   "back": "Only if NSAIDs/colchicine fail or not tolerated; prednisone 1 mg/kg 2–4 days then taper (↑ recurrence)"
+  },
+  {
+   "front": "What should be avoided in acute pericarditis?",
+   "back": "Anticoagulants (hemopericardium/tamponade)"
+  },
+  {
+   "front": "Therapy for refractory recurrent pericarditis?",
+   "back": "Azathioprine or anakinra; rarely pericardiectomy"
+  },
+  {
+   "front": "Indications to hospitalize acute pericarditis?",
+   "back": "Fever >38°C, subacute onset, large effusion, immunosuppression, tamponade, suspected specific cause"
+  },
+  {
+   "front": "Recurrence rate after idiopathic pericarditis?",
+   "back": "~25%"
+  },
+  {
+   "front": "Postcardiac injury syndrome timing and treatment?",
+   "back": "1–4 weeks after cardiac surgery/trauma/perforation; aspirin/analgesics, NSAID/colchicine/steroids if severe"
+  },
+  {
+   "front": "Purulent pericarditis treatment?",
+   "back": "Immediate drainage + antibiotics"
+  },
+  {
+   "front": "Uremic pericarditis treatment?",
+   "back": "NSAID + intensified dialysis; pericardiocentesis if tamponade; window/pericardiectomy if recurrent"
+  },
+  {
+   "front": "Common causes of cardiac tamponade?",
+   "back": "Idiopathic, neoplasm, TB, bleeding (dissection, surgery, trauma, anticoagulants)"
+  },
+  {
+   "front": "Beck triad?",
+   "back": "Hypotension, soft heart sounds, JVD (prominent x, absent y descent)"
+  },
+  {
+   "front": "Volume causing tamponade?",
+   "back": "As little as 200 mL if rapid; >2000 mL if slow"
+  },
+  {
+   "front": "Pulsus paradoxus definition and other causes?",
+   "back": "Inspiratory SBP fall >10 mmHg; also constriction (~1/3), hypovolemia, COPD/asthma, PE"
+  },
+  {
+   "front": "Echo signs of tamponade?",
+   "back": "Late-diastolic RA/RV collapse, exaggerated respiratory flow variation, small RV"
+  },
+  {
+   "front": "Tamponade management?",
+   "back": "Immediate echo-guided pericardiocentesis (subxiphoid); fluids while preparing"
+  },
+  {
+   "front": "Pericardial fluid tests for TB?",
+   "back": "PCR and adenosine deaminase; biopsy often needed"
+  },
+  {
+   "front": "Bloody pericardial fluid causes?",
+   "back": "Neoplasm, renal failure, trauma; TB in developing nations"
+  },
+  {
+   "front": "Causes of chronic pericardial effusion?",
+   "back": "TB, myxedema, neoplasm, SLE, RA, fungal, radiation, chylopericardium"
+  },
+  {
+   "front": "Causes of constrictive pericarditis?",
+   "back": "TB (developing nations), prior viral pericarditis, cardiac surgery, radiation, trauma, neoplasm, RA/SLE, dialysis"
+  },
+  {
+   "front": "Hemodynamics of constriction?",
+   "back": "Equalized diastolic pressures, prominent y descent, square-root sign"
+  },
+  {
+   "front": "Clinical clues to constriction?",
+   "back": "Ascites > edema, JVD despite diuretics, Kussmaul sign, pericardial knock, hepatomegaly"
+  },
+  {
+   "front": "Common misdiagnosis of constriction?",
+   "back": "Cirrhosis — check the neck veins"
+  },
+  {
+   "front": "Best test to diagnose constriction?",
+   "back": "CT or MRI (pericardial thickening) + Doppler respiratory variation"
+  },
+  {
+   "front": "Constriction vs restrictive cardiomyopathy?",
+   "back": "Constriction: thickened pericardium, knock, exaggerated respiratory variation; restriction: none of these, S3"
+  },
+  {
+   "front": "Definitive treatment of constriction?",
+   "back": "Complete pericardiectomy (angiography first if >50); mortality 5–10%"
+  },
+  {
+   "front": "Effusive-constrictive pericarditis clue?",
+   "back": "Pressures stay elevated after pericardiocentesis; treat with visceral + parietal pericardiectomy"
+  },
+  {
+   "front": "TB pericarditis with thickened pericardium after 2–4 weeks of therapy?",
+   "back": "Pericardiectomy while continuing anti-TB therapy"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 26-year-old man has 2 days of sharp retrosternal chest pain that is worse lying flat and relieved by leaning forward. Ten days ago he had an upper respiratory infection. Temperature is 37.8°C, and a three-component friction rub is heard. ECG shows diffuse concave ST elevation with PR depression. Troponin is minimally elevated, and echocardiography shows a trivial effusion with normal LV function. Which of the following is the most appropriate treatment?",
+   "options": [
+    "Prednisone 1 mg/kg for 4 weeks",
+    "Emergency cardiac catheterization",
+    "Ibuprofen with gastric protection, plus colchicine for 3 months",
+    "Heparin infusion",
+    "Antibiotics for presumed purulent pericarditis"
+   ],
+   "answer": 2,
+   "explain": "Acute idiopathic or viral pericarditis is treated with aspirin or an NSAID (e.g., ibuprofen 600–800 mg tid) with gastric protection for 1–2 weeks and then a taper, plus colchicine for 3 months to improve response and reduce recurrence. (A: Steroids are second-line and increase recurrence.) (B: Modest troponin with diffuse concave ST elevation fits pericarditis.) (D: Anticoagulants risk tamponade.) (E: There are no purulent features.) Source: Ch 0281, Acute Pericarditis; Treatment"
+  },
+  {
+   "q": "A 34-year-old woman has chest pain and ST elevation. Which ECG finding most strongly favors acute pericarditis over acute myocardial infarction?",
+   "options": [
+    "PR-segment depression with diffuse concave ST elevation and reciprocal depression only in aVR",
+    "Convex ST elevation in II, III and aVF",
+    "New Q waves in V1–V4",
+    "ST depression in V1–V3 with tall R waves",
+    "ST elevation that resolves within hours with T-wave inversion"
+   ],
+   "answer": 0,
+   "explain": "In pericarditis, ST elevations are concave, involve many leads, and have reciprocal depression only in aVR (and sometimes V1). PR depression reflects atrial involvement. In MI, ST elevations are convex with more prominent reciprocal depression. (B: Convex regional ST elevation suggests MI.) (C: New Q waves suggest MI.) (D: This is the posterior MI pattern.) (E: Pericarditis evolves over days.) Source: Ch 0281, Acute Pericarditis (ECG)"
+  },
+  {
+   "q": "A 63-year-old woman with metastatic lung cancer has dyspnea, a blood pressure of 78/56 mm Hg, distended neck veins and muffled heart sounds. Systolic pressure falls 18 mm Hg with inspiration. ECG shows low voltage and electrical alternans. Echocardiography shows a large effusion with diastolic right ventricular collapse. Which of the following is the most appropriate next step?",
+   "options": [
+    "IV furosemide",
+    "Pericardial window in 1 week",
+    "CT of the chest to characterize the effusion",
+    "Start chemotherapy",
+    "Immediate echocardiography-guided pericardiocentesis"
+   ],
+   "answer": 4,
+   "explain": "Tamponade (Beck triad, pulsus paradoxus, alternans, RV collapse) may be rapidly fatal. Pericardiocentesis, preferably echo-guided, must be done at once. Saline may be given while preparing, but the procedure shouldn't be delayed. (A: Diuretics worsen filling.) (B: Delay may be fatal.) (C: Delay may be fatal.) (D: Delay may be fatal.) Source: Ch 0281, Cardiac Tamponade; Pericardiocentesis"
+  },
+  {
+   "q": "Which echocardiographic finding is characteristic of cardiac tamponade?",
+   "options": [
+    "Thickened, calcified pericardium",
+    "Late-diastolic collapse of the right atrial and right ventricular free wall",
+    "Enlarged right ventricle with free wall akinesis",
+    "Biatrial enlargement with thick, sparkling myocardium",
+    "Normal respiratory variation of mitral inflow"
+   ],
+   "answer": 1,
+   "explain": "Tamponade shows late-diastolic inward collapse of the RV free wall and RA, with exaggerated respiratory variation in transvalvular flow and a small RV. (A: Thickening and calcification suggest constriction.) (C: An enlarged akinetic RV suggests RV infarction.) (D: This suggests restrictive/infiltrative cardiomyopathy.) (E: Respiratory variation is exaggerated in tamponade.) Source: Ch 0281, Cardiac Tamponade (Diagnosis); Table 281-2"
+  },
+  {
+   "q": "Which patient with acute pericarditis should be hospitalized rather than managed as an outpatient?",
+   "options": [
+    "A 24-year-old man with typical pain, a rub and a trivial effusion",
+    "A 30-year-old woman with pain responding to ibuprofen",
+    "A 41-year-old man with ECG changes and a CRP of 25 mg/L",
+    "A 45-year-old woman with a temperature of 38.6°C, subacute onset over 2 weeks and a large pericardial effusion",
+    "A 35-year-old man with recurrent pericarditis responding to colchicine"
+   ],
+   "answer": 3,
+   "explain": "Predictors of poor prognosis that warrant hospitalization include fever >38°C, subacute onset, large effusion, immunosuppression and tamponade, as well as a suspected specific cause (TB, neoplasm, bacterial). (A: Typical, uncomplicated cases can be managed outpatient.) (B: Typical, uncomplicated cases can be managed outpatient.) (C: A raised CRP alone doesn't require admission.) (E: Typical, uncomplicated cases can be managed outpatient.) Source: Ch 0281, Treatment: Acute Pericarditis"
+  },
+  {
+   "q": "A 61-year-old man with acute idiopathic pericarditis had a major upper GI bleed 2 months ago, so aspirin and NSAIDs are contraindicated. His renal and hepatic function are normal, and colchicine has been started. Pain persists. Which additional therapy is most appropriate?",
+   "options": [
+    "High-dose prednisone for 3 months",
+    "Prednisone 1 mg/kg for 2–4 days followed by a taper",
+    "Anakinra as first-line therapy",
+    "Warfarin",
+    "Pericardiectomy"
+   ],
+   "answer": 1,
+   "explain": "Glucocorticoids (prednisone 1 mg/kg/day) are used when NSAIDs and colchicine fail or can't be tolerated. Because they increase recurrence, full dose is given for only 2–4 days and then tapered. (A: Prolonged full-dose steroids raise recurrence.) (C: Anakinra is for refractory recurrent disease lasting more than 2 years.) (D: Anticoagulants are avoided.) (E: Pericardiectomy is a last resort.) Source: Ch 0281, Treatment: Acute Pericarditis"
+  },
+  {
+   "q": "A 67-year-old man develops fever, pleuritic chest pain and a pericardial friction rub 3 weeks after CABG. Echocardiography shows a small effusion without tamponade. Which diagnosis is most likely?",
+   "options": [
+    "Purulent pericarditis",
+    "Acute graft occlusion",
+    "Postpericardiotomy (postcardiac injury) syndrome",
+    "Constrictive pericarditis",
+    "Aortic dissection"
+   ],
+   "answer": 2,
+   "explain": "Postcardiac injury syndrome follows cardiac surgery, trauma or perforation. It usually begins 1–4 weeks later with pericardial pain, fever, pleuritis and often a serosanguineous effusion, and is presumed autoimmune. (A: Purulent pericarditis is septic.) (B: Graft occlusion causes ischemia, not a rub with fever.) (D: Constriction is chronic.) (E: Nothing suggests dissection.) Source: Ch 0281, Postcardiac Injury Syndrome"
+  },
+  {
+   "q": "A 58-year-old man with advanced CKD not yet on dialysis has a pericardial friction rub with mild chest discomfort. BUN is 132 mg/dL. Echocardiography shows a moderate effusion without tamponade. Which of the following is the most appropriate management?",
+   "options": [
+    "Immediate surgical pericardiectomy",
+    "Warfarin to prevent intrapericardial clot",
+    "Prednisone 1 mg/kg for 1 month",
+    "Initiate (intensify) dialysis with an NSAID",
+    "Observation only"
+   ],
+   "answer": 3,
+   "explain": "Uremic pericarditis (up to one-third of patients with severe renal failure) often has a rub with little pain. Treatment with an NSAID and intensified dialysis is usually adequate. Pericardiocentesis is reserved for tamponade, and a window or pericardiectomy for recurrence. (A: Surgery is for recurrent or persistent disease.) (B: Anticoagulation risks hemopericardium.) (C: Steroids aren't the first step.) (E: The cause needs treatment.) Source: Ch 0281, Differential Diagnosis (Uremic Pericarditis)"
+  },
+  {
+   "q": "A 59-year-old woman who had mediastinal radiation for Hodgkin lymphoma 25 years ago has progressive fatigue, ascites and leg edema. JVP is 18 cm and rises with inspiration. An early diastolic sound is heard at the apex. Echocardiography shows normal LV systolic function. CT shows a thickened pericardium, and catheterization shows equalized diastolic pressures with a dip-and-plateau pattern. Which treatment is definitive?",
+   "options": [
+    "High-dose loop diuretics",
+    "Pericardiocentesis",
+    "Colchicine for 3 months",
+    "Liver transplant evaluation",
+    "Pericardiectomy"
+   ],
+   "answer": 4,
+   "explain": "Constrictive pericarditis (here after radiation): Kussmaul sign, pericardial knock, ascites, thickened pericardium, equalized diastolic pressures and a square-root sign. Pericardial resection is the only definitive treatment. Post-radiation cases carry the highest operative risk. (A: Diuretics only palliate.) (B: There's no effusion to drain.) (C: Colchicine doesn't reverse fibrosis.) (D: The liver findings are secondary to the constriction.) Source: Ch 0281, Chronic Constrictive Pericarditis; Treatment"
+  },
+  {
+   "q": "A patient with right heart failure has findings consistent with either constrictive pericarditis or restrictive cardiomyopathy. Which test is most useful to establish constriction, which is surgically correctable?",
+   "options": [
+    "CT or MRI to show pericardial thickening",
+    "Chest x-ray",
+    "BNP level",
+    "ECG voltage",
+    "Exercise treadmill testing"
+   ],
+   "answer": 0,
+   "explain": "Constriction is correctable, so it must be distinguished from restrictive cardiomyopathy. CT and MRI are more accurate than echocardiography for showing pericardial thickening; Doppler respiratory variation also helps. (B: Nonspecific.) (C: Nonspecific.) (D: Nonspecific.) (E: Nonspecific.) Source: Ch 0281, Clinical and Laboratory Findings; Differential Diagnosis; Table 281-2"
+  },
+  {
+   "q": "A 33-year-old man with HIV from sub-Saharan Africa has 2 months of fever, night sweats, weight loss and an enlarged cardiac silhouette. Pericardiocentesis yields bloody exudate with high adenosine deaminase, but cultures are pending. Pericardial biopsy shows caseating granulomas. Antituberculous therapy is started. Repeat imaging 3 weeks later shows a thickened pericardium. Which of the following is the most appropriate next step?",
+   "options": [
+    "Stop antituberculous therapy",
+    "Pericardiectomy while continuing antituberculous therapy",
+    "Repeat pericardiocentesis monthly",
+    "Observation for 1 year",
+    "Intrapericardial sclerosing agent"
+   ],
+   "answer": 1,
+   "explain": "In tuberculous pericarditis, if the pericardium is thickened after 2–4 weeks of antituberculous therapy, pericardiectomy should be performed to prevent constriction, while chemotherapy continues. (A: Stopping therapy is wrong.) (C: Drainage doesn't prevent constriction.) (D: Observation allows constriction to develop.) (E: Sclerosants are for recurrent neoplastic effusions.) Source: Ch 0281, Tuberculous Pericardial Disease"
+  },
+  {
+   "q": "A 50-year-old woman with tamponade undergoes pericardiocentesis. After drainage of the effusion, her right atrial pressure stays elevated, and the waveform now shows a prominent y descent. Which condition is most likely?",
+   "options": [
+    "Recurrent tamponade from reaccumulation",
+    "Restrictive cardiomyopathy",
+    "RV myocardial infarction",
+    "Effusive-constrictive pericarditis",
+    "Normal postprocedure physiology"
+   ],
+   "answer": 3,
+   "explain": "In effusive-constrictive pericarditis, physiology changes from tamponade to constriction after pericardiocentesis. Intrapericardial and central venous pressures fall but not to normal. Treatment is wide excision of the visceral and parietal pericardium. (A: Drainage was effective.) (B: The context is pericardial.) (C: Nothing suggests infarction.) (E: Persistently raised pressure isn't normal.) Source: Ch 0281, Subacute Effusive-Constrictive Pericarditis"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0284-ischemic-heart-disease",
+ "name": "Ischemic Heart Disease (Harrison Ch 284)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 284: Ischemic Heart Disease.",
+ "chapter": "Cardiology",
+ "flashcards": [
+  {
+   "front": "Typical angina features?",
+   "back": "Pressure/heaviness, Levine sign, crescendo-decrescendo 2–5 min, exertion/emotion triggered, relieved by rest/NTG in 1–5 min"
+  },
+  {
+   "front": "Where does angina rarely localize?",
+   "back": "Below the umbilicus or above the mandible; doesn't radiate to the trapezius (pericarditis)"
+  },
+  {
+   "front": "Anginal equivalents and who gets them?",
+   "back": "Dyspnea, nausea, fatigue, faintness — elderly and diabetics"
+  },
+  {
+   "front": "Definition of premature family history of IHD?",
+   "back": "First-degree male <55, female <65"
+  },
+  {
+   "front": "CCS angina classes?",
+   "back": "I strenuous only; II slight limitation (>2 blocks/>1 flight); III marked (1–2 blocks/1 flight); IV any activity/rest"
+  },
+  {
+   "front": "Valve and myocardial diseases causing angina without CAD?",
+   "back": "Aortic stenosis, aortic regurgitation, pulmonary HTN, HCM"
+  },
+  {
+   "front": "Role of hs-CRP in IHD?",
+   "back": "Reclassifies intermediate-risk patients (1–3 mg/L = increased risk)"
+  },
+  {
+   "front": "Role of coronary calcium score?",
+   "back": "Adjunctive; not primary screening or sole basis for treatment"
+  },
+  {
+   "front": "Positive exercise ECG criterion?",
+   "back": "≥1 mm horizontal/downsloping ST depression >0.08 s (upsloping doesn't count)"
+  },
+  {
+   "front": "When is an exercise test nondiagnostic?",
+   "back": "Negative without reaching 85% of max predicted heart rate"
+  },
+  {
+   "front": "Sensitivity of exercise ECG?",
+   "back": "~75%; negative test makes 3-vessel/left main disease very unlikely"
+  },
+  {
+   "front": "Causes of false-positive exercise ECG?",
+   "back": "Low pretest probability, digoxin, antiarrhythmics, conduction disease, resting ST changes, LVH, abnormal K"
+  },
+  {
+   "front": "Contraindications to exercise stress testing?",
+   "back": "Rest angina within 48 h, unstable rhythm, severe AS, acute myocarditis, uncontrolled HF, severe pulmonary HTN, active IE"
+  },
+  {
+   "front": "When is stress imaging needed instead of exercise ECG?",
+   "back": "Abnormal resting ECG: WPW, >1 mm ST depression, LBBB, paced rhythm"
+  },
+  {
+   "front": "Stress test for patients who can't exercise?",
+   "back": "Pharmacologic: adenosine (perfusion) or dobutamine (echo/CMR)"
+  },
+  {
+   "front": "High-risk exercise test findings?",
+   "back": "Can't reach stage II, ≥1 mm ST↓ before stage II or ≥2 mm any stage, ST↓ >5 min recovery, SBP fall >10, VT"
+  },
+  {
+   "front": "ISCHEMIA trial result?",
+   "back": "Early invasive strategy in stable IHD (EF >35%) didn't reduce death/MI but relieved angina better"
+  },
+  {
+   "front": "Indications for coronary angiography in stable IHD?",
+   "back": "Severe symptoms despite therapy, diagnostic uncertainty, survived cardiac arrest, ischemia with LV dysfunction"
+  },
+  {
+   "front": "Key prognostic determinants in IHD?",
+   "back": "Age, LV function, extent/location of stenoses (left main, proximal LAD), severity of ischemia"
+  },
+  {
+   "front": "Exercise prescription in angina?",
+   "back": "Isotonic exercise below 80% of ischemic heart rate"
+  },
+  {
+   "front": "LDL targets/steps in IHD?",
+   "back": "Statin for all; LDL ≥70 on max statin → ezetimibe → PCSK9i (very high risk) → bempedoic acid"
+  },
+  {
+   "front": "Only triglyceride agent with CV benefit in statin era?",
+   "back": "Icosapent ethyl"
+  },
+  {
+   "front": "BP and LDL goals in IHD with diabetes?",
+   "back": "BP <130/80; LDL <70; add SGLT2i or GLP-1 RA"
+  },
+  {
+   "front": "Sublingual nitroglycerin use?",
+   "back": "0.3–0.6 mg up to 3 doses 5 min apart; take 5 min before provoking activity"
+  },
+  {
+   "front": "How to prevent nitrate tolerance?",
+   "back": "10–12 h nitrate-free interval (remove patch at bedtime)"
+  },
+  {
+   "front": "Nitrate contraindications?",
+   "back": "HOCM and PDE5 inhibitors (sildenafil)"
+  },
+  {
+   "front": "β-blocker relative contraindications?",
+   "back": "Asthma, AV block, severe bradycardia, Raynaud, depression, decompensated HF, vasospastic angina"
+  },
+  {
+   "front": "How should β-blockers be stopped?",
+   "back": "Taper over 2 weeks (abrupt withdrawal worsens ischemia)"
+  },
+  {
+   "front": "Indications for CCB in angina?",
+   "back": "β-blocker failure (add DHP), β-blocker side effects, asthma/COPD, sick sinus/AV block, vasospasm, PAD"
+  },
+  {
+   "front": "Which CCB combinations with β-blockers?",
+   "back": "Avoid verapamil; diltiazem only if normal LV and conduction; amlodipine complementary"
+  },
+  {
+   "front": "Why avoid short-acting nifedipine in IHD?",
+   "back": "May precipitate MI"
+  },
+  {
+   "front": "Ranolazine contraindications?",
+   "back": "Hepatic impairment, QT prolongation, CYP3A inhibitors (azoles, diltiazem, verapamil, macrolides, PIs, grapefruit)"
+  },
+  {
+   "front": "Aspirin dose in IHD and alternative?",
+   "back": "75–162 mg enteric-coated; clopidogrel if aspirin intolerant"
+  },
+  {
+   "front": "Clopidogrel + aspirin in stable IHD?",
+   "back": "No benefit; DAPT is for ACS and stents"
+  },
+  {
+   "front": "When are ACEi/ARB indicated in IHD?",
+   "back": "Diabetes, LV dysfunction, uncontrolled BP/LDL; not routine if LV normal and goals met"
+  },
+  {
+   "front": "NSAIDs in IHD?",
+   "back": "Avoid; if needed with aspirin, lowest-risk agent, lowest dose, shortest time"
+  },
+  {
+   "front": "Ivabradine in IHD?",
+   "back": "Only with HR ≥70 and LV dysfunction; harmful with normal LV"
+  },
+  {
+   "front": "Low-dose colchicine in IHD?",
+   "back": "0.5 mg daily after MI reduces events; drug interactions (CYP3A4/P-gp)"
+  },
+  {
+   "front": "Does PCI reduce death/MI in stable angina?",
+   "back": "No; it relieves angina better than medical therapy"
+  },
+  {
+   "front": "DAPT duration after drug-eluting stent?",
+   "back": "Ideally 1 year (aspirin indefinitely); shorter if high bleeding risk or OAC"
+  },
+  {
+   "front": "Lesions where CABG improves survival?",
+   "back": "Left main, 3-vessel or 2-vessel with proximal LAD (especially EF <35%), post-SCD/VT"
+  },
+  {
+   "front": "Best conduit for LAD in CABG?",
+   "back": "Left internal mammary artery"
+  },
+  {
+   "front": "Revascularization in diabetes with multivessel CAD?",
+   "back": "CABG superior to PCI"
+  },
+  {
+   "front": "PCI vs CABG trade-offs?",
+   "back": "PCI: less stroke, less invasive; CABG: less repeat revascularization, better in complex multivessel disease"
+  },
+  {
+   "front": "Hibernating myocardium?",
+   "back": "Viable, chronically ischemic, hypocontractile myocardium that can recover with revascularization"
+  },
+  {
+   "front": "Ischemia with nonobstructive coronaries treatment?",
+   "back": "Microvascular: nitrates, β-blockers, CCBs, statins, ACEi/ARB; nociception: imipramine"
+  },
+  {
+   "front": "Options for refractory angina without revascularization targets?",
+   "back": "Enhanced external counterpulsation, neuromodulation, coronary sinus reducer"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 62-year-old man has 2 months of exertional chest pressure relieved by rest. His resting ECG shows left bundle branch block. He can walk on a treadmill. Which test is most appropriate to evaluate for myocardial ischemia?",
+   "options": [
+    "Stress myocardial perfusion imaging",
+    "Standard exercise ECG without imaging",
+    "Resting echocardiogram only",
+    "Coronary artery calcium score as the sole test",
+    "Ambulatory ECG monitoring"
+   ],
+   "answer": 0,
+   "explain": "When the resting ECG is abnormal (LBBB, paced rhythm, preexcitation, >1 mm ST depression), exercise ECG can't be interpreted. Adding myocardial perfusion imaging is needed. (B: LBBB masks ST changes.) (C: A resting echo doesn't test for ischemia.) (D: CAC shouldn't be the sole basis for decisions.) (E: Holter monitoring isn't the diagnostic test.) Source: Ch 0284, Cardiac Imaging"
+  },
+  {
+   "q": "A 55-year-old woman has an exercise treadmill test. Which ECG change during exercise defines a positive (ischemic) response?",
+   "options": [
+    "1.5 mm upsloping ST depression",
+    "≥1 mm horizontal or downsloping ST depression lasting >0.08 s",
+    "Isolated T-wave inversion",
+    "Rate-related right bundle branch block",
+    "Occasional premature ventricular complexes"
+   ],
+   "answer": 1,
+   "explain": "The ischemic ST response is flat or downsloping ST depression >0.1 mV (1 mm) below baseline lasting >0.08 s. Upsloping or junctional changes, T-wave changes, conduction changes and arrhythmias aren't diagnostic. (A: Upsloping depression isn't diagnostic.) (C: Not diagnostic.) (D: Not diagnostic.) (E: Not diagnostic.) Source: Ch 0284, Electrocardiographic stress testing"
+  },
+  {
+   "q": "A 68-year-old woman with severe knee osteoarthritis has exertional chest discomfort with gardening. Her resting ECG is normal, but she can't walk on a treadmill. Which test is most appropriate?",
+   "options": [
+    "Exercise ECG on a bicycle at maximal effort",
+    "Coronary calcium scoring alone",
+    "Pharmacologic stress testing (adenosine perfusion or dobutamine echocardiography)",
+    "Diagnostic coronary angiography in all such patients",
+    "Holter monitor"
+   ],
+   "answer": 2,
+   "explain": "For patients who can't exercise (peripheral vascular or musculoskeletal disease, deconditioning), IV pharmacologic stress is used: adenosine \"steal\" with perfusion imaging, or dobutamine with echo/CMR. (A: She can't exercise adequately.) (B: CAC alone isn't enough.) (D: Angiography isn't mandatory for every such patient.) (E: Holter monitoring isn't the diagnostic test.) Source: Ch 0284, Cardiac Imaging"
+  },
+  {
+   "q": "A 64-year-old man has an exercise test. At 3 minutes (stage I of the Bruce protocol) he develops chest pain with 2.5 mm horizontal ST depression in V2–V6. Systolic blood pressure falls 15 mm Hg, and the ST changes persist 8 minutes into recovery. Which of the following is the most appropriate next step?",
+   "options": [
+    "Add isosorbide mononitrate and repeat the test in 6 months",
+    "Coronary CT calcium score",
+    "Start a beta blocker and observe",
+    "Coronary angiography",
+    "Reassure him that the test is nondiagnostic"
+   ],
+   "answer": 3,
+   "explain": "Strongly positive features (ischemia before completing stage II, ≥2 mm ST depression, a fall in SBP >10 mm Hg, ST depression persisting >5 minutes into recovery) indicate severe IHD and high risk. Refer for coronary arteriography. (A: High-risk findings warrant angiography.) (B: High-risk findings warrant angiography.) (C: High-risk findings warrant angiography.) (E: The test is strongly positive.) Source: Ch 0284, Prognosis; Electrocardiographic testing; Fig 284-4"
+  },
+  {
+   "q": "A 66-year-old man with stable angina (CCS class I) has an LVEF of 58%. Stress imaging shows moderate inferior ischemia. On aspirin, high-intensity statin, metoprolol and as-needed nitroglycerin, he has rare angina and wishes to avoid procedures. Which statement best describes an early invasive strategy compared with optimal medical therapy in this setting?",
+   "options": [
+    "It reduces all-cause mortality",
+    "It reduces myocardial infarction",
+    "It is mandatory for moderate ischemia",
+    "It is contraindicated",
+    "It doesn't reduce death or MI but relieves angina more effectively"
+   ],
+   "answer": 4,
+   "explain": "In ISCHEMIA (stable IHD, EF >35%, moderate–severe ischemia), early invasive management didn't reduce MI or death over 4 years, but relieved angina more effectively than an initial conservative strategy. (A: No mortality reduction.) (B: No MI reduction.) (C: Not mandatory.) (D: Not contraindicated.) Source: Ch 0284, Coronary Arteriography (Indications)"
+  },
+  {
+   "q": "A 70-year-old man with chronic stable angina uses a nitroglycerin patch 24 hours a day and reports it has stopped working. Which change is most appropriate?",
+   "options": [
+    "Remove the patch at bedtime to provide a 10–12-hour nitrate-free interval",
+    "Increase to two patches continuously",
+    "Switch to continuous IV nitroglycerin",
+    "Add sildenafil",
+    "Stop all nitrates permanently"
+   ],
+   "answer": 0,
+   "explain": "Continuous nitrate exposure causes tolerance. A nitrate-free interval (10–12 hours, e.g., removing the patch at bedtime; at least 8 hours daily) restores the response. (B: More continuous exposure worsens tolerance.) (C: More continuous exposure worsens tolerance.) (D: PDE5 inhibitors are contraindicated with nitrates.) (E: Stopping is unnecessary.) Source: Ch 0284, Nitrates; Table 284-4"
+  },
+  {
+   "q": "A 59-year-old man with stable angina asks whether he can take sildenafil for erectile dysfunction. He uses sublingual nitroglycerin and isosorbide mononitrate. Which response is correct?",
+   "options": [
+    "Sildenafil is safe with nitrates at a lower dose",
+    "Sildenafil is contraindicated with nitrates because of the risk of severe hypotension",
+    "Sildenafil is safe if taken 1 hour after nitroglycerin",
+    "Beta blockers must be stopped before sildenafil",
+    "Sildenafil prevents angina"
+   ],
+   "answer": 1,
+   "explain": "Nitrates are contraindicated with PDE5 inhibitors such as sildenafil because of profound hypotension (Table 284-7). (A: The combination is contraindicated.) (C: The combination is contraindicated.) (D: Stopping β-blockers isn't the issue.) (E: Sildenafil doesn't treat angina.) Source: Ch 0284, Table 284-7"
+  },
+  {
+   "q": "A 57-year-old woman with moderate persistent asthma requiring frequent bronchodilators has new stable exertional angina. Her heart rate is 84/min and LVEF is normal. Which first-line antianginal agent is most appropriate in addition to sublingual nitroglycerin?",
+   "options": [
+    "Propranolol",
+    "Nadolol",
+    "A long-acting calcium channel blocker",
+    "Ivabradine",
+    "Short-acting nifedipine"
+   ],
+   "answer": 2,
+   "explain": "CCBs are indicated instead of β-blockers in angina with asthma or COPD. They're as effective as β-blockers for angina. (A: Nonselective β-blockers worsen bronchospasm.) (B: Nonselective β-blockers worsen bronchospasm.) (D: Ivabradine is for LV dysfunction with HR ≥70.) (E: Short-acting nifedipine may precipitate MI.) Source: Ch 0284, Calcium Channel Blockers; Choice Between Beta Blockers and CCBs"
+  },
+  {
+   "q": "A 63-year-old man with stable angina continues to have exertional symptoms on metoprolol succinate at the maximally tolerated dose and isosorbide mononitrate. Heart rate is 58/min and LVEF is normal. Which addition is most appropriate?",
+   "options": [
+    "Verapamil",
+    "Immediate-release nifedipine",
+    "Ivabradine",
+    "Amlodipine",
+    "Clopidogrel added to aspirin for angina relief"
+   ],
+   "answer": 3,
+   "explain": "For inadequate response to a β-blocker plus nitrate, adding a dihydropyridine CCB is appropriate. Amlodipine and β-blockers have complementary actions. (A: Verapamil with a β-blocker causes bradycardia and LV depression.) (B: Short-acting dihydropyridines risk precipitating MI.) (C: Ivabradine is harmful with normal LV function and his HR is already 58.) (E: Clopidogrel doesn't relieve angina and adds no benefit in stable IHD.) Source: Ch 0284, Calcium Channel Blockers; Choice Between Beta Blockers and CCBs"
+  },
+  {
+   "q": "A 61-year-old woman with stable IHD has an LDL of 92 mg/dL despite atorvastatin 80 mg daily, which she tolerates well. Which of the following is the most appropriate next step?",
+   "options": [
+    "Switch to niacin",
+    "Add a fibrate",
+    "Add omega-3 fish oil supplements",
+    "Stop the statin and start a PCSK9 inhibitor",
+    "Add ezetimibe"
+   ],
+   "answer": 4,
+   "explain": "With LDL ≥70 mg/dL on a maximally tolerated statin, ezetimibe is the next step, followed by a PCSK9 inhibitor in very-high-risk patients if the goal isn't reached. (A: Not recommended.) (B: Not recommended.) (C: Only icosapent ethyl has shown CV benefit, and it lowers triglycerides, not LDL.) (D: The statin should continue.) Source: Ch 0284, Dyslipidemia"
+  },
+  {
+   "q": "A 69-year-old man with chronic stable angina had urticaria and angioedema after aspirin. Which antiplatelet agent is appropriate for long-term secondary prevention?",
+   "options": [
+    "Clopidogrel",
+    "Warfarin",
+    "Ticagrelor plus aspirin",
+    "No antiplatelet therapy",
+    "Dipyridamole"
+   ],
+   "answer": 0,
+   "explain": "Clopidogrel gives benefits similar to aspirin in chronic stable IHD and may substitute when aspirin causes allergy or other side effects. (B: Warfarin isn't indicated.) (C: Aspirin is contraindicated, and DAPT is for ACS or stents.) (D: Antiplatelet therapy is indicated.) (E: Dipyridamole isn't the substitute.) Source: Ch 0284, Antiplatelet Drugs"
+  },
+  {
+   "q": "A 64-year-old woman with type 2 diabetes has lifestyle-limiting angina despite optimal medical therapy. Angiography shows severe three-vessel disease including the proximal LAD, with high-complexity lesions. LVEF is 45%. Which revascularization strategy is preferred?",
+   "options": [
+    "Multivessel PCI with drug-eluting stents",
+    "CABG with a left internal mammary artery graft to the LAD",
+    "Continued medical therapy only",
+    "PCI of the culprit lesion only",
+    "Enhanced external counterpulsation"
+   ],
+   "answer": 1,
+   "explain": "In diabetes with multivessel disease involving the LAD (especially high complexity), CABG with a LIMA conduit is preferred over PCI. It prevents death, MI and repeat revascularization better. (A: CABG is superior here.) (C: Symptoms are lifestyle-limiting.) (D: CABG is superior here.) (E: EECP is for patients without revascularization options.) Source: Ch 0284, Coronary Artery Bypass Grafting; Choice Between PCI and CABG"
+  },
+  {
+   "q": "A 66-year-old man with stable IHD has painful knee osteoarthritis. Acetaminophen and topical therapy haven't helped, and he asks about NSAIDs. Which recommendation is most appropriate?",
+   "options": [
+    "NSAIDs are safe in IHD at any dose",
+    "Use high-dose NSAIDs instead of aspirin",
+    "NSAIDs should generally be avoided; if needed, use the lowest-risk agent at the lowest dose for the shortest time, with aspirin",
+    "Celecoxib is preferred because it has no cardiovascular risk",
+    "Stop aspirin while taking NSAIDs"
+   ],
+   "answer": 2,
+   "explain": "NSAIDs carry a small but real increased risk of MI and death in IHD. They should generally be avoided. If needed, coadminister aspirin and use the lowest-risk agent at the lowest dose for the shortest time. (A: NSAIDs aren't safe at any dose.) (B: NSAIDs don't replace aspirin.) (D: Celecoxib isn't free of cardiovascular risk.) (E: Aspirin should continue.) Source: Ch 0284, Other Therapies (NSAIDs)"
+  },
+  {
+   "q": "A 52-year-old woman has typical exertional chest discomfort with ischemia on stress testing, but coronary angiography shows no flow-limiting epicardial stenosis. Coronary reactivity testing suggests microvascular dysfunction. Which management approach is most appropriate?",
+   "options": [
+    "Reassurance that no cardiac disease is present, and stopping all medications",
+    "PCI to the largest vessel",
+    "CABG",
+    "Imipramine as the only therapy",
+    "Therapies to improve endothelial function, such as nitrates, beta blockers, calcium antagonists, statins and ACE inhibitors"
+   ],
+   "answer": 4,
+   "explain": "Ischemic chest pain without flow-limiting epicardial obstruction, more common in women, may reflect microvascular disease. It's treated with therapies that improve endothelial function (nitrates, β-blockers, calcium antagonists, statins, ACEi/ARB). (A: Microvascular disease is real and treatable.) (B: There's no lesion to revascularize.) (C: There's no lesion to revascularize.) (D: Imipramine is for abnormal nociception.) Source: Ch 0284, History (microvascular coronary disease)"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0285-non-st-elevation-acs",
+ "name": "Non-ST-Elevation ACS (Harrison Ch 285)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 285: Non-ST-Elevation ACS.",
+ "chapter": "Cardiology",
+ "flashcards": [
+  {
+   "front": "NSTEMI vs unstable angina?",
+   "back": "NSTEMI has troponin rise/fall (necrosis); UA doesn't"
+  },
+  {
+   "front": "Three thrombotic mechanisms of NSTE-ACS?",
+   "back": "Plaque rupture with inflammation, rupture without inflammation, plaque erosion (≥1/3)"
+  },
+  {
+   "front": "Clinical features defining NSTE-ACS pain?",
+   "back": "Rest/minimal exertion >10 min, new onset within 2 weeks, or crescendo pattern"
+  },
+  {
+   "front": "Who more often presents with anginal equivalents?",
+   "back": "Women, elderly, diabetics"
+  },
+  {
+   "front": "Life-threatening alternatives to exclude in ACS?",
+   "back": "PE, aortic dissection, cardiac tamponade"
+  },
+  {
+   "front": "ECG findings in NSTE-ACS?",
+   "back": "New ST depression (~1/3), deep new T inversions ≥3 mm"
+  },
+  {
+   "front": "hs-troponin kinetics in NSTEMI?",
+   "back": "Rise and fall, peak 12–24 h; level correlates with mortality"
+  },
+  {
+   "front": "1-hour hsTn algorithm?",
+   "back": "No abnormal hsTn at 0 and 1 h rules out MI"
+  },
+  {
+   "front": "Myocardial injury definition?",
+   "back": "Troponin >99th percentile without ischemic history/ECG features"
+  },
+  {
+   "front": "Non-ACS causes of troponin elevation?",
+   "back": "HF, myocarditis, takotsubo, sepsis, CKD, PE, stroke/SAH, tachyarrhythmia, shock, critical illness, strenuous exercise"
+  },
+  {
+   "front": "TIMI risk score elements (chapter)?",
+   "back": "Age ≥65, known CAD ≥50%, ST deviation >0.5 mm, ↑markers, ≥2 episodes in 24 h, prior angina, ≥3 risk factors"
+  },
+  {
+   "front": "HEART score disposition?",
+   "back": "0–3 with troponin <99th → early discharge; ≥4 → observation/admission and testing"
+  },
+  {
+   "front": "Oxygen indication in ACS?",
+   "back": "SaO2 <90% or HF with rales"
+  },
+  {
+   "front": "IV nitroglycerin titration endpoints?",
+   "back": "Symptom relief, SBP <90, or 200 μg/min"
+  },
+  {
+   "front": "Nitrate contraindications in ACS?",
+   "back": "Hypotension, PDE5i (sildenafil/vardenafil <24 h, tadalafil <48 h), RV infarct, severe AS"
+  },
+  {
+   "front": "β-blocker contraindications in ACS?",
+   "back": "PR >0.24 s, 2nd/3rd AV block, HR <50, SBP <90, shock/Killip III–IV, severe reactive airways"
+  },
+  {
+   "front": "When are CCBs used in NSTE-ACS?",
+   "back": "Persistent ischemia on nitrates + β-blocker, β-blocker contraindication, vasospasm; never short-acting nifedipine"
+  },
+  {
+   "front": "Statin in ACS?",
+   "back": "High-intensity early (atorvastatin 80/rosuvastatin 40), before PCI"
+  },
+  {
+   "front": "Aspirin dosing in ACS?",
+   "back": "150–325 mg non-enteric load, then 75–100 mg/d"
+  },
+  {
+   "front": "Clopidogrel loading in NSTE-ACS?",
+   "back": "600 mg if PCI planned, 300 mg otherwise; then 75 mg"
+  },
+  {
+   "front": "Prasugrel restrictions?",
+   "back": "Only after anatomy known/PCI planned; contraindicated with prior stroke/TIA; 5 mg if <60 kg or >75"
+  },
+  {
+   "front": "Ticagrelor features?",
+   "back": "Reversible; 180 mg load then 90 mg bid; reduces mortality vs clopidogrel; dyspnea; works with conservative strategy"
+  },
+  {
+   "front": "Why might clopidogrel fail?",
+   "back": "CYP2C19 loss-of-function → switch to prasugrel/ticagrelor"
+  },
+  {
+   "front": "GP IIb/IIIa inhibitor indication?",
+   "back": "High thrombus burden or thrombotic complications during PCI; not routine upstream"
+  },
+  {
+   "front": "Anticoagulant options in NSTE-ACS?",
+   "back": "UFH, enoxaparin, bivalirudin (PCI), fondaparinux (needs UFH at PCI)"
+  },
+  {
+   "front": "Very high-risk features → immediate invasive (<2 h)?",
+   "back": "Shock, ischemic acute HF, cardiac arrest, life-threatening arrhythmia, mechanical complication, refractory angina, recurrent dynamic ECG changes"
+  },
+  {
+   "front": "High-risk features → early invasive (<24 h)?",
+   "back": "Confirmed NSTEMI, GRACE >140, transient ST elevation, dynamic ST/T changes"
+  },
+  {
+   "front": "Selective invasive approach triggers?",
+   "back": "Positive CCTA, recurrent pain/ST changes, troponin turns positive, severe ischemia on stress test"
+  },
+  {
+   "front": "LDL goal after ACS?",
+   "back": "<55 mg/dL"
+  },
+  {
+   "front": "Standard DAPT after NSTE-ACS?",
+   "back": "Aspirin 75–100 + prasugrel or ticagrelor (preferred) for 12 months, then single antiplatelet"
+  },
+  {
+   "front": "DAPT in high bleeding risk?",
+   "back": "3–6 months then P2Y12 alone, or de-escalate to clopidogrel at 3 months; never in first 30 days"
+  },
+  {
+   "front": "ACS + PCI + AF antithrombotic plan?",
+   "back": "Stop aspirin at discharge/≤1 month; OAC + clopidogrel to 12 months; then OAC alone"
+  },
+  {
+   "front": "Extended DAPT option?",
+   "back": "High ischemic, low bleeding risk: up to 3 years with ticagrelor 60 mg bid"
+  },
+  {
+   "front": "Vasospastic angina features?",
+   "back": "Rest pain with transient ST elevation, younger smokers, migraine/Raynaud, more common in Japan"
+  },
+  {
+   "front": "Vasospastic angina diagnosis?",
+   "back": "Angiographic provocation (acetylcholine, hyperventilation)"
+  },
+  {
+   "front": "Vasospastic angina treatment?",
+   "back": "CCBs mainstay, nitrates for attacks, statins; avoid aspirin unless atherosclerosis; ICD after VF"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 69-year-old man has 3 hours of ongoing chest pressure. ECG shows 2 mm ST depression in V3–V6. High-sensitivity troponin is elevated. Despite IV nitroglycerin, a beta blocker, aspirin, ticagrelor and heparin, he has continuing pain, and his blood pressure falls to 84/56 mm Hg with new rales. Which timing of coronary angiography is most appropriate?",
+   "options": [
+    "Immediately (within 2 hours)",
+    "Within 24 hours",
+    "Within 72 hours",
+    "Only if a stress test is positive",
+    "Coronary CT angiography first"
+   ],
+   "answer": 0,
+   "explain": "Very-high-risk features (hemodynamic instability, acute HF from ischemia, refractory angina, life-threatening arrhythmias, mechanical complications, cardiac arrest) warrant an immediate invasive strategy within 2 hours. (B: Too slow for very-high-risk features.) (C: Too slow for very-high-risk features.) (D: Too slow for very-high-risk features.) (E: Too slow for very-high-risk features.) Source: Ch 0285, Invasive Versus Conservative Strategy; Fig 285-4"
+  },
+  {
+   "q": "A 64-year-old woman has 40 minutes of rest chest pain that resolved. ECG shows 1 mm ST depression in V4–V6, and hs-troponin rises from 12 to 156 ng/L. She is now pain-free and hemodynamically stable on aspirin, a P2Y12 inhibitor, heparin and a beta blocker. Which management strategy is most appropriate?",
+   "options": [
+    "Immediate angiography within 2 hours",
+    "Discharge with outpatient stress test",
+    "Early invasive strategy with coronary angiography within 24 hours",
+    "Medical therapy only, without angiography",
+    "Thrombolytic therapy"
+   ],
+   "answer": 2,
+   "explain": "Confirmed NSTEMI with dynamic ST changes in a now-stable patient is a high-risk feature, so an early invasive strategy (angiography within 24 hours) is indicated. (A: Immediate angiography is for very-high-risk features.) (B: Conservative approaches are for non-high-risk patients.) (D: Conservative approaches are for non-high-risk patients.) (E: Lytics have no role in NSTE-ACS.) Source: Ch 0285, Invasive Versus Conservative Strategy; Fig 285-4"
+  },
+  {
+   "q": "A 72-year-old man with NSTEMI and a prior ischemic stroke is going for angiography and possible PCI. Which P2Y12 inhibitor is contraindicated?",
+   "options": [
+    "Clopidogrel",
+    "Prasugrel",
+    "Ticagrelor",
+    "Cangrelor",
+    "None of these"
+   ],
+   "answer": 1,
+   "explain": "Prasugrel is contraindicated in patients with prior stroke or TIA, or at high bleeding risk, and should be given only once the coronary anatomy is known. (A: Acceptable.) (C: Acceptable.) (D: Acceptable.) (E: Prasugrel is contraindicated.) Source: Ch 0285, Antiplatelet Drugs; Table 285-4"
+  },
+  {
+   "q": "A 58-year-old man presents with ongoing chest pain and ST depression. He took sildenafil 10 hours ago. Blood pressure is 132/80 mm Hg. Which medication should be withheld?",
+   "options": [
+    "Aspirin",
+    "Metoprolol",
+    "Unfractionated heparin",
+    "Nitroglycerin",
+    "Atorvastatin"
+   ],
+   "answer": 3,
+   "explain": "Nitrates are absolutely contraindicated in hypotension or after recent PDE5 inhibitor use (sildenafil or vardenafil within 24 hours, tadalafil within 48 hours) because of profound hypotension. (A: No such interaction.) (B: No such interaction.) (C: No such interaction.) (E: No such interaction.) Source: Ch 0285, Nitrates; Table 285-3"
+  },
+  {
+   "q": "A 76-year-old woman with NSTEMI has a heart rate of 104/min, blood pressure of 98/64 mm Hg, rales halfway up both lung fields and an oxygen saturation of 88%. Which medication should be avoided at this time?",
+   "options": [
+    "Aspirin",
+    "Enoxaparin",
+    "High-intensity atorvastatin",
+    "Supplemental oxygen",
+    "IV metoprolol"
+   ],
+   "answer": 4,
+   "explain": "β-blockers should be avoided with acute or severe HF (Killip class III–IV), low output, hypotension (SBP <90), HR <50, high-grade AV block or active bronchospasm. (A: Indicated.) (B: Indicated.) (C: Indicated.) (D: Oxygen is indicated because saturation is <90%.) Source: Ch 0285, Beta Blockers; Table 285-3"
+  },
+  {
+   "q": "A 70-year-old man with atrial fibrillation on apixaban has an NSTEMI treated with PCI and a drug-eluting stent. Bleeding risk is moderate and ischemic risk isn't very high. Which long-term antithrombotic regimen is recommended?",
+   "options": [
+    "Apixaban plus clopidogrel to 12 months, stopping aspirin early (at discharge or within the first weeks), then apixaban alone",
+    "Triple therapy with aspirin, clopidogrel and apixaban for 12 months",
+    "Aspirin plus ticagrelor for 12 months, stopping apixaban",
+    "Aspirin plus apixaban indefinitely",
+    "Clopidogrel alone for life, stopping apixaban"
+   ],
+   "answer": 0,
+   "explain": "With an indication for oral anticoagulation, triple therapy is minimized: aspirin stops at discharge (or within the first week to month), the OAC plus clopidogrel continues to 12 months, then OAC monotherapy. (B: Prolonged triple therapy raises bleeding.) (C: AF still requires anticoagulation.) (D: Aspirin plus apixaban indefinitely isn't the recommended regimen.) (E: AF still requires anticoagulation.) Source: Ch 0285, Anticoagulants; Long-Term Management"
+  },
+  {
+   "q": "A 38-year-old woman who smokes has recurrent episodes of chest pain at rest in the early morning, lasting 5–10 minutes. During an episode, ECG shows ST elevation in II, III and aVF that resolves completely with sublingual nitroglycerin. She also has Raynaud phenomenon and migraines. Coronary angiography shows no significant stenosis. Which long-term therapy is most appropriate?",
+   "options": [
+    "High-dose aspirin",
+    "Nonselective beta blocker",
+    "Long-acting calcium channel blocker",
+    "PCI with stent to the RCA",
+    "Short-acting nifedipine as needed"
+   ],
+   "answer": 2,
+   "explain": "Vasospastic angina (rest pain with transient ST elevation, young smoker, migraine/Raynaud, nonobstructed arteries) is treated mainly with calcium channel blockers. Nitroglycerin relieves attacks. (A: Aspirin may worsen spasm.) (B: β-blocker response is variable and nonselective agents may worsen spasm.) (D: There's no fixed lesion to stent.) (E: Short-acting nifedipine is avoided.) Source: Ch 0285, Vasospastic Angina"
+  },
+  {
+   "q": "A 61-year-old man is discharged after NSTEMI on atorvastatin 80 mg. Six weeks later his LDL is 78 mg/dL. Which of the following is the most appropriate next step?",
+   "options": [
+    "No change, since LDL <100 mg/dL is the goal",
+    "Switch to rosuvastatin 10 mg",
+    "Add niacin",
+    "Add ezetimibe, aiming for LDL <55 mg/dL",
+    "Add a fibrate"
+   ],
+   "answer": 3,
+   "explain": "After ACS, intensive lipid lowering targets LDL <55 mg/dL: a high-intensity statin, then ezetimibe, then a PCSK9 inhibitor or bempedoic acid as needed. (A: The target is lower than 100.) (B: Downgrading the statin is wrong.) (C: Not recommended.) (E: Not recommended.) Source: Ch 0285, Long-Term Management"
+  },
+  {
+   "q": "A 74-year-old woman in the ICU with septic shock from pneumonia has a hs-troponin mildly above the 99th percentile with a flat pattern. She has had no chest pain, and her ECG shows sinus tachycardia without ischemic changes. How is this troponin elevation best classified?",
+   "options": [
+    "Type 1 NSTEMI requiring urgent angiography",
+    "Myocardial injury",
+    "Unstable angina",
+    "STEMI equivalent",
+    "Laboratory error"
+   ],
+   "answer": 1,
+   "explain": "A troponin above the 99th percentile without a clinical history or ECG features of acute ischemia is myocardial injury. Sepsis and critical illness are recognized causes. (A: Without ischemic features this isn't type 1 MI.) (C: UA has no troponin elevation.) (D: Nothing suggests a STEMI equivalent.) (E: The elevation is real.) Source: Ch 0285, Cardiac Biomarkers; Table 285-2"
+  },
+  {
+   "q": "A 45-year-old woman has 30 minutes of atypical chest discomfort that resolved. ECG is normal. Her HEART score is 2, and hs-troponin is below the 99th percentile at presentation and at 1 hour. Which of the following is the most appropriate disposition?",
+   "options": [
+    "Admission for coronary angiography",
+    "Start enoxaparin and admit",
+    "Start dual antiplatelet therapy",
+    "Admit for 48 hours of telemetry",
+    "Early discharge with outpatient follow-up"
+   ],
+   "answer": 4,
+   "explain": "In the HEART pathway, a score of 0–3 with troponins below the 99th percentile supports early discharge. The 1-hour hsTn rule-out algorithm is guideline-endorsed. (A: Unnecessary for a low-risk patient.) (B: Unnecessary for a low-risk patient.) (C: Unnecessary for a low-risk patient.) (D: Unnecessary for a low-risk patient.) Source: Ch 0285, Risk Stratification; Fig 285-3"
+  },
+  {
+   "q": "A 63-year-old man treated with aspirin and clopidogrel after a drug-eluting stent for NSTEMI presents 2 months later with recurrent NSTEMI from stent thrombosis despite documented adherence. Which change in antiplatelet therapy is most appropriate?",
+   "options": [
+    "Switch clopidogrel to prasugrel or ticagrelor",
+    "Double the clopidogrel dose to 150 mg",
+    "Replace aspirin with warfarin",
+    "Stop all antiplatelets and start apixaban",
+    "Add cilostazol"
+   ],
+   "answer": 0,
+   "explain": "Up to one-third respond inadequately to clopidogrel, often from CYP2C19 variants. Prasugrel or ticagrelor should be considered after a new coronary event on clopidogrel plus aspirin. (B: Doubling the dose isn't the recommended response.) (C: Warfarin doesn't replace DAPT after a stent.) (D: A DOAC doesn't replace DAPT after a stent.) (E: Cilostazol isn't the recommended response.) Source: Ch 0285, Antiplatelet Drugs"
+  },
+  {
+   "q": "During PCI for NSTEMI in a patient already loaded with aspirin and ticagrelor, angiography shows a large thrombus burden in the culprit artery with slow flow. Which additional therapy is most appropriate?",
+   "options": [
+    "Routine upstream GP IIb/IIIa inhibitor before angiography in all NSTEMI patients",
+    "Fibrinolytic therapy",
+    "A glycoprotein IIb/IIIa inhibitor during PCI",
+    "Fondaparinux alone, without heparin, during PCI",
+    "Switch ticagrelor to clopidogrel"
+   ],
+   "answer": 2,
+   "explain": "GP IIb/IIIa inhibitors on top of aspirin and a P2Y12 inhibitor are reserved for PCI with high thrombus burden or thrombotic complications. Routine upstream use offers no benefit. (A: Routine upstream use offers no benefit and increases bleeding.) (B: Lytics aren't used in NSTE-ACS.) (D: Fondaparinux needs supplemental UFH at PCI.) (E: Switching to a weaker agent is wrong.) Source: Ch 0285, Antiplatelet Drugs; Anticoagulants"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0286-st-segment-elevation-myocardial-infarction",
+ "name": "ST-Segment Elevation Myocardial Infarction (Harrison Ch 286)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 286: ST-Segment Elevation Myocardial Infarction.",
+ "chapter": "Cardiology",
+ "flashcards": [
+  {
+   "front": "STEMI ECG criteria?",
+   "back": "New J-point ST↑ in 2 contiguous leads: ≥1 mm (non-V2–V3); V2–V3 ≥2 mm men ≥40, ≥2.5 mm men <40, ≥1.5 mm women"
+  },
+  {
+   "front": "Who more often has painless STEMI?",
+   "back": "Diabetics and the elderly"
+  },
+  {
+   "front": "Autonomic signs: anterior vs inferior MI?",
+   "back": "Anterior: tachycardia/HTN; inferior: bradycardia/hypotension"
+  },
+  {
+   "front": "Troponin vs CK-MB after STEMI?",
+   "back": "Troponin elevated 7–10 days; CK-MB falls faster → detects early reinfarction"
+  },
+  {
+   "front": "Most common cause of out-of-hospital STEMI death?",
+   "back": "Ventricular fibrillation (most within 24 h, >half in first hour)"
+  },
+  {
+   "front": "Largest delay in STEMI care?",
+   "back": "Patient's decision to seek help"
+  },
+  {
+   "front": "Goal time for primary PCI?",
+   "back": "≤120 min from first medical contact"
+  },
+  {
+   "front": "Door-to-needle goal for fibrinolysis?",
+   "back": "≤30 min"
+  },
+  {
+   "front": "Aspirin in STEMI?",
+   "back": "160–325 mg chewed, then 75–162 mg daily"
+  },
+  {
+   "front": "Nitrate cautions in STEMI?",
+   "back": "Avoid if SBP <90, suspected RV infarct, PDE5i within 24 h"
+  },
+  {
+   "front": "Morphine adverse effects in STEMI?",
+   "back": "Venous pooling/hypotension (leg elevation, saline), vagal bradycardia (atropine), delayed oral antiplatelet absorption"
+  },
+  {
+   "front": "Contraindications to β-blockers in STEMI?",
+   "back": "Acute HF, low output, shock risk, bradycardia, PR >0.24, 2nd/3rd AV block, asthma"
+  },
+  {
+   "front": "Drugs to avoid in STEMI besides short-acting nifedipine?",
+   "back": "NSAIDs (except aspirin) and glucocorticoids — impair healing, ↑ rupture"
+  },
+  {
+   "front": "When is primary PCI preferred over lytics?",
+   "back": "PCI ≤120 min, diagnosis unclear, cardiogenic shock, high bleeding risk, symptoms >2–3 h"
+  },
+  {
+   "front": "Shock or severe HF at non-PCI hospital?",
+   "back": "Transfer for PCI regardless of delay"
+  },
+  {
+   "front": "Nonculprit lesions in STEMI without vs with shock?",
+   "back": "Without shock: complete revascularization (index or within 45 days); with shock: culprit-only"
+  },
+  {
+   "front": "Absolute contraindications to fibrinolysis?",
+   "back": "Any prior ICH, ischemic stroke within 1 year, BP >180/110, suspected dissection, active internal bleeding"
+  },
+  {
+   "front": "Relative contraindications to fibrinolysis?",
+   "back": "INR ≥2, recent surgery/<2 wk, CPR >10 min, bleeding diathesis, pregnancy, hemorrhagic retinopathy, active PUD"
+  },
+  {
+   "front": "TIMI flow grades?",
+   "back": "0 occluded; 1 penetration only; 2 delayed full perfusion; 3 normal (goal)"
+  },
+  {
+   "front": "Intracranial hemorrhage rate with lytics?",
+   "back": "0.5–0.9%; doubles >70 years"
+  },
+  {
+   "front": "Failed fibrinolysis definition and action?",
+   "back": "Persistent pain + ST↑ at 90 min → rescue PCI"
+  },
+  {
+   "front": "Routine angiography after successful lysis?",
+   "back": "Transfer for angiography 3–24 h after lysis"
+  },
+  {
+   "front": "Anticoagulants in STEMI?",
+   "back": "UFH (PCI, lytics), enoxaparin (better with lytics), bivalirudin (PCI, less bleeding); fondaparinux never alone at PCI"
+  },
+  {
+   "front": "LV thrombus after MI?",
+   "back": "Anticoagulate; oral anticoagulation ≥3 months (3–6 months)"
+  },
+  {
+   "front": "ACE inhibitor indications post-STEMI?",
+   "back": "All stable (SBP >100) short term; indefinitely if HF, low EF, large WMA, HTN; ARB if intolerant"
+  },
+  {
+   "front": "MRA criteria post-STEMI?",
+   "back": "On ACEi, LVEF ≤40% with HF or diabetes, Cr <2.5 (men)/<2.0 (women), K <5.0"
+  },
+  {
+   "front": "Killip classes and historical mortality?",
+   "back": "I none (0–5%); II rales/S3 (10–20%); III pulmonary edema (35–45%); IV shock (85–95%)"
+  },
+  {
+   "front": "Leading in-hospital cause of STEMI death?",
+   "back": "Pump failure"
+  },
+  {
+   "front": "Infarct size causing cardiogenic shock?",
+   "back": "≥40% of LV"
+  },
+  {
+   "front": "RV infarction findings and treatment?",
+   "back": "Inferior MI, JVD, Kussmaul, hypotension, clear lungs, V4R ST↑ → volume; avoid nitrates"
+  },
+  {
+   "front": "Timing of mechanical complications after MI?",
+   "back": "Bimodal: <24 h and days 3–5 (range 1–14)"
+  },
+  {
+   "front": "VSD vs papillary muscle rupture?",
+   "back": "VSD: harsh murmur + thrill, O2 step-up RA→RV; papillary: soft/absent murmur, no thrill, flash pulmonary edema, no step-up"
+  },
+  {
+   "front": "Which papillary muscle ruptures most?",
+   "back": "Posteromedial"
+  },
+  {
+   "front": "Free wall rupture presentation?",
+   "back": "Sudden PEA/EMD, tamponade, syncope; effusion with clot on echo"
+  },
+  {
+   "front": "True aneurysm vs pseudoaneurysm?",
+   "back": "True: scar, dyskinesis, rarely ruptures (HF, emboli, VT, persistent ST↑); pseudo: contained rupture, narrow neck → surgery"
+  },
+  {
+   "front": "PVCs after STEMI?",
+   "back": "No antiarrhythmics (prophylactic lidocaine ↑ mortality); β-blocker; K ~4.5, Mg ~2.0"
+  },
+  {
+   "front": "Stable sustained VT after STEMI?",
+   "back": "IV amiodarone (150 mg/10 min, then infusion) or procainamide → cardioversion"
+  },
+  {
+   "front": "Primary VF in first 48 h prognosis?",
+   "back": "Higher in-hospital mortality but excellent long-term survival; no ICD for that alone"
+  },
+  {
+   "front": "When to reassess EF for ICD after MI?",
+   "back": ">40 days after MI (>90 days after revascularization); ICD if EF ≤35% NYHA II–III or ≤30% NYHA I"
+  },
+  {
+   "front": "AIVR after reperfusion?",
+   "back": "Benign (60–100 bpm) → observe"
+  },
+  {
+   "front": "Sinus bradycardia with compromise post-MI?",
+   "back": "Atropine 1 mg (to 3 mg) → pacing if <40"
+  },
+  {
+   "front": "AV block inferior vs anterior MI?",
+   "back": "Inferior: vagal, transient; anterior: conduction necrosis, poor prognosis"
+  },
+  {
+   "front": "Indications for transcutaneous pacing standby in STEMI?",
+   "back": "Drug-resistant sinus brady <50, Mobitz II, 3rd-degree block, bilateral BBB"
+  },
+  {
+   "front": "Post-MI pericarditis treatment?",
+   "back": "Aspirin 650 mg qid; avoid anticoagulants"
+  },
+  {
+   "front": "LV thrombus frequency after anterior MI?",
+   "back": "~1/3 on echo"
+  },
+  {
+   "front": "Secondary prevention after STEMI?",
+   "back": "Aspirin, DAPT 12 months, β-blocker ≥1 yr, ACEi/ARB ± MRA if LV dysfunction, statin, ± low-dose colchicine"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 58-year-old man presents to a rural hospital without PCI capability 2 hours after onset of crushing chest pain. ECG shows 3 mm ST elevation in V1–V4. The nearest PCI center is a 3-hour transfer away. He has no contraindications to fibrinolysis. Blood pressure is 142/88 mm Hg. Which of the following is the most appropriate reperfusion strategy?",
+   "options": [
+    "Fibrinolytic therapy within 30 minutes, then transfer to a PCI center for angiography within 3–24 hours",
+    "Transfer for primary PCI regardless of delay",
+    "Wait for troponin before deciding",
+    "Heparin alone and observation",
+    "Fibrinolysis, then immediate angiography within 1 hour regardless of response"
+   ],
+   "answer": 0,
+   "explain": "Primary PCI is preferred if a device can be delivered within 120 minutes of first contact. Otherwise, give fibrinolysis without contraindications (door-to-needle ≤30 minutes), then transfer for angiography and PCI if indicated 3–24 hours after successful lysis. (B: A 3-hour transfer exceeds the 120-minute window.) (C: Reperfusion decisions don't wait for biomarkers.) (D: Heparin alone isn't reperfusion.) (E: Angiography isn't advised within the first 2–3 hours after successful lysis.) Source: Ch 0286, Primary PCI; Fibrinolysis; Integrated Reperfusion Strategy; Fig 286-5"
+  },
+  {
+   "q": "Which of the following ECG findings meets the criteria for ST-elevation myocardial infarction (assuming new changes in a patient with ischemic symptoms)?",
+   "options": [
+    "1.0 mm ST elevation in V2 and V3 in a 52-year-old man",
+    "1.6 mm ST elevation in V2 and V3 in a 45-year-old woman",
+    "1.8 mm ST elevation in V2 and V3 in a 50-year-old man",
+    "0.5 mm ST elevation in II, III and aVF",
+    "1 mm ST elevation in aVL only"
+   ],
+   "answer": 1,
+   "explain": "STEMI criteria are new J-point elevation in 2 contiguous leads: ≥1 mm outside V2–V3. In V2–V3: ≥2 mm in men ≥40, ≥2.5 mm in men <40, ≥1.5 mm in women of any age. (A: Below the threshold for men in V2–V3.) (C: Below the threshold for men in V2–V3.) (D: Below 1 mm.) (E: A single lead isn't 2 contiguous leads.) Source: Ch 0286, Table 286-2"
+  },
+  {
+   "q": "A 70-year-old woman has an inferior STEMI 2 hours after symptom onset. She had an ischemic stroke 6 months ago. Primary PCI is available within 90 minutes. Which statement is correct?",
+   "options": [
+    "Fibrinolysis is preferred because it can be given faster",
+    "Half-dose fibrinolysis is acceptable",
+    "Fibrinolysis is absolutely contraindicated; proceed with primary PCI",
+    "Reperfusion is contraindicated",
+    "Streptokinase is safe after ischemic stroke"
+   ],
+   "answer": 2,
+   "explain": "A nonhemorrhagic stroke within the past year is an absolute contraindication to fibrinolysis. Primary PCI is also preferred whenever it can be done within 120 minutes, and when bleeding risk is high. (A: Lytics are contraindicated.) (B: Lytics are contraindicated at any dose.) (D: Reperfusion should proceed by PCI.) (E: Streptokinase is still a lytic.) Source: Ch 0286, Fibrinolysis (contraindications); Primary PCI"
+  },
+  {
+   "q": "A 61-year-old man receives tenecteplase for an anterior STEMI at a non-PCI hospital. Ninety minutes later he still has severe chest pain, and the ST elevation hasn't resolved. Which of the following is the most appropriate next step?",
+   "options": [
+    "Repeat tenecteplase",
+    "Add a glycoprotein IIb/IIIa inhibitor and observe",
+    "Elective angiography in 1 week",
+    "Urgent transfer for rescue PCI",
+    "IV metoprolol and morphine only"
+   ],
+   "answer": 3,
+   "explain": "Failure of reperfusion after fibrinolysis (persistent chest pain and ST elevation >90 minutes) calls for urgent angiography with rescue PCI. (A: Repeat lysis isn't the strategy.) (B: Observation delays reperfusion.) (C: Waiting a week delays reperfusion.) (E: Symptomatic treatment alone delays reperfusion.) Source: Ch 0286, Integrated Reperfusion Strategy"
+  },
+  {
+   "q": "A 67-year-old man with an acute inferior STEMI becomes hypotensive (82/50 mm Hg) after sublingual nitroglycerin. Neck veins are distended, lungs are clear, and right-sided lead V4R shows 1.5 mm ST elevation. Which of the following is the most appropriate immediate management?",
+   "options": [
+    "IV furosemide",
+    "IV nitroglycerin infusion",
+    "IV morphine",
+    "IV metoprolol",
+    "IV normal saline bolus"
+   ],
+   "answer": 4,
+   "explain": "RV infarction (inferior MI, hypotension, JVD, clear lungs, ST elevation in V4R) is treated with volume expansion to maintain RV preload. Nitrates should be avoided. (A: Diuretics lower preload and worsen hypotension.) (B: Nitrates lower preload and worsen hypotension.) (C: Morphine lowers preload and worsens hypotension.) (D: β-blockers worsen hypotension.) Source: Ch 0286, Right Ventricular Infarction; Control of Discomfort"
+  },
+  {
+   "q": "Five days after an anterior STEMI treated late, a 72-year-old woman develops hypotension and dyspnea. A new loud harsh holosystolic murmur with a parasternal thrill is heard. Right heart catheterization shows an oxygen saturation step-up from the right atrium to the right ventricle. Which complication is most likely?",
+   "options": [
+    "Papillary muscle rupture",
+    "Ventricular septal rupture",
+    "Free wall rupture",
+    "Right ventricular infarction",
+    "True LV aneurysm"
+   ],
+   "answer": 1,
+   "explain": "Ventricular septal rupture presents with a harsh holosystolic murmur, a thrill and shock. Right heart catheterization shows an oxygen saturation step-up from RA to RV. Papillary muscle rupture has a soft murmur, no thrill and no step-up. (A: Papillary rupture has a soft murmur, no thrill and no step-up.) (C: Free wall rupture causes tamponade.) (D: RV infarction has no murmur or step-up.) (E: Aneurysm develops weeks later without shunt.) Source: Ch 0286, Table 286-3"
+  },
+  {
+   "q": "A 74-year-old woman with a first anterior STEMI presented 20 hours after symptom onset and wasn't reperfused. On day 4 she suddenly loses consciousness with pulseless electrical activity. Bedside echo shows a pericardial effusion with echogenic clot. Which complication is most likely?",
+   "options": [
+    "Ventricular septal rupture",
+    "Papillary muscle rupture",
+    "Rupture of the ventricular free wall",
+    "Pulmonary embolism",
+    "Primary ventricular fibrillation"
+   ],
+   "answer": 2,
+   "explain": "Free wall rupture (bimodal: <24 hours and days 3–5) presents with syncope, sudden death or EMD/PEA. Echo shows effusion with clot or tamponade. Fibrinolysis doesn't reduce the risk; primary PCI may. (A: VSR causes a murmur and shunt.) (B: Papillary rupture causes acute MR.) (D: PE doesn't cause a pericardial effusion with clot.) (E: Primary VF doesn't cause tamponade.) Source: Ch 0286, Table 286-3"
+  },
+  {
+   "q": "A 59-year-old man had a large anterior STEMI treated with PCI 3 days ago. Echocardiography shows an apical akinetic segment with a mobile LV thrombus. Which of the following is the most appropriate management?",
+   "options": [
+    "Aspirin alone",
+    "Repeat echocardiogram in 1 year",
+    "Thrombectomy surgery",
+    "Therapeutic anticoagulation, with oral anticoagulant therapy for about 3–6 months (with his antiplatelet regimen)",
+    "Fibrinolytic therapy"
+   ],
+   "answer": 3,
+   "explain": "With an LV thrombus after STEMI, full anticoagulation is indicated, followed by oral anticoagulation for at least 3 months (3–6 months is reasonable), weighed against bleeding risk with concomitant antiplatelets. (A: Aspirin is inadequate for LV thrombus.) (B: Observation risks embolism.) (C: Surgery isn't indicated.) (E: Lytics aren't indicated.) Source: Ch 0286, Antithrombotic Agents; Thromboembolism"
+  },
+  {
+   "q": "On day 2 after an inferior STEMI, a 63-year-old man has sharp chest pain that radiates to both trapezius ridges and worsens when lying down. A pericardial friction rub is heard, and ECG shows no new ischemic changes. Which of the following is the most appropriate management?",
+   "options": [
+    "Urgent coronary angiography",
+    "Increase heparin to full therapeutic dose",
+    "Prednisone 1 mg/kg",
+    "Ibuprofen 800 mg three times daily",
+    "High-dose aspirin"
+   ],
+   "answer": 4,
+   "explain": "Early post-MI pericarditis is managed with aspirin (650 mg four times daily). Pain radiating to the trapezius distinguishes it from ischemia. Anticoagulants should be avoided because of tamponade risk. (A: There's no recurrent ischemia.) (B: Anticoagulants risk tamponade.) (C: Steroids and non-aspirin NSAIDs impair infarct healing and increase rupture risk.) (D: Steroids and non-aspirin NSAIDs impair infarct healing and increase rupture risk.) Source: Ch 0286, Pericarditis; Limitation of Infarct Size"
+  },
+  {
+   "q": "During tenecteplase infusion for an inferior STEMI, a 55-year-old man's chest pain resolves and the monitor shows a wide-complex regular rhythm at 76/min. Blood pressure is 124/78 mm Hg, and he is asymptomatic. Which of the following is the most appropriate management?",
+   "options": [
+    "Observation",
+    "IV amiodarone bolus",
+    "Synchronized cardioversion",
+    "IV lidocaine",
+    "Temporary transvenous pacing"
+   ],
+   "answer": 0,
+   "explain": "Accelerated idioventricular rhythm (60–100 bpm) often appears transiently at reperfusion. It's benign, rarely degenerates and doesn't need treatment. Aggressive treatment can cause complete heart block. (B: Unnecessary and potentially harmful.) (C: Unnecessary and potentially harmful.) (D: Unnecessary and potentially harmful.) (E: Unnecessary and potentially harmful.) Source: Ch 0286, Accelerated Idioventricular Rhythm"
+  },
+  {
+   "q": "A 54-year-old man develops ventricular fibrillation 3 hours after the onset of an anterior STEMI and is successfully defibrillated. He undergoes primary PCI. At discharge, LVEF is 50%, with no heart failure and no further arrhythmias. Which recommendation regarding an ICD is most appropriate?",
+   "options": [
+    "ICD before discharge",
+    "Wearable defibrillator for life",
+    "No ICD; standard post-MI therapy, since primary VF within 48 hours carries a good long-term prognosis",
+    "Electrophysiology study, then ICD if VF is inducible",
+    "Prophylactic oral amiodarone indefinitely"
+   ],
+   "answer": 2,
+   "explain": "Primary VF in the first 48 hours, without HF, shock, BBB or aneurysm, raises in-hospital mortality but long-term survival is excellent. With an LVEF of 50%, ICD criteria aren't met. Late VT/VF (after 48 hours) warrants ICD consideration. (A: Not indicated.) (B: Not indicated.) (D: Not indicated.) (E: Not indicated.) Source: Ch 0286, Ventricular Tachycardia and Fibrillation; Fig 286-6"
+  },
+  {
+   "q": "A 66-year-old man with diabetes is recovering from an anterior STEMI. LVEF is 35% and he has mild heart failure. He takes aspirin, ticagrelor, a high-intensity statin, metoprolol and lisinopril. Creatinine is 1.3 mg/dL and potassium 4.4 mEq/L. Which additional medication reduces mortality in this patient?",
+   "options": [
+    "Digoxin",
+    "Amlodipine",
+    "Long-term IV nitroglycerin",
+    "Eplerenone",
+    "Prophylactic amiodarone"
+   ],
+   "answer": 3,
+   "explain": "Long-term MRA (eplerenone or spironolactone) is indicated after STEMI in patients on an ACEi with LVEF ≤40% and either symptomatic HF or diabetes, without significant renal dysfunction (creatinine ≥2.5 men/≥2.0 women) or hyperkalemia (K ≥5.0). (A: Digoxin's benefit is unimpressive.) (B: CCBs have no role.) (C: IV nitroglycerin isn't long-term therapy.) (E: Prophylactic antiarrhythmics aren't recommended.) Source: Ch 0286, Inhibition of the Renin-Angiotensin-Aldosterone System"
+  },
+  {
+   "q": "A 69-year-old man with an anterior STEMI and cardiogenic shock is taken for emergency PCI. Angiography shows an occluded proximal LAD (culprit) and severe stenoses in the RCA and circumflex. Which PCI strategy is recommended during the initial procedure?",
+   "options": [
+    "PCI of all three vessels during the index procedure",
+    "No PCI; refer for CABG in 6 weeks",
+    "Fibrinolysis instead of PCI",
+    "PCI of the RCA only",
+    "Culprit-only PCI of the LAD"
+   ],
+   "answer": 4,
+   "explain": "In cardiogenic shock, routine PCI of nonculprit arteries during the initial procedure is contraindicated (more death and severe renal failure). Without shock, complete revascularization is beneficial. (A: Multivessel PCI in shock increases death and renal failure.) (B: The culprit needs immediate reperfusion.) (C: PCI is preferred in shock.) (D: The RCA isn't the culprit.) Source: Ch 0286, Primary Percutaneous Coronary Intervention"
+  },
+  {
+   "q": "A 64-year-old man on day 1 after an inferior STEMI has frequent unifocal PVCs and short runs of three beats. He is hemodynamically stable. Potassium is 3.4 mEq/L and magnesium 1.5 mg/dL. Which of the following is the most appropriate management?",
+   "options": [
+    "Prophylactic IV lidocaine infusion",
+    "Replete potassium (to ~4.5) and magnesium, and continue the beta blocker",
+    "Oral flecainide",
+    "Immediate ICD placement",
+    "IV procainamide"
+   ],
+   "answer": 1,
+   "explain": "PVCs after STEMI don't need antiarrhythmic drugs. Prophylactic lidocaine or oral agents increase mortality. β-blockers suppress ectopy and prevent VF, and potassium (~4.5 mmol/L) and magnesium (~2.0 mmol/L) should be repleted. (A: Prophylactic antiarrhythmics increase mortality.) (C: Prophylactic antiarrhythmics increase mortality.) (D: An ICD isn't indicated.) (E: Prophylactic antiarrhythmics increase mortality.) Source: Ch 0286, Ventricular Premature Beats"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0288-hypertension",
+ "name": "Hypertension (Harrison Ch 288)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 288: Hypertension.",
+ "chapter": "Cardiology",
+ "flashcards": [
+  {
+   "front": "ACC/AHA BP categories?",
+   "back": "Normal <120/<80; elevated 120–129/<80; stage 1 130–139 or 80–89; stage 2 ≥140 or ≥90"
+  },
+  {
+   "front": "How many readings to diagnose hypertension?",
+   "back": "Average of ≥2 readings on ≥2 visits"
+  },
+  {
+   "front": "Key BP measurement technique points?",
+   "back": "No caffeine/smoking/exercise 30 min, rest 3–5 min, back supported, feet flat, arm at heart level, correct cuff, no talking"
+  },
+  {
+   "front": "White coat vs masked hypertension?",
+   "back": "White coat: high office/normal out-of-office (low risk, lifestyle); masked: normal office/high out-of-office (high risk, treat)"
+  },
+  {
+   "front": "Home BP thresholds?",
+   "back": "Same as office: hypertension ≥130/80; control <130/80"
+  },
+  {
+   "front": "ABPM equivalents of office 130/80?",
+   "back": "Daytime 130/80, nighttime 110/65, 24-h 125/75"
+  },
+  {
+   "front": "Significance of nondipping?",
+   "back": "Higher CVD risk; more common in Black adults"
+  },
+  {
+   "front": "Initial labs for new hypertension?",
+   "back": "CBC, Na/K/Ca, creatinine/eGFR, lipids, HbA1c, TSH, UA + UACR, ECG"
+  },
+  {
+   "front": "Clues to secondary hypertension?",
+   "back": "Resistant HTN, abrupt worsening, disproportionate target organ damage, unprovoked hypokalemia, proteinuria"
+  },
+  {
+   "front": "Most common secondary cause of hypertension?",
+   "back": "Obstructive sleep apnea (CPAP has little BP effect)"
+  },
+  {
+   "front": "Medications/substances that raise BP?",
+   "back": "NSAIDs, decongestants, OCPs, steroids, amphetamines, VEGF inhibitors, antidepressants, cocaine, licorice, ephedra, St. John's wort"
+  },
+  {
+   "front": "Primary aldosteronism screen and confirm?",
+   "back": "Aldosterone/renin ratio + CT → saline suppression/captopril test → adrenal vein sampling (gold standard)"
+  },
+  {
+   "front": "Primary aldosteronism causes and treatment?",
+   "back": "Bilateral hyperplasia 60–70% → MRA; unilateral adenoma 30–40% → adrenalectomy"
+  },
+  {
+   "front": "Atherosclerotic renovascular HTN treatment?",
+   "back": "Medical therapy incl. RAAS blockers (stenting/surgery not better)"
+  },
+  {
+   "front": "Fibromuscular dysplasia features and treatment?",
+   "back": "Young white women, abrupt HTN, distal beaded lesions, often bilateral → angioplasty (often curative)"
+  },
+  {
+   "front": "Gold standard test for renovascular disease?",
+   "back": "Renal (digital subtraction) angiography; >70% stenosis significant"
+  },
+  {
+   "front": "Hypertensive disorders of pregnancy?",
+   "back": "Chronic, gestational (>20 wk), preeclampsia/eclampsia (HELLP), chronic + superimposed preeclampsia"
+  },
+  {
+   "front": "Antihypertensives in pregnancy?",
+   "back": "Labetalol, nifedipine, methyldopa (hydralazine); never ACEi/ARB"
+  },
+  {
+   "front": "Pheochromocytoma clues and workup?",
+   "back": "Ages 30–50, paroxysmal HTN, sweating, headache; catecholamines/metanephrines + imaging"
+  },
+  {
+   "front": "Coarctation clue?",
+   "back": "Delayed/diminished femoral pulses, interscapular murmur, LVH"
+  },
+  {
+   "front": "Who with stage 1 HTN gets drugs?",
+   "back": "CVD, ASCVD ≥10%, age ≥65, diabetes, or CKD"
+  },
+  {
+   "front": "Stage 1 low-risk management?",
+   "back": "Nonpharmacologic therapy, reassess 3–6 months; drug if not <130/80 by ~6 months"
+  },
+  {
+   "front": "DASH diet effect?",
+   "back": "~5 mmHg SBP reduction in hypertensives"
+  },
+  {
+   "front": "BP effect of weight loss?",
+   "back": "~1 mmHg per kg"
+  },
+  {
+   "front": "Sodium goal and effect?",
+   "back": "<1500–2300 mg/d; ~5.5 mmHg per 2300 mg reduction"
+  },
+  {
+   "front": "Salt substitute trial result?",
+   "back": "25% potassium salt substitute ↓ stroke 14%, CVD, mortality"
+  },
+  {
+   "front": "Potassium supplementation contraindications?",
+   "back": "Hyperkalemia, advanced CKD, K-sparing diuretics, RAAS inhibitors, MRAs"
+  },
+  {
+   "front": "Exercise recommendation for BP?",
+   "back": "≥150 min/week aerobic ± resistance (~5–7 mmHg)"
+  },
+  {
+   "front": "Alcohol limits for BP?",
+   "back": "≤2 drinks/day men, ≤1 women"
+  },
+  {
+   "front": "First-step antihypertensive classes?",
+   "back": "Thiazide-like diuretics, dihydropyridine CCBs, ACEi or ARB"
+  },
+  {
+   "front": "Why are β-blockers not first-line for HTN?",
+   "back": "Inferior in head-to-head trials, especially stroke; atenolol not recommended"
+  },
+  {
+   "front": "CCB vs diuretic outcomes?",
+   "back": "CCB good for stroke, worse for HF prevention; diuretics best overall"
+  },
+  {
+   "front": "Preferred thiazide-type diuretic?",
+   "back": "Chlorthalidone or indapamide (long-acting) over HCTZ"
+  },
+  {
+   "front": "Thiazide side effects?",
+   "back": "Hypokalemia, hyponatremia, hypercalcemia, hyperuricemia, hyperglycemia, dyslipidemia"
+  },
+  {
+   "front": "Thiazide bonus effect in women?",
+   "back": "Reduced fracture risk"
+  },
+  {
+   "front": "Recommended initial drug approach?",
+   "back": "Low-dose two-drug single-pill combination (diuretic or CCB + ACEi/ARB), especially Black adults or SBP >20 above goal"
+  },
+  {
+   "front": "BP target in most adults?",
+   "back": "<130/80 (SBP <130 in community-dwelling older adults)"
+  },
+  {
+   "front": "Resistant hypertension definition?",
+   "back": "≥130/80 on 3 drugs including a diuretic, or needing ≥4 drugs"
+  },
+  {
+   "front": "Resistant hypertension stepwise approach?",
+   "back": "Exclude measurement error, white coat, nonadherence, OSA, drugs, secondary causes → chlorthalidone full dose → add spironolactone → vasodilator → specialist"
+  },
+  {
+   "front": "Renal denervation indication?",
+   "back": "True resistant HTN with office SBP ≥160"
+  },
+  {
+   "front": "Antihypertensive in CKD?",
+   "back": "ACEi/ARB + diuretic (chlorthalidone works even stage 4); no dual RAAS blockade"
+  },
+  {
+   "front": "Why clonidine is rarely used?",
+   "back": "Sedation, dry mouth, rebound hypertensive crisis on withdrawal"
+  },
+  {
+   "front": "Hypertensive urgency management?",
+   "back": "Asymptomatic severe HTN → start/intensify oral therapy outpatient"
+  },
+  {
+   "front": "Hypertensive emergency management?",
+   "back": "IV nicardipine, nitroprusside, or labetalol in monitored setting; reduce, not normalize"
+  },
+  {
+   "front": "Nicardipine and labetalol contraindications?",
+   "back": "Nicardipine: severe AS; labetalol: asthma/COPD, bradycardia, AV block"
+  },
+  {
+   "front": "Emergencies needing especially rapid BP control?",
+   "back": "Aortic dissection, eclampsia/severe preeclampsia, pheochromocytoma crisis"
+  },
+  {
+   "front": "Most effective intervention to improve HTN control?",
+   "back": "Team-based care (nonphysician prescribing with algorithms, home BP)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 47-year-old man has an average blood pressure of 134/86 mm Hg from properly performed readings on two separate visits. How is his blood pressure classified under ACC/AHA criteria?",
+   "options": [
+    "Stage 1 hypertension",
+    "Elevated blood pressure",
+    "Normal blood pressure",
+    "Stage 2 hypertension",
+    "Isolated diastolic prehypertension"
+   ],
+   "answer": 0,
+   "explain": "Stage 1 hypertension is SBP 130–139 or DBP 80–89 mm Hg. When the readings fall into different categories, the higher category is used. (B: Elevated is 120–129 with DBP <80.) (C: Normal is <120/<80.) (D: Stage 2 is ≥140 or ≥90.) (E: Not a current category.) Source: Ch 0288, Table 288-1; Definition of Hypertension"
+  },
+  {
+   "q": "A 41-year-old woman without diabetes, CKD or cardiovascular disease has an average blood pressure of 136/84 mm Hg on repeated accurate measurements. Her 10-year ASCVD risk is 3%. Which of the following is the most appropriate management?",
+   "options": [
+    "Start chlorthalidone and lisinopril",
+    "Nonpharmacologic therapy (DASH diet, sodium reduction, exercise, weight loss) and reassess in 3–6 months",
+    "Start atenolol",
+    "No intervention; recheck in 5 years",
+    "Ambulatory monitoring every 3 months"
+   ],
+   "answer": 1,
+   "explain": "Stage 1 hypertension without CVD and with 10-year ASCVD risk <10% is managed with active nonpharmacologic therapy and reassessed in 3–6 months. A drug may be reasonable if BP stays ≥130/80 after about 6 months. (A: Drugs are for high-risk stage 1 or stage 2.) (C: Atenolol isn't recommended.) (D: Doing nothing is wrong for stage 1.) (E: Routine repeated ABPM isn't the approach.) Source: Ch 0288, Prevention and Treatment of Primary Hypertension; Fig 288-3"
+  },
+  {
+   "q": "A 58-year-old man with hypertension develops a persistent dry cough 2 months after starting lisinopril. His blood pressure is controlled. Which of the following is the most appropriate change?",
+   "options": [
+    "Add a cough suppressant and continue lisinopril",
+    "Switch to another ACE inhibitor",
+    "Switch to an angiotensin receptor blocker",
+    "Add an ARB to lisinopril",
+    "Switch to atenolol"
+   ],
+   "answer": 2,
+   "explain": "The most common troublesome side effect of ACE inhibitors is dry cough. It usually resolves quickly with a switch to an equivalent dose of an ARB. (A: Continuing an ACEi keeps the cough.) (B: Another ACEi keeps the cough.) (D: ACEi plus ARB is not to be combined.) (E: β-blockers aren't first-line.) Source: Ch 0288, Choice of Antihypertensive Drug Classes"
+  },
+  {
+   "q": "A 52-year-old woman has office blood pressures of 148/92 mm Hg and 146/94 mm Hg at two visits. Validated home readings over a week average 122/76 mm Hg, and 24-hour ambulatory monitoring confirms normal values. She has no target organ damage. Which of the following is the most appropriate management?",
+   "options": [
+    "Start amlodipine",
+    "Start two-drug combination therapy",
+    "Renal artery Doppler ultrasound",
+    "Lifestyle measures and periodic out-of-office monitoring for progression to sustained hypertension",
+    "Repeat office readings only, ignoring home values"
+   ],
+   "answer": 3,
+   "explain": "White coat hypertension (high office, normal out-of-office BP) carries a CV risk profile closer to normotension. It's best managed nonpharmacologically with monitoring for transition to sustained hypertension. (A: Drug therapy isn't indicated.) (B: Drug therapy isn't indicated.) (C: Nothing suggests renovascular disease.) (E: Out-of-office readings are essential.) Source: Ch 0288, Out-of-Office Blood Pressure Measurement"
+  },
+  {
+   "q": "A 49-year-old man has blood pressure of 162/98 mm Hg despite adherence to chlorthalidone, amlodipine and losartan at full doses. Serum potassium is 3.1 mEq/L off supplements. He doesn't take NSAIDs. Which screening test is most appropriate?",
+   "options": [
+    "24-hour urine metanephrines",
+    "Renal angiography",
+    "Overnight dexamethasone suppression test",
+    "Echocardiogram for coarctation",
+    "Plasma aldosterone-to-renin ratio"
+   ],
+   "answer": 4,
+   "explain": "Resistant hypertension with unprovoked hypokalemia suggests primary aldosteronism. Screen with the plasma aldosterone/renin ratio (plus CT), confirm with saline suppression or captopril testing, and use adrenal vein sampling as the gold standard. (A: Metanephrines are for pheochromocytoma.) (B: Renal angiography is for renovascular disease.) (C: Dexamethasone suppression is for Cushing.) (D: Nothing suggests coarctation.) Source: Ch 0288, Primary Aldosteronism; Table 288-3"
+  },
+  {
+   "q": "A 28-year-old woman develops new hypertension (164/102 mm Hg) over a few months. She has no family history of hypertension. An abdominal bruit is heard, and CT angiography shows a \"string-of-beads\" appearance of the mid-to-distal right renal artery. Which treatment is most likely to cure or substantially improve her hypertension?",
+   "options": [
+    "Percutaneous transluminal renal angioplasty",
+    "Lifelong ACE inhibitor alone",
+    "Nephrectomy",
+    "Spironolactone",
+    "Renal denervation"
+   ],
+   "answer": 0,
+   "explain": "Fibromuscular dysplasia (young women, abrupt-onset hypertension, distal \"sawtooth\" or beaded lesions) often responds to percutaneous transluminal angioplasty with cure or marked improvement. Recognizing FMD is the key goal of a renovascular workup. (B: Angioplasty can cure FMD.) (C: Surgery isn't first-line.) (D: Spironolactone doesn't address FMD.) (E: Denervation is for resistant essential hypertension.) Source: Ch 0288, Renovascular Hypertension"
+  },
+  {
+   "q": "A 74-year-old man with diabetes, peripheral arterial disease and prior MI has gradually worsening hypertension and a creatinine rise from 1.2 to 1.6 mg/dL over 2 years. Imaging shows 75% ostial atherosclerotic stenosis of the left renal artery. Which management is most appropriate?",
+   "options": [
+    "Renal artery stenting",
+    "Surgical renal bypass",
+    "Nephrectomy of the left kidney",
+    "Optimal medical therapy, including a RAAS blocker, risk factor control and close monitoring",
+    "Renal vein renin sampling to guide surgery"
+   ],
+   "answer": 3,
+   "explain": "Randomized trials found no BP or renal benefit from angioplasty, stenting or surgery over medical care in atherosclerotic renovascular hypertension. Manage with lifestyle and antihypertensive drugs, including RAAS blockers. (A: Revascularization offers no advantage.) (B: Revascularization offers no advantage.) (C: Nephrectomy isn't indicated.) (E: Renal vein renin sampling is rarely used (unreliable).) Source: Ch 0288, Renovascular Hypertension"
+  },
+  {
+   "q": "A 31-year-old woman with chronic hypertension controlled on lisinopril tells you she is planning a pregnancy in the next few months. Which medication change is most appropriate?",
+   "options": [
+    "Continue lisinopril until pregnancy is confirmed, then stop",
+    "Switch to losartan",
+    "Switch to labetalol or long-acting nifedipine",
+    "Switch to spironolactone",
+    "Stop all antihypertensives"
+   ],
+   "answer": 2,
+   "explain": "ACE inhibitors and ARBs are teratogenic and shouldn't be used in pregnancy or planned pregnancy. Labetalol, nifedipine and methyldopa are recommended as safe first-line agents. (A: Exposure in early pregnancy risks fetal harm.) (B: ARBs are also contraindicated.) (D: Spironolactone isn't a recommended pregnancy agent.) (E: Uncontrolled hypertension is harmful.) Source: Ch 0288, Hypertensive Disorders of Pregnancy; Sex"
+  },
+  {
+   "q": "A 63-year-old man has a blood pressure of 148/90 mm Hg on chlorthalidone 25 mg, amlodipine 10 mg and lisinopril 40 mg as a single-pill regimen with confirmed adherence. Home readings confirm the elevation. Sleep apnea and interfering drugs have been excluded, and screening for secondary causes is negative. Potassium is 4.1 mEq/L and eGFR 72 mL/min. Which of the following is the most appropriate next step?",
+   "options": [
+    "Add hydrochlorothiazide",
+    "Add losartan",
+    "Renal denervation as the next step",
+    "Add spironolactone",
+    "Add atenolol"
+   ],
+   "answer": 3,
+   "explain": "After excluding pseudo-resistance, white coat effect, nonadherence and secondary causes, and with a long-acting diuretic at full dose, add an MRA such as spironolactone as the fourth drug. (A: Two thiazides add nothing.) (B: ACEi plus ARB increases hyperkalemia without benefit.) (C: Renal denervation is for true resistant hypertension with office SBP ≥160, after medical options.) (E: β-blockers aren't preferred.) Source: Ch 0288, Resistant Hypertension; Fig 288-5"
+  },
+  {
+   "q": "A 66-year-old woman is found to have a blood pressure of 192/108 mm Hg at a routine visit after running out of her medications 2 weeks ago. She is asymptomatic, with a normal neurologic examination, ECG, urinalysis and creatinine. Which of the following is the most appropriate management?",
+   "options": [
+    "Admit to the ICU for an IV nicardipine infusion",
+    "Restart or intensify oral antihypertensive therapy as an outpatient, with close follow-up",
+    "Sublingual nifedipine in the office",
+    "IV labetalol in the emergency department to normalize BP within 1 hour",
+    "Head CT"
+   ],
+   "answer": 1,
+   "explain": "Very high BP without acute end-organ damage is hypertensive urgency. It's treated by starting, restarting or intensifying oral therapy as an outpatient. (A: IV therapy is for emergencies.) (C: Rapid lowering is harmful.) (D: Rapid lowering is harmful, and IV therapy is for emergencies.) (E: There are no neurologic findings to image.) Source: Ch 0288, Hypertensive Urgencies and Emergencies"
+  },
+  {
+   "q": "A 55-year-old man presents with severe headache, vomiting, confusion and blurred vision. Blood pressure is 228/134 mm Hg, and funduscopy shows papilledema. Head CT shows no hemorrhage. Which of the following is the most appropriate initial management?",
+   "options": [
+    "Oral amlodipine and discharge",
+    "Rapid normalization of BP to 120/80 mm Hg within 30 minutes",
+    "Oral clonidine loading",
+    "Observe until neurology consultation",
+    "IV nicardipine in a monitored setting, aiming to reduce rather than immediately normalize BP"
+   ],
+   "answer": 4,
+   "explain": "Hypertensive encephalopathy is a hypertensive emergency needing supervised IV therapy, such as nicardipine, nitroprusside or labetalol. Reduce BP rather than normalizing it immediately, then transition to oral agents. (A: Oral therapy is for urgencies.) (B: Rapid normalization risks hypoperfusion.) (C: Oral therapy is for urgencies.) (D: Delay is dangerous.) Source: Ch 0288, Hypertensive Urgencies and Emergencies"
+  },
+  {
+   "q": "A 52-year-old Black woman with newly diagnosed hypertension has an average blood pressure of 158/96 mm Hg. She has no diabetes, CKD or heart failure. Which initial drug regimen is most appropriate in addition to lifestyle changes?",
+   "options": [
+    "A two-drug single-pill combination, such as a thiazide-like diuretic or CCB with an ACE inhibitor or ARB",
+    "Atenolol monotherapy",
+    "Hydralazine monotherapy",
+    "Lisinopril plus losartan",
+    "Doxazosin monotherapy"
+   ],
+   "answer": 0,
+   "explain": "Initial low-dose two-drug combination therapy (diuretic or CCB plus ACEi/ARB, preferably as a single pill) is recommended for most patients, especially Black adults and those whose SBP is >20 mm Hg above goal. Diuretics and CCBs are especially effective in Black patients. (B: Atenolol is less cardioprotective.) (C: Vasodilators are later-step agents.) (D: ACEi plus ARB shouldn't be combined.) (E: α-blockers are later-step agents.) Source: Ch 0288, Choice of Antihypertensive Drug Classes; Fig 288-4; Race/Ethnicity"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0290-deep-venous-thrombosis-and-pulmonary-thromboembolism",
+ "name": "Deep-Venous Thrombosis and Pulmonary Thromboembolism (Harrison Ch 290)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 290: Deep-Venous Thrombosis and Pulmonary Thromboembolism.",
+ "chapter": "Cardiology",
+ "flashcards": [
+  {
+   "front": "Most common inherited thrombophilias?",
+   "back": "Factor V Leiden (APC resistance) and prothrombin gene mutation (autosomal dominant)"
+  },
+  {
+   "front": "Antiphospholipid syndrome thrombosis and anticoagulant?",
+   "back": "Venous and arterial; warfarin (not DOACs), often lifelong"
+  },
+  {
+   "front": "Clinical VTE risk factors?",
+   "back": "Cancer, obesity, smoking, surgery, trauma, pregnancy, postpartum 6–12 wk, estrogens, long-haul travel, immobility, inflammatory disease"
+  },
+  {
+   "front": "PE classification?",
+   "back": "Massive (hypotension, 5–10%), submassive (RV dysfunction + normal BP, 20–25%), low-risk (65–75%)"
+  },
+  {
+   "front": "Most common symptom of PE?",
+   "back": "Unexplained dyspnea"
+  },
+  {
+   "front": "DVT mimics?",
+   "back": "Ruptured Baker cyst (sudden severe calf pain), cellulitis (fever/chills), muscle strain, venous insufficiency"
+  },
+  {
+   "front": "May-Thurner syndrome?",
+   "back": "Right iliac artery compresses left iliac vein → recurrent left leg swelling/DVT in young women"
+  },
+  {
+   "front": "Pulmonary infarction implies?",
+   "back": "Small peripheral PE (very painful, pleuritic)"
+  },
+  {
+   "front": "Nonthrombotic emboli?",
+   "back": "Fat (fractures), tumor, marrow, air, cement, talc (IDU), amniotic fluid"
+  },
+  {
+   "front": "Wells DVT score cutoffs?",
+   "back": "Low ≤0, moderate 1–2, high ≥3 (−2 if alternative diagnosis as likely)"
+  },
+  {
+   "front": "Wells PE score major items?",
+   "back": "DVT signs 3, alternative less likely 3, HR >100 1.5, immobilization/surgery 1.5, prior VTE 1.5, hemoptysis 1, cancer 1; >4 high"
+  },
+  {
+   "front": "When to use D-dimer?",
+   "back": "Low DVT or low/moderate PE likelihood; normal → no imaging; skip if high likelihood"
+  },
+  {
+   "front": "D-dimer limitations?",
+   "back": "Nonspecific (MI, pneumonia, sepsis, cancer, post-op, pregnancy); rarely useful in inpatients"
+  },
+  {
+   "front": "Age-adjusted D-dimer?",
+   "back": "Age × 10 ng/mL for >50 with low/intermediate PE probability; not for DVT"
+  },
+  {
+   "front": "ECG findings in PE?",
+   "back": "Sinus tachycardia; T inversion V1–V4 (most common); S1Q3T3 (specific, insensitive)"
+  },
+  {
+   "front": "CXR signs of PE?",
+   "back": "Westermark (oligemia), Hampton hump (pleural wedge/infarction), Palla (enlarged right descending PA)"
+  },
+  {
+   "front": "Ultrasound criterion for DVT?",
+   "back": "Loss of vein compressibility"
+  },
+  {
+   "front": "Principal imaging test for PE?",
+   "back": "CT pulmonary angiography"
+  },
+  {
+   "front": "CT prognostic sign in PE?",
+   "back": "RV/LV ratio >1 → higher 30-day mortality"
+  },
+  {
+   "front": "When to use V/Q scan?",
+   "back": "Contrast allergy or renal failure; high probability = ≥2 segmental perfusion defects with normal ventilation"
+  },
+  {
+   "front": "Echo role in suspected PE?",
+   "back": "Not diagnostic; excludes mimics (MI, tamponade, dissection); McConnell sign"
+  },
+  {
+   "front": "McConnell sign?",
+   "back": "RV free wall hypokinesis with normal/hyperkinetic apex"
+  },
+  {
+   "front": "Which DOACs need parenteral lead-in?",
+   "back": "Dabigatran and edoxaban (5 days parenteral first)"
+  },
+  {
+   "front": "Rivaroxaban VTE dosing?",
+   "back": "15 mg bid × 3 weeks, then 20 mg daily with dinner"
+  },
+  {
+   "front": "Apixaban VTE dosing?",
+   "back": "10 mg bid × 1 week, then 5 mg bid"
+  },
+  {
+   "front": "Warfarin bridging rule?",
+   "back": "Parenteral ≥5 days and until 2 therapeutic INRs ≥1 day apart"
+  },
+  {
+   "front": "UFH dosing for VTE?",
+   "back": "80 U/kg bolus, 18 U/kg/h; aPTT 60–80 s (anti-Xa 0.3–0.7)"
+  },
+  {
+   "front": "Anticoagulants for HIT?",
+   "back": "Argatroban (hepatic), bivalirudin (renal), fondaparinux"
+  },
+  {
+   "front": "DOAC contraindications?",
+   "back": "Pregnancy, breastfeeding, APS; uncertain in ESKD/cirrhosis"
+  },
+  {
+   "front": "Reversal agents?",
+   "back": "Heparin → protamine; dabigatran → idarucizumab; anti-Xa → andexanet alfa or PCC"
+  },
+  {
+   "front": "Cancer-associated VTE treatment?",
+   "back": "LMWH or DOAC (avoid DOAC in GI cancer); continue until cancer-free"
+  },
+  {
+   "front": "Recurrence risk after stopping anticoagulation?",
+   "back": "Low <3%/yr (major surgery/trauma); intermediate 3–8% (minor surgery, illness, estrogen, travel, no risk factor); high >8% (active cancer, APS)"
+  },
+  {
+   "front": "ESC 2019 duration guidance?",
+   "back": "Extended anticoagulation for first PE with no risk factor, persistent risk factor, or minor transient risk factor"
+  },
+  {
+   "front": "Compression stockings after DVT?",
+   "back": "Relieve symptoms; don't prevent postthrombotic syndrome"
+  },
+  {
+   "front": "Catheter-directed thrombolysis for DVT (ATTRACT)?",
+   "back": "No overall reduction in postthrombotic syndrome; possible benefit in iliofemoral DVT"
+  },
+  {
+   "front": "Massive PE management?",
+   "back": "Limited fluids (500 mL), norepinephrine + dobutamine, systemic tPA 100 mg/2 h, or catheter/surgical embolectomy, ECMO"
+  },
+  {
+   "front": "Bleeding risk with systemic lytics in PE?",
+   "back": "Major ~10%, ICH 2–3%"
+  },
+  {
+   "front": "Submassive PE management?",
+   "back": "Anticoagulate and monitor; advanced therapy if deterioration, clot in transit, severe/persistent RV strain, low output"
+  },
+  {
+   "front": "IVC filter indications?",
+   "back": "Active bleeding precluding anticoagulation; recurrent VTE despite anticoagulation; retrievable preferred"
+  },
+  {
+   "front": "CTEPH incidence and treatment?",
+   "back": "~2% of PE; pulmonary thromboendarterectomy (potentially curative); inoperable → vasodilators, balloon angioplasty"
+  },
+  {
+   "front": "Follow-up for PE with initial pulmonary hypertension?",
+   "back": "Repeat echo at ~6 weeks and 6 months"
+  },
+  {
+   "front": "Inpatient VTE prophylaxis?",
+   "back": "UFH 5000 U bid–tid, enoxaparin 40 mg daily, fondaparinux 2.5 mg; mechanical if anticoagulation contraindicated"
+  },
+  {
+   "front": "Orthopedic surgery VTE prophylaxis options?",
+   "back": "Aspirin 81 bid, rivaroxaban 10, apixaban 2.5 bid, dabigatran, warfarin INR 2, LMWH, fondaparinux"
+  },
+  {
+   "front": "Ambulatory cancer VTE prophylaxis?",
+   "back": "Apixaban or rivaroxaban up to 6 months in high-risk patients starting chemotherapy"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 34-year-old woman has 2 days of mild pleuritic chest pain after a viral illness. Heart rate is 88/min, oxygen saturation 98%, and she has no leg symptoms, hemoptysis, cancer or prior VTE. An alternative diagnosis seems at least as likely as PE. Her Wells PE score is low. Which of the following is the most appropriate next step?",
+   "options": [
+    "D-dimer, with no imaging if the result is normal",
+    "CT pulmonary angiography",
+    "V/Q scan",
+    "Empirical anticoagulation for 3 months",
+    "Lower extremity venous ultrasound"
+   ],
+   "answer": 0,
+   "explain": "Patients with low-to-moderate clinical likelihood of PE should have D-dimer testing first. If it's normal, no imaging is needed. D-dimer sensitivity exceeds 95%. (B: Imaging is for high probability or a positive D-dimer.) (C: Imaging is for high probability or a positive D-dimer.) (D: Empirical treatment isn't indicated.) (E: Leg ultrasound isn't the first test here.) Source: Ch 0290, Clinical Evaluation; Blood Tests; Fig 290-10"
+  },
+  {
+   "q": "A 72-year-old man presents with mild dyspnea. His clinical probability of PE is intermediate. D-dimer is 650 ng/mL (conventional upper limit 500 ng/mL). Which interpretation is most appropriate?",
+   "options": [
+    "The D-dimer is positive and CT pulmonary angiography is required",
+    "D-dimer can't be used in patients over 70",
+    "The D-dimer is below his age-adjusted cutoff (720 ng/mL), so PE is excluded without imaging",
+    "He should be anticoagulated empirically",
+    "A repeat D-dimer is needed in 24 hours"
+   ],
+   "answer": 2,
+   "explain": "For patients over 50 with low or intermediate clinical probability of PE, the age-adjusted D-dimer cutoff is age × 10 ng/mL (720 for a 72-year-old). A value of 650 rules out PE and reduces CT use. (A: The value is below his age-adjusted cutoff.) (B: The age adjustment exists precisely for older patients.) (D: There's no indication to anticoagulate.) (E: Repeating the test adds nothing.) Source: Ch 0290, Blood Tests"
+  },
+  {
+   "q": "A 58-year-old woman has sudden dyspnea and pleuritic pain 10 days after a total knee replacement. Heart rate is 112/min, and she has unilateral calf swelling. Her Wells PE score is 7.5. Which of the following is the most appropriate next step?",
+   "options": [
+    "D-dimer",
+    "CT pulmonary angiography",
+    "Echocardiogram",
+    "Chest radiograph only",
+    "Reassurance and physical therapy"
+   ],
+   "answer": 1,
+   "explain": "With high clinical likelihood of PE (Wells >4), skip D-dimer and go straight to imaging. CT pulmonary angiography is the principal test. (A: A negative D-dimer can't exclude PE at high pretest probability.) (C: Echo isn't diagnostic.) (D: A CXR alone isn't diagnostic.) (E: Reassurance is dangerous.) Source: Ch 0290, Clinical Evaluation; Chest CT"
+  },
+  {
+   "q": "A 66-year-old man with suspected PE has stage 4 CKD (eGFR 22 mL/min) and a history of anaphylaxis to iodinated contrast. His chest radiograph is normal. Which imaging test is most appropriate?",
+   "options": [
+    "CT pulmonary angiography with premedication",
+    "Invasive pulmonary angiography",
+    "Transthoracic echocardiogram alone",
+    "MR pulmonary angiography to exclude small segmental PE",
+    "Ventilation-perfusion lung scan"
+   ],
+   "answer": 4,
+   "explain": "V/Q scanning is the second-line test, used mainly when IV contrast can't be given. A high-probability scan (≥2 segmental perfusion defects with normal ventilation) is ~90% certain, and a normal scan essentially excludes PE. (A: Contrast risks anaphylaxis and nephrotoxicity.) (B: Contrast risks anaphylaxis and nephrotoxicity.) (C: Echo isn't diagnostic.) (D: MR misses segmental and subsegmental PE.) Source: Ch 0290, Lung Scanning; Fig 290-14"
+  },
+  {
+   "q": "A 61-year-old woman has syncope and dyspnea. Blood pressure is 76/48 mm Hg despite 500 mL of saline, and she is on norepinephrine. CT shows bilateral main pulmonary artery emboli with RV dilation. She has no contraindications to fibrinolysis. Which of the following is the most appropriate management?",
+   "options": [
+    "Anticoagulation with LMWH alone",
+    "IVC filter",
+    "3 liters of IV saline",
+    "Systemic alteplase 100 mg over 2 hours with anticoagulation",
+    "Oral rivaroxaban"
+   ],
+   "answer": 3,
+   "explain": "Massive PE with hypotension warrants systemic fibrinolysis with alteplase 100 mg over 2 hours, plus anticoagulation and pressor/inotropic support. Catheter-directed therapy, embolectomy or ECMO are alternatives when needed. (A: Anticoagulation alone isn't enough for massive PE.) (B: A filter doesn't treat the existing clot.) (C: Excess fluid worsens RV failure.) (E: Oral therapy isn't enough for massive PE.) Source: Ch 0290, Management of Massive PE; Fibrinolysis"
+  },
+  {
+   "q": "A 55-year-old man with acute PE has a blood pressure of 128/80 mm Hg, an RV/LV ratio of 1.2 on CT, and a mildly elevated troponin. He is comfortable on room air. Which of the following is the most appropriate initial management?",
+   "options": [
+    "Systemic full-dose alteplase immediately",
+    "Outpatient apixaban and discharge today",
+    "Anticoagulation with close monitoring, reserving advanced therapy for clinical deterioration",
+    "Surgical embolectomy",
+    "IVC filter plus anticoagulation"
+   ],
+   "answer": 2,
+   "explain": "Submassive (intermediate-risk) PE has RV dysfunction with normal BP. Thrombolysis is controversial; anticoagulate and monitor, considering advanced therapy for lack of improvement, deterioration, clot in transit, severe or persistent RV strain, or low output. (A: Routine lytics aren't indicated here.) (B: Early discharge is inappropriate given RV dysfunction.) (D: Not indicated now.) (E: Not indicated now.) Source: Ch 0290, Risk Stratification; Fibrinolysis"
+  },
+  {
+   "q": "A 45-year-old woman with a newly diagnosed DVT and no renal impairment is to start a direct oral anticoagulant without parenteral heparin. Which regimen is appropriate?",
+   "options": [
+    "Dabigatran 150 mg twice daily from day 1",
+    "Edoxaban 60 mg daily from day 1",
+    "Warfarin alone, targeting INR 2–3",
+    "Rivaroxaban 20 mg once daily from day 1",
+    "Apixaban 10 mg twice daily for 1 week, then 5 mg twice daily"
+   ],
+   "answer": 4,
+   "explain": "Rivaroxaban (15 mg twice daily for 3 weeks, then 20 mg daily) and apixaban (10 mg twice daily for 1 week, then 5 mg twice daily) can be used as oral monotherapy from the start. Dabigatran and edoxaban require 5 days of parenteral anticoagulation first. (A: Dabigatran needs a parenteral lead-in.) (B: Edoxaban needs a parenteral lead-in.) (C: Warfarin alone needs parenteral overlap.) (D: Rivaroxaban starts at 15 mg twice daily, not 20 mg daily.) Source: Ch 0290, Anticoagulation; Table 290-4"
+  },
+  {
+   "q": "A 64-year-old man with metastatic gastric adenocarcinoma on chemotherapy develops a proximal DVT. Which anticoagulant strategy is most appropriate?",
+   "options": [
+    "LMWH, continued while the cancer remains active",
+    "Apixaban for 3 months only",
+    "Aspirin",
+    "Warfarin for 6 weeks",
+    "IVC filter alone"
+   ],
+   "answer": 0,
+   "explain": "For cancer-associated VTE, use LMWH monotherapy or a DOAC in the absence of GI cancer, with extended anticoagulation until the patient is cancer-free. With gastric cancer, LMWH is preferred. (B: DOACs are avoided in GI cancer and 3 months is too short.) (C: Aspirin is inadequate.) (D: Six weeks is too short.) (E: A filter isn't treatment.) Source: Ch 0290, Cancer and Venous Thromboembolism"
+  },
+  {
+   "q": "A 38-year-old woman has a second unprovoked DVT. Testing shows persistently positive lupus anticoagulant and high-titer anticardiolipin antibodies, consistent with antiphospholipid syndrome. Which long-term anticoagulant is recommended?",
+   "options": [
+    "Rivaroxaban",
+    "Warfarin",
+    "Apixaban",
+    "Aspirin alone",
+    "Dabigatran"
+   ],
+   "answer": 1,
+   "explain": "Warfarin, not DOACs, is standard treatment for antiphospholipid syndrome, which often warrants lifelong anticoagulation. (A: DOACs aren't recommended in APS.) (C: DOACs aren't recommended in APS.) (D: Aspirin is inadequate.) (E: DOACs aren't recommended in APS.) Source: Ch 0290, Direct Oral Anticoagulants; Prothrombotic States"
+  },
+  {
+   "q": "A 70-year-old man has an acute proximal DVT and a small PE 5 days after an intracerebral hemorrhage. Which of the following is the most appropriate management?",
+   "options": [
+    "Full-dose heparin infusion",
+    "Systemic thrombolysis",
+    "Apixaban at reduced dose",
+    "Retrievable IVC filter",
+    "Observation without intervention"
+   ],
+   "answer": 3,
+   "explain": "The two principal indications for an IVC filter are active bleeding that precludes anticoagulation (here a recent intracerebral hemorrhage) and recurrent VTE despite intensive anticoagulation. A retrievable filter is preferred. (A: Anticoagulation is contraindicated.) (B: Lytics are contraindicated.) (C: Anticoagulation at any dose is contraindicated.) (E: Untreated proximal DVT with PE is dangerous.) Source: Ch 0290, Inferior Vena Cava Filters"
+  },
+  {
+   "q": "A 30-year-old woman at 18 weeks' gestation is diagnosed with a left femoral DVT. Which anticoagulant is most appropriate?",
+   "options": [
+    "Rivaroxaban",
+    "Apixaban",
+    "Low-molecular-weight heparin",
+    "Dabigatran",
+    "Aspirin"
+   ],
+   "answer": 2,
+   "explain": "DOACs shouldn't be prescribed in pregnancy or breastfeeding. LMWH (no monitoring needed) is the appropriate choice. (A: Contraindicated in pregnancy.) (B: Contraindicated in pregnancy.) (D: Contraindicated in pregnancy.) (E: Aspirin is inadequate.) Source: Ch 0290, Direct Oral Anticoagulants; Low-Molecular-Weight Heparins"
+  },
+  {
+   "q": "A 59-year-old woman treated for acute PE 8 months ago has progressive exertional dyspnea. Echocardiography shows elevated pulmonary artery pressure that has worsened since her echo at 6 weeks. V/Q scan shows multiple mismatched segmental defects, and right heart catheterization confirms pulmonary hypertension. Her disease is surgically accessible. Which treatment can potentially cure her condition?",
+   "options": [
+    "Lifelong sildenafil alone",
+    "Systemic thrombolysis",
+    "IVC filter",
+    "Increasing the anticoagulant dose",
+    "Pulmonary thromboendarterectomy"
+   ],
+   "answer": 4,
+   "explain": "CTEPH develops in about 2% of PE patients. Those limited by dyspnea should be considered for pulmonary thromboendarterectomy, which can markedly reduce and sometimes cure pulmonary hypertension. Inoperable patients get vasodilators and balloon angioplasty. (A: Vasodilators are for inoperable disease.) (B: Lytics don't treat organized chronic clot.) (C: A filter doesn't treat CTEPH.) (D: Increasing anticoagulation doesn't treat CTEPH.) Source: Ch 0290, Pulmonary Thromboendarterectomy"
+  }
+ ]
+},
 ];
