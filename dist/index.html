@@ -508,6 +508,38 @@ select{appearance:none;font-family:'Inter',sans-serif;font-size:13.5px;font-weig
 .meter-fill.crit{background:var(--red)}
 .meter-fill.na{background:var(--ink-faint);opacity:.3}
 .meter-label{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--ink-soft)}
+.plan-box{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:18px 20px;box-shadow:var(--shadow);margin-bottom:14px}
+.plan-label{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-faint);font-weight:700;margin-bottom:10px}
+.plan-setup .controls{margin-bottom:12px}
+.plan-summary{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;font-size:13px;color:var(--ink-soft);margin-bottom:14px}
+.plan-summary b{color:var(--ink)}
+.plan-pace{font-weight:600}
+.plan-pace.ok{color:var(--teal)}
+.plan-pace.behind{color:var(--red)}
+.plan-today{border-left:4px solid var(--red)}
+.plan-item{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.plan-item:last-child{border-bottom:none}
+.plan-item input[type=checkbox]{width:18px;height:18px;accent-color:var(--teal);cursor:pointer}
+.plan-item .pi-title{font-weight:600;font-size:14px}
+.plan-item .pi-sub{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--ink-faint);margin-top:3px}
+.plan-item.done .pi-title{color:var(--ink-faint);text-decoration:line-through}
+.plan-item .pi-actions{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.plan-item .pi-actions .btn{padding:6px 10px;font-size:12px}
+.plan-days{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
+.plan-day{background:var(--paper-2);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px}
+.plan-day .pd-date{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-faint);font-weight:700;margin-bottom:6px}
+.plan-day ul{margin:0;padding-left:16px;font-size:12.5px;line-height:1.55}
+.plan-empty{font-size:13.5px;color:var(--ink-soft)}
+.prog-sys{border:1px solid var(--line);border-radius:var(--r);background:var(--paper);margin-bottom:10px}
+.prog-sys summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:12px 16px;flex-wrap:wrap}
+.prog-sys summary::-webkit-details-marker{display:none}
+.prog-sys summary .prog-chapter-name{margin:0}
+.prog-sys .prog-sys-body{padding:0 16px 8px}
+.prog-row.h{grid-template-columns:1fr 110px 110px 110px}
+.prog-row .name a{color:var(--ink);text-decoration:none}
+.prog-row .name a:hover{color:var(--red);text-decoration:underline}
+.prog-row .name .chnum{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--ink-faint);margin-right:6px}
+@media (max-width:640px){.prog-row.h{grid-template-columns:1fr 1fr 1fr}.prog-row.h .name{grid-column:1/-1}.plan-item{grid-template-columns:auto 1fr}.plan-item .pi-actions{grid-column:1/-1;justify-content:flex-start}}
 .focus-box{margin-top:22px;display:flex;align-items:center;gap:14px;flex-wrap:wrap;background:var(--paper-2);
   border:1px solid var(--line);border-radius:var(--r);padding:16px 18px}
 .focus-box .txt{flex:1;min-width:220px;font-size:13.5px;color:var(--ink-soft)}
@@ -704,15 +736,23 @@ footer .mono{font-size:11px}
   <div class="view" id="view-progress">
     <section>
       <div class="sec-head">
-        <div class="sec-title">Your progress</div>
-        <div class="sec-note">Mastery and quiz accuracy, per chapter and per topic — stored on this device.</div>
+        <div class="sec-title">Daily plan</div>
+        <div class="sec-note">Pick the subjects you want to work on and how many Harrison chapters a day. The plan rolls forward if you fall behind; you can change it any time.</div>
+      </div>
+      <div id="planHost"></div>
+    </section>
+    <section>
+      <div class="sec-head">
+        <div class="sec-title">Your Harrison's progress</div>
+        <div class="sec-note">Coverage, flashcard mastery and quiz accuracy for each Harrison chapter, grouped by subject. Stored on this device.</div>
       </div>
       <div class="stat-strip" id="progStats"></div>
-      <div id="progChapters"></div>
-      <div class="focus-box" id="progFocus" style="display:none">
+      <div class="focus-box" id="progFocus" style="display:none;margin:0 0 18px">
         <div class="txt" id="progFocusTxt"></div>
-        <button class="btn red" id="progFocusBtn">Quiz weakest topics →</button>
+        <button class="btn red" id="progFocusBtn">Quiz weakest chapters →</button>
       </div>
+      <div id="progChapters"></div>
+      <div class="sec-note" id="progOldNote" style="margin-top:12px"></div>
     </section>
     <section>
       <div class="sec-head">
@@ -52208,10 +52248,11 @@ function renderRecommended(){
   var ranked=recommendationRanking();
   if(!ranked.length){sec.style.display='none';return}
   sec.style.display='';
-  var pick=ranked[recSkip%ranked.length],t=pick.t,c=pick.c;
+  var planT=recSkip===0?planNextTopic():null;
+  var pick=planT?{t:planT,c:topicCoverage(planT)}:ranked[recSkip%ranked.length],t=pick.t,c=pick.c;
   var ref=hvData().filter(function(r){return r.tid===t.id})[0];
   var title=t.name.replace(/\s*\(Harrison Ch \d+\)\s*$/,'');
-  var why=c.pct===0?'You haven\'t started this chapter yet.':
+  var why=planT?'Next up in today\'s study plan.':c.pct===0?'You haven\'t started this chapter yet.':
     (c.pct>=100?'You\'ve seen every card and question here. Time for a review round.':'This is one of your least-covered chapters so far.');
   var tidJs=t.id.replace(/'/g,"\\'");
   host.innerHTML='<div class="rec-card">'+
@@ -52982,58 +53023,191 @@ function dueForReviewCount(){
   return {due:due,total:total};
 }
 function renderProgress(){
-  var cardsKnown=0,cardsTotal=0,quizCorrect=0,quizTotal=0;
+  renderPlan();
   var main=mainTopics();
+  var cardsKnown=0,cardsTotal=0,quizCorrect=0,quizTotal=0,started=0,covSum=0;
   main.forEach(function(t){
     cardsTotal+=t.flashcards.length;
     cardsKnown+=t.flashcards.reduce(function(s,c,i){var p=progress.cards[cardKey(t.id,i)];return s+(p&&p.known?1:0)},0);
     var s=progress.topicStats[t.id];
     if(s){quizCorrect+=s.correct;quizTotal+=s.total}
+    var c=topicCoverage(t);covSum+=c.pct;if(c.seen+c.answered>0)started++;
   });
   var fcPct=cardsTotal?Math.round(cardsKnown/cardsTotal*100):0;
   var qPct=quizTotal?Math.round(quizCorrect/quizTotal*100):null;
+  var covPct=main.length?Math.round(covSum/main.length):0;
   var due=dueForReviewCount();
   var cardsDue=cardDueCount(main.reduce(function(a,t){t.flashcards.forEach(function(c,i){if(!isHidden('flashcard',t.id,i))a.push({tid:t.id,i:i})});return a},[]));
   el('progStats').innerHTML=
+    '<div class="stat-tile"><div class="n">'+started+' / '+main.length+'</div><div class="l">Harrison chapters started</div></div>'+
+    '<div class="stat-tile"><div class="n">'+covPct+'%</div><div class="l">Average coverage · cards seen + questions answered</div></div>'+
     '<div class="stat-tile"><div class="n">'+fcPct+'%</div><div class="l">Flashcards known · '+cardsKnown+' / '+cardsTotal+'</div></div>'+
     '<div class="stat-tile"><div class="n">'+(qPct===null?'—':qPct+'%')+'</div><div class="l">Quiz accuracy · '+quizCorrect+' / '+quizTotal+' answered</div></div>'+
-    '<div class="stat-tile"><div class="n">'+main.filter(function(t){return progress.topicStats[t.id]}).length+' / '+main.length+'</div><div class="l">Topics quizzed</div></div>'+
-    '<div class="stat-tile"><div class="n">'+due.due+'</div><div class="l">Quiz Qs due · new, wrong, or low-confidence</div></div>'+
-    '<div class="stat-tile"><div class="n">'+cardsDue+' / '+cardsTotal+'</div><div class="l">Flashcards due for review now</div></div>';
+    '<div class="stat-tile"><div class="n">'+cardsDue+'</div><div class="l">Flashcards due · '+due.due+' quiz Qs due</div></div>';
 
   var host=el('progChapters');host.innerHTML='';
   var allRows=[];
-  var groups=[{list:main,chapters:MAIN_CHAPTERS,old:false}];
-  var oldList=oldTopics().filter(function(t){return progress.topicStats[t.id]||t.flashcards.some(function(c,i){return progress.cards[cardKey(t.id,i)]})});
-  if(oldList.length)groups.push({list:oldList,chapters:chaptersOf(oldList),old:true});
-  groups.forEach(function(grp){grp.chapters.forEach(function(chapter){
-    var chapTopics=grp.list.filter(function(t){return t.chapter===chapter});
-    var rows=chapTopics.map(function(t){return {t:t,fc:topicMasteryPct(t),q:topicQuizPct(t)}});
-    rows.sort(function(a,b){var av=a.q===null?101:a.q,bv=b.q===null?101:b.q;return av-bv});
-    if(!grp.old)rows.forEach(function(r){allRows.push(r)});
-    var cFc=chapTopics.length?Math.round(rows.reduce(function(s,r){return s+(r.fc||0)},0)/rows.length):0;
+  MAIN_CHAPTERS.forEach(function(subject){
+    var list=main.filter(function(t){return t.chapter===subject}).sort(function(a,b){return harrisonNum(a)-harrisonNum(b)});
+    if(!list.length)return;
+    var rows=list.map(function(t){return {t:t,cov:topicCoverage(t).pct,fc:topicMasteryPct(t),q:topicQuizPct(t)}});
+    rows.forEach(function(r){allRows.push(r)});
+    var sCov=Math.round(rows.reduce(function(s,r){return s+r.cov},0)/rows.length);
+    var nStarted=rows.filter(function(r){return r.cov>0}).length;
     var attempted=rows.filter(function(r){return r.q!==null});
-    var cQ=attempted.length?Math.round(attempted.reduce(function(s,r){return s+r.q},0)/attempted.length):null;
-    var block=document.createElement('div');block.className='prog-chapter';
-    var rowsHtml=rows.map(function(r){
-      return '<div class="prog-row"><div class="name">'+r.t.name+'</div>'+meter(r.fc,'Cards')+meter(r.q,'Quiz')+'</div>';
-    }).join('');
-    block.innerHTML='<div class="prog-chapter-name">'+(grp.old?'Old · ':'')+chapter+'</div>'+
-      '<div class="prog-chapter-sub">Avg cards known '+cFc+'% · avg quiz accuracy '+(cQ===null?'—':cQ+'%')+'</div>'+
-      rowsHtml;
-    host.appendChild(block);
-  });});
+    var sQ=attempted.length?Math.round(attempted.reduce(function(s,r){return s+r.q},0)/attempted.length):null;
+    var d=document.createElement('details');d.className='prog-sys';
+    d.innerHTML='<summary><span class="prog-chapter-name">'+esc(subject)+'</span>'+
+      '<span class="prog-chapter-sub" style="margin:0">'+nStarted+' / '+rows.length+' chapters started · coverage '+sCov+'% · quiz '+(sQ===null?'—':sQ+'%')+'</span></summary>'+
+      '<div class="prog-sys-body">'+rows.map(function(r){
+        var num=harrisonNum(r.t),title=r.t.name.replace(/\s*\(Harrison Ch \d+\)\s*$/,'');
+        var hasRef=hvData().some(function(x){return x.tid===r.t.id});
+        var nameHtml='<span class="chnum">Ch '+num+'</span>'+(hasRef?'<a href="#" onclick="hvOpen('+num+');return false">'+esc(title)+'</a>':esc(title));
+        return '<div class="prog-row h"><div class="name">'+nameHtml+'</div>'+meter(r.cov,'Covered')+meter(r.fc,'Cards')+meter(r.q,'Quiz')+'</div>';
+      }).join('')+'</div>';
+    host.appendChild(d);
+  });
 
   var weak=allRows.filter(function(r){return r.q!==null}).sort(function(a,b){return a.q-b.q}).slice(0,3);
   var focusBox=el('progFocus');
   if(weak.length){
     focusBox.style.display='flex';
-    el('progFocusTxt').innerHTML='Weakest so far: '+weak.map(function(r){return '<b>'+r.t.name+'</b> ('+r.q+'%)'}).join(', ');
+    el('progFocusTxt').innerHTML='Weakest so far: '+weak.map(function(r){return '<b>'+esc(r.t.name.replace(/\s*\(Harrison Ch \d+\)\s*$/,''))+'</b> ('+r.q+'%)'}).join(', ');
     el('progFocusBtn').onclick=function(){startQuiz({ids:weak.map(function(r){return r.t.id})})};
   }else{
     focusBox.style.display='none';
   }
+  var oldActive=oldTopics().filter(function(t){return progress.topicStats[t.id]||t.flashcards.some(function(c,i){return progress.cards[cardKey(t.id,i)]})}).length;
+  el('progOldNote').innerHTML=oldActive?'You also have activity on '+oldActive+' old lecture-based topic'+(oldActive>1?'s':'')+'. They aren\'t counted here; see <a href="#" class="inline-link" onclick="switchView(\'legacy\');return false">Old Topics</a>.':'';
   renderFlagsList();
+}
+
+/* ====== DAILY PLAN ======
+   Stored in progress.plan (so it's included in export/import and cleared by Reset):
+   {subjects:[...], perDay:n, start:'YYYY-MM-DD', done:{tid:'YYYY-MM-DD'}}.
+   The chapter order is derived live: Harrison topics in the chosen subjects, by Harrison
+   chapter number. Today's list = chapters ticked off today + the next undone chapters up
+   to perDay; later days take the remaining undone chapters perDay at a time, so the plan
+   rolls forward when a day is missed. */
+var planEditing=false;
+function ymd(d){d=d||new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+function ymdToDate(s){var p=s.split('-');return new Date(+p[0],+p[1]-1,+p[2])}
+function addDays(d,n){var x=new Date(d.getFullYear(),d.getMonth(),d.getDate()+n);return x}
+function fmtDay(d){return d.toLocaleDateString(undefined,{weekday:'short',month:'short',day:'numeric'})}
+function planOrder(plan){
+  return mainTopics().filter(function(t){return plan.subjects.indexOf(t.chapter)>=0})
+    .sort(function(a,b){return harrisonNum(a)-harrisonNum(b)});
+}
+function planSchedule(plan){
+  var today=ymd(),order=planOrder(plan),done=plan.done||{};
+  var doneToday=order.filter(function(t){return done[t.id]===today});
+  var undone=order.filter(function(t){return !done[t.id]});
+  var slots=Math.max(0,plan.perDay-doneToday.length);
+  var todayList=doneToday.concat(undone.slice(0,slots));
+  var rest=undone.slice(slots),days=[];
+  for(var i=0;i<rest.length;i+=plan.perDay)days.push(rest.slice(i,i+plan.perDay));
+  var doneCount=order.filter(function(t){return done[t.id]}).length;
+  var elapsed=Math.max(0,Math.round((ymdToDate(today)-ymdToDate(plan.start))/86400000));
+  var expected=Math.min(order.length,elapsed*plan.perDay);   // chapters that should be done before today
+  var doneBeforeToday=doneCount-doneToday.length;
+  return {order:order,today:todayList,days:days,doneCount:doneCount,behind:Math.max(0,expected-doneBeforeToday)};
+}
+function planDefaults(){
+  var p=progress.plan;
+  return {subjects:p?p.subjects.slice():MAIN_CHAPTERS.slice(),perDay:p?p.perDay:2};
+}
+function renderPlan(){
+  var host=el('planHost');if(!host)return;
+  var plan=progress.plan;
+  if(!plan||planEditing){renderPlanSetup(host);return}
+  var s=planSchedule(plan);
+  if(!s.order.length){host.innerHTML='<div class="plan-box plan-empty">No Harrison chapters match your subjects yet. <button class="btn" onclick="planEditing=true;renderPlan()">Edit plan</button></div>';return}
+  var remainingDays=s.days.length+(s.today.some(function(t){return !plan.done[t.id]})?1:0);
+  var finish=remainingDays?fmtDay(addDays(new Date(),Math.max(0,remainingDays-1))):'done';
+  var pace=s.behind>0?'<span class="plan-pace behind">'+s.behind+' chapter'+(s.behind>1?'s':'')+' behind pace</span>':'<span class="plan-pace ok">On track</span>';
+  var html='<div class="plan-summary"><span><b>'+s.doneCount+' / '+s.order.length+'</b> chapters done</span>'+
+    '<span><b>'+plan.perDay+'</b> per day</span><span>'+esc(plan.subjects.join(', '))+'</span>'+
+    '<span>Finish: <b>'+finish+'</b></span>'+pace+
+    '<span style="margin-left:auto;display:flex;gap:8px">'+
+      '<div class="select-wrap"><select id="planPerDayQuick" onchange="planSetPerDay(this.value)" aria-label="Chapters per day">'+perDayOptions(plan.perDay)+'</select></div>'+
+      '<button class="btn" onclick="planEditing=true;renderPlan()">Edit plan</button></span></div>';
+  html+='<div class="plan-box plan-today"><div class="plan-label">Today · '+fmtDay(new Date())+'</div>';
+  if(!s.today.length){
+    html+='<div class="plan-empty">You\'ve finished every chapter in this plan. Add subjects or start a review round.</div>';
+  }else{
+    var allDone=s.today.every(function(t){return plan.done[t.id]});
+    if(allDone)html+='<div class="plan-empty" style="margin-bottom:6px">Today\'s chapters are done. Nice work. Tomorrow\'s are below.</div>';
+    html+=s.today.map(planItemHtml).join('');
+  }
+  html+='</div>';
+  if(s.days.length){
+    html+='<div class="plan-label" style="margin-top:6px">Coming up</div><div class="plan-days">'+
+      s.days.slice(0,6).map(function(day,i){
+        return '<div class="plan-day"><div class="pd-date">'+fmtDay(addDays(new Date(),i+1))+'</div><ul>'+
+          day.map(function(t){return '<li>Ch '+harrisonNum(t)+' · '+esc(t.name.replace(/\s*\(Harrison Ch \d+\)\s*$/,''))+'</li>'}).join('')+'</ul></div>';
+      }).join('')+
+      (s.days.length>6?'<div class="plan-day"><div class="pd-date">And then</div><div class="plan-empty">'+(s.days.length-6)+' more day'+(s.days.length-6>1?'s':'')+' · '+s.days.slice(6).reduce(function(n,d){return n+d.length},0)+' chapters</div></div>':'')+
+    '</div>';
+  }
+  host.innerHTML=html;
+}
+function perDayOptions(sel){
+  var o='';for(var i=1;i<=8;i++)o+='<option value="'+i+'"'+(i===+sel?' selected':'')+'>'+i+' chapter'+(i>1?'s':'')+' / day</option>';return o;
+}
+function planItemHtml(t){
+  var plan=progress.plan,done=!!plan.done[t.id],c=topicCoverage(t),num=harrisonNum(t);
+  var tid=t.id.replace(/'/g,"\\'");
+  var hasRef=hvData().some(function(x){return x.tid===t.id});
+  return '<div class="plan-item'+(done?' done':'')+'">'+
+    '<input type="checkbox"'+(done?' checked':'')+' onchange="planToggleDone(\''+tid+'\',this.checked)" aria-label="Mark chapter done">'+
+    '<div><div class="pi-title">Ch '+num+' · '+esc(t.name.replace(/\s*\(Harrison Ch \d+\)\s*$/,''))+'</div>'+
+      '<div class="pi-sub">'+esc(t.chapter)+' · '+c.pct+'% covered · '+c.seen+'/'+c.cards+' cards · '+c.answered+'/'+c.qs+' Q</div></div>'+
+    '<div class="pi-actions">'+(hasRef?'<button class="btn" onclick="hvOpen('+num+')">Read</button>':'')+
+      '<button class="btn" onclick="openTopicFlash(\''+tid+'\')">Cards</button>'+
+      '<button class="btn red" onclick="startQuiz(\''+tid+'\')">Quiz</button></div>'+
+  '</div>';
+}
+function renderPlanSetup(host){
+  var d=planDefaults(),editing=!!progress.plan;
+  var counts={};mainTopics().forEach(function(t){counts[t.chapter]=(counts[t.chapter]||0)+1});
+  host.innerHTML='<div class="plan-box plan-setup">'+
+    '<div class="plan-label">'+(editing?'Edit your plan':'Create a study plan')+'</div>'+
+    '<div class="sec-note" style="margin-bottom:8px">Subjects</div>'+
+    '<div class="mix-chapters" id="planSubjects" style="margin-bottom:14px">'+MAIN_CHAPTERS.map(function(ch){
+      return '<label class="mix-chip"><input type="checkbox" value="'+escAttr(ch)+'"'+(d.subjects.indexOf(ch)>=0?' checked':'')+'> '+esc(ch)+' <span class="mono" style="color:var(--ink-faint)">'+(counts[ch]||0)+'</span></label>';
+    }).join('')+'</div>'+
+    '<div class="controls" style="margin-bottom:0">'+
+      '<div class="select-wrap"><select id="planPerDay">'+perDayOptions(d.perDay)+'</select></div>'+
+      '<button class="btn red" onclick="planSave()">'+(editing?'Save changes':'Create plan')+'</button>'+
+      (editing?'<button class="btn" onclick="planEditing=false;renderPlan()">Cancel</button>'+
+        '<button class="btn" style="margin-left:auto" onclick="planDelete()">Delete plan</button>':'')+
+    '</div>'+
+    (editing?'<div class="sec-note" style="margin-top:10px">Chapters you\'ve already ticked off stay done.</div>':'')+
+  '</div>';
+}
+function planSave(){
+  var subjects=Array.prototype.slice.call(document.querySelectorAll('#planSubjects input:checked')).map(function(c){return c.value});
+  if(!subjects.length){alert('Pick at least one subject.');return}
+  var perDay=+el('planPerDay').value||1;
+  if(progress.plan){progress.plan.subjects=subjects;progress.plan.perDay=perDay}
+  else progress.plan={subjects:subjects,perDay:perDay,start:ymd(),done:{}};
+  planEditing=false;saveProgress();renderPlan();renderRecommended();
+}
+function planSetPerDay(v){if(!progress.plan)return;progress.plan.perDay=+v||1;saveProgress();renderPlan();renderRecommended()}
+function planToggleDone(tid,on){
+  if(!progress.plan)return;
+  if(on)progress.plan.done[tid]=ymd();else delete progress.plan.done[tid];
+  saveProgress();renderPlan();renderRecommended();
+}
+function planDelete(){
+  if(!confirm('Delete your study plan? Your flashcard and quiz progress is kept.'))return;
+  delete progress.plan;planEditing=false;saveProgress();renderPlan();renderRecommended();
+}
+/* First undone chapter in today's plan, or null. Used by the Overview recommendation. */
+function planNextTopic(){
+  if(!progress.plan)return null;
+  var s=planSchedule(progress.plan);
+  return s.today.filter(function(t){return !progress.plan.done[t.id]})[0]||null;
 }
 
 /* ====== PROGRESS BACKUP (export/import) ====== */
