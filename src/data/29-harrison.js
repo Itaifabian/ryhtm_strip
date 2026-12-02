@@ -34270,4 +34270,2346 @@ const HARRISON_TOPICS = [
   }
  ]
 },
+{
+ "id": "harrison-ch0334-diseases-of-the-esophagus",
+ "name": "Diseases of the Esophagus (Harrison Ch 334)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 334: Diseases of the Esophagus.",
+ "chapter": "Gastroenterology",
+ "flashcards": [
+  {
+   "front": "Dysphagia to solids and liquids suggests?",
+   "back": "Motility disorder (e.g., achalasia)"
+  },
+  {
+   "front": "Solid-only dysphagia suggests?",
+   "back": "Mechanical obstruction: stricture, ring, web, tumor"
+  },
+  {
+   "front": "Odynophagia suggests?",
+   "back": "Pill or infectious esophagitis (more than reflux)"
+  },
+  {
+   "front": "Most common cause of esophageal chest pain?",
+   "back": "GERD"
+  },
+  {
+   "front": "Most common hiatal hernia type?",
+   "back": "Type I sliding (~95%) → GERD"
+  },
+  {
+   "front": "Paraesophageal hernia risks?",
+   "back": "Gastric volvulus, strangulation → repair large/symptomatic"
+  },
+  {
+   "front": "Schatzki ring?",
+   "back": "Distal ring <13 mm → episodic solid dysphagia, meat impaction; dilate"
+  },
+  {
+   "front": "Plummer-Vinson syndrome?",
+   "back": "Proximal esophageal web + iron-deficiency anemia (middle-aged women)"
+  },
+  {
+   "front": "Zenker diverticulum?",
+   "back": "False diverticulum above cricopharyngeus (Killian's triangle): dysphagia, halitosis, aspiration"
+  },
+  {
+   "front": "Zenker treatment?",
+   "back": "Diverticulectomy + cricopharyngeal myotomy, or endoscopic myotomy"
+  },
+  {
+   "front": "Esophageal adenocarcinoma risk factors?",
+   "back": "GERD, Barrett's; distal; white men"
+  },
+  {
+   "front": "Esophageal SCC risk factors?",
+   "back": "Smoking, alcohol, caustic injury, HPV, achalasia"
+  },
+  {
+   "front": "Dysphagia lusoria?",
+   "back": "Aberrant right subclavian artery compressing the esophagus"
+  },
+  {
+   "front": "Achalasia pathophysiology?",
+   "back": "Loss of myenteric ganglion cells → impaired LES relaxation, absent peristalsis"
+  },
+  {
+   "front": "Achalasia barium findings?",
+   "back": "Dilated esophagus, air-fluid level, bird's-beak taper"
+  },
+  {
+   "front": "Most sensitive test for achalasia?",
+   "back": "Esophageal manometry"
+  },
+  {
+   "front": "Why endoscopy in achalasia?",
+   "back": "Exclude pseudoachalasia (cardia/distal tumor, up to 5%)"
+  },
+  {
+   "front": "Pseudoachalasia clues?",
+   "back": "Older age, onset <1 year, weight loss"
+  },
+  {
+   "front": "Durable achalasia treatments?",
+   "back": "Pneumatic dilation, Heller myotomy + partial fundoplication, POEM"
+  },
+  {
+   "front": "Achalasia treatment for poor procedural candidates?",
+   "back": "Botulinum toxin (~2/3 respond ≥6 months)"
+  },
+  {
+   "front": "Common complication after POEM?",
+   "back": "GERD (treated medically)"
+  },
+  {
+   "front": "Major complication of pneumatic dilation?",
+   "back": "Perforation (0.5–5%)"
+  },
+  {
+   "front": "Long-term cancer risk in achalasia?",
+   "back": "Squamous cell carcinoma (~17×)"
+  },
+  {
+   "front": "Distal esophageal spasm vs achalasia?",
+   "back": "DES: normal LES relaxation, premature contractions; 'corkscrew'"
+  },
+  {
+   "front": "Initial management of typical GERD?",
+   "back": "Empiric acid suppression (PPI) + weight loss"
+  },
+  {
+   "front": "GERD symptoms needing evaluation first?",
+   "back": "Chest pain (exclude cardiac); dysphagia (endoscopy)"
+  },
+  {
+   "front": "Acid suppression potency for healing esophagitis?",
+   "back": "P-CAB > PPI > H2RA"
+  },
+  {
+   "front": "Nocturnal GERD advice?",
+   "back": "Elevate head of bed; avoid eating before bed"
+  },
+  {
+   "front": "PPI adverse effects?",
+   "back": "AIN, hypomagnesemia, ↓B12/iron, C. difficile"
+  },
+  {
+   "front": "Fundoplication downsides?",
+   "back": "Dysphagia, inability to belch, bloating, reoperation"
+  },
+  {
+   "front": "Barrett's esophagus definition?",
+   "back": "Salmon-colored mucosa with intestinal metaplasia"
+  },
+  {
+   "front": "Barrett's cancer risk?",
+   "back": "0.1–0.3%/year; highest in obese white men in 50s–60s"
+  },
+  {
+   "front": "Barrett's with high-grade dysplasia?",
+   "back": "Endoscopic mucosal ablation"
+  },
+  {
+   "front": "Zollinger-Ellison and esophagitis?",
+   "back": "Severe esophagitis in ~50%"
+  },
+  {
+   "front": "EoE endoscopy?",
+   "back": "Rings, linear furrows, white exudates, edema, strictures"
+  },
+  {
+   "front": "EoE histologic threshold?",
+   "back": "≥15 eosinophils/hpf"
+  },
+  {
+   "front": "EoE first-line therapies?",
+   "back": "PPI, swallowed topical steroids, empiric elimination diet"
+  },
+  {
+   "front": "FDA-approved biologic for EoE?",
+   "back": "Dupilumab (IL-4/IL-13)"
+  },
+  {
+   "front": "Role of allergy testing in EoE?",
+   "back": "Poor at identifying trigger foods"
+  },
+  {
+   "front": "Ulcer pattern: peptic vs infectious vs pill?",
+   "back": "Peptic few/distal; infectious many/punctate; pill single/deep near carina"
+  },
+  {
+   "front": "CD4 count for infectious esophagitis in HIV?",
+   "back": "Common <100; rare >200"
+  },
+  {
+   "front": "Candida esophagitis with thrush?",
+   "back": "Empiric fluconazole 400 mg then 200 mg/d for 7–14 d"
+  },
+  {
+   "front": "Candida esophagitis not improving?",
+   "back": "Endoscopy with biopsy"
+  },
+  {
+   "front": "HSV esophagitis biopsy site and findings?",
+   "back": "Ulcer edges: ground-glass nuclei, Cowdry A, giant cells"
+  },
+  {
+   "front": "CMV esophagitis appearance and biopsy site?",
+   "back": "Large serpiginous distal ulcers; biopsy ulcer base"
+  },
+  {
+   "front": "CMV esophagitis treatment?",
+   "back": "IV ganciclovir or valganciclovir for 3–6 weeks"
+  },
+  {
+   "front": "Boerhaave syndrome?",
+   "back": "Transmural rupture at GE junction after forceful vomiting"
+  },
+  {
+   "front": "Confirming esophageal perforation?",
+   "back": "Water-soluble contrast swallow, then thin barium (CT most sensitive for air)"
+  },
+  {
+   "front": "Perforation treatment?",
+   "back": "NG suction, NPO, IV antibiotics, surgical repair if noncontained"
+  },
+  {
+   "front": "Mallory-Weiss tear?",
+   "back": "Nontransmural GE-junction tear after retching → hematemesis; usually self-limited"
+  },
+  {
+   "front": "Caustic ingestion workup?",
+   "back": "Early endoscopy (no oral burns doesn't exclude injury); no steroids"
+  },
+  {
+   "front": "Common pill esophagitis culprits?",
+   "back": "Doxycycline/tetracycline, KCl, iron, NSAIDs, bisphosphonates, quinidine"
+  },
+  {
+   "front": "Where do pills lodge?",
+   "back": "Mid-esophagus near aortic arch/carina"
+  },
+  {
+   "front": "Food impaction with inability to swallow saliva?",
+   "back": "Urgent endoscopic removal; avoid meat tenderizer"
+  },
+  {
+   "front": "Scleroderma esophagus?",
+   "back": "Hypotensive LES + absent contractility → severe GERD"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 44-year-old woman has 2 years of progressive dysphagia to both solids and liquids, regurgitation of undigested food at night, and a 5-kg weight loss. Barium swallow shows a dilated esophagus with an air-fluid level and smooth distal tapering. Which test establishes the diagnosis, after endoscopy excludes a mass?",
+   "options": [
+    "Esophageal manometry",
+    "24-hour pH monitoring",
+    "Chest CT",
+    "Gastric emptying study",
+    "Repeat barium swallow in 6 months"
+   ],
+   "answer": 0,
+   "explain": "Achalasia is diagnosed by manometry showing impaired LES relaxation and absent peristalsis. Manometry is the most sensitive test. Endoscopy excludes pseudoachalasia. (B: Tests for reflux, not achalasia.) (C: Used only if pseudoachalasia is suspected.) (D: Wrong organ.) (E: Delays diagnosis.) Source: Ch 0334, Achalasia"
+  },
+  {
+   "q": "A 72-year-old man has 4 months of dysphagia to solids and liquids, an 11-kg weight loss, and a barium study showing a \"bird's beak\" distal esophagus. Manometry shows absent peristalsis with impaired LES relaxation. What is the most appropriate next step?",
+   "options": [
+    "Pneumatic dilation",
+    "Laparoscopic Heller myotomy",
+    "Botulinum toxin injection",
+    "Upper endoscopy, with CT or EUS if nondiagnostic, to exclude malignancy",
+    "POEM"
+   ],
+   "answer": 3,
+   "explain": "Pseudoachalasia from a cardia or distal tumor accounts for up to 5% of suspected cases. It is more likely with older age, onset under 1 year, and weight loss. Endoscopy is mandatory, with CT or EUS if suspicion persists. (A: Treating before excluding cancer is inappropriate.) (B: Treating before excluding cancer is inappropriate.) (C: Treating before excluding cancer is inappropriate.) (E: Treating before excluding cancer is inappropriate.) Source: Ch 0334, Achalasia"
+  },
+  {
+   "q": "A 38-year-old woman has manometrically confirmed achalasia and no malignancy on endoscopy. She is healthy and wants durable treatment. Which option is most appropriate?",
+   "options": [
+    "Long-term nifedipine before meals",
+    "POEM (or laparoscopic Heller myotomy, or pneumatic dilation)",
+    "Botulinum toxin every 6 months",
+    "High-dose PPI",
+    "Esophagectomy"
+   ],
+   "answer": 1,
+   "explain": "The durable treatments are pneumatic dilation and LES myotomy (laparoscopic Heller or POEM). POEM outperformed dilation at 2 and 5 years and was similar to Heller. (A: CCBs are weak, temporizing therapy.) (C: Botulinum toxin is temporizing.) (D: PPIs don't treat achalasia.) (E: Esophagectomy is for refractory end-stage disease.) Source: Ch 0334, Achalasia"
+  },
+  {
+   "q": "A 50-year-old obese man has heartburn and regurgitation after meals three times a week. He has no dysphagia, weight loss, bleeding, or anemia. What is the most appropriate initial management?",
+   "options": [
+    "Upper endoscopy before any therapy",
+    "Esophageal manometry",
+    "Laparoscopic fundoplication",
+    "24-hour pH-impedance study",
+    "Empiric PPI trial with weight loss advice"
+   ],
+   "answer": 4,
+   "explain": "Heartburn is so strongly associated with GERD that empirical acid suppression is accepted management. Weight loss is the most broadly applicable lifestyle advice. Evaluate those who don't respond or have alarm features. (A: Reserved for nonresponders or alarm features.) (B: Reserved for nonresponders or alarm features.) (C: Not first line.) (D: Reserved for nonresponders or alarm features.) Source: Ch 0334, Gastroesophageal Reflux Disease"
+  },
+  {
+   "q": "A 33-year-old man with asthma and allergic rhinitis presents with a meat bolus impaction, his third episode of food sticking. After endoscopic removal, the esophagus shows multiple concentric rings, linear furrows and white exudates. Biopsies show 40 eosinophils/hpf. Which is an appropriate first-line treatment?",
+   "options": [
+    "Systemic prednisone 1 mg/kg for 3 months",
+    "Allergy skin testing to guide a targeted diet",
+    "Swallowed topical budesonide or fluticasone",
+    "Aggressive dilation to 20 mm at the next endoscopy, without medical therapy",
+    "Fundoplication"
+   ],
+   "answer": 2,
+   "explain": "EoE (≥15 eos/hpf, rings, furrows, exudates, atopy, food impaction) is treated first line with a PPI, swallowed topical steroids, or an empiric elimination diet. (A: Systemic steroids aren't recommended.) (B: Allergy testing has poor accuracy for identifying triggers.) (D: Dilation needs caution and doesn't treat inflammation.) (E: Not indicated.) Source: Ch 0334, Eosinophilic Esophagitis"
+  },
+  {
+   "q": "A 41-year-old man with HIV (CD4 count 45/µL) has severe odynophagia and oral thrush. What is the most appropriate initial management?",
+   "options": [
+    "Upper endoscopy with biopsy before treatment",
+    "IV ganciclovir",
+    "Oral acyclovir",
+    "Empiric oral fluconazole",
+    "Topical nystatin only"
+   ],
+   "answer": 3,
+   "explain": "With thrush and esophageal symptoms, empiric fluconazole is appropriate. Persistent symptoms should prompt endoscopy with biopsy. (A: Endoscopy is for persistent symptoms.) (B: Treats CMV without evidence of it.) (C: Treats HSV without evidence of it.) (E: Topical therapy is inadequate for esophagitis.) Source: Ch 0334, Candida Esophagitis"
+  },
+  {
+   "q": "A 52-year-old kidney transplant recipient has odynophagia. Endoscopy shows several large, shallow, serpiginous ulcers in the distal esophagus surrounded by normal mucosa. Biopsy of the ulcer base shows large intranuclear inclusions. What is the most appropriate treatment?",
+   "options": [
+    "Fluconazole",
+    "Acyclovir 200 mg five times daily",
+    "PPI only",
+    "Thalidomide",
+    "Ganciclovir IV (or valganciclovir) until healing"
+   ],
+   "answer": 4,
+   "explain": "CMV esophagitis (large serpiginous distal ulcers, inclusions at the ulcer base) is treated with ganciclovir 5 mg/kg IV q12h or valganciclovir 900 mg q12h until healing (3–6 weeks). (A: For Candida.) (B: For HSV.) (C: Inadequate.) (D: For idiopathic HIV ulcers.) Source: Ch 0334, Cytomegalovirus"
+  },
+  {
+   "q": "A 46-year-old man has severe retrosternal and upper abdominal pain after an episode of forceful vomiting following heavy drinking. He is tachycardic, and crepitus is palpable in the neck. Chest x-ray shows pneumomediastinum. Which test best confirms the diagnosis?",
+   "options": [
+    "Water-soluble contrast esophagram (Gastrografin), then thin barium if negative",
+    "Upper endoscopy",
+    "Echocardiogram",
+    "Serum lipase",
+    "Troponin"
+   ],
+   "answer": 0,
+   "explain": "Boerhaave perforation causes pneumomediastinum and subcutaneous emphysema. CT is most sensitive for mediastinal air, and the perforation is confirmed with a Gastrografin swallow followed by thin barium. (B: Not the confirmatory test listed.) (C: Not relevant.) (D: Not relevant.) (E: Not relevant.) Source: Ch 0334, Esophageal Perforation"
+  },
+  {
+   "q": "A 23-year-old woman wakes at 2 a.m. with sudden severe retrosternal pain and pain on swallowing. She started doxycycline for acne yesterday and took the last dose with a sip of water right before lying down. What is the most appropriate management?",
+   "options": [
+    "Urgent endoscopy with biopsy",
+    "CT angiography of the chest",
+    "Clinical diagnosis; supportive care, taking pills upright with plenty of water (± acid suppression)",
+    "Empiric fluconazole",
+    "Admission for IV acyclovir"
+   ],
+   "answer": 2,
+   "explain": "With a classic history of pill esophagitis (doxycycline, little water, lying down, sudden odynophagia waking her from sleep), no testing is needed. It usually heals in days to weeks; antisecretory drugs are often added. (A: Unnecessary with a classic history.) (B: Unnecessary with a classic history.) (D: No indication.) (E: No indication.) Source: Ch 0334, Pill Esophagitis"
+  },
+  {
+   "q": "A 3-year-old ingested a liquid drain cleaner 1 hour ago. He is drooling but has no visible oral burns. Which statement guides management?",
+   "options": [
+    "The absence of oral burns excludes esophageal injury",
+    "Early endoscopy is recommended to grade esophageal injury",
+    "Give high-dose glucocorticoids to prevent stricture",
+    "Induce vomiting",
+    "Give oral activated charcoal"
+   ],
+   "answer": 1,
+   "explain": "The absence of oral injury doesn't exclude esophageal injury. Early endoscopy is recommended to grade it. Steroids don't improve outcomes. (A: Absent oral burns don't exclude esophageal injury.) (C: Steroids aren't recommended.) (D: Not recommended in the chapter.) (E: Not recommended in the chapter.) Source: Ch 0334, Corrosive Esophagitis"
+  },
+  {
+   "q": "A 61-year-old man with long-standing GERD has salmon-colored mucosa 4 cm above the GE junction. Biopsies show intestinal metaplasia with high-grade dysplasia and no visible mass. What is the most appropriate management?",
+   "options": [
+    "Repeat endoscopy in 3 years",
+    "Esophagectomy",
+    "Double-dose PPI and repeat endoscopy in 5 years",
+    "Endoscopic mucosal ablation therapy",
+    "Fundoplication only"
+   ],
+   "answer": 3,
+   "explain": "Barrett's with high-grade dysplasia mandates intervention. Guidelines endorse endoscopic ablation over esophagectomy, which carries 3–10% mortality. (A: Inadequate for high-grade dysplasia.) (B: Historical approach with higher morbidity.) (C: Inadequate for high-grade dysplasia.) (E: Inadequate for high-grade dysplasia.) Source: Ch 0334, Complications (GERD)"
+  },
+  {
+   "q": "A 58-year-old man has a meat bolus stuck in his esophagus for 6 hours. He can't swallow his saliva and is spitting into a cup. What is the most appropriate management?",
+   "options": [
+    "Oral papain (meat tenderizer)",
+    "Observe overnight",
+    "Barium swallow",
+    "Ipecac to induce vomiting",
+    "Urgent endoscopic removal, then evaluation for an underlying cause"
+   ],
+   "answer": 4,
+   "explain": "Complete obstruction with inability to handle secretions needs endoscopic removal. Afterward, evaluate for EoE, Schatzki ring, stricture or cancer. (A: Meat tenderizer can injure the esophagus.) (B: Delays treatment.) (C: Delays treatment.) (D: Not recommended in the chapter.) Source: Ch 0334, Foreign Bodies and Food Impaction"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0335-peptic-ulcer-disease-and-related-disorders",
+ "name": "Peptic Ulcer Disease and Related Disorders (Harrison Ch 335)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 335: Peptic Ulcer Disease and Related Disorders.",
+ "chapter": "Gastroenterology",
+ "flashcards": [
+  {
+   "front": "Two main causes of peptic ulcer disease?",
+   "back": "H. pylori and NSAIDs/aspirin"
+  },
+  {
+   "front": "Non-Hp, non-NSAID ulcer causes?",
+   "back": "ZES, CMV/HSV, crack cocaine, bisphosphonates, KCl, clopidogrel, Crohn's, ischemia, radiation"
+  },
+  {
+   "front": "Most discriminating DU symptom?",
+   "back": "Pain waking from sleep (midnight–3 a.m.), relieved by food"
+  },
+  {
+   "front": "GU vs DU pain with food?",
+   "back": "GU pain may be precipitated by food; GU has more nausea/weight loss"
+  },
+  {
+   "front": "NSAID ulcers presenting first with a complication?",
+   "back": "Up to 87%"
+  },
+  {
+   "front": "Most common PUD complication?",
+   "back": "Bleeding"
+  },
+  {
+   "front": "Second most common PUD complication?",
+   "back": "Perforation (mortality >20%)"
+  },
+  {
+   "front": "Least common PUD complication?",
+   "back": "Gastric outlet obstruction (1–2%)"
+  },
+  {
+   "front": "Ulcer pain constant and radiating to the back?",
+   "back": "Penetration (DU → pancreas)"
+  },
+  {
+   "front": "Signs of gastric outlet obstruction?",
+   "back": "Early satiety, vomiting undigested food, weight loss, succussion splash"
+  },
+  {
+   "front": "Most common diagnosis in dyspepsia workups?",
+   "back": "Functional dyspepsia"
+  },
+  {
+   "front": "Dyspepsia age <60 without red flags?",
+   "back": "Test-and-treat H. pylori noninvasively"
+  },
+  {
+   "front": "Most accurate noninvasive H. pylori tests?",
+   "back": "Urea breath test and stool antigen (>95%)"
+  },
+  {
+   "front": "Why not serology to confirm H. pylori cure?",
+   "back": "Antibodies persist; can't distinguish active vs past"
+  },
+  {
+   "front": "Causes of false-negative H. pylori tests?",
+   "back": "Recent PPI, antibiotics, or bismuth"
+  },
+  {
+   "front": "Cimetidine side effects?",
+   "back": "Gynecomastia/impotence, CYP450 inhibition, confusion"
+  },
+  {
+   "front": "Antacid to avoid in renal failure?",
+   "back": "Magnesium (hypermagnesemia) and aluminum (neurotoxicity)"
+  },
+  {
+   "front": "Calcium carbonate overuse complication?",
+   "back": "Milk-alkali syndrome"
+  },
+  {
+   "front": "PPI timing?",
+   "back": "30 minutes before a meal"
+  },
+  {
+   "front": "Stopping long-term PPI?",
+   "back": "Taper over 1–2 weeks (rebound hypersecretion) ± H2 blocker"
+  },
+  {
+   "front": "PPI long-term associations?",
+   "back": "C. difficile, pneumonia, collagenous colitis, fracture, ↓B12/iron/Mg, CKD"
+  },
+  {
+   "front": "PPI–clopidogrel interaction?",
+   "back": "CYP2C19 competition; evidence mixed; still protect GI on DAPT"
+  },
+  {
+   "front": "Misoprostol contraindication?",
+   "back": "Pregnancy (uterine contractions/bleeding)"
+  },
+  {
+   "front": "Bismuth side effects?",
+   "back": "Black stools, black tongue, constipation"
+  },
+  {
+   "front": "Sucralfate caution?",
+   "back": "Avoid in renal insufficiency (aluminum)"
+  },
+  {
+   "front": "Who gets H. pylori eradication?",
+   "back": "All documented PUD, MALT lymphoma, long-term NSAID users, unexplained IDA, ITP"
+  },
+  {
+   "front": "When to avoid clarithromycin triple therapy?",
+   "back": "Prior macrolide exposure or resistance >15% or unknown"
+  },
+  {
+   "front": "Bismuth quadruple therapy components?",
+   "back": "PPI + bismuth + tetracycline + metronidazole, 10–14 days"
+  },
+  {
+   "front": "Optimal H. pylori treatment duration?",
+   "back": "14 days (better than 7–10)"
+  },
+  {
+   "front": "Most common cause of H. pylori treatment failure?",
+   "back": "Antibiotic resistance (also nonadherence)"
+  },
+  {
+   "front": "H. pylori salvage regimens?",
+   "back": "Bismuth quadruple, levofloxacin triple, rifabutin triple, high-dose dual"
+  },
+  {
+   "front": "Confirming H. pylori eradication?",
+   "back": "UBT or stool antigen ≥4 weeks after therapy, off PPI ≥7 days"
+  },
+  {
+   "front": "NSAID ulcer, NSAID continued?",
+   "back": "PPI (only PPIs heal despite ongoing NSAIDs)"
+  },
+  {
+   "front": "NSAID ulcer prophylaxis?",
+   "back": "PPI (misoprostol if PPI not tolerated)"
+  },
+  {
+   "front": "GI risk without CV risk needing NSAID?",
+   "back": "COX-2 inhibitor, or NSAID + PPI/misoprostol"
+  },
+  {
+   "front": "COX-2 inhibitor plus aspirin?",
+   "back": "GI advantage lost → add gastroprotection"
+  },
+  {
+   "front": "Gastric ulcer follow-up?",
+   "back": "Biopsy initially; repeat endoscopy at 8–12 weeks to document healing"
+  },
+  {
+   "front": "Definition of refractory ulcer?",
+   "back": "GU unhealed at 12 weeks; DU at 8 weeks"
+  },
+  {
+   "front": "Refractory ulcer workup?",
+   "back": "Adherence, H. pylori, surreptitious NSAIDs, smoking, malignancy, ZES (gastrin)"
+  },
+  {
+   "front": "Early dumping?",
+   "back": "15–30 min post-meal: cramps, diarrhea, tachycardia (hyperosmolar shift)"
+  },
+  {
+   "front": "Late dumping?",
+   "back": "90 min–3 h: vasomotor symptoms from reactive hypoglycemia"
+  },
+  {
+   "front": "Dumping treatment?",
+   "back": "Small meals, no simple sugars, no liquids with meals; acarbose; octreotide"
+  },
+  {
+   "front": "Afferent loop bacterial overgrowth?",
+   "back": "Bloating, diarrhea, fat/B12 malabsorption after Billroth II → antibiotics"
+  },
+  {
+   "front": "Bile reflux gastropathy treatment?",
+   "back": "Prokinetics, cholestyramine, sucralfate; Roux-en-Y if severe"
+  },
+  {
+   "front": "Gastrinoma triangle?",
+   "back": "Cystic/CBD junction, D2/D3 junction, pancreatic neck/body; duodenum most common site"
+  },
+  {
+   "front": "ZES association with MEN 1?",
+   "back": "~25%"
+  },
+  {
+   "front": "Clues to ZES?",
+   "back": "Ulcers beyond the bulb, refractory/recurrent, no Hp/NSAID, diarrhea, MEN 1"
+  },
+  {
+   "front": "First test for ZES?",
+   "back": "Fasting serum gastrin (hold PPI ≥7 days with H2RA cover)"
+  },
+  {
+   "front": "Secretin test result in ZES?",
+   "back": "Gastrin rise ≥120 pg/mL within 15 min"
+  },
+  {
+   "front": "Causes of high gastrin other than ZES?",
+   "back": "PPI, atrophic gastritis/pernicious anemia, H. pylori, renal failure, outlet obstruction"
+  },
+  {
+   "front": "ZES treatment?",
+   "back": "High-dose PPI; surgical resection if sporadic and nonmetastatic"
+  },
+  {
+   "front": "Stress ulcer prophylaxis indications?",
+   "back": "Mechanical ventilation, coagulopathy, multiorgan failure, severe burns"
+  },
+  {
+   "front": "Preferred stress ulcer prophylaxis?",
+   "back": "PPI"
+  },
+  {
+   "front": "Curling vs Cushing ulcer?",
+   "back": "Curling: burns; Cushing: head injury"
+  },
+  {
+   "front": "Type A gastritis?",
+   "back": "Autoimmune, body/fundus, pernicious anemia, very high gastrin, carcinoids"
+  },
+  {
+   "front": "Type B gastritis?",
+   "back": "H. pylori, antral → pangastritis; adenocarcinoma, MALT lymphoma"
+  },
+  {
+   "front": "Most specific antibody for pernicious anemia gastritis?",
+   "back": "Anti-intrinsic factor"
+  },
+  {
+   "front": "Intestinal metaplasia surveillance?",
+   "back": "Endoscopy every 3 years (no dysplasia)"
+  },
+  {
+   "front": "Ménétrier disease?",
+   "back": "Giant gastric folds + protein-losing gastropathy; cetuximab"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 42-year-old man has 6 weeks of epigastric burning that wakes him around 2 a.m. and improves with food. He has no weight loss, vomiting, bleeding or anemia, and takes no NSAIDs. What is the most appropriate next step?",
+   "options": [
+    "Upper endoscopy",
+    "Noninvasive H. pylori testing (urea breath or stool antigen), treating if positive",
+    "H. pylori serology to confirm cure after treatment",
+    "Barium upper GI series",
+    "Fasting serum gastrin"
+   ],
+   "answer": 1,
+   "explain": "In patients under 60 with uninvestigated dyspepsia and no red flags, test noninvasively for H. pylori and treat if positive. Endoscopy is reserved for older patients or those with red flags. (A: Not needed initially without red flags.) (C: Serology can't confirm cure.) (D: Barium is rarely used.) (E: ZES isn't suggested.) Source: Ch 0335, Diagnostic Evaluation; Approach and Therapy: Summary"
+  },
+  {
+   "q": "A 50-year-old woman has a duodenal ulcer on endoscopy, and the biopsy is positive for H. pylori. She took azithromycin for bronchitis last year, and local clarithromycin resistance is unknown. Which regimen is most appropriate?",
+   "options": [
+    "PPI + clarithromycin + amoxicillin for 7 days",
+    "PPI alone for 8 weeks",
+    "PPI + clarithromycin + metronidazole for 14 days",
+    "Amoxicillin monotherapy",
+    "Bismuth quadruple therapy (PPI, bismuth, tetracycline, metronidazole) for 10–14 days"
+   ],
+   "answer": 4,
+   "explain": "Avoid clarithromycin triple therapy with prior macrolide exposure, resistance >15%, or unknown resistance. Bismuth quadruple is often first line. (A: Clarithromycin-based, and 7 days is less effective than 14.) (B: Doesn't eradicate H. pylori.) (C: Clarithromycin-based.) (D: Monotherapy doesn't eradicate H. pylori.) Source: Ch 0335, Therapy of H. pylori; Table 335-4"
+  },
+  {
+   "q": "A 47-year-old man completed H. pylori treatment for a duodenal ulcer 5 weeks ago and is asymptomatic on a PPI. How should eradication be confirmed?",
+   "options": [
+    "H. pylori IgG serology now",
+    "Urea breath test now, while on the PPI",
+    "Urea breath test or stool antigen after stopping the PPI for at least 7 days",
+    "No testing is ever needed",
+    "Repeat endoscopy with rapid urease test while on the PPI"
+   ],
+   "answer": 2,
+   "explain": "Confirm eradication at least 4 weeks after therapy with UBT or monoclonal stool antigen, off antisecretory drugs for ≥7 days. (A: Serology falls slowly.) (B: PPIs cause false negatives.) (D: Confirmation is recommended.) (E: PPIs cause false negatives.) Source: Ch 0335, Approach and Therapy: Summary"
+  },
+  {
+   "q": "A 64-year-old woman has a 1.5-cm gastric body ulcer on endoscopy. Biopsies show no malignancy, and H. pylori is treated. What follow-up is recommended?",
+   "options": [
+    "No follow-up if symptoms resolve",
+    "CT abdomen in 1 year",
+    "Repeat endoscopy with biopsy at 8–12 weeks to document healing",
+    "Serum gastrin every 3 months",
+    "Barium study in 2 years"
+   ],
+   "answer": 2,
+   "explain": "GUs can be malignant, and ~70% of malignant GUs partially heal. Repeat endoscopy at 8–12 weeks, with biopsy if still present. (A: Inadequate cancer exclusion.) (B: Inadequate cancer exclusion.) (D: Inadequate cancer exclusion.) (E: Inadequate cancer exclusion.) Source: Ch 0335, Approach and Therapy: Summary"
+  },
+  {
+   "q": "A 72-year-old man with severe knee osteoarthritis must continue naproxen. He has a new duodenal ulcer, and H. pylori testing is negative. Which therapy will heal the ulcer while he continues the NSAID?",
+   "options": [
+    "Sucralfate",
+    "Famotidine 20 mg at bedtime",
+    "Antacids",
+    "Proton pump inhibitor",
+    "Misoprostol 100 µg daily"
+   ],
+   "answer": 3,
+   "explain": "Only PPIs heal GUs and DUs regardless of whether NSAIDs are stopped (Table 335-6). (A: Inadequate with ongoing NSAID use.) (B: Inadequate with ongoing NSAID use.) (C: Inadequate with ongoing NSAID use.) (E: Inadequate with ongoing NSAID use.) Source: Ch 0335, Therapy of NSAID-Related Injury; Table 335-6"
+  },
+  {
+   "q": "A 66-year-old woman with prior ulcer bleeding needs an anti-inflammatory for rheumatoid arthritis. She has no cardiovascular disease and isn't on aspirin. Which strategy is most appropriate?",
+   "options": [
+    "Ibuprofen alone at full dose",
+    "Celecoxib plus a PPI (or misoprostol)",
+    "Naproxen plus famotidine 20 mg daily",
+    "Indomethacin alone",
+    "Diclofenac with sucralfate"
+   ],
+   "answer": 1,
+   "explain": "High GI risk without CV risk: cautious COX-2 inhibitor plus PPI or misoprostol. (A: No gastroprotection.) (C: Low-dose H2 blocker is inadequate (high-dose famotidine is inferior to PPI).) (D: No gastroprotection.) (E: Sucralfate isn't recommended prophylaxis.) Source: Ch 0335, Table 335-7 and text"
+  },
+  {
+   "q": "A 38-year-old woman has recurrent duodenal and jejunal ulcers despite a PPI, watery diarrhea that improves on PPI therapy, and hypercalcemia. She is H. pylori negative and takes no NSAIDs. What is the best initial test?",
+   "options": [
+    "Fasting serum gastrin (after holding the PPI for about a week with H2-blocker cover)",
+    "Urea breath test",
+    "Colonoscopy",
+    "24-hour urine 5-HIAA",
+    "Secretin stimulation test while continuing high-dose PPI"
+   ],
+   "answer": 0,
+   "explain": "ZES (refractory ulcers beyond the bulb, diarrhea that improves with PPI, hypercalcemia suggesting MEN 1) is first evaluated with a fasting gastrin. Hold the PPI ≥7 days with H2RA cover. (B: Doesn't address ZES.) (C: Doesn't address ZES.) (D: Doesn't address ZES.) (E: PPI causes false-positive secretin tests.) Source: Ch 0335, Zollinger-Ellison Syndrome"
+  },
+  {
+   "q": "A 56-year-old man had a Billroth II gastrectomy. Twenty minutes after meals he gets crampy abdominal pain, diarrhea, palpitations and diaphoresis. What is the first-line treatment?",
+   "options": [
+    "Octreotide",
+    "Revision to Roux-en-Y",
+    "Frequent small meals low in simple sugars, avoiding liquids with meals",
+    "High-dose PPI",
+    "Cholestyramine"
+   ],
+   "answer": 2,
+   "explain": "Early dumping (15–30 min) responds to dietary modification: six small meals without simple carbohydrates and no liquids with meals. Octreotide is for refractory cases. (A: For diet-refractory cases.) (B: Not first line.) (D: Not dumping therapy.) (E: For bile reflux gastropathy.) Source: Ch 0335, Dumping Syndrome"
+  },
+  {
+   "q": "A 61-year-old man is in the ICU, intubated for ARDS, with a platelet count of 38,000/µL and an INR of 2.1. Which stress ulcer prophylaxis is preferred?",
+   "options": [
+    "No prophylaxis",
+    "Sucralfate via NG tube",
+    "Misoprostol",
+    "Antacids every 2 hours",
+    "A PPI (IV pantoprazole if enteral not possible)"
+   ],
+   "answer": 4,
+   "explain": "Mechanically ventilated patients with coagulopathy need prophylaxis. PPIs are superior to H2 blockers for preventing bleeding. (A: Bleeding mortality exceeds 40%.) (B: Not the preferred agent.) (C: Not the preferred agent.) (D: Not the preferred agent.) Source: Ch 0335, Stress-Related Mucosal Injury"
+  },
+  {
+   "q": "A 58-year-old woman with vitiligo and hypothyroidism has macrocytic anemia, a low B12, and a fasting gastrin of 900 pg/mL. Endoscopy shows atrophy of the gastric body with a spared antrum. What is the most likely explanation for the high gastrin?",
+   "options": [
+    "Achlorhydria from autoimmune (type A) gastritis",
+    "Gastrinoma",
+    "H. pylori antral gastritis",
+    "Renal failure",
+    "Gastric outlet obstruction"
+   ],
+   "answer": 0,
+   "explain": "Type A gastritis (body-predominant, antrum spared, pernicious anemia, autoimmune associations) causes achlorhydria with loss of feedback, giving very high gastrin. (B: The clinical picture fits atrophy.) (C: H. pylori gastritis is antral-predominant.) (D: The clinical picture fits atrophy.) (E: The clinical picture fits atrophy.) Source: Ch 0335, Type A Gastritis"
+  },
+  {
+   "q": "A 74-year-old woman on daily ibuprofen has sudden severe generalized abdominal pain. She is tachycardic with a rigid abdomen, and an upright chest x-ray shows free air under the diaphragm. What is the most likely diagnosis?",
+   "options": [
+    "Penetration into the pancreas",
+    "Gastric outlet obstruction",
+    "Biliary colic",
+    "Perforated peptic ulcer",
+    "Mallory-Weiss tear"
+   ],
+   "answer": 3,
+   "explain": "Sudden severe pain, tachycardia, rigidity and pneumoperitoneum indicate perforation. NSAID-related GU perforations are increasingly common in the elderly. (A: Penetration causes constant back pain.) (B: Obstruction causes vomiting.) (C: Biliary colic doesn't cause free air.) (E: Mallory-Weiss causes hematemesis.) Source: Ch 0335, PUD-Related Complications"
+  },
+  {
+   "q": "A 63-year-old man with a duodenal ulcer develops early satiety, vomiting of undigested food eaten hours earlier, and weight loss. Exam reveals a succussion splash. Which complication is most likely?",
+   "options": [
+    "Gastric outlet obstruction",
+    "Perforation",
+    "Posterior penetration",
+    "Ulcer bleeding",
+    "Afferent loop syndrome"
+   ],
+   "answer": 0,
+   "explain": "Early satiety, vomiting of undigested food, weight loss and a succussion splash indicate gastric outlet obstruction, the least common ulcer complication. (B: Doesn't fit.) (C: Doesn't fit.) (D: Doesn't fit.) (E: A post-Billroth II entity.) Source: Ch 0335, Gastric Outlet Obstruction"
+  },
+  {
+   "q": "A 55-year-old man has gastric MALT lymphoma confined to the stomach and is H. pylori positive. What is the most appropriate initial treatment?",
+   "options": [
+    "Total gastrectomy",
+    "R-CHOP chemotherapy",
+    "Radiation therapy alone",
+    "Observation without treatment",
+    "H. pylori eradication therapy"
+   ],
+   "answer": 4,
+   "explain": "Gastric MALT lymphoma depends on H. pylori. Eradication gives complete remission in 60–90%; stage with CT and EUS. (A: Not first line.) (B: Not first line.) (C: Not first line.) (D: Treatment is indicated.) Source: Ch 0335, Therapy of H. pylori; Gastritis"
+  },
+  {
+   "q": "A 52-year-old man has had two failed H. pylori regimens: clarithromycin triple, then bismuth quadruple, both taken correctly. Which option is most appropriate next?",
+   "options": [
+    "Repeat clarithromycin triple therapy for 14 days",
+    "PPI alone indefinitely",
+    "Stop treatment; persistent infection is harmless",
+    "Rifabutin-based triple or levofloxacin-based triple therapy, with susceptibility testing considered",
+    "Serology to confirm persistence before deciding"
+   ],
+   "answer": 3,
+   "explain": "Salvage options include rifabutin triple, levofloxacin triple, or high-dose dual therapy. Consider culture and susceptibility after two failures. Don't repeat clarithromycin. (A: Resistance is likely.) (B: Doesn't eradicate.) (C: Treatment should continue.) (E: Serology can't assess persistence after treatment.) Source: Ch 0335, Therapy of H. pylori; Table 335-5"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0337-inflammatory-bowel-disease",
+ "name": "Inflammatory Bowel Disease (Harrison Ch 337)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 337: Inflammatory Bowel Disease.",
+ "chapter": "Gastroenterology",
+ "flashcards": [
+  {
+   "front": "Smoking effect on UC vs CD?",
+   "back": "Protects against UC; causes/worsens CD"
+  },
+  {
+   "front": "Appendectomy and IBD?",
+   "back": "Protective for UC, not CD"
+  },
+  {
+   "front": "Strongest risk factor for IBD?",
+   "back": "First-degree relative with IBD"
+  },
+  {
+   "front": "UC distribution?",
+   "back": "Rectum always, continuous proximal extension"
+  },
+  {
+   "front": "CD distribution?",
+   "back": "Mouth to anus; terminal ileum most common; skip lesions; rectal sparing"
+  },
+  {
+   "front": "UC vs CD depth?",
+   "back": "UC mucosal; CD transmural (fistulas, strictures, abscesses)"
+  },
+  {
+   "front": "Histologic hallmark of CD?",
+   "back": "Noncaseating granulomas"
+  },
+  {
+   "front": "Histologic chronicity features of UC?",
+   "back": "Crypt distortion, basal plasma cells, crypt abscesses"
+  },
+  {
+   "front": "Cobblestoning and string sign?",
+   "back": "Crohn's disease"
+  },
+  {
+   "front": "Perianal disease prevalence in CD?",
+   "back": "About one-third (skin tags in 75–80%)"
+  },
+  {
+   "front": "Severe UC criteria (Montreal)?",
+   "back": "≥6 bloody stools + HR ≥90, T ≥37.5, Hb <10.5, ESR ≥30"
+  },
+  {
+   "front": "Fecal calprotectin use?",
+   "back": "Distinguishes IBD inflammation from IBS; predicts relapse/pouchitis"
+  },
+  {
+   "front": "Before diagnosing UC?",
+   "back": "Exclude infection incl. C. difficile; sigmoidoscopy with biopsy"
+  },
+  {
+   "front": "Toxic megacolon definition?",
+   "back": "Transverse/right colon >6 cm with loss of haustra in severe colitis"
+  },
+  {
+   "front": "Toxic megacolon triggers?",
+   "back": "Electrolyte abnormalities, opioids"
+  },
+  {
+   "front": "Toxic megacolon not improving?",
+   "back": "Urgent colectomy"
+  },
+  {
+   "front": "Impassable stricture in UC?",
+   "back": "Presume malignant → surgery"
+  },
+  {
+   "front": "High spiking fever in Crohn's?",
+   "back": "Abscess → CT-guided drainage"
+  },
+  {
+   "front": "Enterovesical fistula presentation?",
+   "back": "Recurrent UTIs, pneumaturia, fecaluria"
+  },
+  {
+   "front": "Kidney stones in Crohn's after ileal resection?",
+   "back": "Calcium oxalate (enteric hyperoxaluria)"
+  },
+  {
+   "front": "Best imaging for perianal Crohn's fistulas?",
+   "back": "Pelvic MRI"
+  },
+  {
+   "front": "CT vs MR enterography?",
+   "back": "Equally accurate; MR avoids radiation"
+  },
+  {
+   "front": "Capsule endoscopy caution in Crohn's?",
+   "back": "Avoid with strictures; patency capsule first"
+  },
+  {
+   "front": "Ischemic colitis pattern?",
+   "back": "Elderly, sudden LLQ pain + bright red blood; rectal sparing, splenic flexure"
+  },
+  {
+   "front": "Collagenous colitis?",
+   "back": "Normal colonoscopy, subepithelial collagen; older women; NSAIDs/PPIs"
+  },
+  {
+   "front": "Lymphocytic colitis association to exclude?",
+   "back": "Celiac disease"
+  },
+  {
+   "front": "EIMs that parallel bowel activity?",
+   "back": "Peripheral arthritis, erythema nodosum, episcleritis, aphthous ulcers"
+  },
+  {
+   "front": "EIMs independent of bowel activity?",
+   "back": "Ankylosing spondylitis, sacroiliitis, pyoderma gangrenosum, uveitis, PSC"
+  },
+  {
+   "front": "Pyoderma gangrenosum management?",
+   "back": "Steroids, infliximab, cyclosporine, dapsone; NOT debridement or colectomy"
+  },
+  {
+   "front": "PSC and UC relationship?",
+   "back": "~5% of UC have PSC; 50–75% of PSC have IBD"
+  },
+  {
+   "front": "PSC initial imaging?",
+   "back": "MRCP"
+  },
+  {
+   "front": "PSC cancer risks?",
+   "back": "Cholangiocarcinoma 10–15%; gallbladder polyps malignant; colon cancer"
+  },
+  {
+   "front": "PSC + IBD colonoscopy?",
+   "back": "Annually"
+  },
+  {
+   "front": "Mild–moderate UC first-line?",
+   "back": "5-ASA (oral ± rectal)"
+  },
+  {
+   "front": "Proctitis treatment?",
+   "back": "Mesalamine suppositories"
+  },
+  {
+   "front": "Topical 5-ASA vs topical steroid for distal UC?",
+   "back": "Topical 5-ASA more effective"
+  },
+  {
+   "front": "Sulfasalazine adverse effects?",
+   "back": "Agranulocytosis, hepatitis, reversible oligospermia, folate impairment"
+  },
+  {
+   "front": "5-ASA monitoring?",
+   "back": "Yearly renal function and urinalysis"
+  },
+  {
+   "front": "Role of glucocorticoids in IBD maintenance?",
+   "back": "None — induction only"
+  },
+  {
+   "front": "Antibiotics in UC?",
+   "back": "No role (except pouchitis)"
+  },
+  {
+   "front": "Thiopurine early adverse effect?",
+   "back": "Pancreatitis (3–4%, reversible)"
+  },
+  {
+   "front": "Pretreatment test for azathioprine?",
+   "back": "TPMT activity (deficiency → myelosuppression)"
+  },
+  {
+   "front": "Thiopurine malignancy risks?",
+   "back": "Lymphoma (~4×), HSTCL (young men + anti-TNF), nonmelanoma skin cancer"
+  },
+  {
+   "front": "Cyclosporine indication in UC?",
+   "back": "Severe UC refractory to IV steroids"
+  },
+  {
+   "front": "Cyclosporine seizure risk factors?",
+   "back": "Low magnesium, low cholesterol"
+  },
+  {
+   "front": "Most effective combination for moderate–severe IBD?",
+   "back": "Infliximab + azathioprine"
+  },
+  {
+   "front": "Screening before anti-TNF?",
+   "back": "Latent TB (PPD/IGRA) and hepatitis B"
+  },
+  {
+   "front": "Anti-TNF contraindications?",
+   "back": "Demyelinating disease, NYHA III–IV heart failure"
+  },
+  {
+   "front": "Anti-TNF loss of response with low level and high antibodies?",
+   "back": "Switch to another anti-TNF"
+  },
+  {
+   "front": "Anti-TNF failure with therapeutic levels?",
+   "back": "Switch to another drug class"
+  },
+  {
+   "front": "Gut-selective biologic?",
+   "back": "Vedolizumab (α4β7)"
+  },
+  {
+   "front": "Why natalizumab is not used?",
+   "back": "PML"
+  },
+  {
+   "front": "JAK inhibitor warnings?",
+   "back": "MI, stroke, VTE, cancer, death; zoster (Shingrix)"
+  },
+  {
+   "front": "Ozanimod adverse effects?",
+   "back": "Bradycardia/AV block, macular edema"
+  },
+  {
+   "front": "Exclusive enteral nutrition?",
+   "back": "Induces remission in CD (not UC)"
+  },
+  {
+   "front": "Operation of choice for UC?",
+   "back": "Proctocolectomy with ileal pouch–anal anastomosis"
+  },
+  {
+   "front": "Most common IPAA complication?",
+   "back": "Pouchitis → antibiotics"
+  },
+  {
+   "front": "IPAA in Crohn's?",
+   "back": "Generally contraindicated (pouch failure)"
+  },
+  {
+   "front": "Risk factors for post-op Crohn's recurrence?",
+   "back": "Smoking, penetrating disease, prior surgeries, young age"
+  },
+  {
+   "front": "IBD drugs to avoid in pregnancy?",
+   "back": "Methotrexate (stop 3 months prior), JAK inhibitors"
+  },
+  {
+   "front": "Live vaccines in infants exposed to anti-TNF in utero?",
+   "back": "Avoid until 12 months"
+  },
+  {
+   "front": "UC colonoscopic surveillance start?",
+   "back": "8–10 years after extensive colitis; every 1–2 years"
+  },
+  {
+   "front": "Flat dysplasia in UC?",
+   "back": "Colectomy (high-grade; most also for low-grade)"
+  },
+  {
+   "front": "Risk factor for severe COVID in IBD?",
+   "back": "Systemic glucocorticoids (not anti-TNF)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 26-year-old woman has 2 months of bloody diarrhea, urgency and tenesmus. Before attributing her symptoms to ulcerative colitis and starting therapy, what is the most important step?",
+   "options": [
+    "Stool studies for enteric pathogens, including *C. difficile* toxin, with flexible sigmoidoscopy and biopsy",
+    "ASCA and pANCA serologies",
+    "CT enterography",
+    "Empiric prednisone",
+    "Capsule endoscopy"
+   ],
+   "answer": 0,
+   "explain": "UC diagnosis requires excluding infection (stool cultures, *C. difficile* toxin, O&P, viruses as appropriate), with sigmoidoscopic appearance and rectal or colonic biopsy. (B: Serologies have unclear utility.) (C: Not the key initial step.) (D: Risky before excluding infection.) (E: Not the key initial step.) Source: Ch 0337, Laboratory, Endoscopic, and Radiographic Features (UC)"
+  },
+  {
+   "q": "A 31-year-old man has ulcerative proctitis limited to the distal 12 cm, with rectal bleeding and urgency. What is the most effective first-line therapy?",
+   "options": [
+    "Oral prednisone 40 mg",
+    "Mesalamine suppositories",
+    "Hydrocortisone enemas, preferred over mesalamine",
+    "Infliximab",
+    "Ciprofloxacin and metronidazole"
+   ],
+   "answer": 1,
+   "explain": "Mesalamine suppositories treat proctitis. Topical 5-ASA is more effective than topical steroids for distal UC. (A: Not first line for proctitis.) (C: Topical steroids are inferior to topical 5-ASA.) (D: Not first line for proctitis.) (E: Antibiotics have no role in UC.) Source: Ch 0337, 5-ASA Agents; Glucocorticoids"
+  },
+  {
+   "q": "A 35-year-old woman with pancolitis is admitted with 9 bloody stools a day, fever, and a heart rate of 112. Abdominal x-ray shows a transverse colon of 7.5 cm with loss of haustra. She has been taking loperamide and oxycodone. Besides stopping opioids and antidiarrheals, correcting electrolytes and giving IV steroids, what is the key principle?",
+   "options": [
+    "Start a colonoscopy to decompress",
+    "Give a barium enema to assess extent",
+    "Add oral mesalamine only",
+    "Discharge with oral budesonide",
+    "Urgent colectomy if no improvement with medical therapy"
+   ],
+   "answer": 4,
+   "explain": "Toxic megacolon (transverse or right colon >6 cm with loss of haustra) can be triggered by electrolyte abnormalities and narcotics. About half resolve medically; those who don't improve need urgent colectomy. (A: Endoscopy and barium risk perforation.) (B: Endoscopy and barium risk perforation.) (C: Inadequate.) (D: Inadequate.) Source: Ch 0337, Complications (UC)"
+  },
+  {
+   "q": "A 28-year-old woman with Crohn's ileocolitis is starting infliximab. Which test must be done before the first infusion?",
+   "options": [
+    "TPMT activity",
+    "Screening for latent TB (IGRA or PPD) and hepatitis B serologies",
+    "Echocardiogram",
+    "Bone marrow biopsy",
+    "HLA-B27"
+   ],
+   "answer": 1,
+   "explain": "All anti-TNF agents raise the risk of TB reactivation and HBV reactivation. Test for TB (PPD or QuantiFERON) and hepatitis B before starting. (A: TPMT is for thiopurines.) (C: Not routine (avoid anti-TNF in NYHA III–IV heart failure clinically).) (D: Not required.) (E: Not required.) Source: Ch 0337, Biologic Therapies; Table 337-9"
+  },
+  {
+   "q": "A 42-year-old man with Crohn's disease and prior ileal resection has recurrent calcium oxalate kidney stones. What is the mechanism?",
+   "options": [
+    "Hypercalciuria from vitamin D excess",
+    "Low urine pH",
+    "Malabsorbed fatty acids bind luminal calcium, freeing oxalate for colonic absorption",
+    "Cystinuria",
+    "Urease-producing infection"
+   ],
+   "answer": 2,
+   "explain": "With ileal dysfunction, unabsorbed fatty acids bind calcium, leaving oxalate free to be absorbed in the colon. This causes hyperoxaluria and calcium oxalate stones. (A: Not the mechanism in Crohn's.) (B: Not the mechanism in Crohn's.) (D: Not the mechanism in Crohn's.) (E: Not the mechanism in Crohn's.) Source: Ch 0337, Urologic"
+  },
+  {
+   "q": "A 24-year-old with Crohn's disease is about to start azathioprine. Which pretreatment test reduces the risk of severe myelosuppression?",
+   "options": [
+    "G6PD level",
+    "Serum ferritin",
+    "HLA-B*5801",
+    "Thiopurine methyltransferase (TPMT) activity or genotype",
+    "Urine porphyrins"
+   ],
+   "answer": 3,
+   "explain": "About 1 in 300 people lack TPMT activity and 11% are heterozygotes. They accumulate 6-thioguanine and are at risk of toxicity. (A: Relates to other drugs.) (B: Relates to other drugs.) (C: Relates to other drugs (allopurinol).) (E: Relates to other drugs.) Source: Ch 0337, Azathioprine and Mercaptopurine"
+  },
+  {
+   "q": "A 39-year-old man with ulcerative colitis has a painful, rapidly enlarging ulcer on the shin with violaceous, undermined borders. It started as a pustule after minor trauma. His colitis is quiet. Which management is inappropriate?",
+   "options": [
+    "Wide surgical debridement",
+    "Systemic glucocorticoids",
+    "Infliximab",
+    "Wound care with topical/intralesional therapy",
+    "Cyclosporine"
+   ],
+   "answer": 0,
+   "explain": "Pyoderma gangrenosum runs independently of bowel activity. It's treated with antibiotics, steroids, cyclosporine, infliximab, dapsone or intralesional steroids, not debridement or colectomy. (B: Accepted therapy.) (C: Accepted therapy.) (D: Accepted therapy.) (E: Accepted therapy.) Source: Ch 0337, Dermatologic; Table 337-7"
+  },
+  {
+   "q": "A 33-year-old man with ulcerative colitis has an ALP of 420 U/L and fatigue. MRCP shows multifocal strictures and dilations of intra- and extrahepatic ducts. Which surveillance is recommended?",
+   "options": [
+    "Colonoscopy every 10 years",
+    "No colonoscopy until 20 years of disease",
+    "Annual colonoscopy with biopsies, plus annual gallbladder ultrasound",
+    "Liver biopsy every year",
+    "CA 19-9 alone every 5 years"
+   ],
+   "answer": 2,
+   "explain": "PSC with IBD carries increased colon cancer risk, so colonoscopy with biopsies is done yearly. Gallbladder polyps are often malignant, so gallbladder ultrasound is done annually. (A: Inadequate.) (B: Inadequate.) (D: Not recommended.) (E: Not recommended.) Source: Ch 0337, Hepatobiliary; Cancer in IBD"
+  },
+  {
+   "q": "A 30-year-old woman with Crohn's disease in remission on methotrexate wants to become pregnant. What is the most appropriate advice?",
+   "options": [
+    "Continue methotrexate during pregnancy",
+    "Stop methotrexate at least 3 months before conception and switch to a pregnancy-compatible agent",
+    "Stop all IBD therapy at conception",
+    "Conceive now; methotrexate is safe in the first trimester",
+    "Switch to tofacitinib"
+   ],
+   "answer": 1,
+   "explain": "Methotrexate is teratogenic and should be stopped at least 3 months before conception. Patients should be in remission for 3–6 months before conceiving. (A: Unsafe.) (C: Unsafe; remission should be maintained.) (D: Unsafe.) (E: JAK inhibitors shouldn't be used in pregnancy.) Source: Ch 0337, IBD and Pregnancy"
+  },
+  {
+   "q": "A 46-year-old man with ulcerative colitis on infliximab has recurrent symptoms. His infliximab trough is undetectable and anti-infliximab antibodies are high. What is the best next step?",
+   "options": [
+    "Increase infliximab dose",
+    "Switch to a different class (e.g., vedolizumab) even if drug levels were therapeutic",
+    "Restart episodic infliximab infusions",
+    "Add prednisone indefinitely",
+    "Switch to another anti-TNF agent (e.g., adalimumab)"
+   ],
+   "answer": 4,
+   "explain": "High anti-infliximab antibodies with a low trough mean immunogenic failure, so switch to another anti-TNF. If drug levels were therapeutic with active disease, you would switch class instead. (A: Ineffective with high antibodies.) (B: Class switching applies when drug levels are therapeutic.) (C: Episodic dosing increases antibodies.) (D: Steroids have no maintenance role.) Source: Ch 0337, Side Effects of Anti-TNF Therapies"
+  },
+  {
+   "q": "A 58-year-old smoker with moderate-to-severe ulcerative colitis and prior DVT has failed an anti-TNF agent. Which drug class should generally be avoided?",
+   "options": [
+    "Vedolizumab",
+    "Ustekinumab",
+    "JAK inhibitors (tofacitinib, upadacitinib)",
+    "Mesalamine",
+    "Budesonide MMX"
+   ],
+   "answer": 2,
+   "explain": "The FDA warns of MI, stroke, VTE, cancer and death with JAK inhibitors. Patients over 50, smokers, and those with CV or clot history should consider alternatives. (A: Not restricted by these factors.) (B: Not restricted by these factors.) (D: Not restricted by these factors.) (E: Not restricted by these factors.) Source: Ch 0337, Small Molecules; Table 337-9"
+  },
+  {
+   "q": "A 45-year-old woman has had extensive ulcerative colitis for 10 years. Surveillance colonoscopy finds flat low-grade dysplasia in a random biopsy. What do most experts recommend?",
+   "options": [
+    "Repeat colonoscopy in 5 years",
+    "Increase mesalamine dose",
+    "Start infliximab and repeat colonoscopy in 3 years",
+    "Colectomy",
+    "Segmental resection of the involved area only"
+   ],
+   "answer": 3,
+   "explain": "For flat low-grade dysplasia, most investigators recommend immediate colectomy. Flat high-grade dysplasia also warrants colectomy. (A: Inadequate.) (B: Inadequate.) (C: Inadequate.) (E: Inappropriate in UC.) Source: Ch 0337, Management of Dysplasia and Cancer"
+  },
+  {
+   "q": "A 67-year-old woman has chronic watery diarrhea for 4 months. She takes a PPI and an NSAID daily. Colonoscopy is grossly normal, and biopsies show a thickened subepithelial collagen band with intraepithelial lymphocytes. What is the diagnosis?",
+   "options": [
+    "Ulcerative colitis",
+    "Crohn's disease",
+    "Ischemic colitis",
+    "Diversion colitis",
+    "Collagenous (microscopic) colitis"
+   ],
+   "answer": 4,
+   "explain": "Collagenous colitis shows normal endoscopy and a subepithelial collagen band. Typical patients are older women, with risk factors including NSAIDs, PPIs, β-blockers and smoking. (A: Abnormal mucosa and different histology.) (B: Abnormal mucosa and different histology.) (C: Abnormal mucosa and different histology.) (D: Abnormal mucosa and different histology.) Source: Ch 0337, The Atypical Colitides"
+  },
+  {
+   "q": "A 34-year-old woman with known ileal Crohn's disease has fever to 39.5°C, a tender RLQ mass, and leukocytosis. CT shows a 5-cm rim-enhancing fluid collection adjacent to the terminal ileum. What is the most appropriate initial management?",
+   "options": [
+    "Start infliximab",
+    "High-dose IV glucocorticoids",
+    "Exclusive enteral nutrition alone",
+    "Antibiotics and CT-guided percutaneous drainage",
+    "Start upadacitinib"
+   ],
+   "answer": 3,
+   "explain": "Crohn's abscesses (10–30% of patients) are treated with CT-guided percutaneous drainage, and most later need resection. Systemic steroids increase abscess risk. (A: Don't start immunosuppression over an undrained abscess.) (B: Worsens abscess risk.) (C: Inadequate.) (E: Don't start immunosuppression over an undrained abscess.) Source: Ch 0337, Complications (CD)"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0338-irritable-bowel-syndrome",
+ "name": "Irritable Bowel Syndrome (Harrison Ch 338)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 338: Irritable Bowel Syndrome.",
+ "chapter": "Gastroenterology",
+ "flashcards": [
+  {
+   "front": "Rome IV criteria for IBS?",
+   "back": "Abdominal pain ≥1 day/week for 3 months + ≥2 of: related to defecation, change in frequency, change in form"
+  },
+  {
+   "front": "Duration requirement for IBS?",
+   "back": "Criteria met for 3 months with onset ≥6 months before diagnosis"
+  },
+  {
+   "front": "Painless diarrhea — IBS?",
+   "back": "No; pain is required"
+  },
+  {
+   "front": "IBS sex distribution?",
+   "back": "Women 2–3× (80% of severe IBS)"
+  },
+  {
+   "front": "IBS subtypes?",
+   "back": "IBS-C, IBS-D, IBS-M (unstable over time)"
+  },
+  {
+   "front": "Postinfectious IBS risk?",
+   "back": ">10% after infectious enteritis (4×)"
+  },
+  {
+   "front": "Alarm features against IBS?",
+   "back": "Older onset, progression, bleeding, weight loss, nocturnal diarrhea, diarrhea despite fasting"
+  },
+  {
+   "front": "Labs arguing against IBS?",
+   "back": "Anemia, ↑ESR, blood/WBC in stool, stool >200–300 mL/day"
+  },
+  {
+   "front": "Baseline tests in IBS-D?",
+   "back": "CBC, fecal calprotectin/lactoferrin or CRP, celiac serology"
+  },
+  {
+   "front": "When is colonoscopy indicated in suspected IBS?",
+   "back": "Alarm features, onset after 40, or failed therapy"
+  },
+  {
+   "front": "Biopsies in chronic diarrhea colonoscopy?",
+   "back": "Random biopsies for microscopic colitis"
+  },
+  {
+   "front": "Diarrhea with gas — test?",
+   "back": "Lactose hydrogen breath test or lactose-free trial"
+  },
+  {
+   "front": "Bloating — test for SIBO?",
+   "back": "Glucose hydrogen breath test"
+  },
+  {
+   "front": "Best dietary therapy for IBS?",
+   "back": "Low FODMAP diet (restrict 2–6 weeks, reintroduce, personalize)"
+  },
+  {
+   "front": "Contraindication to low FODMAP diet?",
+   "back": "Eating disorders / avoidant restrictive eating"
+  },
+  {
+   "front": "Fiber type for IBS?",
+   "back": "Soluble (psyllium), not insoluble (wheat bran)"
+  },
+  {
+   "front": "Antispasmodic timing?",
+   "back": "30 min before meals (dicyclomine)"
+  },
+  {
+   "front": "Antidepressant effective in all IBS subtypes?",
+   "back": "Low-dose tricyclic"
+  },
+  {
+   "front": "IBS-D antidiarrheals?",
+   "back": "Loperamide, diphenoxylate-atropine, cholestyramine"
+  },
+  {
+   "front": "Rifaximin in IBS?",
+   "back": "IBS-D: 550 mg tid × 14 days; retreat on relapse"
+  },
+  {
+   "front": "Eluxadoline contraindications?",
+   "back": "Prior cholecystectomy, heavy alcohol use, prior pancreatitis"
+  },
+  {
+   "front": "Alosetron use?",
+   "back": "Severe IBS-D in women"
+  },
+  {
+   "front": "Guanylate cyclase-C agonists for IBS-C?",
+   "back": "Linaclotide, plecanatide (diarrhea)"
+  },
+  {
+   "front": "Lubiprostone mechanism and side effect?",
+   "back": "Chloride channel activator; nausea"
+  },
+  {
+   "front": "Tenapanor mechanism?",
+   "back": "NHE3 inhibitor (IBS-C)"
+  },
+  {
+   "front": "Tegaserod restriction?",
+   "back": "Women <65 without ischemic CV disease, ≤1 CV risk factor"
+  },
+  {
+   "front": "PEG vs lactulose?",
+   "back": "PEG better for frequency and pain"
+  },
+  {
+   "front": "Laxative to avoid in renal failure?",
+   "back": "Magnesium hydroxide (hypermagnesemia)"
+  },
+  {
+   "front": "Frequent sodium phosphate risks?",
+   "back": "Hyperphosphatemia, hypocalcemia, hypokalemia"
+  },
+  {
+   "front": "Probiotics in IBS?",
+   "back": "No AGA recommendation (low-quality data)"
+  },
+  {
+   "front": "IBS severity distribution?",
+   "back": "Mild 70%, moderate 25%, severe 5%"
+  },
+  {
+   "front": "Endocrine causes of constipation mimicking IBS?",
+   "back": "Hypothyroidism, hypoparathyroidism"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 27-year-old woman has 8 months of crampy lower abdominal pain about twice a week. The pain improves after defecation and comes with looser, more frequent stools. She has no bleeding, weight loss or nocturnal symptoms. Exam is normal. Which evaluation is most appropriate?",
+   "options": [
+    "Colonoscopy with biopsies",
+    "CT abdomen and pelvis",
+    "CBC, fecal calprotectin (or CRP), and celiac serology",
+    "Small-bowel capsule endoscopy",
+    "No testing at all"
+   ],
+   "answer": 2,
+   "explain": "Typical IBS-D without alarm features needs minimal testing. Check a CBC, rule out IBD with fecal calprotectin or lactoferrin and/or CRP, and do celiac serology. (A: Not needed without alarm features.) (B: Not needed without alarm features.) (D: Not needed without alarm features.) (E: Basic tests are recommended in IBS-D.) Source: Ch 0338, Approach to the Patient"
+  },
+  {
+   "q": "Which feature argues most strongly against a diagnosis of IBS in a patient with chronic diarrhea?",
+   "options": [
+    "Bloating and passage of mucus",
+    "Diarrhea that persists during a 48-hour fast and wakes the patient at night",
+    "Symptoms worsening with stress",
+    "Pain relieved by defecation",
+    "Small-volume loose stools"
+   ],
+   "answer": 1,
+   "explain": "Nocturnal diarrhea and diarrhea persisting after a 48-hour fast argue against IBS and suggest organic or secretory disease. (A: Typical of IBS.) (C: Typical of IBS.) (D: Typical of IBS.) (E: Typical of IBS.) Source: Ch 0338, Approach to the Patient"
+  },
+  {
+   "q": "A 52-year-old man has 3 months of new-onset alternating diarrhea and constipation with crampy pain. He has no prior GI history and no screening colonoscopy. What is the most appropriate step?",
+   "options": [
+    "Colonoscopy",
+    "Reassurance and fiber",
+    "Low FODMAP diet trial",
+    "Start a TCA",
+    "Rifaximin"
+   ],
+   "answer": 0,
+   "explain": "New symptoms with onset after age 40 (or alarm features, or failed therapy) warrant colonoscopy. (B: Premature without colonoscopy.) (C: Premature without colonoscopy.) (D: Premature without colonoscopy.) (E: Premature without colonoscopy.) Source: Ch 0338, Approach to the Patient"
+  },
+  {
+   "q": "A 31-year-old woman with IBS-D has bloating and loose stools that worsen with onions, garlic, wheat and apples. Which dietary approach has the best evidence?",
+   "options": [
+    "High insoluble fiber (wheat bran)",
+    "Gluten-free diet regardless of celiac testing",
+    "Prebiotic supplementation",
+    "Low FODMAP diet: 2–6 week restriction, then reintroduction to find triggers",
+    "Permanent elimination of all fruits"
+   ],
+   "answer": 3,
+   "explain": "A low FODMAP diet is the most effective dietary intervention (50–80% respond), mainly for pain and bloating. It uses a restriction, reintroduction and personalization sequence. (A: Insoluble fiber isn't supported.) (B: Not evidence based without celiac disease.) (C: Prebiotics often worsen symptoms.) (E: Avoid nutritionally depleted diets.) Source: Ch 0338, Low FODMAP Diet"
+  },
+  {
+   "q": "A 36-year-old man with IBS-D and bloating hasn't responded to loperamide. Which therapy is FDA approved for IBS-D and can be repeated if symptoms relapse?",
+   "options": [
+    "Polyethylene glycol",
+    "Linaclotide",
+    "Lubiprostone",
+    "Rifaximin 550 mg three times daily for 14 days",
+    "Tegaserod"
+   ],
+   "answer": 3,
+   "explain": "Rifaximin is FDA approved for IBS-D. Responders who relapse are more likely to respond to retreatment. (A: For IBS-C.) (B: For IBS-C.) (C: For IBS-C.) (E: For IBS-C.) Source: Ch 0338, Antibiotics"
+  },
+  {
+   "q": "A 44-year-old woman with IBS-D drinks heavily and had a cholecystectomy 3 years ago. Her doctor is considering eluxadoline. What is the main concern?",
+   "options": [
+    "QT prolongation",
+    "Hyperkalemia",
+    "Pancreatitis",
+    "Agranulocytosis",
+    "Ischemic colitis"
+   ],
+   "answer": 2,
+   "explain": "Eluxadoline carries a small risk of pancreatitis. Avoid it after cholecystectomy, with significant alcohol use, or with prior pancreatitis. (A: Not the cited concern.) (B: Not the cited concern.) (D: Not the cited concern.) (E: Not the cited concern.) Source: Ch 0338, Treatment"
+  },
+  {
+   "q": "A 29-year-old woman with IBS-C has hard, infrequent stools and pain despite psyllium. Which agent is a guanylate cyclase-C agonist approved for IBS-C?",
+   "options": [
+    "Alosetron",
+    "Eluxadoline",
+    "Loperamide",
+    "Cholestyramine",
+    "Linaclotide"
+   ],
+   "answer": 4,
+   "explain": "Linaclotide and plecanatide activate GC-C, raising cGMP, CFTR-mediated secretion and transit. Diarrhea is the main side effect. (A: Used for diarrhea.) (B: Used for diarrhea.) (C: Used for diarrhea.) (D: Used for diarrhea.) Source: Ch 0338, Secretagogues"
+  },
+  {
+   "q": "A 40-year-old woman with mixed-type IBS has frequent, painful cramping despite dietary changes. Which agent improves pain across all IBS subtypes, independent of mood?",
+   "options": [
+    "Opioid analgesics",
+    "Probiotics",
+    "Simethicone",
+    "Prebiotics",
+    "Low-dose tricyclic antidepressant"
+   ],
+   "answer": 4,
+   "explain": "TCAs work in all IBS subtypes, at lower doses and faster than for depression. (A: Not appropriate.) (B: AGA makes no recommendation.) (C: Data are conflicting.) (D: Prebiotics may worsen symptoms.) Source: Ch 0338, Treatment (antidepressants)"
+  },
+  {
+   "q": "A 68-year-old man with IBS-C and stage 4 CKD needs a laxative. Which should be avoided?",
+   "options": [
+    "Polyethylene glycol",
+    "Psyllium",
+    "Magnesium hydroxide",
+    "Linaclotide",
+    "Lactulose"
+   ],
+   "answer": 2,
+   "explain": "Chronic magnesium hydroxide can cause severe hypermagnesemia with renal impairment. (A: Not cited as dangerous in CKD.) (B: Not cited as dangerous in CKD.) (D: Not cited as dangerous in CKD.) (E: Not cited as dangerous in CKD.) Source: Ch 0338, Osmotic Laxatives"
+  },
+  {
+   "q": "A 34-year-old woman has 1 year of chronic watery diarrhea, has had loperamide failure, and has an elevated tissue transglutaminase IgA. What is the next step?",
+   "options": [
+    "Diagnose IBS-D and start rifaximin",
+    "Small-bowel biopsy by upper endoscopy to evaluate for celiac disease",
+    "Start eluxadoline",
+    "Low FODMAP diet only",
+    "Reassurance"
+   ],
+   "answer": 1,
+   "explain": "Celiac serology is part of the IBS-D workup. A positive result points to celiac disease, which must be pursued (confirmatory evaluation) before attributing symptoms to IBS. (A: Misses celiac disease.) (C: Misses celiac disease.) (D: Misses celiac disease.) (E: Misses celiac disease.) Source: Ch 0338, Approach to the Patient"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0339-diverticular-disease-and-common-anorectal-disorders",
+ "name": "Diverticular Disease and Common Anorectal Disorders (Harrison Ch 339)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 339: Diverticular Disease and Common Anorectal Disorders.",
+ "chapter": "Gastroenterology",
+ "flashcards": [
+  {
+   "front": "Diverticulosis prevalence over 60?",
+   "back": "About half"
+  },
+  {
+   "front": "Diverticula type and location in the West?",
+   "back": "Pseudodiverticula, sigmoid; rectum spared"
+  },
+  {
+   "front": "Diverticula location in Asian populations?",
+   "back": "Right colon/cecum (70%)"
+  },
+  {
+   "front": "Risk factors for diverticular disease?",
+   "back": "NSAIDs, aspirin, steroids, opioids, smoking, sedentary lifestyle"
+  },
+  {
+   "front": "Most common cause of hematochezia over 60?",
+   "back": "Diverticular bleeding"
+  },
+  {
+   "front": "Diverticular bleeding natural history?",
+   "back": "Usually stops spontaneously; 25% lifetime rebleed"
+  },
+  {
+   "front": "Ongoing diverticular bleed in stable patient?",
+   "back": "Angiography with superselective coil embolization"
+  },
+  {
+   "front": "Unlocalized massive lower GI bleed needing surgery?",
+   "back": "Subtotal colectomy"
+  },
+  {
+   "front": "Diverticulitis presentation?",
+   "back": "Fever, anorexia, LLQ pain, obstipation"
+  },
+  {
+   "front": "Diverticulitis imaging?",
+   "back": "Contrast CT abdomen/pelvis (wall >4 mm, fat stranding)"
+  },
+  {
+   "front": "Complications of diverticulitis?",
+   "back": "Abscess 16%, perforation 10%, stricture 5%, fistula 2%"
+  },
+  {
+   "front": "Colovesical fistula symptom?",
+   "back": "Pneumaturia"
+  },
+  {
+   "front": "Hinchey III vs IV?",
+   "back": "III purulent peritonitis; IV fecal peritonitis"
+  },
+  {
+   "front": "Antibiotics in uncomplicated diverticulitis?",
+   "back": "Not routinely needed in immunocompetent patients"
+  },
+  {
+   "front": "When to give antibiotics for diverticulitis?",
+   "back": "Immunocompromise, complicated disease, extensive inflammation, ASA III–IV, >5 d symptoms, ↑CRP/WBC"
+  },
+  {
+   "front": "Diverticulitis antibiotic regimen?",
+   "back": "3rd-gen cephalosporin (or cipro) + metronidazole, or amox-clav; ~5 days; oral = IV"
+  },
+  {
+   "front": "Diverticular abscess >3 cm with wall?",
+   "back": "CT-guided percutaneous drainage + antibiotics"
+  },
+  {
+   "front": "Contraindications to percutaneous abscess drainage?",
+   "back": "No access, pneumoperitoneum, fecal peritonitis"
+  },
+  {
+   "front": "Fecal peritonitis from diverticulitis?",
+   "back": "Hartmann procedure; no anastomosis"
+  },
+  {
+   "front": "Colonoscopy after diverticulitis?",
+   "back": "~6 weeks after first episode or complicated disease"
+  },
+  {
+   "front": "Nuts and popcorn in diverticulosis?",
+   "back": "No need to avoid (linked to lower recurrence)"
+  },
+  {
+   "front": "Elective colectomy after 2 uncomplicated attacks?",
+   "back": "Not mandatory; medical therapy can continue"
+  },
+  {
+   "front": "High perforation-risk groups in recurrent diverticulitis?",
+   "back": "Immunosuppressed, CKD, collagen-vascular disease (5×)"
+  },
+  {
+   "front": "Distal resection margin in sigmoid colectomy?",
+   "back": "Rectosigmoid (retained sigmoid doubles recurrence)"
+  },
+  {
+   "front": "Child with rectal prolapse — test?",
+   "back": "Sweat chloride (CF in 20%)"
+  },
+  {
+   "front": "Full-thickness prolapse vs hemorrhoidal prolapse?",
+   "back": "Circumferential folds vs radial grooves"
+  },
+  {
+   "front": "Rectal prolapse definitive treatment?",
+   "back": "Surgery: abdominal rectopexy (lower recurrence) or perineal (frail)"
+  },
+  {
+   "front": "Most common cause of fecal incontinence in women?",
+   "back": "Obstetric sphincter injury"
+  },
+  {
+   "front": "Absent anal wink?",
+   "back": "Neurogenic (S1) dysfunction"
+  },
+  {
+   "front": "Initial treatment for fecal incontinence?",
+   "back": "Biofeedback + stool bulking agents"
+  },
+  {
+   "front": "Sacral nerve stimulation indication?",
+   "back": "≥2 frank incontinence episodes per week"
+  },
+  {
+   "front": "Internal vs external hemorrhoids?",
+   "back": "Internal above dentate line (painless); external below (painful if thrombosed)"
+  },
+  {
+   "front": "Hemorrhoid bleeding with anemia?",
+   "back": "Rule out colorectal neoplasia"
+  },
+  {
+   "front": "Grade III hemorrhoids?",
+   "back": "Manual reduction → rubber band ligation or hemorrhoidectomy"
+  },
+  {
+   "front": "Grade IV hemorrhoids?",
+   "back": "Irreducible → hemorrhoidectomy"
+  },
+  {
+   "front": "Thrombosed external hemorrhoid <48 h?",
+   "back": "Excision with clot extraction"
+  },
+  {
+   "front": "Contraindications to hemorrhoid procedures?",
+   "back": "Immunocompromise, active proctitis"
+  },
+  {
+   "front": "Anorectal abscess treatment?",
+   "back": "Drainage (OR if diabetic/immunocompromised); antibiotics only for cellulitis/immunocompromise"
+  },
+  {
+   "front": "Recurrent perianal abscesses — consider?",
+   "back": "Diabetes, HIV, hematologic disease, Crohn's"
+  },
+  {
+   "front": "Fraction of abscesses forming fistulas?",
+   "back": "30–40%"
+  },
+  {
+   "front": "Goodsall's rule?",
+   "back": "Posterior external opening → posterior midline internal opening; anterior → radial"
+  },
+  {
+   "front": "Imaging for complex anal fistula?",
+   "back": "MRI"
+  },
+  {
+   "front": "Low vs high anal fistula treatment?",
+   "back": "Low: fistulotomy; high: seton then flap/LIFT"
+  },
+  {
+   "front": "Anal fissure location?",
+   "back": "Posterior midline (anterior less often)"
+  },
+  {
+   "front": "Lateral anal fissure?",
+   "back": "Evaluate for Crohn's, TB, syphilis, HIV, cancer"
+  },
+  {
+   "front": "Chronic fissure signs?",
+   "back": "Sentinel tag, hypertrophied papilla, exposed internal sphincter fibers"
+  },
+  {
+   "front": "Chronic anal fissure first-line?",
+   "back": "Topical nifedipine or botulinum toxin"
+  },
+  {
+   "front": "Lateral internal sphincterotomy downside?",
+   "back": "Incontinence (especially women)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 54-year-old healthy man has 2 days of LLQ pain, a temperature of 38.0°C, and a WBC count of 12,500/µL. CT shows sigmoid diverticula with wall thickening and pericolic fat stranding, with no abscess or free air. He tolerates oral fluids and has good support at home. What is the most appropriate management?",
+   "options": [
+    "Admit for IV piperacillin-tazobactam",
+    "Urgent sigmoid colectomy",
+    "Outpatient management with a clear/limited diet and analgesia; antibiotics aren't routinely required",
+    "Colonoscopy now",
+    "CT-guided drainage"
+   ],
+   "answer": 2,
+   "explain": "In immunocompetent patients with uncomplicated diverticulitis, antibiotics don't shorten recovery or reduce complications or recurrence. Outpatient care after ED observation is reasonable. (A: Not required.) (B: Not indicated.) (D: Colonoscopy comes ~6 weeks later.) (E: No abscess.) Source: Ch 0339, Medical Management of Diverticular Disease"
+  },
+  {
+   "q": "A 62-year-old woman has diverticulitis complicated by a 6-cm pericolic abscess with a well-defined wall. There's no free air and she is hemodynamically stable. What is the most appropriate next step?",
+   "options": [
+    "Antibiotics with CT-guided percutaneous drainage",
+    "Emergent Hartmann procedure",
+    "Antibiotics alone, discharge",
+    "Laparoscopic lavage",
+    "Colonoscopy to evaluate the abscess"
+   ],
+   "answer": 0,
+   "explain": "Abscesses >3 cm with a well-defined wall are drained percutaneously under CT along with antibiotics. Elective resection follows. (B: Reserved for failure or generalized peritonitis.) (C: Inadequate for this size.) (D: For Hinchey III.) (E: Contraindicated acutely.) Source: Ch 0339, Surgical Management (Hinchey Ib/II)"
+  },
+  {
+   "q": "A 70-year-old man on warfarin has painless, large-volume hematochezia. After resuscitation he is stable but continues to bleed. CT angiography shows active extravasation in the descending colon. What is the best next step?",
+   "options": [
+    "Total colectomy",
+    "Observation only",
+    "Upper endoscopy only",
+    "Barium enema",
+    "Mesenteric angiography with superselective coil embolization"
+   ],
+   "answer": 4,
+   "explain": "In a stable patient with ongoing diverticular bleeding, angiography with superselective coil embolization stops bleeding in 80% with <10% ischemia. (A: Surgery is for refractory or unstable patients.) (B: She's still bleeding.) (C: Doesn't localize a colonic source.) (D: Not therapeutic.) Source: Ch 0339, Diverticular Bleeding"
+  },
+  {
+   "q": "A 58-year-old man recovered from his first episode of uncomplicated sigmoid diverticulitis 6 weeks ago. He has never had a colonoscopy. What is recommended?",
+   "options": [
+    "Elective sigmoid colectomy",
+    "Colonoscopy",
+    "Lifelong antibiotics",
+    "Avoid nuts and popcorn",
+    "CT every 6 months"
+   ],
+   "answer": 1,
+   "explain": "Colonoscopy is recommended about 6 weeks after a first episode of diverticulitis. (A: Not required after one uncomplicated attack.) (C: Not indicated.) (D: The nut-avoidance advice is anecdotal; higher intake is linked to lower recurrence.) (E: Not indicated.) Source: Ch 0339, Colonoscopy; Medical Management"
+  },
+  {
+   "q": "A 66-year-old man has acute abdominal pain, diffuse peritonitis and free air. At laparotomy he has feculent peritonitis from a perforated sigmoid diverticulum (Hinchey IV). Which procedure is most appropriate?",
+   "options": [
+    "Resection with primary anastomosis without diversion",
+    "Laparoscopic lavage alone",
+    "Hartmann procedure (sigmoid resection with end colostomy)",
+    "Percutaneous drainage",
+    "Antibiotics alone"
+   ],
+   "answer": 2,
+   "explain": "With fecal peritonitis (Hinchey IV), no anastomosis should be attempted. Hartmann procedure (or washout with diversion) is used. (A: Contraindicated.) (B: Inadequate.) (D: Inadequate.) (E: Inadequate.) Source: Ch 0339, Surgical Management; Table 339-4"
+  },
+  {
+   "q": "A 3-year-old boy has recurrent rectal prolapse and poor weight gain. Which test should be done?",
+   "options": [
+    "Barium enema",
+    "Thyroid function only",
+    "Colonoscopy",
+    "Anorectal manometry",
+    "Sweat chloride test"
+   ],
+   "answer": 4,
+   "explain": "About 20% of children with rectal prolapse have cystic fibrosis. All children with prolapse need a sweat chloride test. (A: Not the priority test.) (B: Not the priority test.) (C: Not the priority test.) (D: Not the priority test.) Source: Ch 0339, Rectal Prolapse"
+  },
+  {
+   "q": "A 45-year-old man has severe, tearing anal pain with every bowel movement for 2 months, with a streak of blood on the paper. Exam shows a posterior midline fissure with a sentinel skin tag. Fiber and sitz baths haven't helped. What is the most appropriate next step?",
+   "options": [
+    "Lateral internal sphincterotomy as first-line",
+    "Topical nifedipine (or botulinum toxin injection)",
+    "Rubber band ligation",
+    "Incision and drainage",
+    "Oral antibiotics"
+   ],
+   "answer": 1,
+   "explain": "Chronic fissures (>6 weeks, sentinel tag) are treated first with topical nifedipine or botulinum toxin to lower sphincter tone (>80% heal). Sphincterotomy is reserved for failures. (A: Reserved for failures (incontinence risk).) (C: For hemorrhoids.) (D: For abscesses.) (E: Not indicated.) Source: Ch 0339, Anal Fissure"
+  },
+  {
+   "q": "A 31-year-old man has an anal fissure in the lateral position, along with weight loss and intermittent diarrhea. What is the most appropriate next step?",
+   "options": [
+    "Evaluate for Crohn's disease and other secondary causes (e.g., TB, syphilis, HIV, malignancy)",
+    "Topical nitroglycerin and reassurance",
+    "Lateral internal sphincterotomy",
+    "Hemorrhoidectomy",
+    "Fiber only"
+   ],
+   "answer": 0,
+   "explain": "A fissure that isn't posterior or anterior should prompt evaluation for Crohn's disease, TB, syphilis, HIV or malignancy. (B: Misses the underlying disease.) (C: Misses the underlying disease.) (D: Misses the underlying disease.) (E: Misses the underlying disease.) Source: Ch 0339, Anal Fissure"
+  },
+  {
+   "q": "A 38-year-old woman has painless bright red blood on the toilet paper and tissue that protrudes with defecation and must be pushed back in. Anoscopy confirms internal hemorrhoids. What is the appropriate treatment for this grade?",
+   "options": [
+    "Emergency hemorrhoidectomy",
+    "Sclerotherapy only",
+    "Topical nifedipine",
+    "Rubber band ligation (with fiber)",
+    "Lateral sphincterotomy"
+   ],
+   "answer": 3,
+   "explain": "Grade III internal hemorrhoids (prolapse needing manual reduction) are treated with fiber plus rubber band ligation, or hemorrhoidectomy. (A: Emergency surgery has more complications.) (B: For grades I–II.) (C: For fissures.) (E: For fissures.) Source: Ch 0339, Table 339-6"
+  },
+  {
+   "q": "A 52-year-old man with poorly controlled diabetes has a large, fluctuant, tender perianal mass and fever. What is the most appropriate management?",
+   "options": [
+    "Oral antibiotics and sitz baths",
+    "Office needle aspiration",
+    "Incision and drainage in the operating room under anesthesia",
+    "Seton placement and fistulotomy at once",
+    "MRI and observation"
+   ],
+   "answer": 2,
+   "explain": "Drainage is the standard. In diabetic or immunocompromised patients, drain in the OR because of the necrotizing infection risk. Antibiotics alone are inadequate. (A: Antibiotics alone are inadequate.) (B: Aspiration is inadequate.) (D: Fistula surgery isn't done acutely.) (E: Delays drainage.) Source: Ch 0339, Anorectal Abscess"
+  },
+  {
+   "q": "A 46-year-old woman has persistent drainage from a perianal opening 1 month after drainage of an abscess. Exam under anesthesia finds a transsphincteric fistula involving more than one-third of the sphincter. What is the most appropriate approach?",
+   "options": [
+    "Primary fistulotomy dividing the sphincter",
+    "Antibiotics alone",
+    "Observation; it will close spontaneously",
+    "Seton placement, followed by a sphincter-sparing procedure (advancement flap or LIFT)",
+    "Diverting colostomy"
+   ],
+   "answer": 3,
+   "explain": "Start with a seton. High transsphincteric fistulas then get sphincter-sparing repair (advancement flap, LIFT, glue) to avoid incontinence. (A: Fistulotomy is for intersphincteric or low fistulas.) (B: Inadequate.) (C: Inadequate.) (E: Excessive.) Source: Ch 0339, Fistula in Ano"
+  },
+  {
+   "q": "A 61-year-old multiparous woman has passive fecal incontinence. Endoanal ultrasound shows an anterior sphincter defect. Which intervention should be part of the initial management for all patients with fecal incontinence?",
+   "options": [
+    "Biofeedback (with stool-bulking agents)",
+    "Overlapping sphincteroplasty immediately",
+    "Colostomy",
+    "Sacral nerve stimulation as first step",
+    "Stem cell injection"
+   ],
+   "answer": 0,
+   "explain": "Biofeedback is risk-free and helps most patients, so it should be part of the initial plan for everyone, along with stool bulking. (B: Sphincteroplasty fails in 50% by 5 years and isn't first.) (C: Not initial.) (D: For refractory cases with ≥2 episodes per week.) (E: Investigational.) Source: Ch 0339, Fecal Incontinence"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0341-acute-intestinal-obstruction",
+ "name": "Acute Intestinal Obstruction (Harrison Ch 341)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 341: Acute Intestinal Obstruction.",
+ "chapter": "Gastroenterology",
+ "flashcards": [
+  {
+   "front": "Most common cause of small bowel obstruction?",
+   "back": "Postoperative adhesions (>50%)"
+  },
+  {
+   "front": "Most common cause of large bowel obstruction?",
+   "back": "Colorectal cancer (~2/3), then diverticulitis"
+  },
+  {
+   "front": "Most common carcinomatosis source causing SBO?",
+   "back": "Ovarian cancer"
+  },
+  {
+   "front": "Hernia type increased after Roux-en-Y bypass?",
+   "back": "Internal hernia"
+  },
+  {
+   "front": "Mortality of strangulated obstruction if operated >24–30 h?",
+   "back": "Triples (from ~8%)"
+  },
+  {
+   "front": "Electrolyte pattern with obstruction vomiting?",
+   "back": "Hypokalemic hypochloremic metabolic alkalosis"
+  },
+  {
+   "front": "Closed-loop obstruction causes?",
+   "back": "Volvulus, hernia; highest strangulation risk"
+  },
+  {
+   "front": "Cecal diameter with perforation risk?",
+   "back": ">10–12 cm (closed loop with competent ileocecal valve)"
+  },
+  {
+   "front": "Proximal vs distal SBO presentation?",
+   "back": "Proximal: early profuse vomiting, little distention; distal: distention, feculent vomiting"
+  },
+  {
+   "front": "Bowel sounds: SBO vs ileus?",
+   "back": "SBO high-pitched early, hypoactive later; ileus hypoactive from the start"
+  },
+  {
+   "front": "Signs of strangulation?",
+   "back": "Fever, tachycardia, localized peritonitis, pain out of proportion, leukocytosis, acidosis"
+  },
+  {
+   "front": "Lab test that reliably detects strangulation?",
+   "back": "None"
+  },
+  {
+   "front": "SBO plain film?",
+   "back": "Dilated loops >2.5 cm, air-fluid levels (staircase), little colonic gas"
+  },
+  {
+   "front": "Coffee bean sign?",
+   "back": "Sigmoid volvulus"
+  },
+  {
+   "front": "CT accuracy for closed-loop obstruction?",
+   "back": "Only ~60%"
+  },
+  {
+   "front": "Late CT signs of bowel necrosis?",
+   "back": "Pneumatosis, mesenteric venous gas, pneumoperitoneum"
+  },
+  {
+   "front": "Water-soluble contrast in cecum within 24 h?",
+   "back": "Predicts nonoperative resolution (~95%)"
+  },
+  {
+   "front": "Oral barium with possible obstruction?",
+   "back": "Never"
+  },
+  {
+   "front": "Initial SBO management?",
+   "back": "IV fluids, electrolytes, NG decompression, Foley, serial exams"
+  },
+  {
+   "front": "Proportion of SBO resolving nonoperatively?",
+   "back": "60–80% of selected cases"
+  },
+  {
+   "front": "Indications for SBO surgery?",
+   "back": "Complete obstruction, strangulation/closed loop, peritonitis, deterioration"
+  },
+  {
+   "front": "Electrolyte causes of ileus?",
+   "back": "Hypokalemia, hypomagnesemia, hyponatremia, uremia, hyperglycemia"
+  },
+  {
+   "front": "Drugs causing ileus?",
+   "back": "Opioids, anticholinergics, TCAs, haloperidol, antihistamines"
+  },
+  {
+   "front": "Peripheral μ-opioid antagonists for post-op ileus?",
+   "back": "Alvimopan, methylnaltrexone"
+  },
+  {
+   "front": "Ogilvie syndrome treatment?",
+   "back": "Exclude mechanical obstruction → IV neostigmine (cardiac monitoring, atropine ready)"
+  },
+  {
+   "front": "Sigmoid volvulus treatment?",
+   "back": "Endoscopic decompression, then elective resection"
+  },
+  {
+   "front": "Cecal volvulus treatment?",
+   "back": "Surgery"
+  },
+  {
+   "front": "Sigmoid volvulus risk factors?",
+   "back": "Elderly, institutionalized, psychotropics, chronic constipation"
+  },
+  {
+   "front": "Adult intussusception?",
+   "back": "Lead point (polyp/tumor) → primary resection"
+  },
+  {
+   "front": "Gallstone ileus treatment?",
+   "back": "Enterolithotomy; don't address gallbladder emergently"
+  },
+  {
+   "front": "Usual site of gallstone ileus?",
+   "back": "Ileum (via cholecystoduodenal fistula)"
+  },
+  {
+   "front": "Malignant colonic obstruction option?",
+   "back": "Stent (palliation or bridge to surgery)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 64-year-old woman with a prior hysterectomy has 24 hours of colicky periumbilical pain, distention and bilious vomiting, with no flatus for 12 hours. She is afebrile with mild diffuse tenderness and no peritoneal signs. X-ray shows dilated small-bowel loops with air-fluid levels and little colonic gas. What is the most appropriate initial management?",
+   "options": [
+    "Immediate laparotomy",
+    "IV fluids, electrolyte repletion, NG decompression and serial exams",
+    "Oral barium follow-through",
+    "Colonoscopy",
+    "Neostigmine"
+   ],
+   "answer": 1,
+   "explain": "Simple partial adhesive SBO without strangulation is first managed with fluids, electrolyte correction, NG decompression and serial exams. About 60–80% of selected cases resolve. (A: Surgery is for complete obstruction or strangulation.) (C: Never give oral barium with possible obstruction.) (D: Not indicated.) (E: For Ogilvie syndrome.) Source: Ch 0341, Treatment; Intraoperative Strategies"
+  },
+  {
+   "q": "The patient in Question 1 develops a fever of 38.8°C, a heart rate of 124, focal tenderness with guarding, a WBC of 19,000/µL with bandemia, and a rising lactate. What is the most appropriate next step?",
+   "options": [
+    "Continue NG decompression for 48 more hours",
+    "Water-soluble contrast challenge",
+    "Start alvimopan",
+    "Repeat x-ray in 12 hours",
+    "Urgent surgical exploration"
+   ],
+   "answer": 4,
+   "explain": "Fever, tachycardia, localized peritonitis, leukocytosis with immature forms and acidosis suggest strangulation. Mortality triples when surgery is delayed past 24–30 hours. (A: Delays surgery.) (B: Delays surgery.) (C: Delays surgery.) (D: Delays surgery.) Source: Ch 0341, Epidemiology; History and Physical; Laboratory"
+  },
+  {
+   "q": "An 82-year-old nursing home resident on antipsychotics with chronic constipation has acute massive abdominal distention, pain and obstipation. X-ray shows a large, inverted U-shaped \"coffee bean\" loop arising from the pelvis. There are no peritoneal signs. What is the most appropriate initial treatment?",
+   "options": [
+    "Endoscopic (sigmoidoscopic) decompression, followed by elective resection",
+    "Neostigmine IV",
+    "Emergent right hemicolectomy",
+    "Barium enema reduction",
+    "Observation with laxatives"
+   ],
+   "answer": 0,
+   "explain": "Sigmoid volvulus (elderly, institutionalized, psychotropics, coffee-bean sign) is decompressed endoscopically, and definitive correction is then scheduled electively. (B: For pseudo-obstruction.) (C: Wrong segment; surgery is for cecal volvulus.) (D: Barium isn't used.) (E: Delays treatment.) Source: Ch 0341, Volvulus"
+  },
+  {
+   "q": "A 70-year-old man is on day 4 after hip replacement and receiving opioids. He has marked colonic distention (cecum 11 cm) without mechanical obstruction on CT, and electrolytes have been corrected. What is the most appropriate pharmacologic therapy?",
+   "options": [
+    "Metoclopramide",
+    "Erythromycin",
+    "IV neostigmine with cardiac monitoring and atropine available",
+    "Loperamide",
+    "Oral barium"
+   ],
+   "answer": 2,
+   "explain": "For acute colonic pseudo-obstruction (Ogilvie), once mechanical obstruction is excluded, IV neostigmine is the most common therapy. It requires cardiac monitoring with atropine available. (A: Not the cited therapy.) (B: Not the cited therapy.) (D: Worsens dysmotility.) (E: Contraindicated.) Source: Ch 0341, Colonic Pseudo-Obstruction"
+  },
+  {
+   "q": "A 76-year-old woman has intermittent SBO symptoms. CT shows pneumobilia and an obstructing radiopaque mass in the distal ileum. What is the most appropriate operation?",
+   "options": [
+    "Enterolithotomy, without addressing the gallbladder emergently",
+    "Cholecystectomy with fistula repair and enterolithotomy at once",
+    "Right hemicolectomy",
+    "ERCP",
+    "Lithotripsy"
+   ],
+   "answer": 0,
+   "explain": "Gallstone ileus (stone through a cholecystoduodenal fistula, often lodging in the ileum) is treated by enterolithotomy. Addressing the gallbladder during urgent surgery isn't recommended. (B: Not recommended urgently.) (C: Not indicated.) (D: Not indicated.) (E: Not indicated.) Source: Ch 0341, Adult Intussusception and Gallstone Ileus"
+  },
+  {
+   "q": "A 55-year-old woman with a history of SBO is being evaluated for possible obstruction. Which study should never be given orally while obstruction is still possible?",
+   "options": [
+    "Water-soluble contrast (Gastrografin)",
+    "Barium",
+    "IV contrast for CT",
+    "Ultrasound gel",
+    "Oral water"
+   ],
+   "answer": 1,
+   "explain": "Oral barium should never be given until obstruction is excluded. It can form concretions and makes later CT or angiography uninterpretable. (A: Water-soluble contrast is used diagnostically and therapeutically.) (C: Acceptable.) (D: Acceptable.) (E: Acceptable.) Source: Ch 0341, Laboratory and Imaging Studies"
+  },
+  {
+   "q": "A 79-year-old man has 1 week of progressive distention and obstipation. CT shows a dilated colon to the sigmoid with a cecal diameter of 13 cm and an obstructing sigmoid mass. Why is this particularly urgent?",
+   "options": [
+    "Incompetent ileocecal valve decompresses the colon into the small bowel",
+    "Sigmoid masses don't cause ischemia",
+    "A competent ileocecal valve creates a closed loop, with cecal perforation risk above 10–12 cm",
+    "Colon cancer obstruction is always partial",
+    "Hypokalemia is the main risk"
+   ],
+   "answer": 2,
+   "explain": "Distal colonic obstruction with a competent ileocecal valve creates a closed loop. The cecum dilates and risks ischemic perforation, especially when larger than 10–12 cm. (A: Wrong.) (B: Wrong.) (D: Wrong.) (E: Wrong.) Source: Ch 0341, Pathophysiology"
+  },
+  {
+   "q": "A 47-year-old woman with known adhesive SBO is being managed nonoperatively. Water-soluble oral contrast given 8 hours ago is now seen in the cecum. What does this indicate?",
+   "options": [
+    "Need for urgent laparotomy",
+    "Closed-loop obstruction",
+    "Strangulation",
+    "High likelihood of resolution with nonoperative management",
+    "Need for barium follow-through"
+   ],
+   "answer": 3,
+   "explain": "Water-soluble contrast reaching the cecum within 4–24 hours predicts improvement with about 95% sensitivity and specificity. (A: The opposite.) (B: The opposite.) (C: The opposite.) (E: Barium is contraindicated.) Source: Ch 0341, Laboratory and Imaging Studies"
+  },
+  {
+   "q": "A 58-year-old man with severe hypokalemia (2.6 mEq/L) and hypomagnesemia after diuretic overuse has abdominal distention, hypoactive bowel sounds from the start, minimal colicky pain, and continued passage of some flatus. CT shows diffuse small- and large-bowel dilation without a transition point. What is the most likely diagnosis?",
+   "options": [
+    "Adhesive SBO",
+    "Sigmoid volvulus",
+    "Strangulated hernia",
+    "Gallstone ileus",
+    "Ileus from electrolyte abnormalities"
+   ],
+   "answer": 4,
+   "explain": "Ileus (functional obstruction) has hypoactive bowel sounds from the outset, little colicky pain and ongoing flatus. Hypokalemia and hypomagnesemia are classic causes. (A: Mechanical obstruction has a transition point.) (B: Mechanical obstruction has a transition point.) (C: Mechanical obstruction has a transition point.) (D: Mechanical obstruction has a transition point.) Source: Ch 0341, Table 341-3; History and Physical"
+  },
+  {
+   "q": "A 44-year-old woman with prior Roux-en-Y gastric bypass has intermittent severe abdominal pain and vomiting. Which cause of obstruction is particularly increased after this surgery?",
+   "options": [
+    "Carcinomatosis",
+    "Sigmoid volvulus",
+    "Gallstone ileus",
+    "Internal hernia",
+    "Meckel diverticulum"
+   ],
+   "answer": 3,
+   "explain": "Laparoscopic or open Roux-en-Y gastric bypass increases the risk of internal herniation. (A: Not specifically linked to bypass.) (B: Not specifically linked to bypass.) (C: Not specifically linked to bypass.) (E: Not specifically linked to bypass.) Source: Ch 0341, Epidemiology"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0342-acute-appendicitis-and-peritonitis",
+ "name": "Acute Appendicitis and Peritonitis (Harrison Ch 342)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 342: Acute Appendicitis and Peritonitis.",
+ "chapter": "Gastroenterology",
+ "flashcards": [
+  {
+   "front": "Peak age of appendicitis?",
+   "back": "10–19 years"
+  },
+  {
+   "front": "Perforation risk groups?",
+   "back": "<5 and >65 years"
+  },
+  {
+   "front": "Classic appendicitis pain sequence?",
+   "back": "Periumbilical → RLQ (McBurney) over 12–24 h"
+  },
+  {
+   "front": "Nausea timing: appendicitis vs gastroenteritis?",
+   "back": "Appendicitis: after pain; gastroenteritis: before"
+  },
+  {
+   "front": "Symptom whose absence questions appendicitis?",
+   "back": "Anorexia"
+  },
+  {
+   "front": "Fever frequency in simple appendicitis?",
+   "back": "10–20%; >38.3°C suggests complication"
+  },
+  {
+   "front": "Rovsing's sign?",
+   "back": "LLQ palpation → RLQ pain"
+  },
+  {
+   "front": "Obturator sign?",
+   "back": "Pain with internal hip rotation → pelvic appendix"
+  },
+  {
+   "front": "Psoas sign?",
+   "back": "Pain with right hip extension → retrocecal appendix"
+  },
+  {
+   "front": "Pelvic appendicitis symptoms?",
+   "back": "Dysuria, frequency, diarrhea, tenesmus; rectal tenderness"
+  },
+  {
+   "front": "Perforation near appendiceal base?",
+   "back": "Suspect another process (e.g., tumor)"
+  },
+  {
+   "front": "Pylephlebitis?",
+   "back": "Septic portal vein thrombosis with liver abscesses after perforation"
+  },
+  {
+   "front": "Leukocytosis in appendicitis?",
+   "back": "Mild–moderate in ~70%; left shift >95%"
+  },
+  {
+   "front": "Mandatory test in women with RLQ pain?",
+   "back": "Pregnancy test"
+  },
+  {
+   "front": "UA findings in appendicitis?",
+   "back": "Sterile pyuria/hematuria possible (adjacent ureter/bladder)"
+  },
+  {
+   "front": "Appendicitis US accuracy?",
+   "back": "Sensitivity ~0.86, specificity ~0.81 (operator dependent)"
+  },
+  {
+   "front": "Appendicitis CT accuracy?",
+   "back": "Sensitivity ≥0.94, specificity ≥0.95"
+  },
+  {
+   "front": "CT findings of appendicitis?",
+   "back": "Diameter >6 mm, wall thickening, non-filling lumen, stranding"
+  },
+  {
+   "front": "Nonvisualized appendix on imaging?",
+   "back": "Doesn't exclude appendicitis"
+  },
+  {
+   "front": "Uncertain appendicitis diagnosis?",
+   "back": "Observe and re-examine over 6–8 h; CT"
+  },
+  {
+   "front": "Analgesia in suspected appendicitis?",
+   "back": "Acceptable after initial exam"
+  },
+  {
+   "front": "Appendiceal abscess management?",
+   "back": "IV antibiotics + percutaneous drainage; interval appendectomy 6–12 weeks"
+  },
+  {
+   "front": "Fetal mortality with perforated appendicitis?",
+   "back": "~4× higher (5% → 20%)"
+  },
+  {
+   "front": "Appendix location in pregnancy?",
+   "back": "Displaced upward toward right flank/RUQ"
+  },
+  {
+   "front": "Fever/leukocytosis beyond post-op day 5?",
+   "back": "Intra-abdominal abscess"
+  },
+  {
+   "front": "Mortality perforated vs nonperforated appendicitis?",
+   "back": "~3% (up to 15% elderly) vs 0.1–0.5%"
+  },
+  {
+   "front": "Secondary vs primary peritonitis?",
+   "back": "Secondary: perforated viscus; primary: no source (ascites)"
+  },
+  {
+   "front": "Most common sources of secondary peritonitis?",
+   "back": "Appendix, diverticula, peptic ulcer"
+  },
+  {
+   "front": "Causes of aseptic peritonitis?",
+   "back": "Gastric juice, bile, pancreatic enzymes, blood, urine; FMF, SLE, porphyria"
+  },
+  {
+   "front": "Peritonitis with ascites in stable patient?",
+   "back": "Diagnostic paracentesis"
+  },
+  {
+   "front": "Free air with peritonitis?",
+   "back": "Surgical emergency"
+  },
+  {
+   "front": "Peritonitis mortality in elderly/immunocompromised?",
+   "back": ">40%"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 19-year-old man had vague periumbilical pain yesterday that has moved to the right lower quadrant, followed by anorexia and one episode of vomiting. Temperature is 37.8°C, with tenderness at McBurney's point and pain in the RLQ when the LLQ is palpated. WBC is 14,000/µL with a left shift. What is the most appropriate management?",
+   "options": [
+    "Discharge with antiemetics",
+    "Colonoscopy",
+    "Oral antibiotics and outpatient follow-up in 2 weeks",
+    "Barium enema",
+    "Surgical consultation for appendectomy (laparoscopic) after fluid resuscitation"
+   ],
+   "answer": 4,
+   "explain": "Classic appendicitis (migration of pain to the RLQ, anorexia, vomiting after pain, Rovsing's sign, left shift) warrants appendectomy, usually laparoscopic, after correcting fluids and electrolytes. (A: Dangerous.) (B: Not indicated.) (C: Dangerous.) (D: Not indicated.) Source: Ch 0342, Clinical Manifestations; Treatment"
+  },
+  {
+   "q": "A 25-year-old woman has RLQ pain and nausea. Before any imaging or surgical decision, which test is mandatory?",
+   "options": [
+    "Serum lipase only",
+    "Urine or serum pregnancy test",
+    "Stool culture",
+    "Abdominal x-ray",
+    "CA-125"
+   ],
+   "answer": 1,
+   "explain": "Every woman of childbearing age needs a pregnancy test. Ectopic pregnancy is a key mimic. (A: Not sufficient alone.) (C: Not mandatory.) (D: Not mandatory.) (E: Not mandatory.) Source: Ch 0342, Laboratory Testing"
+  },
+  {
+   "q": "A 28-year-old woman at 24 weeks' gestation has nausea and right-sided abdominal pain that is located higher than usual, near the right flank. Which statement is most accurate?",
+   "options": [
+    "Appendicitis is rare in pregnancy",
+    "CT with contrast is the required first test",
+    "Appendectomy should be delayed until after delivery",
+    "Perforation raises fetal mortality about fourfold, and ultrasound can aid early diagnosis",
+    "Pain location is always at McBurney's point"
+   ],
+   "answer": 3,
+   "explain": "Appendicitis is the most common extrauterine surgical emergency in pregnancy. The appendix shifts upward, and perforation increases fetal mortality from 5% to 20%. Ultrasound helps early diagnosis. (A: It's the most common extrauterine surgical emergency.) (B: Ultrasound is preferred first.) (C: Delay risks perforation.) (E: The appendix shifts upward.) Source: Ch 0342, Special Patient Populations"
+  },
+  {
+   "q": "A 40-year-old man has had RLQ pain for 6 days, a temperature of 38.5°C, and a tender RLQ mass. CT shows a 5-cm periappendiceal abscess. He is stable. What is the most appropriate management?",
+   "options": [
+    "Immediate appendectomy",
+    "Discharge on oral antibiotics",
+    "Colonoscopy now",
+    "Observation without antibiotics",
+    "Broad-spectrum IV antibiotics and percutaneous drainage, with interval appendectomy at 6–12 weeks"
+   ],
+   "answer": 4,
+   "explain": "A phlegmon or abscess (especially >3 cm) is managed with broad-spectrum antibiotics, percutaneous drainage, fluids and bowel rest. Interval appendectomy follows at 6–12 weeks. (A: Harder with active inflammation.) (B: Inadequate.) (C: Not now.) (D: Inadequate.) Source: Ch 0342, Treatment"
+  },
+  {
+   "q": "A 22-year-old woman has 12 hours of RLQ pain. Exam is equivocal, WBC is 10,800/µL, and ultrasound doesn't visualize the appendix. Which statement is correct?",
+   "options": [
+    "Nonvisualization of the appendix rules out appendicitis",
+    "A normal WBC rules out appendicitis",
+    "CT can be obtained when the diagnosis is uncertain, without increasing perforation risk",
+    "Pain medication must be withheld until surgery",
+    "A plain film is the most useful next test"
+   ],
+   "answer": 2,
+   "explain": "CT (sensitivity ≥0.94, specificity ≥0.95) is useful when the diagnosis is uncertain, and delaying surgery to get it doesn't increase perforation risk. (A: Nonvisualization doesn't exclude appendicitis.) (B: Leukocytosis is absent in about 30%.) (D: Analgesia is appropriate after the initial exam.) (E: Plain films are rarely helpful.) Source: Ch 0342, Imaging; Treatment"
+  },
+  {
+   "q": "A 31-year-old man reports nausea and vomiting that began before mild diffuse crampy pain, plus watery diarrhea, after his roommate had the same illness. Which feature best argues against appendicitis?",
+   "options": [
+    "Nausea and vomiting preceding the onset of pain",
+    "RLQ tenderness",
+    "Mild leukocytosis",
+    "Anorexia",
+    "Low-grade fever"
+   ],
+   "answer": 0,
+   "explain": "In appendicitis, nausea and vomiting follow the onset of pain. Nausea first suggests gastroenteritis. (B: Consistent with appendicitis.) (C: Consistent with appendicitis.) (D: Consistent with appendicitis.) (E: Consistent with appendicitis.) Source: Ch 0342, Clinical Manifestations"
+  },
+  {
+   "q": "Which physical sign suggests a retrocecal appendix?",
+   "options": [
+    "Rovsing's sign",
+    "Obturator sign",
+    "Murphy's sign",
+    "Iliopsoas sign (pain on right hip extension)",
+    "Cullen's sign"
+   ],
+   "answer": 3,
+   "explain": "Iliopsoas sign (pain on extending the right hip) suggests a retrocecal appendix. (A: Rovsing's sign is LLQ pressure causing RLQ pain.) (B: Obturator sign suggests a pelvic appendix.) (C: Murphy's sign is gallbladder.) (E: Cullen's sign is retroperitoneal hemorrhage.) Source: Ch 0342, Table 342-4"
+  },
+  {
+   "q": "A 68-year-old man had a laparoscopic appendectomy for perforated appendicitis. On postoperative day 6 he still has fever and leukocytosis. What is the most likely complication?",
+   "options": [
+    "Intra-abdominal abscess",
+    "Normal postoperative course",
+    "Pulmonary embolism as the only consideration",
+    "Drug fever only",
+    "Recurrent appendicitis"
+   ],
+   "answer": 0,
+   "explain": "Fever and leukocytosis are the most common postoperative findings. Persistence beyond 5 days suggests an intra-abdominal abscess. (B: Persistence beyond 5 days isn't normal.) (C: Abscess must be considered first.) (D: Abscess must be considered first.) (E: The appendix was removed.) Source: Ch 0342, Treatment"
+  },
+  {
+   "q": "A 58-year-old man with cirrhosis and ascites has fever and diffuse abdominal tenderness, with no free air. What is the most appropriate diagnostic step?",
+   "options": [
+    "Immediate laparotomy",
+    "Diagnostic paracentesis with cell count, protein, LDH and culture",
+    "Colonoscopy",
+    "Barium enema",
+    "Observation"
+   ],
+   "answer": 1,
+   "explain": "Over 90% of spontaneous bacterial peritonitis occurs with ascites. In stable patients with ascites, diagnostic paracentesis (protein, LDH, cell count) is indicated. (A: There's no free air.) (C: Not indicated.) (D: Not indicated.) (E: Not appropriate.) Source: Ch 0342, Acute Peritonitis"
+  },
+  {
+   "q": "A 47-year-old man has sudden severe generalized abdominal pain, board-like rigidity, tachycardia and hypotension. Upright x-ray shows free air under the diaphragm. What is the most appropriate management?",
+   "options": [
+    "Paracentesis",
+    "Outpatient antibiotics",
+    "Resuscitation, broad-spectrum antibiotics and urgent surgical source control",
+    "Repeat x-ray in 24 hours",
+    "Colonoscopy"
+   ],
+   "answer": 2,
+   "explain": "Secondary peritonitis from a perforated viscus (free air) is a surgical emergency. Treat with resuscitation, antibiotics and surgical correction. (A: Not appropriate.) (B: Not appropriate.) (D: Delays treatment.) (E: Not appropriate.) Source: Ch 0342, Acute Peritonitis"
+  }
+ ]
+},
 ];

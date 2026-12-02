@@ -38,6 +38,7 @@ CHAPTER_MAP = {
     274: "Cardiology", 275: "Cardiology", 281: "Cardiology", 284: "Cardiology", 285: "Cardiology", 286: "Cardiology", 288: "Cardiology", 290: "Cardiology",
     291: "Cardiology", 292: "Cardiology", 298: "Pulmonology", 303: "Pulmonology", 304: "Pulmonology", 305: "Pulmonology", 312: "Pulmonology", 314: "Pulmonology", 315: "Pulmonology", 317: "Cardiology",
     321: "Nephrology", 322: "Nephrology", 326: "Nephrology", 330: "Nephrology",
+    334: "Gastroenterology", 335: "Gastroenterology", 337: "Gastroenterology", 338: "Gastroenterology", 339: "Gastroenterology", 341: "Gastroenterology", 342: "Gastroenterology",
     20: "Infectious Diseases", 21: "Infectious Diseases", 22: "Infectious Diseases",
 }
 DEFAULT_CHAPTER = "General Medicine"
