@@ -123,6 +123,25 @@ section{margin-bottom:38px}
 .card .prog{position:absolute;right:14px;top:16px;font-family:'JetBrains Mono',monospace;font-size:10px;
   color:var(--teal);font-weight:700;display:none}
 .card.has-prog .prog{display:block}
+.card.old .card-bar{background:var(--ink-faint)}
+.card.old .card-idx{color:var(--ink-faint)}
+
+/* ---------- Home: recommended chapter ---------- */
+.rec-card{background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--red);border-radius:var(--r);
+  padding:20px 22px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:12px}
+.rec-eyebrow{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--red);font-weight:700}
+.rec-title{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:22px;letter-spacing:-.02em;line-height:1.2}
+.rec-why{font-size:13px;color:var(--ink-soft);line-height:1.5}
+.rec-meter{height:6px;border-radius:4px;background:var(--paper-2);overflow:hidden}
+.rec-meter span{display:block;height:100%;background:var(--teal)}
+.rec-stats{font-family:'JetBrains Mono',monospace;font-size:11.5px;color:var(--ink-faint)}
+.rec-stats b{color:var(--ink)}
+.rec-steps{display:flex;gap:10px;flex-wrap:wrap}
+.rec-skip{border:none;background:none;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:12.5px;color:var(--ink-soft);cursor:pointer;padding:4px 0;align-self:flex-start}
+.rec-skip:hover{color:var(--red);text-decoration:underline}
+.inline-link{color:var(--red);font-weight:600;text-decoration:none}
+.inline-link:hover{text-decoration:underline}
+.old-banner{font-size:13px;color:var(--ink-soft);background:var(--paper-2);border:1px dashed var(--line);border-radius:10px;padding:12px 14px;margin-bottom:20px;line-height:1.5}
 
 /* ---------- Controls row ---------- */
 .controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:18px}
@@ -580,7 +599,7 @@ footer .mono{font-size:11px}
   <div class="wrap hero">
     <div class="eyebrow">Cardiology · Rheumatology · Pulmonology · Infectious Diseases · Allergy & Immunology · Geriatrics · Radiology · Endocrinology · Nephrology · Neurology · Hematology · Gastroenterology · Emergency Medicine · Oncology · General Medicine · Exam Prep</div>
     <h1>The Rhythm Strip</h1>
-    <p class="subtitle">An active-recall platform built from your lecture summaries — flashcards, question banks, a drug reference, disease-classification maps, and a searchable index across all chapters.</p>
+    <p class="subtitle">An active-recall platform built on Harrison's 22e — a chapter-by-chapter reference, flashcards, question banks, a drug reference, disease-classification maps, and a searchable index across all chapters.</p>
     <div class="hero-meta" id="heroMeta"></div>
   </div>
 </header>
@@ -624,6 +643,10 @@ footer .mono{font-size:11px}
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16M4 12h16M4 19h10"/></svg>
         Old Reference
       </button>
+      <button class="tab" data-view="legacy">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 13h6"/></svg>
+        Old Topics
+      </button>
       <button class="tab" data-view="drugs">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.5 20.5 4 14a5 5 0 0 1 7-7l6.5 6.5a5 5 0 0 1-7 7Z"/><path d="m8.5 8.5 7 7"/></svg>
         Drugs
@@ -647,10 +670,17 @@ footer .mono{font-size:11px}
 <main class="wrap">
   <!-- HOME -->
   <div class="view active" id="view-home">
+    <section id="recSection" style="display:none">
+      <div class="sec-head">
+        <div class="sec-title">Recommended next</div>
+        <div class="sec-note">Picked from the Harrison chapters you've covered least on this device.</div>
+      </div>
+      <div id="recCard"></div>
+    </section>
     <section>
       <div class="sec-head">
         <div class="sec-title">Topics</div>
-        <div class="sec-note">Tap a topic to drill its flashcards. Progress is saved on this device.</div>
+        <div class="sec-note">Harrison's 22e chapters. Tap a topic to drill its flashcards. Earlier lecture-based topics are under <a href="#" class="inline-link" onclick="switchView('legacy');return false">Old Topics</a>.</div>
       </div>
       <div class="grid" id="topicGrid"></div>
     </section>
@@ -862,6 +892,12 @@ footer .mono{font-size:11px}
       <button class="btn" onclick="setAllRef(false)">Collapse all</button>
     </div>
     <div id="refList"></div>
+  </div>
+
+  <!-- OLD TOPICS (lecture-based content from before the Harrison chapters; kept for now) -->
+  <div class="view" id="view-legacy">
+    <div class="old-banner">These are the earlier lecture-summary topics. They're kept for now but no longer appear on the Overview, in "All topics" decks, or in the default quiz mix. You can still pick them in the Flashcards and Quiz menus (listed as "Old · …").</div>
+    <div id="legacyGrid"></div>
   </div>
 
   <!-- DRUGS -->
@@ -1085,8 +1121,12 @@ if(typeof ONCOLOGY_TOPICS!=='undefined'){
 }
 // Append Harrison's 22e chapter topics (generated by scripts/harrison_to_app.py). Each topic
 // carries its own `chapter` (an existing chapter such as 'Cardiology', or 'General Medicine').
-if(typeof HARRISON_TOPICS!=='undefined'){
-  HARRISON_TOPICS.forEach(function(t){t.chapter=t.chapter||'General Medicine';TOPICS.push(t);});
+// Everything appended so far is the earlier lecture-based content: mark it as legacy so
+// the main views show Harrison topics, with the old ones moved to the "Old Topics" tab.
+// If there are no Harrison topics at all, nothing is marked legacy (the app stays usable).
+if(typeof HARRISON_TOPICS!=='undefined'&&HARRISON_TOPICS.length){
+  TOPICS.forEach(function(t){t.legacy=true;});
+  HARRISON_TOPICS.forEach(function(t){t.chapter=t.chapter||'General Medicine';t.legacy=false;TOPICS.push(t);});
 }
 // Merge scattered Past Exam practice questions into their matching topics, across every
 // chapter — must run last, after every chapter above has been appended to TOPICS.
@@ -1098,6 +1138,23 @@ if(typeof EXTRA_PASTEXAM_QUIZ!=='undefined'){
 // Ordered list of chapters for grouping.
 var CHAPTERS=[];
 TOPICS.forEach(function(t){if(CHAPTERS.indexOf(t.chapter)<0)CHAPTERS.push(t.chapter);});
+/* Main (Harrison) vs old (lecture-based) topics. CHAPTERS above stays the union, for views
+   that don't care (pearls, exam tags, compare). */
+function mainTopics(){return TOPICS.filter(function(t){return !t.legacy})}
+function oldTopics(){return TOPICS.filter(function(t){return t.legacy})}
+function chaptersOf(list){var out=[];list.forEach(function(t){if(out.indexOf(t.chapter)<0)out.push(t.chapter)});return out}
+var MAIN_CHAPTERS=chaptersOf(mainTopics());
+var OLD_CHAPTERS=chaptersOf(oldTopics());
+/* Deck/quiz scopes: 'all' = main topics, 'oldall' = old topics, 'chapter:X' = main topics in X,
+   'oldchapter:X' = old topics in X, otherwise a single topic id. */
+function topicsForScope(scope){
+  scope=''+scope;
+  if(scope==='all')return mainTopics();
+  if(scope==='oldall')return oldTopics();
+  if(scope.indexOf('oldchapter:')===0){var oc=scope.slice(11);return oldTopics().filter(function(t){return t.chapter===oc})}
+  if(scope.indexOf('chapter:')===0){var c=scope.slice(8);return mainTopics().filter(function(t){return t.chapter===c})}
+  return TOPICS.filter(function(t){return t.id===scope});
+}
 
 /* ====== STATE ====== */
 var LS_KEY='cardio_platform_v1';
@@ -1308,8 +1365,8 @@ function buildECG(){
 
 /* ====== HELPERS ====== */
 function el(id){return document.getElementById(id)}
-function totalCards(){return TOPICS.reduce(function(s,t){return s+t.flashcards.length},0)}
-function totalQuiz(){return TOPICS.reduce(function(s,t){return s+t.quiz.length},0)}
+function totalCards(list){return (list||mainTopics()).reduce(function(s,t){return s+t.flashcards.length},0)}
+function totalQuiz(list){return (list||mainTopics()).reduce(function(s,t){return s+t.quiz.length},0)}
 function cardKey(tid,i){return tid+':'+i}
 function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
 function escAttr(s){return esc(s||'').replace(/"/g,'&quot;')}
@@ -1320,7 +1377,9 @@ function switchView(v){
   document.querySelectorAll('.view').forEach(function(x){x.classList.remove('active')});
   el('view-'+v).classList.add('active');
   window.scrollTo({top:0,behavior:'smooth'});
+  if(v==='home')renderHome();
   if(v==='browse')renderBrowse();
+  if(v==='legacy')renderLegacy();
   if(v==='hv')renderHV();
   if(v==='drugs')renderDrugs();
   if(v==='classify')renderClassify();
@@ -1336,34 +1395,46 @@ window.addEventListener('resize',function(){if(typeof hvSetTabsHeight==='functio
 
 /* ====== HOME ====== */
 function renderHome(){
+  var main=mainTopics();
   el('heroMeta').innerHTML=
-    '<div class="chip"><span class="dot"></span><b>'+TOPICS.length+'</b> topics</div>'+
+    '<div class="chip"><span class="dot"></span><b>'+main.length+'</b> topics</div>'+
     '<div class="chip"><b>'+totalCards()+'</b> flashcards</div>'+
     '<div class="chip"><b>'+totalQuiz()+'</b> exam questions</div>';
-  el('footStats').textContent=TOPICS.length+' topics · '+totalCards()+' flashcards · '+totalQuiz()+' questions · progress stored locally';
-  var host=el('topicGrid');host.innerHTML='';host.className='';
-  CHAPTERS.forEach(function(chapter){
-    var chapTopics=TOPICS.filter(function(t){return t.chapter===chapter;});
+  el('footStats').textContent=main.length+' topics · '+totalCards()+' flashcards · '+totalQuiz()+' questions · progress stored locally';
+  renderRecommended();
+  renderTopicGrid(el('topicGrid'),main,MAIN_CHAPTERS,false);
+}
+function renderLegacy(){
+  renderTopicGrid(el('legacyGrid'),oldTopics(),OLD_CHAPTERS,true);
+}
+/* Topic cards grouped by chapter. `old` switches the chapter quiz scope and card styling. */
+function renderTopicGrid(host,list,chapters,old){
+  if(!host)return;
+  host.innerHTML='';host.className='';
+  if(!list.length){host.innerHTML='<div class="sec-note">No topics here.</div>';return}
+  chapters.forEach(function(chapter){
+    var chapTopics=list.filter(function(t){return t.chapter===chapter;});
+    if(!chapTopics.length)return;
     var cCards=chapTopics.reduce(function(s,t){return s+t.flashcards.length},0);
     var cQ=chapTopics.reduce(function(s,t){return s+t.quiz.length},0);
     var head=document.createElement('div');
     head.className='chapter-head';
-    head.innerHTML='<div class="chapter-name">'+chapter+'</div>'+
+    head.innerHTML='<div class="chapter-name">'+esc(chapter)+'</div>'+
       '<div class="chapter-meta mono">'+chapTopics.length+' topics · '+cCards+' cards · '+cQ+' Q'+
-      '<button class="mini-quiz" data-ch="'+chapter+'">Quiz this chapter →</button></div>';
+      '<button class="mini-quiz">Quiz this chapter →</button></div>';
     host.appendChild(head);
-    head.querySelector('.mini-quiz').onclick=function(){startQuiz('chapter:'+chapter);};
+    head.querySelector('.mini-quiz').onclick=function(){startQuiz((old?'oldchapter:':'chapter:')+chapter);};
     var g=document.createElement('div');g.className='grid';
     chapTopics.forEach(function(t){
-      var idx=TOPICS.indexOf(t);
+      var idx=list.indexOf(t);
       var mastered=t.flashcards.reduce(function(s,c,i){var p=progress.cards[cardKey(t.id,i)];return s+(p&&p.known?1:0)},0);
-      var pct=Math.round(mastered/t.flashcards.length*100);
+      var pct=t.flashcards.length?Math.round(mastered/t.flashcards.length*100):0;
       var d=document.createElement('div');
-      d.className='card'+(mastered>0?' has-prog':'')+(chapter==='Rheumatology'?' rheum':'');
+      d.className='card'+(mastered>0?' has-prog':'')+(old?' old':'')+(!old&&chapter==='Rheumatology'?' rheum':'');
       d.tabIndex=0;d.setAttribute('role','button');
       d.innerHTML='<div class="card-bar"></div>'+
         '<div class="prog">'+pct+'%</div>'+
-        '<div class="card-idx">'+String(idx+1).padStart(2,'0')+'</div>'+
+        '<div class="card-idx">'+(old?'OLD · ':'')+String(idx+1).padStart(2,'0')+'</div>'+
         '<div class="card-title">'+t.name+'</div>'+
         '<div class="card-blurb">'+t.blurb+'</div>'+
         '<div class="card-foot"><span><b>'+t.flashcards.length+'</b> cards</span><span><b>'+t.quiz.length+'</b> Q</span>'+(mastered>0?'<span style="color:var(--teal)"><b>'+mastered+'</b> known</span>':'')+'</div>';
@@ -1374,30 +1445,84 @@ function renderHome(){
     host.appendChild(g);
   });
 }
+
+/* ====== RECOMMENDED CHAPTER ======
+   Coverage = flashcards ever rated + quiz questions ever answered, over the topic's total.
+   Lowest coverage wins; ties go to the lower Harrison chapter number. "Suggest another"
+   steps through the ranking for this session only. */
+var recSkip=0;
+function harrisonNum(t){var m=/^harrison-ch0*(\d+)/.exec(t.id);return m?+m[1]:9999}
+function topicCoverage(t){
+  var seen=0,answered=0;
+  t.flashcards.forEach(function(c,i){if(!isHidden('flashcard',t.id,i)&&progress.cards[cardKey(t.id,i)])seen++});
+  t.quiz.forEach(function(q,i){if(!isHidden('quiz',t.id,i)&&progress.questionStats[t.id+'::'+i])answered++});
+  var cards=t.flashcards.length,qs=t.quiz.length,total=cards+qs;
+  return {seen:seen,cards:cards,answered:answered,qs:qs,pct:total?Math.round((seen+answered)/total*100):100};
+}
+function recommendationRanking(){
+  return mainTopics().map(function(t){return {t:t,c:topicCoverage(t)}})
+    .sort(function(a,b){return (a.c.pct-b.c.pct)||(harrisonNum(a.t)-harrisonNum(b.t))});
+}
+function renderRecommended(){
+  var sec=el('recSection'),host=el('recCard');if(!sec||!host)return;
+  var ranked=recommendationRanking();
+  if(!ranked.length){sec.style.display='none';return}
+  sec.style.display='';
+  var pick=ranked[recSkip%ranked.length],t=pick.t,c=pick.c;
+  var ref=hvData().filter(function(r){return r.tid===t.id})[0];
+  var title=t.name.replace(/\s*\(Harrison Ch \d+\)\s*$/,'');
+  var why=c.pct===0?'You haven\'t started this chapter yet.':
+    (c.pct>=100?'You\'ve seen every card and question here. Time for a review round.':'This is one of your least-covered chapters so far.');
+  var tidJs=t.id.replace(/'/g,"\\'");
+  host.innerHTML='<div class="rec-card">'+
+    '<div class="rec-eyebrow">'+(ref?'Ch '+ref.num+' · ':'')+esc(t.chapter)+'</div>'+
+    '<div class="rec-title">'+esc(title)+'</div>'+
+    '<div class="rec-why">'+why+' Read the reference, then drill the cards, then test yourself.</div>'+
+    '<div class="rec-meter"><span style="width:'+c.pct+'%"></span></div>'+
+    '<div class="rec-stats"><b>'+c.pct+'%</b> covered · <b>'+c.seen+'</b> / '+c.cards+' cards reviewed · <b>'+c.answered+'</b> / '+c.qs+' questions answered</div>'+
+    '<div class="rec-steps">'+
+      (ref?'<button class="btn primary" onclick="hvOpen('+ref.num+')">1 · Read reference</button>':'')+
+      '<button class="btn" onclick="openTopicFlash(\''+tidJs+'\')">'+(ref?'2':'1')+' · Flashcards ('+c.cards+')</button>'+
+      '<button class="btn red" onclick="startQuiz(\''+tidJs+'\')">'+(ref?'3':'2')+' · Quiz ('+c.qs+')</button>'+
+    '</div>'+
+    (ranked.length>1?'<button class="rec-skip" onclick="recSkip++;renderRecommended()">Suggest another chapter →</button>':'')+
+  '</div>';
+}
 function openTopicFlash(tid){switchView('flash');el('flashTopic').value=tid;loadFlashSet()}
 
 /* ====== FLASHCARDS ====== */
 var fc={topic:'all',order:[],pos:0,flipped:false,shuffle:false,dueOnly:false};
-function buildFlashOptions(){
-  var s=el('flashTopic');s.innerHTML='<option value="all">All topics · '+totalCards()+' cards</option>';
-  CHAPTERS.forEach(function(chapter){
-    var og=document.createElement('optgroup');og.label=chapter;
-    var cCards=0;
-    TOPICS.filter(function(t){return t.chapter===chapter}).forEach(function(t){
-      var o=document.createElement('option');o.value=t.id;o.textContent=t.name+' · '+t.flashcards.length;og.appendChild(o);cCards+=t.flashcards.length;
+/* Fills a deck/quiz <select>: main chapters first, then old topics as "Old · …" groups.
+   `count(t)` returns the number shown per topic; `unit` labels it. */
+function buildTopicSelect(s,count,unit,allLabel){
+  s.innerHTML='<option value="all">'+allLabel+' · '+mainTopics().reduce(function(n,t){return n+count(t)},0)+' '+unit+'</option>';
+  function addGroups(list,chapters,old){
+    chapters.forEach(function(chapter){
+      var og=document.createElement('optgroup');og.label=(old?'Old · ':'')+chapter;
+      var total=0;
+      list.filter(function(t){return t.chapter===chapter}).forEach(function(t){
+        var o=document.createElement('option');o.value=t.id;o.textContent=t.name+' · '+count(t)+(unit==='Q'?' Q':'');og.appendChild(o);total+=count(t);
+      });
+      var all=document.createElement('option');all.value=(old?'oldchapter:':'chapter:')+chapter;all.textContent='▸ All '+(old?'old ':'')+chapter+' · '+total+' '+unit;
+      og.insertBefore(all,og.firstChild);
+      s.appendChild(og);
     });
-    var all=document.createElement('option');all.value='chapter:'+chapter;all.textContent='▸ All '+chapter+' · '+cCards+' cards';
-    og.insertBefore(all,og.firstChild);
-    s.appendChild(og);
-  });
+  }
+  addGroups(mainTopics(),MAIN_CHAPTERS,false);
+  var old=oldTopics();
+  if(old.length){
+    var og=document.createElement('optgroup');og.label='Old topics (lecture-based)';
+    var o=document.createElement('option');o.value='oldall';o.textContent='▸ All old topics · '+old.reduce(function(n,t){return n+count(t)},0)+' '+unit;
+    og.appendChild(o);s.appendChild(og);
+    addGroups(old,OLD_CHAPTERS,true);
+  }
+}
+function buildFlashOptions(){
+  buildTopicSelect(el('flashTopic'),function(t){return t.flashcards.length},'cards','All topics');
 }
 function fullFlashPool(){
   var pool=[];
-  var chapMode=fc.topic.indexOf('chapter:')===0;
-  var chap=chapMode?fc.topic.slice(8):null;
-  TOPICS.forEach(function(t){
-    if(chapMode){if(t.chapter!==chap)return;}
-    else if(fc.topic!=='all'&&t.id!==fc.topic)return;
+  topicsForScope(fc.topic).forEach(function(t){
     t.flashcards.forEach(function(c,i){if(isHidden('flashcard',t.id,i))return;pool.push({tid:t.id,i:i,tname:t.name,front:c.front,back:c.back})});
   });
   return pool;
@@ -1481,7 +1606,7 @@ function renderCard(){
   var card=el('flashcard');card.classList.remove('flipped');fc.flipped=false;
   el('fcFront').textContent=c.front;
   el('fcBack').textContent=c.back;
-  el('fcCounter').textContent=(fc.pos+1)+' / '+pool.length+(fc.topic==='all'?' · '+c.tname:'');
+  el('fcCounter').textContent=(fc.pos+1)+' / '+pool.length+(topicsForScope(fc.topic).length>1?' · '+c.tname:'');
   el('fcStrip').style.width=((fc.pos+1)/pool.length*100)+'%';
   var known=pool.reduce(function(s,x){var p=progress.cards[cardKey(x.tid,x.i)];return s+(p&&p.known?1:0)},0);
   el('fcMastery').innerHTML='<b>'+known+'</b> / '+pool.length+' known';
@@ -1514,33 +1639,28 @@ function toggleDueOnly(){fc.dueOnly=!fc.dueOnly;loadFlashSet()}
 /* ====== QUIZ ====== */
 var quiz={list:[],pos:0,score:0,answered:false,perTopic:{}};
 function buildQuizOptions(){
-  var s=el('quizTopic');s.innerHTML='<option value="all">All topics · '+totalQuiz()+' questions</option>';
-  CHAPTERS.forEach(function(chapter){
-    var og=document.createElement('optgroup');og.label=chapter;
-    var cQ=0;
-    TOPICS.filter(function(t){return t.chapter===chapter}).forEach(function(t){
-      var o=document.createElement('option');o.value=t.id;o.textContent=t.name+' · '+t.quiz.length+' Q';og.appendChild(o);cQ+=t.quiz.length;
-    });
-    var all=document.createElement('option');all.value='chapter:'+chapter;all.textContent='▸ All '+chapter+' · '+cQ+' Q';
-    og.insertBefore(all,og.firstChild);
-    s.appendChild(og);
-  });
+  buildTopicSelect(el('quizTopic'),function(t){return t.quiz.length},'Q','All topics');
 }
 function buildMixControls(){
   var host=el('mixChapterChecks');host.innerHTML='';
-  CHAPTERS.forEach(function(chapter){
-    var cQ=TOPICS.filter(function(t){return t.chapter===chapter}).reduce(function(s,t){return s+t.quiz.length},0);
-    var label=document.createElement('label');label.className='mix-chip';
-    label.innerHTML='<input type="checkbox" checked value="'+esc(chapter)+'"> '+esc(chapter)+' <span class="mono" style="color:var(--ink-faint)">'+cQ+'</span>';
-    host.appendChild(label);
-  });
+  /* Main chapters start checked; old chapters are offered unchecked (value prefixed "old:"). */
+  function addChips(list,chapters,old){
+    chapters.forEach(function(chapter){
+      var cQ=list.filter(function(t){return t.chapter===chapter}).reduce(function(s,t){return s+t.quiz.length},0);
+      var label=document.createElement('label');label.className='mix-chip';
+      label.innerHTML='<input type="checkbox"'+(old?'':' checked')+' value="'+escAttr((old?'old:':'')+chapter)+'"> '+(old?'Old · ':'')+esc(chapter)+' <span class="mono" style="color:var(--ink-faint)">'+cQ+'</span>';
+      host.appendChild(label);
+    });
+  }
+  addChips(mainTopics(),MAIN_CHAPTERS,false);
+  addChips(oldTopics(),OLD_CHAPTERS,true);
 }
 function startMixedQuiz(){
   var checked=Array.prototype.slice.call(document.querySelectorAll('#mixChapterChecks input:checked')).map(function(c){return c.value});
   if(!checked.length){alert('Pick at least one chapter to mix.');return}
   var pool=[];
   TOPICS.forEach(function(t){
-    if(checked.indexOf(t.chapter)<0)return;
+    if(checked.indexOf((t.legacy?'old:':'')+t.chapter)<0)return;
     t.quiz.forEach(function(q,i){if(isHidden('quiz',t.id,i))return;pool.push({tid:t.id,tname:t.name,qid:t.id+'::'+i,qidx:i,q:q.q,options:q.options.slice(),answer:q.answer,explain:q.explain,ref:q.ref,img:q.img,imgCaption:q.imgCaption,rtl:q.rtl})});
   });
   if(!pool.length){alert('No questions available for the selected chapters.');return}
@@ -1561,13 +1681,8 @@ function startQuiz(tid){
     if(opt)el('quizTopic').value=tid;
   }
   el('quizSetup').style.display='flex';
-  var chapMode=!idSet&&(''+tid).indexOf('chapter:')===0;
-  var chap=chapMode?tid.slice(8):null;
   var list=[];
-  TOPICS.forEach(function(t){
-    if(idSet){if(idSet.indexOf(t.id)<0)return;}
-    else if(chapMode){if(t.chapter!==chap)return;}
-    else if(tid!=='all'&&t.id!==tid)return;
+  (idSet?TOPICS.filter(function(t){return idSet.indexOf(t.id)>=0}):topicsForScope(tid)).forEach(function(t){
     t.quiz.forEach(function(q,i){if(isHidden('quiz',t.id,i))return;list.push({tid:t.id,tname:t.name,qid:t.id+'::'+i,qidx:i,q:q.q,options:q.options.slice(),answer:q.answer,explain:q.explain,ref:q.ref,img:q.img,imgCaption:q.imgCaption,rtl:q.rtl})});
   });
   list=prioritizeList(list);
@@ -2108,14 +2223,15 @@ function meter(pct,label){
 }
 function dueForReviewCount(){
   var due=0,total=0;
-  TOPICS.forEach(function(t){
+  mainTopics().forEach(function(t){
     t.quiz.forEach(function(q,i){total++;if(qPriority(t.id+'::'+i)<=2)due++});
   });
   return {due:due,total:total};
 }
 function renderProgress(){
   var cardsKnown=0,cardsTotal=0,quizCorrect=0,quizTotal=0;
-  TOPICS.forEach(function(t){
+  var main=mainTopics();
+  main.forEach(function(t){
     cardsTotal+=t.flashcards.length;
     cardsKnown+=t.flashcards.reduce(function(s,c,i){var p=progress.cards[cardKey(t.id,i)];return s+(p&&p.known?1:0)},0);
     var s=progress.topicStats[t.id];
@@ -2124,21 +2240,24 @@ function renderProgress(){
   var fcPct=cardsTotal?Math.round(cardsKnown/cardsTotal*100):0;
   var qPct=quizTotal?Math.round(quizCorrect/quizTotal*100):null;
   var due=dueForReviewCount();
-  var cardsDue=cardDueCount(TOPICS.reduce(function(a,t){t.flashcards.forEach(function(c,i){if(!isHidden('flashcard',t.id,i))a.push({tid:t.id,i:i})});return a},[]));
+  var cardsDue=cardDueCount(main.reduce(function(a,t){t.flashcards.forEach(function(c,i){if(!isHidden('flashcard',t.id,i))a.push({tid:t.id,i:i})});return a},[]));
   el('progStats').innerHTML=
     '<div class="stat-tile"><div class="n">'+fcPct+'%</div><div class="l">Flashcards known · '+cardsKnown+' / '+cardsTotal+'</div></div>'+
     '<div class="stat-tile"><div class="n">'+(qPct===null?'—':qPct+'%')+'</div><div class="l">Quiz accuracy · '+quizCorrect+' / '+quizTotal+' answered</div></div>'+
-    '<div class="stat-tile"><div class="n">'+TOPICS.filter(function(t){return progress.topicStats[t.id]}).length+' / '+TOPICS.length+'</div><div class="l">Topics quizzed</div></div>'+
+    '<div class="stat-tile"><div class="n">'+main.filter(function(t){return progress.topicStats[t.id]}).length+' / '+main.length+'</div><div class="l">Topics quizzed</div></div>'+
     '<div class="stat-tile"><div class="n">'+due.due+'</div><div class="l">Quiz Qs due · new, wrong, or low-confidence</div></div>'+
     '<div class="stat-tile"><div class="n">'+cardsDue+' / '+cardsTotal+'</div><div class="l">Flashcards due for review now</div></div>';
 
   var host=el('progChapters');host.innerHTML='';
   var allRows=[];
-  CHAPTERS.forEach(function(chapter){
-    var chapTopics=TOPICS.filter(function(t){return t.chapter===chapter});
+  var groups=[{list:main,chapters:MAIN_CHAPTERS,old:false}];
+  var oldList=oldTopics().filter(function(t){return progress.topicStats[t.id]||t.flashcards.some(function(c,i){return progress.cards[cardKey(t.id,i)]})});
+  if(oldList.length)groups.push({list:oldList,chapters:chaptersOf(oldList),old:true});
+  groups.forEach(function(grp){grp.chapters.forEach(function(chapter){
+    var chapTopics=grp.list.filter(function(t){return t.chapter===chapter});
     var rows=chapTopics.map(function(t){return {t:t,fc:topicMasteryPct(t),q:topicQuizPct(t)}});
     rows.sort(function(a,b){var av=a.q===null?101:a.q,bv=b.q===null?101:b.q;return av-bv});
-    rows.forEach(function(r){allRows.push(r)});
+    if(!grp.old)rows.forEach(function(r){allRows.push(r)});
     var cFc=chapTopics.length?Math.round(rows.reduce(function(s,r){return s+(r.fc||0)},0)/rows.length):0;
     var attempted=rows.filter(function(r){return r.q!==null});
     var cQ=attempted.length?Math.round(attempted.reduce(function(s,r){return s+r.q},0)/attempted.length):null;
@@ -2146,11 +2265,11 @@ function renderProgress(){
     var rowsHtml=rows.map(function(r){
       return '<div class="prog-row"><div class="name">'+r.t.name+'</div>'+meter(r.fc,'Cards')+meter(r.q,'Quiz')+'</div>';
     }).join('');
-    block.innerHTML='<div class="prog-chapter-name">'+chapter+'</div>'+
+    block.innerHTML='<div class="prog-chapter-name">'+(grp.old?'Old · ':'')+chapter+'</div>'+
       '<div class="prog-chapter-sub">Avg cards known '+cFc+'% · avg quiz accuracy '+(cQ===null?'—':cQ+'%')+'</div>'+
       rowsHtml;
     host.appendChild(block);
-  });
+  });});
 
   var weak=allRows.filter(function(r){return r.q!==null}).sort(function(a,b){return a.q-b.q}).slice(0,3);
   var focusBox=el('progFocus');
@@ -2213,8 +2332,9 @@ function renderBrowse(){
   var term=(el('refSearch').value||'').trim().toLowerCase();
   var list=el('refList');list.innerHTML='';
   var anyHit=false;
-  CHAPTERS.forEach(function(chapter){
-    var chapTopics=TOPICS.filter(function(t){return t.chapter===chapter});
+  var refTopics=oldTopics().length?oldTopics():TOPICS;
+  chaptersOf(refTopics).forEach(function(chapter){
+    var chapTopics=refTopics.filter(function(t){return t.chapter===chapter});
     var chapterHasHit=false;var frag=document.createDocumentFragment();
     chapTopics.forEach(function(t){
       var idx=TOPICS.indexOf(t);
