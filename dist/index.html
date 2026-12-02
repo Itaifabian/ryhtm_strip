@@ -140,6 +140,10 @@ section{margin-bottom:38px}
 .rec-skip{border:none;background:none;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:12.5px;color:var(--ink-soft);cursor:pointer;padding:4px 0;align-self:flex-start}
 .rec-skip:hover{color:var(--red);text-decoration:underline}
 .inline-link{color:var(--red);font-weight:600;text-decoration:none}
+/* ---------- Flashcards/Quiz: Harrison vs old-topics switch ---------- */
+.src-toggle{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--paper)}
+.src-toggle button{border:none;background:none;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:13px;padding:8px 14px;cursor:pointer;color:var(--ink-soft)}
+.src-toggle button.on{background:var(--ink);color:var(--paper)}
 .inline-link:hover{text-decoration:underline}
 .old-banner{font-size:13px;color:var(--ink-soft);background:var(--paper-2);border:1px dashed var(--line);border-radius:10px;padding:12px 14px;margin-bottom:20px;line-height:1.5}
 
@@ -611,6 +615,10 @@ footer .mono{font-size:11px}
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
         Overview
       </button>
+      <button class="tab" data-view="topics">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+        Topics
+      </button>
       <button class="tab" data-view="progress">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19V9"/><path d="M12 19V5"/><path d="M20 19v-7"/></svg>
         Progress
@@ -673,16 +681,9 @@ footer .mono{font-size:11px}
     <section id="recSection" style="display:none">
       <div class="sec-head">
         <div class="sec-title">Recommended next</div>
-        <div class="sec-note">Picked from the Harrison chapters you've covered least on this device.</div>
+        <div class="sec-note">One Harrison chapter, picked from the ones you've covered least on this device.</div>
       </div>
       <div id="recCard"></div>
-    </section>
-    <section>
-      <div class="sec-head">
-        <div class="sec-title">Topics</div>
-        <div class="sec-note">Harrison's 22e chapters. Tap a topic to drill its flashcards. Earlier lecture-based topics are under <a href="#" class="inline-link" onclick="switchView('legacy');return false">Old Topics</a>.</div>
-      </div>
-      <div class="grid" id="topicGrid"></div>
     </section>
     <section>
       <div class="sec-head"><div class="sec-title">Jump in</div></div>
@@ -691,7 +692,8 @@ footer .mono{font-size:11px}
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 3l14 9-14 9V3z"/></svg>
           Mixed quiz · all topics
         </button>
-        <button class="btn primary" onclick="switchView('flash')">Study all flashcards</button>
+        <button class="btn primary" onclick="openTopicFlash('all')">Study all flashcards</button>
+        <button class="btn" onclick="switchView('topics')">All Harrison topics</button>
         <button class="btn" onclick="switchView('hv')">Browse reference</button>
         <button class="btn" id="resetBtn" onclick="resetProgress()" style="margin-left:auto">Reset progress</button>
       </div>
@@ -743,6 +745,7 @@ footer .mono{font-size:11px}
   <!-- FLASHCARDS -->
   <div class="view" id="view-flash">
     <div class="controls">
+      <div class="src-toggle" data-src-toggle><button data-src="harrison" onclick="setSource('harrison')">Harrison's</button><button data-src="old" onclick="setSource('old')">Old topics</button></div>
       <div class="select-wrap">
         <select id="flashTopic" onchange="loadFlashSet()"></select>
       </div>
@@ -785,6 +788,7 @@ footer .mono{font-size:11px}
   <div class="view" id="view-quiz">
     <div class="quiz-wrap" id="quizWrap">
       <div class="controls" id="quizSetup">
+        <div class="src-toggle" data-src-toggle><button data-src="harrison" onclick="setSource('harrison')">Harrison's</button><button data-src="old" onclick="setSource('old')">Old topics</button></div>
         <div class="select-wrap"><select id="quizTopic"></select></div>
         <button class="btn red" onclick="startQuizFromSelect()">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 3l14 9-14 9V3z"/></svg>
@@ -894,9 +898,18 @@ footer .mono{font-size:11px}
     <div id="refList"></div>
   </div>
 
+  <!-- TOPICS (Harrison chapters grid) -->
+  <div class="view" id="view-topics">
+    <div class="sec-head">
+      <div class="sec-title">Harrison's topics</div>
+      <div class="sec-note">Harrison's 22e chapters. Tap a topic to drill its flashcards. Earlier lecture-based topics are under <a href="#" class="inline-link" onclick="switchView('legacy');return false">Old Topics</a>.</div>
+    </div>
+    <div id="topicGrid"></div>
+  </div>
+
   <!-- OLD TOPICS (lecture-based content from before the Harrison chapters; kept for now) -->
   <div class="view" id="view-legacy">
-    <div class="old-banner">These are the earlier lecture-summary topics. They're kept for now but no longer appear on the Overview, in "All topics" decks, or in the default quiz mix. You can still pick them in the Flashcards and Quiz menus (listed as "Old · …").</div>
+    <div class="old-banner">These are the earlier lecture-summary topics. They're kept for now but no longer appear on the Overview, in "All topics" decks, or in the default quiz mix. In Flashcards and Quiz, switch the source to "Old topics" to study them.</div>
     <div id="legacyGrid"></div>
   </div>
 
@@ -47554,6 +47567,7 @@ function switchView(v){
   if(v==='home')renderHome();
   if(v==='browse')renderBrowse();
   if(v==='legacy')renderLegacy();
+  if(v==='topics')renderTopics();
   if(v==='hv')renderHV();
   if(v==='drugs')renderDrugs();
   if(v==='classify')renderClassify();
@@ -47576,7 +47590,9 @@ function renderHome(){
     '<div class="chip"><b>'+totalQuiz()+'</b> exam questions</div>';
   el('footStats').textContent=main.length+' topics · '+totalCards()+' flashcards · '+totalQuiz()+' questions · progress stored locally';
   renderRecommended();
-  renderTopicGrid(el('topicGrid'),main,MAIN_CHAPTERS,false);
+}
+function renderTopics(){
+  renderTopicGrid(el('topicGrid'),mainTopics(),MAIN_CHAPTERS,false);
 }
 function renderLegacy(){
   renderTopicGrid(el('legacyGrid'),oldTopics(),OLD_CHAPTERS,true);
@@ -47662,34 +47678,46 @@ function renderRecommended(){
     (ranked.length>1?'<button class="rec-skip" onclick="recSkip++;renderRecommended()">Suggest another chapter →</button>':'')+
   '</div>';
 }
-function openTopicFlash(tid){switchView('flash');el('flashTopic').value=tid;loadFlashSet()}
+function openTopicFlash(tid){setSource(sourceOfScope(tid),true);switchView('flash');el('flashTopic').value=tid;loadFlashSet()}
 
 /* ====== FLASHCARDS ====== */
 var fc={topic:'all',order:[],pos:0,flipped:false,shuffle:false,dueOnly:false};
-/* Fills a deck/quiz <select>: main chapters first, then old topics as "Old · …" groups.
+/* Flashcards and Quiz show ONE content source at a time: Harrison's chapters or the old
+   lecture-based topics. The switch is shared by both views. */
+var contentSource='harrison';
+function sourceOfScope(scope){
+  if(!scope||typeof scope==='object')return 'harrison';
+  if(scope==='oldall'||scope.indexOf('oldchapter:')===0)return 'old';
+  if(scope==='all'||scope.indexOf('chapter:')===0)return 'harrison';
+  var t=TOPICS.filter(function(x){return x.id===scope})[0];
+  return t&&t.legacy?'old':'harrison';
+}
+function setSource(src,quiet){
+  if(src==='old'&&!oldTopics().length)src='harrison';
+  var changed=src!==contentSource;
+  contentSource=src;
+  document.querySelectorAll('[data-src-toggle] button').forEach(function(b){b.classList.toggle('on',b.dataset.src===src)});
+  document.querySelectorAll('[data-src-toggle]').forEach(function(g){g.style.display=oldTopics().length?'':'none'});
+  if(!changed&&quiet)return;
+  buildFlashOptions();buildQuizOptions();buildMixControls();
+  if(!quiet)loadFlashSet();
+}
+/* Fills a deck/quiz <select> with the current source's chapters and topics.
    `count(t)` returns the number shown per topic; `unit` labels it. */
 function buildTopicSelect(s,count,unit,allLabel){
-  s.innerHTML='<option value="all">'+allLabel+' · '+mainTopics().reduce(function(n,t){return n+count(t)},0)+' '+unit+'</option>';
-  function addGroups(list,chapters,old){
-    chapters.forEach(function(chapter){
-      var og=document.createElement('optgroup');og.label=(old?'Old · ':'')+chapter;
-      var total=0;
-      list.filter(function(t){return t.chapter===chapter}).forEach(function(t){
-        var o=document.createElement('option');o.value=t.id;o.textContent=t.name+' · '+count(t)+(unit==='Q'?' Q':'');og.appendChild(o);total+=count(t);
-      });
-      var all=document.createElement('option');all.value=(old?'oldchapter:':'chapter:')+chapter;all.textContent='▸ All '+(old?'old ':'')+chapter+' · '+total+' '+unit;
-      og.insertBefore(all,og.firstChild);
-      s.appendChild(og);
+  var old=contentSource==='old';
+  var list=old?oldTopics():mainTopics(),chapters=old?OLD_CHAPTERS:MAIN_CHAPTERS;
+  s.innerHTML='<option value="'+(old?'oldall':'all')+'">'+(old?'All old topics':allLabel)+' · '+list.reduce(function(n,t){return n+count(t)},0)+' '+unit+'</option>';
+  chapters.forEach(function(chapter){
+    var og=document.createElement('optgroup');og.label=chapter;
+    var total=0;
+    list.filter(function(t){return t.chapter===chapter}).forEach(function(t){
+      var o=document.createElement('option');o.value=t.id;o.textContent=t.name+' · '+count(t)+(unit==='Q'?' Q':'');og.appendChild(o);total+=count(t);
     });
-  }
-  addGroups(mainTopics(),MAIN_CHAPTERS,false);
-  var old=oldTopics();
-  if(old.length){
-    var og=document.createElement('optgroup');og.label='Old topics (lecture-based)';
-    var o=document.createElement('option');o.value='oldall';o.textContent='▸ All old topics · '+old.reduce(function(n,t){return n+count(t)},0)+' '+unit;
-    og.appendChild(o);s.appendChild(og);
-    addGroups(old,OLD_CHAPTERS,true);
-  }
+    var all=document.createElement('option');all.value=(old?'oldchapter:':'chapter:')+chapter;all.textContent='▸ All '+chapter+' · '+total+' '+unit;
+    og.insertBefore(all,og.firstChild);
+    s.appendChild(og);
+  });
 }
 function buildFlashOptions(){
   buildTopicSelect(el('flashTopic'),function(t){return t.flashcards.length},'cards','All topics');
@@ -47817,17 +47845,17 @@ function buildQuizOptions(){
 }
 function buildMixControls(){
   var host=el('mixChapterChecks');host.innerHTML='';
-  /* Main chapters start checked; old chapters are offered unchecked (value prefixed "old:"). */
+  /* Only the current source's chapters, all checked (old chapters carry an "old:" prefix). */
   function addChips(list,chapters,old){
     chapters.forEach(function(chapter){
       var cQ=list.filter(function(t){return t.chapter===chapter}).reduce(function(s,t){return s+t.quiz.length},0);
       var label=document.createElement('label');label.className='mix-chip';
-      label.innerHTML='<input type="checkbox"'+(old?'':' checked')+' value="'+escAttr((old?'old:':'')+chapter)+'"> '+(old?'Old · ':'')+esc(chapter)+' <span class="mono" style="color:var(--ink-faint)">'+cQ+'</span>';
+      label.innerHTML='<input type="checkbox" checked value="'+escAttr((old?'old:':'')+chapter)+'"> '+esc(chapter)+' <span class="mono" style="color:var(--ink-faint)">'+cQ+'</span>';
       host.appendChild(label);
     });
   }
-  addChips(mainTopics(),MAIN_CHAPTERS,false);
-  addChips(oldTopics(),OLD_CHAPTERS,true);
+  if(contentSource==='old')addChips(oldTopics(),OLD_CHAPTERS,true);
+  else addChips(mainTopics(),MAIN_CHAPTERS,false);
 }
 function startMixedQuiz(){
   var checked=Array.prototype.slice.call(document.querySelectorAll('#mixChapterChecks input:checked')).map(function(c){return c.value});
@@ -47848,6 +47876,7 @@ function startMixedQuiz(){
 }
 function startQuizFromSelect(){startQuiz(el('quizTopic').value)}
 function startQuiz(tid){
+  setSource(sourceOfScope(tid),true);
   switchView('quiz');
   var idSet=(tid&&typeof tid==='object'&&tid.ids)?tid.ids:null;
   if(!idSet){
@@ -49124,6 +49153,7 @@ document.addEventListener('keydown',function(e){
 
 /* ====== INIT ====== */
 buildECG();
+setSource('harrison',true);
 renderHome();
 buildFlashOptions();
 buildQuizOptions();
