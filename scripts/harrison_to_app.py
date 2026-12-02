@@ -33,6 +33,7 @@ CHAPTER_MAP = {
     113: "Hematology", 114: "Hematology", 116: "Hematology", 120: "Hematology", 121: "Hematology", 122: "Hematology",
     123: "Hematology", 127: "Infectious Diseases", 129: "Infectious Diseases", 131: "Infectious Diseases", 133: "Infectious Diseases", 134: "Infectious Diseases",
     135: "Infectious Diseases", 136: "Infectious Diseases", 138: "Infectious Diseases", 139: "Infectious Diseases", 140: "Infectious Diseases", 141: "Infectious Diseases", 143: "Infectious Diseases", 183: "Infectious Diseases",
+    187: "Infectious Diseases", 191: "Infectious Diseases", 197: "Infectious Diseases", 198: "Infectious Diseases", 206: "Infectious Diseases", 208: "Infectious Diseases",
     20: "Infectious Diseases", 21: "Infectious Diseases", 22: "Infectious Diseases",
 }
 DEFAULT_CHAPTER = "General Medicine"

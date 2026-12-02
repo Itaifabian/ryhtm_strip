@@ -22774,4 +22774,2148 @@ const HARRISON_TOPICS = [
   }
  ]
 },
+{
+ "id": "harrison-ch0187-syphilis",
+ "name": "Syphilis (Harrison Ch 187)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 187: Syphilis.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "Risk of syphilis in untreated contacts of P&S syphilis?",
+   "back": "30-60%; treat contacts exposed within 3 months"
+  },
+  {
+   "front": "Syphilis screening frequency in high-risk MSM?",
+   "back": "Every 3 months"
+  },
+  {
+   "front": "Median incubation of syphilis?",
+   "back": "~21 days (rarely >6 weeks)"
+  },
+  {
+   "front": "Mechanism of syphilis immune evasion and reinfection?",
+   "back": "Antigenic variation of TprK outer membrane protein"
+  },
+  {
+   "front": "Primary chancre features?",
+   "back": "Single painless indurated (cartilaginous) ulcer; firm painless bilateral inguinal nodes; heals in 4-6 weeks"
+  },
+  {
+   "front": "Why is primary syphilis missed in women and MSM?",
+   "back": "Chancres on cervix, vagina, anal canal, rectum or mouth"
+  },
+  {
+   "front": "Secondary syphilis rash?",
+   "back": "Nonpruritic macules -> papules on trunk, extremities, palms and soles"
+  },
+  {
+   "front": "Condylomata lata?",
+   "back": "Moist highly infectious intertriginous papules in secondary syphilis"
+  },
+  {
+   "front": "Mucous patches?",
+   "back": "Painless silver-gray mucosal erosions with red border (secondary syphilis)"
+  },
+  {
+   "front": "CSF abnormalities in secondary syphilis?",
+   "back": "Up to 40% (acute meningitis only 1-2%)"
+  },
+  {
+   "front": "Renal lesion of secondary syphilis?",
+   "back": "Immune-complex nephrotic syndrome"
+  },
+  {
+   "front": "Ocular syphilis clue?",
+   "back": "Uveitis/iritis that fails topical steroids; risk of blindness"
+  },
+  {
+   "front": "Ocular or otic syphilis treatment?",
+   "back": "As neurosyphilis (IV aqueous penicillin) regardless of CSF"
+  },
+  {
+   "front": "Early vs late latent syphilis?",
+   "back": "Early <1 year; late >=1 year or unknown duration"
+  },
+  {
+   "front": "Can latent syphilis infect a fetus?",
+   "back": "Yes (intermittent bacteremia); also transfusion/transplant"
+  },
+  {
+   "front": "Asymptomatic neurosyphilis frequency?",
+   "back": "CSF abnormal in up to 40% of early and 25% of latent syphilis"
+  },
+  {
+   "front": "Serologic predictors of neurosyphilis?",
+   "back": "RPR >=1:32 (6x HIV-negative, 11x HIV-positive); CD4 <=350 in HIV"
+  },
+  {
+   "front": "Meningovascular syphilis presentation?",
+   "back": "Young adult MCA stroke after subacute encephalitic prodrome"
+  },
+  {
+   "front": "General paresis mnemonic?",
+   "back": "PARESIS: personality, affect, reflexes, eye (Argyll Robertson), sensorium, intellect, speech"
+  },
+  {
+   "front": "Tabes dorsalis features?",
+   "back": "Ataxia, lightning pains, areflexia, loss of position/vibration, bladder dysfunction, optic atrophy"
+  },
+  {
+   "front": "Argyll Robertson pupil?",
+   "back": "Small irregular pupil reacting to accommodation but not light"
+  },
+  {
+   "front": "Timing of neurosyphilis forms?",
+   "back": "Meningeal <1 yr, meningovascular up to 10 yr, paresis ~20 yr, tabes 25-30 yr"
+  },
+  {
+   "front": "Cardiovascular syphilis lesions?",
+   "back": "Vasa vasorum endarteritis -> ascending aortic aneurysm, aortic regurgitation, coronary ostial stenosis"
+  },
+  {
+   "front": "Gumma?",
+   "back": "Granulomatous necrotic lesion (skin, bone, any organ); nasal septum/palate perforation"
+  },
+  {
+   "front": "When does fetal damage from syphilis occur?",
+   "back": "After the 4th month of gestation (immune-mediated)"
+  },
+  {
+   "front": "Fetal infection risk by maternal stage?",
+   "back": "75-95% early untreated syphilis; ~35% if >2 years"
+  },
+  {
+   "front": "Prenatal syphilis screening?",
+   "back": "All women at first visit; repeat at 28 weeks and delivery if high risk"
+  },
+  {
+   "front": "Early congenital syphilis signs?",
+   "back": "Snuffles, rash, periostitis, hepatosplenomegaly, jaundice, anemia, thrombocytopenia"
+  },
+  {
+   "front": "Late congenital syphilis stigmata?",
+   "back": "Interstitial keratitis, 8th nerve deafness, Hutchinson teeth, mulberry molars, saddle nose, saber shins"
+  },
+  {
+   "front": "Lipoidal syphilis tests and use?",
+   "back": "RPR/VDRL: titers track activity and treatment response (use same test)"
+  },
+  {
+   "front": "Adequate serologic response to syphilis treatment?",
+   "back": "Fourfold titer decline (e.g., 1:32 to 1:8)"
+  },
+  {
+   "front": "CSF test for neurosyphilis?",
+   "back": "CSF VDRL (specific, insensitive); RPR not used on CSF"
+  },
+  {
+   "front": "Test that rules out neurosyphilis?",
+   "back": "Nonreactive CSF FTA-ABS"
+  },
+  {
+   "front": "Biological false-positive RPR causes?",
+   "back": "Autoimmune disease, injection drug use (usually titer <=1:8); excluded by negative treponemal test"
+  },
+  {
+   "front": "Prozone phenomenon?",
+   "back": "False-negative lipoidal test at very high titer; dilute serum"
+  },
+  {
+   "front": "Why not follow treponemal tests after treatment?",
+   "back": "They stay reactive for life"
+  },
+  {
+   "front": "Reverse-sequence screening: EIA+ RPR-?",
+   "back": "Do TPPA; negative = unlikely syphilis, positive = current or past syphilis"
+  },
+  {
+   "front": "Indications for LP in syphilis?",
+   "back": "Neurologic signs, cranial nerve deficits, tertiary disease, treatment failure; consider RPR >=1:32 or CD4 <=350"
+  },
+  {
+   "front": "CSF WBC threshold for neurosyphilis in HIV?",
+   "back": "Some use >20 cells/uL (HIV causes pleocytosis)"
+  },
+  {
+   "front": "Treatment of primary, secondary, early latent syphilis?",
+   "back": "Benzathine penicillin G 2.4 MU IM once"
+  },
+  {
+   "front": "Treatment of late latent syphilis?",
+   "back": "Benzathine penicillin G 2.4 MU IM weekly x3 (7.2 MU)"
+  },
+  {
+   "front": "Neurosyphilis treatment?",
+   "back": "Aqueous penicillin G 18-24 MU/day IV (3-4 MU q4h) x10-14 days (or procaine + probenecid)"
+  },
+  {
+   "front": "Why not benzathine for neurosyphilis?",
+   "back": "Doesn't achieve treponemicidal CSF levels"
+  },
+  {
+   "front": "Penicillin-allergic early syphilis treatment?",
+   "back": "Doxycycline 100 mg bid x2 weeks (4 weeks for late)"
+  },
+  {
+   "front": "Syphilis in pregnancy with penicillin allergy?",
+   "back": "Desensitize and treat with penicillin"
+  },
+  {
+   "front": "Why not azithromycin for syphilis?",
+   "back": "23S rRNA macrolide resistance in >99% of isolates in many cities"
+  },
+  {
+   "front": "Jarisch-Herxheimer reaction?",
+   "back": "Fever, chills, myalgia within hours; 50% primary, 90% secondary; symptomatic care, no steroids"
+  },
+  {
+   "front": "Serologic follow-up after P&S syphilis?",
+   "back": "6 and 12 months (HIV: 3, 6, 9, 12, 24 months); latent 6, 12, 24"
+  },
+  {
+   "front": "Persistent low RPR titer without signs after treatment?",
+   "back": "Re-treatment not recommended"
+  },
+  {
+   "front": "Best marker of neurosyphilis response?",
+   "back": "CSF pleocytosis (normalizes 3-12 months)"
+  },
+  {
+   "front": "Indications to treat newborn of seropositive mother at birth?",
+   "back": "Unknown/inadequate/non-penicillin maternal therapy, third-trimester treatment, poor follow-up, infant titer 4x maternal"
+  },
+  {
+   "front": "Follow-up of syphilis treated in pregnancy?",
+   "back": "Quantitative test 8 weeks after treatment and at delivery; 4-fold rise -> re-treat"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 27-year-old man has a 2-week-old painless, indurated penile ulcer with firm, nontender bilateral inguinal nodes. RPR is 1:16 and TPPA is reactive. He has no neurologic, ocular or otic symptoms and no drug allergies. Which treatment is most appropriate?",
+   "options": [
+    "Benzathine penicillin G 2.4 million units IM weekly for 3 weeks",
+    "Benzathine penicillin G 2.4 million units IM once",
+    "Azithromycin 2 g orally once",
+    "Aqueous penicillin G IV for 14 days",
+    "Ceftriaxone 250 mg IM once"
+   ],
+   "answer": 1,
+   "explain": "Primary, secondary and early latent syphilis without neurologic, ocular or otic involvement are treated with one dose of benzathine penicillin G 2.4 MU IM. This cures >95%. (A: Three weekly doses are for late latent syphilis.) (C: Azithromycin isn't recommended because of widespread macrolide resistance.) (D: IV penicillin is for neuro-, ocular or otic syphilis.) (E: Ceftriaxone 250 mg IM is the chancroid dose.) Source: Ch 0187, Treatment; Table 187-1"
+  },
+  {
+   "q": "A 35-year-old woman has a nonpruritic rash on her trunk, palms and soles. She also has blurred vision and a red eye that hasn't improved with topical steroids. RPR is 1:128. Slit-lamp exam shows anterior uveitis, and cranial nerves are normal. Which of the following is the most appropriate management?",
+   "options": [
+    "Benzathine penicillin G once, plus continued topical steroids",
+    "Doxycycline for 2 weeks",
+    "Benzathine penicillin weekly for 3 weeks",
+    "Aqueous penicillin G 3–4 million units IV every 4 hours for 10–14 days",
+    "Lumbar puncture, and treat for neurosyphilis only if CSF is abnormal"
+   ],
+   "answer": 3,
+   "explain": "Ocular syphilis (uveitis, often found only after steroids fail) is treated as neurosyphilis with IV aqueous penicillin, whatever the CSF shows. LP is needed only with cranial nerve dysfunction. (A: Benzathine doesn't reach treponemicidal levels in the eye or CSF.) (B: Doxycycline is inadequate for ocular syphilis.) (C: Benzathine doesn't reach treponemicidal levels in the eye or CSF.) (E: Treatment shouldn't depend on CSF findings.) Source: Ch 0187, Secondary Syphilis; Evaluation for Neuro-, Ocular, and Otic Syphilis"
+  },
+  {
+   "q": "A 30-year-old man treated with benzathine penicillin for secondary syphilis develops fever of 38.8°C, chills, myalgias and a brighter rash 6 hours after the injection. Which of the following is the most appropriate management?",
+   "options": [
+    "Antipyretics and reassurance",
+    "Epinephrine for penicillin anaphylaxis",
+    "High-dose prednisone",
+    "Switch to doxycycline",
+    "Admit for IV penicillin"
+   ],
+   "answer": 0,
+   "explain": "The Jarisch-Herxheimer reaction (fever, chills, myalgias, lesion flare within hours) occurs in ~90% of secondary syphilis. It resolves in 12–24 hours with symptomatic care, and steroids aren't needed. (B: This isn't anaphylaxis.) (C: Steroids aren't needed.) (D: No change in therapy is needed.) (E: No change in therapy is needed.) Source: Ch 0187, Jarisch-Herxheimer Reaction"
+  },
+  {
+   "q": "A 52-year-old man has a reactive serum RPR (1:4) on routine testing. He has no history of syphilis or symptoms, and a negative test 5 years ago. TPPA is reactive. His neurologic exam is normal and he has no drug allergies. Which treatment is most appropriate?",
+   "options": [
+    "Benzathine penicillin G 2.4 million units once",
+    "Doxycycline for 14 days",
+    "Aqueous penicillin IV for 14 days",
+    "No treatment, since the titer is low",
+    "Benzathine penicillin G 2.4 million units IM weekly for 3 weeks"
+   ],
+   "answer": 4,
+   "explain": "Latent syphilis of unknown duration (or ≥1 year) with a normal neurologic exam is treated with benzathine penicillin 2.4 MU weekly for 3 weeks (7.2 MU total). (A: A single dose is for early syphilis.) (B: Doxycycline for 14 days is the allergy regimen for early syphilis.) (C: IV penicillin is for neurosyphilis.) (D: Low titers still need treatment.) Source: Ch 0187, Latent Syphilis; Table 187-1"
+  },
+  {
+   "q": "A 64-year-old woman with SLE has a reactive RPR at 1:2 found during an evaluation for fatigue. The FTA-ABS is nonreactive. Which interpretation is most appropriate?",
+   "options": [
+    "Late latent syphilis requiring 3 weekly injections",
+    "Early syphilis with the prozone phenomenon",
+    "Biological false-positive lipoidal test; syphilis is excluded",
+    "Neurosyphilis requiring lumbar puncture",
+    "Treated syphilis with a serofast state"
+   ],
+   "answer": 2,
+   "explain": "Lipoidal tests can be falsely positive (usually ≤1:8) in autoimmune disease and IVDU. A nonreactive treponemal test excludes syphilis. (A: A negative treponemal test excludes syphilis.) (B: Prozone gives a falsely negative result at high titers.) (D: There's no syphilis to cause neurosyphilis.) (E: Treated syphilis keeps a reactive treponemal test.) Source: Ch 0187, False-Positive Serologic Tests for Syphilis"
+  },
+  {
+   "q": "A 24-year-old woman at 10 weeks' gestation has primary syphilis and a documented anaphylactic penicillin allergy. Which of the following is the most appropriate management?",
+   "options": [
+    "Penicillin desensitization, then benzathine penicillin",
+    "Doxycycline for 14 days",
+    "Azithromycin 2 g once",
+    "Ceftriaxone 1 g daily for 10 days",
+    "Defer treatment until after delivery"
+   ],
+   "answer": 0,
+   "explain": "Penicillin is the only recommended treatment for syphilis in pregnancy. Allergic patients should be desensitized and then treated with penicillin. (B: Doxycycline isn't recommended in pregnancy.) (C: Azithromycin isn't recommended in pregnancy.) (D: Ceftriaxone isn't recommended in pregnancy.) (E: Deferring treatment risks congenital syphilis.) Source: Ch 0187, Management of Syphilis in Pregnancy"
+  },
+  {
+   "q": "A 45-year-old man with HIV (CD4 280/μL, viral load suppressed) has secondary syphilis with an RPR of 1:64. He has no neurologic symptoms. Which statement is most accurate?",
+   "options": [
+    "He should receive azithromycin rather than penicillin",
+    "Treponemal test titers should be used to follow his response",
+    "He needs only clinical follow-up at 12 months",
+    "His RPR ≥1:32 and CD4 ≤350 put him at higher risk of neurosyphilis, so CSF examination may be considered",
+    "Neurosyphilis is impossible in early syphilis"
+   ],
+   "answer": 3,
+   "explain": "RPR ≥1:32 and, in HIV, CD4 ≤350 are associated with higher neurosyphilis risk, so CSF examination may be recommended. People with HIV need follow-up at 3, 6, 9, 12 and 24 months. (A: Azithromycin isn't recommended.) (B: Treponemal tests stay reactive and can't track response.) (C: People with HIV need more frequent follow-up.) (E: CNS invasion occurs early.) Source: Ch 0187, Evaluation for Neurosyphilis; Early Syphilis; Follow-up"
+  },
+  {
+   "q": "A 58-year-old man has progressive gait instability, lancinating leg pains and urinary retention. Exam shows absent ankle reflexes, loss of vibration and position sense in the feet, a positive Romberg sign, and small irregular pupils that constrict with accommodation but not to light. Which diagnosis is most likely?",
+   "options": [
+    "Vitamin B12 deficiency",
+    "Tabes dorsalis",
+    "Meningovascular syphilis",
+    "Multiple sclerosis",
+    "Diabetic autonomic neuropathy"
+   ],
+   "answer": 1,
+   "explain": "Tabes dorsalis (25–30 years after infection) causes posterior column and dorsal root damage: ataxia, lightning pains, areflexia, bladder dysfunction, and Argyll Robertson pupils (react to accommodation, not light). (A: B12 deficiency doesn't cause Argyll Robertson pupils.) (C: Meningovascular syphilis causes stroke.) (D: MS doesn't cause Argyll Robertson pupils.) (E: Diabetic neuropathy doesn't cause Argyll Robertson pupils.) Source: Ch 0187, Symptomatic Neurosyphilis"
+  },
+  {
+   "q": "A 34-year-old man was treated for primary syphilis 12 months ago, with an RPR of 1:64 at diagnosis. His RPR is now 1:32. He reports no new exposures and has no symptoms. Which of the following is the most appropriate next step?",
+   "options": [
+    "No action, since the titer has decreased",
+    "Repeat the TPPA to confirm cure",
+    "Switch to azithromycin",
+    "Repeat RPR in 2 years",
+    "Evaluate for treatment failure (including CSF examination) and re-treat"
+   ],
+   "answer": 4,
+   "explain": "An adequate response is a 4-fold titer fall. A 1:64 → 1:32 drop is only 2-fold at 12 months, so the serologic response is inadequate. Re-treatment should be considered, with CSF examination: neurosyphilis therapy if abnormal, late latent therapy if normal. (A: Not an adequate response.) (B: Treponemal tests stay reactive.) (C: Azithromycin isn't recommended.) (D: Waiting delays needed care.) Source: Ch 0187, Follow-up Evaluation of Responses to Therapy"
+  },
+  {
+   "q": "A newborn's mother had secondary syphilis treated with benzathine penicillin at 34 weeks' gestation. The infant appears well. Which of the following is the most appropriate management?",
+   "options": [
+    "Observation with serial RPR testing only",
+    "Treat the mother again",
+    "Evaluate the infant, including CSF, and treat with penicillin at birth",
+    "Test for neonatal IgM and treat only if positive",
+    "Give the infant a single dose of azithromycin"
+   ],
+   "answer": 2,
+   "explain": "Infants should be treated at birth if the mother received penicillin in the third trimester, had inadequate or non-penicillin therapy, had unknown treatment status, or follow-up is uncertain. CSF is examined first, and penicillin is the only recommended drug. (A: Observation is inadequate after third-trimester treatment.) (B: The issue is the infant, not re-treating the mother.) (D: Neonatal IgM testing is insensitive.) (E: Azithromycin isn't used.) Source: Ch 0187, Evaluation and Management of Congenital Syphilis"
+  },
+  {
+   "q": "A 41-year-old man has a positive treponemal EIA on reverse-sequence screening, but his RPR is nonreactive. He has no history of syphilis. Which test should be done next?",
+   "options": [
+    "Repeat the EIA",
+    "CSF VDRL",
+    "Darkfield microscopy of the oral mucosa",
+    "TPPA (a second treponemal test)",
+    "No further testing; treat for late latent syphilis"
+   ],
+   "answer": 3,
+   "explain": "With reverse-sequence screening, EIA+/RPR− sera should be tested by TPPA. If TPPA is nonreactive, syphilis is unlikely; if reactive, the patient has current or past syphilis. (A: Repeating the same test adds nothing.) (B: CSF testing isn't indicated.) (C: Darkfield microscopy isn't useful here.) (E: Treating without confirmation is premature.) Source: Ch 0187, Treponemal and Lipoidal Tests"
+  },
+  {
+   "q": "A 40-year-old woman has a 6-month history of headaches, then develops subacute right hemiparesis. MRI shows a left MCA infarct. She has no vascular risk factors. Serum RPR is 1:64, and CSF shows lymphocytic pleocytosis with a reactive VDRL. Which of the following is the most appropriate treatment?",
+   "options": [
+    "Aqueous penicillin G IV for 10–14 days",
+    "Benzathine penicillin weekly for 3 weeks",
+    "Doxycycline for 28 days",
+    "Anticoagulation alone",
+    "Ceftriaxone 250 mg IM once"
+   ],
+   "answer": 0,
+   "explain": "Meningovascular syphilis (subacute prodrome, then MCA stroke in a young adult) with a reactive CSF VDRL is neurosyphilis. It requires IV aqueous penicillin G for 10–14 days. (B: Benzathine doesn't reach CSF.) (C: Doxycycline is inadequate for neurosyphilis.) (D: Anticoagulation doesn't treat the infection.) (E: Single-dose ceftriaxone is inadequate.) Source: Ch 0187, Symptomatic Neurosyphilis; Table 187-1"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0191-lyme-borreliosis",
+ "name": "Lyme Borreliosis (Harrison Ch 191)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 191: Lyme Borreliosis.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "Lyme vector in eastern/midwestern vs western U.S.?",
+   "back": "Ixodes scapularis (Northeast, upper Midwest); I. pacificus (California, Oregon)"
+  },
+  {
+   "front": "Which tick stage transmits most Lyme disease?",
+   "back": "Nymphs (early summer; bites often unnoticed)"
+  },
+  {
+   "front": "Minimum tick attachment for Lyme transmission?",
+   "back": "Usually >=24 hours"
+  },
+  {
+   "front": "Other infections transmitted by Ixodes scapularis?",
+   "back": "Babesia microti, Anaplasma, Borrelia miyamotoi, B. mayonii, Ehrlichia muris-like agent, Powassan virus"
+  },
+  {
+   "front": "Erythema migrans features?",
+   "back": "Expanding annular erythema with central clearing at bite site (thigh, groin, axilla); incubation 3-32 days"
+  },
+  {
+   "front": "Proportion of Lyme patients without EM?",
+   "back": "~20%"
+  },
+  {
+   "front": "Early disseminated Lyme features?",
+   "back": "Multiple EM, headache, mild neck stiffness, fever, migratory musculoskeletal pain, fatigue"
+  },
+  {
+   "front": "Typical U.S. Lyme neurologic triad?",
+   "back": "Lymphocytic meningitis, facial palsy (uni/bilateral), radiculoneuropathy"
+  },
+  {
+   "front": "Bannwarth syndrome?",
+   "back": "European neuroborreliosis: radicular pain followed by CSF pleocytosis (B. garinii)"
+  },
+  {
+   "front": "Lyme carditis?",
+   "back": "~8%; fluctuating AV block (1st degree to complete), myopericarditis"
+  },
+  {
+   "front": "Lyme carditis with high-grade block management?",
+   "back": "IV antibiotics part of course + monitoring; no permanent pacemaker"
+  },
+  {
+   "front": "Lyme arthritis pattern?",
+   "back": "~60% untreated; intermittent large-joint oligoarthritis, especially knee"
+  },
+  {
+   "front": "Lyme synovial fluid?",
+   "back": "WBC 500-110,000 (avg 25,000), PMN-predominant; RF/ANA negative"
+  },
+  {
+   "front": "Postinfectious (antibiotic-refractory) Lyme arthritis?",
+   "back": "Persistent arthritis after oral + IV antibiotics; PCR/culture negative; excess IFN-gamma, HLA-DRB1*0401"
+  },
+  {
+   "front": "Acrodermatitis chronica atrophicans?",
+   "back": "Late B. afzelii skin lesion (Europe, elderly women): violaceous then atrophic acral skin"
+  },
+  {
+   "front": "Post-treatment Lyme disease syndrome?",
+   "back": "~10%: fatigue, pain, cognitive symptoms without objective findings; antibiotics don't help"
+  },
+  {
+   "front": "Lyme testing by pretest probability?",
+   "back": "EM: treat without testing; oligoarthritis: test and treat if positive; nonspecific symptoms: neither"
+  },
+  {
+   "front": "Two-tier Lyme serology?",
+   "back": "ELISA then Western blot (or modified: two EIAs such as VlsE C6)"
+  },
+  {
+   "front": "Sensitivity of Lyme serology in early infection?",
+   "back": "20-30% acute, 70-80% convalescent; IgG ~99% after 4-8 weeks"
+  },
+  {
+   "front": "Positive IgM alone with symptoms >2 months?",
+   "back": "Likely false positive"
+  },
+  {
+   "front": "IgM and IgG Western blot criteria?",
+   "back": "IgM: 2 of 3 bands (23, 39, 41 kDa); IgG: 5 of 10 bands"
+  },
+  {
+   "front": "Can Lyme serology distinguish active from past infection?",
+   "back": "No; IgG and IgM can persist for years"
+  },
+  {
+   "front": "Main use of Lyme PCR?",
+   "back": "Joint fluid (but DNA persists after treatment; not a test of cure)"
+  },
+  {
+   "front": "STARI?",
+   "back": "EM-like rash after lone star tick (Amblyomma americanum) bite; cause unknown"
+  },
+  {
+   "front": "Lab clues to tick co-infection?",
+   "back": "Leukopenia/thrombocytopenia (Anaplasma, B. miyamotoi); hemolytic anemia (Babesia); confirm by blood PCR"
+  },
+  {
+   "front": "Infectious causes of facial palsy besides Lyme?",
+   "back": "HSV-1 (Bell palsy), VZV (Ramsay Hunt)"
+  },
+  {
+   "front": "Treatment of localized erythema migrans?",
+   "back": "Doxycycline 10 days or amoxicillin 14 days"
+  },
+  {
+   "front": "Why doxycycline is preferred for early Lyme?",
+   "back": "Also covers Anaplasma, B. miyamotoi, B. mayonii"
+  },
+  {
+   "front": "Ineffective antibiotic class for Lyme?",
+   "back": "First-generation cephalosporins (cephalexin)"
+  },
+  {
+   "front": "Treatment of severe neurologic Lyme disease?",
+   "back": "IV ceftriaxone 14-28 days (oral doxycycline for facial palsy alone or mild meningitis)"
+  },
+  {
+   "front": "Initial treatment of Lyme arthritis?",
+   "back": "Oral doxycycline or amoxicillin 30 days"
+  },
+  {
+   "front": "Lyme arthritis not responding to oral therapy?",
+   "back": "Partial: second oral course; minimal: IV ceftriaxone 28 days"
+  },
+  {
+   "front": "Lyme treatment in pregnancy?",
+   "back": "Standard therapy (amoxicillin); maternal-fetal transmission rare"
+  },
+  {
+   "front": "Jarisch-Herxheimer-like reaction in Lyme treatment?",
+   "back": "~15% in first 24 hours"
+  },
+  {
+   "front": "Tick-bite prophylaxis for Lyme?",
+   "back": "Single doxycycline 200 mg within 72 h if engorged I. scapularis nymph or poor follow-up"
+  },
+  {
+   "front": "Reinfection after Lyme?",
+   "back": "Possible after treated EM; rare after Lyme arthritis"
+  },
+  {
+   "front": "Lyme vaccine availability?",
+   "back": "None currently available"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 38-year-old woman from Connecticut has had a 10-cm expanding red lesion with central clearing on her thigh for 5 days, with mild fatigue, in July. She doesn't recall a tick bite. Which of the following is the most appropriate management?",
+   "options": [
+    "Two-tier Lyme serology, and treat only if positive",
+    "Skin biopsy for Borrelia culture",
+    "Watchful waiting for 2 weeks",
+    "Oral doxycycline for 10 days without serologic testing",
+    "IV ceftriaxone for 14 days"
+   ],
+   "answer": 3,
+   "explain": "EM in an endemic area is a high-pretest-probability presentation and should be treated empirically without serology. Early serology is often negative (only 20–30% positive acutely). Localized EM needs 10 days of doxycycline. (A: Testing first delays treatment and may falsely reassure.) (B: Culture is a research tool.) (C: Waiting allows dissemination.) (E: IV therapy is for severe neurologic disease or carditis.) Source: Ch 0191, Diagnosis; Table 191-1; Treatment"
+  },
+  {
+   "q": "A 45-year-old man has diffuse myalgias, fatigue and poor concentration for 2 years. Exam is normal, with no arthritis or neurologic signs. He asks for Lyme testing. Which of the following is the most appropriate approach?",
+   "options": [
+    "Don't order Lyme serology; evaluate for other causes",
+    "Order IgM and IgG Western blots",
+    "Empirical doxycycline for 30 days",
+    "Lyme PCR of blood and urine",
+    "IV ceftriaxone for 4 weeks"
+   ],
+   "answer": 0,
+   "explain": "Nonspecific symptoms carry a low pretest probability. Serologic testing isn't recommended because false positives outnumber true positives, and empirical antibiotics aren't indicated. (B: Testing isn't recommended.) (C: Treatment isn't indicated.) (D: Blood and urine PCR have no role.) (E: Treatment isn't indicated.) Source: Ch 0191, Diagnosis; Table 191-1"
+  },
+  {
+   "q": "A 29-year-old man from Massachusetts has had bilateral facial weakness, headache and shooting pains in a thoracic dermatome for 2 weeks, in August. CSF shows 110 lymphocytes/μL with elevated protein. Lyme IgM and IgG are positive. Which treatment is most appropriate?",
+   "options": [
+    "Prednisone alone",
+    "Acyclovir",
+    "IV ceftriaxone (or oral doxycycline for less severe disease)",
+    "Amoxicillin for 10 days",
+    "Cephalexin for 21 days"
+   ],
+   "answer": 2,
+   "explain": "The U.S. pattern of early neuroborreliosis is meningitis with facial palsy and radiculoneuropathy. Severe neurologic disease is usually treated with IV ceftriaxone for 14–28 days; oral doxycycline is used for milder disease. (A: Steroids alone don't treat the infection.) (B: Acyclovir fits HSV, not this picture.) (D: 10 days is too short.) (E: First-generation cephalosporins are ineffective.) Source: Ch 0191, Early Infection: Stage 2; Treatment"
+  },
+  {
+   "q": "A 24-year-old man with erythema migrans 3 weeks ago has lightheadedness. ECG shows complete heart block with a ventricular rate of 40. Lyme serology is positive. Which of the following is the most appropriate management?",
+   "options": [
+    "Oral amoxicillin and outpatient follow-up",
+    "Immediate permanent pacemaker",
+    "Observation only, since block resolves spontaneously",
+    "Oral doxycycline only",
+    "Admission with IV antibiotics, cardiac monitoring and temporary pacing if needed; a permanent pacemaker isn't necessary"
+   ],
+   "answer": 4,
+   "explain": "High-degree AV block (or PR >0.3 s) warrants IV antibiotics for at least part of the course with cardiac monitoring. Block usually resolves, so a permanent pacemaker isn't needed. (A: Complete block needs inpatient IV care.) (B: A permanent pacemaker is unnecessary.) (C: Observation alone is unsafe.) (D: Oral therapy alone is inadequate for high-degree block.) Source: Ch 0191, Early Infection: Stage 2 (cardiac); Treatment"
+  },
+  {
+   "q": "A 12-year-old boy has had intermittent swelling of his right knee for 4 months, each episode lasting weeks. Synovial fluid has 30,000 WBC/μL (PMN-predominant). Lyme IgG Western blot shows 8 of 10 bands. Which treatment is most appropriate?",
+   "options": [
+    "Intra-articular steroids",
+    "Oral amoxicillin or doxycycline for 30 days",
+    "IV ceftriaxone for 28 days as first-line therapy",
+    "Synovectomy",
+    "NSAIDs alone"
+   ],
+   "answer": 1,
+   "explain": "Lyme arthritis without neurologic involvement is first treated with oral doxycycline or amoxicillin for 30 days. IV ceftriaxone is reserved for little or no response. (A: Steroids don't treat the infection.) (C: IV therapy is reserved for nonresponders.) (D: Synovectomy is for refractory arthritis.) (E: NSAIDs alone don't treat the infection.) Source: Ch 0191, Late Infection: Stage 3; Treatment"
+  },
+  {
+   "q": "A 50-year-old woman with Lyme arthritis of the knee had 30 days of oral doxycycline, then 28 days of IV ceftriaxone, but her knee remains swollen 6 months later. Synovial PCR for B. burgdorferi is negative. Which of the following is the most appropriate management?",
+   "options": [
+    "NSAIDs or DMARDs (or synovectomy) for postinfectious Lyme arthritis",
+    "Another 3 months of IV ceftriaxone",
+    "Lifelong doxycycline",
+    "Combination antibiotics for 6 months",
+    "Repeat Western blot to guide antibiotics"
+   ],
+   "answer": 0,
+   "explain": "Postinfectious (antibiotic-refractory) Lyme arthritis is driven by a dysregulated immune response, not persistent infection (synovial PCR and culture are negative). It's treated with NSAIDs, DMARDs or synovectomy. (B: More antibiotics are unhelpful.) (C: More antibiotics are unhelpful.) (D: More antibiotics are unhelpful.) (E: Serology stays positive and can't guide therapy.) Source: Ch 0191, Late Infection: Stage 3; Treatment"
+  },
+  {
+   "q": "A hiker in New York finds an engorged Ixodes scapularis nymph attached to his leg and removes it 36 hours later. Follow-up will be difficult. Which prophylaxis is reasonable?",
+   "options": [
+    "Amoxicillin for 14 days",
+    "Cephalexin single dose",
+    "Lyme serology now and in 6 weeks",
+    "No prophylaxis under any circumstance",
+    "A single 200-mg dose of doxycycline within 72 hours"
+   ],
+   "answer": 4,
+   "explain": "Routine prophylaxis isn't indicated. If an engorged I. scapularis nymph is found or follow-up is difficult, a single 200-mg dose of doxycycline within 72 hours usually prevents Lyme disease. (A: A 14-day course isn't the prophylaxis regimen.) (B: Cephalexin is ineffective.) (C: Serology doesn't prevent infection.) (D: Prophylaxis is reasonable in this situation.) Source: Ch 0191, Prophylaxis after a Tick Bite"
+  },
+  {
+   "q": "A 60-year-old woman treated for erythema migrans with doxycycline 1 year ago has persistent fatigue, diffuse pain and memory complaints. Her exam is normal, and her Lyme IgG blot remains positive. Which statement is most accurate?",
+   "options": [
+    "A positive IgG blot proves active infection requiring IV antibiotics",
+    "She needs 3 months of oral doxycycline",
+    "These symptoms likely reflect post-treatment Lyme disease syndrome; repeated antibiotics haven't shown benefit",
+    "A positive IgM would confirm reinfection",
+    "She should receive lifelong suppressive antibiotics"
+   ],
+   "answer": 2,
+   "explain": "About 10% of patients have persistent subjective symptoms after treatment, without evidence of active infection. Antibodies (IgG and IgM) persist for years, and controlled trials show no benefit from more antibiotics. (A: Serology can't distinguish active from past infection.) (B: More antibiotics haven't shown benefit.) (D: IgM persists for years and doesn't confirm reinfection.) (E: Lifelong antibiotics aren't indicated.) Source: Ch 0191, PTLDS; Diagnosis; Chronic Lyme Disease"
+  },
+  {
+   "q": "A 55-year-old man in Rhode Island has had high fever, myalgias and fatigue for 1 week in June. Labs show leukopenia, thrombocytopenia and elevated transaminases, with no hemolysis. He had a tick bite 2 weeks ago, without a rash. Which co-transmitted infection is suggested, and which test confirms it?",
+   "options": [
+    "Babesiosis; Lyme Western blot",
+    "Anaplasmosis; blood PCR",
+    "Powassan virus; blood smear",
+    "STARI; skin biopsy",
+    "Ehrlichia chaffeensis; Lyme serology"
+   ],
+   "answer": 1,
+   "explain": "I. scapularis also transmits Anaplasma, which causes a flu-like illness with leukopenia, thrombocytopenia and raised transaminases. Blood PCR is the test of choice; smears are insensitive for Anaplasma. (A: Babesiosis causes hemolytic anemia, and a Lyme blot doesn't diagnose it.) (C: Powassan is a rare encephalitis.) (D: STARI follows lone star tick bites.) (E: E. chaffeensis is transmitted by Amblyomma, and Lyme serology doesn't diagnose it.) Source: Ch 0191, Differential Diagnosis"
+  },
+  {
+   "q": "A 32-year-old pregnant woman (20 weeks) develops erythema migrans. Which treatment is most appropriate?",
+   "options": [
+    "No treatment until after delivery",
+    "Doxycycline for 10 days",
+    "IV ceftriaxone for 28 days",
+    "Amoxicillin for 14 days",
+    "Cephalexin for 14 days"
+   ],
+   "answer": 3,
+   "explain": "Standard therapy is recommended in pregnancy, since maternal-fetal transmission seems rare. Amoxicillin for 14 days treats localized EM; doxycycline is given to nonpregnant women. (A: Untreated infection can disseminate.) (B: Doxycycline is given to nonpregnant women.) (C: IV therapy isn't needed for EM.) (E: First-generation cephalosporins are ineffective.) Source: Ch 0191, Treatment"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0197-herpes-simplex-virus-infections",
+ "name": "Herpes Simplex Virus Infections (Harrison Ch 197)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 197: Herpes Simplex Virus Infections.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "Site of HSV-1 vs genital HSV latency?",
+   "back": "HSV-1 trigeminal ganglia; genital infection sacral ganglia S2-S5 (and autonomic ganglia)"
+  },
+  {
+   "front": "How often do HSV-2 carriers shed virus?",
+   "back": "DNA detectable on ~20% of days (30-50% early; 20-80% if immunosuppressed); episodes last 2-6 h"
+  },
+  {
+   "front": "Do asymptomatic HSV-2 carriers shed?",
+   "back": "Yes, nearly as often as symptomatic patients; major source of transmission"
+  },
+  {
+   "front": "Immune defect causing worst HSV disease?",
+   "back": "Cell-mediated immunity defects (also NK defects; TLR3 mutations with encephalitis)"
+  },
+  {
+   "front": "HSV-2 seroprevalence in U.S. and proportion with known lesions?",
+   "back": "15-20%; only ~10% report genital lesions"
+  },
+  {
+   "front": "HSV-2 effect on HIV acquisition?",
+   "back": "2-4x increase (7-9x per coital act); antivirals don't reduce HIV acquisition"
+  },
+  {
+   "front": "Recurrence rate of genital HSV-2 vs HSV-1 at 12 months?",
+   "back": "~90% (median 4) vs ~55% (<1)"
+  },
+  {
+   "front": "Most common primary HSV-1 manifestation?",
+   "back": "Gingivostomatitis/pharyngitis in children and young adults"
+  },
+  {
+   "front": "HSV reactivation after trigeminal surgery?",
+   "back": "50-70% (dental extraction 10-15%); prophylaxis 48 h before to 3-7 d after"
+  },
+  {
+   "front": "HSV reactivation in transplant/chemotherapy induction?",
+   "back": "50-90%; give prophylactic acyclovir or valacyclovir"
+  },
+  {
+   "front": "Eczema herpeticum treatment?",
+   "back": "IV acyclovir"
+  },
+  {
+   "front": "Proportion of erythema multiforme triggered by HSV?",
+   "back": "~75%; severe recurrent cases get suppressive antivirals"
+  },
+  {
+   "front": "First-episode genital herpes features?",
+   "back": "Fever, bilateral painful ulcers in various stages, tender inguinal nodes, dysuria; cervix/urethra >80% of women"
+  },
+  {
+   "front": "HSV proctitis symptoms?",
+   "back": "Anorectal pain, discharge, tenesmus, constipation; distal 10 cm rectal ulcers"
+  },
+  {
+   "front": "How to distinguish HSV from mpox anorectal lesions?",
+   "back": "PCR (acyclovir for HSV, tecovirimat for mpox)"
+  },
+  {
+   "front": "Herpetic whitlow management?",
+   "back": "Oral acyclovir 7-10 d; avoid surgical drainage"
+  },
+  {
+   "front": "Most common cause of corneal blindness in U.S.?",
+   "back": "HSV keratitis (dendritic ulcers)"
+  },
+  {
+   "front": "Drug to avoid in HSV keratitis?",
+   "back": "Topical glucocorticoids"
+  },
+  {
+   "front": "Acute retinal necrosis management?",
+   "back": "Emergent ophthalmology; systemic + intravitreal antivirals (VZV > HSV)"
+  },
+  {
+   "front": "HSV encephalitis clinical features?",
+   "back": "Fever, focal temporal lobe signs, seizures; temporal MRI lesions"
+  },
+  {
+   "front": "HSV encephalitis CSF?",
+   "back": "Lymphocytic pleocytosis, elevated protein, RBCs (hemorrhagic necrosis); diagnose by CSF PCR"
+  },
+  {
+   "front": "HSV encephalitis treatment?",
+   "back": "IV acyclovir 10 mg/kg q8h (30 mg/kg/d) started empirically; 14-21 d or until CSF PCR negative"
+  },
+  {
+   "front": "Why are CSF acyclovir doses doubled?",
+   "back": "CSF levels are only 30-50% of plasma"
+  },
+  {
+   "front": "Most common cause of recurrent lymphocytic (Mollaret) meningitis?",
+   "back": "HSV (usually HSV-2); daily suppression reduces recurrences"
+  },
+  {
+   "front": "HSV sacral radiculopathy?",
+   "back": "Urinary retention, constipation, perineal numbness, impotence"
+  },
+  {
+   "front": "HSV lymphadenitis association?",
+   "back": "Chronic lymphocytic leukemia; necrotic nodes mimicking transformation"
+  },
+  {
+   "front": "HSV esophagitis appearance and diagnosis?",
+   "back": "Multiple small oval distal ulcers; endoscopic biopsy/brushings for PCR (can't distinguish from Candida visually)"
+  },
+  {
+   "front": "HSV hepatitis features?",
+   "back": "Fever, very high transaminases and bilirubin, leukopenia, possible DIC"
+  },
+  {
+   "front": "Best test for disseminated HSV?",
+   "back": "HSV DNA in plasma/blood"
+  },
+  {
+   "front": "Neonatal HSV mortality untreated vs treated?",
+   "back": "65% untreated; ~15% with high-dose IV acyclovir"
+  },
+  {
+   "front": "Neonatal HSV treatment?",
+   "back": "IV acyclovir 60 mg/kg/d in 3 doses x21 days, then oral suppression"
+  },
+  {
+   "front": "Neonatal HSV transmission risk: near-term acquisition vs recurrence?",
+   "back": "30-50% vs <1%"
+  },
+  {
+   "front": "Greatest risk factor for intrapartum HSV transmission?",
+   "back": "Cervicovaginal HSV shedding at delivery (RR 346); also new acquisition, HSV-1, scalp electrodes"
+  },
+  {
+   "front": "Cesarean indication for women with genital herpes?",
+   "back": "Active lesions or shedding at labor (not history alone)"
+  },
+  {
+   "front": "Weekly cultures or amniocentesis before delivery for recurrent herpes?",
+   "back": "Not recommended (don't predict shedding at term)"
+  },
+  {
+   "front": "Late-pregnancy HSV suppression?",
+   "back": "Acyclovir 400 mg tid or valacyclovir 500 mg bid from ~34 weeks reduces cesareans"
+  },
+  {
+   "front": "Acyclovir safety in pregnancy?",
+   "back": "Safe in all trimesters and breastfeeding"
+  },
+  {
+   "front": "Advice for HSV-seronegative pregnant woman with HSV-positive partner?",
+   "back": "Avoid vaginal intercourse in third trimester"
+  },
+  {
+   "front": "Most sensitive test for mucocutaneous HSV?",
+   "back": "PCR of lesion swab (higher yield from vesicles, first episodes)"
+  },
+  {
+   "front": "Tzanck smear limitations?",
+   "back": "Sensitivity <30%; can't distinguish HSV from VZV"
+  },
+  {
+   "front": "Type-specific HSV serology?",
+   "back": "Glycoprotein G (gG1/gG2) assays identify carriers; no reliable IgM test"
+  },
+  {
+   "front": "When to culture HSV rather than PCR?",
+   "back": "When antiviral susceptibility testing is needed"
+  },
+  {
+   "front": "Mechanism of acyclovir?",
+   "back": "Phosphorylated by viral thymidine kinase; triphosphate inhibits viral DNA polymerase"
+  },
+  {
+   "front": "IV acyclovir main toxicity and prevention?",
+   "back": "Crystal nephropathy; infuse over 1 h with hydration"
+  },
+  {
+   "front": "Recurrent genital herpes short-course options?",
+   "back": "Acyclovir 800 mg tid x2 d, valacyclovir 500 mg bid x3 d, famciclovir 1 g bid x1 d"
+  },
+  {
+   "front": "Genital herpes suppression dosing?",
+   "back": "Valacyclovir 500 mg daily (1 g daily if >9 episodes/yr) or acyclovir 400-800 mg bid"
+  },
+  {
+   "front": "Recurrent herpes labialis single-day therapy?",
+   "back": "Valacyclovir 2 g bid x1 day or famciclovir 1500 mg once"
+  },
+  {
+   "front": "Proven intervention to reduce HSV-2 partner transmission?",
+   "back": "Daily valacyclovir 500 mg (plus condoms)"
+  },
+  {
+   "front": "Acyclovir-resistant HSV treatment?",
+   "back": "IV foscarnet 40 mg/kg q8h; alternatives pritelivir, topical cidofovir/trifluridine, IV cidofovir"
+  },
+  {
+   "front": "Cross-resistance in TK-deficient HSV?",
+   "back": "Resistant to acyclovir, valacyclovir and famciclovir"
+  },
+  {
+   "front": "High-dose valacyclovir toxicity in HIV?",
+   "back": "TTP (4 g/day)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 34-year-old woman has 2 days of fever, headache, confusion and word-finding difficulty, followed by a focal seizure. CSF shows 120 lymphocytes/μL, 200 RBCs/μL, protein 90 mg/dL and normal glucose. MRI shows left temporal lobe hyperintensity. Which of the following is the most appropriate next step?",
+   "options": [
+    "Await CSF HSV PCR before starting treatment",
+    "Brain biopsy before treatment",
+    "Oral valacyclovir 1 g tid",
+    "Ceftriaxone and vancomycin only",
+    "IV acyclovir 10 mg/kg every 8 hours, started immediately"
+   ],
+   "answer": 4,
+   "explain": "Suspected HSV encephalitis (fever, focal temporal signs, lymphocytic CSF with RBCs, temporal MRI lesion) should be treated empirically with IV acyclovir until the diagnosis is confirmed or excluded. Early therapy is critical. (A: Waiting for PCR worsens outcomes.) (B: CSF PCR has largely replaced biopsy.) (C: Oral therapy is inadequate.) (D: Antibacterials alone miss HSV.) Source: Ch 0197, HSV encephalitis; Treatment"
+  },
+  {
+   "q": "A 22-year-old woman has her first episode of genital herpes, with bilateral painful vulvar ulcers, fever and dysuria. Which treatment is appropriate?",
+   "options": [
+    "Valacyclovir 2 g bid for 1 day",
+    "Valacyclovir 1 g bid for 7–14 days",
+    "Topical acyclovir cream only",
+    "IV foscarnet",
+    "Valacyclovir 500 mg daily indefinitely as initial therapy"
+   ],
+   "answer": 1,
+   "explain": "First-episode genital herpes is treated for 7–14 days with valacyclovir 1 g bid, acyclovir or famciclovir. (A: 1-day regimens are for recurrences.) (C: Topical therapy is inadequate.) (D: Foscarnet is for acyclovir-resistant HSV.) (E: Suppression isn't initial therapy.) Source: Ch 0197, Table 197-1"
+  },
+  {
+   "q": "A 30-year-old woman at 39 weeks with a history of recurrent genital herpes presents in labor. Speculum exam shows no lesions, and she has no prodromal symptoms. Which delivery approach is appropriate?",
+   "options": [
+    "Cesarean section because of her history",
+    "Weekly cultures from 36 weeks to decide",
+    "Amniocentesis for HSV PCR",
+    "Vaginal delivery",
+    "IV acyclovir during labor, then cesarean"
+   ],
+   "answer": 3,
+   "explain": "Cesarean delivery is indicated only with active lesions or shedding at labor. Without lesions, vaginal delivery is appropriate. Weekly cultures and amniocentesis aren't recommended. (A: History alone isn't an indication.) (B: Weekly cultures don't predict shedding at term.) (C: Amniocentesis isn't recommended.) (E: Not indicated without lesions.) Source: Ch 0197, HSV in Pregnancy"
+  },
+  {
+   "q": "A 26-year-old woman who was HSV-seronegative early in pregnancy develops primary genital HSV-1 lesions at 38 weeks. What is the approximate risk of neonatal transmission with vaginal delivery, compared with recurrent maternal infection?",
+   "options": [
+    "30–50% (vs <1% with recurrence at delivery)",
+    "<1% (the same as recurrence)",
+    "5% (vs 30% with recurrence)",
+    "100%",
+    "It depends only on whether lesions are visible"
+   ],
+   "answer": 0,
+   "explain": "Transmission is 30–50% when HSV is acquired near term, vs <1% with HSV-2 reactivation at delivery (maternal antibody protects). Primary HSV-1 genital infection carries particularly high risk. (B: Underestimates the risk of new acquisition.) (C: Reverses the risks.) (D: Overestimates the risk.) (E: Shedding often occurs without visible lesions.) Source: Ch 0197, HSV in Pregnancy"
+  },
+  {
+   "q": "A 10-day-old infant has lethargy, fever and a few vesicles on the scalp. CSF HSV PCR is positive. Which treatment is most appropriate?",
+   "options": [
+    "Oral acyclovir suspension for 10 days",
+    "IV acyclovir 30 mg/kg/day for 10 days",
+    "IV acyclovir 60 mg/kg/day for 21 days, then oral suppression",
+    "IV ganciclovir",
+    "Topical acyclovir to lesions"
+   ],
+   "answer": 2,
+   "explain": "Neonatal HSV is treated with high-dose IV acyclovir (60 mg/kg/day in 3 doses) for 21 days, followed by oral suppression. This lowered mortality from 65% to ~15%. (A: Oral therapy is inadequate.) (B: Dose and duration are too low.) (D: Ganciclovir is more toxic and not recommended.) (E: Topical therapy is inadequate.) Source: Ch 0197, Neonatal HSV Infections; Table 197-1"
+  },
+  {
+   "q": "A 45-year-old man with AIDS (CD4 30/μL) has a large perianal ulcer that has persisted for 6 weeks despite high-dose acyclovir. Lesion culture grows HSV-2. Which treatment is most appropriate?",
+   "options": [
+    "Switch to valacyclovir",
+    "Switch to famciclovir",
+    "Add oral steroids",
+    "Increase acyclovir to 4 g/day orally",
+    "IV foscarnet until the lesions heal"
+   ],
+   "answer": 4,
+   "explain": "Acyclovir-resistant HSV (lesions persisting despite adequate acyclovir, mostly in immunocompromised patients) is usually TK-deficient and cross-resistant to valacyclovir and famciclovir. IV foscarnet is the best-demonstrated therapy. (A: Cross-resistant.) (B: Cross-resistant.) (C: Steroids worsen HSV.) (D: High-dose acyclovir is unlikely to help a TK-deficient strain.) Source: Ch 0197, Acyclovir Resistance; Table 197-1"
+  },
+  {
+   "q": "A 52-year-old man after a renal transplant has odynophagia. Endoscopy shows multiple small, shallow, oval ulcers in the distal esophagus. Which test best establishes the cause?",
+   "options": [
+    "Barium swallow",
+    "Biopsy or brushings from the ulcer edge for HSV PCR and histology",
+    "Serum HSV-2 IgG",
+    "Tzanck smear of oral mucosa",
+    "Empirical fluconazole response"
+   ],
+   "answer": 1,
+   "explain": "Endoscopic and barium appearances can't distinguish HSV from Candida or other causes of esophagitis. Endoscopically obtained secretions or biopsies for cytology, culture or PCR are most useful. (A: Imaging is nonspecific.) (C: Serology doesn't diagnose active disease.) (D: Tzanck smear is insensitive.) (E: Empirical fluconazole misses HSV.) Source: Ch 0197, Visceral Infections"
+  },
+  {
+   "q": "A 31-year-old man with frequent genital herpes recurrences (10 per year) wants to reduce the risk of transmitting HSV-2 to his HSV-seronegative partner. Which intervention is proven to reduce transmission?",
+   "options": [
+    "Daily valacyclovir, plus consistent condom use",
+    "Episodic acyclovir at each outbreak only",
+    "Abstinence only during visible lesions",
+    "Topical penciclovir",
+    "Monthly HSV serology"
+   ],
+   "answer": 0,
+   "explain": "Once-daily valacyclovir 500 mg is the only regimen shown in trials to reduce HSV-2 transmission between partners. Condoms also reduce risk, and most authorities suggest both. (B: Doesn't cover subclinical shedding.) (C: Doesn't cover subclinical shedding.) (D: Doesn't prevent transmission.) (E: Doesn't prevent transmission.) Source: Ch 0197, Reduced HSV Transmission; Prevention"
+  },
+  {
+   "q": "A 28-year-old woman with atopic dermatitis suddenly develops widespread painful punched-out erosions and vesicles over her eczematous face and neck, with fever. Which diagnosis and treatment are most appropriate?",
+   "options": [
+    "Impetigo; oral cephalexin",
+    "Contact dermatitis; topical steroids",
+    "Eczema flare; increase topical steroids",
+    "Eczema herpeticum; IV acyclovir",
+    "Varicella; oral acyclovir"
+   ],
+   "answer": 3,
+   "explain": "Eczema herpeticum (severe HSV infection of atopic skin) can spread rapidly and disseminate. Extensive disease resolves promptly with IV acyclovir. (A: Impetigo gives honey-crusted lesions without punched-out erosions.) (B: Steroids would worsen HSV.) (C: Steroids would worsen HSV.) (E: Varicella has a different distribution and isn't localized to eczema.) Source: Ch 0197, Oral-Facial Infections"
+  },
+  {
+   "q": "A 40-year-old man has acute eye pain, blurred vision and conjunctival injection. Fluorescein staining shows a branching dendritic corneal ulcer. Which treatment should be avoided?",
+   "options": [
+    "Topical trifluorothymidine",
+    "Ophthalmology referral",
+    "Topical glucocorticoids",
+    "Corneal debridement",
+    "Topical acyclovir"
+   ],
+   "answer": 2,
+   "explain": "HSV keratitis, with dendritic corneal ulcers, is the most common cause of corneal blindness in the U.S. Topical glucocorticoids can worsen it and spread infection to deeper eye structures. (A: Topical antivirals are appropriate.) (B: Referral is appropriate.) (D: Debridement is appropriate.) (E: Topical antivirals are appropriate.) Source: Ch 0197, Eye Infections"
+  },
+  {
+   "q": "A 35-year-old woman has had three episodes of self-limited lymphocytic meningitis over 4 years, each lasting several days, with normal CSF glucose. Bacterial and fungal studies are negative. Which pathogen most commonly causes this pattern?",
+   "options": [
+    "Enterovirus",
+    "Lyme disease",
+    "Cryptococcus",
+    "Mycobacterium tuberculosis",
+    "Herpes simplex virus (usually HSV-2)"
+   ],
+   "answer": 4,
+   "explain": "HSV (usually HSV-2) is the most common identified cause of recurrent lymphocytic (Mollaret) meningitis. Daily antiviral therapy reduces recurrences. (A: Enterovirus is the most common cause of a single episode, not recurrences.) (B: Not the usual cause of recurrent episodes.) (C: Cryptococcus causes subacute meningitis with low glucose.) (D: TB causes subacute meningitis with low glucose.) Source: Ch 0197, HSV meningitis"
+  },
+  {
+   "q": "A 24-year-old asymptomatic woman has a positive HSV-2 type-specific (gG) IgG antibody. She has never noticed genital lesions. Which statement is most accurate?",
+   "options": [
+    "She isn't infectious because she has never had lesions",
+    "A positive IgM would be needed to confirm infection",
+    "HSV-2 seropositivity has no effect on HIV risk",
+    "She likely sheds HSV-2 subclinically and can transmit it; counseling about condoms and suppressive therapy is appropriate",
+    "She should undergo weekly genital cultures"
+   ],
+   "answer": 3,
+   "explain": "Only ~10% of HSV-2-seropositive people report lesions, but asymptomatic people shed nearly as often as symptomatic ones and can transmit. HSV-2 also raises HIV acquisition risk 2- to 4-fold. Counsel about subclinical shedding, condoms and suppressive valacyclovir. (A: She can transmit without lesions.) (B: No reliable IgM test exists.) (C: HSV-2 raises HIV risk.) (E: Weekly cultures aren't recommended.) Source: Ch 0197, Epidemiology; Diagnosis"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0198-varicella-zoster-virus-infections",
+ "name": "Varicella-Zoster Virus Infections (Harrison Ch 198)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 198: Varicella-Zoster Virus Infections.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "Where does VZV establish latency?",
+   "back": "Dorsal root, cranial and enteric sensory ganglia"
+  },
+  {
+   "front": "Varicella attack rate and household secondary rate?",
+   "back": ">=90% of susceptibles; 70-90% household"
+  },
+  {
+   "front": "Varicella incubation period?",
+   "back": "10-21 days (usually 14-17)"
+  },
+  {
+   "front": "Varicella contagious period?",
+   "back": "~48 h before rash until all lesions crusted"
+  },
+  {
+   "front": "Varicella rash hallmark?",
+   "back": "Lesions in different stages simultaneously (macule, vesicle, crust), trunk/face first, successive crops"
+  },
+  {
+   "front": "Smallpox vs varicella lesions?",
+   "back": "Smallpox lesions larger and all at the same stage"
+  },
+  {
+   "front": "Most common complication of varicella?",
+   "back": "Bacterial skin superinfection (S. pyogenes, S. aureus incl. MRSA)"
+  },
+  {
+   "front": "Most common extracutaneous varicella complication in children?",
+   "back": "CNS: acute cerebellar ataxia ~21 days after rash (benign)"
+  },
+  {
+   "front": "Why avoid aspirin in varicella?",
+   "back": "Reye syndrome"
+  },
+  {
+   "front": "Most serious varicella complication?",
+   "back": "Varicella pneumonia (up to 20% of adults; severe in pregnancy; day 3-5)"
+  },
+  {
+   "front": "Varicella in immunocompromised hosts?",
+   "back": "Hemorrhagic, prolonged lesions; visceral complications 30-50% (15% fatal untreated)"
+  },
+  {
+   "front": "Perinatal varicella risk window?",
+   "back": "Maternal onset 5 days before to 48 h after delivery; up to 30% neonatal mortality"
+  },
+  {
+   "front": "Congenital varicella syndrome?",
+   "back": "Limb hypoplasia, cicatricial skin scars, microcephaly (very rare)"
+  },
+  {
+   "front": "Zoster prodrome?",
+   "back": "Dermatomal pain 48-72 h before rash"
+  },
+  {
+   "front": "Most commonly involved zoster dermatomes?",
+   "back": "T3 to L3"
+  },
+  {
+   "front": "Zoster sine herpete?",
+   "back": "Dermatomal pain without rash with serologic evidence of zoster"
+  },
+  {
+   "front": "Hutchinson sign?",
+   "back": "Zoster vesicles on nose tip (nasociliary branch) -> ocular involvement risk"
+  },
+  {
+   "front": "Ramsay Hunt syndrome?",
+   "back": "Geniculate ganglion zoster: ear canal vesicles, ipsilateral facial palsy, loss of anterior 2/3 taste"
+  },
+  {
+   "front": "Postherpetic neuralgia frequency?",
+   "back": ">=50% of patients over 50 have months of pain"
+  },
+  {
+   "front": "Granulomatous angiitis after zoster?",
+   "back": "Contralateral hemiplegia (often after ophthalmic zoster); diagnose by arteriography"
+  },
+  {
+   "front": "Patients at greatest risk of progressive zoster?",
+   "back": "Hodgkin and non-Hodgkin lymphoma (~40% cutaneous dissemination untreated)"
+  },
+  {
+   "front": "VZV after HSCT?",
+   "back": "30% within 1 year; 45% disseminated; 10% mortality; worse with GVHD"
+  },
+  {
+   "front": "Can zoster transmit chickenpox?",
+   "back": "Yes, to seronegative contacts"
+  },
+  {
+   "front": "Diagnostic test of choice for VZV?",
+   "back": "PCR of vesicle fluid (Tzanck only ~60% sensitive)"
+  },
+  {
+   "front": "Rickettsialpox vs varicella?",
+   "back": "Rickettsialpox has eschar (herald spot) at mite bite and prominent headache"
+  },
+  {
+   "front": "Varicella treatment in adolescents/adults?",
+   "back": "Within 24 h: acyclovir 800 mg 5x/d, valacyclovir 1 g tid or famciclovir 250 mg tid x5-7 d"
+  },
+  {
+   "front": "Zoster treatment in immunocompetent adult?",
+   "back": "Valacyclovir 1 g tid x5-7 d or famciclovir 500 mg tid x7 d (preferred over acyclovir 800 mg 5x/d)"
+  },
+  {
+   "front": "VZV treatment in severely immunocompromised?",
+   "back": "IV acyclovir 10 mg/kg q8h x7 d; reduce immunosuppression"
+  },
+  {
+   "front": "Zoster ophthalmicus management?",
+   "back": "Immediate ophthalmology, antivirals, atropine; steroids per ophthalmologist"
+  },
+  {
+   "front": "Postherpetic neuralgia drugs?",
+   "back": "Gabapentin, pregabalin, amitriptyline, lidocaine patch, analgesics"
+  },
+  {
+   "front": "Prednisone in zoster?",
+   "back": "Healthy elderly with moderate-severe pain, always with antivirals; avoid with diabetes, osteoporosis, HTN"
+  },
+  {
+   "front": "Live varicella vaccine schedule?",
+   "back": "Children 12-15 months and 4-6 years; seronegative >13 yr: 2 doses >=1 month apart"
+  },
+  {
+   "front": "Recombinant zoster vaccine (Shingrix)?",
+   "back": "gE + AS01B adjuvant; adults >=50 (and immunocompromised >=19); 2 doses; 97% efficacy"
+  },
+  {
+   "front": "VZIG timing?",
+   "back": "Within 96 h (preferably 72 h) of exposure; some benefit up to 10 days"
+  },
+  {
+   "front": "VZIG candidates?",
+   "back": "Immunocompromised susceptible children, susceptible pregnant women, newborns of mothers with peripartum varicella, premature infants"
+  },
+  {
+   "front": "Is VZIG given to newborns if mother has zoster?",
+   "back": "No"
+  },
+  {
+   "front": "Antiviral postexposure prophylaxis for varicella?",
+   "back": "For high-risk people beyond 96 h or vaccine-ineligible; start 7 days after exposure"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 68-year-old man has had burning pain over his left lower chest for 2 days. Today he has a band of grouped vesicles on an erythematous base in the T8 dermatome. He is immunocompetent with normal renal function. Which treatment is most appropriate?",
+   "options": [
+    "Topical acyclovir only",
+    "Oral acyclovir 400 mg tid for 3 days",
+    "Oral valacyclovir 1 g tid for 7 days",
+    "IV acyclovir 10 mg/kg every 8 hours",
+    "Prednisone alone"
+   ],
+   "answer": 2,
+   "explain": "Zoster in immunocompetent adults benefits from oral antivirals. Valacyclovir (1 g tid for 5–7 days) or famciclovir is preferred to acyclovir because it speeds healing and pain resolution, with less frequent dosing. (A: Topical therapy is inadequate.) (B: The acyclovir dose is far too low (zoster dose is 800 mg 5×/day).) (D: IV therapy is for severely immunocompromised patients.) (E: Steroids must never be given without antivirals.) Source: Ch 0198, Treatment"
+  },
+  {
+   "q": "A 71-year-old woman has vesicles on her forehead, upper eyelid and the tip of her nose on the right side, with a red, painful right eye. Which of the following is the most important additional step?",
+   "options": [
+    "Immediate ophthalmology referral alongside antiviral therapy",
+    "Topical steroid eye drops without antivirals",
+    "Delay antivirals until corneal staining is done",
+    "Dermatology follow-up in 2 weeks",
+    "MRI of the brain"
+   ],
+   "answer": 0,
+   "explain": "Zoster ophthalmicus (Hutchinson sign on the nasal tip) can cause blindness without antiviral therapy. Patients need immediate ophthalmology referral, and any steroid decision belongs to the ophthalmologist. (B: Steroids without antivirals are dangerous.) (C: Antivirals shouldn't be delayed.) (D: Delayed follow-up risks vision loss.) (E: MRI isn't the priority.) Source: Ch 0198, Herpes Zoster; Treatment"
+  },
+  {
+   "q": "A 54-year-old man has severe right ear pain, vesicles in the external auditory canal, right facial weakness involving the forehead, and loss of taste on the anterior tongue. Which diagnosis is most likely?",
+   "options": [
+    "Bell's palsy from HSV-1",
+    "Lyme facial palsy",
+    "Acoustic neuroma",
+    "Malignant otitis externa",
+    "Ramsay Hunt syndrome"
+   ],
+   "answer": 4,
+   "explain": "Ramsay Hunt syndrome (geniculate ganglion zoster) causes pain and vesicles in the external auditory canal, ipsilateral facial palsy and loss of taste on the anterior two-thirds of the tongue. (A: Bell's palsy lacks ear vesicles.) (B: Lyme facial palsy lacks ear vesicles.) (C: Acoustic neuroma lacks ear vesicles.) (D: Malignant otitis externa lacks ear vesicles.) Source: Ch 0198, Herpes Zoster"
+  },
+  {
+   "q": "A 29-year-old woman at 20 weeks' gestation with no history of chickenpox or vaccination spent 3 hours in a car with her nephew, who developed chickenpox the next day. Her VZV IgG is negative. It has been 48 hours since exposure. Which of the following is the most appropriate management?",
+   "options": [
+    "Live varicella vaccine now",
+    "Varicella-zoster immune globulin now",
+    "No intervention; observe",
+    "Recombinant zoster vaccine",
+    "Termination of pregnancy"
+   ],
+   "answer": 1,
+   "explain": "Susceptible pregnant women with significant exposure should get VZIG within 96 hours (preferably 72). Varicella in pregnancy carries a high risk of severe pneumonia. (A: Live vaccine is contraindicated in pregnancy.) (C: Observation misses the prophylaxis window.) (D: The zoster vaccine doesn't prevent primary varicella.) (E: Termination isn't indicated.) Source: Ch 0198, Prevention; Table 198-1"
+  },
+  {
+   "q": "A 35-year-old previously healthy man develops chickenpox. On day 4 he has cough, dyspnea, pleuritic pain and hypoxemia, and a chest radiograph shows bilateral nodular infiltrates. Which complication is most likely?",
+   "options": [
+    "Staphylococcal pneumonia from skin superinfection",
+    "Reye syndrome",
+    "Acute cerebellar ataxia",
+    "Varicella pneumonia",
+    "Pulmonary embolism"
+   ],
+   "answer": 3,
+   "explain": "Varicella pneumonia, the most serious complication, occurs in up to 20% of adults. It begins 3–5 days into illness, with hypoxemia, pleuritic pain, hemoptysis and nodular or interstitial infiltrates. (A: Superinfection affects the skin rather than producing this pattern.) (B: Reye syndrome follows aspirin in children.) (C: Cerebellar ataxia isn't pulmonary.) (E: PE doesn't fit nodular infiltrates.) Source: Ch 0198, Chickenpox (complications)"
+  },
+  {
+   "q": "A 5-year-old girl had chickenpox 3 weeks ago and now has an unsteady, wide-based gait and nystagmus. She is alert and afebrile. Which of the following is the most likely diagnosis and course?",
+   "options": [
+    "Varicella encephalitis requiring IV acyclovir and ICU care",
+    "Acute cerebellar ataxia, usually a benign self-limited complication",
+    "Reye syndrome",
+    "Guillain-Barré syndrome requiring IVIG",
+    "Posterior fossa tumor requiring urgent resection"
+   ],
+   "answer": 1,
+   "explain": "Acute cerebellar ataxia, the most common extracutaneous complication in children, appears ~21 days after the rash. It is benign and usually doesn't require hospitalization. (A: She is alert and afebrile, which argues against encephalitis.) (C: Reye syndrome causes encephalopathy and liver failure.) (D: GBS causes weakness, not ataxia with nystagmus.) (E: A tumor doesn't fit the timing.) Source: Ch 0198, Chickenpox (complications)"
+  },
+  {
+   "q": "A 40-year-old woman develops chickenpox 3 days before delivering a healthy term infant. Which of the following is the most appropriate management of the newborn?",
+   "options": [
+    "No treatment, since maternal antibodies protect the infant",
+    "Live varicella vaccine at birth",
+    "Oral acyclovir only if lesions appear after 3 weeks",
+    "Isolation without other intervention",
+    "Varicella-zoster immune globulin as soon as possible"
+   ],
+   "answer": 4,
+   "explain": "Maternal varicella beginning ≤5 days before to ≤48 hours after delivery carries up to 30% neonatal mortality, because the infant lacks transplacental antibody. These newborns should receive VZIG. (A: There's no protective maternal antibody yet.) (B: Live vaccine isn't given at birth.) (C: Waiting is dangerous.) (D: Isolation alone is inadequate.) Source: Ch 0198, Perinatal varicella; Table 198-1"
+  },
+  {
+   "q": "A 58-year-old man with non-Hodgkin lymphoma on chemotherapy develops herpes zoster that has spread beyond the primary dermatome, with scattered vesicles over his trunk and limbs. Which treatment is most appropriate?",
+   "options": [
+    "IV acyclovir 10 mg/kg every 8 hours, reducing immunosuppression if feasible",
+    "Oral famciclovir 250 mg tid",
+    "Topical acyclovir",
+    "Varicella-zoster immune globulin",
+    "Prednisone to reduce inflammation"
+   ],
+   "answer": 0,
+   "explain": "Severely immunocompromised patients, especially those with lymphoma, risk cutaneous dissemination and visceral complications. They should receive IV acyclovir 10 mg/kg every 8 hours for 7 days, with immunosuppression reduced if possible. (B: Oral therapy is for low-risk immunocompromised hosts.) (C: Topical therapy is inadequate.) (D: VZIG is for prophylaxis after exposure, not treatment.) (E: Steroids are inappropriate.) Source: Ch 0198, Treatment"
+  },
+  {
+   "q": "A 9-year-old with chickenpox has fever and lesions. His parent asks what to give for fever. Which antipyretic should be avoided?",
+   "options": [
+    "Acetaminophen",
+    "Tepid sponging",
+    "Aspirin",
+    "Antihistamine for itch",
+    "Oral fluids"
+   ],
+   "answer": 2,
+   "explain": "Aspirin should be avoided in children with chickenpox because of Reye syndrome. (A: Acceptable supportive care.) (B: Acceptable supportive care.) (D: Acceptable supportive care.) (E: Acceptable supportive care.) Source: Ch 0198, Chickenpox; Treatment"
+  },
+  {
+   "q": "A healthy 62-year-old woman who had chickenpox as a child asks about shingles prevention. Which recommendation is most appropriate?",
+   "options": [
+    "Live varicella (Oka) vaccine, 2 doses",
+    "VZIG every 5 years",
+    "Daily low-dose acyclovir",
+    "Recombinant (adjuvanted glycoprotein E) zoster vaccine, 2 doses",
+    "No vaccine is needed after natural infection"
+   ],
+   "answer": 3,
+   "explain": "For adults >50, the recombinant subunit zoster vaccine (glycoprotein E + AS01B) is preferred. Two doses gave 97% efficacy against zoster, and it reduces postherpetic neuralgia. (A: The live varicella vaccine is for seronegative people.) (B: VZIG is postexposure prophylaxis.) (C: Daily acyclovir isn't a prevention strategy here.) (E: Natural infection doesn't prevent zoster.) Source: Ch 0198, Prevention"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0206-influenza",
+ "name": "Influenza (Harrison Ch 206)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 206: Influenza.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "Functions of influenza hemagglutinin and neuraminidase?",
+   "back": "HA binds sialic acid for attachment; NA cleaves virus from cell to allow release"
+  },
+  {
+   "front": "Antigenic drift vs shift?",
+   "back": "Drift: point mutations in HA/NA -> annual epidemics; shift: reassortment with new HA/NA subtype -> pandemics"
+  },
+  {
+   "front": "Why can influenza A reassort?",
+   "back": "Segmented genome (8 negative-sense RNA segments)"
+  },
+  {
+   "front": "Influenza pandemics of the 20th-21st centuries?",
+   "back": "1918 H1N1, 1957 H2N2, 1968 H3N2, 1977 H1N1, 2009 H1N1pdm"
+  },
+  {
+   "front": "Unusual age pattern of 1918 pandemic deaths?",
+   "back": "Infants and healthy young adults (cytokine storm)"
+  },
+  {
+   "front": "H5N1 avian influenza features?",
+   "back": "Poultry contact; mortality ~50%; poor human-to-human transmission"
+  },
+  {
+   "front": "Why are swine 'mixing vessels' for influenza?",
+   "back": "Respiratory epithelium has both avian alpha-2,3 and human alpha-2,6 sialic acid receptors"
+  },
+  {
+   "front": "Why are U.S. flu vaccines trivalent from 2024-25?",
+   "back": "B/Yamagata lineage hasn't circulated since 2020"
+  },
+  {
+   "front": "Influenza incubation period?",
+   "back": "48-72 hours"
+  },
+  {
+   "front": "Cells infected by influenza?",
+   "back": "Ciliated respiratory epithelial cells (infection stays epithelial)"
+  },
+  {
+   "front": "Distinguishing features of influenza vs other respiratory viruses?",
+   "back": "Sudden onset with prominent fever, chills, myalgia, malaise; no rash"
+  },
+  {
+   "front": "Duration of influenza symptoms?",
+   "back": "Systemic 2-5 days; cough and fatigue persist for weeks"
+  },
+  {
+   "front": "Most common complication of influenza?",
+   "back": "Pneumonia (primary viral, secondary bacterial or mixed)"
+  },
+  {
+   "front": "Secondary bacterial pneumonia after influenza clue?",
+   "back": "Biphasic course: improvement then recurrent fever with localized findings; WBC >15,000"
+  },
+  {
+   "front": "Primary influenza viral pneumonia features?",
+   "back": "Progressive dyspnea, persistent fever, cyanosis; diffuse infiltrates (1918, H5N1)"
+  },
+  {
+   "front": "Most common extrapulmonary complication of influenza?",
+   "back": "Myositis (more with influenza B): tender calves, high CK, myoglobinuria, renal failure"
+  },
+  {
+   "front": "Reye syndrome?",
+   "back": "Acute hepatic failure + encephalopathy in children given aspirin with influenza (esp. B) or varicella"
+  },
+  {
+   "front": "Neurologic complications of influenza?",
+   "back": "Encephalopathy, ADEM, transverse myelitis, febrile seizures, Guillain-Barre"
+  },
+  {
+   "front": "Cardiovascular link with influenza?",
+   "back": "Excess cardiovascular hospitalizations during epidemics; myopericarditis"
+  },
+  {
+   "front": "Influenza diagnostic tests?",
+   "back": "Rapid antigen tests (10-15 min), rapid molecular NAATs, multiplex RT-PCR; culture not for initial diagnosis"
+  },
+  {
+   "front": "WBC in uncomplicated influenza?",
+   "back": "Mild leukopenia; >15,000 suggests bacterial superinfection"
+  },
+  {
+   "front": "Influenza vaccine recommendation?",
+   "back": "Annually for everyone >=6 months"
+  },
+  {
+   "front": "Children needing 2 flu vaccine doses?",
+   "back": "Age <9 years with fewer than 2 lifetime doses"
+  },
+  {
+   "front": "Preferred flu vaccines for age >=65?",
+   "back": "High-dose, adjuvanted (or recombinant) inactivated vaccines"
+  },
+  {
+   "front": "LAIV age range and restriction?",
+   "back": "2-49 years; not <2 years (wheezing/hospitalization)"
+  },
+  {
+   "front": "Recombinant influenza vaccine age?",
+   "back": ">=18 years (no egg adaptation)"
+  },
+  {
+   "front": "Influenza vaccine effectiveness?",
+   "back": "40-60% when matched; reduces severity (pediatric ICU admission -74%, death -65%)"
+  },
+  {
+   "front": "Contraindication and precaution for influenza vaccine?",
+   "back": "Contraindication: anaphylaxis to component; precaution: GBS within 6 weeks of prior flu vaccine"
+  },
+  {
+   "front": "Egg allergy and influenza vaccine?",
+   "back": "No extra precautions regardless of severity"
+  },
+  {
+   "front": "Why are adamantanes no longer used?",
+   "back": "Widespread resistance (M2 inhibitors amantadine, rimantadine)"
+  },
+  {
+   "front": "Neuraminidase inhibitor benefit?",
+   "back": "Symptoms resolve 1-2 days sooner if started within 48 h"
+  },
+  {
+   "front": "Antivirals for hospitalized influenza beyond 48 h?",
+   "back": "Yes, recommended as soon as possible"
+  },
+  {
+   "front": "High-risk groups for influenza antiviral treatment?",
+   "back": "<2 yr, >65 yr, chronic disease, immunosuppressed, pregnant or <=2 wk postpartum, aspirin <19 yr, Native Americans, BMI >=40, nursing home"
+  },
+  {
+   "front": "Oseltamivir regimen and use?",
+   "back": "Oral bid x5 days; preferred in pregnancy; from 14 days of age; nausea"
+  },
+  {
+   "front": "Zanamivir restriction?",
+   "back": "Inhaled; avoid in asthma/COPD (bronchospasm); age >=7"
+  },
+  {
+   "front": "Peramivir use?",
+   "back": "Single IV dose when oral oseltamivir can't be tolerated/absorbed; age >=2"
+  },
+  {
+   "front": "Baloxavir mechanism and limits?",
+   "back": "Cap-dependent endonuclease inhibitor; single dose, >=12 yr, uncomplicated only; not in pregnancy or hospitalized patients"
+  },
+  {
+   "front": "Influenza vs COVID-19 symptoms?",
+   "back": "Overlap; anosmia/ageusia suggest COVID in a minority; test for both"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 72-year-old woman with COPD has had sudden fever, myalgias, cough and malaise for 36 hours during peak influenza season. Rapid molecular testing is positive for influenza A. She is stable for outpatient care. Which of the following is the most appropriate management?",
+   "options": [
+    "Supportive care only, since she was vaccinated this season",
+    "Oral oseltamivir twice daily for 5 days",
+    "Inhaled zanamivir",
+    "Amantadine",
+    "Azithromycin"
+   ],
+   "answer": 1,
+   "explain": "She is high risk (age >65, COPD) and was seen within 48 hours. Oral oseltamivir for 5 days shortens illness. High-risk patients should be treated even if vaccinated. (A: Vaccination doesn't preclude treatment in high-risk patients.) (C: Zanamivir is relatively contraindicated with COPD.) (D: Adamantanes face widespread resistance.) (E: Antibiotics don't treat influenza.) Source: Ch 0206, Treatment"
+  },
+  {
+   "q": "A 58-year-old man had influenza 8 days ago and began to improve. Two days ago fever recurred, with productive cough and right-sided pleuritic pain. Chest radiograph shows right lower lobe consolidation, and WBC is 19,000/μL. Which of the following is the most likely diagnosis?",
+   "options": [
+    "Primary influenza viral pneumonia",
+    "Influenza-associated myositis",
+    "Reye syndrome",
+    "Pulmonary embolism",
+    "Secondary bacterial pneumonia (e.g., S. aureus or S. pneumoniae)"
+   ],
+   "answer": 4,
+   "explain": "A biphasic course (improvement, then recrudescent fever with localized findings) suggests secondary bacterial pneumonia, which is commonest in the elderly and in COPD. A WBC >15,000 suggests a bacterial component. (A: Primary viral pneumonia progresses without improvement and has diffuse findings.) (B: Myositis doesn't cause consolidation.) (C: Reye syndrome is pediatric.) (D: PE doesn't fit the consolidation and leukocytosis.) Source: Ch 0206, Respiratory Complications; Laboratory Findings"
+  },
+  {
+   "q": "A 30-year-old woman at 28 weeks' gestation has 4 days of fever, cough and myalgias. Influenza B is confirmed, and she is now mildly short of breath. Which of the following is the most appropriate management?",
+   "options": [
+    "Oral oseltamivir, even though it has been more than 48 hours",
+    "No antiviral, since symptoms began more than 48 hours ago",
+    "Baloxavir single dose",
+    "Inhaled zanamivir only",
+    "Wait for viral culture results"
+   ],
+   "answer": 0,
+   "explain": "Pregnant women are high risk, and oseltamivir is preferred in pregnancy. Neuraminidase inhibitors are recommended for complicated or progressive illness even when started after 48 hours. (B: Waiting is wrong in a high-risk patient with progression.) (C: Baloxavir isn't recommended in pregnancy.) (D: Oseltamivir is preferred over zanamivir.) (E: Culture is too slow to guide care.) Source: Ch 0206, Treatment"
+  },
+  {
+   "q": "A 9-year-old boy recovering from influenza B develops severe bilateral calf pain, refuses to walk, and has dark urine. His calves are very tender. Which test is most likely to be abnormal?",
+   "options": [
+    "Lumbar puncture opening pressure",
+    "Nerve conduction studies",
+    "Serum ammonia",
+    "Serum creatine kinase",
+    "Blood cultures"
+   ],
+   "answer": 3,
+   "explain": "Myositis, the most common extrapulmonary complication (especially with influenza B), causes severe tender calves, elevated CK and myoglobinuria that can lead to renal failure. (A: Not consistent with myositis.) (B: Not consistent with myositis.) (C: Not consistent with myositis.) (E: Not consistent with myositis.) Source: Ch 0206, Extrapulmonary Complications"
+  },
+  {
+   "q": "A 6-year-old who has never received influenza vaccine is brought in for vaccination in October. How many doses are recommended this season?",
+   "options": [
+    "One dose",
+    "One dose of LAIV only",
+    "Two doses at least 4 weeks apart",
+    "Three doses",
+    "None, since healthy children don't need vaccination"
+   ],
+   "answer": 2,
+   "explain": "Children <9 years who haven't had at least two lifetime doses need two doses this season. (A: One dose is for previously vaccinated children.) (B: LAIV isn't required, and one dose is insufficient.) (D: Three doses aren't recommended.) (E: Everyone ≥6 months should be vaccinated.) Source: Ch 0206, Immunization"
+  },
+  {
+   "q": "A 68-year-old man asks which influenza vaccine is preferred for him. Which of the following is most appropriate?",
+   "options": [
+    "Live attenuated intranasal vaccine",
+    "Standard-dose egg-based inactivated vaccine only",
+    "No vaccine, since effectiveness is poor in the elderly",
+    "Two standard doses 1 month apart",
+    "High-dose, adjuvanted or recombinant inactivated vaccine"
+   ],
+   "answer": 4,
+   "explain": "For people ≥65, higher-dose or adjuvanted (or recombinant) vaccines are preferred. High-dose vaccines outperform standard dose in head-to-head comparisons. (A: LAIV is licensed for ages 2–49.) (B: Standard dose is less preferred at this age.) (C: Vaccination is recommended.) (D: Two doses aren't used in adults.) Source: Ch 0206, Immunization; Table 206-3"
+  },
+  {
+   "q": "A 25-year-old woman developed Guillain-Barré syndrome 3 weeks after last year's influenza vaccine. She asks about vaccination this season. Which statement is most accurate?",
+   "options": [
+    "GBS within 6 weeks of a prior influenza vaccine is a precaution for future influenza vaccination",
+    "It is an absolute contraindication only to the live vaccine",
+    "It has no bearing on vaccination decisions",
+    "She should receive a double dose",
+    "She should receive LAIV instead"
+   ],
+   "answer": 0,
+   "explain": "A history of GBS within 6 weeks of a previous influenza vaccine dose is a precaution for all influenza vaccines. Risks and benefits should be weighed. (B: The precaution applies to all influenza vaccines, not only the live one.) (C: It does affect the decision.) (D: A double dose isn't appropriate.) (E: LAIV is also covered by the precaution.) Source: Ch 0206, Immunization"
+  },
+  {
+   "q": "A 6-year-old girl with fever, cough and myalgias from influenza is given a common over-the-counter antipyretic by her grandparent. Two days later she has persistent vomiting, confusion and markedly elevated transaminases with hyperammonemia. Which drug was most likely given?",
+   "options": [
+    "Acetaminophen",
+    "Aspirin",
+    "Ibuprofen",
+    "Diphenhydramine",
+    "Dextromethorphan"
+   ],
+   "answer": 1,
+   "explain": "Reye syndrome (acute hepatic decompensation with encephalopathy) follows aspirin use in children with influenza, particularly influenza B. Aspirin is discouraged for children with viral infections. (A: Not associated with Reye syndrome.) (C: Not associated with Reye syndrome.) (D: Not associated with Reye syndrome.) (E: Not associated with Reye syndrome.) Source: Ch 0206, Extrapulmonary Complications"
+  },
+  {
+   "q": "A 45-year-old woman with severe persistent asthma has influenza A. She can take oral medication. Which antiviral should be avoided?",
+   "options": [
+    "Oral oseltamivir",
+    "IV peramivir",
+    "Baloxavir",
+    "Inhaled zanamivir",
+    "Acetaminophen for fever"
+   ],
+   "answer": 3,
+   "explain": "Asthma and COPD are relative contraindications to inhaled zanamivir (bronchospasm). Oral oseltamivir is appropriate. (A: Oseltamivir is appropriate.) (B: Peramivir is an option.) (C: Baloxavir isn't contraindicated by asthma.) (E: Acetaminophen is fine for fever.) Source: Ch 0206, Treatment"
+  },
+  {
+   "q": "A 70-year-old man hospitalized with severe influenza pneumonia can't tolerate or absorb oral medications because of ileus. Which antiviral is most appropriate?",
+   "options": [
+    "Baloxavir",
+    "Rimantadine",
+    "Single-dose IV peramivir",
+    "Inhaled zanamivir",
+    "No antiviral is needed for hospitalized patients"
+   ],
+   "answer": 2,
+   "explain": "Hospitalized patients should start antivirals as soon as possible. When oral or enteric oseltamivir can't be tolerated or absorbed, a single IV dose of peramivir should be considered. (A: Baloxavir isn't recommended for hospitalized patients.) (B: Adamantanes face widespread resistance.) (D: Inhaled zanamivir isn't the choice here.) (E: Antivirals are recommended for hospitalized patients.) Source: Ch 0206, Treatment"
+  },
+  {
+   "q": "Which mechanism best explains the potential of influenza A to cause pandemics?",
+   "options": [
+    "Antigenic shift through reassortment of segmented genes, introducing new H and/or N subtypes from animal reservoirs",
+    "Point mutations in the neuraminidase causing antigenic drift",
+    "Integration into host DNA",
+    "Latency in neurons with reactivation",
+    "Resistance to neuraminidase inhibitors"
+   ],
+   "answer": 0,
+   "explain": "Influenza A's segmented genome allows reassortment (antigenic shift), introducing new H/N subtypes from avian or swine reservoirs into an immunologically naive population and causing pandemics. (B: Drift causes annual epidemics, not pandemics.) (C: Influenza doesn't integrate into host DNA.) (D: Latency is a herpesvirus feature.) (E: Drug resistance doesn't drive pandemics.) Source: Ch 0206, Etiologic Agents; Influenza A Viruses"
+  },
+  {
+   "q": "A 34-year-old woman with known egg allergy (hives after eating eggs) asks whether she can receive the influenza vaccine. Which of the following is the most appropriate recommendation?",
+   "options": [
+    "Influenza vaccine is contraindicated",
+    "Give only in an ICU setting",
+    "Perform skin testing with the vaccine first",
+    "Give only the recombinant vaccine, observing for 2 hours",
+    "Vaccinate with any age-appropriate vaccine; egg allergy requires no extra precautions"
+   ],
+   "answer": 4,
+   "explain": "Egg allergy of any severity requires no additional measures beyond those for any vaccine recipient. (A: Egg allergy isn't a contraindication.) (B: No special setting is needed.) (C: Skin testing isn't needed.) (D: No restriction or prolonged observation is needed.) Source: Ch 0206, Immunization"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0208-human-immunodeficiency-virus-disease-aids-and-related-disorders",
+ "name": "Human Immunodeficiency Virus Disease: AIDS and Related Disorders (Harrison Ch 208)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 208: Human Immunodeficiency Virus Disease: AIDS and Related Disorders.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "What defines AIDS?",
+   "back": "CD4 count <200/μL or any AIDS-defining illness, regardless of CD4"
+  },
+  {
+   "front": "Per-act HIV risk from a percutaneous needlestick vs a mucous membrane exposure?",
+   "back": "~0.23% (23/10,000) vs ~0.09%"
+  },
+  {
+   "front": "Which sexual act carries the highest per-act HIV transmission risk?",
+   "back": "Receptive anal intercourse (~138 per 10,000)"
+  },
+  {
+   "front": "After a needlestick from a source with HBV, HCV and HIV, rank transmission risks.",
+   "back": "HBV (6–30%) > HCV (~1.8%) > HIV (~0.23%)"
+  },
+  {
+   "front": "What does U = U mean?",
+   "back": "Undetectable = untransmittable: no sexual transmission when ART suppresses the viral load"
+  },
+  {
+   "front": "By how much does adult male circumcision reduce HIV acquisition?",
+   "back": "50–65%"
+  },
+  {
+   "front": "Does suppressive HSV therapy reduce HIV acquisition?",
+   "back": "No, although genital ulcers increase HIV risk"
+  },
+  {
+   "front": "Mother-to-child HIV transmission rate untreated vs on ART?",
+   "back": "15–25% untreated (mostly intrapartum) vs <1% on ART"
+  },
+  {
+   "front": "ART in a pregnant woman with HIV and a high CD4 count?",
+   "back": "Start ART regardless of CD4 and continue lifelong"
+  },
+  {
+   "front": "Recommended HIV diagnostic algorithm?",
+   "back": "4th-generation Ag/Ab immunoassay → HIV-1/2 differentiation immunoassay → HIV-1 NAT if differentiation negative or indeterminate"
+  },
+  {
+   "front": "Positive HIV NAT with negative antibody test means what?",
+   "back": "Acute HIV infection"
+  },
+  {
+   "front": "Approximate days after infection to a positive NAT, p24 antigen and antibody?",
+   "back": "NAT ~12 d, p24 ~16 d, antibody ~22 d"
+  },
+  {
+   "front": "Name causes of false-positive HIV EIA.",
+   "back": "Pregnancy, transfusions, autoantibodies, liver disease, recent influenza vaccination"
+  },
+  {
+   "front": "Who should get routine HIV screening per CDC?",
+   "back": "Everyone aged 13–64 at least once, opt-out, without separate written consent"
+  },
+  {
+   "front": "Timing and features of the acute HIV syndrome?",
+   "back": "3–6 weeks after infection in 50–70%: fever, pharyngitis, lymphadenopathy, maculopapular rash, mucocutaneous ulcers; may cause aseptic meningitis"
+  },
+  {
+   "front": "Untreated HIV: median time to disease and annual CD4 decline?",
+   "back": "~10 years; CD4 falls ~50/μL per year"
+  },
+  {
+   "front": "Which two pretreatment tests besides CD4 and viral load guide drug choice at HIV diagnosis?",
+   "back": "Resistance genotype and HLA-B*5701"
+  },
+  {
+   "front": "Expected viral load response after starting ART?",
+   "back": "≥1-log drop within 1–2 months; <50 copies/mL by 6 months"
+  },
+  {
+   "front": "Viral load monitoring schedule on ART?",
+   "back": "2–4 weeks after starting or changing, every 4–8 weeks until <200, then every 3–6 months"
+  },
+  {
+   "front": "When should resistance testing be done for virologic failure, and why?",
+   "back": "While still on the failing regimen, because resistant virus reverts to wild type quickly"
+  },
+  {
+   "front": "Which test is required before maraviroc?",
+   "back": "Tropism (co-receptor) assay"
+  },
+  {
+   "front": "Who should be treated with ART, and when?",
+   "back": "Everyone with HIV, as soon as possible after diagnosis"
+  },
+  {
+   "front": "Why shouldn't ART be interrupted intermittently?",
+   "back": "Interruption increased serious events, including MI and stroke, and leads to rapid viral rebound and CD4 decline"
+  },
+  {
+   "front": "ART timing with a new OI if CD4 ≥50 vs <50?",
+   "back": "CD4 ≥50: may delay 2–4 weeks; CD4 <50: start as soon as possible"
+  },
+  {
+   "front": "ART timing with TB?",
+   "back": "Within 2 weeks if CD4 <50; otherwise within 2–8 weeks"
+  },
+  {
+   "front": "ART timing with cryptococcal meningitis?",
+   "back": "Delay 4–6 weeks after starting antifungal therapy"
+  },
+  {
+   "front": "Recommended initial ART regimens (Table 208-24) without prior cabotegravir PrEP?",
+   "back": "Bictegravir/TAF/emtricitabine; dolutegravir + tenofovir + emtricitabine (or 3TC); dolutegravir/lamivudine if HIV RNA ≤500,000"
+  },
+  {
+   "front": "Initial ART after prior cabotegravir-LA PrEP, before INSTI genotype results?",
+   "back": "Boosted darunavir (cobicistat or ritonavir) + tenofovir + emtricitabine"
+  },
+  {
+   "front": "TAF vs TDF?",
+   "back": "TAF: fewer bone and renal toxicities; TDF: lower lipid levels"
+  },
+  {
+   "front": "Indications to change ART (Table 208-25)?",
+   "back": "<1-log drop by 4 weeks; reproducible ≥3-fold rise from nadir; rise to >200 copies; falling CD4; clinical deterioration; toxicity"
+  },
+  {
+   "front": "Changing ART for failure vs for toxicity?",
+   "back": "Failure: check adherence, add ≥2 new active drugs; toxicity: single-drug substitution"
+  },
+  {
+   "front": "PCP primary prophylaxis: indications and drug?",
+   "back": "CD4 <200, oropharyngeal candidiasis or prior PCP → TMP-SMX DS daily; stop when CD4 >200 for ≥3 months"
+  },
+  {
+   "front": "Toxoplasma primary prophylaxis indication?",
+   "back": "Toxo IgG positive and CD4 <100 → TMP-SMX DS daily"
+  },
+  {
+   "front": "MAC primary prophylaxis?",
+   "back": "CD4 <50 unless ART is started immediately → azithromycin 1200 mg weekly"
+  },
+  {
+   "front": "Latent TB treatment threshold in HIV?",
+   "back": "TST >5 mm or positive IGRA"
+  },
+  {
+   "front": "CMV retinitis maintenance can stop when?",
+   "back": "CD4 >100 for 6 months"
+  },
+  {
+   "front": "PCP presentation and labs?",
+   "back": "Subacute dry cough, dyspnea, fever, retrosternal pain; normal CXR or bilateral interstitial infiltrates; elevated LDH; CD4 <200"
+  },
+  {
+   "front": "PCP imaging clue in patients on aerosolized pentamidine?",
+   "back": "Upper-lobe infiltrates or cavities"
+  },
+  {
+   "front": "PCP treatment and steroid indication?",
+   "back": "TMP-SMX × 21 days; add glucocorticoids if PaO₂ <70 mmHg or A-a gradient >35"
+  },
+  {
+   "front": "TB in HIV at high vs low CD4?",
+   "back": "High: typical apical cavities; low: disseminated, lower-lobe, adenopathy, extrapulmonary"
+  },
+  {
+   "front": "Disseminated MAC features and treatment?",
+   "back": "CD4 <50; fever, weight loss, night sweats, diarrhea, anemia, high alkaline phosphatase, positive blood cultures → clarithromycin + ethambutol"
+  },
+  {
+   "front": "Oral hairy leukoplakia: cause, location, significance?",
+   "back": "EBV; nonscrapable white plaques on the lateral tongue; not premalignant"
+  },
+  {
+   "front": "Esophagitis in HIV: CMV vs HSV ulcer pattern?",
+   "back": "CMV: single large shallow ulcer; HSV: multiple small ulcers"
+  },
+  {
+   "front": "Acid-fast oocysts in stool: which two parasites, and their treatments?",
+   "back": "Cryptosporidium (supportive care + ART; nitazoxanide) and Cystoisospora (TMP-SMX)"
+  },
+  {
+   "front": "How is HBV treated in HIV coinfection?",
+   "back": "Only within a fully suppressive ART regimen containing tenofovir plus FTC/3TC"
+  },
+  {
+   "front": "Which protease inhibitors cause benign indirect hyperbilirubinemia?",
+   "back": "Atazanavir and indinavir"
+  },
+  {
+   "front": "HIVAN features and treatment?",
+   "back": "Mostly Black patients; heavy proteinuria, large echogenic kidneys, collapsing FSGS → ART + ACE inhibitor/ARB"
+  },
+  {
+   "front": "Which drugs raise serum creatinine without changing true GFR?",
+   "back": "TMP-SMX and cobicistat (block tubular secretion)"
+  },
+  {
+   "front": "Ritonavir or cobicistat plus inhaled fluticasone causes what?",
+   "back": "Iatrogenic Cushing syndrome and adrenal suppression (CYP3A4 inhibition)"
+  },
+  {
+   "front": "Abacavir hypersensitivity: screening test and key rule?",
+   "back": "HLA-B*5701 before prescribing; never rechallenge"
+  },
+  {
+   "front": "IRIS: incidence, risk factors and management?",
+   "back": "10–30%; CD4 <50 with rapid viral load fall; continue ART, treat OI, steroids if severe"
+  },
+  {
+   "front": "Paradoxical vs unmasking IRIS?",
+   "back": "Paradoxical: worsening of a treated OI; unmasking: new presentation of a subclinical OI"
+  },
+  {
+   "front": "Macrocytosis in a patient on ART suggests which drug?",
+   "back": "Zidovudine"
+  },
+  {
+   "front": "Pure red cell aplasia in HIV: cause and treatment?",
+   "back": "Parvovirus B19 → IVIG"
+  },
+  {
+   "front": "Bacillary angiomatosis: organism, how it differs from KS, treatment?",
+   "back": "Bartonella; lesions blanch and are tender; doxycycline or erythromycin ≥3 months"
+  },
+  {
+   "front": "Cerebral toxoplasmosis: imaging and empirical treatment?",
+   "back": "Multiple ring-enhancing lesions with edema → pyrimethamine + sulfadiazine + leucovorin"
+  },
+  {
+   "front": "When is brain biopsy indicated for a presumed toxo lesion?",
+   "back": "No response within 2–4 weeks of empirical therapy, or negative Toxo IgG"
+  },
+  {
+   "front": "Primary CNS lymphoma in HIV: CD4, imaging, CSF marker?",
+   "back": "CD4 ~50; 1–3 deep white-matter/periventricular lesions with weaker enhancement; CSF EBV DNA (EBV in ~100%)"
+  },
+  {
+   "front": "PML: virus, imaging and treatment?",
+   "back": "JC virus; nonenhancing white-matter lesions without mass effect (often parieto-occipital); ART only"
+  },
+  {
+   "front": "Cryptococcal meningitis treatment course?",
+   "back": "Amphotericin B + flucytosine ≥2 weeks → fluconazole 800 mg × 8 weeks → 200 mg until CD4 >200 for ≥6 months"
+  },
+  {
+   "front": "Key adjunct for raised opening pressure in cryptococcal meningitis?",
+   "back": "Serial lumbar punctures"
+  },
+  {
+   "front": "Vacuolar myelopathy resembles what?",
+   "back": "Subacute combined degeneration (B12 deficiency): spastic paraparesis, ataxia"
+  },
+  {
+   "front": "CMV polyradiculopathy: CSF finding and treatment?",
+   "back": "Neutrophilic pleocytosis; ganciclovir or foscarnet"
+  },
+  {
+   "front": "CMV retinitis: CD4, findings and treatment?",
+   "back": "CD4 <50; painless vision loss, perivascular hemorrhages and exudates; valganciclovir/ganciclovir/foscarnet 3-week induction then maintenance"
+  },
+  {
+   "front": "Painful rapidly progressive retinitis in HIV suggests?",
+   "back": "Acute retinal necrosis/PORN from HSV or VZV (CMV retinitis is painless)"
+  },
+  {
+   "front": "How often should eye exams be done in HIV?",
+   "back": "Every 3–6 months if CD4 <100"
+  },
+  {
+   "front": "Which three cancers are AIDS-defining?",
+   "back": "Kaposi sarcoma, non-Hodgkin lymphoma, invasive cervical cancer"
+  },
+  {
+   "front": "Pulmonary Kaposi sarcoma radiographic pattern?",
+   "back": "Bilateral lower-lobe infiltrates with pleural effusions (~70%)"
+  },
+  {
+   "front": "First-line approach to Kaposi sarcoma?",
+   "back": "ART; then local therapy (radiation, intralesional vinblastine) or systemic liposomal anthracycline, paclitaxel, pomalidomide"
+  },
+  {
+   "front": "Cervical cytology schedule in women with HIV?",
+   "back": "Pap at diagnosis and 6 months later; if both negative, yearly"
+  },
+  {
+   "front": "HIV wasting syndrome definition?",
+   "back": ">10% involuntary weight loss plus chronic diarrhea or fever/weakness >30 days without another cause"
+  },
+  {
+   "front": "Statin recommendation in HIV?",
+   "back": "Moderate-intensity statin for ages 40–75 unless 10-year CV risk <5%"
+  },
+  {
+   "front": "Occupational HIV PEP regimen and duration?",
+   "back": "≥3 antiretroviral drugs for 4 weeks, started as soon as possible (delay >72 h may be ineffective)"
+  },
+  {
+   "front": "Risk factors for occupational HIV transmission?",
+   "back": "Deep injury, visible blood on the device, device placed in a vein or artery, advanced HIV in the source"
+  },
+  {
+   "front": "PrEP options?",
+   "back": "TDF/FTC daily or on demand; injectable cabotegravir every 2 months; lenacapavir twice yearly"
+  },
+  {
+   "front": "Herpes zoster frequency in HIV and significance?",
+   "back": "10–20%; often an early sign of HIV; ~20% relapse"
+  },
+  {
+   "front": "Most common heart disease in treated HIV?",
+   "back": "Coronary artery disease"
+  },
+  {
+   "front": "Leading causes of death in treated HIV today?",
+   "back": "Non-AIDS cancers, cardiovascular disease and liver disease (~15% each)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 24-year-old man has 1 week of fever, sore throat, diffuse lymphadenopathy, a maculopapular rash on his trunk and painful oral ulcers. He had condomless anal intercourse with a new partner 4 weeks ago. A 4th-generation HIV-1/2 antigen/antibody immunoassay is reactive, but the HIV-1/HIV-2 antibody differentiation immunoassay is negative. Which of the following is the most appropriate next step?",
+   "options": [
+    "Repeat the 4th-generation immunoassay in 3 months",
+    "HIV-1 Western blot",
+    "HIV-1 nucleic acid test (RNA)",
+    "CD4 count, and treat only if it is below 350/μL",
+    "Reassure him that the result is a false positive"
+   ],
+   "answer": 2,
+   "explain": "The algorithm is a 4th-generation Ag/Ab immunoassay, then an HIV-1/2 differentiation assay. If the differentiation assay is negative or indeterminate, an HIV-1 NAT is done. A positive NAT with negative antibody is acute HIV, which fits his mononucleosis-like illness 3–6 weeks after exposure. (A: Waiting delays diagnosis during the most infectious phase.) (B: Western blot is no longer in the algorithm and is negative in acute infection.) (D: Everyone with HIV is treated regardless of CD4 count.) (E: A reactive p24/antibody screen with negative differentiation needs a NAT, not reassurance.) Source: Ch 0208, Diagnosis; Acute HIV Syndrome"
+  },
+  {
+   "q": "A 38-year-old man with untreated HIV (CD4 count 60/μL) has 3 weeks of progressive dyspnea, dry cough and fever. Chest radiograph shows bilateral interstitial infiltrates, and serum LDH is elevated. Induced sputum shows Pneumocystis jirovecii. Arterial blood gas on room air shows a PaO₂ of 62 mmHg. He has no sulfa allergy. Which of the following is the most appropriate treatment?",
+   "options": [
+    "Aerosolized pentamidine",
+    "TMP-SMX for 21 days plus adjunctive glucocorticoids",
+    "TMP-SMX for 21 days alone",
+    "Atovaquone alone",
+    "Azithromycin plus ethambutol"
+   ],
+   "answer": 1,
+   "explain": "Moderate-to-severe PCP (PaO₂ <70 mmHg or A-a gradient >35) is treated with TMP-SMX for 21 days plus adjunctive glucocorticoids, followed by secondary prophylaxis. (A: Aerosolized pentamidine is a prophylaxis option, not treatment.) (C: Hypoxemia at this level warrants steroids.) (D: Atovaquone is an alternative for mild disease or intolerance.) (E: Azithromycin plus ethambutol treats MAC.) Source: Ch 0208, Diseases of the Respiratory System (Pneumocystis); Table 208-11"
+  },
+  {
+   "q": "A 29-year-old woman is newly diagnosed with HIV. She is asymptomatic. Her CD4 count is 150/μL, and Toxoplasma IgG is negative. ART is being started today. Which additional medication is indicated now?",
+   "options": [
+    "TMP-SMX double-strength daily",
+    "Azithromycin 1200 mg weekly",
+    "Fluconazole daily",
+    "Valganciclovir daily",
+    "No additional medication until the CD4 count falls below 50/μL"
+   ],
+   "answer": 0,
+   "explain": "A CD4 count <200/μL is an indication for PCP prophylaxis with TMP-SMX DS daily. (B: MAC prophylaxis is for CD4 <50, and isn't needed when ART is started immediately.) (C: Fluconazole is used for secondary cryptococcal prophylaxis or for cocci in endemic areas.) (D: CMV has no primary prophylaxis.) (E: PCP prophylaxis starts below 200/μL.) Source: Ch 0208, Table 208-11"
+  },
+  {
+   "q": "A 41-year-old man with newly diagnosed HIV (CD4 count 35/μL) has headache and fever. Opening pressure on lumbar puncture is elevated, and the CSF cryptococcal antigen is positive. Induction with amphotericin B plus flucytosine is started. When should ART be started?",
+   "options": [
+    "Immediately, on the same day as antifungal therapy",
+    "Only after the CSF culture becomes sterile and the CD4 count exceeds 200/μL",
+    "After 12 months of fluconazole maintenance",
+    "About 4–6 weeks after starting antifungal therapy",
+    "ART is contraindicated with cryptococcal meningitis"
+   ],
+   "answer": 3,
+   "explain": "In cryptococcal meningitis, ART is delayed 4–6 weeks after starting antifungal therapy, because early ART increases mortality, largely through IRIS. (A: Same-day ART worsens outcomes in cryptococcal meningitis.) (B: Waiting for CD4 recovery is impossible without ART.) (C: Waiting 12 months is far too long.) (E: ART isn't contraindicated; it's timed.) Source: Ch 0208, Treatment (timing with OIs); Cryptococcal Meningitis"
+  },
+  {
+   "q": "A 45-year-old woman with HIV who isn't on ART (CD4 count 70/μL) has 5 days of headache, confusion and right arm weakness. MRI shows three ring-enhancing lesions with surrounding edema in the basal ganglia and corticomedullary junction. Toxoplasma IgG is positive. Which of the following is the most appropriate next step?",
+   "options": [
+    "Stereotactic brain biopsy before any treatment",
+    "Whole-brain radiation",
+    "Empirical pyrimethamine plus sulfadiazine plus leucovorin",
+    "Lumbar puncture for JC virus PCR, and no treatment until results return",
+    "High-dose dexamethasone alone"
+   ],
+   "answer": 2,
+   "explain": "Multiple ring-enhancing lesions with edema in a Toxoplasma IgG-positive patient with a CD4 count <200 are treated empirically with pyrimethamine, sulfadiazine and leucovorin. Biopsy is reserved for no response in 2–4 weeks or a negative IgG. (A: Biopsy first is unnecessary when the picture is typical.) (B: Radiation is for lymphoma.) (D: PML lesions don't enhance, and treatment shouldn't be withheld.) (E: Steroids alone don't treat infection and can confuse a lymphoma diagnosis.) Source: Ch 0208, Diseases of the Nervous System (Toxoplasmosis)"
+  },
+  {
+   "q": "A 33-year-old man with newly diagnosed HIV is being considered for an abacavir-containing regimen. Which test must be done before prescribing it?",
+   "options": [
+    "Tropism assay",
+    "HLA-B*5701",
+    "G6PD level",
+    "Hepatitis B surface antibody",
+    "Urine protein-to-creatinine ratio"
+   ],
+   "answer": 1,
+   "explain": "Abacavir hypersensitivity is linked to HLA-B*5701. Screen before prescribing; patients who have had a reaction must never be rechallenged. (A: Tropism testing is for maraviroc.) (C: G6PD matters for dapsone and primaquine.) (D: HBV serology is part of the baseline evaluation but doesn't govern abacavir.) (E: Proteinuria screening is relevant to tenofovir and HIVAN.) Source: Ch 0208, Initial Evaluation (Table 208-19); Allergic Reactions"
+  },
+  {
+   "q": "A 27-year-old nurse sustains a deep needlestick injury with a hollow-bore needle just used to draw blood from a patient with advanced HIV. She washes the wound immediately. Which of the following is the most appropriate management?",
+   "options": [
+    "Baseline HIV test, and start PEP only if she seroconverts",
+    "Wait for the source patient's viral load before deciding on PEP",
+    "A single dose of tenofovir-emtricitabine",
+    "Start PEP within 1 week, once results of source resistance testing return",
+    "Start a 3-drug antiretroviral regimen as soon as possible and continue for 4 weeks"
+   ],
+   "answer": 4,
+   "explain": "An occupational exposure is a medical emergency. PEP should start as soon as possible (a delay beyond 72 h may make it ineffective) with ≥3 antiretroviral drugs for 4 weeks, plus baseline and follow-up HIV testing. (A: Waiting for seroconversion defeats prophylaxis.) (B: Delaying for viral load results loses time.) (C: A single dose is inadequate.) (D: A week's delay is far too long.) Source: Ch 0208, HIV and the Health Care Worker"
+  },
+  {
+   "q": "A 26-year-old woman at 10 weeks' gestation is diagnosed with HIV on routine prenatal screening. Her CD4 count is 650/μL and viral load 18,000 copies/mL. Which of the following is the most appropriate management?",
+   "options": [
+    "Start ART now and continue it lifelong",
+    "Start ART at 28 weeks and stop it after delivery",
+    "Defer ART until the CD4 count is below 350/μL",
+    "Give intrapartum zidovudine only",
+    "Start ART after the first trimester and recommend breastfeeding"
+   ],
+   "answer": 0,
+   "explain": "All pregnant women with HIV should receive optimal ART regardless of CD4 count, continued lifelong. On ART, transmission falls to <1%. (B: Late, time-limited ART raises transmission risk and stopping is harmful.) (C: ART isn't deferred by CD4 count.) (D: Intrapartum zidovudine alone is inadequate.) (E: Breastfeeding is avoided where safe alternatives exist.) Source: Ch 0208, Mother-to-Child Transmission; Table 208-23"
+  },
+  {
+   "q": "A 36-year-old man with newly diagnosed HIV has pulmonary tuberculosis confirmed by sputum NAAT. His CD4 count is 30/μL. Four-drug antituberculous therapy is started. When should ART be started?",
+   "options": [
+    "After completing 2 months of intensive-phase TB therapy",
+    "After all TB therapy is completed",
+    "Only when the CD4 count rises above 100/μL",
+    "Within 2 weeks of starting TB therapy",
+    "ART is contraindicated with rifamycins"
+   ],
+   "answer": 3,
+   "explain": "With TB and a CD4 count <50, ART should start within 2 weeks of TB therapy. Otherwise it starts within 2–8 weeks. (A: Waiting 2 months is for higher CD4 counts.) (B: Waiting until TB therapy ends raises mortality.) (C: CD4 recovery requires ART.) (E: Rifamycin interactions are managed with dose adjustments or rifabutin.) Source: Ch 0208, Tuberculosis; Treatment (timing with OIs)"
+  },
+  {
+   "q": "A 44-year-old man with HIV, poorly adherent to ART (CD4 count 25/μL), notices painless, progressive loss of vision in his left eye with floaters. Funduscopy shows fluffy white retinal infiltrates with perivascular hemorrhages. Which of the following is the most appropriate treatment?",
+   "options": [
+    "Oral acyclovir",
+    "Valganciclovir induction for about 3 weeks, followed by maintenance therapy",
+    "Intravitreal glucocorticoids",
+    "Pyrimethamine plus sulfadiazine",
+    "Observation, as these findings are benign"
+   ],
+   "answer": 1,
+   "explain": "CMV retinitis (CD4 <50, painless vision loss, perivascular hemorrhages and exudates) is treated with valganciclovir, ganciclovir or foscarnet: 3-week induction, then maintenance until CD4 >100 for 6 months. (A: Acyclovir isn't active enough against CMV.) (C: Steroids would worsen the infection.) (D: Pyrimethamine and sulfadiazine treat toxoplasmosis.) (E: Cotton-wool spots are benign; this isn't.) Source: Ch 0208, Diseases of the Eye"
+  },
+  {
+   "q": "A 39-year-old woman with HIV (CD4 count 40/μL) has 6 weeks of progressive left hemiparesis and visual field loss without fever or headache. MRI shows multifocal nonenhancing white-matter lesions in the parieto-occipital regions without mass effect. CSF PCR for JC virus is positive. Which of the following is the most appropriate management?",
+   "options": [
+    "Pyrimethamine plus sulfadiazine",
+    "Ganciclovir",
+    "Start effective ART",
+    "Whole-brain radiation",
+    "Intravenous acyclovir"
+   ],
+   "answer": 2,
+   "explain": "PML (JC virus) has no specific therapy. Management is effective ART to restore immunity. (A: Toxoplasmosis therapy has no role.) (B: Ganciclovir has no role.) (D: Radiation is for lymphoma.) (E: Acyclovir has no role.) Source: Ch 0208, Diseases of the Nervous System (PML)"
+  },
+  {
+   "q": "A 47-year-old man with HIV (CD4 count 45/μL) and a positive Toxoplasma IgG has a single ring-enhancing periventricular lesion. After 2 weeks of pyrimethamine, sulfadiazine and leucovorin, his symptoms and repeat MRI are unchanged. Which of the following is the most appropriate next step?",
+   "options": [
+    "Add clindamycin and continue for 4 more weeks",
+    "Switch to TMP-SMX",
+    "Add high-dose fluconazole",
+    "Start whole-brain radiation empirically",
+    "Brain biopsy (with CSF EBV DNA testing) to evaluate for primary CNS lymphoma"
+   ],
+   "answer": 4,
+   "explain": "Failure to respond to empirical toxoplasmosis therapy within 2–4 weeks calls for biopsy. A single deep or periventricular lesion at a CD4 count of ~50 suggests primary CNS lymphoma, which is EBV-associated in nearly all cases. (A: Continuing without a diagnosis delays treatment for lymphoma.) (B: Switching toxoplasmosis drugs doesn't address the likely diagnosis.) (C: Nothing suggests a fungal lesion.) (D: Radiation without tissue diagnosis is inappropriate.) Source: Ch 0208, Toxoplasmosis; Lymphoma (Primary CNS lymphoma)"
+  },
+  {
+   "q": "A 51-year-old man with untreated HIV (CD4 count 12/μL) has 1 month of fever, night sweats, weight loss and diarrhea. He has anemia and an elevated alkaline phosphatase. Mycobacterial blood cultures grow Mycobacterium avium complex. Which regimen is most appropriate?",
+   "options": [
+    "Isoniazid, rifampin, pyrazinamide and ethambutol",
+    "Azithromycin 1200 mg weekly alone",
+    "Fluconazole",
+    "Clarithromycin plus ethambutol",
+    "TMP-SMX double-strength daily"
+   ],
+   "answer": 3,
+   "explain": "Disseminated MAC (CD4 <50; fever, weight loss, diarrhea, anemia, elevated alkaline phosphatase, positive blood cultures) is treated with clarithromycin (or azithromycin) plus ethambutol. (A: RIPE is for tuberculosis.) (B: Weekly azithromycin is prophylaxis, not treatment.) (C: Fluconazole is antifungal.) (E: TMP-SMX is PCP or toxoplasmosis prophylaxis.) Source: Ch 0208, Mycobacterium avium Complex"
+  },
+  {
+   "q": "A 30-year-old woman newly diagnosed with HIV has a normal Pap smear at her initial visit. When should cervical cytology be repeated?",
+   "options": [
+    "In 3 years",
+    "In 6 months, then yearly if both results are normal",
+    "In 5 years with HPV co-testing",
+    "Only if she develops symptoms",
+    "Every 3 months indefinitely"
+   ],
+   "answer": 1,
+   "explain": "Women with HIV have abnormal cervical cytology in 30–60%. A Pap smear is done at diagnosis and 6 months later; if both are negative, yearly. (A: The 3-year interval applies to the general population.) (C: The 5-year interval applies to the general population.) (D: Screening is routine.) (E: Every 3 months is excessive.) Source: Ch 0208, Neoplastic Diseases (HPV)"
+  },
+  {
+   "q": "A 42-year-old man is switched to darunavir/cobicistat plus tenofovir alafenamide-emtricitabine. Four weeks later his serum creatinine is slightly higher than baseline. Urinalysis is normal, and he is well. Which explanation is most likely?",
+   "options": [
+    "Acute interstitial nephritis",
+    "HIV-associated nephropathy",
+    "Cobicistat inhibition of tubular creatinine secretion without a change in true GFR",
+    "Crystal nephropathy from darunavir",
+    "Fanconi syndrome from tenofovir alafenamide"
+   ],
+   "answer": 2,
+   "explain": "Cobicistat (like TMP-SMX) blocks tubular creatinine secretion, raising serum creatinine without changing true GFR. (A: Acute interstitial nephritis would usually cause an abnormal urinalysis or symptoms.) (B: HIVAN causes heavy proteinuria in untreated patients.) (D: Stones are linked to indinavir and atazanavir.) (E: TAF has fewer renal effects than TDF.) Source: Ch 0208, Diseases of the Kidney"
+  },
+  {
+   "q": "A 49-year-old woman with HIV, well controlled on a ritonavir-boosted protease inhibitor regimen, was started on high-dose inhaled fluticasone for asthma 4 months ago. She now has weight gain, facial rounding, easy bruising and new hyperglycemia. Which explanation is most likely?",
+   "options": [
+    "Iatrogenic Cushing syndrome from ritonavir inhibiting fluticasone metabolism",
+    "ACTH-secreting pituitary adenoma",
+    "HIV-associated lipodystrophy from the protease inhibitor alone",
+    "Adrenal insufficiency from CMV adrenalitis",
+    "Hypothyroidism"
+   ],
+   "answer": 0,
+   "explain": "Ritonavir and cobicistat inhibit CYP3A4 and raise levels of inhaled or injected glucocorticoids such as fluticasone, causing iatrogenic Cushing syndrome and adrenal suppression. (B: The temporal link to fluticasone makes a pituitary adenoma less likely.) (C: Lipodystrophy doesn't cause bruising and facial plethora after a new steroid.) (D: Adrenal insufficiency causes the opposite picture.) (E: Hypothyroidism doesn't explain the cushingoid features.) Source: Ch 0208, Diseases of the Endocrine System and Metabolic Disorders"
+  },
+  {
+   "q": "A 34-year-old man has been on bictegravir/TAF/emtricitabine for 1 year with a previously undetectable viral load. Two consecutive viral loads now show 2400 and 3100 copies/mL. Which of the following is the most appropriate next step?",
+   "options": [
+    "Stop all ART until resistance testing is done",
+    "Add a single new drug to the current regimen",
+    "Continue the current regimen and repeat the viral load in 1 year",
+    "Assess adherence and send a resistance genotype while he is still taking the current regimen",
+    "Switch to dolutegravir-lamivudine dual therapy without testing"
+   ],
+   "answer": 3,
+   "explain": "A consistent rise to >200 copies/mL is an indication to change therapy. First confirm adherence. Resistance testing should be done while the patient is still on the failing regimen, because resistant virus reverts to wild type quickly. Any new regimen should include ≥2 active drugs. (A: Stopping ART makes resistance testing less sensitive and raises clinical risk.) (B: Adding one drug to a failing regimen breeds resistance.) (C: Waiting a year is unsafe.) (E: Switching blindly is inappropriate.) Source: Ch 0208, Treatment; Table 208-25"
+  },
+  {
+   "q": "A 37-year-old Black man with untreated HIV (CD4 count 210/μL) has 3+ proteinuria (protein-to-creatinine ratio 4.5 g/g) without edema or hypertension. Ultrasound shows enlarged, echogenic kidneys. Which treatment is most appropriate?",
+   "options": [
+    "High-dose glucocorticoids alone",
+    "ART plus an ACE inhibitor",
+    "Cyclophosphamide",
+    "Hemodialysis",
+    "Observation until the creatinine rises"
+   ],
+   "answer": 1,
+   "explain": "HIVAN (mostly in Black patients; heavy proteinuria, little edema or hypertension, large echogenic kidneys, collapsing FSGS) is treated with ART plus an ACE inhibitor or ARB. (A: Steroids alone aren't the standard treatment.) (C: Cyclophosphamide isn't indicated.) (D: Dialysis isn't indicated at this stage.) (E: Observation allows progression.) Source: Ch 0208, Diseases of the Kidney (HIVAN)"
+  },
+  {
+   "q": "A 22-year-old woman presents for a routine physical. She has had one sexual partner and no known HIV risk factors. Which approach to HIV testing is most appropriate?",
+   "options": [
+    "Test only if she reports high-risk behavior",
+    "Obtain separate written informed consent before any testing",
+    "Test only if she is pregnant",
+    "Defer testing until age 30",
+    "Offer routine opt-out HIV screening"
+   ],
+   "answer": 4,
+   "explain": "The CDC recommends routine opt-out HIV testing for everyone aged 13–64 at least once, without separate written consent. (A: Risk-based testing misses the infections passed on by people who don't know their status.) (B: Separate written consent isn't required.) (C: Testing isn't limited to pregnancy.) (D: Testing starts at age 13.) Source: Ch 0208, HIV Prevention"
+  },
+  {
+   "q": "A 31-year-old man who received long-acting injectable cabotegravir as PrEP until 6 months ago is now diagnosed with HIV. He wants to start ART today, before INSTI resistance genotype results are available. Which regimen is most appropriate?",
+   "options": [
+    "Bictegravir/tenofovir alafenamide/emtricitabine",
+    "Dolutegravir plus lamivudine",
+    "Darunavir boosted with cobicistat or ritonavir, plus tenofovir and emtricitabine",
+    "Resume long-acting cabotegravir alone",
+    "Tenofovir-emtricitabine alone"
+   ],
+   "answer": 2,
+   "explain": "After cabotegravir-LA PrEP, an INSTI resistance genotype should be done. If ART starts before the result, use boosted darunavir plus tenofovir and emtricitabine. (A: INSTI resistance may be present after cabotegravir exposure.) (B: INSTI resistance may be present after cabotegravir exposure.) (D: Cabotegravir monotherapy isn't treatment.) (E: Two NRTIs alone are a PrEP regimen, not treatment.) Source: Ch 0208, Table 208-24"
+  }
+ ]
+},
 ];
