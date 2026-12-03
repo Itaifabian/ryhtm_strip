@@ -41256,4 +41256,1656 @@ const HARRISON_TOPICS = [
   }
  ]
 },
+{
+ "id": "harrison-ch0383-osteoarthritis",
+ "name": "Osteoarthritis (Harrison Ch 383)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 383: Osteoarthritis.",
+ "chapter": "Rheumatology",
+ "flashcards": [
+  {
+   "front": "Joints commonly affected by OA?",
+   "back": "Hip, knee, 1st MTP, cervical/lumbosacral spine, hand DIP/PIP, thumb base"
+  },
+  {
+   "front": "Joints usually spared by OA?",
+   "back": "Wrist, elbow, ankle (OA there suggests prior trauma, e.g., intra-articular fracture)"
+  },
+  {
+   "front": "Heberden vs Bouchard nodes?",
+   "back": "Heberden: DIP bony enlargement; Bouchard: PIP"
+  },
+  {
+   "front": "Pathologic sine qua non of OA?",
+   "back": "Focal hyaline articular cartilage loss (plus subchondral sclerosis, marginal osteophytes, synovitis, capsular stretch)"
+  },
+  {
+   "front": "Why doesn't cartilage loss itself cause pain?",
+   "back": "Cartilage is aneural; pain arises from synovitis, effusion/capsular stretch, bone marrow lesions, ligaments, muscles, bursae"
+  },
+  {
+   "front": "Correlation of x-ray severity with OA pain?",
+   "back": "Poor"
+  },
+  {
+   "front": "Most potent risk factor for OA?",
+   "back": "Age"
+  },
+  {
+   "front": "OA heritability by joint?",
+   "back": "Hip/hand 60–65%; knee ≤30%"
+  },
+  {
+   "front": "Childhood hip disorders leading to OA?",
+   "back": "Developmental/acetabular dysplasia (girls), Legg-Perthes and SCFE (boys), femoroacetabular impingement"
+  },
+  {
+   "front": "Varus vs valgus knee malalignment effect?",
+   "back": "Varus → medial compartment cartilage loss; valgus → lateral compartment"
+  },
+  {
+   "front": "Risk of knee OA after major knee injury (no surgery)?",
+   "back": "3.5-fold"
+  },
+  {
+   "front": "Force across the knee in single-leg stance?",
+   "back": "3–6× body weight"
+  },
+  {
+   "front": "Weight loss benefit in knee OA?",
+   "back": ">10% body weight loss reduces cartilage loss and relieves pain"
+  },
+  {
+   "front": "Exercise and OA risk?",
+   "back": "No consistent association in most; risk with running after major knee injury and in elite runners"
+  },
+  {
+   "front": "OA pain pattern?",
+   "back": "Activity-related, during/just after use, relieved by rest; later continuous and nocturnal"
+  },
+  {
+   "front": "OA morning stiffness duration?",
+   "back": "Brief, <30 min"
+  },
+  {
+   "front": "When do catching/locking in knee OA need evaluation?",
+   "back": "Only if they develop after acute knee injury"
+  },
+  {
+   "front": "Knee pain with stairs/rising from chair source?",
+   "back": "Patellofemoral compartment"
+  },
+  {
+   "front": "Most common cause of chronic knee pain over 45?",
+   "back": "Osteoarthritis"
+  },
+  {
+   "front": "Medial knee pain distal to joint line?",
+   "back": "Anserine bursitis — may respond to glucocorticoid injection"
+  },
+  {
+   "front": "Exam sign of hip OA?",
+   "back": "Loss of internal rotation on passive movement"
+  },
+  {
+   "front": "Pain lateral to the hip joint?",
+   "back": "Trochanteric bursitis"
+  },
+  {
+   "front": "Blood tests in OA workup?",
+   "back": "Not routinely indicated unless inflammatory arthritis suspected"
+  },
+  {
+   "front": "Synovial fluid WBC threshold suggesting non-OA?",
+   "back": ">1000/µL → inflammatory arthritis, gout, or pseudogout"
+  },
+  {
+   "front": "When are radiographs indicated in OA?",
+   "back": "Only if findings atypical or pain persists despite effective treatment"
+  },
+  {
+   "front": "Role of MRI in OA?",
+   "back": "Not indicated; meniscal tears/lesions common in asymptomatic older people, rarely change therapy"
+  },
+  {
+   "front": "Mainstay of OA treatment?",
+   "back": "Physical modalities: unload joint, strengthen muscles, weight loss, exercise, education"
+  },
+  {
+   "front": "Which hand holds the cane in knee/hip OA?",
+   "back": "Hand opposite the affected joint"
+  },
+  {
+   "front": "Splinting role in hand OA?",
+   "back": "Limits motion and reduces pain, especially thumb base"
+  },
+  {
+   "front": "Exercise type recommended in knee/hip OA?",
+   "back": "Aerobic and/or resistance training, no hierarchy; low-impact (water) better tolerated; tai chi for knee"
+  },
+  {
+   "front": "Ineffective exercise types alone in OA?",
+   "back": "Range-of-motion only and isometric only"
+  },
+  {
+   "front": "Exercise in hand OA?",
+   "back": "No strong evidence of benefit"
+  },
+  {
+   "front": "Best predictor of exercise adherence?",
+   "back": "Previous personal history of successful exercise"
+  },
+  {
+   "front": "Brace for varus knee OA?",
+   "back": "Valgus-stress realigning brace (if willing and it doesn't slip)"
+  },
+  {
+   "front": "Patellofemoral pain non-drug treatment?",
+   "back": "Patellar brace or taping to realign/reduce tilt"
+  },
+  {
+   "front": "Do any drugs modify OA progression?",
+   "back": "No"
+  },
+  {
+   "front": "Acetaminophen in OA?",
+   "back": "Small, not clinically meaningful effect; up to 2 g/d; adequate in a minority"
+  },
+  {
+   "front": "Oral NSAIDs vs high-dose acetaminophen in OA?",
+   "back": "~30% greater pain improvement"
+  },
+  {
+   "front": "Initial NSAID strategy in OA?",
+   "back": "Topical or as-needed oral; daily anti-inflammatory dose if insufficient"
+  },
+  {
+   "front": "Joints where topical NSAIDs work?",
+   "back": "Superficial joints (knees, hands), not hips"
+  },
+  {
+   "front": "High GI risk with NSAIDs and prophylaxis?",
+   "back": "Prior GI event, age ≥60, glucocorticoids → PPI (or misoprostol, causes diarrhea)"
+  },
+  {
+   "front": "Low-dose aspirin with ibuprofen/naproxen?",
+   "back": "Take at different times of day to avoid interaction"
+  },
+  {
+   "front": "Most CV-safe NSAID?",
+   "back": "Naproxen (celecoxib ≤200 mg/d also not associated with ↑risk)"
+  },
+  {
+   "front": "NSAIDs safer for the stomach?",
+   "back": "Celecoxib and nabumetone"
+  },
+  {
+   "front": "Oral NSAID renal contraindication?",
+   "back": "CKD stage 3, 4, or 5"
+  },
+  {
+   "front": "Intra-articular glucocorticoids in OA?",
+   "back": "Relief up to ~3 months; useful for acute flares; repeated injections don't increase progression"
+  },
+  {
+   "front": "Hyaluronic acid injections in OA?",
+   "back": "Little efficacy vs placebo"
+  },
+  {
+   "front": "Opioids in OA?",
+   "back": "Modest short-term benefit, less than NSAIDs, dependency — avoid"
+  },
+  {
+   "front": "Drug if NSAIDs fail, especially with widespread pain?",
+   "back": "Duloxetine (FDA-approved for OA)"
+  },
+  {
+   "front": "Glucosamine/chondroitin?",
+   "back": "Guidelines recommend against — no benefit vs placebo"
+  },
+  {
+   "front": "Arthroscopic debridement/lavage in OA?",
+   "back": "No better than sham surgery"
+  },
+  {
+   "front": "Arthroscopic meniscectomy in knee OA?",
+   "back": "Doesn't relieve pain, function, or catching/locking long-term"
+  },
+  {
+   "front": "Surgery for isolated medial compartment knee OA?",
+   "back": "High tibial osteotomy or unicompartmental replacement with realignment"
+  },
+  {
+   "front": "Indication for total knee/hip arthroplasty?",
+   "back": "Failed nonsurgical treatment with pain/function compromising quality of life; don't delay until severe decline"
+  },
+  {
+   "front": "Pain elimination after hip vs knee replacement?",
+   "back": "Almost all hips vs ~80% of knees"
+  },
+  {
+   "front": "Arthroplasty failure rate?",
+   "back": "~1% per year (loosening/infection), higher in obese"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 64-year-old woman with a BMI of 34 has 2 years of bilateral knee pain that worsens with walking and on stairs and eases with rest. Morning stiffness lasts 10 minutes. Exam shows crepitus and bony enlargement without effusion or warmth. What is the most appropriate initial management?",
+   "options": [
+    "Exercise program combined with weight loss",
+    "Daily oral opioid",
+    "Intra-articular hyaluronic acid series",
+    "Glucosamine and chondroitin",
+    "Referral for arthroscopic debridement"
+   ],
+   "answer": 0,
+   "explain": "Physical modalities are the mainstay. Exercise is strongly recommended for knee OA, and weight loss is central for overweight patients. The combination of exercise with calorie restriction is especially effective. (B: Opioids should be avoided.) (C: Little efficacy vs placebo.) (D: Guidelines recommend against.) (E: Equivalent to sham surgery.) Source: Ch 0383, Treatment — Physical Management Modalities"
+  },
+  {
+   "q": "In the patient in Question 1, which diagnostic test is indicated before starting treatment?",
+   "options": [
+    "Knee radiographs",
+    "MRI of both knees",
+    "ESR and CRP",
+    "Rheumatoid factor",
+    "No testing; the diagnosis is clinical"
+   ],
+   "answer": 4,
+   "explain": "No blood tests are routinely indicated, and radiographs and MRI are not indicated for typical OA. Image only if features are atypical or pain persists despite effective treatment. (A: Not indicated for typical presentations.) (B: Not part of the diagnostic workup.) (C: Only if inflammatory arthritis is suspected.) (D: Only if inflammatory arthritis is suspected.) Source: Ch 0383, Clinical Features"
+  },
+  {
+   "q": "A 74-year-old man with hypertension and stage 3b chronic kidney disease has moderate knee OA pain despite exercise. Acetaminophen gives little relief. Which is the most appropriate next medication?",
+   "options": [
+    "Oral naproxen",
+    "Oral ibuprofen",
+    "Topical diclofenac gel",
+    "Oral celecoxib",
+    "Oral tramadol"
+   ],
+   "answer": 2,
+   "explain": "Oral NSAIDs should not be used in stage 3–5 CKD. Topical NSAIDs over superficial joints like the knee reach joint tissue with far fewer systemic effects. (A: Avoid oral NSAIDs in CKD stage 3–5.) (B: Avoid oral NSAIDs in CKD stage 3–5.) (D: Avoid oral NSAIDs in CKD stage 3–5.) (E: Opioids are less effective, carry dependency risk, and should be avoided.) Source: Ch 0383, Pharmacotherapy; Table 383-1"
+  },
+  {
+   "q": "A 58-year-old woman with knee OA reports occasional catching. No injury preceded it. MRI ordered elsewhere shows a degenerative medial meniscal tear. She asks about surgery. What is the most appropriate recommendation?",
+   "options": [
+    "Arthroscopic partial meniscectomy",
+    "Continue nonsurgical management with exercise",
+    "Total knee arthroplasty",
+    "Chondrocyte transplantation",
+    "Arthroscopic lavage"
+   ],
+   "answer": 1,
+   "explain": "Arthroscopic meniscectomy for a meniscal tear in knee OA doesn't relieve pain, improve function, or reduce catching or locking. Mechanical symptoms need evaluation only after acute injury. (A: Ineffective.) (C: Reserved for failed nonsurgical therapy with poor quality of life.) (D: Not effective in OA.) (E: No better than sham.) Source: Ch 0383, Surgery; Clinical Features"
+  },
+  {
+   "q": "A 67-year-old woman with knee OA has pain on the medial upper shin, below the joint. Tenderness is maximal medial and distal to the knee joint line, with no joint-line tenderness. Which is the most appropriate treatment?",
+   "options": [
+    "Total knee arthroplasty",
+    "Oral prednisone",
+    "Glucocorticoid injection of the anserine bursa",
+    "MRI-guided arthroscopy",
+    "Hyaluronic acid injection into the knee"
+   ],
+   "answer": 2,
+   "explain": "Anserine bursitis, medial and distal to the knee, is an extremely common cause of chronic knee pain that may respond to a glucocorticoid injection. (A: The pain isn't from the joint.) (B: Systemic steroids aren't indicated.) (D: Not indicated.) (E: Targets the joint, not the bursa.) Source: Ch 0383, Clinical Features"
+  },
+  {
+   "q": "A 70-year-old man with a known history of knee OA has a new knee effusion. Arthrocentesis shows a synovial fluid WBC of 14,000/µL. What does this result most strongly indicate?",
+   "options": [
+    "Typical osteoarthritis",
+    "Mechanical meniscal injury",
+    "Hemarthrosis from OA",
+    "An inflammatory or crystal arthritis",
+    "Bone marrow lesion from malalignment"
+   ],
+   "answer": 3,
+   "explain": "Synovial WBC >1000/µL suggests inflammatory arthritis, gout or pseudogout. Crystals identify the latter two. (A: OA fluid is noninflammatory.) (B: Doesn't produce inflammatory fluid.) (C: Would be bloody fluid.) (E: Not a cause of inflammatory fluid.) Source: Ch 0383, Clinical Features"
+  },
+  {
+   "q": "A 69-year-old man with knee OA on daily low-dose aspirin for coronary disease is starting scheduled ibuprofen. He had a bleeding duodenal ulcer 3 years ago. Which is the most appropriate additional measure?",
+   "options": [
+    "Add a proton pump inhibitor",
+    "Stop aspirin",
+    "Take ibuprofen and aspirin together at the same time",
+    "Switch to diclofenac",
+    "Add an H. pylori breath test only"
+   ],
+   "answer": 0,
+   "explain": "Patients at high GI risk (prior GI event, age ≥60, glucocorticoids) should take a PPI or misoprostol with oral NSAIDs. PPIs are preferred because misoprostol causes diarrhea. He should also take aspirin and ibuprofen at different times. (B: Aspirin is indicated for his coronary disease.) (C: Should be taken at different times to avoid an interaction.) (D: Higher cardiovascular risk.) (E: Doesn't address NSAID GI risk.) Source: Ch 0383, Table 383-1; Pharmacotherapy"
+  },
+  {
+   "q": "A 61-year-old woman with right knee OA has an acute flare of pain with a small effusion. She wants rapid relief to get through a family event next week. Which treatment is most appropriate?",
+   "options": [
+    "Intra-articular hyaluronic acid series",
+    "Intra-articular glucocorticoid injection",
+    "Arthroscopic debridement",
+    "Oral opioid course",
+    "Platelet-rich plasma injection"
+   ],
+   "answer": 1,
+   "explain": "Intra-articular glucocorticoids relieve pain for up to ~3 months and are useful for getting patients through acute flares. (A: Little efficacy vs placebo.) (C: No better than sham.) (D: Should be avoided.) (E: Unproven and unstandardized.) Source: Ch 0383, Intraarticular Injections"
+  },
+  {
+   "q": "A 72-year-old woman with left hip OA has pain walking despite exercise and NSAIDs. She is not a surgical candidate at this time. She asks how to use a cane. Which is correct?",
+   "options": [
+    "Hold the cane in the left hand",
+    "Use the cane only when climbing stairs",
+    "Use the longest cane available",
+    "Use the cane only at night",
+    "Hold the cane in the right hand"
+   ],
+   "answer": 4,
+   "explain": "Use the cane in the hand opposite the affected hip or knee for partial weight bearing. A physical therapist can set its height. (A: Wrong side.) (B: Intended for weight bearing during walking.) (C: Height should be optimized, not maximized.) (D: Intended for weight bearing during walking.) Source: Ch 0383, Physical Management Modalities"
+  },
+  {
+   "q": "A 66-year-old woman with knee OA also has diffuse body pain, poor sleep and fatigue. Topical and oral NSAIDs gave inadequate relief. Which medication is most appropriate to add?",
+   "options": [
+    "Duloxetine",
+    "Glucosamine",
+    "Oxycodone",
+    "Methotrexate",
+    "Hyaluronic acid"
+   ],
+   "answer": 0,
+   "explain": "If NSAIDs are ineffective, duloxetine (FDA-approved for OA) is an option. It is especially useful when knee pain is part of a widespread pain syndrome. (B: Guidelines recommend against.) (C: Opioids should be avoided.) (D: Hand OA trial data only.) (E: Little efficacy.) Source: Ch 0383, Other Classes of Drugs"
+  },
+  {
+   "q": "A 52-year-old active man has OA isolated to the medial compartment of a varus knee and persistent pain despite exercise, weight loss and NSAIDs. Which surgical option may provide years of relief before total knee replacement?",
+   "options": [
+    "Arthroscopic lavage",
+    "Meniscectomy",
+    "Chondrocyte transplantation",
+    "High tibial osteotomy",
+    "Abrasion arthroplasty alone"
+   ],
+   "answer": 3,
+   "explain": "For knee OA isolated to the medial compartment, high tibial osteotomy (or unicompartmental replacement with realignment) shifts load laterally and can give years of relief. (A: No better than sham.) (B: Ineffective in OA.) (C: Not efficacious in OA.) (E: Not well studied; produces only fibrocartilage.) Source: Ch 0383, Surgery"
+  },
+  {
+   "q": "A 76-year-old woman with end-stage hip OA has severe pain and declining function despite exercise, NSAIDs, a cane and intra-articular glucocorticoids. She is otherwise healthy. What is the most appropriate next step?",
+   "options": [
+    "Wait until she can no longer walk before referral",
+    "Referral for total hip arthroplasty",
+    "Arthroscopic debridement",
+    "Hyaluronic acid injection",
+    "Add a long-term opioid"
+   ],
+   "answer": 1,
+   "explain": "When nonsurgical treatment fails and quality of life is compromised, refer for arthroplasty. Delaying until function and strength have declined substantially worsens postoperative outcome. (A: Late surgery leads to poorer functional results.) (C: No better than sham.) (D: Little efficacy.) (E: Opioids should be avoided.) Source: Ch 0383, Surgery"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0384-gout-and-other-crystal-associated-arthropathies",
+ "name": "Gout and Other Crystal-Associated Arthropathies (Harrison Ch 384)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 384: Gout and Other Crystal-Associated Arthropathies.",
+ "chapter": "Rheumatology",
+ "flashcards": [
+  {
+   "front": "Crystal that polarized light microscopy cannot identify?",
+   "back": "Apatite (basic calcium phosphate)"
+  },
+  {
+   "front": "Key cytokine pathway in crystal flares?",
+   "back": "NLRP3 inflammasome → IL-1β"
+  },
+  {
+   "front": "Urate saturation threshold?",
+   "back": "~6.85 mg/dL"
+  },
+  {
+   "front": "Main mechanism of hyperuricemia?",
+   "back": "Impaired urate excretion (90%); overproduction 10%"
+  },
+  {
+   "front": "Causes of urate overproduction?",
+   "back": "Cell turnover (hematologic malignancy, psoriasis), chemotherapy, tissue hypoxia, PRPP synthetase overactivity, HPRT deficiency"
+  },
+  {
+   "front": "Renal urate reabsorption transporter?",
+   "back": "URAT1 (proximal tubule); pyrazinamide and nicotinate are anti-uricosuric"
+  },
+  {
+   "front": "Comorbidities of gout?",
+   "back": "Obesity, HTN, T2DM, MI, stroke, CKD, urate nephrolithiasis"
+  },
+  {
+   "front": "Most common joint in gout?",
+   "back": "First MTP (podagra) 70–90%, then tarsal joints, ankles, knees"
+  },
+  {
+   "front": "Gout flare timing and course?",
+   "back": "Starts night/early morning; resolves spontaneously in 1–2 weeks; intercritical gout between"
+  },
+  {
+   "front": "Gout flare mimic?",
+   "back": "Cellulitis (pseudocellulitis)"
+  },
+  {
+   "front": "Gout flare triggers?",
+   "back": "Purine-rich food, alcohol, diuretics, starting ULT, trauma, CHF, hypoxic respiratory illness"
+  },
+  {
+   "front": "Typical woman with gout?",
+   "back": "Postmenopausal, elderly, OA, HTN, mild CKD, on diuretics"
+  },
+  {
+   "front": "Hyperuricemia in a prepubertal boy?",
+   "back": "Consider HPRT deficiency (Lesch-Nyhan spectrum) or PRPP synthetase overactivity (X-linked)"
+  },
+  {
+   "front": "Lesch-Nyhan syndrome?",
+   "back": "Complete HPRT deficiency (X-linked): hyperuricemia + severe neurologic/behavioral abnormalities"
+  },
+  {
+   "front": "MSU crystal appearance?",
+   "back": "Needle-shaped, intra- and extracellular, bright negative birefringence"
+  },
+  {
+   "front": "Synovial WBC in gout flare?",
+   "back": "~5000–75,000/µL"
+  },
+  {
+   "front": "Why Gram stain/culture gout fluid?",
+   "back": "Infection can coexist with crystals"
+  },
+  {
+   "front": "Diagnosing gout between flares?",
+   "back": "Aspirate uninvolved first MTP or knee — MSU crystals often present"
+  },
+  {
+   "front": "Serum urate during an acute flare?",
+   "back": "May be normal/low (IL-6 uricosuric, ~2 mg/dL lower); recheck after flare"
+  },
+  {
+   "front": "Ultrasound sign of gout?",
+   "back": "Double-contour sign over articular cartilage"
+  },
+  {
+   "front": "Imaging that specifically detects MSU?",
+   "back": "Dual-energy CT"
+  },
+  {
+   "front": "X-ray of advanced gout?",
+   "back": "Punched-out erosions with sclerotic margins and overhanging edges, soft tissue tophi"
+  },
+  {
+   "front": "Low-dose colchicine flare regimen?",
+   "back": "1.2 mg at first sign, then 0.6 mg 1 h later"
+  },
+  {
+   "front": "Colchicine clearance and interactions?",
+   "back": "P-glycoprotein and CYP3A4 → reduce dose in renal disease or with clarithromycin, tacrolimus"
+  },
+  {
+   "front": "NSAID doses for gout flare?",
+   "back": "Indomethacin 25–50 mg TID, naproxen 500 mg BID, ibuprofen 800 mg TID"
+  },
+  {
+   "front": "Glucocorticoids for gout flare?",
+   "back": "Prednisone 30–50 mg/d tapered (works in polyarticular); intra-articular for 1–few joints"
+  },
+  {
+   "front": "IL-1 drugs for gout flares?",
+   "back": "Anakinra or canakinumab when others contraindicated/failed"
+  },
+  {
+   "front": "Serum urate target on ULT?",
+   "back": "<5–6 mg/dL, usually lifelong"
+  },
+  {
+   "front": "Indications for ULT?",
+   "back": "≥2 flares/yr (plus severity/willingness); always with tophi, chronic gouty arthritis, or uric acid stones"
+  },
+  {
+   "front": "Diuretics to avoid in gout?",
+   "back": "Thiazide and loop diuretics"
+  },
+  {
+   "front": "First-line ULT?",
+   "back": "Allopurinol (xanthine oxidase inhibitor)"
+  },
+  {
+   "front": "Allopurinol starting dose?",
+   "back": "≤100 mg/d (50 mg if eGFR <30), titrate up to 800 mg to target"
+  },
+  {
+   "front": "Why start allopurinol low?",
+   "back": "Reduces severe cutaneous adverse reactions (SJS/TEN) and ULT-induced flares"
+  },
+  {
+   "front": "Allopurinol SCAR risk factors?",
+   "back": "CKD, high starting dose, HLA-B*5801"
+  },
+  {
+   "front": "Who needs HLA-B*5801 screening?",
+   "back": "Southeast Asian (except Japanese), Pacific Islander/Native Hawaiian, and Black patients"
+  },
+  {
+   "front": "Febuxostat advantages?",
+   "back": "Hepatic metabolism, no adjustment in moderate–severe CKD; option if HLA-B*5801+"
+  },
+  {
+   "front": "Probenecid limitation?",
+   "back": "Ineffective if creatinine >2 mg/dL"
+  },
+  {
+   "front": "Pegloticase use?",
+   "back": "Pegylated uricase for refractory/intolerant gout; give with methotrexate to reduce immunogenicity"
+  },
+  {
+   "front": "Comorbidity drugs that lower urate?",
+   "back": "Losartan, amlodipine, fenofibrate, SGLT2 inhibitors"
+  },
+  {
+   "front": "When to start ULT relative to a flare (per chapter)?",
+   "back": "Not during active flare; during resolution or after, with prophylaxis"
+  },
+  {
+   "front": "ULT flare prophylaxis?",
+   "back": "Colchicine 0.6 mg daily–BID or naproxen 250 mg BID"
+  },
+  {
+   "front": "Duration of ULT flare prophylaxis?",
+   "back": "Until normouricemic and flare-free 3–6 months or tophi resolve"
+  },
+  {
+   "front": "CPPD prevalence with age?",
+   "back": "Doubles each decade >60; ~50% >85"
+  },
+  {
+   "front": "Metabolic conditions associated with CPPD?",
+   "back": "Hyperparathyroidism, hemochromatosis, hypophosphatasia, hypomagnesemia (also Gitelman, FHH, XLH)"
+  },
+  {
+   "front": "CPPD arthritis before age 50 workup?",
+   "back": "Family history; serum calcium, phosphorus, ALP, magnesium, iron, transferrin"
+  },
+  {
+   "front": "Gene implicated in familial CPPD?",
+   "back": "ANKH (pyrophosphate transport)"
+  },
+  {
+   "front": "Most common joints in acute CPP arthritis?",
+   "back": "Knee, then wrist; first MTP rare"
+  },
+  {
+   "front": "Acute CPP vs gout attack duration?",
+   "back": "CPP attacks last longer — weeks to months"
+  },
+  {
+   "front": "Surgery classically triggering pseudogout?",
+   "back": "Parathyroidectomy (rapid fall in Ca and Mg)"
+  },
+  {
+   "front": "Most common chronic CPPD pattern?",
+   "back": "Pseudo-osteoarthritis — severe damage in atypical joints (MCP, wrist, elbow, shoulder, ankle)"
+  },
+  {
+   "front": "Chondrocalcinosis?",
+   "back": "Punctate/linear calcification of menisci or hyaline cartilage; presumptive CPPD"
+  },
+  {
+   "front": "CPP crystal appearance?",
+   "back": "Rhomboid or rod-shaped, weakly positive or nonbirefringent"
+  },
+  {
+   "front": "Fever in CPPD attacks?",
+   "back": "Up to 50% (as high as 40°C) — culture fluid to exclude infection"
+  },
+  {
+   "front": "Acute CPP arthritis treatment?",
+   "back": "Aspiration + IA steroid, colchicine, NSAIDs, systemic steroids; anakinra for severe polyarticular"
+  },
+  {
+   "front": "Can CPP deposits be removed?",
+   "back": "No — no equivalent of urate-lowering therapy"
+  },
+  {
+   "front": "Milwaukee shoulder?",
+   "back": "Destructive apatite arthropathy of elderly shoulders with hemorrhagic effusion"
+  },
+  {
+   "front": "Apatite synovial fluid?",
+   "back": "Low WBC (<2000), mononuclear; clumps nonbirefringent, stain with alizarin red S"
+  },
+  {
+   "front": "Apatite arthritis treatment?",
+   "back": "Aspiration, NSAIDs or colchicine ×2 wk, depot steroid injection; phosphate lowering in dialysis"
+  },
+  {
+   "front": "Calcium oxalate arthropathy setting?",
+   "back": "Long-term dialysis, often vitamin C supplements; primary oxalosis"
+  },
+  {
+   "front": "Calcium oxalate crystal appearance?",
+   "back": "Bipyramidal, strongly birefringent, alizarin red S positive"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 54-year-old man awakens at 3 AM with an exquisitely painful, red, swollen first metatarsophalangeal joint. He drank heavily the night before. What would arthrocentesis most likely show on compensated polarized light microscopy?",
+   "options": [
+    "Rhomboid, weakly positively birefringent crystals",
+    "Bipyramidal, strongly birefringent crystals",
+    "Needle-shaped, strongly negatively birefringent crystals",
+    "No crystals with a WBC of 1500/µL",
+    "Nonbirefringent globules visible only on electron microscopy"
+   ],
+   "answer": 2,
+   "explain": "MSU crystals in a gout flare are needle-shaped, both intra- and extracellular, with bright negative birefringence. (A: Describes CPP.) (B: Describes calcium oxalate.) (D: Noninflammatory fluid doesn't fit a gout flare.) (E: Describes apatite.) Source: Ch 0384, Gout — Laboratory Diagnosis"
+  },
+  {
+   "q": "A 60-year-old man has an acutely swollen, red, warm ankle with fever of 38.2°C. Serum urate is 5.4 mg/dL. Which is the most appropriate next step?",
+   "options": [
+    "Exclude gout because the urate is normal and start antibiotics",
+    "Start allopurinol",
+    "Order dual-energy CT before any aspiration",
+    "Arthrocentesis with crystal analysis, Gram stain and culture",
+    "Start colchicine and recheck urate in 3 months"
+   ],
+   "answer": 3,
+   "explain": "Serum urate can be normal or low during a flare, because IL-6 lowers it ~2 mg/dL. Confirm by aspiration, and stain and culture the fluid because infection can coexist. (A: Normal urate doesn't exclude gout.) (B: ULT isn't started during an active flare and doesn't treat it.) (C: Doesn't exclude infection.) (E: Skips the essential exclusion of septic arthritis.) Source: Ch 0384, Laboratory Diagnosis"
+  },
+  {
+   "q": "A 68-year-old man with stage 4 chronic kidney disease and a history of bleeding peptic ulcer has an acute gout flare of the right knee. Infection has been excluded by arthrocentesis. Which is the most appropriate treatment?",
+   "options": [
+    "Intra-articular glucocorticoid injection",
+    "Indomethacin 50 mg three times daily",
+    "High-dose hourly colchicine until diarrhea",
+    "Start allopurinol 300 mg daily",
+    "Probenecid"
+   ],
+   "answer": 0,
+   "explain": "For a single or a few joints, intra-articular glucocorticoid is effective and well tolerated. NSAIDs are avoided with complicating comorbidities, and colchicine needs dose reduction in renal disease. (B: Inappropriate with CKD and prior ulcer.) (C: Low-dose regimens are as effective and better tolerated, and renal disease needs dose reduction.) (D: Not started during an active flare, and the dose is too high for CKD.) (E: Not an acute treatment, and ineffective with creatinine >2.) Source: Ch 0384, Treatment: Acute Gout Care"
+  },
+  {
+   "q": "A 59-year-old man with recurrent gout keeps colchicine at home for flares. He is now taking clarithromycin for pneumonia, and a flare begins. What is the most important consideration?",
+   "options": [
+    "Double the colchicine dose to overcome the interaction",
+    "Clarithromycin increases colchicine clearance",
+    "Colchicine is safe at full dose because it is renally cleared only",
+    "Reduce or avoid colchicine because clarithromycin inhibits CYP3A4/P-glycoprotein",
+    "Switch clarithromycin to azithromycin and double the colchicine"
+   ],
+   "answer": 3,
+   "explain": "Colchicine is cleared by P-glycoprotein and CYP3A4. Reduce the dose with inhibitors such as clarithromycin or tacrolimus. (A: Increases toxicity.) (B: Clarithromycin inhibits colchicine clearance.) (C: Also cleared by the liver and gut via P-gp/CYP3A4.) (E: Doubling the dose is never indicated.) Source: Ch 0384, Treatment: Acute Gout Care"
+  },
+  {
+   "q": "A 52-year-old man has had three gout flares in the past year and has a small tophus on his left elbow. His eGFR is 75 mL/min. He is not of Southeast Asian, Pacific Islander or African descent. His last flare resolved 2 weeks ago. What is the most appropriate management?",
+   "options": [
+    "Treat flares as needed only",
+    "Start allopurinol 100 mg daily with colchicine prophylaxis and titrate",
+    "Start allopurinol 600 mg daily without prophylaxis",
+    "Start pegloticase",
+    "Start probenecid alone at 3 g/day"
+   ],
+   "answer": 1,
+   "explain": "ULT is indicated with tophi (and ≥2 flares/yr). Start allopurinol low (≤100 mg) and titrate to urate <5–6 mg/dL, with anti-inflammatory prophylaxis, during or after flare resolution. (A: Tophi mandate ULT.) (C: High starting doses raise SCAR and flare risk, and prophylaxis is needed.) (D: For failure or intolerance of other agents.) (E: Second line, and started at 250 mg BID.) Source: Ch 0384, Urate-Lowering Therapy"
+  },
+  {
+   "q": "A 49-year-old man of Thai descent with tophaceous gout is about to start urate-lowering therapy. Which test should be done before starting allopurinol?",
+   "options": [
+    "TPMT activity",
+    "G6PD level",
+    "HLA-B*5801",
+    "HLA-B27",
+    "24-hour urine uric acid only"
+   ],
+   "answer": 2,
+   "explain": "HLA-B*5801 carriage is common in Southeast Asian (except Japanese), Pacific Islander and Black patients and raises allopurinol SCAR risk. Screen before starting. (A: For azathioprine.) (B: Not required for allopurinol.) (D: SpA-associated.) (E: Not required.) Source: Ch 0384, Urate-Lowering Therapy"
+  },
+  {
+   "q": "A 66-year-old woman with gout and an eGFR of 25 mL/min is starting allopurinol. HLA-B*5801 is negative. Which starting dose is most appropriate?",
+   "options": [
+    "50 mg daily, titrated slowly",
+    "300 mg daily",
+    "600 mg daily",
+    "800 mg daily",
+    "Allopurinol is contraindicated; start probenecid"
+   ],
+   "answer": 0,
+   "explain": "With eGFR <30, start allopurinol at 50 mg daily and titrate slowly. Higher starting doses in CKD are a SCAR risk factor. (B: Too high a starting dose in CKD.) (C: Too high a starting dose in CKD.) (D: Too high a starting dose in CKD.) (E: Allopurinol is first line with dose adjustment; probenecid fails in CKD.) Source: Ch 0384, Urate-Lowering Therapy"
+  },
+  {
+   "q": "A patient starting allopurinol is also given colchicine 0.6 mg daily. For how long should this prophylaxis usually continue?",
+   "options": [
+    "1 week",
+    "Only until the first refill",
+    "Lifelong in all patients",
+    "Until serum urate falls below 8 mg/dL",
+    "Until normouricemic and flare-free for 3–6 months, or until tophi resolve"
+   ],
+   "answer": 4,
+   "explain": "Continue prophylaxis until the patient is normouricemic and without attacks for 3–6 months, or tophi disappear. (A: Too short.) (B: Too short.) (C: Not routinely lifelong.) (D: The target is <5–6 mg/dL.) Source: Ch 0384, Urate-Lowering Therapy"
+  },
+  {
+   "q": "A 62-year-old man with gout has a serum creatinine of 2.6 mg/dL. Allopurinol at a titrated dose has not reached the target urate. Which agent is least likely to be effective?",
+   "options": [
+    "Febuxostat",
+    "Probenecid",
+    "Pegloticase with methotrexate",
+    "Further allopurinol titration",
+    "Losartan for his hypertension"
+   ],
+   "answer": 1,
+   "explain": "Probenecid is generally not effective when serum creatinine is >2 mg/dL. (A: No adjustment needed in CKD.) (C: For refractory disease.) (D: Can be titrated in CKD.) (E: Losartan lowers urate.) Source: Ch 0384, Urate-Lowering Therapy"
+  },
+  {
+   "q": "A 57-year-old man has chronic tophaceous gout with destructive joints. Full-dose allopurinol and then febuxostat failed to control it. Pegloticase is planned. What should be given with it to reduce immunogenicity?",
+   "options": [
+    "Allopurinol",
+    "Probenecid",
+    "Methotrexate",
+    "Prednisone 60 mg daily",
+    "Hydroxychloroquine"
+   ],
+   "answer": 2,
+   "explain": "Pegloticase is often combined with methotrexate to reduce immunogenicity, which causes loss of efficacy and infusion reactions. (A: Not used to reduce immunogenicity.) (B: Not used to reduce immunogenicity.) (D: Not used to reduce immunogenicity.) (E: Not used to reduce immunogenicity.) Source: Ch 0384, Urate-Lowering Therapy"
+  },
+  {
+   "q": "A 58-year-old man with gout, hypertension and obesity takes hydrochlorothiazide. Which antihypertensive change would also help lower his serum urate?",
+   "options": [
+    "Add furosemide",
+    "Increase the hydrochlorothiazide dose",
+    "Add a loop diuretic and potassium",
+    "Switch hydrochlorothiazide to losartan",
+    "Add metoprolol"
+   ],
+   "answer": 3,
+   "explain": "Avoid thiazide and loop diuretics. Losartan (also amlodipine, fenofibrate, SGLT2 inhibitors) lowers serum urate. (A: Loop diuretics raise urate.) (B: Thiazides raise urate.) (C: Loop diuretics raise urate.) (E: Not described as urate-lowering.) Source: Ch 0384, Urate-Lowering Therapy"
+  },
+  {
+   "q": "A 44-year-old man has an acute swollen knee. Arthrocentesis shows rhomboid, weakly positively birefringent crystals. Radiographs show chondrocalcinosis of the menisci. Which test is most appropriate next?",
+   "options": [
+    "Serum urate",
+    "Serum iron and transferrin",
+    "HLA-B27",
+    "Anti-CCP antibody",
+    "Antinuclear antibody"
+   ],
+   "answer": 1,
+   "explain": "CPPD arthritis before age 50 should prompt evaluation for metabolic causes, including hemochromatosis (iron, transferrin), hyperparathyroidism, hypophosphatasia and hypomagnesemia. (A: Crystals are CPP, not MSU.) (C: Not relevant.) (D: Not relevant.) (E: Not relevant.) Source: Ch 0384, CPPD"
+  },
+  {
+   "q": "A 71-year-old woman develops fever and a hot, swollen knee 2 days after parathyroidectomy. Knee radiograph shows linear calcification of the meniscus. Which diagnosis is most likely, assuming cultures are negative?",
+   "options": [
+    "Gout",
+    "Septic arthritis",
+    "Calcific periarthritis",
+    "Calcium oxalate arthritis",
+    "Acute calcium pyrophosphate crystal arthritis"
+   ],
+   "answer": 4,
+   "explain": "Acute CPP crystal arthritis can be precipitated by surgery, especially parathyroidectomy (rapid fall in Ca and Mg). The knee is most common, and linear chondrocalcinosis supports the diagnosis. Fever is common. (A: MSU, usually first MTP.) (B: Excluded by negative cultures.) (C: Periarticular apatite.) (D: Seen in dialysis patients.) Source: Ch 0384, CPPD — Clinical Manifestations"
+  },
+  {
+   "q": "An 80-year-old woman has a large, painful shoulder effusion with marked joint destruction on radiographs. The aspirate is blood-tinged, with a WBC of 900/µL and no crystals on polarized light microscopy. Clumps stain bright red with alizarin red S. Which is the most likely diagnosis?",
+   "options": [
+    "Basic calcium phosphate (apatite) arthropathy",
+    "Gout",
+    "Septic arthritis",
+    "Rheumatoid arthritis",
+    "Calcium pyrophosphate deposition"
+   ],
+   "answer": 0,
+   "explain": "Milwaukee shoulder is a destructive apatite arthropathy of elderly shoulders with hemorrhagic effusions and low WBC (<2000). Clumps are nonbirefringent and stain with alizarin red S. (B: Negatively birefringent crystals with inflammatory fluid.) (C: High WBC.) (D: Inflammatory fluid.) (E: Visible weakly positive crystals.) Source: Ch 0384, Calcium Apatite Deposition Disease"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0395-hypothyroidism",
+ "name": "Hypothyroidism (Harrison Ch 395)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 395: Hypothyroidism.",
+ "chapter": "Endocrinology",
+ "flashcards": [
+  {
+   "front": "Most common causes of hypothyroidism in iodine-sufficient areas?",
+   "back": "Autoimmune (Hashimoto) and iatrogenic (treatment of hyperthyroidism)"
+  },
+  {
+   "front": "Drugs causing hypothyroidism?",
+   "back": "Iodine excess/contrast, amiodarone, lithium, antithyroid drugs, IFN-α, TKIs (sunitinib), checkpoint inhibitors, alemtuzumab"
+  },
+  {
+   "front": "Congenital hypothyroidism incidence and main cause?",
+   "back": "1 in 2000–4000; thyroid dysgenesis 65%"
+  },
+  {
+   "front": "Congenital hypothyroidism features?",
+   "back": "Prolonged jaundice, feeding problems, hypotonia, macroglossia, delayed bone maturation, umbilical hernia; cardiac malformations 4×"
+  },
+  {
+   "front": "Why newborn thyroid screening?",
+   "back": "Delayed treatment causes permanent neurologic damage; early T4 → normal IQ"
+  },
+  {
+   "front": "Congenital hypothyroidism T4 dose?",
+   "back": "10–15 µg/kg/d adjusted by TSH"
+  },
+  {
+   "front": "Pendred syndrome?",
+   "back": "Pendrin mutation: sensorineural deafness + partial organification defect"
+  },
+  {
+   "front": "Subclinical vs overt hypothyroidism?",
+   "back": "Subclinical: ↑TSH, normal FT4; overt: ↓FT4 with higher TSH (usually >10)"
+  },
+  {
+   "front": "Annual progression of subclinical hypothyroidism with TPO+?",
+   "back": "~4%/yr"
+  },
+  {
+   "front": "Hashimoto histology?",
+   "back": "Lymphocytic infiltrate with germinal centers, oxyphil metaplasia, absent colloid, fibrosis"
+  },
+  {
+   "front": "HLA associations of autoimmune hypothyroidism?",
+   "back": "HLA-DR3, DR4, DR5"
+  },
+  {
+   "front": "Syndromes with increased autoimmune hypothyroidism?",
+   "back": "Down and Turner syndromes"
+  },
+  {
+   "front": "Do maternal TPO/Tg antibodies affect fetal thyroid?",
+   "back": "No; TSH-R-blocking antibodies can cause transient neonatal hypothyroidism"
+  },
+  {
+   "front": "APS-2 components?",
+   "back": "Autoimmune thyroid disease 70–75%, T1DM 40–60%, Addison 40–50%"
+  },
+  {
+   "front": "Schmidt syndrome?",
+   "back": "Autoimmune hypothyroidism + Addison disease"
+  },
+  {
+   "front": "Thyroid lymphoma association?",
+   "back": "Strongly associated with preexisting Hashimoto thyroiditis"
+  },
+  {
+   "front": "Hypothyroid skin findings?",
+   "back": "Dry coarse skin, nonpitting myxedema (glycosaminoglycans), yellow carotene tinge, cool extremities, diffuse alopecia"
+  },
+  {
+   "front": "Hypothyroid menstrual pattern?",
+   "back": "Menorrhagia early; oligo-/amenorrhea later"
+  },
+  {
+   "front": "Hypothyroid cardiovascular findings?",
+   "back": "Bradycardia, ↓contractility, diastolic hypertension, pericardial effusion (up to 30%)"
+  },
+  {
+   "front": "Hypothyroid neuromuscular findings?",
+   "back": "Delayed reflex relaxation, carpal tunnel, myopathy (↑CK), pseudomyotonia"
+  },
+  {
+   "front": "Hypothyroid weight gain cause?",
+   "back": "Modest, mostly fluid retention in myxedematous tissue"
+  },
+  {
+   "front": "Hypothyroid lab abnormalities besides TFTs?",
+   "back": "↑CK, ↑cholesterol and TG, normocytic/macrocytic anemia, ↑prolactin"
+  },
+  {
+   "front": "Best screening test for primary hypothyroidism?",
+   "back": "TSH (normal excludes primary; FT4 if elevated)"
+  },
+  {
+   "front": "Is T3 measurement useful in hypothyroidism?",
+   "back": "No — normal in ~25%"
+  },
+  {
+   "front": "Antibodies confirming autoimmune hypothyroidism?",
+   "back": "TPO and Tg antibodies (>95%)"
+  },
+  {
+   "front": "Thyroid pseudonodules in Hashimoto?",
+   "back": "Hypoechoic lymphocytic areas — FNA not warranted"
+  },
+  {
+   "front": "TSH in central hypothyroidism?",
+   "back": "Low, normal, or slightly high (bioinactive); diagnose by low FT4"
+  },
+  {
+   "front": "Monitoring central hypothyroidism treatment?",
+   "back": "Free T4 in upper half of normal (not TSH)"
+  },
+  {
+   "front": "Thyroid test after radioiodine for Graves?",
+   "back": "Free T4 (TSH stays suppressed for months)"
+  },
+  {
+   "front": "Full replacement LT4 dose?",
+   "back": "1.6 µg/kg/d (typically 100–150 µg), ≥30 min before breakfast"
+  },
+  {
+   "front": "LT4 starting dose <60 y without heart disease?",
+   "back": "50–100 µg/d"
+  },
+  {
+   "front": "LT4 starting dose in elderly with CAD?",
+   "back": "12.5–25 µg/d, increase every 2–3 months"
+  },
+  {
+   "front": "LT4 target TSH?",
+   "back": "Normal, ideally lower half of reference range"
+  },
+  {
+   "front": "When to recheck TSH after LT4 change?",
+   "back": "6–8 weeks"
+  },
+  {
+   "front": "LT4 dose adjustment increments?",
+   "back": "12.5–25 µg"
+  },
+  {
+   "front": "Risks of TSH suppression from overtreatment?",
+   "back": "Atrial fibrillation, reduced bone density"
+  },
+  {
+   "front": "Desiccated thyroid / T3 monotherapy?",
+   "back": "Not recommended (nonphysiologic ratio; T3 short half-life)"
+  },
+  {
+   "front": "High TSH with high-normal FT4 on ≥200 µg LT4?",
+   "back": "Poor/variable adherence (pills taken just before testing)"
+  },
+  {
+   "front": "Missed LT4 dose?",
+   "back": "Can take two doses at once (half-life 7 days)"
+  },
+  {
+   "front": "GI causes of increased LT4 requirement?",
+   "back": "Celiac disease, small-bowel surgery, atrophic or H. pylori gastritis"
+  },
+  {
+   "front": "Drugs impairing LT4 absorption?",
+   "back": "Bile acid sequestrants, iron, calcium, sevelamer, sucralfate, PPIs, aluminum hydroxide"
+  },
+  {
+   "front": "Drugs increasing LT4 metabolism/requirement?",
+   "back": "Oral estrogen/SERMs, rifampin, carbamazepine, phenytoin, amiodarone, TKIs"
+  },
+  {
+   "front": "Indications to treat subclinical hypothyroidism?",
+   "back": "TSH >10, pregnancy or planning pregnancy; consider if symptomatic young/middle-aged or cardiac risk"
+  },
+  {
+   "front": "Before treating subclinical hypothyroidism?",
+   "back": "Confirm TSH elevation sustained over 3 months"
+  },
+  {
+   "front": "Preconception TSH target on LT4?",
+   "back": "Normal and <2.5 mIU/L"
+  },
+  {
+   "front": "LT4 adjustment when pregnancy confirmed?",
+   "back": "Increase to nine doses per week; check TFTs now and every 4 weeks in first half"
+  },
+  {
+   "front": "LT4 for euthyroid TPO+ women before conception?",
+   "back": "No benefit in RCTs"
+  },
+  {
+   "front": "LT4 dose after delivery?",
+   "back": "Return to pre-pregnancy dose"
+  },
+  {
+   "front": "Surgery in untreated hypothyroidism?",
+   "back": "Emergency surgery generally safe; defer elective surgery until euthyroid"
+  },
+  {
+   "front": "Myxedema coma mortality and population?",
+   "back": "20–40%; almost always elderly"
+  },
+  {
+   "front": "Myxedema coma precipitants?",
+   "back": "Sedatives, anesthetics, antidepressants, pneumonia, CHF, MI, GI bleed, stroke, sepsis, cold"
+  },
+  {
+   "front": "Myxedema coma key pathophysiology?",
+   "back": "Hypoventilation (hypoxia, hypercapnia), hypoglycemia, dilutional hyponatremia"
+  },
+  {
+   "front": "Myxedema coma LT4 regimen?",
+   "back": "IV bolus 200–400 µg, then 1.6 µg/kg/d (25% less IV); ± IV T3"
+  },
+  {
+   "front": "Steroid in myxedema coma?",
+   "back": "Hydrocortisone 50 mg IV q6h (impaired adrenal reserve)"
+  },
+  {
+   "front": "Warming in myxedema coma?",
+   "back": "Space blankets; external warming only if <30°C (cardiovascular collapse risk)"
+  },
+  {
+   "front": "Fluids to avoid in myxedema coma?",
+   "back": "Hypotonic IV fluids (worsen water retention/hyponatremia)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 47-year-old woman has 6 months of fatigue, cold intolerance, constipation and a 3-kg weight gain. Which is the best initial test for suspected primary hypothyroidism?",
+   "options": [
+    "Free T3",
+    "Total T4",
+    "TSH",
+    "Thyroid ultrasound",
+    "Radioactive iodine uptake"
+   ],
+   "answer": 2,
+   "explain": "A normal TSH excludes primary hypothyroidism. T4 is inferior to TSH for screening because it misses subclinical disease. (A: T3 is normal in ~25% and not indicated.) (B: Inferior to TSH for screening.) (D: Not a functional test.) (E: Not indicated.) Source: Ch 0395, Laboratory Evaluation"
+  },
+  {
+   "q": "A 44-year-old man has a TSH of 7.6 mIU/L with a normal free T4 on routine labs. He has no symptoms, and TPO antibodies are positive. What is the most appropriate next step?",
+   "options": [
+    "Start levothyroxine 1.6 µg/kg/d",
+    "Repeat TSH to confirm the elevation is sustained over about 3 months",
+    "Check free T3",
+    "Start liothyronine",
+    "Order thyroid ultrasound with FNA"
+   ],
+   "answer": 1,
+   "explain": "Confirm that a TSH elevation is sustained over 3 months before treating. In asymptomatic patients with TSH <10 who are not pregnant or planning pregnancy, annual monitoring is reasonable. (A: Not indicated yet; and if treated, start low (25–50 µg).) (C: T3 isn't indicated.) (D: T3 has no long-term role.) (E: Not indicated without nodules.) Source: Ch 0395, Subclinical Hypothyroidism"
+  },
+  {
+   "q": "A 31-year-old woman planning pregnancy within the next few months has a TSH of 6.2 mIU/L on two occasions 3 months apart, with a normal free T4. What is the most appropriate management?",
+   "options": [
+    "Start levothyroxine",
+    "Recheck in 1 year",
+    "Treat only if TSH exceeds 10 mIU/L",
+    "Start desiccated thyroid extract",
+    "Advise delaying pregnancy until TSH normalizes spontaneously"
+   ],
+   "answer": 0,
+   "explain": "LT4 is recommended in subclinical hypothyroidism if the woman wishes to conceive or is pregnant. The target is TSH <2.5 before conception. (B: Untreated maternal hypothyroidism risks fetal neurodevelopment and miscarriage.) (C: Planning pregnancy lowers the treatment threshold.) (D: Not recommended (nonphysiologic T3:T4).) (E: Treatment is indicated.) Source: Ch 0395, Subclinical Hypothyroidism; Special Treatment Considerations"
+  },
+  {
+   "q": "A healthy 34-year-old woman weighing 70 kg has just had a total thyroidectomy for benign multinodular goiter. Which daily levothyroxine dose is most appropriate for full replacement?",
+   "options": [
+    "25 µg",
+    "50 µg",
+    "300 µg",
+    "112 µg",
+    "400 µg"
+   ],
+   "answer": 3,
+   "explain": "With no residual thyroid function, full replacement is about 1.6 µg/kg/day (≈112 µg for 70 kg; typically 100–150 µg). (A: Too low.) (B: Too low for full replacement.) (C: Excessive.) (E: Excessive; this resembles a myxedema coma IV bolus.) Source: Ch 0395, Treatment: Clinical Hypothyroidism"
+  },
+  {
+   "q": "A 78-year-old man with stable angina has newly diagnosed overt hypothyroidism (TSH 38 mIU/L, low free T4). What is the most appropriate starting levothyroxine dose?",
+   "options": [
+    "1.6 µg/kg/d",
+    "100 µg/d",
+    "150 µg/d",
+    "200 µg IV bolus",
+    "12.5–25 µg/d"
+   ],
+   "answer": 4,
+   "explain": "In the elderly, especially with coronary disease, start LT4 at 12.5–25 µg/day and increase similarly every 2–3 months. (A: Full dose risks worsening angina.) (B: For patients <60 without heart disease.) (C: Too high.) (D: For myxedema coma.) Source: Ch 0395, Special Treatment Considerations"
+  },
+  {
+   "q": "A 52-year-old woman's levothyroxine dose was increased from 75 to 100 µg daily. When should TSH be rechecked?",
+   "options": [
+    "In 6–8 weeks",
+    "In 3–5 days",
+    "In 2 weeks",
+    "In 1 year",
+    "Only if symptoms persist"
+   ],
+   "answer": 0,
+   "explain": "TSH responds gradually and should be measured about 6–8 weeks after starting or changing LT4. (B: Too early.) (C: Too early.) (D: Annual testing is for stable patients.) (E: TSH guides dosing.) Source: Ch 0395, Treatment: Clinical Hypothyroidism"
+  },
+  {
+   "q": "A 30-year-old woman with Hashimoto hypothyroidism on a stable dose of levothyroxine has a positive home pregnancy test at 5 weeks. What is the most appropriate immediate adjustment?",
+   "options": [
+    "No change until the second trimester",
+    "Reduce the dose by 25%",
+    "Increase to nine doses per week and check thyroid function now",
+    "Switch to liothyronine",
+    "Stop levothyroxine because maternal TPO antibodies affect the fetus"
+   ],
+   "answer": 2,
+   "explain": "Increase LT4 from once daily to nine doses per week as soon as pregnancy is confirmed. Check thyroid function immediately, then every 4 weeks in the first half of pregnancy. (A: Requirements rise early.) (B: Requirements increase.) (D: No role.) (E: TPO antibodies don't affect the fetal thyroid, and LT4 must continue.) Source: Ch 0395, Special Treatment Considerations"
+  },
+  {
+   "q": "A 40-year-old man of normal weight takes 225 µg of levothyroxine daily. TSH fluctuates between visits and is now 14 mIU/L, while free T4 is in the upper-normal range. Celiac serology is negative, and he takes no interacting drugs. Which explanation is most likely?",
+   "options": [
+    "TSH-secreting pituitary adenoma",
+    "Variable adherence, with tablets taken just before testing",
+    "Thyroid hormone resistance",
+    "Central hypothyroidism",
+    "Laboratory error"
+   ],
+   "answer": 1,
+   "explain": "An elevated TSH on ≥200 µg in a normal-weight patient, with fluctuating TSH and normal or high FT4, suggests poor adherence. A few days of pills normalizes T4 but not TSH. (A: The pattern mimics inappropriate TSH secretion, but adherence is far more likely.) (C: Less likely than nonadherence.) (D: TSH would not be elevated like this.) (E: Fluctuating results fit adherence.) Source: Ch 0395, Treatment: Clinical Hypothyroidism"
+  },
+  {
+   "q": "A 50-year-old woman has panhypopituitarism after surgery for a nonfunctioning pituitary macroadenoma and is on levothyroxine. Which parameter should guide her dose?",
+   "options": [
+    "TSH in the lower half of normal",
+    "TSH in the upper half of normal",
+    "Free T3",
+    "Reverse T3",
+    "Free T4 in the upper half of the reference range"
+   ],
+   "answer": 4,
+   "explain": "In central hypothyroidism, TSH can't be used to monitor therapy. Maintain free T4 in the upper half of the reference interval. (A: TSH is unreliable in central disease.) (B: TSH is unreliable in central disease.) (C: Not used.) (D: Not used.) Source: Ch 0395, Other Causes of Hypothyroidism"
+  },
+  {
+   "q": "An 82-year-old woman is brought in obtunded and is found to have hypothermia, bradycardia, hypercapnia and hyponatremia. She stopped taking levothyroxine months ago and recently started a sedative. Besides IV levothyroxine and ventilatory support, which medication should be given?",
+   "options": [
+    "Hypotonic saline infusion",
+    "IV hydrocortisone 50 mg every 6 hours",
+    "IV propranolol",
+    "Lorazepam for agitation",
+    "IV furosemide"
+   ],
+   "answer": 1,
+   "explain": "In myxedema coma, give parenteral hydrocortisone (50 mg every 6 h) because adrenal reserve is impaired. (A: Hypotonic fluids worsen water retention and hyponatremia.) (C: Bradycardic, hypothermic patient.) (D: Sedatives should be avoided.) (E: Not indicated.) Source: Ch 0395, Myxedema Coma"
+  },
+  {
+   "q": "In the patient in Question 10, her core temperature is 32°C. Which is the most appropriate warming strategy?",
+   "options": [
+    "Aggressive active external warming",
+    "Warm-water immersion",
+    "Space blankets to prevent further heat loss",
+    "Warmed peritoneal lavage",
+    "No measures needed"
+   ],
+   "answer": 2,
+   "explain": "External warming is indicated only if temperature is <30°C because it can cause cardiovascular collapse. Space blankets prevent further heat loss. (A: Only below 30°C.) (B: Risks cardiovascular collapse.) (D: Not indicated.) (E: Further heat loss should be prevented.) Source: Ch 0395, Myxedema Coma"
+  },
+  {
+   "q": "A 36-year-old woman was treated with radioactive iodine for Graves disease 8 weeks ago. She now feels fatigued. Which test best reflects her current thyroid function?",
+   "options": [
+    "Thyroglobulin",
+    "TSH",
+    "TPO antibodies",
+    "Free T4",
+    "Total T3 alone"
+   ],
+   "answer": 3,
+   "explain": "TSH stays suppressed for months after hyperthyroidism, so unbound T4 is a better measure of function after radioiodine. Transient hypothyroidism can occur in the first 3–4 months. (A: Not a function test.) (B: Remains suppressed.) (C: Markers of autoimmunity, not function.) (E: T3 measurement isn't helpful.) Source: Ch 0395, Other Causes of Hypothyroidism"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0396-hyperthyroidism-and-other-causes-of-thyrotoxicosis",
+ "name": "Hyperthyroidism and Other Causes of Thyrotoxicosis (Harrison Ch 396)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 396: Hyperthyroidism and Other Causes of Thyrotoxicosis.",
+ "chapter": "Endocrinology",
+ "flashcards": [
+  {
+   "front": "Thyrotoxicosis vs hyperthyroidism?",
+   "back": "Thyrotoxicosis = thyroid hormone excess; hyperthyroidism = excess thyroid gland function"
+  },
+  {
+   "front": "Most common cause of thyrotoxicosis?",
+   "back": "Graves disease (60–80%)"
+  },
+  {
+   "front": "Causes of thyrotoxicosis with low radioiodine uptake?",
+   "back": "Subacute/silent thyroiditis, factitious ingestion, iodine excess, struma ovarii, amiodarone type 2"
+  },
+  {
+   "front": "Mechanism of Graves hyperthyroidism?",
+   "back": "Thyroid-stimulating immunoglobulins (TSI/TRAb) activating TSH receptor"
+  },
+  {
+   "front": "Major environmental risk for Graves ophthalmopathy?",
+   "back": "Smoking"
+  },
+  {
+   "front": "Postpartum Graves risk?",
+   "back": "3-fold increase"
+  },
+  {
+   "front": "Drugs triggering Graves (immune reconstitution)?",
+   "back": "HAART, alemtuzumab, immune checkpoint inhibitors"
+  },
+  {
+   "front": "Classic thyrotoxicosis symptoms?",
+   "back": "Hyperactivity, heat intolerance, sweating, palpitations, weight loss with ↑appetite, diarrhea, oligomenorrhea"
+  },
+  {
+   "front": "Apathetic thyrotoxicosis?",
+   "back": "Elderly with mainly fatigue and weight loss; mistaken for depression"
+  },
+  {
+   "front": "Thyrotoxic periodic paralysis?",
+   "back": "Hypokalemic paralysis, especially Asian men; β-blocker until euthyroid"
+  },
+  {
+   "front": "AF reversion with treatment of thyrotoxicosis?",
+   "back": "Up to 75% revert to sinus without underlying heart disease"
+  },
+  {
+   "front": "Warfarin and digoxin in thyrotoxicosis?",
+   "back": "Lower warfarin dose; higher digoxin dose"
+  },
+  {
+   "front": "Calcium abnormality in thyrotoxicosis?",
+   "back": "Mild hypercalcemia up to 20%; hypercalciuria more common"
+  },
+  {
+   "front": "Graves goiter exam?",
+   "back": "Diffuse, 2–3× enlarged, firm, with bruit/thrill"
+  },
+  {
+   "front": "Eye sign in any thyrotoxicosis vs Graves-specific?",
+   "back": "Lid retraction/lag (sympathetic) any cause; proptosis, periorbital edema, diplopia Graves-specific"
+  },
+  {
+   "front": "Frequency of clinical Graves ophthalmopathy?",
+   "back": "About one-third (subclinical muscle enlargement in most)"
+  },
+  {
+   "front": "Euthyroid ophthalmopathy frequency?",
+   "back": "~10% occur without hyperthyroidism"
+  },
+  {
+   "front": "Most serious Graves eye complication?",
+   "back": "Optic nerve compression → papilledema, field defects, vision loss"
+  },
+  {
+   "front": "NO SPECS classes?",
+   "back": "0 none, 1 signs only, 2 soft tissue, 3 proptosis >22 mm, 4 EOM/diplopia, 5 cornea, 6 sight loss"
+  },
+  {
+   "front": "Thyroid dermopathy?",
+   "back": "Pretibial myxedema (<5%), indurated 'orange skin' plaques; almost always with moderate/severe eye disease"
+  },
+  {
+   "front": "Thyroid acropachy?",
+   "back": "Clubbing (<1%) — almost always with dermopathy; otherwise seek another cause"
+  },
+  {
+   "front": "Graves labs?",
+   "back": "Suppressed TSH, ↑free T4/T3 (T3 toxicosis 2–5%), TRAb+"
+  },
+  {
+   "front": "Tests to confirm Graves without classic features?",
+   "back": "TRAb, radionuclide uptake/scan (diffuse high), or color-flow Doppler"
+  },
+  {
+   "front": "Thyroglobulin in thyroiditis vs factitious?",
+   "back": "↑ in thyroiditis; low in factitious ingestion"
+  },
+  {
+   "front": "Thyrotoxicosis with normal/high TSH?",
+   "back": "TSH-secreting pituitary adenoma — ↑α-subunit, pituitary MRI"
+  },
+  {
+   "front": "Ophthalmopathy course?",
+   "back": "Worsens 3–6 months, plateau 12–18 months, partial improvement"
+  },
+  {
+   "front": "Therapies that do vs don't worsen Graves eye disease?",
+   "back": "RAI can worsen (esp. smokers); ATDs and surgery don't"
+  },
+  {
+   "front": "Thionamide mechanism?",
+   "back": "Inhibit TPO (organification); PTU also blocks T4→T3"
+  },
+  {
+   "front": "Indications for PTU?",
+   "back": "1st trimester pregnancy, thyroid storm, minor reactions to methimazole"
+  },
+  {
+   "front": "Methimazole initial dose?",
+   "back": "10–20 mg q12h, then once daily when euthyroid"
+  },
+  {
+   "front": "Monitoring ATD therapy?",
+   "back": "Review at 4–6 wk, titrate by free T4 (TSH stays suppressed months)"
+  },
+  {
+   "front": "Graves remission rate with ATDs?",
+   "back": "30–60% by 12–18 months"
+  },
+  {
+   "front": "Predictors of Graves relapse after ATDs?",
+   "back": "Young, male, smoker, allergy history, severe disease, large goiter, persistent TRAb"
+  },
+  {
+   "front": "Major ATD side effects?",
+   "back": "Agranulocytosis (<1%), hepatitis (PTU), cholestasis (methimazole), vasculitis — stop and never restart"
+  },
+  {
+   "front": "Sore throat/fever on ATD?",
+   "back": "Stop drug, urgent CBC; routine CBC monitoring not useful"
+  },
+  {
+   "front": "β-blocker in Graves?",
+   "back": "Propranolol 20–40 mg q6h or atenolol for adrenergic symptoms"
+  },
+  {
+   "front": "Preparation before RAI in elderly/cardiac patients?",
+   "back": "ATD ≥1 month + β-blocker to prevent thyrotoxic crisis"
+  },
+  {
+   "front": "When to stop methimazole before RAI?",
+   "back": "2–3 days before"
+  },
+  {
+   "front": "Why stop PTU longer before RAI?",
+   "back": "Prolonged radioprotective effect"
+  },
+  {
+   "front": "Radiation precautions after RAI?",
+   "back": "Avoid close prolonged contact with children/pregnant women 5–7 days"
+  },
+  {
+   "front": "Hypothyroidism after RAI?",
+   "back": "≥10–20% first year then ~5%/yr — annual TFTs"
+  },
+  {
+   "front": "Absolute contraindications to RAI?",
+   "back": "Pregnancy and breastfeeding (conceive safely 6 months after)"
+  },
+  {
+   "front": "RAI with mild ophthalmopathy?",
+   "back": "Prednisone 0.2–0.5 mg/kg tapered 6–12 wk; avoid RAI in active moderate–severe eye disease"
+  },
+  {
+   "front": "Preparation for thyroidectomy in Graves?",
+   "back": "ATDs to euthyroid then SSKI 1–2 drops TID ×10 days"
+  },
+  {
+   "front": "Thyroidectomy complications?",
+   "back": "Bleeding, laryngeal edema, hypoparathyroidism, recurrent laryngeal nerve damage"
+  },
+  {
+   "front": "ATD choice by trimester?",
+   "back": "PTU until 14–16 wk, then methimazole"
+  },
+  {
+   "front": "Methimazole embryopathy?",
+   "back": "Aplasia cutis, choanal atresia, tracheoesophageal fistula"
+  },
+  {
+   "front": "Maternal T4 target on ATDs in pregnancy?",
+   "back": "At or just above pregnancy reference range"
+  },
+  {
+   "front": "Signs of fetal thyrotoxicosis?",
+   "back": "Fetal HR >160, poor growth, fetal goiter, advanced bone age, high maternal TSI after 26 wk"
+  },
+  {
+   "front": "ATD in children?",
+   "back": "Methimazole (avoid PTU), ≥3 years titration"
+  },
+  {
+   "front": "Thyroid storm features?",
+   "back": "Fever, delirium, seizures, coma, vomiting, diarrhea, jaundice; mortality 4–17%"
+  },
+  {
+   "front": "Thyroid storm antithyroid drug?",
+   "back": "PTU 500–1000 mg load then 250 mg q4h (blocks T4→T3)"
+  },
+  {
+   "front": "Timing of iodide in thyroid storm?",
+   "back": "SSKI 5 drops q6h starting 1 h after thionamide"
+  },
+  {
+   "front": "Other thyroid storm therapies?",
+   "back": "Propranolol (or esmolol), hydrocortisone 300 mg then 100 mg q8h, cholestyramine, cooling, fluids, treat precipitant"
+  },
+  {
+   "front": "Active moderate–severe ophthalmopathy treatment?",
+   "back": "IV methylprednisolone weekly (preferred over oral) or teprotumumab (IGF-1R) for proptosis/diplopia"
+  },
+  {
+   "front": "Sight-threatening ophthalmopathy?",
+   "back": "IV methylprednisolone 500–1000 mg alternate days; orbital decompression if poor response at 2 wk"
+  },
+  {
+   "front": "Acute suppurative thyroiditis cause in children?",
+   "back": "Left piriform sinus (4th branchial pouch remnant)"
+  },
+  {
+   "front": "Subacute thyroiditis features?",
+   "back": "Post-viral, painful tender goiter, pain to jaw/ear, ↑ESR, RAIU <5%, antibodies negative"
+  },
+  {
+   "front": "Subacute thyroiditis phases?",
+   "back": "Thyrotoxic → hypothyroid → recovery over ~6 months; permanent hypothyroidism 15%"
+  },
+  {
+   "front": "Subacute thyroiditis treatment?",
+   "back": "High-dose aspirin/NSAIDs; prednisone 15–40 mg if inadequate; β-blocker; no ATDs"
+  },
+  {
+   "front": "Postpartum thyroiditis?",
+   "back": "Up to 5% of women 3–6 mo postpartum; painless, TPO+, normal ESR, low uptake; 3× in T1DM"
+  },
+  {
+   "front": "Silent thyroiditis treatment?",
+   "back": "No steroids; propranolol for symptoms; LT4 for hypothyroid phase withdrawn at 6–9 mo; annual follow-up"
+  },
+  {
+   "front": "Checkpoint inhibitor thyroiditis frequency?",
+   "back": "5–20%; routine TFT monitoring"
+  },
+  {
+   "front": "Riedel thyroiditis?",
+   "back": "Hard fixed painless goiter with compression, usually euthyroid; open biopsy; IgG4-related disease"
+  },
+  {
+   "front": "Most common sick euthyroid pattern?",
+   "back": "Low T3 with normal T4 and TSH; ↑reverse T3"
+  },
+  {
+   "front": "Low T4 in severe illness?",
+   "back": "Poor prognosis"
+  },
+  {
+   "front": "TSH that suggests true thyroid disease in ICU?",
+   "back": "Undetectable (<0.01 mIU/L)"
+  },
+  {
+   "front": "Sick euthyroid treatment?",
+   "back": "Monitor during recovery; no thyroid hormone unless evidence of hypothyroidism"
+  },
+  {
+   "front": "Amiodarone iodine content?",
+   "back": "39% by weight; iodine persists >6 months after stopping"
+  },
+  {
+   "front": "Amiodarone early TFT pattern?",
+   "back": "↑T4, ↓T3, ↑rT3, transient TSH rise"
+  },
+  {
+   "front": "Amiodarone hypothyroidism management?",
+   "back": "Continue amiodarone; add LT4; monitor TSH"
+  },
+  {
+   "front": "Type 1 vs type 2 AIT?",
+   "back": "Type 1: underlying MNG/Graves, iodine-driven, ↑Doppler flow; type 2: destructive thyroiditis, ↓flow"
+  },
+  {
+   "front": "Type 2 AIT treatment?",
+   "back": "Prednisone 40–60 mg/d"
+  },
+  {
+   "front": "Type 1 AIT treatment?",
+   "back": "High-dose ATDs (often ineffective), potassium perchlorate; thyroidectomy definitive"
+  },
+  {
+   "front": "Should amiodarone be stopped for AIT?",
+   "back": "No immediate benefit; decide based on arrhythmia"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 34-year-old woman has palpitations, heat intolerance and weight loss. TSH is suppressed and free T4 is elevated. She has no goiter or eye findings, and she is not pregnant. Which test is most appropriate to confirm Graves disease?",
+   "options": [
+    "Thyroid peroxidase antibodies",
+    "Thyroglobulin",
+    "Reverse T3",
+    "TSH receptor antibodies (TRAb)",
+    "Fine-needle aspiration"
+   ],
+   "answer": 3,
+   "explain": "TRAb measurement confirms Graves disease in thyrotoxic patients who lack the classic features. A radionuclide scan or color-flow Doppler are alternatives. (A: Also present in autoimmune hypothyroidism.) (B: Raised in thyroiditis and doesn't confirm Graves.) (C: Not diagnostic.) (E: Not indicated.) Source: Ch 0396, Differential Diagnosis"
+  },
+  {
+   "q": "A 41-year-old woman has 1 week of severe anterior neck pain radiating to her jaw, low-grade fever and palpitations. She had a viral upper respiratory infection 3 weeks ago. The thyroid is exquisitely tender. TSH is suppressed, free T4 is elevated, ESR is 88 mm/h, and 24-hour radioiodine uptake is 2%. Which is the most appropriate initial treatment?",
+   "options": [
+    "Methimazole",
+    "Radioactive iodine",
+    "Propylthiouracil",
+    "Thyroidectomy",
+    "High-dose aspirin or an NSAID, with a β-blocker for symptoms"
+   ],
+   "answer": 4,
+   "explain": "Subacute thyroiditis (tender goiter, high ESR, uptake <5%) is treated with large doses of aspirin or NSAIDs, with prednisone if inadequate. β-blockers help symptoms, and antithyroid drugs have no role. (A: ATDs have no role.) (B: Uptake is low and there's no hyperthyroidism to ablate.) (C: ATDs have no role.) (D: Not indicated.) Source: Ch 0396, Treatment: Subacute Thyroiditis"
+  },
+  {
+   "q": "A 29-year-old woman 4 months postpartum has palpitations and anxiety. Her thyroid is small and nontender. TSH is suppressed, free T4 is mildly elevated, TPO antibodies are positive, ESR is normal, and radioiodine uptake is low. What is the most appropriate management?",
+   "options": [
+    "Methimazole",
+    "Propranolol for symptoms and monitoring of thyroid function",
+    "Prednisone 40 mg daily",
+    "Radioactive iodine",
+    "Thyroidectomy"
+   ],
+   "answer": 1,
+   "explain": "Postpartum (silent) thyroiditis is painless, TPO+, with normal ESR and low uptake. Glucocorticoids aren't indicated, and severe symptoms are managed with brief propranolol. (A: No hyperthyroidism.) (C: Not indicated for silent thyroiditis.) (D: Uptake is low; also inappropriate.) (E: Not indicated.) Source: Ch 0396, Silent Thyroiditis"
+  },
+  {
+   "q": "A 38-year-old nurse has thyrotoxicosis with a suppressed TSH, an elevated free T4, low radioiodine uptake, no thyroid tenderness, a normal ESR and a very low serum thyroglobulin. Which is the most likely diagnosis?",
+   "options": [
+    "Silent thyroiditis",
+    "Graves disease",
+    "Exogenous (factitious) thyroid hormone ingestion",
+    "Struma ovarii",
+    "Toxic multinodular goiter"
+   ],
+   "answer": 2,
+   "explain": "Factitious thyrotoxicosis has low uptake. It is distinguished from destructive thyroiditis by low thyroglobulin, which is high in thyroiditis. (A: Thyroglobulin would be increased.) (B: High uptake.) (D: Uptake shown on whole-body scan, not low thyroglobulin.) (E: High focal uptake.) Source: Ch 0396, Other Causes of Thyrotoxicosis"
+  },
+  {
+   "q": "A 27-year-old woman taking methimazole for Graves disease for 6 weeks develops a sore throat and fever of 39°C. What is the most appropriate immediate step?",
+   "options": [
+    "Stop methimazole and obtain an urgent complete blood count",
+    "Continue methimazole and start amoxicillin",
+    "Switch to propylthiouracil without further testing",
+    "Reduce the methimazole dose by half",
+    "Continue methimazole; routine weekly CBCs would have detected agranulocytosis"
+   ],
+   "answer": 0,
+   "explain": "Sore throat, fever or mouth ulcers on an ATD require stopping the drug pending an urgent CBC to exclude agranulocytosis. Prospective CBC monitoring isn't useful because onset is abrupt. (B: Must stop the drug first.) (C: Agranulocytosis is a major reaction and can occur with either thionamide.) (D: Must stop the drug.) (E: Routine monitoring doesn't detect it.) Source: Ch 0396, Treatment: Graves' Disease"
+  },
+  {
+   "q": "A 30-year-old woman with active Graves disease needing antithyroid drug therapy is 7 weeks pregnant. Which is the most appropriate plan?",
+   "options": [
+    "Radioactive iodine now",
+    "Methimazole throughout pregnancy",
+    "Propylthiouracil until 14–16 weeks, then switch to methimazole",
+    "Propylthiouracil throughout pregnancy",
+    "Stop all therapy and monitor"
+   ],
+   "answer": 2,
+   "explain": "Use PTU until 14–16 weeks because of methimazole embryopathy (aplasia cutis, choanal atresia, TE fistula). Then convert to methimazole because of PTU hepatotoxicity. (A: Pregnancy is an absolute contraindication.) (B: First-trimester embryopathy risk.) (D: Hepatotoxicity.) (E: Active disease needs treatment.) Source: Ch 0396, Treatment: Graves' Disease (Pregnancy)"
+  },
+  {
+   "q": "A 45-year-old man with untreated Graves disease develops fever of 40°C, agitated delirium, atrial fibrillation at 160/min and jaundice after a pneumonia. Which sequence of thyroid-directed therapy is most appropriate?",
+   "options": [
+    "SSKI first, then propylthiouracil 1 hour later",
+    "Propylthiouracil first, then SSKI 1 hour later",
+    "Radioactive iodine immediately",
+    "Levothyroxine and propranolol",
+    "SSKI alone"
+   ],
+   "answer": 1,
+   "explain": "In thyroid storm, give high-dose PTU first. Give stable iodide 1 hour later so the thionamide blocks incorporation of the iodine into new hormone. (A: Iodide before thionamide supplies substrate for new hormone.) (C: Can precipitate storm.) (D: Levothyroxine is contraindicated.) (E: Iodide must follow a thionamide.) Source: Ch 0396, Thyroid Storm"
+  },
+  {
+   "q": "A 46-year-old woman who smokes has Graves hyperthyroidism and active moderate-to-severe ophthalmopathy with proptosis and diplopia. She relapsed after 18 months of methimazole and wants definitive therapy. Which option is most appropriate to avoid worsening her eye disease?",
+   "options": [
+    "Radioactive iodine without glucocorticoid cover",
+    "Radioactive iodine at a higher dose",
+    "Watchful waiting off all therapy",
+    "Potassium perchlorate",
+    "Total thyroidectomy after restoring euthyroidism"
+   ],
+   "answer": 4,
+   "explain": "RAI can worsen ophthalmopathy, especially in smokers, and should generally be avoided with active moderate–severe eye disease. ATDs and surgery don't adversely affect the eyes. (A: Risks worsening eye disease.) (B: Risks worsening eye disease.) (C: Active disease needs treatment.) (D: Used in type 1 AIT.) Source: Ch 0396, Treatment: Graves' Disease; Clinical Course"
+  },
+  {
+   "q": "A 55-year-old man with Graves ophthalmopathy develops decreased visual acuity and impaired color vision in his right eye. Which is the most appropriate immediate treatment?",
+   "options": [
+    "High-dose IV methylprednisolone",
+    "Artificial tears and prisms",
+    "Selenium supplementation",
+    "Radioactive iodine",
+    "Orbital radiotherapy alone"
+   ],
+   "answer": 0,
+   "explain": "Sight-threatening ophthalmopathy from optic nerve compression is an emergency needing immediate high-dose IV glucocorticoids (methylprednisolone 500–1000 mg). Use orbital decompression if the response is poor at 2 weeks. (B: For mild disease.) (C: For mild disease.) (D: May worsen eye disease.) (E: Efficacy unclear; reserved for steroid non-responders.) Source: Ch 0396, Ophthalmopathy treatment"
+  },
+  {
+   "q": "A 33-year-old woman with Graves disease will undergo total thyroidectomy. Which preoperative regimen is most appropriate?",
+   "options": [
+    "Surgery as soon as possible without preparation",
+    "Radioactive iodine 1 week before surgery",
+    "Antithyroid drug to euthyroidism, then potassium iodide for about 10 days",
+    "Potassium iodide alone for 3 months",
+    "Levothyroxine for 2 weeks before surgery"
+   ],
+   "answer": 2,
+   "explain": "Before thyroidectomy, control thyrotoxicosis with ATDs, then give SSKI (1–2 drops TID for 10 days) to prevent thyrotoxic crisis and reduce gland vascularity. (A: Risks thyroid storm.) (B: Not a preoperative preparation.) (D: Iodide alone isn't the regimen.) (E: Not indicated.) Source: Ch 0396, Treatment: Graves' Disease (Surgery)"
+  },
+  {
+   "q": "A 62-year-old man with Graves disease has been rendered euthyroid on methimazole before planned radioactive iodine. When should methimazole be stopped?",
+   "options": [
+    "On the day of radioiodine",
+    "2–3 days before radioiodine",
+    "6 weeks before radioiodine",
+    "It should be continued through radioiodine",
+    "6 months before radioiodine"
+   ],
+   "answer": 1,
+   "explain": "Stop methimazole 2–3 days before radioiodine for optimal uptake. It can be restarted several days afterward in those at risk. (A: Reduces uptake.) (C: Unnecessarily long.) (D: Reduces uptake.) (E: Unnecessarily long.) Source: Ch 0396, Treatment: Graves' Disease (Radioiodine)"
+  },
+  {
+   "q": "A 70-year-old man has taken amiodarone for 3 years and now has thyrotoxicosis. He has no prior thyroid disease. Color-flow Doppler shows decreased thyroid vascularity, and radioiodine uptake is absent. Which treatment is most appropriate?",
+   "options": [
+    "High-dose methimazole",
+    "Radioactive iodine",
+    "Potassium iodide",
+    "Prednisone 40–60 mg daily",
+    "Immediate discontinuation of amiodarone as the sole treatment"
+   ],
+   "answer": 3,
+   "explain": "Type 2 AIT is a destructive thyroiditis without prior thyroid disease. Doppler shows decreased vascularity, and it is treated with glucocorticoids (prednisone 40–60 mg/d). (A: Used in type 1 and often ineffective.) (B: Uptake is absent.) (C: Worsens iodine load.) (E: No immediate benefit because of amiodarone's long half-life.) Source: Ch 0396, Amiodarone Effects on Thyroid Function"
+  },
+  {
+   "q": "A 66-year-old woman in the ICU with septic shock has a low T3, normal free T4 and TSH of 0.3 mIU/L. She has no history of thyroid disease. What is the most appropriate management?",
+   "options": [
+    "Start levothyroxine",
+    "Start liothyronine",
+    "Start methimazole",
+    "Monitor thyroid function during recovery without thyroid hormone",
+    "Thyroid ultrasound"
+   ],
+   "answer": 3,
+   "explain": "Nonthyroidal illness commonly shows low T3 with normal T4 and TSH. Most authorities recommend monitoring during recovery without thyroid hormone. (A: Not indicated without evidence of hypothyroidism.) (B: Not indicated.) (C: No thyrotoxicosis.) (E: Not indicated.) Source: Ch 0396, Sick Euthyroid Syndrome"
+  },
+  {
+   "q": "A 39-year-old man has thyrotoxicosis, a diffuse goiter, elevated free T4 and T3, and a TSH of 3.1 mIU/L. Which is the most appropriate next step?",
+   "options": [
+    "Pituitary MRI and α-subunit measurement",
+    "Radioactive iodine",
+    "Methimazole and recheck in 6 weeks",
+    "TPO antibodies",
+    "Thyroid fine-needle aspiration"
+   ],
+   "answer": 0,
+   "explain": "A nonsuppressed TSH with high T4/T3 and diffuse goiter suggests a TSH-secreting pituitary adenoma. Elevated α-subunit and a tumor on MRI or CT support the diagnosis. (B: Doesn't address the cause.) (C: Delays diagnosis of a likely pituitary tumor.) (D: Doesn't explain the nonsuppressed TSH.) (E: Not indicated.) Source: Ch 0396, Other Causes of Thyrotoxicosis"
+  }
+ ]
+},
 ];
