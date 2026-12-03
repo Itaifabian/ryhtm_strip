@@ -36612,4 +36612,1328 @@ const HARRISON_TOPICS = [
   }
  ]
 },
+{
+ "id": "harrison-ch0350-acute-viral-hepatitis",
+ "name": "Acute Viral Hepatitis (Harrison Ch 350)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 350: Acute Viral Hepatitis.",
+ "chapter": "Gastroenterology",
+ "flashcards": [
+  {
+   "front": "Hepatitis viruses spread fecal-orally?",
+   "back": "HAV and HEV"
+  },
+  {
+   "front": "Only DNA hepatitis virus?",
+   "back": "HBV"
+  },
+  {
+   "front": "HDV requirement?",
+   "back": "HBsAg (HBV helper function)"
+  },
+  {
+   "front": "Chronicity after acute HBV in adults vs neonates?",
+   "back": "Adults 1–10% (95–99% self-limited); neonates ~90%"
+  },
+  {
+   "front": "Chronicity after acute HCV?",
+   "back": "~85%"
+  },
+  {
+   "front": "Hepatitis with high fulminant risk in pregnancy?",
+   "back": "Hepatitis E (10–20%)"
+  },
+  {
+   "front": "Mean incubation HAV / HBV / HCV / HEV?",
+   "back": "~30 d / 60–90 d / ~50 d / ~40 d"
+  },
+  {
+   "front": "Prodrome before jaundice?",
+   "back": "Anorexia, nausea, altered taste/smell, malaise, arthralgias; dark urine 1–5 d before"
+  },
+  {
+   "front": "Most important prognostic lab in acute hepatitis?",
+   "back": "Prothrombin time"
+  },
+  {
+   "front": "Do aminotransferase levels predict severity?",
+   "back": "No"
+  },
+  {
+   "front": "Five tests for acute hepatitis?",
+   "back": "HBsAg, IgM anti-HAV, IgM anti-HBc, anti-HCV, HCV RNA"
+  },
+  {
+   "front": "Acute HAV marker?",
+   "back": "IgM anti-HAV"
+  },
+  {
+   "front": "Acute HBV markers?",
+   "back": "HBsAg + IgM anti-HBc"
+  },
+  {
+   "front": "HBV window period marker?",
+   "back": "IgM anti-HBc alone"
+  },
+  {
+   "front": "Chronic HBV markers?",
+   "back": "HBsAg >6 months + IgG anti-HBc"
+  },
+  {
+   "front": "Markers of HBV replication/infectivity?",
+   "back": "HBeAg and HBV DNA"
+  },
+  {
+   "front": "Anti-HBs only?",
+   "back": "Vaccinated"
+  },
+  {
+   "front": "Anti-HBs + IgG anti-HBc?",
+   "back": "Recovered from infection"
+  },
+  {
+   "front": "Gold standard for HCV diagnosis?",
+   "back": "HCV RNA"
+  },
+  {
+   "front": "Anti-HCV positive, RNA negative?",
+   "back": "Cleared infection (no protection from reinfection)"
+  },
+  {
+   "front": "HDV co-infection vs superinfection serology?",
+   "back": "Co-infection: IgM anti-HBc; superinfection: IgG anti-HBc"
+  },
+  {
+   "front": "HDV superinfection course?",
+   "back": "Severe, becomes chronic, accelerates cirrhosis"
+  },
+  {
+   "front": "Negative HBV serology and HDV?",
+   "back": "Excludes HDV"
+  },
+  {
+   "front": "Cause of false-positive IgM anti-HAV/anti-HBc?",
+   "back": "High-titer rheumatoid factor"
+  },
+  {
+   "front": "HBV perinatal transmission by maternal HBeAg?",
+   "back": "90% if HBeAg+; 10–15% if anti-HBe+"
+  },
+  {
+   "front": "Breastfeeding with maternal HBV or HCV?",
+   "back": "Allowed"
+  },
+  {
+   "front": "Current HBV screening recommendation?",
+   "back": "Universal adult screening (CDC 2023)"
+  },
+  {
+   "front": "Current HCV screening recommendation?",
+   "back": "All adults 18–79 once, plus every pregnancy"
+  },
+  {
+   "front": "HBV testing before which therapies?",
+   "back": "Chemotherapy/immunosuppression, anti-TNF, rituximab"
+  },
+  {
+   "front": "HEV transmission in the West?",
+   "back": "Undercooked pork (zoonotic, genotypes 3/4)"
+  },
+  {
+   "front": "HBV serum sickness–like prodrome?",
+   "back": "Arthritis, rash, angioedema, low complement (5–10%)"
+  },
+  {
+   "front": "HBV extrahepatic diseases?",
+   "back": "Polyarteritis nodosa, membranous GN, cryoglobulinemia"
+  },
+  {
+   "front": "HCV extrahepatic diseases?",
+   "back": "Cryoglobulinemia, porphyria cutanea tarda, lichen planus, lymphoma"
+  },
+  {
+   "front": "Most common viral cause of fulminant hepatitis?",
+   "back": "HBV (>50%, often with HDV)"
+  },
+  {
+   "front": "Signs of fulminant hepatic failure?",
+   "back": "Encephalopathy, shrinking liver, rising bilirubin/PT with falling ALT"
+  },
+  {
+   "front": "Chronic HBV after acute illness defined by?",
+   "back": "HBsAg >6 months (HBeAg >3 months)"
+  },
+  {
+   "front": "Factors accelerating HCV progression?",
+   "back": "Alcohol, HIV, older age at infection, steatosis, HBV co-infection"
+  },
+  {
+   "front": "Gianotti-Crosti syndrome?",
+   "back": "Childhood HBV: papular acrodermatitis"
+  },
+  {
+   "front": "Alcohol hepatitis vs viral by aminotransferases?",
+   "back": "Alcohol: AST/ALT rarely >400 (usually <200)"
+  },
+  {
+   "front": "Glucocorticoids in acute viral hepatitis?",
+   "back": "No value; may increase HBV chronicity"
+  },
+  {
+   "front": "Antivirals in acute HBV?",
+   "back": "Only fulminant or protracted (>4 wk): entecavir/tenofovir"
+  },
+  {
+   "front": "Treatment of acute HCV?",
+   "back": "Start full 8–12-week DAA course immediately"
+  },
+  {
+   "front": "Ribavirin in pregnancy (HEV)?",
+   "back": "Contraindicated (teratogenic)"
+  },
+  {
+   "front": "Chronic HEV in transplant recipients?",
+   "back": "Reduce immunosuppression ± ribavirin"
+  },
+  {
+   "front": "Hepatitis A postexposure prophylaxis?",
+   "back": "Vaccine within 14 d (≥12 months); IG if <12 months or contraindicated"
+  },
+  {
+   "front": "HAV PEP in immunocompromised or chronic liver disease?",
+   "back": "Vaccine + IG"
+  },
+  {
+   "front": "Who doesn't need HAV PEP?",
+   "back": "Casual contacts (office, school)"
+  },
+  {
+   "front": "Hepatitis B birth dose timing?",
+   "back": "Within 12 hours"
+  },
+  {
+   "front": "Infant of HBsAg+ mother?",
+   "back": "HBIG + vaccine within 12 h"
+  },
+  {
+   "front": "Maternal HBV DNA threshold for tenofovir?",
+   "back": ">2 × 10^5 IU/mL (third trimester)"
+  },
+  {
+   "front": "HBV needlestick PEP in unvaccinated?",
+   "back": "HBIG 0.06 mL/kg + vaccine series"
+  },
+  {
+   "front": "Universal adult HBV vaccination ages?",
+   "back": "19–59 (≥60 if at risk)"
+  },
+  {
+   "front": "Two-dose HBV vaccine?",
+   "back": "Heplisav-B"
+  },
+  {
+   "front": "HBV boosters?",
+   "back": "Only dialysis (anti-HBs <10) or immunosuppressed"
+  },
+  {
+   "front": "Post-vaccination anti-HBs testing?",
+   "back": "Adults yes; infants no"
+  },
+  {
+   "front": "HCV prophylaxis?",
+   "back": "No vaccine; IG ineffective"
+  },
+  {
+   "front": "HCV sexual transmission in monogamous couples?",
+   "back": "~1%; barrier precautions not required"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 28-year-old man has 5 days of malaise, nausea and dark urine, then jaundice. ALT is 2400 U/L. Serology shows HBsAg positive, IgM anti-HBc positive, HBeAg positive and anti-HBs negative. What is the diagnosis?",
+   "options": [
+    "Chronic hepatitis B with high infectivity",
+    "Acute hepatitis B",
+    "Resolved hepatitis B",
+    "Vaccine immunity",
+    "HBeAg-negative chronic hepatitis B"
+   ],
+   "answer": 1,
+   "explain": "HBsAg with IgM anti-HBc indicates acute hepatitis B. HBeAg is invariably present early in acute infection, indicating high infectivity. (A: Chronic infection has IgG anti-HBc.) (C: Recovery means anti-HBs present and HBsAg absent.) (D: Vaccine immunity shows anti-HBs only.) (E: HBeAg is positive here.) Source: Ch 0350, Table 350-5; Laboratory Features"
+  },
+  {
+   "q": "A 34-year-old woman recovering from acute hepatitis has negative HBsAg, negative anti-HBs, and positive IgM anti-HBc. What is the most likely interpretation?",
+   "options": [
+    "Acute hepatitis B in the \"window period\"",
+    "Prior vaccination",
+    "Chronic inactive carrier",
+    "False-positive due to rheumatoid factor in all cases",
+    "Hepatitis D superinfection"
+   ],
+   "answer": 0,
+   "explain": "IgM anti-HBc alone, with HBsAg cleared and anti-HBs not yet detectable, is the \"window\" of acute hepatitis B. (B: Vaccine produces anti-HBs only.) (C: A carrier has HBsAg or IgG anti-HBc.) (D: Rheumatoid factor can cause false positives, but not \"in all cases.\") (E: Requires HBsAg.) Source: Ch 0350, Table 350-5"
+  },
+  {
+   "q": "A health care worker has HBsAg negative, anti-HBs positive, and anti-HBc negative. What does this indicate?",
+   "options": [
+    "Recovery from natural infection",
+    "Window period",
+    "Chronic infection",
+    "Immunity from vaccination",
+    "Occult HBV infection"
+   ],
+   "answer": 3,
+   "explain": "Anti-HBs is the only marker produced by HBsAg vaccine. Natural infection also produces anti-HBc. (A: Natural recovery includes anti-HBc.) (B: Window period has IgM anti-HBc.) (C: Chronic infection has HBsAg.) (E: Not suggested.) Source: Ch 0350, Table 350-5; Laboratory Features"
+  },
+  {
+   "q": "A 41-year-old man with known chronic hepatitis B (stable for years) has an abrupt severe hepatitis flare after a stay in a Mediterranean country, where he injected drugs. HBsAg is positive, IgG anti-HBc is positive, IgM anti-HBc is negative, and anti-HDV is positive. What is the diagnosis?",
+   "options": [
+    "HBV/HDV co-infection",
+    "Acute hepatitis A",
+    "Precore mutant",
+    "Resolution of hepatitis B",
+    "HDV superinfection of chronic HBV, likely to become chronic and progressive"
+   ],
+   "answer": 4,
+   "explain": "Anti-HDV with IgG (not IgM) anti-HBc indicates HDV superinfection of chronic HBV. It's typically severe, invariably becomes chronic, and accelerates cirrhosis. (A: Co-infection shows IgM anti-HBc.) (B: Serology doesn't support it.) (C: Doesn't explain anti-HDV.) (D: HBsAg persists.) Source: Ch 0350, Laboratory Features (HDV); Complications"
+  },
+  {
+   "q": "A 30-year-old nurse sustains a needlestick from a patient with chronic hepatitis C. Six weeks later her ALT is elevated and HCV RNA is detectable. What is the recommended management?",
+   "options": [
+    "Wait 6 months for spontaneous clearance before considering treatment",
+    "Immune globulin",
+    "Glucocorticoids",
+    "Start a full 8- to 12-week course of a first-line DAA regimen now",
+    "Interferon monotherapy"
+   ],
+   "answer": 3,
+   "explain": "With 95–100% effective DAAs, waiting for spontaneous clearance is no longer advised. Treat acute HCV with a full 8–12-week first-line course; needlestick seroconverters are a key group. (A: Waiting is no longer advised.) (B: IG is ineffective for HCV.) (C: Steroids are useless.) (E: Outdated.) Source: Ch 0350, Treatment: Acute Viral Hepatitis"
+  },
+  {
+   "q": "A pregnant woman at 32 weeks has chronic hepatitis B with HBeAg positive and HBV DNA of 8 × 10⁷ IU/mL. Besides HBIG and vaccine for the newborn within 12 hours of birth, what is recommended?",
+   "options": [
+    "Tenofovir during the third trimester",
+    "Cesarean delivery to prevent transmission",
+    "Avoid breastfeeding",
+    "Interferon therapy during pregnancy",
+    "No additional measures"
+   ],
+   "answer": 0,
+   "explain": "For mothers with HBV DNA >2 × 10⁵ IU/mL, a third-trimester nucleoside analogue (tenofovir) further reduces perinatal transmission on top of HBIG plus vaccine within 12 hours. (B: Not recommended in the chapter.) (C: Breastfeeding isn't contraindicated.) (D: Not recommended in pregnancy.) (E: Additional measures are indicated.) Source: Ch 0350, Prophylaxis (Hepatitis B); Epidemiology"
+  },
+  {
+   "q": "A 25-year-old unvaccinated man's roommate (same household) was just diagnosed with acute hepatitis A. He is healthy, and the exposure was 5 days ago. What is the recommended postexposure prophylaxis?",
+   "options": [
+    "No prophylaxis",
+    "Immune globulin only",
+    "Hepatitis A vaccine",
+    "Hepatitis B vaccine",
+    "Ribavirin"
+   ],
+   "answer": 2,
+   "explain": "Since 2020, hepatitis A vaccine (not IG) is recommended for postexposure prophylaxis in persons aged ≥12 months. Give it as soon as possible within 14 days for close contacts. (A: Close contacts need prophylaxis.) (B: IG is reserved for infants <12 months, vaccine contraindications, or added for immunocompromise or chronic liver disease.) (D: Not indicated.) (E: Not indicated.) Source: Ch 0350, Prophylaxis (Hepatitis A)"
+  },
+  {
+   "q": "A 26-year-old woman at 30 weeks' gestation who recently returned from rural India develops jaundice, encephalopathy and an INR of 3.1. HAV, HBV and HCV serologies are negative. Which virus is most likely, and what is the key therapeutic caveat?",
+   "options": [
+    "Hepatitis A; give immune globulin",
+    "Hepatitis E; ribavirin is contraindicated in pregnancy",
+    "Hepatitis C; start DAAs immediately",
+    "Hepatitis D; give HBIG",
+    "CMV; start ganciclovir"
+   ],
+   "answer": 1,
+   "explain": "Hepatitis E (waterborne, endemic in India) causes fulminant hepatitis in up to 10–20% of pregnant women. Ribavirin, reported for severe HEV, is teratogenic and contraindicated in pregnancy. (A: Serology is negative and the picture fits HEV.) (C: Serology is negative.) (D: Requires HBV.) (E: Less consistent.) Source: Ch 0350, Prognosis; Treatment"
+  },
+  {
+   "q": "A 52-year-old man has acute icteric hepatitis B. On day 30 his INR is 1.1, bilirubin is falling, and he feels better. Which therapy is indicated?",
+   "options": [
+    "Prednisone to speed recovery",
+    "Entecavir",
+    "Supportive care only, with follow-up to confirm HBsAg clearance",
+    "Liver transplant evaluation",
+    "Pegylated interferon"
+   ],
+   "answer": 2,
+   "explain": "Acute hepatitis B in healthy adults resolves in ~99%. Antivirals are reserved for fulminant or protracted (>4 weeks) severe disease, and steroids are harmful. Confirm HBsAg clearance. (A: Steroids may increase chronicity.) (B: Not indicated for mild disease.) (D: Not indicated.) (E: Not indicated.) Source: Ch 0350, Treatment; Complications"
+  },
+  {
+   "q": "A 45-year-old man has jaundice, an AST of 280 U/L and an ALT of 120 U/L, with heavy daily alcohol use for 10 years. Which feature best distinguishes this from acute viral hepatitis?",
+   "options": [
+    "Jaundice",
+    "Elevated bilirubin",
+    "Hepatomegaly",
+    "Fever",
+    "Aminotransferases rarely exceeding 400 IU/L, with heavy drinking history"
+   ],
+   "answer": 4,
+   "explain": "In alcohol-associated hepatitis, aminotransferases are usually not much above 200 and almost always below 400 IU/L, with heavy drinking (≥40 g/d women, ≥60 g/d men for ≥6 months). (A: Shared by both.) (B: Shared by both.) (C: Shared by both.) (D: Shared by both.) Source: Ch 0350, Differential Diagnosis"
+  },
+  {
+   "q": "An unvaccinated 35-year-old man sustains a needlestick from an HBsAg-positive patient. What is the recommended postexposure prophylaxis?",
+   "options": [
+    "Hepatitis B immune globulin (0.06 mL/kg) plus a full hepatitis B vaccine series",
+    "Vaccine series only, starting in 1 month",
+    "Tenofovir for 28 days only",
+    "Immune globulin (standard IG) only",
+    "No prophylaxis; test in 6 months"
+   ],
+   "answer": 0,
+   "explain": "For percutaneous exposure to HBsAg-positive blood in an unvaccinated person, give HBIG 0.06 mL/kg as soon as possible plus a full vaccine series starting within a week. (B: Delayed and lacks HBIG.) (C: Not the recommendation.) (D: Standard IG efficacy is unproven.) (E: Prophylaxis is indicated.) Source: Ch 0350, Prophylaxis (Hepatitis B)"
+  },
+  {
+   "q": "A 22-year-old woman's husband has chronic hepatitis C. They're monogamous. She asks about preventing sexual transmission. What is the most appropriate advice?",
+   "options": [
+    "Condoms at every encounter are mandatory",
+    "She should receive hepatitis C vaccine",
+    "She should take immune globulin",
+    "Sexual transmission in stable monogamous couples is rare (~1%), and barrier precautions aren't required; avoid sharing razors and toothbrushes",
+    "Avoid all intimate contact"
+   ],
+   "answer": 3,
+   "explain": "Sexual transmission of HCV between monogamous partners is about 1%, and barrier precautions aren't recommended. Avoid sharing razors, toothbrushes and nail clippers. (A: Condoms are for multiple partners or STIs.) (B: There is no HCV vaccine.) (C: IG is ineffective.) (E: Unnecessary.) Source: Ch 0350, Prophylaxis (Hepatitis C); Epidemiology"
+  },
+  {
+   "q": "A 58-year-old man with acute hepatitis B develops confusion. His liver is shrinking on serial exams, bilirubin is rising, and INR has climbed to 4.0 while ALT is falling. What is the most important step?",
+   "options": [
+    "High-dose glucocorticoids",
+    "Plasmapheresis as definitive therapy",
+    "Outpatient follow-up",
+    "Hepatitis A vaccine",
+    "ICU care with nucleoside analogue (entecavir or tenofovir) and urgent transfer for liver transplant evaluation"
+   ],
+   "answer": 4,
+   "explain": "A shrinking liver, rising bilirubin and PT with falling ALT, and encephalopathy indicate fulminant hepatic failure. Give intensive support, an oral nucleoside analogue for HBV, and refer for transplant. (A: Steroids are ineffective.) (B: Plasmapheresis is unproven.) (C: Unsafe.) (D: Irrelevant.) Source: Ch 0350, Complications; Treatment"
+  },
+  {
+   "q": "A 48-year-old man has anti-HCV positive with undetectable HCV RNA on two occasions. He has never been treated. What is the interpretation?",
+   "options": [
+    "Active chronic hepatitis C",
+    "Spontaneously cleared hepatitis C, not protected against reinfection",
+    "Acute hepatitis C requiring treatment",
+    "Vaccine immunity",
+    "HCV infection in the window period"
+   ],
+   "answer": 1,
+   "explain": "Anti-HCV without HCV RNA means spontaneous or treatment-induced recovery. Antibody doesn't protect against reinfection. (A: Requires RNA.) (C: Requires RNA.) (D: There is no vaccine.) (E: RNA appears before antibody.) Source: Ch 0350, Laboratory Features"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0352-chronic-hepatitis",
+ "name": "Chronic Hepatitis (Harrison Ch 352)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 352: Chronic Hepatitis.",
+ "chapter": "Gastroenterology",
+ "flashcards": [
+  {
+   "front": "Grade vs stage in chronic hepatitis?",
+   "back": "Grade = necroinflammation; stage = fibrosis (F4 cirrhosis)"
+  },
+  {
+   "front": "Most important risk factor for HBV cirrhosis/HCC?",
+   "back": "HBV DNA level"
+  },
+  {
+   "front": "Inactive HBV carrier definition?",
+   "back": "HBsAg+, HBeAg−/anti-HBe+, DNA ≤10^3 IU/mL, normal ALT"
+  },
+  {
+   "front": "Immune-tolerant HBV phase?",
+   "back": "HBeAg+, very high DNA, normal ALT, minimal injury (young, perinatal)"
+  },
+  {
+   "front": "HBeAg-negative chronic hepatitis B?",
+   "back": "Precore/core-promoter mutant: lower DNA, flares, progression"
+  },
+  {
+   "front": "Autoantibodies/hyperglobulinemia in chronic HBV?",
+   "back": "Absent (vs AIH)"
+  },
+  {
+   "front": "HBeAg+ treatment threshold (AASLD)?",
+   "back": "DNA >2×10^4 IU/mL and ALT >2× ULN"
+  },
+  {
+   "front": "HBeAg− treatment threshold (AASLD)?",
+   "back": "DNA >2×10^3 IU/mL and ALT >2× ULN"
+  },
+  {
+   "front": "Gray-zone HBV factors favoring treatment?",
+   "back": "Age >40, family hx cirrhosis/HCC, extrahepatic disease, significant fibrosis, prior treatment"
+  },
+  {
+   "front": "HBV with compensated cirrhosis?",
+   "back": "Treat if DNA detectable regardless of ALT; indefinitely"
+  },
+  {
+   "front": "First-line HBV drugs?",
+   "back": "Entecavir, tenofovir (TDF/TAF), PEG-IFN"
+  },
+  {
+   "front": "Entecavir in HIV/HBV?",
+   "back": "Never monotherapy (selects HIV resistance)"
+  },
+  {
+   "front": "Entecavir in lamivudine-resistant HBV?",
+   "back": "Not preferred (resistance) → tenofovir"
+  },
+  {
+   "front": "TDF toxicities?",
+   "back": "Proximal tubulopathy, phosphate wasting, ↓bone density"
+  },
+  {
+   "front": "When TAF over TDF?",
+   "back": "CrCl <50–60, osteoporosis, renal risk, age >60"
+  },
+  {
+   "front": "PEG-IFN contraindications in HBV?",
+   "back": "Cirrhosis/decompensation, transplant, immunosuppression, pregnancy"
+  },
+  {
+   "front": "When to stop oral therapy in HBeAg+ HBV?",
+   "back": "12 months after HBeAg seroconversion (noncirrhotic)"
+  },
+  {
+   "front": "Duration in HBeAg− HBV?",
+   "back": "Indefinite (until HBsAg loss)"
+  },
+  {
+   "front": "HBV drug of choice in pregnancy?",
+   "back": "Tenofovir"
+  },
+  {
+   "front": "HBV reactivation prevention before chemo?",
+   "back": "Screen HBsAg/anti-HBc; prophylaxis if HBsAg+"
+  },
+  {
+   "front": "HBsAg−/anti-HBc+ needing prophylaxis?",
+   "back": "Rituximab/B-cell depletion or stem cell transplant"
+  },
+  {
+   "front": "Highest-risk drugs for HBV reactivation?",
+   "back": "B-cell depleting agents, anthracyclines, moderate/high-dose steroids ≥4 wk"
+  },
+  {
+   "front": "Duration of prophylaxis after rituximab?",
+   "back": "12 months"
+  },
+  {
+   "front": "Prevent HBV recurrence after liver transplant?",
+   "back": "Short HBIG + lifelong entecavir/tenofovir"
+  },
+  {
+   "front": "Chronic HDV therapy?",
+   "back": "PEG-IFN; bulevirtide (EU)"
+  },
+  {
+   "front": "HCV chronicity and cirrhosis rate?",
+   "back": "~85% chronic; ~20–25% cirrhosis at 20 years"
+  },
+  {
+   "front": "Most important factor in HCV progression?",
+   "back": "Duration of infection (plus alcohol, age, HIV, obesity)"
+  },
+  {
+   "front": "Does HCV RNA level predict progression?",
+   "back": "No"
+  },
+  {
+   "front": "HCC rate in HCV cirrhosis?",
+   "back": "1–4% per year"
+  },
+  {
+   "front": "HCV-associated cryoglobulinemia complications?",
+   "back": "Vasculitis, MPGN, B-cell lymphoma"
+  },
+  {
+   "front": "Who should receive HCV treatment?",
+   "back": "Anyone with detectable HCV RNA (except short life expectancy)"
+  },
+  {
+   "front": "SVR12?",
+   "back": "Undetectable HCV RNA 12 weeks after therapy = cure"
+  },
+  {
+   "front": "Pre-DAA workup?",
+   "back": "HCV RNA, genotype, renal function, HBsAg/anti-HBc, HIV, fibrosis stage"
+  },
+  {
+   "front": "Why test HBV before DAAs?",
+   "back": "HBV reactivation during HCV therapy"
+  },
+  {
+   "front": "Simplified HCV regimens?",
+   "back": "Sofosbuvir-velpatasvir 12 wk or glecaprevir-pibrentasvir 8 wk"
+  },
+  {
+   "front": "HCV DAAs contraindicated in decompensated cirrhosis?",
+   "back": "Protease inhibitors (glecaprevir, grazoprevir, voxilaprevir)"
+  },
+  {
+   "front": "HCV regimen in decompensated cirrhosis?",
+   "back": "Sofosbuvir + NS5A (velpatasvir/ledipasvir) ± ribavirin"
+  },
+  {
+   "front": "Sofosbuvir interaction?",
+   "back": "Amiodarone (± β-blocker) → severe bradycardia"
+  },
+  {
+   "front": "HCV retreatment after DAA failure?",
+   "back": "Sofosbuvir-velpatasvir-voxilaprevir 12 wk"
+  },
+  {
+   "front": "Ribavirin toxicities?",
+   "back": "Hemolytic anemia, teratogenicity"
+  },
+  {
+   "front": "Follow-up after SVR with cirrhosis?",
+   "back": "HCC ultrasound every 6 months"
+  },
+  {
+   "front": "Active injection drug use and HCV treatment?",
+   "back": "Not a contraindication"
+  },
+  {
+   "front": "AIH demographics?",
+   "back": "Women ~75%; bimodal (<30, >60)"
+  },
+  {
+   "front": "Type 1 AIH antibodies?",
+   "back": "ANA (homogeneous) + anti-smooth muscle; anti-SLA (worse)"
+  },
+  {
+   "front": "Type 2 AIH antibody?",
+   "back": "Anti-LKM1 (CYP2D6); children, Mediterranean"
+  },
+  {
+   "front": "Hallmark lab in AIH?",
+   "back": "Polyclonal hypergammaglobulinemia (↑IgG)"
+  },
+  {
+   "front": "AIH biopsy?",
+   "back": "Interface hepatitis with plasma cells, rosettes"
+  },
+  {
+   "front": "Drug trigger for AIH?",
+   "back": "Minocycline"
+  },
+  {
+   "front": "AIH initial treatment?",
+   "back": "Prednisone, then add azathioprine (steroid-sparing)"
+  },
+  {
+   "front": "Budesonide in AIH?",
+   "back": "Mild disease without cirrhosis"
+  },
+  {
+   "front": "AIH response definition?",
+   "back": ">50% ALT reduction by 4 weeks"
+  },
+  {
+   "front": "AIH therapy duration?",
+   "back": "≥24 months after biochemical remission; relapse ≥50–80% after stopping"
+  },
+  {
+   "front": "AIH poor prognostic signs?",
+   "back": "Multilobular collapse; bilirubin not improving after 2 weeks → transplant evaluation"
+  },
+  {
+   "front": "Second-line AIH agents?",
+   "back": "MMF, 6-MP; refractory: tacrolimus, rituximab"
+  },
+  {
+   "front": "Chronic hepatitis in adolescent — exclude?",
+   "back": "Wilson disease (ceruloplasmin, copper)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 36-year-old man has had HBsAg positive for 2 years. He is HBeAg positive, HBV DNA is 6 × 10⁶ IU/mL, ALT is 3 times the upper limit of normal, and elastography shows moderate fibrosis without cirrhosis. What is the most appropriate management?",
+   "options": [
+    "Observation with ALT every 6 months",
+    "Lamivudine",
+    "Entecavir or tenofovir",
+    "Hepatitis B immune globulin",
+    "Liver transplant referral"
+   ],
+   "answer": 2,
+   "explain": "HBeAg-positive chronic hepatitis B with DNA >2 × 10⁴ IU/mL and ALT >2× ULN meets treatment criteria. First-line oral agents are entecavir and tenofovir, which are potent with a high barrier to resistance. (A: Treatment is indicated.) (B: Lamivudine has high resistance.) (D: Not therapy for chronic hepatitis B.) (E: Premature.) Source: Ch 0352, Table 352-4; Treatment of Chronic Hepatitis B"
+  },
+  {
+   "q": "A 29-year-old woman from Vietnam has HBsAg positive, HBeAg negative, anti-HBe positive, HBV DNA of 400 IU/mL, and normal ALT on repeated testing. Elastography is normal. What is the correct classification and management?",
+   "options": [
+    "HBeAg-negative chronic hepatitis; start tenofovir",
+    "Inactive carrier; no treatment, periodic monitoring",
+    "Immune-tolerant phase; start PEG-IFN",
+    "Acute hepatitis B; start entecavir",
+    "Resolved infection; no follow-up needed"
+   ],
+   "answer": 1,
+   "explain": "HBsAg positive, HBeAg negative/anti-HBe positive, DNA ≤10³ IU/mL and normal ALT define the inactive carrier. Treatment isn't necessary, but she needs monitoring. (A: DNA is too low for HBeAg-negative chronic hepatitis.) (C: Immune tolerance is HBeAg positive with high DNA.) (D: Not acute.) (E: HBsAg persists.) Source: Ch 0352, Chronic Hepatitis B; Table 352-4"
+  },
+  {
+   "q": "A 58-year-old man with compensated HBV cirrhosis has HBV DNA of 800 IU/mL and normal ALT. Which approach is recommended?",
+   "options": [
+    "Observe because ALT is normal",
+    "PEG-IFN for 48 weeks",
+    "Treat only if HBV DNA exceeds 2 × 10⁴ IU/mL",
+    "Oral entecavir or tenofovir, continued indefinitely",
+    "Interferon plus ribavirin"
+   ],
+   "answer": 3,
+   "explain": "In compensated cirrhosis, treat whenever HBV DNA is detectable, regardless of ALT, with indefinite oral therapy. (A: Cirrhosis requires treatment.) (B: PEG-IFN is contraindicated in cirrhosis.) (C: No DNA threshold applies in cirrhosis.) (E: Not appropriate.) Source: Ch 0352, Table 352-4; Cirrhosis"
+  },
+  {
+   "q": "A 62-year-old woman with lymphoma is scheduled to receive rituximab-based chemotherapy. Screening shows HBsAg negative, anti-HBc positive and anti-HBs positive, with undetectable HBV DNA. What is the most appropriate step?",
+   "options": [
+    "No action needed because she is HBsAg negative",
+    "Hepatitis B vaccination",
+    "Start entecavir or tenofovir prophylaxis during therapy and for 12 months after",
+    "Defer chemotherapy indefinitely",
+    "HBIG monthly"
+   ],
+   "answer": 2,
+   "explain": "HBsAg-negative/anti-HBc-positive patients receiving B-cell-depleting therapy are at high reactivation risk. Give antiviral prophylaxis, continued 12 months after rituximab. (A: Reactivation risk is high with rituximab.) (B: Not protective here.) (D: Unnecessary.) (E: Not recommended.) Source: Ch 0352, Immunosuppression"
+  },
+  {
+   "q": "A 45-year-old man has HIV and chronic hepatitis B, and is not yet on antiretrovirals. His physician plans to start entecavir alone for HBV. What is the problem?",
+   "options": [
+    "Entecavir is ineffective against HBV",
+    "Entecavir has anti-HIV activity, and monotherapy can select HIV resistance; treat both with a tenofovir-containing ART regimen",
+    "Entecavir causes lactic acidosis in all HIV patients",
+    "HIV patients shouldn't receive HBV treatment",
+    "Entecavir must be combined with PEG-IFN"
+   ],
+   "answer": 1,
+   "explain": "Entecavir has low-level anti-HIV activity and can't be used as monotherapy in HIV/HBV co-infection. Treat both, preferably with tenofovir (TAF) plus emtricitabine-based ART. (A: Incorrect.) (C: Incorrect.) (D: Incorrect.) (E: Incorrect.) Source: Ch 0352, Entecavir; HIV Co-infection"
+  },
+  {
+   "q": "A 52-year-old man with chronic hepatitis C (genotype 1a), no cirrhosis on elastography, HBsAg negative, and no prior treatment asks about therapy. ALT is normal. What is the most appropriate recommendation?",
+   "options": [
+    "No treatment because ALT is normal",
+    "PEG-IFN plus ribavirin for 48 weeks",
+    "Wait until cirrhosis develops",
+    "Liver biopsy before any treatment decision",
+    "A pangenotypic DAA regimen such as glecaprevir-pibrentasvir for 8 weeks or sofosbuvir-velpatasvir for 12 weeks"
+   ],
+   "answer": 4,
+   "explain": "Everyone with detectable HCV RNA should be treated, including those with normal ALT. Simplified pangenotypic regimens (sofosbuvir-velpatasvir 12 weeks or glecaprevir-pibrentasvir 8 weeks) suit noncirrhotic, treatment-naïve, HBsAg-negative patients. (A: Normal ALT doesn't exclude treatment.) (B: Outdated.) (C: Delaying misses prevention.) (D: Noninvasive fibrosis assessment suffices.) Source: Ch 0352, Indications for Antiviral Therapy; Treatment Recommendations"
+  },
+  {
+   "q": "A 60-year-old woman with HCV and decompensated cirrhosis (ascites, encephalopathy) is being considered for DAA therapy. Which regimen is contraindicated?",
+   "options": [
+    "Glecaprevir-pibrentasvir",
+    "Sofosbuvir-velpatasvir with ribavirin",
+    "Sofosbuvir-ledipasvir with ribavirin",
+    "Sofosbuvir-velpatasvir for 24 weeks if ribavirin-ineligible",
+    "Referral to a transplant center"
+   ],
+   "answer": 0,
+   "explain": "Protease-inhibitor-containing regimens (glecaprevir, grazoprevir, voxilaprevir) can cause hepatic decompensation and are contraindicated in decompensated cirrhosis. Sofosbuvir plus an NS5A inhibitor ± ribavirin is used instead. (B: Appropriate options.) (C: Appropriate options.) (D: Appropriate options.) (E: Appropriate options.) Source: Ch 0352, Decompensated Cirrhosis; Choosing Among Treatment Options"
+  },
+  {
+   "q": "A 67-year-old man on amiodarone and metoprolol for atrial fibrillation has chronic HCV. Which DAA component carries a risk of serious bradycardia with his medications?",
+   "options": [
+    "Glecaprevir",
+    "Elbasvir",
+    "Sofosbuvir",
+    "Pibrentasvir",
+    "Grazoprevir"
+   ],
+   "answer": 2,
+   "explain": "Sofosbuvir-containing regimens aren't recommended with amiodarone, especially combined with β-blockers, because of serious bradycardia. (A: Not the cited interaction.) (B: Not the cited interaction.) (D: Not the cited interaction.) (E: Not the cited interaction.) Source: Ch 0352, Indications for Antiviral Therapy"
+  },
+  {
+   "q": "A 55-year-old man with HCV cirrhosis achieved SVR12 after sofosbuvir-velpatasvir. What follow-up is recommended?",
+   "options": [
+    "No further follow-up; he's cured",
+    "Repeat HCV RNA monthly for life",
+    "Liver biopsy annually",
+    "Continued HCC surveillance with ultrasound every 6 months",
+    "Lifelong ribavirin"
+   ],
+   "answer": 3,
+   "explain": "SVR greatly reduces but doesn't eliminate HCC risk in patients with cirrhosis or advanced fibrosis. Twice-yearly imaging surveillance continues. (A: Surveillance is still needed.) (B: Not needed.) (C: Not needed.) (E: Not indicated.) Source: Ch 0352, Treatment Recommendations"
+  },
+  {
+   "q": "A 24-year-old woman has fatigue, ALT of 640 U/L, IgG of 3.1 g/dL, ANA 1:640 (homogeneous) and positive anti-smooth muscle antibody. Viral serologies are negative and she drinks no alcohol. Biopsy shows interface hepatitis with plasma cells. What is the most appropriate initial treatment?",
+   "options": [
+    "Prednisone, followed by azathioprine as a steroid-sparing agent",
+    "Ursodeoxycholic acid",
+    "Entecavir",
+    "Observation",
+    "Liver transplant immediately"
+   ],
+   "answer": 0,
+   "explain": "Type 1 AIH (young woman, high IgG, homogeneous ANA, ASMA, interface hepatitis with plasma cells) is treated with glucocorticoids, adding azathioprine as a steroid-sparing maintenance agent. (B: For PBC.) (C: For HBV.) (D: Untreated severe AIH carries high mortality.) (E: Reserved for treatment failure or fulminant disease.) Source: Ch 0352, Treatment: Autoimmune Hepatitis"
+  },
+  {
+   "q": "Before adding azathioprine for the patient in Question 10, which test is recommended?",
+   "options": [
+    "G6PD activity",
+    "HLA-B*5701",
+    "Antimitochondrial antibody",
+    "Serum ceruloplasmin",
+    "Thiopurine methyltransferase activity"
+   ],
+   "answer": 4,
+   "explain": "Check TPMT activity before starting azathioprine, typically 7–14 days after steroids. (A: Unrelated.) (B: Unrelated.) (C: For PBC.) (D: For Wilson disease.) Source: Ch 0352, Treatment: Autoimmune Hepatitis"
+  },
+  {
+   "q": "A 30-year-old woman has been in biochemical remission from autoimmune hepatitis for 30 months on azathioprine and low-dose prednisone. She wants to stop all medications. What is the most accurate counseling?",
+   "options": [
+    "Relapse is rare after 2 years of remission",
+    "Relapse occurs in at least 50–80% after stopping, so most patients need indefinite maintenance",
+    "She can stop and never needs monitoring",
+    "Stopping is contraindicated in all cases",
+    "She should switch to entecavir"
+   ],
+   "answer": 1,
+   "explain": "After stopping, relapse occurs in at least 50% (81% at 3 years in one study), and most patients need indefinite maintenance. Each relapse raises cirrhosis risk. (A: Relapse is common.) (C: Monitoring is required.) (D: A trial off therapy is possible but often fails.) (E: Not applicable.) Source: Ch 0352, Treatment: Autoimmune Hepatitis"
+  },
+  {
+   "q": "A 16-year-old boy has chronic hepatitis with elevated aminotransferases, negative viral serologies, and a borderline-positive ANA. Mild tremor is noted. Which test is most important to exclude a key alternative diagnosis?",
+   "options": [
+    "Anti-LKM1",
+    "α-fetoprotein",
+    "Antimitochondrial antibody",
+    "Serum ceruloplasmin with serum and urinary copper",
+    "Ferritin"
+   ],
+   "answer": 3,
+   "explain": "In adolescents, Wilson disease can present as chronic hepatitis before Kayser-Fleischer rings or neurologic signs develop. Check ceruloplasmin and serum and urine copper (± liver copper). (A: Doesn't exclude Wilson disease.) (B: Doesn't exclude Wilson disease.) (C: Doesn't exclude Wilson disease.) (E: Doesn't exclude Wilson disease.) Source: Ch 0352, Differential Diagnosis (AIH)"
+  },
+  {
+   "q": "A 31-year-old woman with chronic hepatitis B (HBeAg positive, HBV DNA 3 × 10⁷ IU/mL, elevated ALT) wants to become pregnant soon. Which antiviral is preferred?",
+   "options": [
+    "Tenofovir",
+    "PEG-IFN",
+    "Entecavir",
+    "Adefovir",
+    "Telbivudine as first line"
+   ],
+   "answer": 0,
+   "explain": "Tenofovir is the drug of choice for HBV in pregnancy. Interferons should be avoided, and data on entecavir are lacking. (B: Avoid in pregnancy.) (C: Pregnancy data are lacking.) (D: Possible miscarriage risk.) (E: Not first line.) Source: Ch 0352, Pregnancy (HBV)"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0353-alcohol-associated-liver-disease",
+ "name": "Alcohol-Associated Liver Disease (Harrison Ch 353)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 353: Alcohol-Associated Liver Disease.",
+ "chapter": "Gastroenterology",
+ "flashcards": [
+  {
+   "front": "Unhealthy drinking definition?",
+   "back": "≥2 drinks/day women, ≥3/day men (1 drink ≈ 14 g)"
+  },
+  {
+   "front": "Binge drinking definition?",
+   "back": "≥4 drinks (women) / ≥5 (men) per occasion"
+  },
+  {
+   "front": "Fraction of heavy drinkers developing cirrhosis?",
+   "back": "10–20%"
+  },
+  {
+   "front": "Risk factors for ALD progression?",
+   "back": "Dose, binge/no meals, female sex, smoking, obesity/MASLD, viral hepatitis, PNPLA3"
+  },
+  {
+   "front": "Protective genetic variant for ALD?",
+   "back": "HSD17B13"
+  },
+  {
+   "front": "Leading indication for liver transplant in the US?",
+   "back": "Alcohol-associated liver disease"
+  },
+  {
+   "front": "Alcohol flushing in East Asians?",
+   "back": "ALDH2 deficiency (acetaldehyde accumulation)"
+  },
+  {
+   "front": "Alcohol hepatitis criteria?",
+   "back": "Heavy drinking >6 months, <60 d abstinence, rapid jaundice (bili >3)"
+  },
+  {
+   "front": "Aminotransferases in alcohol hepatitis?",
+   "back": "<400 IU/L, AST/ALT >1.5"
+  },
+  {
+   "front": "Labs atypical for alcohol hepatitis?",
+   "back": "AST <50 or >400, AST/ALT <1.5 → consider biopsy"
+  },
+  {
+   "front": "Typical ALD lab pattern?",
+   "back": "AST/ALT >1, AST rarely >300, ↑GGT"
+  },
+  {
+   "front": "ALD histology?",
+   "back": "Zone 3 macrovesicular steatosis, ballooning, Mallory-Denk bodies, chicken-wire fibrosis"
+  },
+  {
+   "front": "Elastography thresholds in ALD?",
+   "back": "<6 kPa normal; >8 ≥F3; >12.5 cirrhosis"
+  },
+  {
+   "front": "Alcohol use screening tool?",
+   "back": "AUDIT"
+  },
+  {
+   "front": "Workup in suspected alcohol hepatitis?",
+   "back": "Imaging (biliary obstruction, HCC), exclude viral/Wilson/AIH, infection screen"
+  },
+  {
+   "front": "Infection rate at admission in severe AH?",
+   "back": "12–26%"
+  },
+  {
+   "front": "Maddrey discriminant function?",
+   "back": "4.6 × (PT − control) + bilirubin"
+  },
+  {
+   "front": "Severe alcohol hepatitis threshold?",
+   "back": "MDF ≥32 or MELD >20"
+  },
+  {
+   "front": "Severe AH treatment?",
+   "back": "Prednisolone 40 mg/day × 4 weeks"
+  },
+  {
+   "front": "Steroid survival benefit in AH?",
+   "back": "28-day survival, not 6-month"
+  },
+  {
+   "front": "Steroid contraindications in AH?",
+   "back": "Uncontrolled infection, AKI/HRS, GI bleeding, HCC, pancreatitis, TB, HIV, shock"
+  },
+  {
+   "front": "Lille score nonresponse?",
+   "back": "≥0.45 at day 7 → stop steroids"
+  },
+  {
+   "front": "Steroid nonresponders in AH?",
+   "back": "Early transplant (selected) or palliative care"
+  },
+  {
+   "front": "Nutrition in alcohol hepatitis?",
+   "back": "Enteral 35–40 kcal/kg; zinc, thiamine, vitamin K"
+  },
+  {
+   "front": "Volume expansion in AH?",
+   "back": "IV albumin"
+  },
+  {
+   "front": "Most effective ALD therapy?",
+   "back": "Abstinence (steatosis/steatohepatitis reversible)"
+  },
+  {
+   "front": "Cirrhosis surveillance in ALD?",
+   "back": "Ultrasound ± AFP every 6 months; EGD for varices"
+  },
+  {
+   "front": "Long-term AH prognosis depends on?",
+   "back": "Abstinence and underlying cirrhosis"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 46-year-old man who drinks about 10 beers daily has 3 weeks of progressive jaundice, fever and tender hepatomegaly. His last drink was 4 days ago. AST is 210 U/L, ALT 95 U/L, bilirubin 14 mg/dL, and PT is 9 seconds above control. Maddrey discriminant function is about 55, and infection workup is negative. What is the most appropriate treatment?",
+   "options": [
+    "Prednisolone 40 mg daily for 28 days, with nutritional support",
+    "Pentoxifylline alone",
+    "Liver transplant immediately without a steroid trial",
+    "Observation only",
+    "Infliximab"
+   ],
+   "answer": 0,
+   "explain": "Severe alcohol-associated hepatitis (MDF ≥32 or MELD >20) without contraindications benefits from prednisolone 40 mg/day for 4 weeks, which improves 28-day survival. Give nutritional support too. (B: Not the recommended therapy.) (C: Transplant is for steroid nonresponders.) (D: Inadequate.) (E: Not recommended.) Source: Ch 0353, Treatment"
+  },
+  {
+   "q": "The patient in Question 1 has a Lille score of 0.62 after 7 days of prednisolone. What is the most appropriate next step?",
+   "options": [
+    "Double the prednisolone dose",
+    "Continue prednisolone for a total of 3 months",
+    "Add azathioprine",
+    "Stop glucocorticoids, and consider early transplant evaluation if he is a highly selected candidate (otherwise supportive/palliative care)",
+    "Start entecavir"
+   ],
+   "answer": 3,
+   "explain": "A Lille score ≥0.45 at day 7 identifies nonresponders, in whom steroids should stop. Early transplant may be considered in highly selected patients; otherwise give supportive or palliative care. (A: No benefit and adds infection risk.) (B: No benefit and adds infection risk.) (C: Not indicated.) (E: Not indicated.) Source: Ch 0353, Treatment"
+  },
+  {
+   "q": "A 52-year-old woman with suspected severe alcohol-associated hepatitis (MDF 48) has fever, positive blood cultures with *E. coli*, and AKI from hepatorenal physiology. What is the most appropriate approach regarding glucocorticoids?",
+   "options": [
+    "Start prednisolone immediately",
+    "Withhold glucocorticoids until infection is controlled, and treat infection and AKI first",
+    "Give high-dose methylprednisolone 1 g IV",
+    "Glucocorticoids are contraindicated forever",
+    "Give budesonide instead"
+   ],
+   "answer": 1,
+   "explain": "Uncontrolled infection or sepsis and AKI/hepatorenal syndrome are contraindications to glucocorticoids. Steroids can be used once infection is controlled. (A: Contraindicated now.) (C: Contraindicated now.) (D: Steroids can be used once infection is controlled.) (E: Not appropriate.) Source: Ch 0353, Treatment"
+  },
+  {
+   "q": "A 50-year-old man with heavy alcohol use has jaundice. His AST is 1,850 U/L and ALT 2,100 U/L after a recent episode of hypotension from a GI bleed. Which statement is most accurate?",
+   "options": [
+    "This is typical alcohol-associated hepatitis",
+    "Start prednisolone immediately",
+    "AST/ALT >1 confirms alcohol as the cause",
+    "Aminotransferases >400 IU/L are atypical for alcohol-associated hepatitis; consider ischemic hepatitis or another cause (biopsy if needed)",
+    "Transjugular biopsy is never indicated"
+   ],
+   "answer": 3,
+   "explain": "In alcohol-associated hepatitis, AST and ALT don't exceed 400 IU/L. Very high levels after hypotension suggest ischemic hepatitis; transjugular biopsy is recommended when confounders exist. (A: Doesn't fit.) (B: Doesn't fit.) (C: Doesn't fit.) (E: Biopsy is recommended with confounders.) Source: Ch 0353, Laboratory Findings; Diagnosis"
+  },
+  {
+   "q": "Which laboratory pattern is most typical of alcohol-associated steatohepatitis?",
+   "options": [
+    "AST/ALT ratio >1, AST rarely above 300 IU/L, elevated GGT",
+    "ALT 2,000 IU/L with ALT > AST",
+    "Isolated alkaline phosphatase elevation",
+    "Indirect hyperbilirubinemia only",
+    "Low GGT"
+   ],
+   "answer": 0,
+   "explain": "Alcohol-associated steatohepatitis typically shows AST/ALT >1, AST rarely above 300, and elevated GGT. (B: Suggests viral, toxic or ischemic injury.) (C: Not typical.) (D: Not typical.) (E: GGT is elevated.) Source: Ch 0353, Laboratory Findings"
+  },
+  {
+   "q": "A 44-year-old woman drinks 3 glasses of wine daily, smokes, and has obesity. Which factor does NOT increase her risk of progression to alcohol-associated cirrhosis?",
+   "options": [
+    "Female sex",
+    "Smoking",
+    "Obesity",
+    "Binge drinking without meals",
+    "HSD17B13 loss-of-function variant"
+   ],
+   "answer": 4,
+   "explain": "HSD17B13 variants are associated with reduced ALD risk. Female sex, smoking, obesity/MASLD and binge drinking without meals all increase progression. (A: Increases risk.) (B: Increases risk.) (C: Increases risk.) (D: Increases risk.) Source: Ch 0353, Risk Factors; Table 353-1"
+  },
+  {
+   "q": "A 58-year-old man has alcohol-associated cirrhosis and has been abstinent for 1 year. He is compensated. Which surveillance is recommended?",
+   "options": [
+    "Liver biopsy every year",
+    "CT every 3 years",
+    "Ultrasound with or without AFP every 6 months, plus screening endoscopy for varices",
+    "No surveillance once abstinent",
+    "AFP alone yearly"
+   ],
+   "answer": 2,
+   "explain": "Cirrhosis requires HCC surveillance (ultrasound ± AFP every 6 months) and endoscopic variceal screening, regardless of abstinence. (A: Not recommended.) (B: Not recommended.) (D: Surveillance continues after abstinence.) (E: Not recommended.) Source: Ch 0353, Treatment"
+  },
+  {
+   "q": "A 40-year-old man has heavy daily drinking for 15 years. Ultrasound shows steatosis, and elastography is 5.2 kPa. What is the most important intervention?",
+   "options": [
+    "Pioglitazone",
+    "Obeticholic acid",
+    "Liver transplant evaluation",
+    "Glucocorticoids",
+    "Sustained alcohol abstinence, with treatment of alcohol use disorder"
+   ],
+   "answer": 4,
+   "explain": "Prolonged abstinence is the most effective therapy, and steatosis and steatohepatitis are reversible. No drugs are approved. (A: Not recommended.) (B: Not recommended.) (C: Not indicated without advanced disease.) (D: Not indicated without severe AH.) Source: Ch 0353, Treatment"
+  },
+  {
+   "q": "In a hospitalized patient with alcohol-associated hepatitis and poor oral intake, which nutritional plan is recommended?",
+   "options": [
+    "Protein restriction to prevent encephalopathy",
+    "Enteral nutrition of 35–40 kcal/kg/day, with zinc, thiamine and vitamin K",
+    "Nothing by mouth for 1 week",
+    "IV dextrose alone",
+    "Iron supplementation for all"
+   ],
+   "answer": 1,
+   "explain": "Enteral nutrition of 35–40 kcal/kg with zinc, thiamine (B1) and vitamin K supplementation is recommended in alcohol-associated hepatitis. (A: Harmful.) (C: Harmful.) (D: Inadequate.) (E: Not recommended.) Source: Ch 0353, Treatment"
+  },
+  {
+   "q": "A 47-year-old East Asian woman reports facial flushing, nausea and palpitations after small amounts of alcohol. What is the mechanism?",
+   "options": [
+    "Alcohol dehydrogenase deficiency",
+    "CYP2E1 induction",
+    "Inherited ALDH2 deficiency causing acetaldehyde accumulation",
+    "Histamine release from mast cells",
+    "PNPLA3 variant"
+   ],
+   "answer": 2,
+   "explain": "Inherited ALDH2 deficiency, common in Asian populations, causes acetaldehyde accumulation, producing flushing and nausea. (A: Not the mechanism.) (B: Not the mechanism.) (D: Not the mechanism.) (E: Not the mechanism.) Source: Ch 0353, Pathogenesis"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0354-metabolic-dysfunction-associated-steatotic-liver-disease",
+ "name": "Metabolic Dysfunction–Associated Steatotic Liver Disease (Harrison Ch 354)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 354: Metabolic Dysfunction–Associated Steatotic Liver Disease.",
+ "chapter": "Gastroenterology",
+ "flashcards": [
+  {
+   "front": "MASLD definition?",
+   "back": "Steatosis + ≥1 cardiometabolic risk factor + alcohol <20 g/d women, <30 g/d men"
+  },
+  {
+   "front": "MetALD alcohol range?",
+   "back": "20–50 g/d women, 30–60 g/d men with metabolic risk"
+  },
+  {
+   "front": "MASLD prevalence in US adults?",
+   "back": "25–30%"
+  },
+  {
+   "front": "Fibrosis progression in steatosis vs MASH?",
+   "back": "1 stage/14 years vs 1 stage/7 years"
+  },
+  {
+   "front": "Main predictor of liver outcomes in MASLD?",
+   "back": "Fibrosis stage"
+  },
+  {
+   "front": "At-risk MASH?",
+   "back": "MASH with ≥F2 fibrosis"
+  },
+  {
+   "front": "Strongest risk factor for MASLD and fibrosis?",
+   "back": "Type 2 diabetes"
+  },
+  {
+   "front": "MASLD and diabetes relationship?",
+   "back": "Bidirectional; screen MASLD patients for T2DM"
+  },
+  {
+   "front": "Endocrine conditions linked to MASLD?",
+   "back": "Hypothyroidism, hypogonadism, GH deficiency, PCOS"
+  },
+  {
+   "front": "Key gene variant in MASLD?",
+   "back": "PNPLA3"
+  },
+  {
+   "front": "Normal ALT and MASLD?",
+   "back": "Normal ALT doesn't exclude MASLD"
+  },
+  {
+   "front": "HCV genotype causing steatosis?",
+   "back": "Genotype 3"
+  },
+  {
+   "front": "Drugs causing macrovesicular steatosis/steatohepatitis?",
+   "back": "Amiodarone, methotrexate, tamoxifen, glucocorticoids"
+  },
+  {
+   "front": "Drugs causing microvesicular steatosis?",
+   "back": "Valproate, tetracyclines, NRTIs, aspirin (Reye), cocaine"
+  },
+  {
+   "front": "Most accurate liver fat quantification?",
+   "back": "MRI-PDFF"
+  },
+  {
+   "front": "Who should be screened for MASLD fibrosis?",
+   "back": "T2DM, obesity with metabolic complications, family hx cirrhosis, significant alcohol"
+  },
+  {
+   "front": "FIB-4 components?",
+   "back": "Age, AST, ALT, platelets"
+  },
+  {
+   "front": "FIB-4 <1.3?",
+   "back": "Low risk → primary care; repeat every 1–2 years if metabolic risk"
+  },
+  {
+   "front": "FIB-4 ≥2.67?",
+   "back": "Second test: elastography or ELF"
+  },
+  {
+   "front": "VCTE LSM <8 kPa?",
+   "back": "Rules out advanced fibrosis"
+  },
+  {
+   "front": "VCTE LSM >12 kPa?",
+   "back": "Advanced fibrosis likely"
+  },
+  {
+   "front": "Factors falsely raising liver stiffness?",
+   "back": "Obesity, nonfasting, inflammation, congestion, iron"
+  },
+  {
+   "front": "When to biopsy in MASLD?",
+   "back": "Discordant/indeterminate NITs, competing diagnoses, diagnostic uncertainty"
+  },
+  {
+   "front": "Weight loss effect on MASLD?",
+   "back": "3–5% improves steatosis; >10% improves MASH/fibrosis"
+  },
+  {
+   "front": "Exercise recommendation in MASLD?",
+   "back": "≥150 min/week moderate (benefit independent of weight loss)"
+  },
+  {
+   "front": "Protective beverage in MASLD?",
+   "back": "Coffee (≥3 cups/day)"
+  },
+  {
+   "front": "Harmful dietary component in MASLD?",
+   "back": "Fructose/sugar-sweetened beverages"
+  },
+  {
+   "front": "FDA-approved drug for MASH?",
+   "back": "Resmetirom (THR-β agonist), F2–F3 without cirrhosis"
+  },
+  {
+   "front": "GLP-1 RA effect on MASH?",
+   "back": "Semaglutide resolves MASH (59% vs 17%)"
+  },
+  {
+   "front": "Pioglitazone in MASH?",
+   "back": "Resolves NASH; weight gain, bone loss, HF risk"
+  },
+  {
+   "front": "Vitamin E in MASH?",
+   "back": "800 IU/d improves histology in nondiabetics; safety concerns"
+  },
+  {
+   "front": "Metformin for MASH?",
+   "back": "Not recommended (no histologic benefit)"
+  },
+  {
+   "front": "Drugs with no benefit in MASH?",
+   "back": "Ursodeoxycholic acid, betaine, DPP-4 inhibitors, silymarin"
+  },
+  {
+   "front": "Statins in MASLD?",
+   "back": "Safe, including compensated cirrhosis; underused"
+  },
+  {
+   "front": "Bariatric surgery effect on MASH?",
+   "back": "~80% MASH resolution/fibrosis improvement at 1 year"
+  },
+  {
+   "front": "Liver cancer risk in MASLD cirrhosis?",
+   "back": "Up to 1–2% per year"
+  },
+  {
+   "front": "MASLD after liver transplant?",
+   "back": "Recurs (obesity, DM, steroids)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 52-year-old woman with obesity (BMI 34) and type 2 diabetes has hepatic steatosis on ultrasound and an ALT of 48 U/L. She drinks 1 glass of wine per week, and viral and autoimmune serologies are negative. FIB-4 is 2.9. What is the most appropriate next step?",
+   "options": [
+    "Reassurance and repeat FIB-4 in 5 years",
+    "Liver biopsy as the first step",
+    "Start ursodeoxycholic acid",
+    "Vibration-controlled transient elastography (or ELF test)",
+    "Start vitamin E and stop all statins"
+   ],
+   "answer": 3,
+   "explain": "FIB-4 ≥2.67 suggests moderate-to-high risk of advanced fibrosis. A secondary noninvasive test (VCTE or ELF) is next, before specialty referral or biopsy. (A: Inadequate.) (B: Biopsy isn't first.) (C: UDCA doesn't benefit MASH.) (E: Statins are safe.) Source: Ch 0354, Staging and Risk Stratification"
+  },
+  {
+   "q": "A 45-year-old man with MASLD has a FIB-4 of 0.9, prediabetes and hypertension. How should he be managed?",
+   "options": [
+    "Refer to hepatology for biopsy",
+    "Manage in primary care with lifestyle changes, repeating FIB-4 every 1–2 years",
+    "Start resmetirom",
+    "No follow-up needed",
+    "MR elastography now"
+   ],
+   "answer": 1,
+   "explain": "FIB-4 <1.3 has excellent negative predictive value, so manage in primary care. Patients with ≥2 metabolic risk factors or prediabetes/T2DM should repeat FIB-4 every 1–2 years. (A: Not needed.) (C: For at-risk MASH.) (D: Periodic reassessment is advised.) (E: Not needed.) Source: Ch 0354, Staging and Risk Stratification"
+  },
+  {
+   "q": "A 58-year-old man with biopsy-proven MASH and F3 fibrosis, no cirrhosis, has been unable to lose weight despite lifestyle measures. Which FDA-approved liver-directed drug is appropriate?",
+   "options": [
+    "Resmetirom",
+    "Ursodeoxycholic acid",
+    "Metformin as MASH therapy",
+    "Silymarin",
+    "DPP-4 inhibitor"
+   ],
+   "answer": 0,
+   "explain": "Resmetirom, a THR-β agonist, has accelerated FDA approval for at-risk MASH (F2–F3) without cirrhosis. (B: Doesn't benefit MASH.) (C: Not recommended for MASH.) (D: Doesn't benefit MASH.) (E: Doesn't benefit MASH.) Source: Ch 0354, Pharmacologic Therapies"
+  },
+  {
+   "q": "A 49-year-old woman with MASLD, LDL of 182 mg/dL, and an ALT of 62 U/L (1.5× upper limit of normal) was told to avoid statins because of her \"fatty liver.\" What is the correct advice?",
+   "options": [
+    "Statins are contraindicated in MASLD",
+    "Start statin only after ALT normalizes",
+    "Use fibrates instead",
+    "Avoid all lipid therapy",
+    "Statins are safe in MASLD, including compensated cirrhosis, and should be used for cardiovascular risk reduction"
+   ],
+   "answer": 4,
+   "explain": "Statins are safe across the MASLD spectrum, including compensated cirrhosis. Liver enzyme rises are no more common than in controls, and statins reduce CV risk (and possibly decompensation and HCC). (A: Statins aren't harmful here.) (B: Not required.) (C: Not the cited approach.) (D: Lipid therapy is indicated.) Source: Ch 0354, Statins"
+  },
+  {
+   "q": "A 40-year-old man with MASLD (steatosis only, FIB-4 0.8, elastography 5 kPa) asks how much weight he must lose to improve his liver. What is the most accurate counseling?",
+   "options": [
+    "Weight loss doesn't affect MASLD",
+    "Only >20% weight loss has any effect",
+    "3–5% loss improves steatosis, and >10% loss improves steatohepatitis and fibrosis",
+    "Rapid weight loss of >30% in 1 month is ideal",
+    "Exercise without weight loss has no benefit"
+   ],
+   "answer": 2,
+   "explain": "Weight loss of 3–5% improves steatosis, and >10% improves MASH and fibrosis. Exercise helps independently of weight loss. (A: Incorrect.) (B: Incorrect.) (D: Not recommended.) (E: Exercise helps on its own.) Source: Ch 0354, Lifestyle Modification"
+  },
+  {
+   "q": "A 63-year-old woman taking long-term medication develops steatosis with steatohepatitis and fibrosis. She has no metabolic risk factors and doesn't drink. Which medication is most likely responsible?",
+   "options": [
+    "Amiodarone",
+    "Lisinopril",
+    "Metoprolol",
+    "Levothyroxine",
+    "Amlodipine"
+   ],
+   "answer": 0,
+   "explain": "Amiodarone causes macrovesicular steatosis, steatohepatitis and fibrosis. (B: Not associated.) (C: Not associated.) (D: Not associated.) (E: Not associated.) Source: Ch 0354, Table 354-2"
+  },
+  {
+   "q": "A 47-year-old nondiabetic man with biopsy-proven MASH (F2) is interested in an inexpensive antioxidant that improved histology in PIVENS. Which statement about this agent is accurate?",
+   "options": [
+    "Vitamin E has proven antifibrotic effects",
+    "Vitamin E is first-line in diabetics",
+    "Vitamin E has no safety concerns",
+    "Vitamin E 800 IU/day improved steatohepatitis in nondiabetics, but long-term safety concerns (bleeding/hemorrhagic stroke, prostate cancer) temper its use",
+    "Vitamin E is FDA approved for MASH"
+   ],
+   "answer": 3,
+   "explain": "In PIVENS, vitamin E 800 IU/day improved NASH histology in nondiabetics (43% vs 19%). There's no proven antifibrotic effect, and safety concerns limit enthusiasm. (A: No proven antifibrotic effect.) (B: Studied in nondiabetics.) (C: Has safety concerns.) (E: Not FDA approved.) Source: Ch 0354, Pharmacologic Therapies (antioxidants)"
+  },
+  {
+   "q": "A 44-year-old woman with BMI 42, type 2 diabetes, OSA and biopsy-proven MASH with F2 fibrosis asks about bariatric surgery. What is the expected liver outcome?",
+   "options": [
+    "Bariatric surgery worsens MASH",
+    "MASH resolves and fibrosis improves in about 80% at 1 year, sustained if weight loss is maintained",
+    "No effect on liver histology",
+    "Restrictive procedures are more effective than malabsorptive ones",
+    "Bariatric surgery is contraindicated with MASH"
+   ],
+   "answer": 1,
+   "explain": "Bariatric surgery resolves MASH and improves fibrosis in about 80% at 1 year, maintained with sustained weight loss. Malabsorptive procedures are more effective. (A: Incorrect.) (C: Incorrect.) (D: The reverse.) (E: Incorrect.) Source: Ch 0354, Bariatric Surgery"
+  },
+  {
+   "q": "Which patient group should be screened for advanced fibrosis from MASLD?",
+   "options": [
+    "All adults in the general population",
+    "Healthy young adults with normal BMI",
+    "Adults with type 2 diabetes or obesity with metabolic complications",
+    "Only patients with elevated ALT",
+    "Only patients with jaundice"
+   ],
+   "answer": 2,
+   "explain": "General population screening isn't recommended. Targeted screening is advised for T2DM, obesity with metabolic complications, family history of cirrhosis, and significant alcohol use. (A: Not targeted.) (B: Not targeted.) (D: Normal ALT doesn't exclude MASLD.) (E: Too late.) Source: Ch 0354, Staging and Risk Stratification"
+  },
+  {
+   "q": "A 50-year-old man with diabetes and MASLD-related cirrhosis has elastography of 21 kPa and platelets of 98,000/µL. Which management element is essential?",
+   "options": [
+    "Discontinue statins",
+    "Begin ursodeoxycholic acid",
+    "Start resmetirom (approved for cirrhosis)",
+    "Annual liver biopsy",
+    "HCC surveillance and evaluation for varices/portal hypertension, plus transplant referral if decompensated"
+   ],
+   "answer": 4,
+   "explain": "MASLD cirrhosis carries 1–2%/year liver cancer risk and portal hypertension complications. It needs HCC surveillance, variceal assessment and transplant evaluation when indicated. (A: Statins are safe in compensated cirrhosis.) (B: UDCA isn't beneficial.) (C: Resmetirom is approved only without cirrhosis.) (D: Annual biopsy isn't recommended.) Source: Ch 0354, Natural History; Liver Transplantation"
+  }
+ ]
+},
 ];
