@@ -42908,4 +42908,1768 @@ const HARRISON_TOPICS = [
   }
  ]
 },
+{
+ "id": "harrison-ch0397-thyroid-nodular-disease-and-thyroid-cancer",
+ "name": "Thyroid Nodular Disease and Thyroid Cancer (Harrison Ch 397)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 397: Thyroid Nodular Disease and Thyroid Cancer.",
+ "chapter": "Endocrinology",
+ "flashcards": [
+  {
+   "front": "Prevalence of thyroid nodules by palpation vs ultrasound?",
+   "back": "3–7% palpable; up to 50% on ultrasound"
+  },
+  {
+   "front": "Most common cause of diffuse goiter worldwide?",
+   "back": "Iodine deficiency (endemic if >5% of population)"
+  },
+  {
+   "front": "Dietary goitrogens?",
+   "back": "Cassava (thiocyanate), cruciferous vegetables (cabbage, Brussels sprouts, cauliflower)"
+  },
+  {
+   "front": "Pemberton sign?",
+   "back": "Facial/neck congestion with arms raised — substernal goiter obstructing thoracic inlet"
+  },
+  {
+   "front": "Evaluation of substernal goiter with obstructive symptoms?",
+   "back": "Flow-volume loops and CT or MRI"
+  },
+  {
+   "front": "Urinary iodine indicating deficiency?",
+   "back": "<50 µg/L"
+  },
+  {
+   "front": "Subclinical thyrotoxicosis in elderly with goiter?",
+   "back": "Low TSH, normal FT4/T3; treatment (often RAI) increasingly recommended to reduce AF and bone loss"
+  },
+  {
+   "front": "Sudden pain in a multinodular goiter?",
+   "back": "Hemorrhage into a nodule"
+  },
+  {
+   "front": "Tracheal narrowing needed for airway compromise?",
+   "back": ">70% of diameter; inspiratory stridor"
+  },
+  {
+   "front": "Malignancy risk in MNG vs solitary nodule?",
+   "back": "Similar — use ultrasound to select nodules for FNA"
+  },
+  {
+   "front": "Why avoid iodinated contrast in MNG?",
+   "back": "Jod-Basedow effect — thyrotoxicosis from autonomous nodules"
+  },
+  {
+   "front": "T4 suppression for MNG?",
+   "back": "Rarely effective; risk of thyrotoxicosis"
+  },
+  {
+   "front": "Toxic MNG presentation?",
+   "back": "Elderly, AF/palpitations, subclinical or mild hyperthyroidism; T3 ↑ more than T4"
+  },
+  {
+   "front": "Toxic MNG treatment of choice?",
+   "back": "Radioactive iodine (ATDs if limited life span; surgery after ATDs)"
+  },
+  {
+   "front": "Toxic adenoma molecular cause?",
+   "back": "Somatic activating TSH-receptor mutations (less often Gsα); >90%"
+  },
+  {
+   "front": "Size when toxic adenoma usually causes thyrotoxicosis?",
+   "back": ">3 cm"
+  },
+  {
+   "front": "Toxic adenoma scan and treatment?",
+   "back": "Focal uptake with suppressed rest of gland; RAI ablation"
+  },
+  {
+   "front": "Spongiform nodule definition and risk?",
+   "back": "Microcysts >50% of volume; TR1, <3% cancer — no FNA"
+  },
+  {
+   "front": "LT4 suppression for nodules in iodine-sufficient areas?",
+   "back": "Not effective — not used"
+  },
+  {
+   "front": "Radiation history raising nodule cancer risk?",
+   "back": "Head/neck irradiation before age 18 or childhood fallout exposure"
+  },
+  {
+   "front": "Age and sex risk factors for thyroid cancer in a nodule?",
+   "back": "Age <20 or >65; male sex"
+  },
+  {
+   "front": "Clinical red flags in a thyroid nodule?",
+   "back": "Rapid growth, fixation, vocal cord paralysis/hoarseness, ipsilateral cervical adenopathy"
+  },
+  {
+   "front": "Familial syndromes with thyroid cancer?",
+   "back": "MEN 2, Cowden (PTEN), FAP, Carney complex, familial PTC"
+  },
+  {
+   "front": "First test for a thyroid nodule?",
+   "back": "TSH"
+  },
+  {
+   "front": "Suppressed TSH with a nodule?",
+   "back": "Radionuclide scan; hot nodule almost never malignant — no FNA"
+  },
+  {
+   "front": "Normal TSH with a nodule?",
+   "back": "Thyroid ultrasound to confirm, find others, and risk-stratify"
+  },
+  {
+   "front": "Percent of palpable nodules not confirmed on ultrasound?",
+   "back": "~15%"
+  },
+  {
+   "front": "TR5 sonographic features and FNA cutoff?",
+   "back": "Hypoechoic solid, irregular borders, punctate echogenic foci; FNA at 1 cm"
+  },
+  {
+   "front": "TR4 nodule risk and FNA cutoff?",
+   "back": "Solid hypoechoic smooth; 10–20%; FNA at 1–1.5 cm"
+  },
+  {
+   "front": "FNA of nodules <1 cm?",
+   "back": "Not routine unless metastatic cervical nodes"
+  },
+  {
+   "front": "FNA limitation for follicular lesions?",
+   "back": "Can't distinguish follicular adenoma from carcinoma (needs capsular/vascular invasion)"
+  },
+  {
+   "front": "Bethesda malignancy risks?",
+   "back": "I 13%, II 4%, III (AUS) 22%, IV (FN) 30%, V 74%, VI 97%"
+  },
+  {
+   "front": "Nondiagnostic FNA?",
+   "back": "Repeat ultrasound-guided FNA (diagnostic ~50%)"
+  },
+  {
+   "front": "Benign cytology follow-up?",
+   "back": "TR2–4 follow; TR5 repeat FNA"
+  },
+  {
+   "front": "AUS/FN cytology management?",
+   "back": "Molecular testing (NPV >95%) or diagnostic lobectomy"
+  },
+  {
+   "front": "Malignant/suspicious cytology management?",
+   "back": "Surgery after preoperative neck ultrasound for nodes"
+  },
+  {
+   "front": "Thyroid cancer prognosis by sex?",
+   "back": "Twice as common in women; male sex worse prognosis"
+  },
+  {
+   "front": "PTC frequency and cytology?",
+   "back": "80–85% of differentiated cancers; Orphan Annie eye nuclei, nuclear grooves"
+  },
+  {
+   "front": "PTC spread?",
+   "back": "Lymphatic (cervical nodes); also lung and bone"
+  },
+  {
+   "front": "Aggressive PTC variants?",
+   "back": "Tall cell, columnar cell, hobnail, poorly differentiated"
+  },
+  {
+   "front": "NIFTP?",
+   "back": "Noninvasive follicular neoplasm with papillary-like nuclei — no longer considered malignant"
+  },
+  {
+   "front": "FTC spread and diagnosis?",
+   "back": "Hematogenous (bone, lung, CNS) if angioinvasive; diagnosed by capsular/vascular invasion"
+  },
+  {
+   "front": "FTC poor prognostic features?",
+   "back": "Distant metastases, age >55, tumor >4 cm, marked vascular invasion"
+  },
+  {
+   "front": "Active surveillance candidates in PTC?",
+   "back": "Intrathyroidal micro-PTC ≤1.5 cm, no nodes/extrathyroidal extension, not near posterior capsule"
+  },
+  {
+   "front": "Surgery for 1–4 cm intrathyroidal differentiated cancer?",
+   "back": "Lobectomy or near-total thyroidectomy"
+  },
+  {
+   "front": "Indications for near-total thyroidectomy?",
+   "back": "Metastases, extrathyroidal invasion, most tumors >4 cm; completion if high-risk pathology"
+  },
+  {
+   "front": "TSH targets after differentiated thyroid cancer?",
+   "back": "Low risk 0.5–2.0; intermediate 0.1–0.5; high/metastatic <0.1"
+  },
+  {
+   "front": "RAI benefit in low-risk differentiated cancer?",
+   "back": "None for T1 ≤2 cm intrathyroidal or low-risk 2–4 cm"
+  },
+  {
+   "front": "Preparation for RAI ablation?",
+   "back": "Low-iodine diet 1–2 wk + high TSH (LT4 withdrawal to TSH >25 or rhTSH ×2)"
+  },
+  {
+   "front": "Surveillance marker after ablation for PTC/FTC?",
+   "back": "Serum thyroglobulin"
+  },
+  {
+   "front": "Best imaging for PTC recurrence surveillance?",
+   "back": "Neck ultrasound (~6 months after ablation)"
+  },
+  {
+   "front": "Anaplastic thyroid cancer prognosis?",
+   "back": "Most die within 6 months; negligible RAI uptake"
+  },
+  {
+   "front": "Thyroid lymphoma background and treatment?",
+   "back": "Hashimoto; rapidly enlarging mass; DLBCL; radiosensitive; avoid initial surgery"
+  },
+  {
+   "front": "Medullary thyroid cancer marker?",
+   "back": "Calcitonin"
+  },
+  {
+   "front": "Genetic test in all MTC patients?",
+   "back": "RET mutation (family screening)"
+  },
+  {
+   "front": "Before MTC surgery in RET carriers?",
+   "back": "Exclude pheochromocytoma"
+  },
+  {
+   "front": "Does MTC take up radioiodine?",
+   "back": "No"
+  },
+  {
+   "front": "Most aggressive familial MTC?",
+   "back": "MEN 2B"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 45-year-old woman has a 2-cm nodule in the right thyroid lobe found on routine examination. She has no symptoms. What is the most appropriate first test?",
+   "options": [
+    "Fine-needle aspiration",
+    "Serum calcitonin",
+    "Radionuclide thyroid scan",
+    "Serum TSH",
+    "CT of the neck"
+   ],
+   "answer": 3,
+   "explain": "Assess thyroid function with TSH first. A suppressed TSH points to an autonomous (\"hot\") nodule that doesn't need FNA. (A: FNA follows TSH and ultrasound.) (B: Not routine.) (C: Only if TSH is suppressed.) (E: Not the initial test.) Source: Ch 0397, Approach to the Patient: Thyroid Nodules"
+  },
+  {
+   "q": "A 52-year-old woman with a palpable 2.5-cm thyroid nodule has a suppressed TSH and mildly elevated free T4. A radionuclide scan shows intense uptake in the nodule with suppression of the rest of the gland. Which is the most appropriate next step?",
+   "options": [
+    "Fine-needle aspiration of the nodule",
+    "Total thyroidectomy for presumed cancer",
+    "Levothyroxine suppression",
+    "Thyroglobulin measurement",
+    "Radioiodine ablation"
+   ],
+   "answer": 4,
+   "explain": "A hot nodule is almost never malignant, so FNA is unnecessary. Radioiodine ablation is usually the treatment of choice for a toxic adenoma. (A: Not needed for hot nodules.) (B: Not cancer.) (C: Worsens thyrotoxicosis.) (D: Not helpful.) Source: Ch 0397, Hyperfunctioning Solitary Nodule; Approach to Nodules"
+  },
+  {
+   "q": "A 39-year-old man has a palpable thyroid nodule and a normal TSH. What is the most appropriate next step?",
+   "options": [
+    "Thyroid ultrasound",
+    "Radionuclide scan",
+    "Levothyroxine suppression",
+    "Immediate lobectomy",
+    "Repeat examination in 1 year"
+   ],
+   "answer": 0,
+   "explain": "With a normal TSH, ultrasound confirms the nodule (~15% of palpable nodules aren't real), finds others, and characterizes the pattern to guide FNA. (B: Only for a suppressed TSH.) (C: Not effective in iodine-replete populations.) (D: Not before evaluation.) (E: Delays risk stratification.) Source: Ch 0397, Approach to Nodules"
+  },
+  {
+   "q": "Thyroid ultrasound in a 48-year-old woman with a normal TSH shows a 2.2-cm spongiform nodule, with microcystic areas making up more than half its volume. There is no adenopathy. What is the most appropriate management?",
+   "options": [
+    "FNA",
+    "Lobectomy",
+    "Observation without FNA",
+    "Radioiodine",
+    "Molecular testing"
+   ],
+   "answer": 2,
+   "explain": "A spongiform nodule (TR1) has <3% cancer risk. Observation rather than FNA is recommended. (A: Not recommended for spongiform nodules.) (B: Not indicated.) (D: Not indicated.) (E: Used for indeterminate cytology.) Source: Ch 0397, Approach to Nodules"
+  },
+  {
+   "q": "A 50-year-old woman's 1.8-cm solid hypoechoic thyroid nodule has follicular neoplasm (Bethesda IV) cytology on FNA. What is the most appropriate next step?",
+   "options": [
+    "Total thyroidectomy with radioiodine",
+    "Repeat FNA in 1 year",
+    "Levothyroxine suppression",
+    "Observation",
+    "Molecular testing of the aspirate or diagnostic lobectomy"
+   ],
+   "answer": 4,
+   "explain": "AUS and FN cytology carry a 13–34% malignancy risk. Molecular testing (NPV >95%) can avoid surgery for benign nodules; the traditional alternative is diagnostic lobectomy. (A: Overtreatment; most of these nodules are benign.) (B: Inadequate for a 30% malignancy risk.) (C: Not effective.) (D: Inadequate without further stratification.) Source: Ch 0397, Approach to Nodules; Table 397-3"
+  },
+  {
+   "q": "A 57-year-old man's FNA of a largely cystic 2-cm nodule is nondiagnostic. What is the most appropriate next step?",
+   "options": [
+    "Repeat ultrasound-guided FNA",
+    "Total thyroidectomy",
+    "Radionuclide scan",
+    "Reassurance and discharge",
+    "Levothyroxine suppression"
+   ],
+   "answer": 0,
+   "explain": "Nondiagnostic samples often come from cystic lesions. Repeat ultrasound-guided FNA yields a diagnosis in about half. (B: Not indicated.) (C: Not indicated with no TSH suppression.) (D: Malignancy risk ~13%.) (E: Not effective.) Source: Ch 0397, Approach to Nodules"
+  },
+  {
+   "q": "A 41-year-old woman in the United States has a 1.6-cm nodule with benign (Bethesda II) cytology and a low-suspicion sonographic pattern. She asks about taking levothyroxine to shrink it. What is the most appropriate advice?",
+   "options": [
+    "Levothyroxine to suppress TSH below 0.1 mIU/L",
+    "Levothyroxine for life",
+    "Iodine supplements",
+    "Levothyroxine is not effective; follow the nodule",
+    "Radioiodine ablation"
+   ],
+   "answer": 3,
+   "explain": "LT4 suppression doesn't shrink nodules in iodine-replete populations and shouldn't be used. Benign nodules with low-suspicion patterns can be followed. (A: Ineffective and causes subclinical thyrotoxicosis.) (B: Ineffective.) (C: Not indicated in iodine sufficiency.) (E: Not indicated.) Source: Ch 0397, Benign Lesions; Approach to Nodules"
+  },
+  {
+   "q": "A 35-year-old woman's thyroid nodule FNA shows medullary thyroid carcinoma. Germline RET testing is positive. Before thyroidectomy, which evaluation is most important?",
+   "options": [
+    "Radioiodine whole-body scan",
+    "Exclusion of pheochromocytoma",
+    "Serum thyroglobulin",
+    "TPO antibodies",
+    "Bone scan"
+   ],
+   "answer": 1,
+   "explain": "Before surgery, exclude pheochromocytoma in all patients with a RET mutation (MEN 2). (A: MTC doesn't take up radioiodine.) (C: The MTC marker is calcitonin.) (D: Not relevant.) (E: Not the key preoperative step.) Source: Ch 0397, Medullary Thyroid Carcinoma"
+  },
+  {
+   "q": "A 68-year-old woman with long-standing Hashimoto thyroiditis has a rapidly enlarging, firm neck mass over 4 weeks. Core biopsy shows diffuse large B-cell lymphoma confined to the thyroid. Which is the most appropriate initial approach?",
+   "options": [
+    "Total thyroidectomy",
+    "Radioiodine",
+    "Levothyroxine suppression",
+    "Lymphoma-directed therapy, such as radiation, without initial surgery",
+    "Repeat FNA in 6 months"
+   ],
+   "answer": 3,
+   "explain": "Thyroid lymphoma is often highly radiosensitive. Avoid surgical resection as initial therapy because it may spread localized disease. (A: Avoid initial surgery.) (B: Not effective.) (C: Not treatment.) (E: Delays therapy.) Source: Ch 0397, Thyroid Lymphoma"
+  },
+  {
+   "q": "A 70-year-old man with a known large nontoxic multinodular goiter becomes thyrotoxic with new atrial fibrillation 3 weeks after a contrast-enhanced CT. Which mechanism best explains this?",
+   "options": [
+    "Jod-Basedow effect from iodine excess",
+    "Wolff-Chaikoff effect causing hormone release",
+    "Subacute thyroiditis",
+    "TSH-secreting adenoma",
+    "Contrast-induced autoimmune thyroiditis only"
+   ],
+   "answer": 0,
+   "explain": "Iodinated contrast can trigger the Jod-Basedow effect (more hormone from autonomous nodules) in MNG. Avoid contrast when possible. (B: The Wolff-Chaikoff effect inhibits hormone synthesis.) (C: Painful, high ESR.) (D: Unrelated to contrast.) (E: Not the described mechanism.) Source: Ch 0397, Nontoxic and Toxic MNG"
+  },
+  {
+   "q": "A 73-year-old woman has toxic multinodular goiter with atrial fibrillation. Ultrasound shows no suspicious nodules. Which definitive treatment is generally preferred?",
+   "options": [
+    "Lifelong propylthiouracil",
+    "Levothyroxine",
+    "Radioactive iodine",
+    "Potassium iodide",
+    "Observation, awaiting spontaneous remission"
+   ],
+   "answer": 2,
+   "explain": "Radioiodine is generally the treatment of choice for toxic MNG. It treats autonomous areas and shrinks the goiter. (A: PTU is hepatotoxic; low-dose ATDs are an option, but not lifelong PTU.) (B: Worsens thyrotoxicosis.) (D: Iodine can worsen it.) (E: Spontaneous remission doesn't occur.) Source: Ch 0397, Toxic Multinodular Goiter"
+  },
+  {
+   "q": "A 40-year-old woman had a total thyroidectomy and radioiodine ablation for low-risk papillary thyroid cancer. Which surveillance plan is most appropriate at about 6 months?",
+   "options": [
+    "Diagnostic ¹³¹I whole-body scan only",
+    "Neck ultrasound with serum thyroglobulin",
+    "FDG-PET scan",
+    "Chest CT every 3 months",
+    "Serum calcitonin"
+   ],
+   "answer": 1,
+   "explain": "Most PTC recurrences are in cervical nodes. Neck ultrasound at about 6 months is more sensitive than whole-body scanning, combined with thyroglobulin as a sensitive marker. (A: Reserved for known iodine-avid disease or rising Tg.) (C: For Tg-positive, imaging-negative disease.) (D: Not routine for low risk.) (E: For MTC.) Source: Ch 0397, Surveillance Testing"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0398-disorders-of-the-adrenal-cortex",
+ "name": "Disorders of the Adrenal Cortex (Harrison Ch 398)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 398: Disorders of the Adrenal Cortex.",
+ "chapter": "Endocrinology",
+ "flashcards": [
+  {
+   "front": "Most common cause of Cushing syndrome overall?",
+   "back": "Exogenous (iatrogenic) glucocorticoids"
+  },
+  {
+   "front": "Most common endogenous Cushing cause?",
+   "back": "Cushing disease — ACTH-secreting pituitary microadenoma (~75%)"
+  },
+  {
+   "front": "Ectopic ACTH sources?",
+   "back": "Bronchial/pancreatic carcinoid, small-cell lung cancer, medullary thyroid cancer, pheochromocytoma"
+  },
+  {
+   "front": "Most discriminating Cushing features?",
+   "back": "Thin skin with easy bruising, broad (>1 cm) purple striae, proximal myopathy, osteoporosis at young age"
+  },
+  {
+   "front": "Clues to ectopic ACTH syndrome?",
+   "back": "Hyperpigmentation, rapid onset, severe hypokalemia, hypertension, edema"
+  },
+  {
+   "front": "Why hypokalemia in Cushing?",
+   "back": "Cortisol excess overwhelms renal 11β-HSD2 → MR activation"
+  },
+  {
+   "front": "Cushing hematologic/immune findings?",
+   "back": "Leukocytosis, eosinopenia, infections, hypercoagulability (DVT/PE)"
+  },
+  {
+   "front": "Screening tests for Cushing?",
+   "back": "24-h UFC (≥2×, 3 collections), 1-mg overnight DST, late-night salivary cortisol"
+  },
+  {
+   "front": "1-mg overnight DST positive result?",
+   "back": "8–9 AM cortisol >50 nmol/L (1.8 µg/dL)"
+  },
+  {
+   "front": "False failure to suppress on DST?",
+   "back": "Oral estrogens (↑CBG), CYP3A4 inducers (antiepileptics, rifampin)"
+  },
+  {
+   "front": "Pseudo-Cushing states?",
+   "back": "Alcohol, major depression, morbid obesity"
+  },
+  {
+   "front": "Step after confirming Cushing?",
+   "back": "Plasma ACTH — before any imaging"
+  },
+  {
+   "front": "Suppressed ACTH in Cushing?",
+   "back": "Adrenal cause → unenhanced adrenal CT"
+  },
+  {
+   "front": "Pituitary MRI sensitivity in Cushing disease?",
+   "back": "Negative in up to 40% (small tumors)"
+  },
+  {
+   "front": "Pituitary vs ectopic ACTH on dynamic tests?",
+   "back": "Pituitary suppresses with high-dose dex and responds to CRH/desmopressin; ectopic doesn't"
+  },
+  {
+   "front": "IPSS criteria for Cushing disease?",
+   "back": "Central:peripheral ACTH >2 baseline, >3 after CRH"
+  },
+  {
+   "front": "Can IPSS lateralize the pituitary tumor?",
+   "back": "No"
+  },
+  {
+   "front": "Treatment of Cushing disease?",
+   "back": "Transsphenoidal resection (60–80% cure with expert)"
+  },
+  {
+   "front": "Options for persistent Cushing disease?",
+   "back": "Repeat surgery, radiotherapy/radiosurgery, drugs, bilateral adrenalectomy"
+  },
+  {
+   "front": "Steroidogenesis inhibitors for Cushing?",
+   "back": "Osilodrostat, metyrapone (11β-hydroxylase), ketoconazole/levoketoconazole; IV etomidate for severe"
+  },
+  {
+   "front": "Glucocorticoid receptor blocker for Cushing?",
+   "back": "Mifepristone"
+  },
+  {
+   "front": "After removing cortisol-secreting tumor?",
+   "back": "Hydrocortisone replacement from surgery with slow taper (HPA suppressed months–years)"
+  },
+  {
+   "front": "HPA recovery after Cushing surgery by cause?",
+   "back": "Ectopic best (80%), Cushing disease 60%, adrenal worst (40%)"
+  },
+  {
+   "front": "Prevalence of primary aldosteronism in hypertension?",
+   "back": "5–12%"
+  },
+  {
+   "front": "Most common subtype of primary aldosteronism?",
+   "back": "Bilateral adrenal hyperplasia (60–70%); adenoma 30–40%"
+  },
+  {
+   "front": "Hypokalemia frequency in primary aldosteronism?",
+   "back": "Only 10–40%"
+  },
+  {
+   "front": "Who to screen for primary aldosteronism?",
+   "back": "Resistant HTN, hypokalemia, adrenal mass, onset <40, family history of early HTN/stroke or PA"
+  },
+  {
+   "front": "Preparation for aldosterone-renin ratio?",
+   "back": "Correct K; stop MR antagonists 4–6 weeks"
+  },
+  {
+   "front": "Drugs causing false-positive ARR?",
+   "back": "β-blockers, clonidine, methyldopa, NSAIDs, estrogen OCPs"
+  },
+  {
+   "front": "Drugs causing false-negative ARR?",
+   "back": "MRAs, diuretics, DHP CCBs, ACEi/ARBs, SGLT2i, SSRIs"
+  },
+  {
+   "front": "Antihypertensives with negligible ARR effect?",
+   "back": "Non-DHP CCBs (verapamil), α1-blockers, hydralazine"
+  },
+  {
+   "front": "Confirmatory test for primary aldosteronism?",
+   "back": "Saline infusion (2 L/4 h) — aldosterone not suppressed <170 pmol/L (6 ng/dL)"
+  },
+  {
+   "front": "When to perform adrenal vein sampling?",
+   "back": "Surgical candidates with no CT lesion or unilateral lesion and age >35"
+  },
+  {
+   "front": "Primary aldosteronism patient <35 with unilateral lesion?",
+   "back": "Straight to laparoscopic adrenalectomy (if no familial suspicion)"
+  },
+  {
+   "front": "Medical therapy for bilateral primary aldosteronism?",
+   "back": "Spironolactone (or eplerenone, amiloride)"
+  },
+  {
+   "front": "Glucocorticoid-remediable aldosteronism?",
+   "back": "CYP11B1/B2 chimera, ACTH-driven aldosterone, early HTN and hemorrhagic stroke; dexamethasone"
+  },
+  {
+   "front": "Hypertension with low renin and low aldosterone causes?",
+   "back": "SAME/licorice, Cushing, 11β- or 17α-hydroxylase CAH, DOC-secreting ACC, Liddle"
+  },
+  {
+   "front": "Licorice-induced hypertension mechanism?",
+   "back": "Inhibits 11β-HSD2 → cortisol activates MR"
+  },
+  {
+   "front": "Liddle syndrome treatment?",
+   "back": "Amiloride (not MR antagonists) — constitutively active ENaC"
+  },
+  {
+   "front": "Adrenal incidentaloma prevalence?",
+   "back": "2–5%; 7% at age 70"
+  },
+  {
+   "front": "Hormone test for all adrenal incidentalomas?",
+   "back": "1-mg overnight dexamethasone suppression test"
+  },
+  {
+   "front": "When to test metanephrines in adrenal mass?",
+   "back": "Unenhanced HU >10"
+  },
+  {
+   "front": "Mild autonomous cortisol secretion?",
+   "back": "Post-DST cortisol >50 nmol/L without overt Cushing; metabolic syndrome, osteoporosis, CV risk"
+  },
+  {
+   "front": "Benign adrenal mass criteria needing no follow-up?",
+   "back": "Normal hormones and <10 HU on unenhanced CT (any size)"
+  },
+  {
+   "front": "High-risk adrenal mass features?",
+   "back": ">4 cm and >20 HU unenhanced — ~50% malignant"
+  },
+  {
+   "front": "Adrenal mass biopsy rules?",
+   "back": "Rarely; only with prior nonadrenal cancer, after excluding pheochromocytoma, if it changes management"
+  },
+  {
+   "front": "Why not biopsy suspected ACC?",
+   "back": "Capsule violation and needle-track metastasis; can't distinguish benign vs malignant"
+  },
+  {
+   "front": "ACC genetic associations?",
+   "back": "TP53/Li-Fraumeni, Lynch, Carney, MEN1, FAP; IGF2 overexpression"
+  },
+  {
+   "front": "ACC prognostic histologic marker?",
+   "back": "Ki67 ≥10% = poor prognosis"
+  },
+  {
+   "front": "ACC adjuvant therapy?",
+   "back": "Mitotane ≥2 years (level 14–20 mg/L) with high-dose glucocorticoid replacement"
+  },
+  {
+   "front": "Most common cause of primary adrenal insufficiency?",
+   "back": "Autoimmune adrenalitis"
+  },
+  {
+   "front": "APS1 features?",
+   "back": "AIRE mutation; chronic mucocutaneous candidiasis, hypoparathyroidism, Addison"
+  },
+  {
+   "front": "APS2 features?",
+   "back": "Addison + autoimmune thyroid disease, T1DM, vitiligo, premature ovarian failure"
+  },
+  {
+   "front": "X-linked adrenoleukodystrophy test?",
+   "back": "Very-long-chain fatty acids (men with antibody-negative Addison)"
+  },
+  {
+   "front": "Adrenal hemorrhage causes?",
+   "back": "Meningococcal sepsis (Waterhouse-Friderichsen), antiphospholipid syndrome"
+  },
+  {
+   "front": "Primary vs secondary AI distinguishing features?",
+   "back": "Primary: hyperpigmentation, hyperkalemia, salt craving; secondary: pale skin, no hyperkalemia"
+  },
+  {
+   "front": "Hyponatremia/hyperkalemia frequency in Addison?",
+   "back": "Hyponatremia 80%; hyperkalemia 40%"
+  },
+  {
+   "front": "Diagnostic test for adrenal insufficiency?",
+   "back": "Cosyntropin 250 µg; cortisol <450–500 nmol/L (16–18 µg/dL) at 30–60 min = failure"
+  },
+  {
+   "front": "When can cosyntropin test be falsely normal?",
+   "back": "Within ~4 weeks of acute pituitary insufficiency"
+  },
+  {
+   "front": "After confirming adrenal insufficiency?",
+   "back": "Plasma ACTH (high = primary → renin, antibodies; low = secondary → pituitary MRI)"
+  },
+  {
+   "front": "Suspected adrenal crisis — test first?",
+   "back": "No; draw cortisol and treat immediately"
+  },
+  {
+   "front": "Adrenal crisis treatment?",
+   "back": "NS 1 L/h + hydrocortisone 100 mg IV then 200 mg/24 h"
+  },
+  {
+   "front": "Chronic glucocorticoid replacement?",
+   "back": "Hydrocortisone 15–25 mg/d in 2–3 doses, ≥half on waking"
+  },
+  {
+   "front": "Fludrocortisone dose and monitoring?",
+   "back": "100–150 µg; postural BP, Na/K, renin upper normal"
+  },
+  {
+   "front": "Sick-day rules in adrenal insufficiency?",
+   "back": "Double oral dose with fever; 100 mg IV/IM + 200 mg/24 h for vomiting, surgery, trauma"
+  },
+  {
+   "front": "Hydrocortisone in late pregnancy?",
+   "back": "Increase ~50% in third trimester"
+  },
+  {
+   "front": "Mineralocorticoid activity of steroids?",
+   "back": "Prednisone reduced; dexamethasone none; 40 mg HC ≈ 100 µg fludrocortisone"
+  },
+  {
+   "front": "Risk of glucocorticoid-induced AI?",
+   "back": "Supraphysiologic doses >3–4 weeks; any route; CYP3A4 inhibitors (ritonavir)"
+  },
+  {
+   "front": "Stopping steroids after <3–4 weeks?",
+   "back": "Can stop abruptly"
+  },
+  {
+   "front": "Morning cortisol cutoffs after steroid taper?",
+   "back": "<150 nmol/L (5 µg/dL) suggests GI-AI; >300 nmol/L (10 µg/dL) recovered"
+  },
+  {
+   "front": "Fludrocortisone in GI-AI?",
+   "back": "Not needed — aldosterone preserved"
+  },
+  {
+   "front": "Most common CAH and marker?",
+   "back": "21-hydroxylase deficiency (90–95%); ↑17-hydroxyprogesterone"
+  },
+  {
+   "front": "Nonclassic CAH presentation?",
+   "back": "Adolescent/young women with hirsutism and oligomenorrhea (PCOS-like)"
+  },
+  {
+   "front": "CAH types with hypertension?",
+   "back": "11β-hydroxylase and 17α-hydroxylase deficiency (DOC excess)"
+  },
+  {
+   "front": "CAH treatment monitoring?",
+   "back": "Androstenedione/testosterone; normal 17-OHP indicates overtreatment"
+  },
+  {
+   "front": "Testicular adrenal rest tumors?",
+   "back": "Benign adrenal-like tissue in CAH men; impair fertility, not cancer"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 38-year-old woman has gained 15 kg, with broad purple abdominal striae, easy bruising, proximal weakness and new diabetes. She takes no glucocorticoids or oral contraceptives. Which is an appropriate initial test?",
+   "options": [
+    "Pituitary MRI",
+    "Random afternoon serum cortisol",
+    "Plasma ACTH",
+    "Abdominal CT",
+    "1-mg overnight dexamethasone suppression test"
+   ],
+   "answer": 4,
+   "explain": "After excluding exogenous steroids, confirm Cushing biochemically, for example with the 1-mg overnight DST, 24-hour UFC or late-night salivary cortisol. Do this before any test for the cause or any imaging. (A: Imaging comes only after biochemical confirmation and ACTH.) (B: Random cortisol isn't diagnostic.) (C: Used after confirmation.) (D: Incidental adrenal nodules are common; image only after biochemistry.) Source: Ch 0398, Cushing's — Diagnosis"
+  },
+  {
+   "q": "A 44-year-old woman has Cushing syndrome confirmed by an elevated 24-hour urinary free cortisol on three collections and failure to suppress on the overnight dexamethasone test. What is the most appropriate next step?",
+   "options": [
+    "Pituitary MRI",
+    "Adrenal CT",
+    "Plasma ACTH",
+    "Inferior petrosal sinus sampling",
+    "Chest CT"
+   ],
+   "answer": 2,
+   "explain": "Once Cushing is confirmed, plasma ACTH separates ACTH-dependent from ACTH-independent disease. That decides whether to image the pituitary or the adrenals. (A: Premature before ACTH.) (B: Premature before ACTH.) (D: For ACTH-dependent disease with discordant tests.) (E: Premature.) Source: Ch 0398, Differential Diagnosis"
+  },
+  {
+   "q": "A 35-year-old woman has confirmed ACTH-dependent Cushing syndrome. Pituitary MRI shows no clear adenoma, and the dynamic tests are discordant. Which is the most appropriate next test to distinguish pituitary from ectopic ACTH?",
+   "options": [
+    "Bilateral inferior petrosal sinus sampling with CRH",
+    "Adrenal vein sampling",
+    "Repeat 24-hour urinary free cortisol",
+    "Start ketoconazole, then reassess",
+    "FDG-PET of the whole body"
+   ],
+   "answer": 0,
+   "explain": "IPSS with a central-to-peripheral ACTH ratio >2 at baseline and >3 after CRH indicates Cushing disease, with very high accuracy. Cortisol-lowering drugs should not be given before IPSS. (B: For primary aldosteronism.) (C: Cushing is already confirmed.) (D: Drugs shouldn't be used before IPSS.) (E: Not the test that separates pituitary from ectopic.) Source: Ch 0398, Differential Diagnosis"
+  },
+  {
+   "q": "A 56-year-old man with resistant hypertension on three drugs, including spironolactone, has a serum potassium of 3.1 mEq/L. Which is the most appropriate approach to screening for primary aldosteronism?",
+   "options": [
+    "Measure the aldosterone-renin ratio immediately, without changes",
+    "Order adrenal CT first",
+    "Correct potassium and stop spironolactone for 4–6 weeks, then measure the aldosterone-renin ratio",
+    "Perform adrenal vein sampling",
+    "Start a β-blocker before testing"
+   ],
+   "answer": 2,
+   "explain": "The ARR is measured with potassium normalized. MR antagonists must be stopped for at least 4–6 weeks; other drugs can usually continue at first. (A: Spironolactone and hypokalemia cause false negatives.) (B: Imaging follows biochemical diagnosis.) (D: For subtype differentiation after confirmation.) (E: β-blockers cause false positives.) Source: Ch 0398, Primary Mineralocorticoid Excess — Diagnosis"
+  },
+  {
+   "q": "A 52-year-old woman has confirmed primary aldosteronism. Adrenal CT shows a 1.4-cm left adrenal nodule. She wants surgery if appropriate. What is the most appropriate next step?",
+   "options": [
+    "Left adrenalectomy immediately",
+    "Bilateral adrenalectomy",
+    "Spironolactone only, without further testing",
+    "Adrenal vein sampling",
+    "Dexamethasone trial"
+   ],
+   "answer": 3,
+   "explain": "For surgical candidates over 35 with a unilateral CT lesion, perform AVS (or metomidate PET-CT). Coincidental nonfunctioning adenomas are more likely at this age. (A: Only for <35 years or after lateralization.) (B: Not indicated.) (C: She wants surgery, so lateralization is needed.) (E: For GRA.) Source: Ch 0398, Differential Diagnosis and Treatment (PA)"
+  },
+  {
+   "q": "A 47-year-old man has confirmed primary aldosteronism with bilateral adrenal hyperplasia shown on adrenal vein sampling. What is the most appropriate treatment?",
+   "options": [
+    "Bilateral adrenalectomy",
+    "Spironolactone",
+    "Unilateral adrenalectomy of the larger gland",
+    "Hydrochlorothiazide",
+    "Dexamethasone"
+   ],
+   "answer": 1,
+   "explain": "Bilateral primary aldosteronism is treated with an MR antagonist, primarily spironolactone. Eplerenone and amiloride are alternatives. (A: Not indicated.) (C: For unilateral disease.) (D: Worsens hypokalemia.) (E: For GRA.) Source: Ch 0398, Differential Diagnosis and Treatment (PA)"
+  },
+  {
+   "q": "A 19-year-old man has severe hypokalemic hypertension. Plasma renin and aldosterone are both suppressed. A urinary steroid profile by GC/MS is normal, and he takes no licorice. Which treatment is most likely to be effective?",
+   "options": [
+    "Spironolactone",
+    "Dexamethasone",
+    "Adrenalectomy",
+    "Amiloride",
+    "Eplerenone"
+   ],
+   "answer": 3,
+   "explain": "Suppressed renin and aldosterone with a normal GC/MS profile suggests Liddle syndrome (constitutively active ENaC). It responds to amiloride, not MR antagonists. (A: Ineffective in Liddle.) (B: For GRA or SAME.) (C: Not indicated.) (E: Ineffective in Liddle.) Source: Ch 0398, Differential Diagnosis and Treatment (PA)"
+  },
+  {
+   "q": "A 58-year-old woman has a 2.6-cm right adrenal mass found on CT for abdominal pain. Its unenhanced attenuation is 4 HU. She is normotensive, and the 1-mg dexamethasone suppression test is normal. What is the most appropriate follow-up?",
+   "options": [
+    "Repeat CT in 6 months",
+    "No further imaging follow-up",
+    "Adrenalectomy",
+    "CT-guided biopsy",
+    "FDG-PET"
+   ],
+   "answer": 1,
+   "explain": "An adrenal mass of any size with normal biochemistry and <10 HU on unenhanced CT is benign (<0.5% malignancy). It needs no further follow-up. (A: Not needed.) (C: Not needed.) (D: Biopsy is rarely indicated.) (E: Not needed.) Source: Ch 0398, Incidentally Discovered Adrenal Mass"
+  },
+  {
+   "q": "A 64-year-old man with a history of lung cancer has a new 3-cm left adrenal mass with an unenhanced attenuation of 32 HU. Biopsy is being considered because the result would change his treatment. What must be done first?",
+   "options": [
+    "Exclude pheochromocytoma with plasma or urine metanephrines",
+    "Adrenal vein sampling",
+    "Serum aldosterone only",
+    "Start mitotane",
+    "Nothing; proceed directly to biopsy"
+   ],
+   "answer": 0,
+   "explain": "Biopsy of an adrenal mass is considered only with a history of nonadrenal malignancy and after careful exclusion of pheochromocytoma. FNA of a pheochromocytoma can cause hypertensive crisis. (B: For aldosteronism.) (C: Doesn't exclude pheochromocytoma.) (D: For ACC.) (E: Risks hypertensive crisis.) Source: Ch 0398, Incidentally Discovered Adrenal Mass"
+  },
+  {
+   "q": "A 34-year-old woman is brought to the emergency department with hypotension (78/40 mm Hg), vomiting, abdominal pain, sodium 124 mEq/L and potassium 5.9 mEq/L. She has diffuse hyperpigmentation. What is the most appropriate immediate management?",
+   "options": [
+    "Perform a cosyntropin stimulation test, then decide on therapy",
+    "Start fludrocortisone alone",
+    "Order abdominal CT before treatment",
+    "Give dexamethasone and wait for ACTH results",
+    "Draw serum cortisol, then give hydrocortisone 100 mg IV and normal saline"
+   ],
+   "answer": 4,
+   "explain": "Diagnostic tests should never delay treatment of suspected adrenal crisis. Draw baseline cortisol, then give saline 1 L/h and hydrocortisone 100 mg IV followed by 200 mg/24 h. (A: Delays life-saving therapy.) (B: Hydrocortisone is needed; fludrocortisone comes later.) (C: Delays therapy.) (D: Hydrocortisone is preferred and provides mineralocorticoid activity.) Source: Ch 0398, Treatment: Acute Adrenal Insufficiency"
+  },
+  {
+   "q": "A 24-year-old man has confirmed primary adrenal insufficiency with elevated ACTH and renin. Adrenal autoantibodies are negative, and adrenal CT is normal. Which test is most appropriate next?",
+   "options": [
+    "Very-long-chain fatty acids",
+    "17-hydroxyprogesterone",
+    "Pituitary MRI",
+    "Insulin tolerance test",
+    "24-hour urinary free cortisol"
+   ],
+   "answer": 0,
+   "explain": "In male patients with negative adrenal autoantibodies, measure very-long-chain fatty acids to exclude X-linked adrenoleukodystrophy. (B: CAH presents differently and earlier.) (C: ACTH is high, so the cause is primary.) (D: Diagnosis is already confirmed.) (E: Not relevant.) Source: Ch 0398, Adrenal Insufficiency — Diagnosis"
+  },
+  {
+   "q": "A 40-year-old woman with Addison disease takes hydrocortisone 10 mg in the morning and 5 mg in the afternoon, plus fludrocortisone. She develops influenza with a fever of 38.8°C but can take oral medications. How should she adjust her glucocorticoid?",
+   "options": [
+    "Make no change",
+    "Stop fludrocortisone",
+    "Double her oral hydrocortisone dose",
+    "Switch to dexamethasone 4 mg",
+    "Halve her hydrocortisone dose"
+   ],
+   "answer": 2,
+   "explain": "Sick-day rules: double the routine oral glucocorticoid dose for intercurrent illness with fever. Give parenteral hydrocortisone if vomiting, for surgery or for trauma. (A: Risks crisis.) (B: Not indicated.) (D: Not the standard adjustment.) (E: Risks crisis.) Source: Ch 0398, Treatment (Chronic AI)"
+  },
+  {
+   "q": "A 62-year-old man has taken prednisone 20 mg daily for 8 months for polymyalgia rheumatica. His disease is in remission, and he has been tapered to prednisone 4 mg daily. What is the most appropriate next step to assess adrenal recovery?",
+   "options": [
+    "Stop prednisone abruptly",
+    "Measure an early-morning serum cortisol",
+    "Measure a random afternoon cortisol",
+    "Start fludrocortisone",
+    "Measure 24-hour urinary free cortisol"
+   ],
+   "answer": 1,
+   "explain": "After tapering to a physiologic dose, check an early-morning cortisol. <150 nmol/L (5 µg/dL) suggests GI-AI, and >300 nmol/L (10 µg/dL) indicates recovery. (A: Long-term therapy requires assessment or cautious taper.) (C: Random cortisol is of limited value.) (D: Aldosterone is preserved in GI-AI.) (E: Not used to assess recovery.) Source: Ch 0398, Glucocorticoid-Induced Adrenal Insufficiency"
+  },
+  {
+   "q": "A 22-year-old woman has hirsutism, acne and oligomenorrhea since adolescence. Her brother had a salt-wasting crisis in infancy. Which serum test best supports the suspected diagnosis?",
+   "options": [
+    "Prolactin",
+    "DHEAS alone",
+    "TSH",
+    "17-hydroxyprogesterone",
+    "LH:FSH ratio"
+   ],
+   "answer": 3,
+   "explain": "Nonclassic 21-hydroxylase deficiency causes PCOS-like hirsutism and oligomenorrhea. 17-hydroxyprogesterone is the diagnostic marker steroid. (A: Not the marker.) (B: Not the specific marker.) (C: Not relevant.) (E: Doesn't diagnose CAH.) Source: Ch 0398, Congenital Adrenal Hyperplasia"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0415-diabetes-mellitus-diagnosis-classification-and-pathophysiology",
+ "name": "Diabetes Mellitus: Diagnosis, Classification, and Pathophysiology (Harrison Ch 415)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 415: Diabetes Mellitus: Diagnosis, Classification, and Pathophysiology.",
+ "chapter": "Endocrinology",
+ "flashcards": [
+  {
+   "front": "Diabetes as leading cause in the US?",
+   "back": "ESRD, nontraumatic lower-extremity amputation, adult blindness"
+  },
+  {
+   "front": "Main cause of morbidity/mortality in diabetes?",
+   "back": "Cardiovascular disease"
+  },
+  {
+   "front": "HbA1c diagnostic thresholds?",
+   "back": "Normal <5.7%; prediabetes 5.7–6.4%; diabetes ≥6.5%"
+  },
+  {
+   "front": "Fasting glucose thresholds?",
+   "back": "Normal <100; IFG 100–125; diabetes ≥126 mg/dL (≥8 h fast)"
+  },
+  {
+   "front": "2-h OGTT thresholds?",
+   "back": "Normal <140; IGT 140–199; diabetes ≥200 mg/dL (75 g load)"
+  },
+  {
+   "front": "Random glucose diagnosis of diabetes?",
+   "back": "≥200 mg/dL with classic symptoms"
+  },
+  {
+   "front": "When must abnormal diabetes tests be repeated?",
+   "back": "Always on a different day unless unequivocal hyperglycemia/acute decompensation"
+  },
+  {
+   "front": "Preferred tests for diagnosing diabetes in asymptomatic people?",
+   "back": "HbA1c and fasting plasma glucose"
+  },
+  {
+   "front": "Main uses of OGTT?",
+   "back": "Pregnancy/GDM, cystic fibrosis–related diabetes, post-transplant diabetes"
+  },
+  {
+   "front": "5-year risk of T2DM with A1c 6.0–6.5%?",
+   "back": "~25.5%"
+  },
+  {
+   "front": "Universal diabetes screening age?",
+   "back": "All adults from 35, every 3 years"
+  },
+  {
+   "front": "BMI threshold for early screening in Asian Americans?",
+   "back": "≥23 kg/m² (≥25 others) plus a risk factor"
+  },
+  {
+   "front": "Risk factors prompting early diabetes screening?",
+   "back": "First-degree relative, high-risk ethnicity, HTN ≥130/80, HDL <35/TG >250, PCOS, acanthosis, CVD, inactivity"
+  },
+  {
+   "front": "Screening interval with prediabetes?",
+   "back": "Annually"
+  },
+  {
+   "front": "Screening after gestational diabetes?",
+   "back": "At least every 3 years lifelong (35–60% develop DM in 10–20 y)"
+  },
+  {
+   "front": "Diabetes found in first trimester?",
+   "back": "Pre-existing (pregestational) diabetes, not GDM"
+  },
+  {
+   "front": "Screening after pancreatitis?",
+   "back": "Within 3–6 months"
+  },
+  {
+   "front": "Diabetes screening in cystic fibrosis?",
+   "back": "OGTT starting at age 10"
+  },
+  {
+   "front": "Drugs causing hyperglycemia?",
+   "back": "Glucocorticoids, calcineurin/mTOR inhibitors, thiazides, atypical antipsychotics, niacin, statins, HIV drugs, pentamidine, checkpoint inhibitors"
+  },
+  {
+   "front": "Endocrinopathies causing diabetes?",
+   "back": "Acromegaly, Cushing, glucagonoma, pheochromocytoma, hyperthyroidism, somatostatinoma, aldosteronoma"
+  },
+  {
+   "front": "Ketosis-prone type 2 diabetes?",
+   "back": "DKA presentation without autoimmunity, later off insulin; often African American/Asian"
+  },
+  {
+   "front": "Mechanism of glucose-stimulated insulin secretion?",
+   "back": "Glucokinase → ATP closes K-ATP channel (SUR/Kir6.2) → depolarization → Ca influx"
+  },
+  {
+   "front": "Where do sulfonylureas bind?",
+   "back": "SUR subunit of the K-ATP channel"
+  },
+  {
+   "front": "Incretin action?",
+   "back": "GLP-1/GIP increase insulin only when glucose is above fasting; suppress glucagon"
+  },
+  {
+   "front": "DKA at presentation of T1DM?",
+   "back": "25–50%"
+  },
+  {
+   "front": "Adult-onset T1DM frequency?",
+   "back": "Up to 40% present after age 30; often misdiagnosed as T2DM"
+  },
+  {
+   "front": "Main genetic locus for T1DM?",
+   "back": "HLA class II (DR3-DQ2, DR4-DQ8) ~50% of genetic risk"
+  },
+  {
+   "front": "T1DM risk in relatives?",
+   "back": "Parent affected 1–9%; sibling 6–7%; >80% of patients have no affected relative"
+  },
+  {
+   "front": "Islet autoantibodies?",
+   "back": "Insulin, GAD, IA-2, ZnT8 (>85% of new T1DM)"
+  },
+  {
+   "front": "What destroys beta cells in T1DM?",
+   "back": "CD8+ T cells (antibodies are markers)"
+  },
+  {
+   "front": "Type 1 DM stages?",
+   "back": "1: ≥2 autoantibodies, normoglycemia; 2: dysglycemia; 3: clinical diabetes"
+  },
+  {
+   "front": "Teplizumab?",
+   "back": "Anti-CD3; 14-day course delays stage 3 T1DM by median 32.5 months in stage 2"
+  },
+  {
+   "front": "Honeymoon phase?",
+   "back": "First 1–2 years after T1DM onset with reduced insulin needs"
+  },
+  {
+   "front": "Alpha cell defect in T1DM?",
+   "back": "Hyperglucagonemia but impaired glucagon response to hypoglycemia"
+  },
+  {
+   "front": "T2DM identical twin concordance and both-parent risk?",
+   "back": "70–90%; ~70% if both parents affected"
+  },
+  {
+   "front": "T2DM ethnic pathophysiology differences?",
+   "back": "Latinos more insulin resistance; East/South Asians more beta-cell dysfunction, lower BMI onset"
+  },
+  {
+   "front": "Latent autoimmune diabetes of adults?",
+   "back": "5–10% of T2 phenotype with GAD antibodies; insulin within 5 years"
+  },
+  {
+   "front": "Type A vs type B severe insulin resistance?",
+   "back": "A: young women, signaling defect, hyperandrogenism; B: middle-aged women, anti-insulin receptor antibodies, autoimmunity"
+  },
+  {
+   "front": "Diabetes Prevention Program results?",
+   "back": "Intensive lifestyle (5–7% weight loss, 150 min/wk) −58%; metformin −31%"
+  },
+  {
+   "front": "Prediabetes management?",
+   "back": "Structured lifestyle program ± weight-loss drug (GLP-1 RA); screen for CVD"
+  },
+  {
+   "front": "MODY features?",
+   "back": "Autosomal dominant, onset usually <25 y, impaired insulin secretion"
+  },
+  {
+   "front": "HNF-1α MODY treatment?",
+   "back": "Sulfonylurea (may stop insulin)"
+  },
+  {
+   "front": "HNF-1β MODY features?",
+   "back": "Renal cysts, pancreatic exocrine insufficiency, abnormal LFTs; needs insulin"
+  },
+  {
+   "front": "Glucokinase MODY?",
+   "back": "Mild stable fasting hyperglycemia; no treatment needed (except possibly pregnancy)"
+  },
+  {
+   "front": "Neonatal diabetes definition and test?",
+   "back": "Onset <6 months; genetic testing for all"
+  },
+  {
+   "front": "K-ATP channel neonatal diabetes treatment?",
+   "back": "Sulfonylureas (insulin can be stopped)"
+  },
+  {
+   "front": "Mitochondrial DNA diabetes?",
+   "back": "Diabetes + deafness"
+  },
+  {
+   "front": "Type 3c (pancreatogenic) diabetes?",
+   "back": "Pancreatic disease → insulin and glucagon deficiency; insulin preferred"
+  },
+  {
+   "front": "CF-related diabetes prevalence?",
+   "back": "~50% of CF patients"
+  },
+  {
+   "front": "Checkpoint inhibitor diabetes?",
+   "back": "Anti-PD-1/PD-L1; rapid onset, often DKA; requires insulin"
+  },
+  {
+   "front": "Blurred vision with hyperglycemia?",
+   "back": "Lens water changes; resolves with glucose control"
+  },
+  {
+   "front": "Preconception HbA1c target?",
+   "back": "<6.5%"
+  },
+  {
+   "front": "Annual diabetic foot exam components?",
+   "back": "Pulses, 128-Hz tuning fork, 10-g monofilament, pinprick, reflexes, deformity, ulcer sites"
+  },
+  {
+   "front": "Neuropathy screening timing?",
+   "back": "Distal polyneuropathy annually from diagnosis; autonomic 5 y after T1DM, at diagnosis T2DM"
+  },
+  {
+   "front": "Features suggesting type 1 in an adult?",
+   "back": "Age <35, nonobese, DKA, very high glucose, other autoimmunity → check islet antibodies"
+  },
+  {
+   "front": "C-peptide interpretation?",
+   "back": "Must pair with glucose; low C-peptide + high glucose → insulin needed"
+  },
+  {
+   "front": "Hypoglycemia threshold in history?",
+   "back": "<54 mg/dL (3.0 mmol/L)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "An asymptomatic 48-year-old man has an HbA1c of 6.7% on routine screening. He has no symptoms of hyperglycemia. What is the most appropriate next step?",
+   "options": [
+    "Diagnose diabetes and start insulin",
+    "Diagnose prediabetes",
+    "Order a 75-g OGTT as the only acceptable confirmation",
+    "Measure islet autoantibodies",
+    "Repeat testing on a different day to confirm"
+   ],
+   "answer": 4,
+   "explain": "Repeat abnormal screening results before diagnosing diabetes, unless acute metabolic derangement or markedly elevated glucose is present. (A: Diagnosis isn't confirmed, and insulin isn't indicated.) (B: 6.7% is above the prediabetes range.) (C: A repeat A1c or FPG is acceptable.) (D: Not indicated without type 1 features.) Source: Ch 0415, Diagnosis"
+  },
+  {
+   "q": "A 33-year-old woman has 3 weeks of polyuria, polydipsia and a 4-kg weight loss. A random plasma glucose is 286 mg/dL. Which statement is correct?",
+   "options": [
+    "Diabetes can be diagnosed now",
+    "A repeat test on another day is required",
+    "An HbA1c is required for diagnosis",
+    "A fasting glucose must be obtained first",
+    "An OGTT is required"
+   ],
+   "answer": 0,
+   "explain": "A random glucose ≥200 mg/dL with classic symptoms is sufficient to diagnose diabetes. Unequivocal hyperglycemia doesn't need repeat testing. (B: Not needed with symptoms and unequivocal hyperglycemia.) (C: Not required.) (D: Not required.) (E: Not required.) Source: Ch 0415, Diagnosis"
+  },
+  {
+   "q": "A 52-year-old man has a fasting plasma glucose of 114 mg/dL and an HbA1c of 6.1%. BMI is 31. What is the most appropriate management?",
+   "options": [
+    "Start insulin",
+    "Start a sulfonylurea",
+    "Refer to a structured lifestyle program targeting weight loss and activity",
+    "No action; recheck in 5 years",
+    "Diagnose type 2 diabetes"
+   ],
+   "answer": 2,
+   "explain": "Prediabetes (IFG 100–125, A1c 5.7–6.4%) should prompt referral to a structured lifestyle program. In the DPP, lifestyle change reduced progression by 58%. (A: Not indicated.) (B: Not indicated.) (D: A1c 6.0–6.5% carries a ~25% 5-year risk.) (E: Doesn't meet diabetes criteria.) Source: Ch 0415, Diagnosis; Prevention"
+  },
+  {
+   "q": "A 28-year-old Asian American man with a BMI of 24 kg/m² has a father with type 2 diabetes. He feels well. What is the most appropriate screening recommendation?",
+   "options": [
+    "Begin screening at age 35",
+    "Screen now with HbA1c or fasting glucose",
+    "Screening is not indicated because his BMI is <25",
+    "Screen only if symptoms develop",
+    "Screen with islet autoantibodies"
+   ],
+   "answer": 1,
+   "explain": "Screen adults of any age who are overweight (BMI ≥23 in Asian Americans) and have a risk factor such as a first-degree relative with T2DM. (A: Earlier screening is indicated.) (C: The BMI threshold for Asian Americans is 23.) (D: Many patients are asymptomatic.) (E: Not the screening test for T2DM.) Source: Ch 0415, Screening; Table 415-2"
+  },
+  {
+   "q": "A 12-year-old with cystic fibrosis is due for diabetes screening. Which test is recommended?",
+   "options": [
+    "HbA1c",
+    "Fasting glucose",
+    "Random glucose",
+    "C-peptide",
+    "Oral glucose tolerance test"
+   ],
+   "answer": 4,
+   "explain": "Cystic fibrosis–related diabetes screening begins at age 10 and uses an OGTT rather than HbA1c. (A: Not recommended for CF screening.) (B: Less sensitive here.) (C: Not a screening test.) (D: Not a screening test.) Source: Ch 0415, Screening"
+  },
+  {
+   "q": "A 31-year-old woman with a BMI of 22 is diagnosed with \"type 2 diabetes\" after presenting with mild DKA. She has a history of vitiligo and autoimmune thyroid disease. Which test is most useful to clarify her diabetes type?",
+   "options": [
+    "HbA1c",
+    "Islet autoantibodies (e.g., GAD)",
+    "Fasting lipid profile",
+    "OGTT",
+    "Genetic testing for HNF-1β"
+   ],
+   "answer": 1,
+   "explain": "Younger age, nonobese BMI, ketoacidosis and other autoimmune disease should prompt islet autoantibody measurement for possible adult-onset type 1 DM. (A: Doesn't classify the type.) (C: Doesn't classify the type.) (D: Doesn't classify the type.) (E: The features point to autoimmunity.) Source: Ch 0415, Classification of DM in an Individual Patient"
+  },
+  {
+   "q": "A 22-year-old man was diagnosed with diabetes at 17 and has been on low-dose insulin. His mother and maternal grandfather developed diabetes in their twenties. Islet autoantibodies are negative, and genetic testing shows an HNF-1α mutation. Which change in therapy is most appropriate to consider?",
+   "options": [
+    "Switch to a sulfonylurea",
+    "Increase basal insulin",
+    "Add pramlintide",
+    "Start teplizumab",
+    "Stop all therapy"
+   ],
+   "answer": 0,
+   "explain": "HNF-1α MODY often responds to sulfonylureas. Some patients thought to have type 1 DM have stopped insulin after switching. (B: May be unnecessary.) (C: Not indicated.) (D: For stage 2 autoimmune T1DM.) (E: Progressive hyperglycemia still needs treatment.) Source: Ch 0415, Monogenic Forms of DM"
+  },
+  {
+   "q": "A 26-year-old woman has had a fasting glucose of 112–125 mg/dL for years, with an HbA1c of 6.2% that hasn't changed. Her father has the same pattern. Genetic testing shows a heterozygous glucokinase mutation. She is not pregnant. What is the most appropriate management?",
+   "options": [
+    "Start metformin",
+    "Start a sulfonylurea",
+    "Start basal insulin",
+    "No glucose-lowering treatment",
+    "Start an SGLT2 inhibitor"
+   ],
+   "answer": 3,
+   "explain": "Glucokinase MODY causes mild, stable hyperglycemia that doesn't respond to oral agents and otherwise needs no treatment, except possibly in pregnancy. (A: Not needed or effective.) (B: Not needed or effective.) (C: Not needed.) (E: Not needed.) Source: Ch 0415, Monogenic Forms of DM"
+  },
+  {
+   "q": "A 4-month-old infant has persistent hyperglycemia requiring insulin. Genetic testing shows an activating mutation in the KCNJ11 (Kir6.2) subunit of the ATP-sensitive potassium channel. Which therapy may allow insulin to be stopped?",
+   "options": [
+    "Metformin",
+    "Sulfonylurea",
+    "GLP-1 receptor agonist",
+    "Teplizumab",
+    "Diazoxide"
+   ],
+   "answer": 1,
+   "explain": "Activating K-ATP channel mutations (Kir6.2/ABCC8) cause neonatal diabetes that may respond to sulfonylureas, allowing insulin to be stopped. All infants diagnosed before 6 months should have genetic testing. (A: Not the targeted therapy.) (C: Not the targeted therapy.) (D: For autoimmune stage 2 T1DM.) (E: Opens K-ATP channels and would worsen secretion.) Source: Ch 0415, Monogenic Forms of DM"
+  },
+  {
+   "q": "A 61-year-old woman on pembrolizumab for melanoma develops polyuria, a glucose of 520 mg/dL and ketoacidosis 4 months into therapy. What is the most appropriate long-term glucose-lowering therapy?",
+   "options": [
+    "Insulin",
+    "Metformin",
+    "Sulfonylurea",
+    "Dietary management only",
+    "DPP-4 inhibitor"
+   ],
+   "answer": 0,
+   "explain": "Checkpoint inhibitor–related diabetes is insulin-deficient, often presents with DKA, and requires insulin. (B: Insufficient for insulin deficiency.) (C: Insufficient for insulin deficiency.) (D: Insufficient for insulin deficiency.) (E: Insufficient for insulin deficiency.) Source: Ch 0415, Other Forms of DM"
+  },
+  {
+   "q": "A 14-year-old girl whose brother has type 1 diabetes has two positive islet autoantibodies and dysglycemia on OGTT, but no diabetes. Which therapy has been shown to delay progression to clinical type 1 diabetes?",
+   "options": [
+    "Metformin",
+    "Oral insulin",
+    "Teplizumab",
+    "Vitamin D",
+    "Gluten-free diet"
+   ],
+   "answer": 2,
+   "explain": "A single 14-day course of teplizumab (anti-CD3) delayed stage 3 T1DM by a median of 32.5 months in stage 2 disease (multiple autoantibodies plus dysglycemia). It is FDA-approved for this use. (A: Not shown to delay this.) (B: Not shown to delay this.) (D: A putative factor only.) (E: Not shown.) Source: Ch 0415, Type 1 DM"
+  },
+  {
+   "q": "A 58-year-old man with type 2 diabetes is seen for his annual examination. Which is part of the recommended foot examination to detect loss of protective sensation?",
+   "options": [
+    "Ankle-brachial index only",
+    "Plain radiographs of both feet",
+    "Nerve conduction studies",
+    "10-g monofilament and 128-Hz tuning fork testing",
+    "Skin biopsy"
+   ],
+   "answer": 3,
+   "explain": "The annual foot exam assesses pulses, 128-Hz vibration, 10-g monofilament, pinprick, reflexes, deformities and ulceration sites to detect loss of protective sensation. (A: Pulses are part of the exam, but ABI alone doesn't test sensation.) (B: Not routine.) (C: Not routine screening.) (E: Not routine screening.) Source: Ch 0415, Physical Examination"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0416-diabetes-mellitus-management-and-therapies",
+ "name": "Diabetes Mellitus: Management and Therapies (Harrison Ch 416)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 416: Diabetes Mellitus: Management and Therapies.",
+ "chapter": "Endocrinology",
+ "flashcards": [
+  {
+   "front": "HbA1c testing frequency?",
+   "back": "At least twice yearly if at goal; every 3 months if not at goal or therapy changed"
+  },
+  {
+   "front": "General HbA1c target in nonpregnant adults?",
+   "back": "<7% (≤6.5% for some)"
+  },
+  {
+   "front": "CGM time-in-range target?",
+   "back": ">70% within 70–180 mg/dL; <4% below 70; <1% below 54"
+  },
+  {
+   "front": "Preprandial and postprandial glucose targets?",
+   "back": "Preprandial 80–130; postprandial <180 mg/dL"
+  },
+  {
+   "front": "A1c goal for elderly with complex health/cognitive impairment?",
+   "back": "<8.0–8.5% with avoidance of hypoglycemia"
+  },
+  {
+   "front": "HbA1c 7% corresponds to average glucose?",
+   "back": "~154 mg/dL"
+  },
+  {
+   "front": "Conditions making HbA1c unreliable?",
+   "back": "Hemoglobinopathies, anemia, reticulocytosis, transfusion, uremia/dialysis, EPO, G6PD variants, HIV drugs"
+  },
+  {
+   "front": "Alternatives to HbA1c?",
+   "back": "Fructosamine or glycated albumin (2–4 weeks)"
+  },
+  {
+   "front": "Who should use CGM?",
+   "back": "All T1DM and T2DM on insulin"
+  },
+  {
+   "front": "Exercise recommendation in diabetes?",
+   "back": "150 min/wk moderate aerobic over ≥3 days (no >2-day gap) plus resistance training"
+  },
+  {
+   "front": "T1DM exercise rules?",
+   "back": "Delay if glucose >250 with ketones; eat carbs if <90; reduce insulin; inject non-exercising area"
+  },
+  {
+   "front": "Relative contraindication to vigorous exercise in diabetes?",
+   "back": "Untreated proliferative retinopathy"
+  },
+  {
+   "front": "Weight loss goal in T2DM?",
+   "back": "At least 5–10%"
+  },
+  {
+   "front": "Lesson from trials of tight control in high-ASCVD T2DM?",
+   "back": "Avoid hypoglycemia — associated with CV events and mortality"
+  },
+  {
+   "front": "Rapid-acting insulin profile?",
+   "back": "Onset <15 min, peak 0.5–1.5 h, duration 3–5 h"
+  },
+  {
+   "front": "Regular insulin profile and timing?",
+   "back": "Onset 0.5–1 h, peak 2–3 h, duration 4–8 h; inject 30–45 min before meals"
+  },
+  {
+   "front": "NPH profile?",
+   "back": "Onset 2–4 h, peak 4–10 h, duration 10–16 h"
+  },
+  {
+   "front": "Glargine and degludec duration?",
+   "back": "Glargine 20–24 h; degludec ~42 h; minimal peak"
+  },
+  {
+   "front": "Premixed insulin in T1DM?",
+   "back": "Not appropriate — no independent adjustment"
+  },
+  {
+   "front": "Inhaled insulin precautions?",
+   "back": "Check FEV1; avoid in lung disease and smokers"
+  },
+  {
+   "front": "T1DM total daily insulin?",
+   "back": "0.4–1.0 U/kg/d; 30–50% basal"
+  },
+  {
+   "front": "Correction factor estimate?",
+   "back": "1500/total daily insulin dose"
+  },
+  {
+   "front": "Preferred insulin delivery for most T1DM?",
+   "back": "Automated insulin delivery (pump + CGM + algorithm)"
+  },
+  {
+   "front": "Pump interruption risk?",
+   "back": "Rapid DKA (short-acting analog only) — need backup injection plan"
+  },
+  {
+   "front": "Pramlintide cautions?",
+   "back": "Reduce prandial insulin; avoid in hypoglycemia unawareness; nausea"
+  },
+  {
+   "front": "Metformin contraindications?",
+   "back": "eGFR <30, acidosis, unstable CHF, liver disease, severe hypoxemia"
+  },
+  {
+   "front": "When to hold metformin?",
+   "back": "Hospitalization, NPO, iodinated contrast"
+  },
+  {
+   "front": "Metformin long-term monitoring?",
+   "back": "Vitamin B12"
+  },
+  {
+   "front": "Sulfonylurea side effects?",
+   "back": "Hypoglycemia, weight gain"
+  },
+  {
+   "front": "Antibiotics interacting with sulfonylureas?",
+   "back": "Fluoroquinolones, clarithromycin, TMP-SMX, metronidazole, fluconazole"
+  },
+  {
+   "front": "Preferred sulfonylureas in elderly?",
+   "back": "Glimepiride or glipizide over glyburide"
+  },
+  {
+   "front": "Meglitinide usable in CKD?",
+   "back": "Repaglinide (with caution)"
+  },
+  {
+   "front": "GLP-1 RA benefits?",
+   "back": "Weight loss, no hypoglycemia alone, ↓CV events, renoprotection"
+  },
+  {
+   "front": "GLP-1 RA contraindications?",
+   "back": "Personal/family history of medullary thyroid cancer or MEN2; caution with gastroparesis, prior ileus"
+  },
+  {
+   "front": "GLP-1 RA eye concern?",
+   "back": "Semaglutide associated with retinopathy complications"
+  },
+  {
+   "front": "Tirzepatide?",
+   "back": "Dual GIP/GLP-1 agonist; A1c −1.8–2.4%; greatest weight loss"
+  },
+  {
+   "front": "DPP-4 inhibitor adverse effects?",
+   "back": "Angioedema, SJS, joint pain, rare pancreatitis; renal dose adjustment"
+  },
+  {
+   "front": "Avoid GLP-1/DPP-4 in which patients?",
+   "back": "Pancreatitis risk — pancreatic disease, heavy alcohol, very high TG, hypercalcemia"
+  },
+  {
+   "front": "SGLT-2 inhibitor benefits?",
+   "back": "↓ASCVD events, ↓HF hospitalization, ↓CKD progression, weight and BP reduction"
+  },
+  {
+   "front": "SGLT-2 inhibitor adverse effects?",
+   "back": "Genital mycotic infections, Fournier gangrene, volume depletion/AKI, euglycemic DKA, hyperkalemia tendency"
+  },
+  {
+   "front": "SGLT-2 inhibitor perioperative?",
+   "back": "Stop 3–4 days before surgery and during serious illness"
+  },
+  {
+   "front": "SGLT-2 inhibitor in T1DM?",
+   "back": "Generally avoid — DKA risk"
+  },
+  {
+   "front": "TZD mechanism and adverse effects?",
+   "back": "PPAR-γ agonist; weight gain, edema, CHF, fractures, macular edema"
+  },
+  {
+   "front": "TZD contraindications?",
+   "back": "NYHA III–IV heart failure, hepatic insufficiency"
+  },
+  {
+   "front": "Treating hypoglycemia on acarbose?",
+   "back": "Glucose (complex carbs absorbed slowly)"
+  },
+  {
+   "front": "Glucose-lowering drugs that don't cause hypoglycemia alone?",
+   "back": "Metformin, α-GI, GLP-1 RA, DPP-4i, TZD, SGLT-2i"
+  },
+  {
+   "front": "First-line T2DM therapy?",
+   "back": "Lifestyle + metformin"
+  },
+  {
+   "front": "T2DM with ASCVD add-on?",
+   "back": "GLP-1 RA or SGLT-2 inhibitor with proven CV benefit"
+  },
+  {
+   "front": "T2DM with HF or CKD add-on?",
+   "back": "SGLT-2 inhibitor"
+  },
+  {
+   "front": "When to start insulin first in T2DM?",
+   "back": "FPG >250–300 or symptomatic/catabolic, lean with weight loss, renal/hepatic disease, hospitalized"
+  },
+  {
+   "front": "Starting basal insulin in T2DM?",
+   "back": "0.1–0.4 U/kg or 10–15 U at bedtime, titrate 10–20%"
+  },
+  {
+   "front": "GRADE trial result?",
+   "back": "Liraglutide or basal insulin added to metformin beat glimepiride or sitagliptin"
+  },
+  {
+   "front": "Metabolic surgery in T2DM?",
+   "back": "Consider if BMI >30 and uncontrolled despite optimal medical therapy"
+  },
+  {
+   "front": "When to check ketones in T1DM?",
+   "back": "Glucose persistently >250 or N/V/abdominal pain/illness"
+  },
+  {
+   "front": "Preferred ketone test?",
+   "back": "Serum β-hydroxybutyrate (nitroprusside detects acetoacetate only)"
+  },
+  {
+   "front": "DKA classic signs?",
+   "back": "Kussmaul respirations, fruity breath, abdominal pain, N/V, dehydration"
+  },
+  {
+   "front": "DKA precipitants?",
+   "back": "Insulin omission, infection, infarction, pancreatitis, cocaine, pregnancy"
+  },
+  {
+   "front": "DKA lab criteria?",
+   "back": "Glucose >250, HCO3 <15–18 with ↑AG, ketonemia (β-OHB >3), pH 6.8–7.3"
+  },
+  {
+   "front": "Potassium at DKA presentation?",
+   "back": "Normal or high despite total deficit 3–5 mEq/kg"
+  },
+  {
+   "front": "Amylase in DKA?",
+   "back": "Often ↑ (salivary); check lipase if pancreatitis suspected"
+  },
+  {
+   "front": "Sodium correction for hyperglycemia?",
+   "back": "Add 1.6 mEq/L per 100 mg/dL glucose above normal"
+  },
+  {
+   "front": "Alcoholic ketoacidosis bicarbonate?",
+   "back": "Usually >15"
+  },
+  {
+   "front": "DKA initial fluids?",
+   "back": "0.9% NS or LR 2–3 L over 1–3 h, then 0.45% saline"
+  },
+  {
+   "front": "DKA insulin regimen?",
+   "back": "Regular 0.1 U/kg IV bolus then 0.1 U/kg/h"
+  },
+  {
+   "front": "Potassium threshold to hold insulin in DKA?",
+   "back": "K <3.3 mEq/L"
+  },
+  {
+   "front": "DKA potassium replacement?",
+   "back": "K <3.5: 10–20 mEq/h; 3.5–5: 10–20 mEq/L of fluid; >5: hold and recheck q2h"
+  },
+  {
+   "front": "When to add dextrose in DKA?",
+   "back": "Glucose 250 mg/dL — continue insulin"
+  },
+  {
+   "front": "Bicarbonate in DKA?",
+   "back": "Only if pH <7.0"
+  },
+  {
+   "front": "DKA resolution criteria?",
+   "back": "Glucose 150–200, normal ketones/pH, HCO3 ≥18"
+  },
+  {
+   "front": "Transition off insulin drip?",
+   "back": "SC long-acting with 2–4 h overlap before stopping"
+  },
+  {
+   "front": "Euglycemic DKA treatment?",
+   "back": "Start dextrose with insulin when saline begins; judge resolution by bicarbonate"
+  },
+  {
+   "front": "Major complication of DKA treatment in children?",
+   "back": "Cerebral edema"
+  },
+  {
+   "front": "HHS typical presentation?",
+   "back": "Elderly T2DM, weeks of polyuria and poor intake, confusion/coma, no Kussmaul/abdominal pain"
+  },
+  {
+   "front": "HHS labs?",
+   "back": "Glucose 600–1200+, osmolality >300, pH >7.3, HCO3 >18, minimal ketones, ↑corrected Na"
+  },
+  {
+   "front": "HHS mortality?",
+   "back": "Up to 15% (higher than DKA)"
+  },
+  {
+   "front": "HHS fluids?",
+   "back": "0.9% NS 1–3 L for hemodynamics (0.45% if Na >150), then hypotonic over 1–2 days"
+  },
+  {
+   "front": "Inpatient glucose target?",
+   "back": "140–180 mg/dL (110–140 selected); perioperative 80–180"
+  },
+  {
+   "front": "NICE-SUGAR finding?",
+   "back": "Tight ICU control (81–108) increased mortality and hypoglycemia"
+  },
+  {
+   "front": "Sliding-scale insulin alone inpatient?",
+   "back": "Inadequate — use basal + prandial + correction"
+  },
+  {
+   "front": "Oral diabetes agents on admission?",
+   "back": "Stop (SGLT-2i up to 1 week before planned admission)"
+  },
+  {
+   "front": "T1DM perioperative insulin?",
+   "back": "Never rapid-acting alone; continuous basal (IV infusion or reduced SC basal)"
+  },
+  {
+   "front": "Steroid hyperglycemia management?",
+   "back": "FPG >200 → insulin; AM steroid → AM NPH ± short-acting"
+  },
+  {
+   "front": "GDM screening timing and treatment?",
+   "back": "24–28 weeks; nutrition therapy then insulin"
+  },
+  {
+   "front": "Preconception A1c in pre-existing diabetes?",
+   "back": "<6.5% (malformations 4–10× if uncontrolled)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 22-year-old woman with type 1 diabetes has glucose 540 mg/dL, pH 7.12, bicarbonate 9 mEq/L, an elevated anion gap, and positive serum β-hydroxybutyrate. Serum potassium is 3.0 mEq/L. Two liters of normal saline have been started. What is the most appropriate next step?",
+   "options": [
+    "Start IV regular insulin at 0.1 U/kg/h immediately",
+    "Give sodium bicarbonate",
+    "Replace potassium and hold insulin until potassium is ≥3.3 mEq/L",
+    "Give SC glargine",
+    "Switch to 0.45% saline and start insulin"
+   ],
+   "answer": 2,
+   "explain": "If the initial potassium is <3.3 mEq/L, don't give insulin until potassium is corrected. Insulin drives potassium into cells despite a total-body deficit. (A: Risks life-threatening hypokalemia.) (B: Only if pH <7.0.) (D: Not initial DKA therapy.) (E: Insulin must still wait for potassium.) Source: Ch 0416, Table 416-9"
+  },
+  {
+   "q": "A 30-year-old man with DKA has been on an insulin infusion for 6 hours. Glucose has fallen to 240 mg/dL, but bicarbonate is 12 mEq/L and the anion gap remains elevated. What is the most appropriate adjustment?",
+   "options": [
+    "Stop the insulin infusion",
+    "Add dextrose to the IV fluids and continue the insulin infusion",
+    "Switch to SC rapid-acting insulin only",
+    "Give bicarbonate",
+    "Reduce the insulin infusion and stop IV fluids"
+   ],
+   "answer": 1,
+   "explain": "When glucose reaches 250 mg/dL, add 5–10% dextrose and continue insulin until ketoacidosis resolves. Acidosis resolves more slowly than hyperglycemia. (A: Ketoacidosis persists.) (C: Premature.) (D: pH isn't <7.0.) (E: Inadequate.) Source: Ch 0416, Table 416-9"
+  },
+  {
+   "q": "A patient's DKA has resolved (bicarbonate 20 mEq/L, normal anion gap), and she is eating breakfast. How should the transition off the IV insulin infusion be managed?",
+   "options": [
+    "Stop the infusion and start correction-scale insulin only",
+    "Stop the infusion and give glargine at bedtime",
+    "Stop the infusion and observe glucose for 4 hours",
+    "Start metformin and stop insulin",
+    "Give SC long-acting insulin and continue the infusion for 2–4 hours before stopping it"
+   ],
+   "answer": 4,
+   "explain": "Give long-acting insulin as soon as the patient eats, with a 2–4 hour overlap before stopping the infusion. IV regular insulin has a half-life of minutes. (A: Leaves no basal insulin.) (B: Creates a gap in insulin coverage.) (C: Risks recurrent DKA.) (D: Inappropriate for insulin-deficient DKA.) Source: Ch 0416, Table 416-9; Inpatient"
+  },
+  {
+   "q": "A 58-year-old woman with type 2 diabetes on metformin and empagliflozin has had 2 days of vomiting after gastroenteritis. Glucose is 182 mg/dL, pH 7.15, bicarbonate 10 mEq/L, anion gap 24, and serum β-hydroxybutyrate 5.1 mmol/L. Which is the most appropriate treatment?",
+   "options": [
+    "IV fluids only, because glucose is near normal",
+    "Insulin infusion without dextrose",
+    "Stop empagliflozin; give IV fluids with an insulin infusion plus a dextrose infusion",
+    "Sodium bicarbonate alone",
+    "Continue empagliflozin and add a sulfonylurea"
+   ],
+   "answer": 2,
+   "explain": "SGLT-2 inhibitor–associated euglycemic DKA is treated by starting dextrose with insulin when saline is started. Resolution is judged by bicarbonate, not glucose. (A: Insulin is required to stop ketogenesis.) (B: Risks hypoglycemia; dextrose is needed.) (D: Not indicated.) (E: Worsens DKA.) Source: Ch 0416, Table 416-9; SGLT-2 Inhibitors"
+  },
+  {
+   "q": "An 81-year-old nursing-home resident with type 2 diabetes is confused and markedly dehydrated. Glucose is 1,050 mg/dL, serum osmolality 380 mOsm/kg, pH 7.36, bicarbonate 22 mEq/L, and β-hydroxybutyrate is negative. Blood pressure is 86/50 mm Hg. Which is the most appropriate initial fluid?",
+   "options": [
+    "1–3 L of 0.9% saline over the first 2–3 hours",
+    "D5W at 300 mL/h",
+    "0.45% saline at 100 mL/h",
+    "3% hypertonic saline",
+    "No fluids until insulin is started"
+   ],
+   "answer": 0,
+   "explain": "In HHS, first stabilize hemodynamics with 1–3 L of 0.9% saline over 2–3 hours. Then correct the free-water deficit with hypotonic fluids over 1–2 days. (B: Hypotonic fluids come after hemodynamic stabilization.) (C: Inadequate for shock.) (D: Not indicated.) (E: Fluids come first; insulin follows.) Source: Ch 0416, Treatment: HHS"
+  },
+  {
+   "q": "A 63-year-old man with type 2 diabetes and a prior myocardial infarction has an HbA1c of 7.9% on metformin 2000 mg daily. eGFR is 75. Which agent is most appropriate to add?",
+   "options": [
+    "Glipizide",
+    "Sitagliptin",
+    "Acarbose",
+    "A GLP-1 receptor agonist with proven cardiovascular benefit",
+    "Pioglitazone"
+   ],
+   "answer": 3,
+   "explain": "GLP-1 RAs and SGLT-2 inhibitors reduce cardiovascular events and should be used in most patients with T2DM, guided by the presence of ASCVD. (A: No cardiovascular benefit; hypoglycemia.) (B: No proven cardiovascular benefit.) (C: Weak A1c effect.) (E: No proven cardiovascular benefit here.) Source: Ch 0416, Combination Therapy; Fig 416-3"
+  },
+  {
+   "q": "A 66-year-old woman with type 2 diabetes has an eGFR of 55 mL/min/1.73 m² and albuminuria. Her HbA1c is 7.6% on metformin. Which addition is most likely to slow progression of her kidney disease?",
+   "options": [
+    "Glimepiride",
+    "SGLT-2 inhibitor",
+    "NPH insulin",
+    "Pioglitazone",
+    "Sitagliptin"
+   ],
+   "answer": 1,
+   "explain": "Empagliflozin, canagliflozin and dapagliflozin reduce progression of diabetic kidney disease. Per the chapter, they should not be started when eGFR is <45. (A: No renal benefit.) (C: No renal benefit.) (D: No renal benefit; causes fluid retention.) (E: No renal benefit.) Source: Ch 0416, SGLT-2 Inhibitors"
+  },
+  {
+   "q": "A 70-year-old man with type 2 diabetes on metformin is scheduled for a contrast-enhanced CT. eGFR is 28 mL/min/1.73 m². What is the most appropriate action regarding metformin?",
+   "options": [
+    "Continue metformin at the same dose",
+    "Double the dose to compensate for missed meals",
+    "Stop metformin",
+    "Switch to a sulfonylurea at full dose",
+    "Continue metformin and hold it only after the CT"
+   ],
+   "answer": 2,
+   "explain": "Metformin should not be used with GFR <30 mL/min. It should also be stopped in patients receiving radiographic contrast and in hospitalized or NPO patients. (A: Contraindicated.) (B: Dangerous.) (D: Sulfonylureas cause hypoglycemia in renal insufficiency.) (E: Contraindicated at this eGFR.) Source: Ch 0416, Biguanides"
+  },
+  {
+   "q": "A 49-year-old woman with type 2 diabetes and obesity wants a GLP-1 receptor agonist for weight loss. Her brother had medullary thyroid carcinoma due to a RET mutation. What is the most appropriate advice?",
+   "options": [
+    "Start semaglutide with annual calcitonin",
+    "Start liraglutide at a lower dose",
+    "Start tirzepatide instead",
+    "GLP-1 receptor agonists are contraindicated with a family history of MEN2/MTC",
+    "Start exenatide immediately"
+   ],
+   "answer": 3,
+   "explain": "Because of thyroid C-cell tumors in rodents, GLP-1 RAs are contraindicated in people with medullary thyroid carcinoma or MEN. (A: Contraindicated.) (B: Contraindicated.) (C: Tirzepatide carries the same warning.) (E: Contraindicated.) Source: Ch 0416, GLP-1RAs"
+  },
+  {
+   "q": "A 44-year-old thin man presents with polyuria, polydipsia, a 7-kg weight loss, fasting glucose 340 mg/dL and HbA1c 12.4%. He has no ketoacidosis. Which is the most appropriate initial therapy?",
+   "options": [
+    "Insulin",
+    "Metformin alone",
+    "Sitagliptin",
+    "Acarbose",
+    "Lifestyle modification alone for 3 months"
+   ],
+   "answer": 0,
+   "explain": "Initial insulin is appropriate with severe (FPG >250–300) or symptomatic hyperglycemia, especially in lean patients with weight loss. It relieves glucose toxicity and may later be stopped. (B: Unlikely to achieve control alone.) (C: Inadequate.) (D: Inadequate.) (E: Inadequate.) Source: Ch 0416, Choice of Initial Glucose-Lowering Agent; Insulin Therapy in T2DM"
+  },
+  {
+   "q": "A 67-year-old woman with type 2 diabetes is admitted to a medical ward with cellulitis. She takes metformin and glipizide at home. Glucose readings are 220–280 mg/dL, and she is eating. Which inpatient regimen is most appropriate?",
+   "options": [
+    "Continue metformin and glipizide",
+    "Sliding-scale rapid-acting insulin alone",
+    "IV insulin infusion targeting 80–110 mg/dL",
+    "Basal plus prandial and correction insulin, targeting 140–180 mg/dL",
+    "No treatment until discharge"
+   ],
+   "answer": 3,
+   "explain": "Stop oral agents on admission and use basal plus prandial/correction insulin. Sliding scale alone is inadequate, the inpatient target is 140–180 mg/dL, and very strict control raised mortality in NICE-SUGAR. (A: Oral agents should be stopped.) (B: Inadequate alone.) (C: Target too strict and not needed outside the ICU.) (E: Hyperglycemia predicts poor outcomes.) Source: Ch 0416, Management in a Hospital"
+  },
+  {
+   "q": "An 84-year-old woman with type 2 diabetes, moderate dementia and recurrent falls lives in a long-term care facility. Which HbA1c goal is most appropriate?",
+   "options": [
+    "<6.0%",
+    "<6.5%",
+    "<7.0%",
+    "<7.5%",
+    "<8.5%, avoiding hypoglycemia"
+   ],
+   "answer": 4,
+   "explain": "For older adults with complex comorbidities, cognitive impairment or long-term care residence, an HbA1c goal of <8.5% with avoidance of hypoglycemia is reasonable. (A: Too strict; risks hypoglycemia.) (B: Too strict.) (C: For healthy adults.) (D: For robust elderly.) Source: Ch 0416, Table 416-4"
+  },
+  {
+   "q": "A 26-year-old man with type 1 diabetes plans to go running. His pre-exercise glucose is 290 mg/dL, and blood ketones are positive. What is the most appropriate advice?",
+   "options": [
+    "Run now to lower his glucose",
+    "Delay exercise",
+    "Eat carbohydrate and run",
+    "Take double his usual bolus and run",
+    "Run with a lower basal rate"
+   ],
+   "answer": 1,
+   "explain": "People with T1DM should delay exercise if glucose is >250 mg/dL and ketones are present. Low insulin with exercise catecholamines can worsen hyperglycemia and promote ketoacidosis. (A: Risks DKA.) (C: Carbohydrate is for glucose <90.) (D: Unsafe.) (E: Unsafe with ketosis.) Source: Ch 0416, Physical Activity"
+  },
+  {
+   "q": "A 68-year-old man with type 2 diabetes and NYHA class III heart failure with reduced ejection fraction needs additional glucose lowering. Which agent is contraindicated?",
+   "options": [
+    "Pioglitazone",
+    "Metformin",
+    "Empagliflozin",
+    "Dulaglutide",
+    "Insulin glargine"
+   ],
+   "answer": 0,
+   "explain": "Thiazolidinediones cause fluid retention and heart failure and are contraindicated in NYHA class III–IV heart failure. (B: Avoid only in unstable CHF.) (C: Reduces HF hospitalization.) (D: Not contraindicated.) (E: Can be used.) Source: Ch 0416, Thiazolidinediones"
+  }
+ ]
+},
 ];
