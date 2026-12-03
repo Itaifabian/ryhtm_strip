@@ -29734,4 +29734,8206 @@ const HARRISON_TOPICS = [
   }
  ]
 },
+{
+ "id": "harrison-ch0291-diseases-of-the-aorta",
+ "name": "Diseases of the Aorta (Harrison Ch 291)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 291: Diseases of the Aorta.",
+ "chapter": "Cardiology",
+ "flashcards": [
+  {
+   "front": "Coarctation associations and clue?",
+   "back": "Bicuspid valve, arch hypoplasia, intracranial aneurysms; arm-leg pulse delay/BP gradient"
+  },
+  {
+   "front": "True aneurysm vs pseudoaneurysm?",
+   "back": "True: all 3 layers; pseudo: adventitia/clot only"
+  },
+  {
+   "front": "Pathology of ascending vs descending/abdominal aneurysms?",
+   "back": "Ascending: medial degeneration (heritable); descending/abdominal: atherosclerosis"
+  },
+  {
+   "front": "Genes in heritable aortopathy?",
+   "back": "Marfan FBN1; Loeys-Dietz TGFBR1/2, TGFB2/3, SMAD3; vascular EDS COL3A1; familial ACTA2, MYH11"
+  },
+  {
+   "front": "Ascending aortic aneurysm definition?",
+   "back": "≥4.5 cm (4.0–4.4 = dilation)"
+  },
+  {
+   "front": "Thoracic aneurysm rupture risk by size?",
+   "back": "~2–3%/yr if <4 cm; ~7%/yr if >6 cm"
+  },
+  {
+   "front": "Symptoms of thoracic aortic aneurysm?",
+   "back": "Usually none; chest pain, cough, hoarseness, dysphagia, SVC syndrome, AR/HF"
+  },
+  {
+   "front": "Indications for genetic testing in thoracic aortic disease?",
+   "back": "Marfan/Loeys-Dietz/vascular EDS features or presentation <60"
+  },
+  {
+   "front": "Medical therapy for Marfan/Loeys-Dietz root dilation?",
+   "back": "β-blocker or ARB (losartan) — similar efficacy"
+  },
+  {
+   "front": "Surgery threshold for asymptomatic ascending aneurysm?",
+   "back": "≥5.5 cm (≥5.0 cm with high-risk features); any size if symptomatic"
+  },
+  {
+   "front": "Marfan aortic surgery threshold?",
+   "back": "≥4.5–5.0 cm"
+  },
+  {
+   "front": "Bicuspid valve undergoing AVR — ascending aorta replacement threshold?",
+   "back": "≥4.5 cm reasonable"
+  },
+  {
+   "front": "Descending thoracic aneurysm repair threshold?",
+   "back": "≥5.5 cm (≥5.0 with heritable aortopathy or growth >0.5 cm/yr)"
+  },
+  {
+   "front": "AAA location and cause?",
+   "back": "≥90% atherosclerotic, mostly infrarenal"
+  },
+  {
+   "front": "AAA 5-year rupture risk?",
+   "back": "<5 cm 1–2%; >5 cm 20–40%"
+  },
+  {
+   "front": "AAA screening recommendations?",
+   "back": "Ultrasound: men ≥65 ever smoked; consider women ≥65 ever smoked; ≥65 with affected sibling/child; thoracic/peripheral aneurysm"
+  },
+  {
+   "front": "Medical therapy for AAA?",
+   "back": "Statin, aspirin, BP <130/80; β-blockers/RAAS inhibitors don't slow growth"
+  },
+  {
+   "front": "AAA repair thresholds?",
+   "back": "Symptomatic or rapidly expanding: any size; asymptomatic ≥5.5 cm men, ≥5.0 cm women"
+  },
+  {
+   "front": "EVAR vs open AAA repair?",
+   "back": "EVAR lower short-term morbidity, similar long-term mortality; needs lifelong imaging for endoleak"
+  },
+  {
+   "front": "Ruptured AAA mortality?",
+   "back": "45–50% with emergency open repair"
+  },
+  {
+   "front": "Four acute aortic syndromes?",
+   "back": "Rupture, dissection, intramural hematoma, penetrating atherosclerotic ulcer"
+  },
+  {
+   "front": "Stanford classification?",
+   "back": "A: ascending involved; B: arch/descending only"
+  },
+  {
+   "front": "Risk factors for aortic dissection?",
+   "back": "HTN (70%), Marfan/LDS/EDS, bicuspid valve, coarctation, aortitis, 3rd-trimester pregnancy, cocaine, weightlifting, trauma"
+  },
+  {
+   "front": "Clinical features of aortic dissection?",
+   "back": "Sudden tearing chest/back pain, pulse deficits, AR, stroke, paraplegia, MI, tamponade, mesenteric/renal ischemia"
+  },
+  {
+   "front": "AR frequency in proximal dissection?",
+   "back": ">50%"
+  },
+  {
+   "front": "Best imaging for dissection?",
+   "back": "CT (most used), MRI, TEE (98% sensitive, misses arch)"
+  },
+  {
+   "front": "Initial medical therapy for dissection?",
+   "back": "IV β-blocker to HR 60–80, then nitroprusside to SBP ≤120; never hydralazine alone"
+  },
+  {
+   "front": "Treatment of type A dissection?",
+   "back": "Emergency surgery"
+  },
+  {
+   "front": "Treatment of type B dissection?",
+   "back": "Uncomplicated: medical; complicated (malperfusion, propagation, rupture, pain): TEVAR"
+  },
+  {
+   "front": "Follow-up imaging after type B dissection?",
+   "back": "CT/MRI at 1, 6, 12 months, then yearly"
+  },
+  {
+   "front": "Leriche syndrome?",
+   "back": "Aortoiliac occlusion: buttock/thigh claudication, impotence, absent femoral pulses"
+  },
+  {
+   "front": "Acute aortic occlusion cause and treatment?",
+   "back": "Saddle embolus from heart → emergency embolectomy/revascularization"
+  },
+  {
+   "front": "Takayasu arteritis?",
+   "back": "Young Asian women; arch/branch stenosis, arm claudication, pulse deficits; glucocorticoids ± steroid-sparing"
+  },
+  {
+   "front": "GCA aortic complications and treatment?",
+   "back": "Aortitis, AR; high-dose steroids, methotrexate, tocilizumab"
+  },
+  {
+   "front": "IgG4-related aortitis?",
+   "back": "Middle-aged men, retroperitoneal fibrosis, hydronephrosis; steroids, rituximab"
+  },
+  {
+   "front": "Mycotic aneurysm features and treatment?",
+   "back": "Staph/Strep/Salmonella, saccular, suprarenal, positive cultures; antibiotics + excision with revascularization in uninfected tissue"
+  },
+  {
+   "front": "Syphilitic aortitis features?",
+   "back": "15–30 yr after infection; ascending aorta linear calcification, AR, coronary ostial stenosis; penicillin + surgery"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 67-year-old man who smoked for 30 years and quit 10 years ago comes for a routine visit. He has no abdominal symptoms. Which screening test is recommended for him?",
+   "options": [
+    "One-time abdominal ultrasound for abdominal aortic aneurysm",
+    "CT angiography of the chest and abdomen",
+    "Abdominal radiograph",
+    "No screening, since he quit smoking",
+    "Annual abdominal MRI"
+   ],
+   "answer": 0,
+   "explain": "Ultrasound screening for AAA is recommended for men aged ≥65 who have ever smoked. In men 65–74, screening reduced aneurysm-related death by 42%. (B: CT isn't the screening test.) (C: ~25% of AAAs aren't calcified.) (D: Former smokers still qualify.) (E: MRI isn't the screening test.) Source: Ch 0291, Abdominal Aortic Aneurysms"
+  },
+  {
+   "q": "A 71-year-old man has an asymptomatic 4.6-cm infrarenal abdominal aortic aneurysm found on ultrasound. Blood pressure is 142/86 mm Hg and LDL 128 mg/dL. Which of the following is the most appropriate management?",
+   "options": [
+    "Elective endovascular repair now",
+    "Serial ultrasound surveillance with a statin, aspirin and blood pressure control",
+    "Beta blocker to slow aneurysm growth, with no imaging follow-up",
+    "Open surgical repair within 1 month",
+    "Repeat imaging only if symptoms develop"
+   ],
+   "answer": 1,
+   "explain": "Asymptomatic AAAs below the repair threshold (<5.5 cm in men) are followed with serial imaging. Early repair of smaller aneurysms didn't reduce long-term mortality. Statins, aspirin and BP <130/80 reduce cardiovascular events. (A: Below the repair threshold.) (C: β-blockers don't slow growth, and surveillance is needed.) (D: Below the repair threshold.) (E: Surveillance is needed.) Source: Ch 0291, Treatment: Abdominal Aortic Aneurysms"
+  },
+  {
+   "q": "A 73-year-old woman who smokes has an asymptomatic 5.1-cm infrarenal abdominal aortic aneurysm. Which of the following is the most appropriate management?",
+   "options": [
+    "Ultrasound surveillance every 12 months",
+    "Repair only when the diameter reaches 5.5 cm",
+    "Start losartan to halt growth",
+    "Elective repair (endovascular or open)",
+    "No action, since women rarely rupture"
+   ],
+   "answer": 3,
+   "explain": "Asymptomatic AAA repair is indicated at ≥5.0 cm in women (≥5.5 cm in men), because women rupture at smaller diameters. (A: Too conservative at 5.1 cm in a woman.) (B: 5.5 cm is the threshold for men.) (C: RAAS inhibitors don't slow growth.) (E: Women rupture at smaller sizes.) Source: Ch 0291, Treatment: Abdominal Aortic Aneurysms"
+  },
+  {
+   "q": "A 76-year-old man with a known 4.8-cm abdominal aortic aneurysm presents with 6 hours of new, constant low back pain. Blood pressure is 138/84 mm Hg, and the aneurysm is tender on palpation. CT shows no rupture. Which of the following is the most appropriate management?",
+   "options": [
+    "Analgesia and outpatient follow-up in 6 months",
+    "Repeat ultrasound in 3 months",
+    "Urgent repair",
+    "Start a beta blocker and observe",
+    "MRI of the lumbar spine first"
+   ],
+   "answer": 2,
+   "explain": "Repair is indicated for AAAs of any size that are symptomatic or expanding rapidly. Aneurysmal pain usually heralds rupture. (A: A symptomatic aneurysm needs repair.) (B: A symptomatic aneurysm needs repair.) (D: A symptomatic aneurysm needs repair.) (E: Spine imaging misplaces the priority.) Source: Ch 0291, Abdominal Aortic Aneurysms; Treatment"
+  },
+  {
+   "q": "A 58-year-old man with hypertension presents with sudden, severe tearing chest pain radiating to the back. Blood pressure is 168/94 mm Hg in the right arm and 128/80 mm Hg in the left, and a new diastolic murmur is heard. CT angiography shows an intimal flap in the ascending aorta extending into the arch. IV esmolol is started. Which definitive treatment is indicated?",
+   "options": [
+    "Thoracic endovascular aortic repair of the descending aorta",
+    "Medical therapy alone with blood pressure control",
+    "Fibrinolytic therapy",
+    "Elective surgery after 6 weeks of medical therapy",
+    "Emergency surgical repair"
+   ],
+   "answer": 4,
+   "explain": "Acute type A dissection (involving the ascending aorta) requires emergent surgery: excision of the flap, obliteration of the false lumen, and a graft (valve repair or composite root if needed). (A: TEVAR is for complicated type B.) (B: Medical therapy alone is for uncomplicated type B.) (C: Lytics are contraindicated.) (D: Delay is fatal.) Source: Ch 0291, Treatment: Aortic Dissection"
+  },
+  {
+   "q": "A 64-year-old man has an acute dissection confined to the descending thoracic aorta beyond the left subclavian artery. He has no malperfusion, his pain is controlled, and there's no expansion. Heart rate is 96/min and blood pressure 172/98 mm Hg. Which initial medical regimen is most appropriate?",
+   "options": [
+    "IV hydralazine to lower blood pressure quickly",
+    "IV beta blocker to a heart rate of 60–80/min, then nitroprusside if needed to an SBP of ≤120 mm Hg",
+    "Oral amlodipine and discharge",
+    "IV nitroprusside alone, before any beta blocker",
+    "Fluids to maintain a mean arterial pressure above 90 mm Hg"
+   ],
+   "answer": 1,
+   "explain": "Initial therapy lowers contractility and shear stress: an IV β-blocker (propranolol, metoprolol, esmolol) to HR 60–80, then a vasodilator such as nitroprusside to SBP ≤120. Uncomplicated type B is treated medically. (A: A direct vasodilator alone increases shear.) (C: Oral therapy and discharge are inadequate.) (D: Nitroprusside before β-blockade causes reflex tachycardia.) (E: Raising pressure is wrong.) Source: Ch 0291, Treatment: Aortic Dissection"
+  },
+  {
+   "q": "In a patient with acute aortic dissection and hypertension, which agent should NOT be used as monotherapy?",
+   "options": [
+    "IV esmolol",
+    "IV labetalol",
+    "IV metoprolol",
+    "IV hydralazine",
+    "IV diltiazem (when beta blockers are contraindicated)"
+   ],
+   "answer": 3,
+   "explain": "Isolated use of a direct vasodilator such as hydralazine is contraindicated. It increases hydraulic shear and heart rate and may propagate the dissection. (A: Appropriate.) (B: Labetalol is acceptable as a single agent.) (C: Appropriate.) (E: IV diltiazem is an alternative when β-blockers can't be used.) Source: Ch 0291, Treatment: Aortic Dissection"
+  },
+  {
+   "q": "A 61-year-old man with an acute type B aortic dissection develops rising creatinine, flank pain and absent flow to the left kidney on repeat CT, despite optimal blood pressure and heart rate control. Which treatment is most appropriate?",
+   "options": [
+    "Thoracic endovascular aortic repair (stent graft)",
+    "Continue medical therapy alone",
+    "Increase the nitroprusside dose",
+    "Hemodialysis and observation",
+    "Elective open repair in 3 months"
+   ],
+   "answer": 0,
+   "explain": "Complicated type B dissection (propagation, compromise of major branches/malperfusion, impending rupture, persistent pain) is treated with thoracic endovascular aortic repair. Surgery is reserved for when endovascular repair isn't feasible. (B: Ongoing malperfusion needs intervention.) (C: More drug doesn't fix malperfusion.) (D: Ongoing malperfusion needs intervention.) (E: Delay loses the kidney.) Source: Ch 0291, Treatment: Aortic Dissection"
+  },
+  {
+   "q": "A 45-year-old man has an incidentally found 4.7-cm ascending aortic aneurysm. He has a tricuspid aortic valve, no Marfanoid features and no family history he is aware of. Besides blood pressure control and imaging surveillance, which evaluation is recommended?",
+   "options": [
+    "Coronary angiography",
+    "Temporal artery biopsy",
+    "Repeat imaging only if symptoms develop",
+    "Immediate surgical repair",
+    "Genetic testing for heritable thoracic aortic disease"
+   ],
+   "answer": 4,
+   "explain": "Genetic testing is recommended for ascending thoracic aortic disease with features of Marfan, Loeys-Dietz or vascular EDS, or in patients presenting before age 60. At 4.7 cm without high-risk features, surveillance continues rather than immediate surgery. (A: Not indicated by these findings.) (B: Not indicated by these findings.) (C: Surveillance should be scheduled, not symptom-driven.) (D: Below the usual surgical threshold.) Source: Ch 0291, Thoracic Aortic Aneurysms"
+  },
+  {
+   "q": "A 62-year-old man who smokes has 1 year of bilateral buttock and thigh pain when walking two blocks, relieved by rest, and new erectile dysfunction. Femoral pulses are absent bilaterally, and there is a bruit below the umbilicus. Which diagnosis is most likely?",
+   "options": [
+    "Lumbar spinal stenosis",
+    "Bilateral superficial femoral artery occlusion",
+    "Aortoiliac occlusive disease (Leriche syndrome)",
+    "Acute saddle embolus",
+    "Abdominal aortic aneurysm with rupture"
+   ],
+   "answer": 2,
+   "explain": "Leriche syndrome (aortoiliac occlusive disease) causes buttock, thigh and calf claudication with impotence in men, absent femoral pulses and abdominal/femoral bruits. (A: Spinal stenosis doesn't remove pulses.) (B: SFA disease causes calf claudication with preserved femoral pulses.) (D: A saddle embolus is acute.) (E: Rupture causes acute pain and shock.) Source: Ch 0291, Chronic Atherosclerotic Occlusive Disease"
+  },
+  {
+   "q": "A 74-year-old man has fever and abdominal pain 2 weeks after a diarrheal illness. Blood cultures grow Salmonella. CT shows a new saccular suprarenal aortic aneurysm with periaortic inflammation. Which management is most appropriate?",
+   "options": [
+    "Antibiotics alone for 6 weeks",
+    "Antibiotics plus surgical excision of the infected aorta with revascularization through uninfected tissue",
+    "Endovascular stent graft without antibiotics",
+    "Observation with serial ultrasound",
+    "Glucocorticoids"
+   ],
+   "answer": 1,
+   "explain": "Mycotic aneurysm (Salmonella, staphylococci, streptococci, fungi; saccular, often suprarenal, sometimes after diarrheal illness) is treated with antibiotics plus surgical removal of the infected aorta and revascularization through uninfected tissue. (A: Antibiotics alone are inadequate.) (C: A stent without antibiotics leaves infection.) (D: Observation risks rupture.) (E: Steroids are harmful.) Source: Ch 0291, Infective Aortitis"
+  },
+  {
+   "q": "A 26-year-old woman of Japanese descent has months of fatigue, low-grade fever and arm pain with use. The left radial pulse is diminished, and blood pressure is 30 mm Hg lower in the left arm. ESR is 72 mm/h. MR angiography shows thickening and stenosis of the left subclavian artery and aortic arch. Which initial treatment is most appropriate?",
+   "options": [
+    "Penicillin",
+    "Immediate bypass surgery",
+    "Aspirin alone",
+    "Glucocorticoids",
+    "Anticoagulation with warfarin"
+   ],
+   "answer": 3,
+   "explain": "Takayasu arteritis (young Asian women, constitutional symptoms, high ESR, arm claudication, pulse and BP asymmetry, arch and branch stenoses) responds to glucocorticoids in most patients in the acute phase. Steroid-sparing agents may be added. (A: Penicillin treats syphilitic aortitis.) (B: Surgery is for critical fixed stenosis after inflammation is treated.) (C: Aspirin doesn't treat the vasculitis.) (E: Anticoagulation doesn't treat the vasculitis.) Source: Ch 0291, Takayasu Arteritis"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0292-arterial-diseases-of-the-extremities",
+ "name": "Arterial Diseases of the Extremities (Harrison Ch 292)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 292: Arterial Diseases of the Extremities.",
+ "chapter": "Cardiology",
+ "flashcards": [
+  {
+   "front": "Leading cause of PAD over age 40?",
+   "back": "Atherosclerosis"
+  },
+  {
+   "front": "Most commonly involved PAD segment?",
+   "back": "Femoropopliteal (80–90%)"
+  },
+  {
+   "front": "Claudication location vs lesion?",
+   "back": "One level below: aortoiliac → buttock/thigh/calf; femoropopliteal → calf"
+  },
+  {
+   "front": "CLTI symptoms?",
+   "back": "Rest pain worse at night supine, relieved by dangling; ulcers, gangrene"
+  },
+  {
+   "front": "Exam signs of severe PAD?",
+   "back": "Absent pulses, bruits, hair loss, shiny skin, elevation pallor, dependent rubor"
+  },
+  {
+   "front": "ABI interpretation?",
+   "back": "1.00–1.40 normal; 0.91–0.99 borderline; ≤0.90 PAD; >1.40 noncompressible"
+  },
+  {
+   "front": "Test when ABI >1.40?",
+   "back": "Toe-brachial index (abnormal ≤0.70)"
+  },
+  {
+   "front": "Test for equivocal claudication?",
+   "back": "Treadmill with post-exercise ABI drop"
+  },
+  {
+   "front": "When to do CTA/MRA/angiography in PAD?",
+   "back": "Only when planning revascularization"
+  },
+  {
+   "front": "PAD prognosis?",
+   "back": "5-year mortality 15–25%; CLTI without revascularization ~25% amputation at 1 year"
+  },
+  {
+   "front": "Antiplatelet therapy in symptomatic PAD?",
+   "back": "Aspirin or clopidogrel; warfarin not indicated"
+  },
+  {
+   "front": "Low-dose rivaroxaban in PAD?",
+   "back": "With aspirin improves CV and limb outcomes, more bleeding"
+  },
+  {
+   "front": "Statin intensity in PAD?",
+   "back": "High-intensity (≥50% LDL reduction) ± ezetimibe/PCSK9i"
+  },
+  {
+   "front": "β-blockers in PAD?",
+   "back": "Don't worsen claudication; OK especially with CAD"
+  },
+  {
+   "front": "First-line therapy to improve walking in claudication?",
+   "back": "Supervised exercise 30–45 min ≥3×/wk for 12 weeks"
+  },
+  {
+   "front": "Drug that improves claudication distance?",
+   "back": "Cilostazol (40–60%)"
+  },
+  {
+   "front": "Why vasodilators fail in PAD?",
+   "back": "Distal vasodilation lowers perfusion pressure (steal)"
+  },
+  {
+   "front": "What to avoid in PAD foot care?",
+   "back": "Elastic support hose (reduces skin blood flow)"
+  },
+  {
+   "front": "Revascularization indications in PAD?",
+   "back": "CLTI; disabling/progressive claudication despite medical therapy"
+  },
+  {
+   "front": "Preoperative coronary revascularization before vascular surgery?",
+   "back": "Doesn't improve outcomes; only for unstable/refractory angina or suspected LM/3VD"
+  },
+  {
+   "front": "FMD angiographic appearance?",
+   "back": "Multifocal 'string of beads'; focal (unifocal <1 cm, tubular ≥1 cm)"
+  },
+  {
+   "front": "Buerger disease features?",
+   "back": "Young male smokers; distal arterial occlusion, Raynaud, migratory thrombophlebitis, corkscrew collaterals"
+  },
+  {
+   "front": "Buerger disease treatment?",
+   "back": "Complete tobacco abstinence"
+  },
+  {
+   "front": "Sources of arterial emboli?",
+   "back": "AF, MI, LV aneurysm, cardiomyopathy, endocarditis, prosthetic valve, myxoma, aortic atheroma, PFO"
+  },
+  {
+   "front": "Where do lower-extremity emboli lodge?",
+   "back": "Femoral bifurcation most often, then iliac, aorta, popliteal"
+  },
+  {
+   "front": "Acute limb ischemia management?",
+   "back": "IV heparin immediately; urgent embolectomy/thrombolysis if threatened; amputation if nonviable"
+  },
+  {
+   "front": "When is surgery preferred over thrombolysis in acute limb ischemia?",
+   "back": "When flow must be restored within 24 h"
+  },
+  {
+   "front": "Signs of nonviable limb?",
+   "back": "Sensory loss, paralysis, no arterial or venous Doppler signal"
+  },
+  {
+   "front": "Atheroembolism features?",
+   "back": "After catheterization; blue toes, livedo, palpable pulses, renal failure, cholesterol crystals on biopsy"
+  },
+  {
+   "front": "Thoracic outlet syndrome types?",
+   "back": "Neurogenic, arterial, venous (Paget-Schroetter effort thrombosis)"
+  },
+  {
+   "front": "Popliteal artery aneurysm facts?",
+   "back": "Most common peripheral aneurysm; ~50% bilateral; thrombosis/embolism; repair if symptomatic or >2–3 cm"
+  },
+  {
+   "front": "Nicoladoni-Branham sign?",
+   "back": "Compressing a large AV fistula slows heart rate"
+  },
+  {
+   "front": "Raynaud color sequence?",
+   "back": "White (spasm) → blue → red (hyperemia)"
+  },
+  {
+   "front": "Primary vs secondary Raynaud?",
+   "back": "Primary: young women, normal pulses/capillaries, mild; secondary: scleroderma, SLE, atherosclerosis, Buerger, drugs, vibration"
+  },
+  {
+   "front": "Raynaud frequency in scleroderma?",
+   "back": "80–90%; presenting symptom in 30%"
+  },
+  {
+   "front": "Drugs causing Raynaud?",
+   "back": "Ergots, methysergide, β-blockers, bleomycin, vinblastine, cisplatin, gemcitabine"
+  },
+  {
+   "front": "Raynaud treatment?",
+   "back": "Warm clothing, avoid cold/tobacco; severe → nifedipine/amlodipine; prazosin, PDE5i, topical nitrates"
+  },
+  {
+   "front": "Acrocyanosis vs Raynaud?",
+   "back": "Acrocyanosis: persistent, painless, no blanching, normal pulses"
+  },
+  {
+   "front": "Livedo racemosa significance?",
+   "back": "Secondary (atheroemboli, SLE, antiphospholipid, Sneddon); irregular, doesn't improve with warming"
+  },
+  {
+   "front": "Erythromelalgia features and treatment?",
+   "back": "Burning red feet with warmth/dependency, pulses present; myeloproliferative (PV/ET) → aspirin"
+  },
+  {
+   "front": "Frostbite rewarming?",
+   "back": "40–44°C water bath; no massage, ice, or extreme heat"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 68-year-old man with long-standing type 2 diabetes and CKD has calf pain after walking one block. Pedal pulses are faint. The ankle-brachial index is 1.52 bilaterally. Which test best establishes whether he has peripheral artery disease?",
+   "options": [
+    "Toe-brachial index",
+    "Repeat ABI in 1 year",
+    "Reassurance, since the ABI is normal",
+    "Venous duplex ultrasound",
+    "Lumbar spine MRI"
+   ],
+   "answer": 0,
+   "explain": "An ABI >1.40 indicates noncompressible, calcified arteries (common in diabetes and CKD). In that case, PAD is detected with the toe-brachial index (abnormal ≤0.70). (B: The ABI is falsely high and uninterpretable.) (C: The ABI is falsely high and uninterpretable.) (D: Venous studies don't assess arterial disease.) (E: Spine imaging doesn't assess arterial disease.) Source: Ch 0292, Noninvasive Testing"
+  },
+  {
+   "q": "A 64-year-old woman who smokes has 6 months of reproducible calf pain after walking three blocks, relieved within minutes by rest. ABI is 0.72 on the right. She has no rest pain or tissue loss. She takes aspirin and atorvastatin 80 mg. Which additional intervention most improves her walking distance?",
+   "options": [
+    "Femoropopliteal bypass",
+    "Warfarin",
+    "Supervised exercise training (30–45 min, at least 3 times weekly for 12 weeks) with smoking cessation",
+    "Amlodipine",
+    "Elastic compression stockings"
+   ],
+   "answer": 2,
+   "explain": "Supervised exercise (30–45 minutes, ≥3 times weekly for 12 weeks) prolongs walking distance, often as much as or more than revascularization. Smoking cessation is essential. (A: Revascularization is for disabling claudication despite medical therapy.) (B: Warfarin isn't indicated.) (D: Vasodilators are ineffective.) (E: Elastic hose reduces skin blood flow.) Source: Ch 0292, Treatment: Peripheral Artery Disease"
+  },
+  {
+   "q": "A 70-year-old man with claudication persists with symptoms despite supervised exercise, smoking cessation, a statin and aspirin. Which medication has been shown to increase claudication distance by about 40–60%?",
+   "options": [
+    "Pentoxifylline",
+    "Cilostazol",
+    "Prazosin",
+    "Nifedipine",
+    "Warfarin"
+   ],
+   "answer": 1,
+   "explain": "Cilostazol, a PDE3 inhibitor, increases claudication distance by 40–60% and improves quality of life. (A: Pentoxifylline's efficacy is inconsistent.) (C: α-blockers are ineffective vasodilators in PAD.) (D: CCBs are ineffective vasodilators in PAD.) (E: Warfarin isn't indicated.) Source: Ch 0292, Treatment: Peripheral Artery Disease"
+  },
+  {
+   "q": "A 66-year-old man with symptomatic PAD and prior MI has a blood pressure of 152/90 mm Hg. He is worried that a beta blocker will worsen his leg pain. Which statement is correct?",
+   "options": [
+    "Beta blockers are contraindicated in PAD",
+    "Only verapamil is safe in PAD",
+    "Beta blockers markedly worsen claudication and must be avoided",
+    "Beta blockers don't worsen claudication and may be used, especially with coexisting CAD",
+    "Blood pressure shouldn't be treated in PAD because it reduces limb perfusion"
+   ],
+   "answer": 3,
+   "explain": "β-blockers don't worsen claudication and may be used to treat hypertension, especially with coexisting CAD. ACEi/ARBs also reduce CV events in symptomatic PAD. (A: β-blockers aren't contraindicated.) (B: Verapamil isn't uniquely safe.) (C: β-blockers don't worsen claudication.) (E: BP control is recommended.) Source: Ch 0292, Treatment: Peripheral Artery Disease"
+  },
+  {
+   "q": "A 74-year-old woman with diabetes has severe foot pain at night that improves when she hangs her leg over the side of the bed. She has a nonhealing ulcer on the great toe, and ABI is 0.32. Which of the following is the most appropriate management?",
+   "options": [
+    "Cilostazol and reassessment in 3 months",
+    "Supervised exercise program",
+    "IV prostaglandin infusion",
+    "Elastic support hose and leg elevation",
+    "Arterial imaging (CTA, MRA or angiography) to plan revascularization"
+   ],
+   "answer": 4,
+   "explain": "Chronic limb-threatening ischemia (rest pain relieved by dependency, nonhealing ulcer, very low ABI) warrants revascularization to relieve pain and prevent limb loss. Imaging defines the anatomy first. Without revascularization, ~25% need amputation within a year. (A: No medical therapy is effective for CLTI.) (B: No medical therapy is effective for CLTI.) (C: Prostaglandins are ineffective.) (D: Elastic hose reduces skin flow.) Source: Ch 0292, Prognosis; Revascularization"
+  },
+  {
+   "q": "A 72-year-old woman with atrial fibrillation not on anticoagulation develops sudden severe pain, pallor and coldness of the right leg 3 hours ago. Femoral pulse is present, but popliteal and pedal pulses are absent. Sensation is mildly reduced and motor function is intact. Which of the following is the most appropriate immediate step?",
+   "options": [
+    "Start IV heparin and arrange urgent revascularization (embolectomy or catheter-directed therapy)",
+    "Aspirin and outpatient vascular referral",
+    "Cilostazol",
+    "Wait 24 hours to see whether collaterals develop",
+    "Primary amputation"
+   ],
+   "answer": 0,
+   "explain": "In acute limb ischemia, anticoagulate with IV heparin immediately to prevent propagation and recurrent embolism. With a threatened but viable limb of recent onset, restore flow urgently by surgical embolectomy or catheter-directed thrombolysis/thrombectomy. (B: Too slow and inadequate.) (C: Too slow and inadequate.) (D: Delay risks limb loss.) (E: The limb is viable.) Source: Ch 0292, Treatment: Acute Limb Ischemia"
+  },
+  {
+   "q": "A 79-year-old man presents 30 hours after the onset of acute right leg ischemia. The leg is mottled and paralyzed with complete sensory loss, and there are no Doppler signals in either the arteries or the veins of the foot. Which of the following is the most appropriate management?",
+   "options": [
+    "Catheter-directed thrombolysis",
+    "Surgical embolectomy",
+    "Amputation",
+    "IV heparin alone with observation",
+    "Supervised exercise"
+   ],
+   "answer": 2,
+   "explain": "Amputation is performed when the limb isn't viable: sensory loss, paralysis, and no Doppler-detected flow in both arteries and veins. (A: Revascularizing a dead limb is futile.) (B: Revascularizing a dead limb is futile.) (D: Observation doesn't address a dead limb.) (E: Exercise is irrelevant here.) Source: Ch 0292, Treatment: Acute Limb Ischemia"
+  },
+  {
+   "q": "Two days after cardiac catheterization via the femoral artery, a 71-year-old man has painful purple discoloration of several toes and livedo reticularis on both feet. Dorsalis pedis and posterior tibial pulses are palpable. Creatinine has risen. Which diagnosis is most likely?",
+   "options": [
+    "Acute embolic occlusion of the popliteal artery",
+    "Atheroembolism (cholesterol emboli)",
+    "Raynaud phenomenon",
+    "Contrast-induced vasculitis",
+    "Deep-vein thrombosis"
+   ],
+   "answer": 1,
+   "explain": "Atheroembolism, often after intra-arterial procedures, lodges in small vessels. Distal pulses stay palpable, with \"blue toe,\" livedo reticularis, tender spots and renal insufficiency. Biopsy shows cholesterol crystals. (A: A large-vessel embolus removes pulses.) (C: Raynaud is episodic and cold-induced.) (D: Contrast doesn't cause this vasculitis.) (E: DVT doesn't cause blue toes.) Source: Ch 0292, Atheroembolism"
+  },
+  {
+   "q": "A 34-year-old man who smokes two packs per day has painful ulcers on two fingertips, foot claudication and episodes of tender red cords along superficial leg veins. Brachial and popliteal pulses are normal, but radial and posterior tibial pulses are absent. Angiography shows smooth, tapering occlusions of distal vessels with corkscrew collaterals and no proximal atherosclerosis. Which intervention is most important?",
+   "options": [
+    "Long-term warfarin",
+    "High-dose glucocorticoids",
+    "Aortofemoral bypass",
+    "Complete abstinence from all tobacco",
+    "Cilostazol alone"
+   ],
+   "answer": 3,
+   "explain": "Thromboangiitis obliterans (Buerger disease: young male smokers, distal arterial occlusions, Raynaud, migratory thrombophlebitis, corkscrew collaterals) has no specific treatment except abstaining from tobacco. Continued smoking worsens the prognosis. (A: Anticoagulants don't help.) (B: Glucocorticoids don't help.) (C: The disease is distal.) (E: Cilostazol alone doesn't address the cause.) Source: Ch 0292, Thromboangiitis Obliterans"
+  },
+  {
+   "q": "A 28-year-old woman has episodes since adolescence of her fingers turning white then blue in the cold, followed by painful redness on rewarming. Pulses are normal, nailfold capillaroscopy is normal, and ANA is negative. Despite gloves and avoiding cold, attacks now occur daily and interfere with work. Which treatment is most appropriate?",
+   "options": [
+    "Nifedipine (or amlodipine)",
+    "Propranolol",
+    "Ergotamine",
+    "Digital sympathectomy as first-line therapy",
+    "Warfarin"
+   ],
+   "answer": 0,
+   "explain": "Severe primary Raynaud phenomenon is treated with dihydropyridine CCBs (nifedipine, amlodipine), which reduce attack frequency and severity. Diltiazem is less effective. (B: β-blockers can precipitate Raynaud.) (C: Ergots can precipitate Raynaud.) (D: Sympathectomy is for refractory cases.) (E: Warfarin isn't indicated.) Source: Ch 0292, Treatment: Raynaud Phenomenon; Table 292-1"
+  },
+  {
+   "q": "A 69-year-old man has a pulsatile mass behind the right knee. Duplex ultrasound shows a 2.8-cm popliteal artery aneurysm with mural thrombus. He has no symptoms. Which of the following is the most appropriate management?",
+   "options": [
+    "Repair of the aneurysm, plus imaging of the contralateral popliteal artery and abdominal aorta",
+    "Observation, since popliteal aneurysms rarely cause complications",
+    "Aspirin and repeat ultrasound in 5 years",
+    "Repair only if it ruptures",
+    "Compression stockings"
+   ],
+   "answer": 0,
+   "explain": "Popliteal aneurysms (the most common peripheral aneurysm) are bilateral in ~50% and often accompany aortic aneurysms. They usually present with thrombosis or embolism. Repair is indicated if symptomatic or >2–3 cm. (B: Observation risks limb ischemia.) (C: A 5-year interval risks limb ischemia.) (D: Rupture is the less common complication; thrombosis and embolism are the main risk.) (E: Compression doesn't treat the aneurysm.) Source: Ch 0292, Popliteal Artery Aneurysm"
+  },
+  {
+   "q": "A 57-year-old woman has burning pain and redness of both feet, triggered by warm environments and standing, and relieved by cool water and elevation. Pedal pulses are normal. Hemoglobin is 18.4 g/dL with a JAK2 mutation. Which treatment is most likely to relieve her symptoms?",
+   "options": [
+    "Nifedipine",
+    "Warm soaks",
+    "Aspirin",
+    "Compression stockings",
+    "Bypass surgery"
+   ],
+   "answer": 2,
+   "explain": "Erythromelalgia (burning, red extremities triggered by warmth and dependency, relieved by cooling; pulses present) is often secondary to myeloproliferative disorders such as polycythemia vera. Aspirin may relieve it in that setting. (A: CCBs can cause erythromelalgia.) (B: Heat worsens it.) (D: Compression doesn't help.) (E: There's no arterial occlusion to bypass.) Source: Ch 0292, Erythromelalgia"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0298-asthma",
+ "name": "Asthma (Harrison Ch 298)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 298: Asthma.",
+ "chapter": "Pulmonology",
+ "flashcards": [
+  {
+   "front": "Drug triggers of asthma?",
+   "back": "β-blockers (even ophthalmic), aspirin/NSAIDs (AERD); ACE inhibitor cough mimics poor control"
+  },
+  {
+   "front": "Asthma mimics?",
+   "back": "HF, COPD, α1-antitrypsin deficiency, mass/foreign body, vocal cord dysfunction, bronchiolitis obliterans, bronchiectasis, tracheomalacia"
+  },
+  {
+   "front": "Comorbidities worsening asthma control?",
+   "back": "Rhinosinusitis/polyps, obesity, GERD, vocal cord dysfunction, COPD, anxiety/depression, OSA"
+  },
+  {
+   "front": "Nocturnal cough as the only symptom?",
+   "back": "Consider postnasal drip or GERD"
+  },
+  {
+   "front": "Bronchodilator reversibility definition?",
+   "back": "FEV1 ↑ ≥10% of predicted (new) or ≥12% and 200 mL (old)"
+  },
+  {
+   "front": "Lung volumes and DLCO in uncomplicated asthma?",
+   "back": "Normal"
+  },
+  {
+   "front": "Test when spirometry is nondiagnostic?",
+   "back": "Methacholine challenge (PD20 ≤400 μg positive), mannitol, exercise/cold air"
+  },
+  {
+   "front": "Significance of eosinophils ≥300/μL in asthma?",
+   "back": "Type 2 inflammation; likely biologic response; very high → EGPA"
+  },
+  {
+   "front": "Total IgE >1000 in asthma?",
+   "back": "Consider ABPA"
+  },
+  {
+   "front": "FeNO interpretation?",
+   "back": ">35–40 ppb untreated = type 2; >20–25 on ICS = nonadherence or persistent inflammation"
+  },
+  {
+   "front": "Asthma control goals?",
+   "back": "Symptoms ≤2/wk, night waking ≤2/mo, reliever ≤2/wk, ≤1 exacerbation/yr"
+  },
+  {
+   "front": "Vaccines for adults with asthma?",
+   "back": "Pneumococcal (any age), annual influenza, COVID-19, RSV"
+  },
+  {
+   "front": "SABA side effects?",
+   "back": "Tremor, tachycardia, hypokalemia, type B lactic acidosis"
+  },
+  {
+   "front": "Significance of frequent SABA use?",
+   "back": "Poor control and increased mortality"
+  },
+  {
+   "front": "LABA rule in asthma?",
+   "back": "Never monotherapy; always with ICS"
+  },
+  {
+   "front": "Which LABA can be used as a reliever?",
+   "back": "Formoterol (fast onset) as ICS-formoterol"
+  },
+  {
+   "front": "ICS side effects and prevention?",
+   "back": "Thrush/hoarseness (spacer, rinse), bruising, osteoporosis, cataract/glaucoma, growth suppression"
+  },
+  {
+   "front": "Prednisone for asthma exacerbation?",
+   "back": "40–60 mg/d with taper over 1–2 weeks"
+  },
+  {
+   "front": "Prophylaxis with chronic prednisone ≥20 mg/d?",
+   "back": "Pneumocystis prophylaxis + bone protection"
+  },
+  {
+   "front": "Leukotriene modifier niches?",
+   "back": "Exercise-induced bronchospasm, AERD, rhinitis; montelukast suicidal ideation warning"
+  },
+  {
+   "front": "Omalizumab criteria?",
+   "back": "IgE ≥30 + perennial allergen sensitization, uncontrolled on ICS/LABA; anaphylaxis 0.2%"
+  },
+  {
+   "front": "Anti-IL-5 criteria?",
+   "back": "Eos ≥300 + ≥2 OCS exacerbations/yr on ICS/LABA; reduces OCS need regardless of eos if OCS-dependent"
+  },
+  {
+   "front": "Dupilumab in asthma?",
+   "back": "Anti-IL-4Rα; eosinophilic or FeNO ≥20–25; OCS-dependent; may transiently raise eosinophils"
+  },
+  {
+   "front": "Tezepelumab?",
+   "back": "Anti-TSLP; effective even without type 2 biomarkers"
+  },
+  {
+   "front": "First step before stepping up asthma therapy?",
+   "back": "Check inhaler technique and adherence; address exposures/comorbidities"
+  },
+  {
+   "front": "GINA step 1–2 preferred reliever?",
+   "back": "As-needed low-dose ICS-formoterol"
+  },
+  {
+   "front": "GINA step 3 and 4 controllers?",
+   "back": "Low-dose then medium-dose ICS-formoterol maintenance and reliever"
+  },
+  {
+   "front": "Step 5 asthma therapy?",
+   "back": "High-dose ICS/LABA + LAMA, then biologic; azithromycin; avoid OCS"
+  },
+  {
+   "front": "ED management of asthma exacerbation?",
+   "back": "Nebulized SABA q20 min, systemic steroids if no response in 1–2 h, O2, ipratropium, ± magnesium"
+  },
+  {
+   "front": "Asthma admission criteria?",
+   "back": "PEF <60% or severe tachypnea after 4–6 h"
+  },
+  {
+   "front": "Normal PCO2 in severe asthma attack means?",
+   "back": "Impending respiratory failure"
+  },
+  {
+   "front": "Ventilator strategy in status asthmaticus?",
+   "back": "Low rate, low tidal volume, permissive hypercapnia"
+  },
+  {
+   "front": "Antibiotics in asthma exacerbation?",
+   "back": "Only with signs of infection"
+  },
+  {
+   "front": "Risk factors for asthma death?",
+   "back": "Prior ICU/intubation, ≥2 ED visits in 6 mo, daily prednisone, new diagnosis, illicit drugs, depression, low SES"
+  },
+  {
+   "front": "Exercise-induced bronchospasm management?",
+   "back": "Warm-up, mask in cold, pre-exercise SABA; LTRA for regular exercise; no LABA alone"
+  },
+  {
+   "front": "Asthma drugs in pregnancy?",
+   "back": "Albuterol, budesonide, beclomethasone, fluticasone safe; treat exacerbations fully; avoid PGF2α"
+  },
+  {
+   "front": "AERD triad and management?",
+   "back": "Asthma, nasal polyps, aspirin/NSAID reactions; avoid COX-1 inhibitors, leukotriene modifiers, dupilumab/anti-IL-5; desensitize if aspirin needed"
+  },
+  {
+   "front": "Nasal polyps in an adult asthmatic suggest?",
+   "back": "AERD"
+  },
+  {
+   "front": "Vocal cord dysfunction diagnosis?",
+   "back": "Laryngoscopy during symptoms; women, anxiety"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 24-year-old woman has 1 year of episodic cough, chest tightness and wheeze with exercise and cold air. Examination and spirometry today (while asymptomatic) are normal, with no bronchodilator response. Which test is most appropriate to confirm the diagnosis?",
+   "options": [
+    "Chest CT",
+    "Repeat spirometry in 1 year",
+    "Methacholine challenge test",
+    "Serum IgE level",
+    "Empirical high-dose oral prednisone"
+   ],
+   "answer": 2,
+   "explain": "When spirometry is nondiagnostic, bronchoprovocation demonstrates airway hyperresponsiveness. Methacholine is most common, and a PD20 ≤400 μg indicates hyperreactivity. Mannitol, exercise or cold-air challenge are alternatives. (A: CT doesn't confirm asthma.) (B: Delay doesn't help.) (D: IgE indicates atopy, not asthma.) (E: Empirical high-dose steroids aren't diagnostic.) Source: Ch 0298, Assessment of Airway Responsiveness"
+  },
+  {
+   "q": "A 30-year-old man has asthma symptoms twice a month, with no nighttime awakenings or exacerbations, and normal lung function. He uses albuterol alone as needed. According to GINA-based guidance, which reliever strategy is preferred?",
+   "options": [
+    "As-needed low-dose ICS-formoterol",
+    "Albuterol alone as needed, unchanged",
+    "Daily salmeterol",
+    "Daily oral montelukast plus albuterol",
+    "Daily theophylline"
+   ],
+   "answer": 0,
+   "explain": "GINA recommends ICS-formoterol (anti-inflammatory reliever) at all steps, including step 1, instead of albuterol alone. Frequent SABA use without ICS is linked to higher mortality. (B: SABA alone carries risk.) (C: LABA monotherapy isn't used in asthma.) (D: Montelukast is an alternative, not preferred.) (E: Theophylline is rarely used.) Source: Ch 0298, Approach to the Patient; Table 298-5"
+  },
+  {
+   "q": "A 41-year-old woman on low-dose budesonide-formoterol maintenance and reliever therapy still uses her reliever 4–5 times weekly and wakes at night twice a month. Before stepping up therapy, which of the following is the most appropriate next step?",
+   "options": [
+    "Add omalizumab",
+    "Start daily prednisone 10 mg",
+    "Order a chest CT",
+    "Switch to salmeterol alone",
+    "Check inhaler technique and adherence, and review exposures and comorbidities"
+   ],
+   "answer": 4,
+   "explain": "Poor adherence or inhaler technique causes poor control in up to 50% of referred patients. Address these, along with exposures and comorbidities, before stepping up. (A: A biologic is step 5.) (B: Chronic oral steroids are a last resort.) (C: CT is for severe or atypical disease.) (D: LABA monotherapy is contraindicated.) Source: Ch 0298, Approach to the Patient"
+  },
+  {
+   "q": "A 52-year-old man with asthma on high-dose ICS/LABA plus tiotropium needed three courses of oral prednisone in the past year. Adherence and technique are confirmed. Blood eosinophils are 480/μL and total IgE is 45 IU/mL with no perennial sensitization. Which addition is most appropriate?",
+   "options": [
+    "Long-term theophylline",
+    "An anti–IL-5 biologic (e.g., mepolizumab)",
+    "Omalizumab",
+    "Bronchial thermoplasty",
+    "Daily oral prednisone 20 mg"
+   ],
+   "answer": 1,
+   "explain": "IL-5-targeted drugs reduce exacerbations by about half or more in patients symptomatic on moderate- to high-dose ICS/LABA with ≥2 OCS-requiring exacerbations a year and eosinophils ≥300/μL. (A: Theophylline is rarely used.) (C: Omalizumab needs perennial allergen sensitization.) (D: Thermoplasty isn't recommended.) (E: Chronic oral steroids cause many harms.) Source: Ch 0298, IL-5-Active Drugs; Severe Asthma"
+  },
+  {
+   "q": "A 45-year-old woman with adult-onset asthma, chronic sinusitis and nasal polyps had a severe asthma attack 1 hour after taking ibuprofen. She needs an analgesic for knee pain. Which statement is most appropriate?",
+   "options": [
+    "Naproxen is safe because it is a different NSAID class",
+    "Low-dose aspirin is safe",
+    "She must avoid all analgesics including acetaminophen",
+    "Avoid aspirin and nonselective NSAIDs; acetaminophen (or a COX-2 inhibitor) is generally tolerated, and a leukotriene modifier is indicated",
+    "Ibuprofen can be continued with a SABA beforehand"
+   ],
+   "answer": 3,
+   "explain": "AERD (adult-onset asthma, sinusitis, polyps, COX-1-triggered attacks) requires avoiding aspirin and nonselective NSAIDs. COX-2 inhibitors and acetaminophen are generally tolerated. Leukotriene modifiers are indicated. (A: All COX-1 inhibitors cross-react.) (B: All COX-1 inhibitors cross-react.) (C: Acetaminophen is acceptable.) (E: Pretreatment doesn't make ibuprofen safe.) Source: Ch 0298, Aspirin-Exacerbated Respiratory Disease"
+  },
+  {
+   "q": "A 22-year-old man is in the ED with a severe asthma exacerbation after 2 hours of continuous nebulized albuterol and IV methylprednisolone. He is drowsy, can speak only single words, and has a quiet chest. ABG shows pH 7.34, PaCO₂ 44 mm Hg and PaO₂ 64 mm Hg on 4 L oxygen. How should the PaCO₂ be interpreted?",
+   "options": [
+    "Reassuring, since it is within the normal range",
+    "Indicates metabolic compensation",
+    "A sign of impending respiratory failure in a patient expected to be hypocapnic",
+    "Indicates that albuterol should be stopped",
+    "A sign of anxiety-related hyperventilation"
+   ],
+   "answer": 2,
+   "explain": "Most patients in an asthma attack are hypocapnic from tachypnea. A normal or near-normal PCO₂ in a patient in respiratory distress signals impending respiratory failure and a likely need for mechanical ventilation. (A: Normal PCO₂ isn't reassuring in a severe attack.) (B: This isn't metabolic compensation.) (D: Bronchodilators shouldn't be stopped.) (E: This isn't hyperventilation.) Source: Ch 0298, Asthma Attacks"
+  },
+  {
+   "q": "A 28-year-old woman with status asthmaticus is intubated. Peak airway pressures are very high. Which ventilator strategy is most appropriate?",
+   "options": [
+    "High tidal volume and high respiratory rate to normalize PaCO₂",
+    "High PEEP to maximize recruitment",
+    "Immediate bronchoscopy to clear mucus",
+    "Increase the respiratory rate to 30/min",
+    "Low respiratory rate and low tidal volumes with permissive hypercapnia"
+   ],
+   "answer": 4,
+   "explain": "In status asthmaticus, ventilation should use low rates and/or low volumes to reduce peak pressures. Permissive hypercapnia is accepted, with bicarbonate for critical acidosis and sometimes paralysis. (A: High minute ventilation worsens air trapping and pressures.) (B: High PEEP worsens air trapping.) (C: Bronchoscopy can be dangerous here.) (D: A higher rate worsens air trapping.) Source: Ch 0298, Asthma Attacks"
+  },
+  {
+   "q": "A 29-year-old woman at 14 weeks' gestation has moderate persistent asthma well controlled on budesonide-formoterol. She wants to stop all inhalers to protect the baby. Which advice is most appropriate?",
+   "options": [
+    "Continue her inhaled therapy, since poorly controlled asthma poses a greater risk to the fetus",
+    "Stop all inhalers and use albuterol only",
+    "Switch to daily oral prednisone",
+    "Stop the ICS but continue formoterol alone",
+    "Start allergen immunotherapy instead"
+   ],
+   "answer": 0,
+   "explain": "Poorly controlled asthma carries greater risk to mother and fetus than asthma medications. Inhaled budesonide and other ICS and albuterol have extensive safety experience, and formoterol data are reassuring. (B: Stopping ICS risks exacerbations.) (C: Chronic OCS carries more risk.) (D: LABA monotherapy is contraindicated.) (E: Immunotherapy shouldn't be started in pregnancy.) Source: Ch 0298, Pregnancy"
+  },
+  {
+   "q": "A 38-year-old man with poorly controlled asthma has recurrent fleeting infiltrates, brown mucus plugs and blood eosinophils of 1200/μL. Total serum IgE is 2400 IU/mL. Which diagnosis should be considered?",
+   "options": [
+    "Exercise-induced bronchospasm",
+    "Allergic bronchopulmonary aspergillosis",
+    "Vocal cord dysfunction",
+    "Aspirin-exacerbated respiratory disease",
+    "Asthma-COPD overlap"
+   ],
+   "answer": 1,
+   "explain": "A total IgE >1000 IU/mL in a patient with asthma should prompt consideration of ABPA (with fleeting infiltrates, mucus plugs and eosinophilia). (A: Doesn't explain these findings.) (C: Doesn't explain these findings.) (D: Doesn't explain these findings.) (E: Doesn't explain these findings.) Source: Ch 0298, IgE, Skin Tests, and RAST"
+  },
+  {
+   "q": "A 67-year-old woman with previously well-controlled asthma has worsening wheeze and night symptoms over 2 months. Her only medication change was a new eye drop for open-angle glaucoma. Which drug is most likely responsible?",
+   "options": [
+    "Latanoprost",
+    "Brimonidine",
+    "Dorzolamide",
+    "Timolol",
+    "Pilocarpine"
+   ],
+   "answer": 3,
+   "explain": "β-blockers can trigger bronchospasm even as ophthalmic preparations such as timolol, and may cause difficult-to-control asthma. (A: Not β-blockers.) (B: Not β-blockers.) (C: Not β-blockers.) (E: Not β-blockers.) Source: Ch 0298, Triggers (Drugs)"
+  },
+  {
+   "q": "A 55-year-old man with severe asthma has required prednisone 25 mg daily for 4 months despite step 5 therapy, while awaiting a biologic. Which additional preventive measure is recommended?",
+   "options": [
+    "Routine antifungal prophylaxis",
+    "Hepatitis B vaccination only",
+    "Pneumocystis pneumonia prophylaxis and bone health protection",
+    "Daily antibiotic for bronchitis prevention",
+    "Stopping the ICS to limit total steroid exposure"
+   ],
+   "answer": 2,
+   "explain": "Chronic systemic corticosteroids require monitoring plus Pneumocystis prophylaxis for those on ≥20 mg prednisone daily, and bone health prophylaxis. (A: Routine antifungal prophylaxis isn't recommended.) (B: Not the specified measure.) (D: Routine antibiotics aren't recommended.) (E: Stopping ICS worsens control.) Source: Ch 0298, Oral Corticosteroids (Safety)"
+  },
+  {
+   "q": "A 19-year-old college soccer player has well-controlled asthma except for chest tightness and wheeze starting 5–10 minutes into intense exercise in cold weather. He has no other symptoms. Which approach is most appropriate?",
+   "options": [
+    "Salmeterol alone before practice",
+    "Daily high-dose ICS",
+    "Stop playing soccer",
+    "Oral prednisone before games",
+    "Warm-up, a mask in cold weather, and a SABA (or ICS-formoterol) before exercise"
+   ],
+   "answer": 4,
+   "explain": "For exercise symptoms in otherwise controlled asthma: warm up, use a mask in cold weather, and pretreat with a SABA (or ICS-formoterol). LABAs alone are discouraged, and an LTRA can be used for regular exercise. (A: LABA monotherapy is discouraged.) (B: Daily high-dose ICS is unnecessary exposure.) (C: Stopping exercise is unnecessary.) (D: Oral steroids are inappropriate.) Source: Ch 0298, Exercise-Induced Symptoms"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0303-chronic-obstructive-pulmonary-disease",
+ "name": "Chronic Obstructive Pulmonary Disease (Harrison Ch 303)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 303: Chronic Obstructive Pulmonary Disease.",
+ "chapter": "Pulmonology",
+ "flashcards": [
+  {
+   "front": "Major COPD risk factors besides smoking?",
+   "back": "Biomass smoke, occupational dust (coal), TB, HIV, asthma/airway hyperresponsiveness, childhood smoke, α1AT deficiency"
+  },
+  {
+   "front": "Severe α1AT deficiency genotypes?",
+   "back": "PiZZ or Z/null"
+  },
+  {
+   "front": "α1AT augmentation criteria?",
+   "back": "Serum α1AT <11 μM (~55 mg/dL) with lung disease; not for MZ or normal lungs"
+  },
+  {
+   "front": "Who should be tested for α1AT deficiency?",
+   "back": "All patients with COPD (or asthma with fixed obstruction)"
+  },
+  {
+   "front": "Effect of quitting smoking on FEV1 decline?",
+   "back": "Slows toward nonsmoker rate; earlier quitting better"
+  },
+  {
+   "front": "PRISm?",
+   "back": "Preserved ratio impaired spirometry — airway-predominant pre-COPD with ↑ mortality"
+  },
+  {
+   "front": "Is clubbing part of COPD?",
+   "back": "No — new clubbing suggests lung cancer"
+  },
+  {
+   "front": "Poor prognostic exam finding in COPD?",
+   "back": "Cachexia"
+  },
+  {
+   "front": "GOLD spirometric grades?",
+   "back": "FEV1/FVC <0.7; FEV1 ≥80 mild, 50–79 moderate, 30–49 severe, <30 very severe"
+  },
+  {
+   "front": "DLCO in emphysema?",
+   "back": "Reduced"
+  },
+  {
+   "front": "BODE index components?",
+   "back": "BMI, obstruction (FEV1), dyspnea, exercise (6-min walk)"
+  },
+  {
+   "front": "Acute vs chronic pH change per 10 mmHg PCO2?",
+   "back": "Acute 0.08; chronic 0.03"
+  },
+  {
+   "front": "Definitive test for emphysema?",
+   "back": "Chest CT"
+  },
+  {
+   "front": "Interventions proven to improve COPD survival?",
+   "back": "Smoking cessation, O2 for resting hypoxemia, LVRS in selected patients, triple therapy (selected)"
+  },
+  {
+   "front": "Smoking cessation drugs?",
+   "back": "Nicotine replacement, bupropion, varenicline"
+  },
+  {
+   "front": "LAMA vs LABA in COPD?",
+   "back": "Both improve symptoms; LAMA reduces exacerbations more"
+  },
+  {
+   "front": "First-line maintenance for symptomatic COPD (group B)?",
+   "back": "LABA + LAMA (single inhaler)"
+  },
+  {
+   "front": "GOLD group E definition and therapy?",
+   "back": "≥2 moderate or ≥1 hospitalized exacerbation/yr; LABA + LAMA (+ ICS if eos ≥300)"
+  },
+  {
+   "front": "ICS eosinophil thresholds in COPD?",
+   "back": "No benefit <100; add if exacerbating with ≥100; initial if ≥300"
+  },
+  {
+   "front": "ICS risks in COPD?",
+   "back": "Pneumonia, thrush, bone loss, cataracts; never ICS alone"
+  },
+  {
+   "front": "Chronic oral steroids in COPD?",
+   "back": "Not recommended"
+  },
+  {
+   "front": "Roflumilast indication and side effects?",
+   "back": "Severe COPD + chronic bronchitis + exacerbations; nausea, diarrhea, weight loss"
+  },
+  {
+   "front": "Azithromycin in COPD?",
+   "back": "Reduces exacerbations; hearing loss, resistance; avoid with long QTc"
+  },
+  {
+   "front": "Long-term O2 criteria?",
+   "back": "Resting SpO2 ≤88%, or ≤89% with pulmonary HTN, right HF, or erythrocytosis"
+  },
+  {
+   "front": "O2 for moderate or exertion-only hypoxemia?",
+   "back": "No mortality or symptom benefit"
+  },
+  {
+   "front": "Nocturnal NIPPV in stable COPD?",
+   "back": "For chronic hypercapnia; sleep study first"
+  },
+  {
+   "front": "Dupilumab in COPD?",
+   "back": "Exacerbations with eos ≥300 on triple therapy"
+  },
+  {
+   "front": "Vaccines in COPD?",
+   "back": "Influenza annually, pneumococcal, COVID-19, RSV, Tdap if not given in adolescence"
+  },
+  {
+   "front": "Pulmonary rehab benefits?",
+   "back": "Better QOL, dyspnea, exercise capacity; fewer hospitalizations"
+  },
+  {
+   "front": "Best LVRS candidates and exclusions?",
+   "back": "Upper-lobe emphysema + low post-rehab exercise capacity; exclude FEV1 <20% with homogeneous emphysema or DLCO <20%"
+  },
+  {
+   "front": "Endobronchial valve requirement and complication?",
+   "back": "No collateral ventilation (intact fissures); pneumothorax within 3 days"
+  },
+  {
+   "front": "Best predictor of COPD exacerbation?",
+   "back": "Prior exacerbation"
+  },
+  {
+   "front": "Causes of COPD exacerbation?",
+   "back": "Viruses (>50%), bacteria, pollution, allergens, PE, nonadherence"
+  },
+  {
+   "front": "Is spirometry useful during COPD exacerbation?",
+   "back": "No (unlike asthma)"
+  },
+  {
+   "front": "Bacteria in COPD exacerbations?",
+   "back": "S. pneumoniae, H. influenzae, Moraxella, C. pneumoniae"
+  },
+  {
+   "front": "Antibiotics in COPD exacerbation?",
+   "back": "5–7 days for moderate/severe exacerbations"
+  },
+  {
+   "front": "Steroids in COPD exacerbation?",
+   "back": "Prednisone 40 mg × 5 days"
+  },
+  {
+   "front": "O2 target in COPD exacerbation?",
+   "back": "SpO2 88–92%"
+  },
+  {
+   "front": "NIPPV criteria in COPD exacerbation?",
+   "back": "PaCO2 >45 and pH ≤7.35"
+  },
+  {
+   "front": "NIPPV contraindications?",
+   "back": "Hemodynamic instability, impaired mental status, can't cooperate, copious secretions, facial trauma"
+  },
+  {
+   "front": "Ventilator concern in COPD?",
+   "back": "Long expiratory time; auto-PEEP"
+  },
+  {
+   "front": "Outcomes after COPD hospitalization?",
+   "back": "~20% readmitted in 30 days, 45% in 1 year; ~20% 1-year mortality"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 63-year-old woman with a 40-pack-year history has chronic cough and exertional dyspnea. Post-bronchodilator spirometry shows an FEV₁/FVC of 0.58 and an FEV₁ of 42% of predicted. How severe is her airflow obstruction by GOLD criteria?",
+   "options": [
+    "Mild",
+    "Severe",
+    "Moderate",
+    "Very severe",
+    "Not COPD, because the ratio is above 0.5"
+   ],
+   "answer": 1,
+   "explain": "With FEV₁/FVC <0.7, GOLD grades severity by FEV₁: ≥80% mild, 50–79% moderate, 30–49% severe, <30% very severe. (A: Mild requires FEV₁ ≥80%.) (C: Moderate requires FEV₁ 50–79%.) (D: Very severe requires FEV₁ <30%.) (E: The threshold is 0.7.) Source: Ch 0303, Laboratory Findings; Table 303-1"
+  },
+  {
+   "q": "A 70-year-old man with severe COPD has a resting oxygen saturation of 86% on room air on two occasions, 3 weeks apart, while clinically stable. Which intervention has been shown to reduce mortality in this situation?",
+   "options": [
+    "Long-term oral prednisone",
+    "Daily roflumilast",
+    "Nocturnal oxygen only",
+    "Continuous long-term oxygen therapy, used as many hours per day as possible",
+    "Oxygen only during exertion"
+   ],
+   "answer": 3,
+   "explain": "Supplemental O₂ unequivocally reduces mortality in COPD with chronic resting hypoxemia (SpO₂ ≤88%). The benefit is proportional to hours of use per day, so oxygen should be continuous. (A: Chronic oral steroids aren't recommended.) (B: Roflumilast doesn't reduce mortality.) (C: Partial use gives less benefit.) (E: Partial use gives less benefit.) Source: Ch 0303, Oxygen"
+  },
+  {
+   "q": "A 66-year-old man with COPD has a stable resting oxygen saturation of 89% on room air. He has bilateral leg edema, a loud P2, and a hematocrit of 58%. Which management is indicated?",
+   "options": [
+    "Continuous long-term supplemental oxygen",
+    "No oxygen, since his saturation is above 88%",
+    "Phlebotomy alone",
+    "Oxygen only during sleep",
+    "Ambulatory oxygen only"
+   ],
+   "answer": 0,
+   "explain": "The oxygen threshold is resting SpO₂ ≤88%, or ≤89% with signs of pulmonary hypertension, right heart failure or erythrocytosis. He has all three, so continuous O₂ is indicated. (B: The 89% threshold applies here.) (C: Phlebotomy doesn't treat the hypoxemia.) (D: Partial use is inadequate.) (E: Partial use is inadequate.) Source: Ch 0303, Oxygen"
+  },
+  {
+   "q": "A 61-year-old woman with newly diagnosed COPD (FEV₁ 58% of predicted) has an mMRC dyspnea score of 2 and a CAT score of 18. She has had no exacerbations. Which initial maintenance inhaler regimen is recommended?",
+   "options": [
+    "ICS alone",
+    "As-needed albuterol only",
+    "LABA + LAMA, preferably in a single inhaler",
+    "LABA + ICS",
+    "Oral theophylline"
+   ],
+   "answer": 2,
+   "explain": "Dual bronchodilation (LABA + LAMA) is recommended first-line for patients with significant symptoms (mMRC ≥2/CAT ≥10, GOLD group B) or exacerbation risk. A single inhaler is preferred. (A: ICS is never used alone in COPD.) (B: Symptomatic patients need long-acting therapy.) (D: LABA + LAMA is preferred over LABA + ICS.) (E: Theophylline isn't first-line.) Source: Ch 0303, Bronchodilators; Fig 303-6"
+  },
+  {
+   "q": "A 68-year-old man with COPD on LABA + LAMA has had two moderate exacerbations requiring prednisone in the past year. His blood eosinophil count is 350/μL. Which change is most appropriate?",
+   "options": [
+    "Add daily oral prednisone 10 mg",
+    "Stop the LAMA",
+    "Switch to ICS monotherapy",
+    "Add long-term theophylline",
+    "Add an inhaled corticosteroid (triple therapy)"
+   ],
+   "answer": 4,
+   "explain": "ICS can be added when patients with eosinophils >100 keep having exacerbations on dual bronchodilators. Benefit increases at higher eosinophil counts. (A: Chronic oral steroids aren't recommended.) (B: Stopping the LAMA removes effective therapy.) (C: ICS alone isn't used in COPD.) (D: Theophylline isn't the recommended step.) Source: Ch 0303, Inhaled Corticosteroids; Fig 303-6"
+  },
+  {
+   "q": "A 72-year-old former smoker with COPD on LABA + LAMA has had three exacerbations this year despite good adherence. His eosinophil count is 60/μL, his QTc is normal, and he has no hearing impairment. Which addition is most likely to reduce exacerbations?",
+   "options": [
+    "Inhaled corticosteroid",
+    "Daily azithromycin",
+    "Oral montelukast",
+    "Chronic oral prednisone",
+    "Short-acting anticholinergic as needed"
+   ],
+   "answer": 1,
+   "explain": "With eosinophils <100, ICS gives no benefit. Daily azithromycin reduces exacerbations, especially in older patients and former smokers; avoid it with prolonged QTc. Roflumilast is another option for chronic bronchitis with severe obstruction. (A: No ICS benefit when eosinophils are <100.) (C: Montelukast isn't a COPD therapy.) (D: Chronic oral steroids aren't recommended.) (E: Doesn't reduce exacerbations.) Source: Ch 0303, Antibiotics; Inhaled Corticosteroids"
+  },
+  {
+   "q": "A 41-year-old man who never smoked has progressive dyspnea. Spirometry shows fixed airflow obstruction, and CT shows basilar-predominant panacinar emphysema. Which initial test is most appropriate to identify the cause?",
+   "options": [
+    "Sweat chloride test",
+    "Serum IgE",
+    "Bronchoscopy with biopsy",
+    "Serum α1-antitrypsin level",
+    "Methacholine challenge"
+   ],
+   "answer": 3,
+   "explain": "Guidelines recommend α1-antitrypsin testing in all patients with COPD. Early-onset, basilar emphysema in a nonsmoker strongly suggests deficiency. Measure the serum level first, then confirm with PI typing. (A: Not the first test for suspected α1AT deficiency.) (B: Not the first test for suspected α1AT deficiency.) (C: Not the first test for suspected α1AT deficiency.) (E: Not the first test for suspected α1AT deficiency.) Source: Ch 0303, Laboratory Findings; Genetics"
+  },
+  {
+   "q": "A 69-year-old man with long-standing COPD develops new digital clubbing over several months. Which evaluation is most appropriate?",
+   "options": [
+    "No evaluation, since clubbing is part of COPD",
+    "Echocardiogram for cor pulmonale only",
+    "Evaluation for lung cancer, such as chest CT",
+    "Increase his bronchodilators",
+    "Start α1-antitrypsin augmentation"
+   ],
+   "answer": 2,
+   "explain": "Clubbing isn't a sign of COPD. In COPD patients, new clubbing is most likely explained by lung cancer and should prompt an investigation. (A: Clubbing isn't part of COPD.) (B: Doesn't address the likely cause.) (D: Doesn't address the likely cause.) (E: Doesn't address the likely cause.) Source: Ch 0303, Physical Examination"
+  },
+  {
+   "q": "A 64-year-old woman is hospitalized with a COPD exacerbation: increased dyspnea and purulent sputum. She is alert, with pH 7.38 and PaCO₂ 48 mm Hg. Nebulized albuterol and ipratropium are started. Which corticosteroid regimen is recommended?",
+   "options": [
+    "IV methylprednisolone 125 mg every 6 hours for 2 weeks",
+    "Prednisone 40 mg daily for about 5 days",
+    "No systemic corticosteroids",
+    "High-dose inhaled corticosteroid only",
+    "Prednisone 60 mg daily tapered over 6 weeks"
+   ],
+   "answer": 1,
+   "explain": "Systemic glucocorticoids shorten stay, hasten recovery and reduce relapse. The recommendation is prednisone 40 mg (or equivalent) for about 5 days. (A: More and longer steroid adds side effects without benefit.) (C: Steroids are indicated.) (D: Inhaled steroids alone aren't the recommendation.) (E: More and longer steroid adds side effects without benefit.) Source: Ch 0303, Glucocorticoids (exacerbations)"
+  },
+  {
+   "q": "A 70-year-old man with severe COPD presents with an exacerbation. He is drowsy but arousable and follows commands, with a respiratory rate of 30/min. ABG shows pH 7.29, PaCO₂ 68 mm Hg and PaO₂ 55 mm Hg on 2 L of oxygen. He is hemodynamically stable and can protect his airway. Which of the following is the most appropriate next step?",
+   "options": [
+    "Increase oxygen to keep SpO₂ above 98%",
+    "Immediate endotracheal intubation",
+    "Stop oxygen to restore respiratory drive",
+    "Noninvasive positive-pressure ventilation",
+    "IV sodium bicarbonate"
+   ],
+   "answer": 3,
+   "explain": "NIPPV for acute respiratory acidosis (PaCO₂ >45, pH ≤7.35) reduces mortality, intubation and length of stay. He has no contraindications: he's stable, cooperative and protecting his airway. (A: High saturation targets worsen CO₂ retention.) (B: Intubation is for failure of or contraindications to NIPPV.) (C: Withholding O₂ is dangerous.) (E: Bicarbonate doesn't treat the cause.) Source: Ch 0303, Mechanical Ventilatory Support"
+  },
+  {
+   "q": "A 63-year-old woman with severe emphysema (FEV₁ 26% of predicted, DLCO 32% of predicted) remains limited after pulmonary rehabilitation, with low exercise capacity. CT shows upper-lobe-predominant emphysema. She quit smoking 2 years ago. Which intervention has been shown to improve survival in patients like her?",
+   "options": [
+    "Lung volume reduction surgery",
+    "Chronic oral prednisone",
+    "α1-antitrypsin augmentation",
+    "Daily theophylline",
+    "Bronchial thermoplasty"
+   ],
+   "answer": 0,
+   "explain": "LVRS improves exercise capacity, lung function and survival in selected emphysema patients, especially upper-lobe-predominant disease with low post-rehab exercise capacity. Exclusions are FEV₁ <20% with homogeneous emphysema or DLCO <20%. (B: Not helpful here.) (C: Augmentation is only for severe α1AT deficiency.) (D: Not helpful here.) (E: Thermoplasty is an asthma procedure.) Source: Ch 0303, Lung Volume Reduction"
+  },
+  {
+   "q": "A 74-year-old man with COPD and chronic hypercapnia is admitted with an exacerbation. His SpO₂ is 82% on room air. The resident is reluctant to give oxygen because of concern about worsening hypercapnia. Which oxygen strategy is correct?",
+   "options": [
+    "Withhold oxygen to avoid suppressing respiratory drive",
+    "Titrate oxygen to SpO₂ 98–100%",
+    "Give oxygen only if PaO₂ falls below 40 mm Hg",
+    "Use 100% non-rebreather mask continuously",
+    "Give supplemental oxygen targeting SpO₂ 88–92%"
+   ],
+   "answer": 4,
+   "explain": "Supplemental O₂ should target SpO₂ 88–92%. Oxygen doesn't reduce minute ventilation in hypercapnic patients; modest PCO₂ rises come mostly from V/Q changes, which shouldn't deter correcting hypoxemia. (A: Withholding oxygen leaves dangerous hypoxemia.) (B: Excessive targets worsen hypercapnia.) (C: Withholding oxygen leaves dangerous hypoxemia.) (D: Excessive oxygen worsens hypercapnia.) Source: Ch 0303, Oxygen (exacerbations)"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0304-interstitial-lung-disease",
+ "name": "Interstitial Lung Disease (Harrison Ch 304)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 304: Interstitial Lung Disease.",
+ "chapter": "Pulmonology",
+ "flashcards": [
+  {
+   "front": "Most common ILDs?",
+   "back": "IPF, sarcoidosis, CTD-associated ILD"
+  },
+  {
+   "front": "Age clue in ILD?",
+   "back": "IPF >60 (rare <50); sarcoid, CTD-ILD, LAM, PLCH 20–40"
+  },
+  {
+   "front": "ILD in young women with pneumothorax and cysts?",
+   "back": "Lymphangioleiomyomatosis (TSC1/TSC2)"
+  },
+  {
+   "front": "Which CTD-ILD is more common in men?",
+   "back": "RA-ILD (smokers)"
+  },
+  {
+   "front": "Acute-onset ILDs?",
+   "back": "Eosinophilic pneumonia, AIP, HP, GPA, acute exacerbation of IPF"
+  },
+  {
+   "front": "Hemoptysis with ILD suggests?",
+   "back": "DAH (Goodpasture), GPA, LAM, or infection"
+  },
+  {
+   "front": "Drugs causing ILD?",
+   "back": "Nitrofurantoin, amiodarone, bleomycin, methotrexate, azathioprine, rituximab, TNF inhibitors"
+  },
+  {
+   "front": "Strongest genetic risk factor for IPF?",
+   "back": "MUC5B promoter variant (~6×); also telomere genes TERT/TERC/RTEL1"
+  },
+  {
+   "front": "Smoking-related ILDs?",
+   "back": "RB-ILD, DIP, PLCH"
+  },
+  {
+   "front": "Typical PFTs in ILD?",
+   "back": "Restriction (↓ TLC, symmetric ↓ FEV1/FVC), ↓ DLCO"
+  },
+  {
+   "front": "Obstruction in an ILD suggests?",
+   "back": "Sarcoidosis, HP, LAM"
+  },
+  {
+   "front": "PFT measure predicting ILD mortality?",
+   "back": "FVC decline"
+  },
+  {
+   "front": "Standard imaging in suspected ILD?",
+   "back": "HRCT (UIP pattern can diagnose IPF without biopsy)"
+  },
+  {
+   "front": "BAL findings: bloody serial lavage, eosinophils >25%?",
+   "back": "DAH; chronic eosinophilic pneumonia"
+  },
+  {
+   "front": "Surgical lung biopsy risk in ILD?",
+   "back": "Up to 5% short-term mortality (higher in IPF/acute)"
+  },
+  {
+   "front": "HRCT UIP pattern?",
+   "back": "Subpleural basal reticulation, traction bronchiectasis, honeycombing"
+  },
+  {
+   "front": "UIP histology?",
+   "back": "Fibroblast foci, temporal/spatial heterogeneity, honeycombing"
+  },
+  {
+   "front": "IPF prognosis?",
+   "back": "~50% 3–5-year mortality"
+  },
+  {
+   "front": "IPF treatment?",
+   "back": "Antifibrotics (pirfenidone, nintedanib), O2, rehab, transplant; avoid immunosuppression"
+  },
+  {
+   "front": "NSIP features?",
+   "back": "Nonsmoking women 40s–50s, CTD; symmetric ground glass; uniform histology; 5-yr survival >80%"
+  },
+  {
+   "front": "Treatment of RB-ILD?",
+   "back": "Smoking cessation"
+  },
+  {
+   "front": "COP features?",
+   "back": "Subacute flu-like illness not responding to antibiotics; migratory consolidation; reversed halo sign"
+  },
+  {
+   "front": "COP treatment?",
+   "back": "Glucocorticoids ≥6 months (relapse common)"
+  },
+  {
+   "front": "Acute interstitial pneumonia?",
+   "back": "Hamman-Rich: acute DAD after viral prodrome; >50% mortality; supportive"
+  },
+  {
+   "front": "Acute exacerbation of IPF?",
+   "back": "Distress <30 days without infection/HF; DAD; mortality >85%; supportive"
+  },
+  {
+   "front": "SSc-ILD frequency and treatment?",
+   "back": "~50% diffuse, 30% limited; mycophenolate (≈cyclophosphamide), tocilizumab, nintedanib, antireflux"
+  },
+  {
+   "front": "RA-ILD pattern and prognosis?",
+   "back": "UIP most common; worse survival"
+  },
+  {
+   "front": "Antisynthetase syndrome?",
+   "back": "Anti-Jo-1: myositis, fever, Raynaud, mechanic's hands, arthritis, ILD"
+  },
+  {
+   "front": "EGPA lung features?",
+   "back": "Asthma, sinusitis, eosinophilia, migratory peripheral opacities"
+  },
+  {
+   "front": "GPA lung features?",
+   "back": "Nodules, migratory opacities, hemoptysis; ENT and kidney involvement"
+  },
+  {
+   "front": "Hermansky-Pudlak syndrome?",
+   "back": "Albinism, bleeding diathesis, nystagmus, pulmonary fibrosis"
+  },
+  {
+   "front": "Clubbing common in which ILD?",
+   "back": "IPF"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 71-year-old man and former smoker has 18 months of progressive exertional dyspnea and dry cough. He has fine end-inspiratory basilar crackles and digital clubbing. CTD serologies are negative and there are no relevant exposures or drugs. HRCT shows bilateral subpleural, basal-predominant reticulation with traction bronchiectasis and honeycombing. Which of the following is the most appropriate next step?",
+   "options": [
+    "Begin an antifibrotic agent (pirfenidone or nintedanib) without surgical biopsy",
+    "Surgical lung biopsy before any therapy",
+    "Prednisone plus azathioprine",
+    "High-dose prednisone alone",
+    "Observation only, since no therapy changes the disease course"
+   ],
+   "answer": 0,
+   "explain": "In the right clinical context (age >60, no CTD or exposures), an HRCT UIP pattern is diagnostic of IPF and can spare the patient a biopsy, which has up to 5% short-term mortality. Antifibrotics slow FVC decline. (B: Biopsy is unnecessary with a diagnostic UIP pattern.) (C: Immunosuppression is harmful in IPF.) (D: Immunosuppression is harmful in IPF.) (E: Antifibrotics do change the course.) Source: Ch 0304, Idiopathic Pulmonary Fibrosis; Chest CT; Surgical Lung Biopsy"
+  },
+  {
+   "q": "A 68-year-old man with idiopathic pulmonary fibrosis asks about combining prednisone and azathioprine, which a friend took years ago. Which statement is correct?",
+   "options": [
+    "This combination is the treatment of choice",
+    "Immunosuppression in IPF is associated with increased morbidity and mortality",
+    "It cures IPF in most patients",
+    "It should be combined with nintedanib",
+    "Prednisone alone is preferred to antifibrotics"
+   ],
+   "answer": 1,
+   "explain": "Immunosuppression, once common in IPF, has been shown to increase morbidity and mortality. Antifibrotics (pirfenidone, nintedanib) are used instead, plus O₂, rehabilitation and transplant. (A: Not the treatment of choice.) (C: It doesn't cure IPF.) (D: Not recommended.) (E: Not recommended.) Source: Ch 0304, Idiopathic Pulmonary Fibrosis (Treatment)"
+  },
+  {
+   "q": "A 55-year-old woman with suspected ILD has pulmonary function tests. Which pattern is most typical?",
+   "options": [
+    "Reduced FEV₁/FVC with increased TLC and normal DLCO",
+    "Normal spirometry with increased DLCO",
+    "Reduced TLC with proportionally reduced FEV₁ and FVC and reduced DLCO",
+    "Isolated reduced FEV₁ with normal FVC",
+    "Increased residual volume with air trapping only"
+   ],
+   "answer": 2,
+   "explain": "Most ILDs cause restriction: reduced TLC with symmetric reductions in FEV₁ and FVC. A reduced DLCO is common and may come first. Obstruction suggests airway-involving ILDs (sarcoid, HP, LAM). (A: This is an obstructive pattern.) (B: Not typical of ILD.) (D: Not typical of ILD.) (E: This is an obstructive pattern.) Source: Ch 0304, Pulmonary Function Tests"
+  },
+  {
+   "q": "A 58-year-old woman has 6 weeks of cough, low-grade fever, fatigue and dyspnea. Two courses of antibiotics for \"pneumonia\" didn't help. CT shows patchy, migratory, bilateral subpleural consolidations with a reversed halo sign. Cultures are negative, and biopsy shows plugs of granulation tissue in alveolar ducts and alveoli. Which treatment is most appropriate?",
+   "options": [
+    "A third course of broader-spectrum antibiotics",
+    "Pirfenidone",
+    "Antifungal therapy",
+    "Glucocorticoids continued for at least 6 months",
+    "Surgical resection of the largest consolidation"
+   ],
+   "answer": 3,
+   "explain": "Cryptogenic organizing pneumonia (subacute flu-like illness mistaken for pneumonia, migratory subpleural consolidation, reversed halo sign, granulation-tissue plugs) responds to corticosteroids. These must usually continue for at least 6 months because relapse is common. (A: This isn't an infection.) (B: Pirfenidone is for fibrosis.) (C: This isn't an infection.) (E: Resection isn't indicated.) Source: Ch 0304, Cryptogenic Organizing Pneumonia"
+  },
+  {
+   "q": "A 44-year-old man who smokes two packs a day has cough and mild dyspnea. HRCT shows centrilobular ground-glass nodules and bronchial wall thickening. Bronchoalveolar lavage shows pigment-laden macrophages. Which intervention is most important?",
+   "options": [
+    "High-dose prednisone",
+    "Cyclophosphamide",
+    "Nintedanib",
+    "Lung transplant referral",
+    "Smoking cessation"
+   ],
+   "answer": 4,
+   "explain": "Respiratory bronchiolitis–ILD (heavy smokers, centrilobular ground-glass nodules, pigmented macrophages) is caused by smoking. Treatment is smoking cessation; immunosuppression hasn't shown benefit. (A: Immunosuppression is unproven.) (B: Immunosuppression is unproven.) (C: Not indicated.) (D: Not indicated.) Source: Ch 0304, Smoking-Related ILD"
+  },
+  {
+   "q": "A 47-year-old woman has proximal muscle weakness, fever, Raynaud phenomenon, cracked and hyperkeratotic skin on the radial aspects of her fingers, polyarthritis, and progressive dyspnea with an NSIP pattern on HRCT. Which autoantibody is most likely positive?",
+   "options": [
+    "Anti–Jo-1",
+    "Anti-centromere",
+    "Anti–double-stranded DNA",
+    "Anti-CCP",
+    "Anti–Scl-70 alone, without myositis"
+   ],
+   "answer": 0,
+   "explain": "Antisynthetase syndrome (anti-Jo-1, also PL-12): myositis, fever, Raynaud, mechanic's hands, arthritis and progressive ILD, often NSIP. (B: Anti-centromere fits limited SSc.) (C: Anti-dsDNA fits SLE.) (D: Anti-CCP fits RA.) (E: Scl-70 fits diffuse SSc.) Source: Ch 0304, Dermatomyositis/Polymyositis"
+  },
+  {
+   "q": "A 52-year-old woman with diffuse cutaneous systemic sclerosis has progressive ILD on HRCT with a declining FVC and frequent reflux. Which treatment approach is most appropriate?",
+   "options": [
+    "Pirfenidone alone, with no reflux therapy",
+    "Mycophenolate (similar efficacy to cyclophosphamide, better tolerated) plus aggressive antireflux therapy",
+    "High-dose prednisone alone",
+    "Observation until the FVC falls below 50%",
+    "Bosentan"
+   ],
+   "answer": 1,
+   "explain": "In SSc-ILD, cyclophosphamide has modest benefit with toxicity; mycophenolate is similarly effective and better tolerated. Tocilizumab and nintedanib are newer options. Reflux should be minimized (high-dose PPI or surgery), since aspiration contributes to lung injury. (A: Reflux therapy matters and pirfenidone isn't the standard here.) (C: High-dose steroids alone aren't the standard.) (D: Delaying treatment loses lung function.) (E: Bosentan treats pulmonary arterial hypertension.) Source: Ch 0304, ILD Associated with Connective Tissue Disease (SSc)"
+  },
+  {
+   "q": "A 32-year-old woman has a second spontaneous pneumothorax. HRCT shows numerous diffuse, thin-walled cysts throughout both lungs. She has had occasional hemoptysis. Which diagnosis is most likely?",
+   "options": [
+    "Idiopathic pulmonary fibrosis",
+    "Sarcoidosis",
+    "Lymphangioleiomyomatosis",
+    "Cryptogenic organizing pneumonia",
+    "Acute interstitial pneumonia"
+   ],
+   "answer": 2,
+   "explain": "LAM (young women, often with tuberous sclerosis or TSC1/TSC2 variants) presents with spontaneous pneumothorax and diffuse thin-walled cysts. Hemoptysis can occur. (A: Doesn't fit diffuse cysts with pneumothorax in a young woman.) (B: Doesn't fit diffuse cysts with pneumothorax in a young woman.) (D: Doesn't fit diffuse cysts with pneumothorax in a young woman.) (E: Doesn't fit diffuse cysts with pneumothorax in a young woman.) Source: Ch 0304, Diagnostic Approach; Genetics and ILD"
+  },
+  {
+   "q": "A 74-year-old man with known IPF develops worsening dyspnea and hypoxemia over 10 days. CT shows new bilateral ground-glass opacities superimposed on honeycombing. Infection and heart failure have been excluded. He isn't a transplant candidate. Which statement about this condition is most accurate?",
+   "options": [
+    "It responds well to high-dose steroids in most patients",
+    "Mechanical ventilation reliably leads to recovery",
+    "It is a benign, self-limited event",
+    "Mortality exceeds 85%, care is supportive, and mechanical ventilation is controversial unless bridging to transplant",
+    "Antibiotics are curative"
+   ],
+   "answer": 3,
+   "explain": "Acute exacerbation of IPF (new distress and hypoxemia <30 days, unexplained by infection or HF; DAD on a fibrotic background) carries >85% mortality. Treatment is supportive. Mechanical ventilation is controversial unless bridging to transplant, and immunosuppression is unproven. (A: Steroids are unproven.) (B: Ventilation doesn't reliably lead to recovery.) (C: It's often fatal.) (E: It isn't an infection.) Source: Ch 0304, Acute Exacerbation of Pulmonary Fibrosis"
+  },
+  {
+   "q": "A 69-year-old man has new bilateral interstitial infiltrates, dry cough and reduced DLCO. He has a history of atrial fibrillation and hypothyroidism. Which of his medications is most likely responsible?",
+   "options": [
+    "Apixaban",
+    "Levothyroxine",
+    "Metoprolol",
+    "Atorvastatin",
+    "Amiodarone"
+   ],
+   "answer": 4,
+   "explain": "Amiodarone (an antiarrhythmic), along with nitrofurantoin and antineoplastics such as bleomycin, is a recognized cause of drug-induced ILD. (A: Not classic causes of ILD.) (B: Not classic causes of ILD.) (C: Not classic causes of ILD.) (D: Not classic causes of ILD.) Source: Ch 0304, Medications"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0305-disorders-of-the-pleura",
+ "name": "Disorders of the Pleura (Harrison Ch 305)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 305: Disorders of the Pleura.",
+ "chapter": "Pulmonology",
+ "flashcards": [
+  {
+   "front": "First step in evaluating a pleural effusion?",
+   "back": "Thoracentesis to classify transudate vs exudate"
+  },
+  {
+   "front": "Most common transudates?",
+   "back": "LV failure and cirrhosis"
+  },
+  {
+   "front": "Most common exudates (U.S.)?",
+   "back": "Parapneumonic, malignancy, viral, PE"
+  },
+  {
+   "front": "Light's criteria?",
+   "back": "Exudate if protein ratio >0.5, LDH ratio >0.6, or pleural LDH >2/3 serum ULN"
+  },
+  {
+   "front": "How to identify a pseudoexudate?",
+   "back": "Serum–pleural protein gradient >3.1 or albumin gradient >1.2 g/dL → transudate"
+  },
+  {
+   "front": "Routine pleural fluid tests?",
+   "back": "Glucose, cell count/differential, microbiology, cytology"
+  },
+  {
+   "front": "High pleural amylase suggests?",
+   "back": "Pancreatic disease or esophageal rupture"
+  },
+  {
+   "front": "Pleural NT-proBNP in HF?",
+   "back": ">1500 pg/mL suggests HF effusion"
+  },
+  {
+   "front": "Low pleural glucose and pH with arthritis?",
+   "back": "Rheumatoid effusion"
+  },
+  {
+   "front": "Transudative causes?",
+   "back": "HF, cirrhosis, nephrotic, peritoneal dialysis, SVC obstruction, myxedema, urinothorax"
+  },
+  {
+   "front": "Drugs causing pleural effusion?",
+   "back": "Nitrofurantoin, dantrolene, methysergide, bromocriptine, procarbazine, amiodarone, dasatinib"
+  },
+  {
+   "front": "When to tap effusions in HF?",
+   "back": "Unilateral/asymmetric, fever, pleuritic pain, or persistent despite treatment"
+  },
+  {
+   "front": "Parapneumonic effusion frequency and complication rate?",
+   "back": "Up to 50% of CAP; ~10% complicated/empyema"
+  },
+  {
+   "front": "Indicators for drainage of parapneumonic effusion?",
+   "back": "Loculation, pH <7.20, glucose <60, positive Gram stain/culture, pus, LDH >900"
+  },
+  {
+   "front": "Treatment of complicated parapneumonic effusion?",
+   "back": "Chest tube ± tPA + DNase → thoracoscopy → decortication"
+  },
+  {
+   "front": "Signs of trapped lung?",
+   "back": "Thick rind, pneumothorax ex vacuo after tap, rapid reaccumulation"
+  },
+  {
+   "front": "Tumors causing most malignant effusions?",
+   "back": "Lung, breast, lymphoma (~75%)"
+  },
+  {
+   "front": "Diagnosis of malignant effusion?",
+   "back": "Cytology → image-guided biopsy → thoracoscopy"
+  },
+  {
+   "front": "Management of recurrent symptomatic malignant effusion?",
+   "back": "Indwelling pleural catheter or pleurodesis"
+  },
+  {
+   "front": "Mesothelioma imaging?",
+   "back": "Effusion, pleural thickening, shrunken hemithorax"
+  },
+  {
+   "front": "Hepatic hydrothorax features?",
+   "back": "Right-sided transudate via diaphragm defects; treat ascites, TIPS, transplant"
+  },
+  {
+   "front": "Most commonly overlooked cause of undiagnosed effusion?",
+   "back": "Pulmonary embolism"
+  },
+  {
+   "front": "TB pleuritis fluid?",
+   "back": "Lymphocytic exudate, ADA >40 or IFN-γ >140; pleural biopsy culture highest yield"
+  },
+  {
+   "front": "Chylothorax diagnosis and cause?",
+   "back": "Milky fluid, TG >110 mg/dL; trauma/thoracic surgery most common"
+  },
+  {
+   "front": "Chylothorax treatment?",
+   "back": "Chest tube + octreotide + no enteral fat → duct embolization/ligation; avoid prolonged drainage"
+  },
+  {
+   "front": "Hemothorax definition and surgical threshold?",
+   "back": "Pleural Hct >½ blood; bleeding >200 mL/h → embolization/surgery"
+  },
+  {
+   "front": "Post-CABG effusions?",
+   "back": "Early: left bloody eosinophilic, resolve with taps; late: clear lymphocytic, recur"
+  },
+  {
+   "front": "Meigs syndrome?",
+   "back": "Benign ovarian tumor + ascites + pleural effusion"
+  },
+  {
+   "front": "Primary spontaneous pneumothorax cause and recurrence?",
+   "back": "Apical bleb rupture; ~50% recur"
+  },
+  {
+   "front": "Primary spontaneous pneumothorax management?",
+   "back": "Observe if minimal symptoms; else aspiration/tube; recurrence → VATS stapling + pleurodesis"
+  },
+  {
+   "front": "Secondary pneumothorax management?",
+   "back": "Tube drainage for nearly all (usually COPD)"
+  },
+  {
+   "front": "Iatrogenic pneumothorax causes?",
+   "back": "Transthoracic needle aspiration, thoracentesis, central line"
+  },
+  {
+   "front": "Tension pneumothorax signs?",
+   "back": "High peak pressures, hypotension, absent breath sounds, hyperresonance, contralateral shift"
+  },
+  {
+   "front": "Tension pneumothorax treatment?",
+   "back": "Large-bore needle in 2nd anterior ICS, then chest tube"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 66-year-old man has a unilateral pleural effusion. Pleural fluid protein is 3.8 g/dL (serum 6.4 g/dL) and pleural LDH is 110 U/L (serum 260 U/L; upper limit of normal for serum 220 U/L). How should this effusion be classified?",
+   "options": [
+    "Transudate, because the LDH ratio is below 0.6",
+    "Exudate, because the protein ratio exceeds 0.5",
+    "Transudate, because the pleural LDH is below two-thirds of normal",
+    "Can't be classified without pleural fluid cholesterol",
+    "Chylothorax"
+   ],
+   "answer": 1,
+   "explain": "Exudates meet at least one Light's criterion: protein ratio >0.5, LDH ratio >0.6, or pleural LDH >2/3 the upper limit of normal for serum. The protein ratio here is 0.59. (A: Meeting any one criterion makes it an exudate.) (C: Meeting any one criterion makes it an exudate.) (D: Cholesterol isn't required.) (E: Chylothorax needs high triglycerides.) Source: Ch 0305, Diagnostic Approach"
+  },
+  {
+   "q": "A 74-year-old woman with known systolic heart failure has been treated with IV furosemide for 4 days for decompensation. Thoracentesis of a persistent right effusion shows a protein ratio of 0.56, meeting exudate criteria. Serum albumin is 3.4 g/dL and pleural albumin 1.9 g/dL. Which interpretation is most appropriate?",
+   "options": [
+    "True exudate requiring CT and pleural biopsy",
+    "Parapneumonic effusion requiring a chest tube",
+    "Malignant effusion until proven otherwise",
+    "A pseudoexudate (diuresed transudate) from heart failure, because the serum–pleural albumin gradient exceeds 1.2 g/dL",
+    "Tuberculous effusion"
+   ],
+   "answer": 3,
+   "explain": "About 25% of transudates (often diuresed) are misclassified as exudates. When a transudative cause is suspected, a serum–pleural protein gradient >3.1 g/dL or albumin gradient >1.2 g/dL identifies pseudoexudates. Here the albumin gradient is 1.5. (A: The albumin gradient points to a transudate.) (B: Nothing suggests infection.) (C: The albumin gradient points to a transudate.) (E: Nothing suggests TB.) Source: Ch 0305, Diagnostic Approach"
+  },
+  {
+   "q": "A 79-year-old man with known heart failure has worsening dyspnea, edema and bilateral pleural effusions of similar size. He is afebrile with no pleuritic pain. Which of the following is the most appropriate management?",
+   "options": [
+    "Treat the heart failure, reserving thoracentesis for effusions that persist or atypical features",
+    "Bilateral diagnostic thoracentesis before any treatment",
+    "Chest tubes bilaterally",
+    "CT angiography",
+    "Pleurodesis"
+   ],
+   "answer": 0,
+   "explain": "In heart failure, diagnostic thoracentesis is done if effusions are unilateral or unequal, or there's fever or pleuritic pain. Otherwise treat the HF, and tap if the effusion persists. (B: Unnecessary up front with typical features.) (C: Invasive and unnecessary.) (D: Unnecessary up front with typical features.) (E: Invasive and unnecessary.) Source: Ch 0305, Effusion Due to Heart Failure"
+  },
+  {
+   "q": "A 55-year-old man with community-acquired pneumonia has a moderate right effusion. Ultrasound-guided thoracentesis yields turbid fluid with pH 7.10, glucose 42 mg/dL and LDH 1100 U/L; Gram stain is negative. Which management is most appropriate in addition to antibiotics?",
+   "options": [
+    "Antibiotics alone, with repeat imaging in 2 weeks",
+    "Daily therapeutic thoracentesis for 2 weeks",
+    "Chest tube drainage, with intrapleural tPA plus DNase if drainage is incomplete",
+    "Immediate open decortication as first-line therapy",
+    "Glucocorticoids"
+   ],
+   "answer": 2,
+   "explain": "Factors predicting the need for drainage beyond thoracentesis include loculation, pH <7.20, glucose <60 mg/dL, positive Gram stain or culture, pus, and LDH >900. Use a chest tube with intrapleural fibrinolytic (tPA) plus DNase if drainage is incomplete, then thoracoscopy or decortication if that fails. (A: Inadequate drainage.) (B: Inadequate drainage.) (D: Decortication is for failure of less invasive measures.) (E: Steroids don't treat a complicated effusion.) Source: Ch 0305, Parapneumonic Effusion"
+  },
+  {
+   "q": "A 61-year-old woman with metastatic breast cancer has a recurrent right effusion. Cytology is positive. Therapeutic thoracentesis relieved her dyspnea, but the fluid reaccumulated within 2 weeks. Which of the following is the most appropriate management?",
+   "options": [
+    "Repeat diagnostic thoracentesis for flow cytometry",
+    "Observation without intervention",
+    "Lifelong weekly thoracentesis in clinic",
+    "Radiation to the pleura",
+    "Indwelling pleural catheter (or pleurodesis)"
+   ],
+   "answer": 4,
+   "explain": "For malignant effusion with dyspnea that responds to therapeutic thoracentesis but recurs, options are an indwelling catheter for home drainage or pleurodesis (chemical via a tube, or thoracoscopic). (A: The diagnosis is already known.) (B: Leaves her dyspneic.) (C: Repeated clinic taps are burdensome.) (D: Not standard.) Source: Ch 0305, Effusion Secondary to Malignancy"
+  },
+  {
+   "q": "A 48-year-old woman has a new left pleural effusion with mild dyspnea and pleuritic pain 2 weeks after a long flight. The fluid is an exudate with negative cultures and cytology. Which commonly overlooked diagnosis should be evaluated?",
+   "options": [
+    "Heart failure",
+    "Pulmonary embolism",
+    "Hepatic hydrothorax",
+    "Nephrotic syndrome",
+    "Myxedema"
+   ],
+   "answer": 1,
+   "explain": "Pulmonary embolism is the diagnosis most commonly overlooked in an undiagnosed pleural effusion. The fluid is almost always an exudate, and CT angiography establishes the diagnosis. (A: Causes transudates.) (C: Causes transudates.) (D: Causes transudates.) (E: Causes transudates.) Source: Ch 0305, Effusion Secondary to Pulmonary Embolism"
+  },
+  {
+   "q": "A 32-year-old man from Peru has 3 weeks of fever, night sweats, weight loss and pleuritic pain. A right effusion is a lymphocyte-predominant exudate with adenosine deaminase of 78 IU/L. Pleural fluid AFB smear is negative. Which test has the highest yield for confirming the diagnosis?",
+   "options": [
+    "Repeat pleural fluid AFB smear",
+    "Pleural fluid cytology",
+    "Sputum Gram stain",
+    "Pleural biopsy with culture and histology",
+    "Serum IgE"
+   ],
+   "answer": 3,
+   "explain": "Tuberculous pleuritis gives a lymphocytic exudate with ADA >40 IU/L. Diagnosis is confirmed by culture of fluid or pleural biopsy, and biopsy has the higher culture yield (plus granulomas). (A: Repeat smears have low yield.) (B: Cytology looks for malignancy.) (C: Not appropriate here.) (E: Not appropriate here.) Source: Ch 0305, Tuberculous Pleuritis/Effusion"
+  },
+  {
+   "q": "Five days after esophagectomy, a 64-year-old man has a large right effusion. Thoracentesis yields milky fluid with triglycerides of 380 mg/dL. Which initial management is most appropriate?",
+   "options": [
+    "Chest tube drainage with octreotide and elimination of enteral fat",
+    "Prolonged chest tube drainage for 6 weeks with a regular diet",
+    "Pleurodesis immediately",
+    "Antibiotics for empyema",
+    "Observation only"
+   ],
+   "answer": 0,
+   "explain": "Chylothorax (milky fluid, triglycerides >110 mg/dL; trauma or surgery most common) is treated with a chest tube, octreotide and elimination of enteral fat. Duct embolization or ligation follows if that fails. Prolonged drainage causes malnutrition and immune compromise. (B: Prolonged drainage causes malnutrition and immune compromise.) (C: Premature.) (D: This isn't infection.) (E: Inadequate for a large chylothorax.) Source: Ch 0305, Chylothorax"
+  },
+  {
+   "q": "A 39-year-old man has a left hemothorax after blunt chest trauma; pleural fluid hematocrit is 34% (blood 40%). A chest tube drains 1100 mL initially and then 250 mL/h for the next 3 hours. Which of the following is the most appropriate next step?",
+   "options": [
+    "Remove the chest tube",
+    "Add a second chest tube and observe",
+    "Angiographic embolization, thoracoscopy or thoracotomy",
+    "Intrapleural tPA",
+    "Transfuse and continue observation only"
+   ],
+   "answer": 2,
+   "explain": "A hemothorax (pleural Hct >½ of blood) is treated with a chest tube. Bleeding >200 mL/h warrants angiographic coil embolization, thoracoscopy or thoracotomy. (A: Ongoing bleeding needs intervention.) (B: Ongoing bleeding needs intervention.) (D: tPA worsens bleeding.) (E: Ongoing bleeding needs intervention.) Source: Ch 0305, Hemothorax"
+  },
+  {
+   "q": "A 23-year-old tall, thin man has his second right primary spontaneous pneumothorax in 8 months. Which intervention is recommended to prevent further recurrences?",
+   "options": [
+    "Observation and avoidance of exercise",
+    "Needle aspiration with each episode",
+    "Indwelling pleural catheter",
+    "Oral antibiotics",
+    "Thoracoscopy with bleb stapling and pleurodesis"
+   ],
+   "answer": 4,
+   "explain": "For recurrent primary spontaneous pneumothorax (or failure to re-expand), thoracoscopy with bleb stapling and pleurodesis is indicated. Surgical pleurodesis is nearly 100% effective. (A: Doesn't prevent recurrence.) (B: Doesn't prevent recurrence.) (C: A catheter is for malignant effusion.) (D: Doesn't prevent recurrence.) Source: Ch 0305, Primary Spontaneous Pneumothorax"
+  },
+  {
+   "q": "A 68-year-old man with severe COPD develops sudden dyspnea. Chest x-ray shows a 3-cm left apical pneumothorax. He is tachypneic with an SpO₂ of 88% on 2 L of oxygen. Which management is most appropriate?",
+   "options": [
+    "Observation with repeat x-ray in 1 week",
+    "Chest tube drainage",
+    "Needle aspiration with outpatient discharge",
+    "Oxygen and outpatient follow-up",
+    "Immediate thoracotomy"
+   ],
+   "answer": 1,
+   "explain": "Secondary pneumothorax (most often COPD) is more dangerous because of poor reserve. Nearly all patients should have tube drainage, and many later need thoracoscopic stapling and pleurodesis. (A: Conservative approaches are for primary pneumothorax.) (C: Conservative approaches are for primary pneumothorax.) (D: Conservative approaches are for primary pneumothorax.) (E: Immediate thoracotomy isn't the first step.) Source: Ch 0305, Secondary Pneumothorax"
+  },
+  {
+   "q": "A 57-year-old man on mechanical ventilation for ARDS suddenly develops high peak airway pressures, hypotension, absent breath sounds and hyperresonance on the right, and tracheal deviation to the left. Which of the following is the most appropriate immediate step?",
+   "options": [
+    "Chest x-ray to confirm before intervening",
+    "Increase PEEP",
+    "Bronchoscopy",
+    "Insert a large-bore needle in the right second anterior intercostal space, followed by a chest tube",
+    "Start norepinephrine and observe"
+   ],
+   "answer": 3,
+   "explain": "Tension pneumothorax (usually during mechanical ventilation) is an emergency. Insert a large-bore needle in the second anterior intercostal space; escaping gas confirms the diagnosis. Then place a chest tube. (A: Delay for imaging can be fatal.) (B: More PEEP worsens tension.) (C: Delay can be fatal.) (E: Delay can be fatal.) Source: Ch 0305, Tension Pneumothorax"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0312-acute-respiratory-distress-syndrome",
+ "name": "Acute Respiratory Distress Syndrome (Harrison Ch 312)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 312: Acute Respiratory Distress Syndrome.",
+ "chapter": "Pulmonology",
+ "flashcards": [
+  {
+   "front": "Berlin ARDS criteria?",
+   "back": "Within 1 week, bilateral opacities, not primarily hydrostatic, PaO2/FiO2 ≤300 on PEEP ≥5"
+  },
+  {
+   "front": "ARDS severity by P/F ratio?",
+   "back": "Mild 200–300, moderate 100–200, severe ≤100"
+  },
+  {
+   "front": "When is echocardiography required for ARDS diagnosis?",
+   "back": "When no ARDS risk factor is present (to exclude cardiogenic edema)"
+  },
+  {
+   "front": "Most common causes of ARDS?",
+   "back": "Pneumonia and sepsis (40–60%), aspiration, trauma, transfusions, overdose"
+  },
+  {
+   "front": "Direct vs indirect ARDS causes?",
+   "back": "Direct: pneumonia, aspiration, contusion, drowning, inhalation; indirect: sepsis, trauma, burns, transfusion, pancreatitis, bypass"
+  },
+  {
+   "front": "ARDS risk modifiers?",
+   "back": "Multiple risk factors, older age, chronic alcohol use, illness severity"
+  },
+  {
+   "front": "Exudative phase histology?",
+   "back": "Protein-rich edema, neutrophils, hyaline membranes, microthrombi"
+  },
+  {
+   "front": "Mechanisms of hypoxemia and hypercapnia in ARDS?",
+   "back": "Shunt from dependent atelectasis; dead space from microvascular occlusion"
+  },
+  {
+   "front": "CXR difference ARDS vs cardiogenic edema?",
+   "back": "ARDS usually lacks cardiomegaly, effusions, vascular redistribution"
+  },
+  {
+   "front": "Proliferative phase hallmark?",
+   "back": "Type II pneumocyte proliferation (surfactant, become type I); days 7–21"
+  },
+  {
+   "front": "ARDS differential diagnosis?",
+   "back": "Cardiogenic edema, bilateral pneumonia, alveolar hemorrhage, AIP, HP, radiation pneumonitis"
+  },
+  {
+   "front": "Lung-protective ventilation targets?",
+   "back": "Tidal volume 6 mL/kg predicted body weight, plateau ≤30 cmH2O"
+  },
+  {
+   "front": "ARDSNet mortality result?",
+   "back": "31% (6 mL/kg) vs 40% (12 mL/kg)"
+  },
+  {
+   "front": "Ventilator-induced lung injury mechanisms?",
+   "back": "Volutrauma/barotrauma (overdistension) and atelectrauma (cyclic collapse)"
+  },
+  {
+   "front": "Optimal PEEP method in ARDS?",
+   "back": "No consensus; titrate for PaO2 at lowest FiO2 without overdistension (ARDSNet table)"
+  },
+  {
+   "front": "Prone positioning indication and benefit?",
+   "back": "Early severe ARDS (P/F <150): 28-day mortality 32.8% → 16%"
+  },
+  {
+   "front": "Recruitment maneuvers in ARDS?",
+   "back": "Improve oxygenation; combined with high PEEP increased mortality"
+  },
+  {
+   "front": "HFOV and APRV in ARDS?",
+   "back": "No proven benefit"
+  },
+  {
+   "front": "ECMO in ARDS?",
+   "back": "Rescue for severe ARDS at ECMO center; early ECMO not better than rescue"
+  },
+  {
+   "front": "Fluid strategy in ARDS?",
+   "back": "Conservative: diuretics/restriction to lower LA pressure unless hypotensive/hypoperfused"
+  },
+  {
+   "front": "Neuromuscular blockade in ARDS?",
+   "back": "Selective for dyssynchrony; routine early use not consistently beneficial"
+  },
+  {
+   "front": "Glucocorticoids in ARDS?",
+   "back": "Not routine; low-dose hydrocortisone for refractory septic shock or severe CAP"
+  },
+  {
+   "front": "Inhaled NO in ARDS?",
+   "back": "Transient oxygenation gain; no survival benefit"
+  },
+  {
+   "front": "Therapies not recommended in ARDS?",
+   "back": "Surfactant, ketoconazole, PGE1, NSAIDs, HFOV"
+  },
+  {
+   "front": "Main cause of death in ARDS?",
+   "back": "Nonpulmonary: sepsis and multiorgan failure (>80%)"
+  },
+  {
+   "front": "ARDS mortality risk factors?",
+   "back": "Age, chronic liver disease, alcohol, immunosuppression, direct lung injury"
+  },
+  {
+   "front": "Hospital mortality by ARDS severity (LUNG SAFE)?",
+   "back": "Mild ~35%, moderate ~40%, severe ~46%"
+  },
+  {
+   "front": "Long-term outcomes of ARDS survivors?",
+   "back": "Near-normal lung function by 6–12 months, but exercise limitation, depression, PTSD"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 52-year-old woman with pneumococcal pneumonia and sepsis develops worsening hypoxemia 2 days after admission and is intubated. Chest x-ray shows new bilateral opacities. Echocardiogram shows normal LV function. On PEEP of 8 cmH₂O and FiO₂ 0.6, PaO₂ is 90 mm Hg. How is her ARDS classified by the Berlin criteria?",
+   "options": [
+    "Moderate ARDS",
+    "Mild ARDS",
+    "Severe ARDS",
+    "Not ARDS, because she has pneumonia",
+    "Can't be classified without a CT scan"
+   ],
+   "answer": 0,
+   "explain": "Berlin severity uses PaO₂/FiO₂ on PEEP ≥5: mild 200–300, moderate 100–200, severe ≤100. Her ratio is 150, so moderate. (B: Mild is 200–300.) (C: Severe is ≤100.) (D: Pneumonia is the most common cause of ARDS.) (E: A CXR suffices; CT isn't required.) Source: Ch 0312, Table 312-2"
+  },
+  {
+   "q": "A 63-year-old man with ARDS from aspiration is intubated. His predicted body weight is 70 kg. Which ventilator strategy has been shown to reduce mortality?",
+   "options": [
+    "Tidal volume 12 mL/kg of actual body weight to normalize PaCO₂",
+    "Tidal volume about 6 mL/kg of predicted body weight with plateau pressure ≤30 cmH₂O",
+    "High-frequency oscillatory ventilation",
+    "Airway pressure release ventilation as the initial mode",
+    "Tidal volume 10 mL/kg with plateau pressure ≤50 cmH₂O"
+   ],
+   "answer": 1,
+   "explain": "The ARDSNet trial found that tidal volumes of 6 mL/kg predicted body weight with plateau pressure ≤30 cmH₂O lowered mortality (31% vs 40%) compared with 12 mL/kg, by limiting volutrauma and barotrauma. (A: High tidal volumes increase injury and mortality.) (C: HFOV isn't beneficial.) (D: APRV hasn't proven beneficial.) (E: High tidal volumes increase injury and mortality.) Source: Ch 0312, Minimizing Ventilator-Induced Lung Injury"
+  },
+  {
+   "q": "A 45-year-old man with severe ARDS from influenza pneumonia has a PaO₂/FiO₂ of 95 on optimized PEEP after 24 hours of low tidal volume ventilation. He is hemodynamically stable. The ICU team is experienced. Which intervention has been shown to reduce mortality in this setting?",
+   "options": [
+    "Inhaled nitric oxide",
+    "Routine high-dose methylprednisolone",
+    "Prone positioning",
+    "Surfactant replacement",
+    "Repeated recruitment maneuvers with high PEEP"
+   ],
+   "answer": 2,
+   "explain": "In early severe ARDS (PaO₂/FiO₂ <150), prone positioning reduced 28-day mortality from 32.8% to 16.0%. It requires an experienced team. (A: Inhaled NO improves oxygenation only.) (B: Steroids aren't routinely supported.) (D: Surfactant fails.) (E: Recruitment with high PEEP increased mortality.) Source: Ch 0312, Prone Positioning; Table 312-3"
+  },
+  {
+   "q": "A 58-year-old woman with ARDS from pancreatitis is on day 4 of mechanical ventilation. Her blood pressure is 128/72 mm Hg off vasopressors, urine output is good and lactate is normal. She is 6 L positive since admission. Which fluid strategy is most appropriate?",
+   "options": [
+    "Continue liberal fluids to support the kidneys",
+    "Give albumin boluses every 6 hours",
+    "Insert a pulmonary artery catheter to guide liberal fluids",
+    "Conservative fluid management with diuretics to lower left atrial filling pressure",
+    "Maintain a positive balance of 1 L/day"
+   ],
+   "answer": 3,
+   "explain": "Keeping left atrial filling pressure low with fluid restriction and diuretics, limited only by hypotension or hypoperfusion, improves oxygenation and lung mechanics and shortens ICU stay and ventilation. (A: Liberal fluids worsen edema.) (B: Albumin boluses add volume.) (C: Liberal fluids worsen edema.) (E: A positive balance worsens edema.) Source: Ch 0312, Fluid Management"
+  },
+  {
+   "q": "A 60-year-old man with moderate ARDS from aspiration (no septic shock, no community-acquired pneumonia) is on day 3 of ventilation. A resident proposes starting methylprednisolone to reduce lung inflammation. Which statement is correct?",
+   "options": [
+    "Glucocorticoids clearly reduce ARDS mortality and should be given to all patients",
+    "Glucocorticoids are indicated only in the fibrotic phase",
+    "Glucocorticoids prevent progression to severe ARDS",
+    "Glucocorticoids are contraindicated in all ICU patients",
+    "Routine glucocorticoids aren't supported; low-dose hydrocortisone is considered only for refractory septic shock or severe CAP"
+   ],
+   "answer": 4,
+   "explain": "Current evidence doesn't support routine glucocorticoids in ARDS. Low-dose hydrocortisone (200 mg/day) is supported for refractory septic shock and severe community-acquired pneumonia, which often coexist with ARDS. (A: Steroids don't clearly reduce mortality.) (B: No such indication.) (C: No such benefit.) (D: Steroids aren't contraindicated.) Source: Ch 0312, Glucocorticoids; Table 312-3"
+  },
+  {
+   "q": "A 39-year-old woman with no prior illness has 2 days of progressive dyspnea and bilateral alveolar infiltrates on chest x-ray. There's no evident pneumonia, sepsis, trauma, aspiration or other known ARDS risk factor. Before diagnosing ARDS, which evaluation is required?",
+   "options": [
+    "Echocardiography to exclude hydrostatic (cardiogenic) edema",
+    "Lung biopsy",
+    "Serum procalcitonin only",
+    "Bronchoscopy in all cases",
+    "No further evaluation is needed"
+   ],
+   "answer": 0,
+   "explain": "The Berlin definition requires that hydrostatic edema not be the primary cause. With no ARDS risk factor, objective evaluation such as echocardiography is needed to exclude cardiogenic edema. (B: Not required.) (C: Doesn't exclude cardiogenic edema.) (D: Not required in all cases.) (E: Cardiogenic edema must be excluded.) Source: Ch 0312, Table 312-2; Exudative Phase"
+  },
+  {
+   "q": "A patient with severe ARDS has persistent hypoxemia. Inhaled nitric oxide is started and the PaO₂ rises. Which statement about this therapy is most accurate?",
+   "options": [
+    "It reduces ARDS mortality",
+    "It transiently improves oxygenation but hasn't been shown to improve survival or shorten ventilation",
+    "It shortens time on the ventilator by several days",
+    "It is a first-line therapy",
+    "It treats the underlying lung injury"
+   ],
+   "answer": 1,
+   "explain": "Inhaled pulmonary vasodilators (NO, epoprostenol) can transiently improve oxygenation but haven't improved survival or ventilator time. They're alternative therapy only (grade C). (A: No mortality benefit.) (C: No reduction in ventilator time.) (D: Not first-line.) (E: Doesn't treat the injury.) Source: Ch 0312, Other Therapies"
+  },
+  {
+   "q": "A 51-year-old man with moderate-to-severe ARDS has persistent ventilator dyssynchrony and breath stacking despite deep sedation, preventing lung-protective ventilation. Which intervention is most appropriate?",
+   "options": [
+    "Increase the tidal volume to 10 mL/kg for comfort",
+    "Extubate to noninvasive ventilation",
+    "A neuromuscular blocker (e.g., cisatracurium) used selectively",
+    "High-frequency oscillation",
+    "Stop all sedation"
+   ],
+   "answer": 2,
+   "explain": "Early routine neuromuscular blockade showed a benefit in one trial but not a later one. Selective use for dyssynchrony despite sedation, to allow lung-protective ventilation, is supported. (A: Larger volumes are injurious.) (B: Extubation is unsafe.) (D: HFOV isn't beneficial.) (E: Stopping sedation worsens dyssynchrony.) Source: Ch 0312, Neuromuscular Blockade"
+  },
+  {
+   "q": "A 34-year-old woman with severe ARDS remains hypoxemic (PaO₂/FiO₂ 60) despite low tidal volume ventilation, optimized PEEP, prone positioning and neuromuscular blockade. Which rescue therapy may benefit selected patients like her?",
+   "options": [
+    "Surfactant replacement",
+    "Ketoconazole",
+    "High-dose NSAIDs",
+    "Referral to a center offering extracorporeal membrane oxygenation",
+    "Inhaled epoprostenol to improve survival"
+   ],
+   "answer": 3,
+   "explain": "ECMO improved mortality for patients with severe ARDS referred to an ECMO center and may help selected adults as rescue therapy. Early ECMO wasn't superior to rescue use. (A: Not recommended.) (B: Not recommended.) (C: Not recommended.) (E: Inhaled epoprostenol doesn't improve survival.) Source: Ch 0312, Other Strategies in Mechanical Ventilation"
+  },
+  {
+   "q": "A 47-year-old man survived severe ARDS from sepsis 1 year ago. His spirometry and DLCO are now near normal. Which long-term outcome should his physician anticipate and screen for?",
+   "options": [
+    "Progressive pulmonary fibrosis in most survivors",
+    "Lifelong oxygen dependence",
+    "Recurrence of ARDS within 2 years",
+    "Chronic hypercapnic respiratory failure",
+    "Persistent exercise limitation and psychological sequelae such as depression and PTSD"
+   ],
+   "answer": 4,
+   "explain": "Most ARDS survivors regain nearly normal lung function within 6–12 months. Exercise limitation, lower physical quality of life, depression and PTSD (in patients and caregivers) are common even years later. (A: Most survivors recover lung function.) (B: Most survivors recover lung function.) (C: Not an expected outcome.) (D: Not an expected outcome.) Source: Ch 0312, Functional Recovery in ARDS Survivors"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0314-approach-to-the-patient-with-shock",
+ "name": "Approach to the Patient with Shock (Harrison Ch 314)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 314: Approach to the Patient with Shock.",
+ "chapter": "Pulmonology",
+ "flashcards": [
+  {
+   "front": "Definition of shock?",
+   "back": "Organ dysfunction from cellular O2 supply/demand imbalance"
+  },
+  {
+   "front": "Oxygen delivery equation?",
+   "back": "DO2 = CO × CaO2; CaO2 = Hb × 1.34 × SaO2 + PaO2 × 0.003"
+  },
+  {
+   "front": "Four shock types?",
+   "back": "Distributive, cardiogenic, obstructive, hypovolemic"
+  },
+  {
+   "front": "Distributive shock hemodynamics?",
+   "back": "↓CVP, ↓PCWP, ↑CO, ↓SVR"
+  },
+  {
+   "front": "Cardiogenic shock hemodynamics?",
+   "back": "↑CVP/↑PCWP, ↓CO, ↑SVR"
+  },
+  {
+   "front": "Hypovolemic shock hemodynamics?",
+   "back": "↓CVP, ↓PCWP, ↓CO, ↑SVR"
+  },
+  {
+   "front": "Obstructive shock causes?",
+   "back": "Tension pneumothorax, tamponade, constriction, PE, air/fat embolism, aortic dissection"
+  },
+  {
+   "front": "Causes of distributive shock?",
+   "back": "Sepsis, pancreatitis, burns, liver failure, anaphylaxis, neurogenic, adrenal crisis"
+  },
+  {
+   "front": "Septic shock definition?",
+   "back": "Sepsis needing vasopressors despite fluids, with elevated lactate"
+  },
+  {
+   "front": "Most common shock in ICU?",
+   "back": "Septic (~62%)"
+  },
+  {
+   "front": "Highest-mortality shock types?",
+   "back": "Septic and cardiogenic (~50–56% at 90 days)"
+  },
+  {
+   "front": "Three stages of shock?",
+   "back": "Compensated (preshock), decompensated (reversible organ dysfunction), irreversible"
+  },
+  {
+   "front": "Clinical 'windows' of perfusion?",
+   "back": "Brain (mental status), kidney (urine output), skin (cold, mottled, capillary refill)"
+  },
+  {
+   "front": "Exam clues for high- vs low-output shock?",
+   "back": "Warm, wide pulse pressure = distributive; cool, narrow pulse pressure = low output"
+  },
+  {
+   "front": "JVP in hypovolemic vs cardiogenic/obstructive shock?",
+   "back": "Low (<8 cm) vs high"
+  },
+  {
+   "front": "Shock index?",
+   "back": "HR/SBP; normal 0.5–0.7; >0.9 suggests critical bleeding"
+  },
+  {
+   "front": "qSOFA components?",
+   "back": "SBP <100, RR >22, altered mentation; ≥2 = high risk"
+  },
+  {
+   "front": "Initial labs in undifferentiated shock?",
+   "back": "Lactate, renal/liver, troponin, CBC, coags, pregnancy test, UA, ABG, ECG, CXR, cultures"
+  },
+  {
+   "front": "Role of lactate in shock?",
+   "back": "Marker of hypoperfusion; predicts outcome; trend serially"
+  },
+  {
+   "front": "POCUS in shock?",
+   "back": "Assesses LV/RV, effusion, IVC, pleura, abdomen, DVT; no proven survival benefit"
+  },
+  {
+   "front": "Vascular access in shock?",
+   "back": "Two large-bore peripheral IVs; central line for pressors; IO in arrest; arterial line"
+  },
+  {
+   "front": "Initial fluids in septic shock?",
+   "back": "≥30 mL/kg crystalloid"
+  },
+  {
+   "front": "Transfusion threshold in shock without hemorrhage?",
+   "back": "Hb <7 g/dL"
+  },
+  {
+   "front": "Passive leg raise test?",
+   "back": "Raise legs 45°, measure immediate (≤1 min) change in CO/pulse pressure, not BP"
+  },
+  {
+   "front": "Stroke volume variation threshold?",
+   "back": ">12% suggests fluid responsiveness (volume-cycled ventilation, no arrhythmia)"
+  },
+  {
+   "front": "First-line vasopressor in septic shock?",
+   "back": "Norepinephrine"
+  },
+  {
+   "front": "Role of vasopressin in septic shock?",
+   "back": "Second agent; no overall mortality benefit"
+  },
+  {
+   "front": "Why avoid dopamine in shock?",
+   "back": "More arrhythmias; higher mortality in cardiogenic shock"
+  },
+  {
+   "front": "First-line inotrope in cardiogenic shock?",
+   "back": "Dobutamine"
+  },
+  {
+   "front": "SpO2 target in shock?",
+   "back": "92–95%"
+  },
+  {
+   "front": "Antibiotic timing in septic shock?",
+   "back": "ASAP after cultures; each hour of delay ↑ mortality; don't delay for cultures"
+  },
+  {
+   "front": "Specific therapy for anaphylactic shock?",
+   "back": "Remove allergen, epinephrine, fluids, pressors"
+  },
+  {
+   "front": "Shock with chronic steroid use, hyponatremia, hypoglycemia?",
+   "back": "Adrenal crisis → IV stress-dose hydrocortisone"
+  },
+  {
+   "front": "Specific lifesaving interventions in obstructive shock?",
+   "back": "Tension PTX decompression, PE thrombolysis/embolectomy, dissection surgery"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 67-year-old woman with pyelonephritis has a blood pressure of 78/40 mm Hg despite fluids, warm extremities and a wide pulse pressure. Pulmonary artery catheter readings show a low CVP, low PCWP, high cardiac output and low systemic vascular resistance. Which type of shock is this?",
+   "options": [
+    "Distributive",
+    "Cardiogenic",
+    "Hypovolemic",
+    "Obstructive",
+    "Mixed hypovolemic-cardiogenic"
+   ],
+   "answer": 0,
+   "explain": "Distributive shock (most commonly sepsis) is defined by reduced SVR with a compensatory rise in cardiac output and low CVP and PCWP. Warm extremities and a wide pulse pressure suggest high-output shock. (B: Cardiogenic shock has low output.) (C: Hypovolemic shock has low output.) (D: Obstructive shock has low output.) (E: The profile is high-output.) Source: Ch 0314, Table 314-2; Distributive Shock"
+  },
+  {
+   "q": "A 71-year-old man 1 day after an anterior STEMI has cool, mottled extremities, rales, an S3, and a blood pressure of 82/60 mm Hg. Which hemodynamic profile is expected?",
+   "options": [
+    "↓ CVP, ↓ PCWP, ↑ CO, ↓ SVR",
+    "↑ PCWP, ↓ CO, ↑ SVR",
+    "↓ CVP, ↓ PCWP, ↓ CO, ↑ SVR",
+    "Normal CO with ↓ SVR",
+    "↓ PCWP with ↑ CO"
+   ],
+   "answer": 1,
+   "explain": "Cardiogenic shock has reduced cardiac output with compensatory elevation of SVR. PCWP is high with LV involvement (CVP is high with RV involvement). (A: This is distributive shock.) (C: This is hypovolemic shock.) (D: Not cardiogenic.) (E: Not cardiogenic.) Source: Ch 0314, Table 314-2; Cardiogenic Shock"
+  },
+  {
+   "q": "A 58-year-old man (80 kg) presents with fever, a lactate of 5.2 mmol/L and a blood pressure of 76/42 mm Hg from suspected pneumonia. Cultures are drawn. Besides antibiotics, which initial fluid resuscitation is recommended?",
+   "options": [
+    "500 mL of colloid only",
+    "No fluids; start norepinephrine immediately",
+    "At least 30 mL/kg of crystalloid (about 2.4 L), given as boluses with reassessment",
+    "Maintenance fluids at 100 mL/h",
+    "Packed red blood cells to a hemoglobin of 12 g/dL"
+   ],
+   "answer": 2,
+   "explain": "The Surviving Sepsis Campaign recommends at least 30 mL/kg as initial volume resuscitation for suspected septic shock, given as boluses with predefined endpoints. Crystalloid is usually first. (A: Inadequate.) (B: Pressors come after volume optimization.) (D: Inadequate.) (E: RBCs are for Hb <7 or hemorrhage.) Source: Ch 0314, Volume Resuscitation"
+  },
+  {
+   "q": "The patient in Question 3 remains hypotensive (MAP 58 mm Hg) after adequate fluid resuscitation, with no signs of volume responsiveness. Which vasopressor is first-line?",
+   "options": [
+    "Dopamine",
+    "Phenylephrine",
+    "Vasopressin as the sole agent",
+    "Norepinephrine",
+    "Dobutamine"
+   ],
+   "answer": 3,
+   "explain": "Norepinephrine (α1 and β1) is the first-choice vasopressor in septic shock. Vasopressin is a safe second agent. (A: Dopamine increases arrhythmias and has no first-line role.) (B: Not first-line.) (C: Vasopressin is a second agent.) (E: Dobutamine is an inotrope.) Source: Ch 0314, Vasopressor and Inotropic Support"
+  },
+  {
+   "q": "A 66-year-old woman in cardiogenic shock from an acute decompensated nonischemic cardiomyopathy has a cardiac index of 1.6 L/min/m², high PCWP, and a blood pressure of 94/62 mm Hg. Which agent is first-line to improve contractility?",
+   "options": [
+    "Dopamine",
+    "Vasopressin",
+    "Phenylephrine",
+    "IV fluid boluses to a CVP of 15",
+    "Dobutamine"
+   ],
+   "answer": 4,
+   "explain": "Dobutamine (β1 inotropy, β2 vasodilation lowering afterload) is first-line for cardiogenic shock. It can be combined with norepinephrine in mixed shock. (A: Dopamine increased mortality in the cardiogenic subgroup.) (B: Vasopressin doesn't improve contractility.) (C: Phenylephrine doesn't improve contractility.) (D: Aggressive fluids worsen congestion.) Source: Ch 0314, Vasopressor and Inotropic Support"
+  },
+  {
+   "q": "A 24-year-old man has a cervical spinal cord injury after a diving accident. Blood pressure is 74/40 mm Hg and heart rate 52/min, with warm, dry extremities. FAST is negative and hemoglobin is stable. Which type of shock is most likely?",
+   "options": [
+    "Distributive (neurogenic) shock",
+    "Hemorrhagic shock",
+    "Cardiogenic shock",
+    "Obstructive shock from tamponade",
+    "Septic shock"
+   ],
+   "answer": 0,
+   "explain": "Severe brain or spinal cord injury disrupts autonomic vascular tone, lowering SVR. This is distributive (neurogenic) shock with venous pooling, often with bradycardia rather than tachycardia. (B: FAST and Hb don't support bleeding.) (C: Nothing supports cardiogenic shock.) (D: Nothing supports tamponade.) (E: Nothing supports sepsis.) Source: Ch 0314, Distributive Shock"
+  },
+  {
+   "q": "A 30-year-old man arrives after a motorcycle crash with a heart rate of 120/min and a systolic blood pressure of 108 mm Hg. He appears pale and anxious. Which statement best applies to this situation?",
+   "options": [
+    "He isn't in shock because his systolic pressure is above 90 mm Hg",
+    "His shock index exceeds 0.9, suggesting critical bleeding and probable need for transfusion",
+    "Tachycardia alone excludes hemorrhage",
+    "He should be discharged after observation",
+    "Only hypotension identifies hemorrhagic shock"
+   ],
+   "answer": 1,
+   "explain": "Shock index (HR/SBP) here is ~1.1. An index >0.9 is more sensitive for critical bleeding and transfusion need than HR or BP alone, and young patients compensate for a long time before becoming hypotensive. (A: Normal BP doesn't exclude shock.) (C: Tachycardia doesn't exclude hemorrhage.) (D: Discharge is unsafe.) (E: Hypotension isn't the only marker.) Source: Ch 0314, Physical Examination (shock index)"
+  },
+  {
+   "q": "A 62-year-old woman in septic shock has received 3 L of crystalloid. The team wants to know whether more fluid will raise her cardiac output. Which technique best predicts fluid responsiveness?",
+   "options": [
+    "A single CVP measurement",
+    "Blood pressure response 10 minutes after a 2-L bolus",
+    "Passive leg raise with immediate measurement of change in cardiac output (or pulse pressure)",
+    "Chest x-ray",
+    "Urine sodium"
+   ],
+   "answer": 2,
+   "explain": "A passive leg raise gives an endogenous fluid bolus. An immediate (within 1 minute) change in cardiac output or pulse pressure, not blood pressure, predicts volume responsiveness. (A: Static measures don't predict response.) (B: Delayed BP checks don't predict response.) (D: Static measures don't predict response.) (E: Static measures don't predict response.) Source: Ch 0314, Volume Resuscitation"
+  },
+  {
+   "q": "A 49-year-old woman with neutropenia from chemotherapy is in the ED with fever and hypotension. Peripheral blood cultures are delayed because of difficult IV access. Which approach is most appropriate?",
+   "options": [
+    "Wait for blood cultures before giving antibiotics",
+    "Give antibiotics only if cultures become positive",
+    "Start antipyretics and reassess in 1 hour",
+    "Give broad-spectrum antibiotics immediately, without waiting for cultures",
+    "Obtain a CT scan before antibiotics"
+   ],
+   "answer": 3,
+   "explain": "In possible septic shock, give broad-spectrum antibiotics promptly. Every hour of delay increases mortality, and failure to obtain cultures shouldn't delay treatment. (A: Waiting delays lifesaving treatment.) (B: Waiting delays lifesaving treatment.) (C: Waiting delays lifesaving treatment.) (E: Waiting delays lifesaving treatment.) Source: Ch 0314, Antibiotic Administration"
+  },
+  {
+   "q": "A 56-year-old man on long-term prednisone for COPD presents after 2 days of vomiting with hypotension that doesn't respond to 3 L of saline and norepinephrine. Sodium is 129 mEq/L and glucose 62 mg/dL. Which treatment is most important?",
+   "options": [
+    "Add vasopressin",
+    "Start dobutamine",
+    "Broad-spectrum antifungals",
+    "Transfuse packed red blood cells",
+    "IV stress-dose hydrocortisone"
+   ],
+   "answer": 4,
+   "explain": "Adrenal insufficiency (here from chronic steroid use, unmasked by illness) causes distributive shock with hyponatremia and hypoglycemia. It requires IV stress-dose steroids. (A: Doesn't fix the cortisol deficit.) (B: Doesn't fix the cortisol deficit.) (C: Doesn't fix the cortisol deficit.) (D: Doesn't fix the cortisol deficit.) Source: Ch 0314, Distributive Shock; Specific Causes of Shock Requiring Tailored Intervention"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0315-sepsis-and-septic-shock",
+ "name": "Sepsis and Septic Shock (Harrison Ch 315)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 315: Sepsis and Septic Shock.",
+ "chapter": "Pulmonology",
+ "flashcards": [
+  {
+   "front": "Sepsis-3 definition of sepsis?",
+   "back": "Life-threatening organ dysfunction from a dysregulated host response to infection (SOFA ↑ ≥2)"
+  },
+  {
+   "front": "Sepsis-3 definition of septic shock?",
+   "back": "Vasopressors to keep MAP ≥65 plus lactate >2 mmol/L despite fluids"
+  },
+  {
+   "front": "Why were SIRS criteria abandoned?",
+   "back": "Poor specificity versus noninfectious inflammation"
+  },
+  {
+   "front": "SIRS criteria?",
+   "back": "Temp <36 or >38°C, HR >90, RR >20 or PaCO2 <32, WBC <4k or >12k or >10% bands"
+  },
+  {
+   "front": "qSOFA criteria (Ch 315)?",
+   "back": "RR ≥22, GCS <15, SBP ≤100; ≥2 = poor outcome"
+  },
+  {
+   "front": "qSOFA vs SIRS?",
+   "back": "qSOFA more specific, less sensitive"
+  },
+  {
+   "front": "Six SOFA organ systems?",
+   "back": "Neuro (GCS), CV (MAP/pressors), resp (PaO2/FiO2), liver (bilirubin), renal (creatinine), coag (platelets)"
+  },
+  {
+   "front": "Most common sources of sepsis?",
+   "back": "Urinary (49%) > respiratory (33%) > intra-abdominal (14%) > skin (10%)"
+  },
+  {
+   "front": "Organisms typical of hospital-onset sepsis?",
+   "back": "Enterococcus, Candida, Pseudomonas"
+  },
+  {
+   "front": "Sepsis risk after a recent hospitalization?",
+   "back": "3× higher over the next 90 days"
+  },
+  {
+   "front": "Antibiotic timing in septic shock?",
+   "back": "Within 1 h; each hour of delay ↑ mortality 7–8%"
+  },
+  {
+   "front": "Antibiotics in possible sepsis without shock?",
+   "back": "Time-limited evaluation; empiric antibiotics if no alternative diagnosis within 3 h"
+  },
+  {
+   "front": "Empiric gram-negative coverage, no Pseudomonas risk?",
+   "back": "3rd-generation cephalosporin (ceftriaxone/cefotaxime)"
+  },
+  {
+   "front": "Empiric gram-negative coverage, Pseudomonas likely?",
+   "back": "Cefepime, piperacillin-tazobactam, or a carbapenem"
+  },
+  {
+   "front": "When to give two gram-negative agents?",
+   "back": "Risk of highly resistant gram-negatives (prior resistant infection or colonization)"
+  },
+  {
+   "front": "When to add vancomycin or linezolid in sepsis?",
+   "back": "MRSA risk: frequent health-care exposure, hospital-onset sepsis"
+  },
+  {
+   "front": "When is an empiric echinocandin indicated in sepsis?",
+   "back": "Fungal risk: recent abdominal surgery, TPN, liver failure, diabetes, multisite Candida colonization"
+  },
+  {
+   "front": "β-lactam vs vancomycin order?",
+   "back": "Give the β-lactam first"
+  },
+  {
+   "front": "Empiric therapy for community meningitis?",
+   "back": "Vancomycin + ceftriaxone; add ampicillin if >50 y, alcohol use, or immunocompromised"
+  },
+  {
+   "front": "Empiric therapy for HAP/VAP?",
+   "back": "Vanc or linezolid + antipseudomonal β-lactam (2 antipseudomonals if high-risk)"
+  },
+  {
+   "front": "When to remove a catheter in sepsis?",
+   "back": "Infected site, suspected endovascular infection, or critically ill with no other source"
+  },
+  {
+   "front": "Preferred fluid in septic shock?",
+   "back": "Balanced crystalloid (lactated Ringer's) over normal saline; avoid hydroxyethyl starch"
+  },
+  {
+   "front": "Volume and rate of the initial sepsis bolus?",
+   "back": "~30 mL/kg over 5–10 min (caution in ESRD, systolic HF)"
+  },
+  {
+   "front": "Why not use EGDT targets?",
+   "back": "CVP 8–12, ScvO2 >70%, UOP ≥0.5 don't improve mortality"
+  },
+  {
+   "front": "How to guide fluids in septic shock?",
+   "back": "Dynamic measures: capillary refill, passive leg raise, POCUS"
+  },
+  {
+   "front": "Vasopressor order in septic shock?",
+   "back": "Norepinephrine → vasopressin → epinephrine; MAP ≥65"
+  },
+  {
+   "front": "Septic shock with low LVEF and persistent hypoperfusion?",
+   "back": "Add dobutamine to norepinephrine, or use epinephrine alone"
+  },
+  {
+   "front": "Steroids in septic shock?",
+   "back": "Hydrocortisone 200 mg/day (50 mg q6h) if vasopressor need is ongoing"
+  },
+  {
+   "front": "Most common neurologic complication of sepsis?",
+   "back": "Sepsis-associated encephalopathy (~54%)"
+  },
+  {
+   "front": "Drugs to limit in sepsis encephalopathy?",
+   "back": "Neurotoxic agents (cefepime), opioids, benzodiazepines"
+  },
+  {
+   "front": "SpO2 target in sepsis-associated lung injury?",
+   "back": "90–96%"
+  },
+  {
+   "front": "HFNC vs NIV in septic hypoxemia?",
+   "back": "HFNC preferred (non-hypercapnic, adequate neuro status)"
+  },
+  {
+   "front": "Ventilation in sepsis-related ARDS?",
+   "back": "Vt 6–8 mL/kg IBW, plateau <30 cmH2O; rescue: prone, NMB, VV-ECMO"
+  },
+  {
+   "front": "When to start RRT in septic AKI?",
+   "back": "Standard indications only (acidemia, K+, uremia, volume); early RRT no benefit"
+  },
+  {
+   "front": "Preferred RRT modality in septic shock?",
+   "back": "CRRT (better tolerated)"
+  },
+  {
+   "front": "When to give bicarbonate in septic AKI?",
+   "back": "pH ≤7.2"
+  },
+  {
+   "front": "Sepsis with elevated bilirubin — next test?",
+   "back": "RUQ ultrasound (obstruction, cholecystitis, cholangitis)"
+  },
+  {
+   "front": "Nutrition in septic shock?",
+   "back": "Enteral within 48 h once shock controlled; TPN if goals unmet by day 7"
+  },
+  {
+   "front": "Glucose threshold for insulin in sepsis?",
+   "back": ">180 mg/dL"
+  },
+  {
+   "front": "DIC transfusion thresholds in sepsis?",
+   "back": "Cryo if fibrinogen <150; FFP if ↑INR + bleeding; platelets if ≤50k + bleeding"
+  },
+  {
+   "front": "RBC transfusion threshold in sepsis?",
+   "back": "Hb <7.0 g/dL"
+  },
+  {
+   "front": "VTE prophylaxis in sepsis?",
+   "back": "LMWH preferred over UFH"
+  },
+  {
+   "front": "Failed adjunctive sepsis therapies?",
+   "back": "Activated protein C, anti-TNF/IL-1, polymyxin-B hemoperfusion, IVIG, vitamin C"
+  },
+  {
+   "front": "Readmission and death after sepsis?",
+   "back": "50% rehospitalized within 1 y; 1 in 6 die in the first year"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 72-year-old man with pneumonia is hypotensive. After 30 mL/kg of crystalloid, he needs norepinephrine to keep his mean arterial pressure at 65 mm Hg, and his lactate is 3.4 mmol/L. Under Sepsis-3, what is his diagnosis?",
+   "options": [
+    "Septic shock",
+    "Severe sepsis",
+    "SIRS without sepsis",
+    "Sepsis without shock",
+    "Cardiogenic shock"
+   ],
+   "answer": 0,
+   "explain": "Septic shock (Sepsis-3) means needing vasopressors to keep MAP ≥65 and having a lactate >2 mmol/L despite fluid resuscitation. (B: \"Severe sepsis\" was eliminated in Sepsis-3.) (C: He has organ dysfunction from infection, which is more than SIRS alone.) (D: Pressor dependence plus raised lactate defines shock.) (E: The scenario points to an infectious, distributive cause.) Source: Ch 0315, Recognizing Sepsis; introduction"
+  },
+  {
+   "q": "A 64-year-old woman with obstructive pyelonephritis is hypotensive. Her blood pressure stays at 80/45 mm Hg after 30 mL/kg of balanced crystalloid, and she shows no further fluid responsiveness. Norepinephrine is running at a moderate dose but her MAP is still 60 mm Hg. What is the most appropriate next vasopressor?",
+   "options": [
+    "Dopamine",
+    "Phenylephrine",
+    "Vasopressin",
+    "Dobutamine alone",
+    "Milrinone"
+   ],
+   "answer": 2,
+   "explain": "The order is norepinephrine first, vasopressin second, then epinephrine third if needed to reach MAP ≥65. (A: Not part of the recommended sequence.) (B: Not part of the recommended sequence.) (D: Inotropes are for myocardial dysfunction.) (E: Inotropes are for myocardial dysfunction.) Source: Ch 0315, Cardiovascular Dysfunction; Table 315-2"
+  },
+  {
+   "q": "A 59-year-old man with septic shock from cholangitis has needed norepinephrine and vasopressin for 8 hours despite adequate fluids. What additional therapy is recommended?",
+   "options": [
+    "Activated protein C",
+    "Polymyxin-B hemoperfusion",
+    "High-dose IV vitamin C",
+    "Hydrocortisone 200 mg/day (50 mg IV every 6 hours)",
+    "IV immunoglobulin"
+   ],
+   "answer": 3,
+   "explain": "Hydrocortisone 200 mg/day (often 50 mg every 6 hours) is recommended in septic shock with an ongoing vasopressor requirement. (A: Tested and not beneficial; no host-targeted therapy is FDA approved.) (B: Tested and not beneficial; no host-targeted therapy is FDA approved.) (C: Tested and not beneficial; no host-targeted therapy is FDA approved.) (E: Tested and not beneficial; no host-targeted therapy is FDA approved.) Source: Ch 0315, Cardiovascular Dysfunction; Host-Targeted Therapies"
+  },
+  {
+   "q": "A 68-year-old woman from home has septic shock with no obvious source. She has no recent health-care exposure, no prior resistant organisms, and no risk factors for Pseudomonas or MRSA. Blood cultures are drawn. Which empiric regimen is most appropriate?",
+   "options": [
+    "Meropenem plus colistin",
+    "Ceftriaxone",
+    "Vancomycin alone",
+    "Micafungin plus piperacillin-tazobactam",
+    "Oral amoxicillin"
+   ],
+   "answer": 1,
+   "explain": "In undifferentiated sepsis where Pseudomonas is unlikely, a third-generation cephalosporin (ceftriaxone or cefotaxime) covers gram-negative organisms. Add vancomycin or linezolid only with MRSA risk. (A: This is for highly resistant organisms.) (C: Vancomycin alone misses gram-negative organisms.) (D: Antifungals aren't routine.) (E: Oral amoxicillin is inadequate.) Source: Ch 0315, Initial Sepsis Management"
+  },
+  {
+   "q": "A 55-year-old man develops hospital-onset septic shock on day 9 after a bowel resection. He is receiving TPN, and *Candida* has been isolated from his urine and a drain. He is already on broad gram-negative coverage and vancomycin. What should be added empirically?",
+   "options": [
+    "Fluconazole by mouth after discharge",
+    "Amphotericin B bladder irrigation only",
+    "No antifungal; wait for blood cultures",
+    "Acyclovir",
+    "An echinocandin"
+   ],
+   "answer": 4,
+   "explain": "Routine empiric antifungals aren't recommended, but an empiric echinocandin is when fungal risk is high. Risk factors include recent abdominal surgery, TPN, liver failure, diabetes, and multisite *Candida* colonization. (A: Inappropriate given the risk factors.) (B: Inappropriate given the risk factors.) (C: Inappropriate given the risk factors.) (D: Acyclovir has no indication here.) Source: Ch 0315, Initial Sepsis Management"
+  },
+  {
+   "q": "A 70-year-old woman with septic shock has received 2 L of normal saline. Which statement about further fluid management is most consistent with current recommendations?",
+   "options": [
+    "Use balanced crystalloid such as lactated Ringer's, guided by dynamic measures such as passive leg raise and capillary refill",
+    "Switch to hydroxyethyl starch to limit total volume",
+    "Titrate fluids to a CVP of 8–12 mm Hg and ScvO₂ >70%",
+    "Give fluids until urine output exceeds 2 mL/kg/h",
+    "Stop all fluids and start dopamine"
+   ],
+   "answer": 0,
+   "explain": "Balanced crystalloid is preferred over normal saline (which causes hyperchloremic acidosis and AKI). Total volume should be guided by dynamic, iterative assessment rather than static targets. (B: Starches cause AKI and death.) (C: EGDT targets don't improve mortality.) (D: Arbitrary high urine output targets aren't recommended.) (E: Dopamine isn't used here.) Source: Ch 0315, Cardiovascular Dysfunction"
+  },
+  {
+   "q": "A 62-year-old man in septic shock from pneumonia is on norepinephrine after adequate fluids. Echocardiography shows an LVEF of 25% and elevated filling pressures, and his lactate keeps rising. What is the most appropriate step?",
+   "options": [
+    "Give an additional 3 L crystalloid bolus",
+    "Add dobutamine to norepinephrine",
+    "Switch norepinephrine to phenylephrine",
+    "Start an esmolol infusion",
+    "Start high-dose IV furosemide only"
+   ],
+   "answer": 1,
+   "explain": "With myocardial dysfunction and persistent hypoperfusion after adequate fluids, add dobutamine to norepinephrine (or use epinephrine alone) to increase inotropy. (A: More fluid worsens congestion.) (C: Phenylephrine doesn't add inotropy.) (D: Wrong direction.) (E: Doesn't address low output.) Source: Ch 0315, Cardiovascular Dysfunction"
+  },
+  {
+   "q": "A 47-year-old woman has fever, borderline tachycardia and mild confusion, but a normal blood pressure. Her lactate is 1.4 mmol/L and the source of infection is unclear. Which antibiotic strategy is recommended?",
+   "options": [
+    "Antibiotics within 1 hour, as for septic shock",
+    "Withhold antibiotics until cultures result",
+    "Time-limited evaluation; give empiric antibiotics if no alternative diagnosis is found within 3 hours",
+    "Start oral antibiotics at discharge",
+    "Give antibiotics only if procalcitonin is elevated"
+   ],
+   "answer": 2,
+   "explain": "Time to antibiotics affects mortality in septic shock, not in sepsis without shock. If sepsis is uncertain and there is no shock, do a time-limited evaluation, then give empiric antibiotics if no alternative diagnosis appears within 3 hours. (A: The 1-hour target applies to shock.) (B: Waiting for cultures isn't recommended.) (D: Oral antibiotics at discharge aren't recommended.) (E: The chapter doesn't support a procalcitonin trigger.) Source: Ch 0315, Initial Sepsis Management"
+  },
+  {
+   "q": "A 66-year-old man with septic shock from cellulitis develops oliguric AKI. His creatinine has doubled, potassium is 5.1 mEq/L, pH is 7.31, and he has no volume overload or uremic symptoms. What is the best approach to renal replacement therapy?",
+   "options": [
+    "Start intermittent hemodialysis immediately to prevent progression",
+    "Give IV sodium bicarbonate infusion now",
+    "Start CRRT preemptively for all septic AKI",
+    "Withhold RRT until a standard indication develops; if needed in shock, prefer CRRT",
+    "Give hydroxyethyl starch to restore renal perfusion"
+   ],
+   "answer": 3,
+   "explain": "Early RRT in sepsis-associated AKI doesn't improve outcomes. Start RRT for standard indications (progressive acidemia, hyperkalemia, uremia, volume overload); in septic shock, CRRT is better tolerated. (A: Preemptive RRT isn't beneficial.) (B: Bicarbonate is only for pH ≤7.2.) (C: Preemptive RRT isn't beneficial.) (E: Starches harm the kidneys.) Source: Ch 0315, Acute Kidney Injury"
+  },
+  {
+   "q": "A 58-year-old woman with septic shock from perforated diverticulitis has a platelet count of 38,000/µL, fibrinogen 120 mg/dL, and an elevated INR. She isn't bleeding. Which intervention is indicated?",
+   "options": [
+    "Platelet transfusion",
+    "Fresh frozen plasma",
+    "Full-dose heparin infusion",
+    "Activated protein C",
+    "Cryoprecipitate"
+   ],
+   "answer": 4,
+   "explain": "DIC management aims to limit bleeding risk. Cryoprecipitate is given for fibrinogen <150 mg/dL, regardless of bleeding. (A: Platelets require bleeding (count ≤50 × 10⁹/L + bleeding).) (B: FFP requires bleeding (prolonged PT/INR + bleeding).) (C: Full-dose anticoagulation is only for standard indications.) (D: Activated protein C failed.) Source: Ch 0315, Hematologic Complications; Table 315-2"
+  },
+  {
+   "q": "A 74-year-old woman with septic shock on norepinephrine develops ARDS. She is intubated, and her predicted body weight is 55 kg. Which ventilator strategy is recommended?",
+   "options": [
+    "Tidal volume 6–8 mL/kg predicted body weight with plateau pressure <30 cm H₂O",
+    "Tidal volume 10–12 mL/kg actual body weight",
+    "Target SpO₂ of 100%",
+    "Plateau pressure up to 40 cm H₂O to maximize recruitment",
+    "Routine VV-ECMO at intubation"
+   ],
+   "answer": 0,
+   "explain": "Low tidal volume (6–8 mL/kg ideal body weight) with plateau <30 cm H₂O lowers ARDS mortality. Target SpO₂ is 90–96%. (B: Large volumes are injurious.) (C: Hyperoxia is avoided.) (D: High plateau pressure is injurious.) (E: ECMO is a rescue therapy for refractory hypoxemia.) Source: Ch 0315, Acute Lung Injury"
+  },
+  {
+   "q": "A 69-year-old man is being discharged after 3 weeks in the ICU for septic shock. Which statement about his post-discharge course is most accurate?",
+   "options": [
+    "His mortality risk returns to baseline at discharge",
+    "About half of sepsis survivors are rehospitalized within 1 year",
+    "Cognitive impairment after sepsis is rare",
+    "Routine follow-up beyond primary care is unnecessary",
+    "Cardiovascular event risk is lower than in age-matched controls"
+   ],
+   "answer": 1,
+   "explain": "50% of sepsis survivors are rehospitalized within 1 year and 1 in 6 die in the first year. Risk stays elevated for up to 2 years. (A: Risk doesn't return to baseline.) (C: Cognitive decline and dementia are common.) (D: Guidelines recommend follow-up for physical, cognitive and psychological issues.) (E: MI and stroke risk increase.) Source: Ch 0315, Deescalating Care and Limiting Long-Term Sequelae"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0317-cardiovascular-collapse-cardiac-arrest-and-sudden-cardiac-death",
+ "name": "Cardiovascular Collapse, Cardiac Arrest, and Sudden Cardiac Death (Harrison Ch 317)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 317: Cardiovascular Collapse, Cardiac Arrest, and Sudden Cardiac Death.",
+ "chapter": "Cardiology",
+ "flashcards": [
+  {
+   "front": "Definition of sudden cardiac death?",
+   "back": "Unexpected death from cardiac arrest within 1 h of symptom onset (unwitnessed: well within prior 24 h)"
+  },
+  {
+   "front": "Share of deaths due to SCD?",
+   "back": "15% of all deaths; 50% of cardiac deaths"
+  },
+  {
+   "front": "Survival to discharge after out-of-hospital arrest?",
+   "back": "<10%"
+  },
+  {
+   "front": "SCD as first sign of heart disease?",
+   "back": "Up to two-thirds of SCDs"
+  },
+  {
+   "front": "Most common cause of SCD?",
+   "back": "Coronary artery disease"
+  },
+  {
+   "front": "Second most common cause of SCD?",
+   "back": "Nonischemic cardiomyopathies (HCM, DCM, infiltrative)"
+  },
+  {
+   "front": "Causes of SCD under age 35?",
+   "back": "HCM, coronary anomalies, myocarditis, ARVC, channelopathies (LQTS, Brugada, CPVT)"
+  },
+  {
+   "front": "Most common initial rhythm in out-of-hospital arrest today?",
+   "back": "PEA/asystole (VF only 20–25%)"
+  },
+  {
+   "front": "Prognosis by initial arrest rhythm?",
+   "back": "VT best > VF >> PEA/asystole"
+  },
+  {
+   "front": "Significance of family history of SCD?",
+   "back": "↑ SCD and VF during MI, but not ↑ MI risk"
+  },
+  {
+   "front": "SCD risk on dialysis?",
+   "back": "Up to 5.5% per year"
+  },
+  {
+   "front": "Mechanism of SCD in WPW?",
+   "back": "Pre-excited AF degenerating to VF"
+  },
+  {
+   "front": "Commotio cordis?",
+   "back": "Blunt precordial impact → VF in a normal heart"
+  },
+  {
+   "front": "Chain of survival?",
+   "back": "Recognition/EMS, early CPR, rapid defibrillation, ACLS, post-arrest care, recovery"
+  },
+  {
+   "front": "Maximum pulse check during CPR?",
+   "back": "10 seconds"
+  },
+  {
+   "front": "Agonal gasps in an unresponsive patient?",
+   "back": "Sign of cardiac arrest — start CPR"
+  },
+  {
+   "front": "Chest compression rate and depth?",
+   "back": "100–120/min, 5 cm (2 in), full recoil"
+  },
+  {
+   "front": "CPR by an untrained lay rescuer?",
+   "back": "Hands-only CPR (similar benefit)"
+  },
+  {
+   "front": "Compression:ventilation ratio with trained rescuers?",
+   "back": "30:2"
+  },
+  {
+   "front": "Initial shock energy for VF?",
+   "back": "200-J biphasic, then resume CPR for 2 min"
+  },
+  {
+   "front": "Epinephrine dose in cardiac arrest?",
+   "back": "1 mg IV/IO every 3–5 min"
+  },
+  {
+   "front": "Antiarrhythmic for refractory VF/pulseless VT?",
+   "back": "Amiodarone 300 mg, then 150 mg; lidocaine if it fails"
+  },
+  {
+   "front": "Synchronized vs unsynchronized shock?",
+   "back": "Synchronized for monomorphic VT; unsynchronized for polymorphic VT/VF"
+  },
+  {
+   "front": "Torsades de pointes during arrest?",
+   "back": "Magnesium"
+  },
+  {
+   "front": "Hyperkalemic cardiac arrest?",
+   "back": "IV calcium (plus NaHCO3, K-lowering)"
+  },
+  {
+   "front": "Bicarbonate in cardiac arrest?",
+   "back": "1 mEq/kg if metabolic acidosis persists after defibrillation with adequate ventilation"
+  },
+  {
+   "front": "PEA/asystole management?",
+   "back": "CPR, ventilation, epinephrine; treat reversible causes; no shock"
+  },
+  {
+   "front": "Reversible causes of PEA?",
+   "back": "Hypoxia, hypovolemia, acidosis, K disorders, hypothermia, toxins, tamponade, tension PTX, PE, MI"
+  },
+  {
+   "front": "ROSC with ST elevation?",
+   "back": "Emergent coronary angiography/PCI"
+  },
+  {
+   "front": "Early angiography after VF arrest without ST elevation?",
+   "back": "Not better than delayed (unless unstable or ongoing ischemia)"
+  },
+  {
+   "front": "BP targets after ROSC?",
+   "back": "SBP >90 and MAP >65"
+  },
+  {
+   "front": "Leading cause of death after ROSC?",
+   "back": "Brain injury (>2/3 of deaths)"
+  },
+  {
+   "front": "Targeted temperature management after arrest?",
+   "back": "All comatose survivors; 32–37.5°C for ≥24 h; prevent fever; start in hospital"
+  },
+  {
+   "front": "Why not cool before reaching hospital?",
+   "back": "No benefit; cold saline ↑ pulmonary edema"
+  },
+  {
+   "front": "Timing of neuroprognostication after arrest?",
+   "back": "≥72 h after normothermia (~day 4–5)"
+  },
+  {
+   "front": "Poor neurologic prognosis signs after arrest?",
+   "back": "Absent pupillary reflex, status myoclonus, unreactive EEG, persistent burst suppression"
+  },
+  {
+   "front": "Ineffective post-arrest therapies?",
+   "back": "Corticosteroids, hemofiltration, tight glucose control"
+  },
+  {
+   "front": "Provocative tests after unexplained arrest?",
+   "back": "Epinephrine challenge (LQTS); procainamide challenge (Brugada)"
+  },
+  {
+   "front": "Secondary-prevention ICD indication?",
+   "back": "VF or unstable VT without a completely reversible cause, reasonable life expectancy"
+  },
+  {
+   "front": "ICD after VF within 48 h of acute MI?",
+   "back": "Generally not needed"
+  },
+  {
+   "front": "Large MI with low EF — early ICD?",
+   "back": "No survival benefit within 40 days; wearable defibrillator, then reassess"
+  },
+  {
+   "front": "Arrest from sustained monomorphic VT with scar?",
+   "back": "ICD even if revascularized"
+  },
+  {
+   "front": "Primary ICD criteria in ischemic cardiomyopathy?",
+   "back": "LVEF ≤35% + NYHA II–III, or ≤30% + NYHA I; >40 d post-MI, >90 d post-revascularization"
+  },
+  {
+   "front": "Primary ICD with LVEF ≤40%?",
+   "back": "NSVT + inducible sustained VT on EP study"
+  },
+  {
+   "front": "Primary ICD in nonischemic DCM?",
+   "back": "LVEF ≤35% + NYHA II–III on GDMT"
+  },
+  {
+   "front": "DANISH trial finding?",
+   "back": "ICD in nonischemic DCM: ↓ SCD but no overall mortality benefit (benefit in younger patients)"
+  },
+  {
+   "front": "When is an ICD not indicated?",
+   "back": "Survival <1 y, refractory NYHA IV not a transplant/CRT candidate, reversible cause, ablation-curable arrhythmia"
+  },
+  {
+   "front": "Drugs shown to reduce SCD?",
+   "back": "β-blockers; also ACEi, MRA, ARNI, SGLT2i in HFrEF"
+  },
+  {
+   "front": "Share of SCDs with poor LV function?",
+   "back": "Only ~20%; most SCDs occur in 'low-risk' people"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 58-year-old man collapses in an airport. A bystander with no CPR training finds him unresponsive with agonal gasps. Emergency services have been called and another bystander has gone to find an AED. What should the untrained bystander do?",
+   "options": [
+    "Wait for the AED before touching him",
+    "Give rescue breaths only",
+    "Start hands-only chest compressions at 100–120/min, about 5 cm deep",
+    "Check for a pulse for 1 minute",
+    "Place him in the recovery position because he is breathing"
+   ],
+   "answer": 2,
+   "explain": "Gasping is common during arrest and isn't effective breathing. Untrained lay rescuers should give hands-only CPR: 100–120/min, about 5 cm deep, with full recoil and minimal interruptions. (A: Delaying CPR worsens outcome.) (B: Breaths without compressions don't circulate blood.) (D: Pulse checks should take ≤10 seconds and only by trained providers.) (E: Agonal gasps mean arrest; the recovery position is wrong.) Source: Ch 0317, Initial Evaluation and Initiation of CPR"
+  },
+  {
+   "q": "A 64-year-old man in VF arrest has received two shocks, CPR and epinephrine 1 mg, but VF persists. IV access is in place. Which medication should be given before the next shock?",
+   "options": [
+    "Atropine 1 mg",
+    "Adenosine 6 mg",
+    "Calcium gluconate",
+    "Amiodarone 300 mg IV bolus",
+    "Diltiazem"
+   ],
+   "answer": 3,
+   "explain": "For VT/VF that recurs or persists after shocks, give amiodarone 300 mg IV/IO (then 150 mg), with lidocaine as an alternative if it fails. (A: Atropine is for bradycardia.) (B: Adenosine isn't used for VF.) (C: Calcium is for hyperkalemia.) (E: Diltiazem isn't used for VF.) Source: Ch 0317, Rhythm-Based Management; Fig. 317-2"
+  },
+  {
+   "q": "A 70-year-old woman is found pulseless with an organized narrow-complex rhythm on the monitor. CPR is in progress. Which intervention is most appropriate in addition to CPR?",
+   "options": [
+    "Synchronized cardioversion at 100 J",
+    "Unsynchronized defibrillation",
+    "Amiodarone 300 mg",
+    "Lidocaine",
+    "Epinephrine 1 mg IV every 3–5 minutes and a search for reversible causes"
+   ],
+   "answer": 4,
+   "explain": "PEA is managed with CPR, ventilation and epinephrine, plus a search for reversible causes: hypoxia, hypovolemia, acidosis, potassium disorders, hypothermia, toxins, tamponade, tension pneumothorax, PE, MI. (A: PEA isn't shockable.) (B: PEA isn't shockable.) (C: Antiarrhythmics are for VT/VF.) (D: Antiarrhythmics are for VT/VF.) Source: Ch 0317, Rhythm-Based Management"
+  },
+  {
+   "q": "A 49-year-old man is resuscitated from VF arrest. After ROSC, his ECG shows 3-mm ST elevation in leads V1–V4. What is the most appropriate next step?",
+   "options": [
+    "Emergent coronary angiography with PCI",
+    "Thrombolysis after 72 hours",
+    "Elective stress test before discharge",
+    "Immediate ICD implantation",
+    "Delayed angiography after neurologic recovery"
+   ],
+   "answer": 0,
+   "explain": "After ROSC with ST elevation, most patients have a culprit occlusion, so emergent angiography and PCI are recommended. (B: Delays reperfusion.) (C: Delays reperfusion.) (D: Treat the ischemic cause first.) (E: Delays reperfusion.) Source: Ch 0317, Postcardiac Arrest Acute Management"
+  },
+  {
+   "q": "A 62-year-old man is resuscitated from out-of-hospital VF arrest. After ROSC he remains comatose and doesn't follow commands. What is recommended regarding temperature management?",
+   "options": [
+    "Start cooling in the field with 4 L of cold saline",
+    "Withhold temperature management because his rhythm was shockable",
+    "Allow fever to develop as a sign of recovery",
+    "Use targeted temperature management in hospital (32–37.5°C for at least 24 hours) and actively prevent fever",
+    "Cool only if the initial rhythm was asystole"
+   ],
+   "answer": 3,
+   "explain": "Targeted temperature management (32–37.5°C for ≥24 hours) is recommended for comatose survivors regardless of rhythm. Targeted normothermia with aggressive fever treatment performed similarly. Start it in hospital. (A: Prehospital cold saline gave no benefit and caused pulmonary edema.) (B: Rhythm doesn't change the recommendation.) (C: Fever should be prevented.) (E: Rhythm doesn't change the recommendation.) Source: Ch 0317, Postcardiac Arrest Acute Management"
+  },
+  {
+   "q": "A 66-year-old man is comatose 24 hours after cardiac arrest and is being treated with targeted temperature management and sedation. His family asks about prognosis. When can neurologic prognostication reliably be done?",
+   "options": [
+    "Immediately after ROSC",
+    "At 24 hours, during cooling",
+    "At least 72 hours after return to normothermia, usually about 4–5 days after arrest",
+    "At 12 hours, using pupillary size only",
+    "Only after 30 days"
+   ],
+   "answer": 2,
+   "explain": "Hypothermia and sedation confound the exam, so functional prognostication is deferred until at least 72 hours after normothermia. Poor signs include absent pupillary reflex, status myoclonus, unreactive EEG and persistent burst suppression. (A: Too early.) (B: Too early.) (D: Too early, and pupil size alone is inadequate.) (E: Unnecessarily late.) Source: Ch 0317, Postcardiac Arrest Acute Management"
+  },
+  {
+   "q": "A 57-year-old man has VF arrest 6 hours after onset of a large inferior STEMI. He is defibrillated and successfully revascularized. Three days later his LVEF is 50%, with no further arrhythmias. Which is most appropriate regarding sudden death prevention?",
+   "options": [
+    "Secondary-prevention ICD before discharge",
+    "Long-term amiodarone",
+    "EP study and ICD if inducible",
+    "Wearable defibrillator for 2 years",
+    "No ICD; optimal post-MI medical therapy"
+   ],
+   "answer": 4,
+   "explain": "VF within 48 hours of acute MI carries a 5-year sudden death risk similar to MI survivors without arrest, so an ICD generally isn't needed. Treat with optimal post-MI therapy. (A: Not indicated with a preserved EF.) (B: Not indicated with a preserved EF.) (C: Not indicated with a preserved EF.) (D: A wearable defibrillator is for large MI with low EF.) Source: Ch 0317, Long-Term Management After Survival"
+  },
+  {
+   "q": "A 61-year-old woman had an MI 6 months ago and was revascularized at that time. She has NYHA class II symptoms on optimal medical therapy, and her LVEF is 30%. What is the most appropriate step?",
+   "options": [
+    "Primary-prevention ICD",
+    "Repeat echocardiogram in 1 year",
+    "Start amiodarone instead of an ICD",
+    "ICD only if she has syncope",
+    "Cardiac transplant evaluation"
+   ],
+   "answer": 0,
+   "explain": "More than 40 days after MI and 90 days after revascularization, with LVEF ≤35% and NYHA II–III, a primary-prevention ICD is Class I. (B: Delays indicated therapy.) (C: Amiodarone doesn't replace an ICD.) (D: Syncope isn't required.) (E: Not indicated at NYHA II.) Source: Ch 0317, Preventive Therapies; Table 317-3"
+  },
+  {
+   "q": "A 27-year-old woman has cardiac arrest from torsades de pointes 2 days after starting a QT-prolonging antibiotic, with potassium 2.6 mEq/L. Her heart is structurally normal, and her QT normalizes after the drug is stopped and electrolytes are corrected. Which is most appropriate?",
+   "options": [
+    "Primary-prevention ICD",
+    "Secondary-prevention ICD",
+    "Avoid QT-prolonging drugs and prevent electrolyte disturbances; no ICD",
+    "Wearable defibrillator for life",
+    "Catheter ablation"
+   ],
+   "answer": 2,
+   "explain": "Arrest from a completely reversible cause (drug-induced torsades with hypokalemia) in a normal heart can be prevented by other means, so an ICD isn't usually needed (Table 317-4). (A: The cause was reversible.) (B: The cause was reversible.) (D: The cause was reversible.) (E: There is no ablation target.) Source: Ch 0317, Long-Term Management; Table 317-4"
+  },
+  {
+   "q": "A 52-year-old man has an anterior STEMI 10 days ago and an LVEF of 25% now. He has had no arrhythmias. Which approach is recommended for sudden death protection?",
+   "options": [
+    "ICD now, before discharge",
+    "Wearable defibrillator during LV remodeling, then reassess LVEF for an ICD later",
+    "No further evaluation",
+    "Lifelong amiodarone",
+    "Prophylactic catheter ablation"
+   ],
+   "answer": 1,
+   "explain": "ICDs within 40 days of MI don't improve survival, because early deaths are often from ischemia or rupture. A wearable defibrillator protects during remodeling; then reassess LVEF. (A: Too early.) (C: He needs protection and follow-up.) (D: Not recommended.) (E: Not recommended.) Source: Ch 0317, Long-Term Management; Preventive Therapies"
+  },
+  {
+   "q": "A 54-year-old man in arrest has wide-complex pulseless electrical activity. His history includes dialysis with missed sessions, and peaked T waves were seen before the arrest. Besides CPR and epinephrine, which therapy is indicated?",
+   "options": [
+    "Magnesium sulfate",
+    "Amiodarone",
+    "Synchronized cardioversion",
+    "IV calcium",
+    "Adenosine"
+   ],
+   "answer": 3,
+   "explain": "Hyperkalemia should respond to IV calcium (with NaHCO₃ and potassium-lowering measures). Hyper/hypokalemia is a reversible cause of PEA. (A: Magnesium is for torsades.) (B: Amiodarone is for VT/VF.) (C: PEA isn't shockable.) (E: Adenosine isn't used.) Source: Ch 0317, Rhythm-Based Management; Fig. 317-2"
+  },
+  {
+   "q": "An 82-year-old man has nonischemic cardiomyopathy (LVEF 20%) with refractory NYHA class IV symptoms despite optimal therapy. He isn't a candidate for transplant, LVAD or CRT, and his expected survival is under 6 months. His cardiologist is considering a primary-prevention ICD. Which statement is most accurate?",
+   "options": [
+    "An ICD is indicated because LVEF is ≤35%",
+    "An ICD is indicated after an EP study",
+    "An ICD is indicated if NT-proBNP is elevated",
+    "A wearable defibrillator is preferred indefinitely",
+    "An ICD isn't indicated"
+   ],
+   "answer": 4,
+   "explain": "ICDs aren't indicated in patients without a reasonable expectation of survival with acceptable function for ≥1 year, or with refractory NYHA IV heart failure who aren't transplant or CRT candidates. (A: Competing mortality negates the benefit.) (B: Competing mortality negates the benefit.) (C: Competing mortality negates the benefit.) (D: A wearable isn't a long-term solution here.) Source: Ch 0317, Table 317-4; DANISH discussion"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0321-acute-kidney-injury",
+ "name": "Acute Kidney Injury (Harrison Ch 321)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 321: Acute Kidney Injury.",
+ "chapter": "Nephrology",
+ "flashcards": [
+  {
+   "front": "KDIGO definition of AKI?",
+   "back": "SCr ↑ ≥0.3 mg/dL in 48 h, or ≥50% in 1 week, or UOP <0.5 mL/kg/h for >6 h"
+  },
+  {
+   "front": "KDIGO stage 3 AKI criteria?",
+   "back": "SCr 3× baseline or ≥4.0, RRT started, UOP <0.3 mL/kg/h ≥24 h, or anuria ≥12 h"
+  },
+  {
+   "front": "Acute kidney disease vs CKD?",
+   "back": "AKD: dysfunction >1 week but <3 months; CKD: ≥3 months"
+  },
+  {
+   "front": "Clues to CKD vs AKI without a baseline?",
+   "back": "Small cortically thin kidneys, normocytic anemia, secondary hyperparathyroidism"
+  },
+  {
+   "front": "CKD causes with normal or large kidneys?",
+   "back": "Diabetes, HIVAN, infiltrative disease"
+  },
+  {
+   "front": "Enlarged kidneys in AKI suggest?",
+   "back": "AIN or infiltrative disease"
+  },
+  {
+   "front": "Most common form of AKI?",
+   "back": "Prerenal azotemia"
+  },
+  {
+   "front": "Why do NSAIDs cause prerenal AKI?",
+   "back": "Block prostaglandin-mediated afferent vasodilation"
+  },
+  {
+   "front": "Why do ACEi/ARBs cause prerenal AKI?",
+   "back": "Block angiotensin II efferent constriction (bilateral RAS, solitary kidney)"
+  },
+  {
+   "front": "SGLT2 inhibitors and AKI risk?",
+   "back": "No increase; may be protective"
+  },
+  {
+   "front": "SBP at which renal autoregulation fails?",
+   "back": "~80 mmHg"
+  },
+  {
+   "front": "Type 1 hepatorenal syndrome?",
+   "back": "AKI persisting despite volume and stopping diuretics; poor prognosis"
+  },
+  {
+   "front": "Hepatorenal syndrome treatment?",
+   "back": "Albumin + terlipressin or norepinephrine (or octreotide + midodrine); liver transplant definitive"
+  },
+  {
+   "front": "Prerenal azotemia urine indices?",
+   "back": "BUN/Cr >20, FeNa <1%, SG >1.018, Uosm >500, hyaline casts"
+  },
+  {
+   "front": "ATN urine findings?",
+   "back": "Muddy brown granular and RTE casts; FeNa >1%"
+  },
+  {
+   "front": "Causes of falsely low FeNa (<1%) despite intrinsic AKI?",
+   "back": "Early sepsis, rhabdomyolysis, contrast, early GN"
+  },
+  {
+   "front": "Causes of falsely high FeNa despite prerenal state?",
+   "back": "Diuretics, CKD"
+  },
+  {
+   "front": "Causes of BUN rise out of proportion to creatinine?",
+   "back": "Prerenal, upper GI bleed, TPN, catabolism, glucocorticoids"
+  },
+  {
+   "front": "Urine sediment in GN?",
+   "back": "Dysmorphic RBCs, RBC casts"
+  },
+  {
+   "front": "Urine sediment in AIN?",
+   "back": "WBC casts, sterile pyuria (± eosinophils)"
+  },
+  {
+   "front": "Drugs causing AIN?",
+   "back": "Penicillins, cephalosporins, FQs, sulfonamides, rifampin, PPIs, NSAIDs, checkpoint inhibitors"
+  },
+  {
+   "front": "Treatment of drug-induced AIN?",
+   "back": "Stop the drug; steroids if no improvement"
+  },
+  {
+   "front": "Contrast-associated AKI time course?",
+   "back": "SCr rises at 24–48 h, peaks at 3–5 d, resolves within 1 week"
+  },
+  {
+   "front": "Risk factors for contrast-associated AKI?",
+   "back": "CKD (especially diabetic), HF, myeloma"
+  },
+  {
+   "front": "Gadolinium risk in advanced CKD?",
+   "back": "Nephrogenic systemic fibrosis (mostly group I agents)"
+  },
+  {
+   "front": "Aminoglycoside nephrotoxicity pattern?",
+   "back": "Nonoliguric AKI after 5–7 d, even at therapeutic levels; hypomagnesemia"
+  },
+  {
+   "front": "Amphotericin B nephrotoxicity features?",
+   "back": "Polyuria, ↓Mg, ↓Ca, non-gap metabolic acidosis"
+  },
+  {
+   "front": "Acyclovir AKI mechanism?",
+   "back": "Crystal precipitation (high-dose IV bolus, hypovolemia)"
+  },
+  {
+   "front": "Ifosfamide renal toxicity?",
+   "back": "Hemorrhagic cystitis and Fanconi syndrome"
+  },
+  {
+   "front": "Chemotherapy agents causing TMA?",
+   "back": "Bevacizumab, mitomycin C, gemcitabine"
+  },
+  {
+   "front": "Ethylene glycol AKI clues?",
+   "back": "↑ anion gap + osmolal gap + oxalate crystals"
+  },
+  {
+   "front": "Rhabdomyolysis urinalysis?",
+   "back": "Heme-positive dipstick with few RBCs"
+  },
+  {
+   "front": "Rhabdomyolysis vs TLS labs?",
+   "back": "Rhabdo: high CK; TLS: normal or mildly ↑ CK, very high uric acid"
+  },
+  {
+   "front": "Clue to myeloma kidney on chemistry?",
+   "back": "Low anion gap; light chains missed by dipstick"
+  },
+  {
+   "front": "Red/brown urine supernatant after centrifugation?",
+   "back": "Pigment nephropathy (myoglobin or hemoglobin)"
+  },
+  {
+   "front": "Atheroembolic AKI features?",
+   "back": "Post-aortic manipulation, livedo, eosinophilia, hypocomplementemia, subacute rise"
+  },
+  {
+   "front": "Most adult HUS cases?",
+   "back": "Atypical HUS (complement dysregulation) → complement blockade"
+  },
+  {
+   "front": "First step for suspected urethral obstruction?",
+   "back": "Bladder catheterization"
+  },
+  {
+   "front": "Obstruction without hydronephrosis?",
+   "back": "Early, volume depletion, retroperitoneal fibrosis, tumor encasement → pyelography"
+  },
+  {
+   "front": "Furosemide stress test?",
+   "back": "1.0–1.5 mg/kg; <200 mL in 2 h → higher risk of progression/RRT"
+  },
+  {
+   "front": "Indication for IV fluids in AKI?",
+   "back": "Intravascular hypovolemia only — not oliguria alone"
+  },
+  {
+   "front": "Low-dose dopamine in AKI?",
+   "back": "No benefit; risks outweigh benefits"
+  },
+  {
+   "front": "Scleroderma renal crisis treatment?",
+   "back": "ACE inhibitor"
+  },
+  {
+   "front": "Rhabdomyolysis treatment?",
+   "back": "Early aggressive IV fluids (up to 10 L/d), UOP 200–300 mL/h; ± alkalinization"
+  },
+  {
+   "front": "Tumor lysis AKI treatment?",
+   "back": "IV fluids + allopurinol or rasburicase"
+  },
+  {
+   "front": "Hyperkalemia with ECG changes — first step?",
+   "back": "IV calcium gluconate or chloride (1 g)"
+  },
+  {
+   "front": "Bicarbonate threshold in AKI acidosis?",
+   "back": "pH <7.2 (keep HCO3 >15)"
+  },
+  {
+   "front": "Dialysis indications in AKI?",
+   "back": "Refractory volume overload, hyperkalemia, acidosis; toxins; uremic pericarditis, encephalopathy, bleeding"
+  },
+  {
+   "front": "Early vs late dialysis in AKI?",
+   "back": "Early initiation doesn't improve survival"
+  },
+  {
+   "front": "When to prefer CRRT over intermittent HD?",
+   "back": "Hemodynamic instability, cerebral edema, major volume overload"
+  },
+  {
+   "front": "Protein intake in AKI?",
+   "back": "0.8–1.0 g/kg (no dialysis); 1.0–1.5 (dialysis); up to 1.7 (hypercatabolic on CRRT)"
+  },
+  {
+   "front": "ESAs for AKI anemia?",
+   "back": "Not effective"
+  },
+  {
+   "front": "Uremic bleeding treatment?",
+   "back": "Desmopressin, estrogens, dialysis"
+  },
+  {
+   "front": "Long-term risk after dialysis-requiring AKI?",
+   "back": "High CKD risk; up to 10% reach ESKD"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 74-year-old man with hypertension takes lisinopril. He started ibuprofen 3 days ago for knee pain and has had diarrhea for 2 days. His creatinine has risen from 1.0 to 1.9 mg/dL. BUN/Cr is 28, FeNa 0.4%, and urine sediment shows hyaline casts. Besides IV fluids, what is the most appropriate step?",
+   "options": [
+    "Stop ibuprofen and lisinopril",
+    "Start low-dose dopamine",
+    "Kidney biopsy",
+    "Urgent hemodialysis",
+    "Add furosemide"
+   ],
+   "answer": 0,
+   "explain": "NSAIDs (blocking afferent prostaglandins) combined with ACE inhibitors (blocking efferent constriction) are a particularly high-risk combination for prerenal AKI. Stop both and restore volume. (B: Low-dose dopamine has no benefit and carries risk.) (C: The picture is prerenal, so biopsy isn't needed.) (D: There is no dialysis indication.) (E: A diuretic worsens hypovolemia.) Source: Ch 0321, Prerenal Azotemia; Table 321-3"
+  },
+  {
+   "q": "A 66-year-old woman is in the ICU on day 3 after an episode of septic shock. Her creatinine is rising, and urine microscopy shows muddy brown granular casts and renal tubular epithelial cells. Her FeNa is 3%. What is the most likely diagnosis?",
+   "options": [
+    "Prerenal azotemia",
+    "Acute tubular necrosis",
+    "Acute interstitial nephritis",
+    "Rapidly progressive glomerulonephritis",
+    "Postrenal obstruction"
+   ],
+   "answer": 1,
+   "explain": "Sepsis/ischemia-associated ATN shows muddy brown granular and RTE cell casts, with FeNa usually >1% from impaired tubular sodium reabsorption. (A: Prerenal azotemia has hyaline casts and FeNa <1%.) (C: AIN shows WBC casts.) (D: RPGN shows RBC casts.) (E: Obstruction has a bland sediment.) Source: Ch 0321, Urine Findings; Table 321-2"
+  },
+  {
+   "q": "A 58-year-old man is hospitalized for cellulitis and treated with nafcillin. On day 10 he develops a rash, fever and rising creatinine. Urinalysis shows white blood cell casts and sterile pyuria, and blood eosinophils are elevated. Which is the most appropriate first step?",
+   "options": [
+    "Start cyclophosphamide",
+    "Plasma exchange",
+    "Stop nafcillin and switch to a non-β-lactam agent",
+    "Start hemodialysis",
+    "Add an ACE inhibitor"
+   ],
+   "answer": 2,
+   "explain": "Drug-induced AIN (penicillins and others) presents with fever, rash, eosinophilia, WBC casts and sterile pyuria. The first step is stopping the offending drug; steroids are used if AKI persists. (A: For GN/vasculitis.) (B: For GN/vasculitis.) (D: No dialysis indication.) (E: Not indicated.) Source: Ch 0321, Intrinsic AKI treatment; Table 321-2"
+  },
+  {
+   "q": "A 63-year-old man has a creatinine rise from 1.1 to 2.4 mg/dL over 5 days and a palpable bladder. He started diphenhydramine for insomnia a week ago. What is the most appropriate first step?",
+   "options": [
+    "Renal biopsy",
+    "FeNa calculation",
+    "IV fluid challenge",
+    "Start tamsulosin and recheck in 1 month",
+    "Bladder catheterization"
+   ],
+   "answer": 4,
+   "explain": "Bladder neck obstruction (anticholinergics, prostate disease) is a common cause of postrenal AKI. Bladder catheterization rules out and treats urethral obstruction; then image if needed. (A: Doesn't address the obstruction.) (B: Doesn't address the obstruction.) (C: Doesn't address the obstruction.) (D: Delays relief.) Source: Ch 0321, Postrenal AKI; Radiologic Evaluation"
+  },
+  {
+   "q": "A 25-year-old man is brought in after being found down for 12 hours following a drug binge. His urine is dark, and the dipstick is strongly heme-positive with 0–2 RBCs/hpf. CK is 85,000 U/L, potassium is 5.9 mEq/L, and creatinine is 2.1 mg/dL. What is the most important initial treatment?",
+   "options": [
+    "Furosemide alone to increase urine output",
+    "Early aggressive IV fluid resuscitation, targeting high urine output",
+    "Fluid restriction to avoid compartment syndrome",
+    "IV calcium to correct hypocalcemia",
+    "Immediate kidney biopsy"
+   ],
+   "answer": 1,
+   "explain": "Rhabdomyolysis (heme-positive dipstick, few RBCs, high CK) requires early aggressive volume repletion, up to 10 L/day, aiming for urine flow of 200–300 mL/h. (A: Diuretics only after adequate repletion.) (C: Fluid restriction worsens tubular injury.) (D: Calcium only for symptomatic hypocalcemia or hyperkalemic cardiotoxicity; it can precipitate in muscle.) (E: Unnecessary.) Source: Ch 0321, Nephrotoxin-Associated AKI; Intrinsic AKI treatment"
+  },
+  {
+   "q": "A 70-year-old woman on gentamicin for 7 days for enterococcal endocarditis develops a gradually rising creatinine with preserved urine output and a low serum magnesium. Which statement is most accurate?",
+   "options": [
+    "Aminoglycoside nephrotoxicity typically presents as nonoliguric AKI after 5–7 days, even with therapeutic levels",
+    "Aminoglycoside toxicity is excluded because the trough is therapeutic",
+    "Oliguria is typical",
+    "Toxicity is expected within 24 hours of the first dose",
+    "Hypermagnesemia is characteristic"
+   ],
+   "answer": 0,
+   "explain": "Aminoglycosides cause nonoliguric AKI in 10–30% of courses even at therapeutic levels. It typically appears after 5–7 days, sometimes after the drug is stopped, with hypomagnesemia. (B: Therapeutic levels don't exclude toxicity.) (C: It is nonoliguric.) (D: It appears after 5–7 days.) (E: Magnesium is low.) Source: Ch 0321, Antibiotics"
+  },
+  {
+   "q": "A 52-year-old woman presents with confusion, vomiting and an anion gap metabolic acidosis with an elevated osmolal gap. Her creatinine is 3.2 mg/dL, and urinalysis shows calcium oxalate crystals. Which ingestion is most likely?",
+   "options": [
+    "Isopropyl alcohol",
+    "Salicylate",
+    "Methanol only, without kidney injury",
+    "Ethylene glycol",
+    "Acetaminophen"
+   ],
+   "answer": 3,
+   "explain": "Ethylene glycol causes AKI with an anion gap plus osmolal gap and oxalate crystalluria. (A: Isopropyl alcohol causes ketosis without acidosis.) (B: Salicylates lack an osmolal gap and crystals.) (C: Methanol lacks oxalate crystals and kidney injury.) (E: Acetaminophen lacks these features.) Source: Ch 0321, Toxic Ingestions; Blood Laboratory Findings"
+  },
+  {
+   "q": "A 61-year-old woman with oliguric ATN has a potassium of 6.8 mEq/L, and her ECG shows peaked T waves with QRS widening. What is the first treatment?",
+   "options": [
+    "Sodium polystyrene sulfonate orally",
+    "Furosemide 40 mg IV",
+    "IV insulin with glucose",
+    "IV calcium gluconate",
+    "Sodium bicarbonate infusion"
+   ],
+   "answer": 3,
+   "explain": "With ECG changes, give IV calcium (1 g gluconate or chloride) first to stabilize the myocardium. Then shift potassium (insulin/glucose, β-agonist) and remove it. (A: Slower; used after stabilization.) (B: Slower; used after stabilization.) (C: Slower; used after stabilization.) (E: Slower; used after stabilization.) Source: Ch 0321, Table 321-3"
+  },
+  {
+   "q": "A 68-year-old man with oliguric ATN after cardiac surgery has a BUN of 92 mg/dL, a pericardial friction rub, and asterixis. Potassium is 5.2 mEq/L and bicarbonate 19 mmol/L. What is the most appropriate step?",
+   "options": [
+    "Continue observation until BUN exceeds 150 mg/dL",
+    "Start high-dose furosemide only",
+    "Initiate dialysis",
+    "Low-dose dopamine",
+    "Start erythropoietin"
+   ],
+   "answer": 2,
+   "explain": "Uremic complications (pericardial rub/effusion, asterixis/encephalopathy, uremic bleeding) are indications for dialysis. Don't delay for an arbitrary BUN. (A: Delays indicated therapy.) (B: Doesn't treat uremia.) (D: No benefit.) (E: No benefit.) Source: Ch 0321, Dialysis Indications and Modalities"
+  },
+  {
+   "q": "A 57-year-old man with cirrhosis and ascites develops AKI (creatinine 0.9 → 2.3 mg/dL). It persists after diuretics are stopped and IV albumin is given for 48 hours. Urine sediment is bland, FeNa is <1%, and there is no shock, nephrotoxin exposure or obstruction. Which therapy is most appropriate as a bridge to definitive treatment?",
+   "options": [
+    "Large-volume crystalloid infusion",
+    "Terlipressin (or norepinephrine) with IV albumin",
+    "Furosemide infusion",
+    "Prednisone",
+    "Hemodialysis as definitive therapy"
+   ],
+   "answer": 1,
+   "explain": "Hepatorenal syndrome is a diagnosis of exclusion. Bridge with albumin plus terlipressin or norepinephrine (or octreotide + midodrine). Liver transplant is definitive. (A: Large-volume crystalloid worsens ascites.) (C: Furosemide worsens perfusion.) (D: Steroids aren't indicated.) (E: Dialysis isn't definitive.) Source: Ch 0321, Cirrhosis and Hepatorenal Syndrome"
+  },
+  {
+   "q": "A 45-year-old woman with diffuse cutaneous systemic sclerosis presents with headache, a blood pressure of 210/120 mm Hg, and creatinine rising from 0.8 to 2.0 mg/dL over 1 week. Which treatment is indicated?",
+   "options": [
+    "Avoid all antihypertensives",
+    "High-dose glucocorticoids",
+    "Plasma exchange",
+    "Rituximab",
+    "ACE inhibitor (e.g., captopril)"
+   ],
+   "answer": 4,
+   "explain": "Scleroderma renal crisis is treated with ACE inhibitors. (A: Severe hypertension needs ACE inhibition.) (B: Not the treatment for scleroderma renal crisis.) (C: Plasma exchange is for TTP.) (D: Not indicated.) Source: Ch 0321, Intrinsic AKI treatment"
+  },
+  {
+   "q": "A 59-year-old man with AKI from ATN is on a medical ward. He is euvolemic, non-catabolic and not on dialysis. Which nutritional prescription is most consistent with KDIGO guidance?",
+   "options": [
+    "Protein restriction to 0.3 g/kg/day to minimize urea",
+    "Fasting until renal recovery",
+    "Protein 2.5 g/kg/day",
+    "Routine parenteral nutrition",
+    "Energy 20–30 kcal/kg/day with protein 0.8–1.0 g/kg/day"
+   ],
+   "answer": 4,
+   "explain": "KDIGO recommends 20–30 kcal/kg/day, with protein 0.8–1.0 g/kg/day in noncatabolic AKI without dialysis (1.0–1.5 on dialysis; up to 1.7 if hypercatabolic on CRRT). Enteral feeding is preferred. (A: Severe restriction promotes catabolism.) (B: Fasting promotes catabolism.) (C: Excess raises azotemia.) (D: Parenteral nutrition adds volume and isn't routine.) Source: Ch 0321, Malnutrition; Table 321-3"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0322-chronic-kidney-disease",
+ "name": "Chronic Kidney Disease (Harrison Ch 322)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 322: Chronic Kidney Disease.",
+ "chapter": "Nephrology",
+ "flashcards": [
+  {
+   "front": "Definition of CKD?",
+   "back": "eGFR <60 or albuminuria (ACR >30 mg/g) for ≥3 months"
+  },
+  {
+   "front": "Two axes of KDIGO CKD staging?",
+   "back": "GFR category and albuminuria category"
+  },
+  {
+   "front": "When is eGFR invalid?",
+   "back": "When creatinine isn't at steady state (e.g., AKI)"
+  },
+  {
+   "front": "Advantage of cystatin C?",
+   "back": "Not affected by muscle mass"
+  },
+  {
+   "front": "Normal age-related GFR decline?",
+   "back": "~1 mL/min/year after the third decade"
+  },
+  {
+   "front": "Most common cause of CKD in North America/Europe?",
+   "back": "Diabetic nephropathy (type 2 DM)"
+  },
+  {
+   "front": "Most common Mendelian cause of CKD?",
+   "back": "ADPKD"
+  },
+  {
+   "front": "APOL1 risk alleles?",
+   "back": "West African ancestry; FSGS, HIVAN, HTN-associated CKD, lupus nephritis"
+  },
+  {
+   "front": "Screening for CKD?",
+   "back": "Yearly UACR, eGFR, BP in at-risk adults; no population screening"
+  },
+  {
+   "front": "Diuretics for volume overload in CKD?",
+   "back": "High-dose loop ± metolazone; chlorthalidone can work in stage 4"
+  },
+  {
+   "front": "'Sick day' rule in CKD?",
+   "back": "Hold diuretics/antihypertensives during vomiting or diarrhea"
+  },
+  {
+   "front": "CKD causes with early hyperkalemia out of proportion to GFR?",
+   "back": "Diabetes (hyporeninemic hypoaldosteronism), obstruction, sickle cell nephropathy"
+  },
+  {
+   "front": "How to keep RAS inhibitors despite hyperkalemia?",
+   "back": "Low-K diet, kaliuretic diuretics, binders (patiromer, SZC); SGLT2i"
+  },
+  {
+   "front": "Acid-base pattern of progressing CKD?",
+   "back": "Non-gap acidosis early → anion-gap acidosis later"
+  },
+  {
+   "front": "When to give bicarbonate in CKD?",
+   "back": "Serum HCO3 <20–23 mmol/L (oral)"
+  },
+  {
+   "front": "Sequence of CKD mineral bone disorder?",
+   "back": "PO4 retention → ↑FGF-23, ↑PTH → ↓calcitriol → ↓Ca → secondary HPT"
+  },
+  {
+   "front": "Osteitis fibrosa cystica features?",
+   "back": "High-turnover bone, bone pain, brown tumors, ESA resistance"
+  },
+  {
+   "front": "Adynamic bone disease cause?",
+   "back": "PTH oversuppression (vitamin D, calcium binders, high-Ca dialysate)"
+  },
+  {
+   "front": "PTH target in advanced CKD?",
+   "back": "2–9× upper limit of normal"
+  },
+  {
+   "front": "Calcium-free phosphate binders?",
+   "back": "Sevelamer, lanthanum"
+  },
+  {
+   "front": "Drawback of calcium-based binders?",
+   "back": "Hypercalcemia (especially low-turnover bone)"
+  },
+  {
+   "front": "Calcimimetics?",
+   "back": "Cinacalcet, etelcalcetide"
+  },
+  {
+   "front": "Vitamin D analogue with less hypercalcemia?",
+   "back": "Paricalcitol"
+  },
+  {
+   "front": "Calciphylaxis features?",
+   "back": "Painful livedo/nodules → necrosis (legs, abdomen, breasts) in advanced CKD"
+  },
+  {
+   "front": "Drug risk factor for calciphylaxis?",
+   "back": "Warfarin — stop it"
+  },
+  {
+   "front": "Leading cause of death in CKD?",
+   "back": "Cardiovascular disease, at every stage"
+  },
+  {
+   "front": "Troponin interpretation in CKD?",
+   "back": "Often chronically elevated; use serial trends"
+  },
+  {
+   "front": "Uremic 'low-pressure' pulmonary edema?",
+   "back": "Bat-wing edema with normal wedge pressure; responds to dialysis"
+  },
+  {
+   "front": "BP target in CKD with diabetes or proteinuria?",
+   "back": "<130/80"
+  },
+  {
+   "front": "First-line BP measure in CKD?",
+   "back": "Salt restriction"
+  },
+  {
+   "front": "Acceptable creatinine rise after starting ACEi/ARB?",
+   "back": "<30% if stable"
+  },
+  {
+   "front": "ACEi + ARB combination in CKD?",
+   "back": "Avoid (AKI, cardiac events)"
+  },
+  {
+   "front": "RAS inhibitors at eGFR <30?",
+   "back": "Continue with monitoring (stopping ↑ death/CV events)"
+  },
+  {
+   "front": "CCBs that are more antiproteinuric?",
+   "back": "Non-DHP: diltiazem, verapamil"
+  },
+  {
+   "front": "SGLT2 inhibitor mechanism in CKD?",
+   "back": "Afferent constriction via tubuloglomerular feedback → ↓ intraglomerular pressure"
+  },
+  {
+   "front": "Uremic pericarditis management?",
+   "back": "Urgent or intensified dialysis without heparin"
+  },
+  {
+   "front": "Main cause of CKD anemia?",
+   "back": "Erythropoietin deficiency"
+  },
+  {
+   "front": "Before starting an ESA in CKD?",
+   "back": "Ensure iron stores (TSAT, ferritin); oral iron if not on HD"
+  },
+  {
+   "front": "Hb target with ESA in CKD?",
+   "back": "10–11.5 g/dL (normalization ↑ stroke, thrombosis)"
+  },
+  {
+   "front": "Causes of ESA hyporesponsiveness?",
+   "back": "Iron deficiency, inflammation, underdialysis, severe HPT, blood loss, infection, malignancy"
+  },
+  {
+   "front": "Treatment of uremic bleeding?",
+   "back": "Desmopressin, cryoprecipitate, conjugated estrogens, ESA, optimal dialysis"
+  },
+  {
+   "front": "Anticoagulation choice in hospitalized advanced CKD?",
+   "back": "UFH preferred; avoid or anti-Xa-adjust LMWH; apixaban increasingly used"
+  },
+  {
+   "front": "Uremic neuropathy pattern?",
+   "back": "Sensory > motor, distal legs; restless legs"
+  },
+  {
+   "front": "CKD complication that indicates starting RRT?",
+   "back": "Unexplained peripheral neuropathy"
+  },
+  {
+   "front": "Insulin needs as CKD progresses?",
+   "back": "Decrease (reduced renal insulin clearance)"
+  },
+  {
+   "front": "Diabetes drugs to avoid in advanced CKD?",
+   "back": "Metformin and sulfonylureas (GFR < half normal)"
+  },
+  {
+   "front": "Pregnancy outcome at GFR ~40?",
+   "back": "Only ~20% live births; may hasten CKD"
+  },
+  {
+   "front": "Uremic pruritus first steps?",
+   "back": "Exclude scabies, treat hyperphosphatemia; κ-opioid agonists help"
+  },
+  {
+   "front": "Gadolinium in CKD?",
+   "back": "Minimize in stage 3; avoid at GFR <30 unless essential"
+  },
+  {
+   "front": "Test for unexplained CKD at age >35?",
+   "back": "SPEP/UPEP (myeloma), especially with anemia or high Ca"
+  },
+  {
+   "front": "Kidney size on US in CKD?",
+   "back": "Small bilaterally; normal/large in diabetes, amyloid, HIVAN, ADPKD"
+  },
+  {
+   "front": "Kidney size asymmetry >1 cm?",
+   "back": "Unilateral developmental or renovascular disease"
+  },
+  {
+   "front": "Biopsy with small scarred kidneys?",
+   "back": "Not advised (bleeding risk, nondiagnostic, too late)"
+  },
+  {
+   "front": "When can diabetic nephropathy be diagnosed without biopsy?",
+   "back": "Long-standing T1DM + retinopathy + nephrotic proteinuria, no hematuria"
+  },
+  {
+   "front": "Drugs to avoid in CKD?",
+   "back": "NSAIDs/COX-2, metformin, meperidine, renally cleared oral hypoglycemics"
+  },
+  {
+   "front": "When to start CKD education for RRT?",
+   "back": "No later than stage 4"
+  },
+  {
+   "front": "RRT indications in CKD?",
+   "back": "Refractory nausea/anorexia, malnutrition, refractory K or volume overload, pericarditis, encephalopathy"
+  },
+  {
+   "front": "Arbitrary BUN/creatinine trigger for dialysis?",
+   "back": "No — individualize; early start doesn't improve survival"
+  },
+  {
+   "front": "Best kidney replacement option?",
+   "back": "Transplant; preemptive living donor preferred"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 62-year-old man with type 2 diabetes has an eGFR of 48 and a UACR of 600 mg/g. He is on maximally dosed lisinopril, and his blood pressure is 128/78 mm Hg. Which addition is most likely to slow CKD progression and reduce cardiovascular events?",
+   "options": [
+    "Losartan",
+    "Amlodipine",
+    "Furosemide",
+    "Hydralazine",
+    "An SGLT2 inhibitor"
+   ],
+   "answer": 4,
+   "explain": "SGLT2 inhibitors reduce intraglomerular pressure via tubuloglomerular feedback, slow GFR decline, and reduce CV events and HF, with or without diabetes. (A: ACEi + ARB combination increases AKI and cardiac events.) (B: Not renoprotective.) (C: Not renoprotective.) (D: Not renoprotective.) Source: Ch 0322, Reducing Intraglomerular Hypertension; Cardiovascular"
+  },
+  {
+   "q": "A 58-year-old woman with proteinuric CKD starts ramipril. Her creatinine rises from 1.6 to 1.9 mg/dL (about 19%) at 2 weeks and stays stable at 6 weeks, with potassium of 4.9 mEq/L. What is the most appropriate step?",
+   "options": [
+    "Continue ramipril and monitor",
+    "Stop ramipril permanently",
+    "Switch to ramipril plus valsartan",
+    "Order renal biopsy",
+    "Start IV fluids"
+   ],
+   "answer": 0,
+   "explain": "A stable eGFR fall of up to 30% after RAS inhibition reflects reduced hyperfiltration and is tolerated with monitoring. (B: Stopping RASi increases death and CV events.) (C: Dual blockade should be avoided.) (D: Biopsy isn't indicated.) (E: Fluids aren't indicated.) Source: Ch 0322, Management of Hypertension"
+  },
+  {
+   "q": "A 70-year-old man with stage 4 CKD has a serum bicarbonate of 18 mmol/L. He has no edema, and his blood pressure is controlled. What is the most appropriate management?",
+   "options": [
+    "No treatment until pH is below 7.2",
+    "Oral sodium bicarbonate",
+    "Start dialysis",
+    "Acetazolamide",
+    "IV sodium bicarbonate infusion"
+   ],
+   "answer": 1,
+   "explain": "Alkali replacement is considered when bicarbonate falls below 20–23 mmol/L, to prevent protein catabolism and possibly slow progression. Oral bicarbonate is used, accounting for the sodium load. (A: Waiting allows catabolism.) (C: No dialysis indication.) (D: Acetazolamide worsens acidosis.) (E: IV bicarbonate isn't needed.) Source: Ch 0322, Treatment: Fluid, Electrolyte, and Acid-Base Disorders"
+  },
+  {
+   "q": "A 66-year-old woman on hemodialysis develops a painful violaceous livedo with nodules on her thighs that progress to necrotic ulcers. She takes warfarin for atrial fibrillation and a calcium-based phosphate binder. Besides wound care, what is the most important change?",
+   "options": [
+    "Increase the calcium-based binder",
+    "Add calcitriol",
+    "Start high-dose prednisone",
+    "Stop warfarin and use an alternative anticoagulation strategy",
+    "Increase the warfarin dose"
+   ],
+   "answer": 3,
+   "explain": "Calciphylaxis (painful livedo, nodules, necrosis) is linked to warfarin through reduced matrix Gla protein activation. Stop warfarin and choose alternative anticoagulation. (A: Calcium loading may worsen calcification.) (B: Calcitriol may worsen calcification.) (C: No role.) (E: Warfarin is the risk factor.) Source: Ch 0322, Other Complications of Abnormal Mineral Metabolism"
+  },
+  {
+   "q": "A 60-year-old man with stage 4 CKD has a hemoglobin of 8.9 g/dL, ferritin 45 ng/mL and transferrin saturation 12%. He isn't on dialysis. What is the most appropriate first step?",
+   "options": [
+    "Start an ESA targeting Hb 13–14 g/dL",
+    "Transfuse to Hb 12 g/dL",
+    "Start iron supplementation (oral first) and assess response before ESA",
+    "Start an ESA without iron",
+    "Observe; anemia is expected"
+   ],
+   "answer": 2,
+   "explain": "Adequate iron stores are needed before starting an ESA. Non-dialysis patients try oral iron first, with IV if intolerant or poorly absorbing. The ESA target is Hb 10–11.5 g/dL. (A: Normalizing Hb increases stroke and thrombosis.) (B: Transfusion sensitizes and isn't needed.) (D: ESA fails without iron.) (E: The anemia is treatable.) Source: Ch 0322, Treatment: Anemia"
+  },
+  {
+   "q": "A 55-year-old man with stage 4 CKD has phosphate 6.4 mg/dL, calcium 10.4 mg/dL, and PTH 4 times the upper limit of normal. He is on calcium carbonate with meals. Which change is most appropriate?",
+   "options": [
+    "Add calcitriol",
+    "Increase calcium carbonate",
+    "Switch to sevelamer or lanthanum",
+    "Parathyroidectomy",
+    "Stop all binders"
+   ],
+   "answer": 2,
+   "explain": "Calcium-based binders cause hypercalcemia, especially with low turnover. Sevelamer and lanthanum bind phosphate without calcium. (A: Calcitriol raises calcium and phosphate.) (B: Increasing calcium worsens hypercalcemia.) (D: PTH is within the 2–9× ULN target.) (E: Phosphate still needs control.) Source: Ch 0322, Treatment: Disorders of Calcium and Phosphate Metabolism"
+  },
+  {
+   "q": "A 49-year-old man on hemodialysis who often misses sessions presents with pleuritic chest pain and a friction rub. ECG shows diffuse ST elevation and PR depression, and echocardiography shows a moderate effusion without tamponade. What is the most appropriate management?",
+   "options": [
+    "High-dose NSAIDs and continue current dialysis",
+    "Intensify dialysis, without heparin",
+    "Emergent pericardiectomy",
+    "Start warfarin",
+    "Glucocorticoids"
+   ],
+   "answer": 1,
+   "explain": "Uremic pericarditis is an absolute indication to start or intensify dialysis. Use heparin-free hemodialysis because of hemorrhagic effusion. (A: NSAIDs may harm residual function and don't treat uremia.) (C: Drainage is for recurrence or impending tamponade.) (D: Anticoagulation increases bleeding.) (E: Steroids aren't indicated.) Source: Ch 0322, Treatment: Pericardial Disease"
+  },
+  {
+   "q": "A 69-year-old woman with stage 3b CKD has an eGFR of 38. She has anemia and a calcium of 10.6 mg/dL, and the cause of her CKD is unexplained. Which test is most important?",
+   "options": [
+    "Renal artery Doppler",
+    "Kidney biopsy",
+    "Voiding cystourethrogram",
+    "CT with IV contrast",
+    "Serum and urine protein electrophoresis with free light chains"
+   ],
+   "answer": 4,
+   "explain": "SPEP/UPEP (screening for myeloma) is recommended in all patients over 35 with unexplained CKD, especially with anemia and high or inappropriately normal calcium. (A: Myeloma comes first.) (B: Biopsy comes after noninvasive testing.) (C: Not indicated.) (D: Avoid contrast in CKD.) Source: Ch 0322, Laboratory Investigation"
+  },
+  {
+   "q": "A 64-year-old man is newly found to have a creatinine of 3.1 mg/dL. Ultrasound shows both kidneys at 8.1 cm with thin, echogenic cortices. Which statement is most accurate?",
+   "options": [
+    "Kidney biopsy is advised to establish the etiology",
+    "Kidney size suggests acute kidney injury",
+    "Small bilateral kidneys support long-standing CKD, and biopsy isn't advised",
+    "Repeat imaging with contrast CT",
+    "Small kidneys indicate a reversible process"
+   ],
+   "answer": 2,
+   "explain": "Bilaterally small, cortically thin kidneys indicate chronic disease. Biopsy isn't advised: it is risky, nondiagnostic because of scarring, and too late for specific therapy. (A: Not advised.) (B: Small kidneys indicate chronicity.) (D: Contrast is avoided.) (E: Shrinkage takes time and reflects chronic, irreversible scarring.) Source: Ch 0322, Imaging Studies; Kidney Biopsy"
+  },
+  {
+   "q": "A 72-year-old woman with type 2 diabetes and stage 4 CKD (eGFR 22) is on metformin, glipizide and basal insulin. She has had two episodes of hypoglycemia. Which change is most appropriate?",
+   "options": [
+    "Stop metformin and glipizide and reduce the insulin dose",
+    "Increase insulin",
+    "Add a sulfonylurea",
+    "Continue the current regimen",
+    "Add pioglitazone and increase insulin"
+   ],
+   "answer": 0,
+   "explain": "Insulin is renally cleared, so doses fall as GFR declines. Metformin and sulfonylureas are contraindicated once GFR is less than half of normal. (B: Worsens hypoglycemia.) (C: Worsens hypoglycemia.) (D: Worsens hypoglycemia.) (E: Worsens hypoglycemia.) Source: Ch 0322, Endocrine-Metabolic Disturbances"
+  },
+  {
+   "q": "A 57-year-old man with proteinuric CKD (UACR 1200 mg/g) has a blood pressure of 146/88 mm Hg on lisinopril. His nephrologist considers adding losartan to further reduce proteinuria. What is the best response?",
+   "options": [
+    "Add losartan; dual RAS blockade is preferred",
+    "Add aliskiren instead",
+    "Stop lisinopril and use amlodipine alone",
+    "Don't combine an ACE inhibitor with an ARB; intensify salt restriction and other agents",
+    "No change; his BP is at target"
+   ],
+   "answer": 3,
+   "explain": "ACEi + ARB combination increases AKI and adverse cardiac events. Use salt restriction (first line) and add other agents toward a target of <130/80. Non-DHP CCBs are more antiproteinuric. (A: Dual blockade is harmful.) (B: Not recommended.) (C: RASi should be kept for renoprotection.) (E: He is above the 130/80 target.) Source: Ch 0322, Management of Hypertension; Reducing Intraglomerular Hypertension"
+  },
+  {
+   "q": "A 61-year-old man with stage 4 CKD (eGFR 18) asks about dialysis options. He feels well. Which approach is recommended?",
+   "options": [
+    "Wait until symptoms develop before discussing options",
+    "Start dialysis now because eGFR is <20",
+    "Refer for transplant only after 1 year of dialysis",
+    "Place a temporary dialysis catheter now",
+    "Provide multidisciplinary education on HD, PD, transplant (including preemptive living donor) and conservative care, and plan access"
+   ],
+   "answer": 4,
+   "explain": "Education should start no later than stage 4, covering home and in-center HD, PD, transplant (preemptive living donor preferred) and conservative care. Plan access early to avoid temporary catheters. There is no arbitrary eGFR trigger. (A: Delays preparation.) (B: There is no arbitrary eGFR trigger.) (C: Preemptive transplant is preferred.) (D: Temporary catheters carry sepsis and mortality risk.) Source: Ch 0322, Preparation for Renal Replacement Therapy"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0326-glomerular-diseases",
+ "name": "Glomerular Diseases (Harrison Ch 326)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 326: Glomerular Diseases.",
+ "chapter": "Nephrology",
+ "flashcards": [
+  {
+   "front": "Isolated microscopic hematuria with minimal proteinuria in an older man?",
+   "back": "Exclude urologic malignancy"
+  },
+  {
+   "front": "Urine sediment finding that points to GN?",
+   "back": "RBC casts or dysmorphic RBCs"
+  },
+  {
+   "front": "Microalbuminuria range?",
+   "back": "30–300 mg/day (UACR 30–300 mg/g)"
+  },
+  {
+   "front": "Benign proteinuria causes?",
+   "back": "Fever, exercise, obesity, OSA, stress, CHF; orthostatic proteinuria"
+  },
+  {
+   "front": "Nephritic syndrome features?",
+   "back": "HTN, hematuria with RBC casts, pyuria, proteinuria 1–2 g/d, edema, ↑Cr"
+  },
+  {
+   "front": "Nephrotic syndrome features?",
+   "back": "Proteinuria >3 g/d, hypoalbuminemia, hyperlipidemia, edema"
+  },
+  {
+   "front": "Pulmonary-renal syndrome causes?",
+   "back": "Goodpasture, ANCA vasculitis, lupus, cryoglobulinemia (rarely HSP)"
+  },
+  {
+   "front": "Most common causes of GN worldwide?",
+   "back": "Malaria and schistosomiasis (then HIV, HBV, HCV)"
+  },
+  {
+   "front": "General management of nephrotic syndrome?",
+   "back": "Statin, diuretics, anticoagulate thrombosis, RASi + SGLT2i"
+  },
+  {
+   "front": "PSGN latency?",
+   "back": "1–3 weeks after pharyngitis; 2–6 weeks after skin infection"
+  },
+  {
+   "front": "PSGN complement pattern?",
+   "back": "Low C3 and CH50, normal C4"
+  },
+  {
+   "front": "PSGN diagnosis?",
+   "back": "Streptozyme positive (80–95%); biopsy rarely needed"
+  },
+  {
+   "front": "PSGN biopsy finding?",
+   "back": "Endocapillary proliferation with subepithelial humps"
+  },
+  {
+   "front": "PSGN treatment?",
+   "back": "Supportive; antibiotics for patient and cohabitants; no immunosuppression"
+  },
+  {
+   "front": "Endocarditis-associated GN treatment?",
+   "back": "4–6 weeks of antibiotics; exclude ANCA vasculitis"
+  },
+  {
+   "front": "Lab correlating best with lupus nephritis?",
+   "back": "Complement-fixing anti-dsDNA antibodies"
+  },
+  {
+   "front": "Lupus nephritis class IV?",
+   "back": "Diffuse (>50%) proliferative with subendothelial deposits"
+  },
+  {
+   "front": "Lupus nephritis class IV induction?",
+   "back": "High-dose steroids + cyclophosphamide or MMF; then MMF/azathioprine maintenance"
+  },
+  {
+   "front": "Add-on agents for lupus nephritis?",
+   "back": "Voclosporin (with MMF); belimumab"
+  },
+  {
+   "front": "Lupus nephritis class V complication?",
+   "back": "Renal vein thrombosis (membranous)"
+  },
+  {
+   "front": "Anti-GBM target antigen?",
+   "back": "α3 NC1 domain of type IV collagen"
+  },
+  {
+   "front": "Anti-GBM biopsy?",
+   "back": "Linear IgG staining along the GBM with crescents"
+  },
+  {
+   "front": "Goodpasture treatment?",
+   "back": "Plasmapheresis + prednisone + cyclophosphamide"
+  },
+  {
+   "front": "Poor prognosis in anti-GBM disease?",
+   "back": ">50% crescents, Cr >5–6, oliguria, dialysis need"
+  },
+  {
+   "front": "Most common GN worldwide?",
+   "back": "IgA nephropathy"
+  },
+  {
+   "front": "IgA nephropathy classic presentation?",
+   "back": "Gross hematuria during/just after a URI; persistent microhematuria"
+  },
+  {
+   "front": "Strongest predictor of poor IgA nephropathy outcome?",
+   "back": "Persistent proteinuria ≥6 months"
+  },
+  {
+   "front": "IgA nephropathy treatment?",
+   "back": "ACEi; targeted-release budesonide; SGLT2i, sparsentan"
+  },
+  {
+   "front": "PR3-ANCA vs MPO-ANCA?",
+   "back": "PR3 → GPA; MPO → MPA, EGPA"
+  },
+  {
+   "front": "ANCA vasculitis biopsy?",
+   "back": "Pauci-immune necrotizing crescentic GN"
+  },
+  {
+   "front": "ANCA vasculitis induction?",
+   "back": "Glucocorticoids + cyclophosphamide or rituximab"
+  },
+  {
+   "front": "Plasmapheresis in ANCA vasculitis?",
+   "back": "RPGN, pulmonary hemorrhage, or concurrent anti-GBM"
+  },
+  {
+   "front": "EGPA features?",
+   "back": "Asthma, eosinophilia, rhinitis, mononeuritis, purpura"
+  },
+  {
+   "front": "C3 glomerulopathy?",
+   "back": "C3-dominant deposits from complement dysregulation; low C3, normal C4"
+  },
+  {
+   "front": "Dense deposit disease associations?",
+   "back": "Partial lipodystrophy, retinal drusen"
+  },
+  {
+   "front": "MPGN pattern causes?",
+   "back": "Cryoglobulinemia, HCV/HBV, infection, complement disorders, monoclonal Ig"
+  },
+  {
+   "front": "MCD share of childhood nephrotic syndrome?",
+   "back": "70–90%"
+  },
+  {
+   "front": "MCD associations?",
+   "back": "Hodgkin lymphoma, NSAIDs, lithium, allergies"
+  },
+  {
+   "front": "MCD biopsy?",
+   "back": "Normal LM, negative IF, diffuse foot-process effacement on EM"
+  },
+  {
+   "front": "Childhood nephrotic syndrome approach?",
+   "back": "Empiric prednisone; biopsy only nonresponders"
+  },
+  {
+   "front": "When is an adult with MCD steroid-resistant?",
+   "back": "After 4 months of therapy"
+  },
+  {
+   "front": "Steroid-resistant 'MCD' on rebiopsy?",
+   "back": "Often FSGS (superficial biopsy missed lesions)"
+  },
+  {
+   "front": "Most common primary glomerular cause of ESKD in the US?",
+   "back": "FSGS"
+  },
+  {
+   "front": "Secondary causes of FSGS?",
+   "back": "Obesity/hyperfiltration, HIV, parvovirus, heroin, sickle cell, reflux, bisphosphonates"
+  },
+  {
+   "front": "FSGS variant with favorable prognosis?",
+   "back": "Tip lesion (steroid responsive)"
+  },
+  {
+   "front": "Primary FSGS treatment?",
+   "back": "RASi + SGLT2i; steroids 6–12 months (20–45% remit); CNI to spare steroids"
+  },
+  {
+   "front": "Immunosuppression in secondary FSGS?",
+   "back": "None — treat the cause"
+  },
+  {
+   "front": "Most common antigen in primary membranous nephropathy?",
+   "back": "PLA2R (70–80%)"
+  },
+  {
+   "front": "When can membranous nephropathy be diagnosed without biopsy?",
+   "back": "PLA2R+, normal creatinine, no secondary cause"
+  },
+  {
+   "front": "Secondary causes of membranous nephropathy?",
+   "back": "Solid cancers, HBV/HCV, syphilis, SLE, gold, penicillamine, NSAIDs"
+  },
+  {
+   "front": "Membranous nephropathy biopsy?",
+   "back": "GBM spikes, granular IgG/C3, subepithelial deposits"
+  },
+  {
+   "front": "Nephrotic syndrome with highest thrombosis risk?",
+   "back": "Membranous nephropathy"
+  },
+  {
+   "front": "Diabetic nephropathy screening?",
+   "back": "T1DM: 5 y after diagnosis then yearly; T2DM: at diagnosis then yearly"
+  },
+  {
+   "front": "Diabetic nephropathy pathology?",
+   "back": "Mesangial expansion; Kimmelstiel-Wilson nodules"
+  },
+  {
+   "front": "T1DM proteinuria without retinopathy?",
+   "back": "Consider another diagnosis → biopsy"
+  },
+  {
+   "front": "Diabetic nephropathy treatment?",
+   "back": "Glycemic and BP control, ACEi/ARB, finerenone, SGLT2i"
+  },
+  {
+   "front": "AL vs LCDD deposits?",
+   "back": "AL: λ, fibrillar, Congo red+; LCDD: κ, granular, Congo red−"
+  },
+  {
+   "front": "Cast nephropathy features?",
+   "back": "AKI without heavy proteinuria"
+  },
+  {
+   "front": "AL amyloidosis treatment?",
+   "back": "Melphalan + autologous HCT; bortezomib if not a candidate"
+  },
+  {
+   "front": "Fat pad aspirate sensitivity for amyloid?",
+   "back": "~70%"
+  },
+  {
+   "front": "Fabry disease?",
+   "back": "X-linked α-Gal A deficiency: acroparesthesias, angiokeratomas, hypohidrosis, cornea verticillata, proteinuria"
+  },
+  {
+   "front": "Fabry EM finding?",
+   "back": "Zebra bodies"
+  },
+  {
+   "front": "Alport syndrome genetics?",
+   "back": "80–85% X-linked COL4A5"
+  },
+  {
+   "front": "Alport syndrome extrarenal features?",
+   "back": "Sensorineural deafness, anterior lenticonus, dot-and-fleck retinopathy"
+  },
+  {
+   "front": "Alport syndrome treatment?",
+   "back": "BP control + ACEi (± SGLT2i)"
+  },
+  {
+   "front": "Thin basement membrane disease?",
+   "back": "Benign familial (AD) hematuria; no proteinuria or progression"
+  },
+  {
+   "front": "Nail-patella syndrome?",
+   "back": "LMX1B; iliac horns, patellar/nail dysplasia, FSGS"
+  },
+  {
+   "front": "Hypertensive nephrosclerosis therapy in African Americans?",
+   "back": "ACE inhibitor slows decline"
+  },
+  {
+   "front": "Cholesterol emboli features?",
+   "back": "Post-catheterization livedo, blue toes, Hollenhorst plaques, eosinophilia, biconvex clefts"
+  },
+  {
+   "front": "Cholesterol emboli treatment?",
+   "back": "Supportive (BP, lipids, smoking cessation); steroids don't help"
+  },
+  {
+   "front": "Sickle cell nephropathy features?",
+   "back": "Hyposthenuria, hematuria, papillary necrosis, albuminuria, FSGS"
+  },
+  {
+   "front": "Sickle cell trait renal risks?",
+   "back": "Hyposthenuria, hematuria, renal medullary carcinoma"
+  },
+  {
+   "front": "TTP treatment?",
+   "back": "Daily plasmapheresis with FFP; refractory → steroids, rituximab, caplacizumab"
+  },
+  {
+   "front": "Shiga toxin HUS treatment?",
+   "back": "Supportive; avoid antibiotics"
+  },
+  {
+   "front": "Complement-mediated HUS treatment?",
+   "back": "Eculizumab or ravulizumab"
+  },
+  {
+   "front": "Drugs causing secondary TMA?",
+   "back": "Calcineurin inhibitors, clopidogrel/ticlopidine, quinine, OCPs, cocaine"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 9-year-old boy develops cola-colored urine, periorbital edema and a blood pressure of 140/90 mm Hg 2 weeks after a sore throat. Urinalysis shows RBC casts. C3 is low, C4 is normal, and the streptozyme test is positive. What is the most appropriate management?",
+   "options": [
+    "High-dose IV methylprednisolone",
+    "Kidney biopsy before treatment",
+    "Plasmapheresis",
+    "Supportive care with BP and edema control, plus antibiotics for any active streptococcal infection",
+    "Cyclophosphamide"
+   ],
+   "answer": 3,
+   "explain": "PSGN treatment is supportive. Give antibiotics for active streptococcal infection to the patient and cohabitants. Immunosuppression has no role even with crescents, and biopsy is rarely needed. (A: No role for immunosuppression.) (B: Biopsy is rarely needed.) (C: No role for immunosuppression.) (E: No role for immunosuppression.) Source: Ch 0326, Poststreptococcal Glomerulonephritis"
+  },
+  {
+   "q": "A 22-year-old man develops visible hematuria 1 day into an upper respiratory infection. Between episodes he has persistent microscopic hematuria. Complement levels are normal. Which finding would best confirm the most likely diagnosis?",
+   "options": [
+    "Mesangial IgA deposits on kidney biopsy",
+    "Elevated serum IgA level",
+    "Subepithelial humps on electron microscopy",
+    "Linear IgG along the GBM",
+    "Positive PLA2R antibody"
+   ],
+   "answer": 0,
+   "explain": "IgA nephropathy often presents with gross hematuria during or just after a URI. Kidney biopsy showing dominant mesangial IgA is required for diagnosis. (B: Serum IgA is high in only 20–50%.) (C: Humps indicate PSGN.) (D: Linear IgG indicates anti-GBM disease.) (E: PLA2R indicates membranous nephropathy.) Source: Ch 0326, IgA Nephropathy"
+  },
+  {
+   "q": "A 27-year-old man who smokes presents with hemoptysis, a hemoglobin drop, and a creatinine rise from 1.0 to 4.2 mg/dL over 10 days. Urinalysis shows RBC casts. Kidney biopsy shows crescents with linear IgG staining along the GBM. What is the most appropriate treatment?",
+   "options": [
+    "Rituximab monotherapy",
+    "Plasmapheresis plus prednisone and cyclophosphamide",
+    "Supportive care only",
+    "Eculizumab",
+    "ACE inhibitor alone"
+   ],
+   "answer": 1,
+   "explain": "Goodpasture's (anti-GBM) disease is treated with plasmapheresis plus prednisone and cyclophosphamide. Lung hemorrhage responds to plasmapheresis. (A: Rituximab data are scarce.) (C: Inadequate.) (D: Eculizumab is for complement-mediated HUS.) (E: Inadequate.) Source: Ch 0326, Antiglomerular Basement Membrane Disease"
+  },
+  {
+   "q": "A 31-year-old woman with SLE has proteinuria of 3.5 g/day, active sediment with RBC casts, low C3/C4, and a high anti-dsDNA titer. Biopsy shows diffuse endocapillary proliferation involving 70% of glomeruli with subendothelial deposits (class IV). What is the most appropriate induction therapy?",
+   "options": [
+    "Hydroxychloroquine alone",
+    "ACE inhibitor alone",
+    "High-dose glucocorticoids with mycophenolate mofetil (or cyclophosphamide)",
+    "Plasmapheresis alone",
+    "Low-dose prednisone only"
+   ],
+   "answer": 2,
+   "explain": "Class IV lupus nephritis induction uses high-dose glucocorticoids plus cyclophosphamide or MMF for 2–6 months, then maintenance with MMF or azathioprine. (A: Insufficient for proliferative disease.) (B: Insufficient for proliferative disease.) (D: Insufficient for proliferative disease.) (E: Insufficient for proliferative disease.) Source: Ch 0326, Lupus Nephritis; Table 326-3"
+  },
+  {
+   "q": "A 5-year-old boy has abrupt generalized edema. Urine protein is 4+ with a bland sediment, albumin is 1.8 g/dL, and blood pressure and complements are normal. What is the most appropriate next step?",
+   "options": [
+    "Kidney biopsy",
+    "Cyclophosphamide",
+    "Rituximab",
+    "Calcineurin inhibitor",
+    "Empiric oral prednisone"
+   ],
+   "answer": 4,
+   "explain": "MCD causes 70–90% of childhood nephrotic syndrome. Children are treated empirically with steroids, and only nonresponders are biopsied. (A: Biopsy only nonresponders.) (B: For relapsing, dependent or resistant disease.) (C: For relapsing, dependent or resistant disease.) (D: For relapsing, dependent or resistant disease.) Source: Ch 0326, Minimal Change Disease"
+  },
+  {
+   "q": "A 54-year-old man has nephrotic syndrome (proteinuria 8 g/day, albumin 2.1 g/dL) and normal creatinine. Serum anti-PLA2R antibody is strongly positive, and screening for secondary causes is negative. He now develops acute flank pain and gross hematuria. Which complication is most likely?",
+   "options": [
+    "Renal vein thrombosis",
+    "Kidney stone",
+    "Renal cell carcinoma",
+    "Pyelonephritis",
+    "Papillary necrosis"
+   ],
+   "answer": 0,
+   "explain": "Membranous nephropathy has the highest rates of renal vein thrombosis, PE and DVT among nephrotic syndromes. Acute flank pain and hematuria suggest renal vein thrombosis. (B: Less likely given the hypercoagulable nephrotic state.) (C: Less likely given the hypercoagulable nephrotic state.) (D: Less likely given the hypercoagulable nephrotic state.) (E: Less likely given the hypercoagulable nephrotic state.) Source: Ch 0326, Membranous Glomerulonephritis"
+  },
+  {
+   "q": "A 58-year-old woman with type 1 diabetes for 24 years has proteinuria of 2.8 g/day and an eGFR of 52. She has no diabetic retinopathy on dilated exam, and microscopic hematuria with dysmorphic RBCs is noted. What is the most appropriate next step?",
+   "options": [
+    "Attribute to diabetic nephropathy and add an SGLT2 inhibitor only",
+    "Repeat UACR in 1 year",
+    "Start finerenone",
+    "Kidney biopsy",
+    "Intensify glycemic control"
+   ],
+   "answer": 3,
+   "explain": "Over 90% of type 1 diabetics with nephropathy have retinopathy. Its absence, or features such as an active sediment, suggests another disease, so biopsy is indicated. (A: Miss a treatable GN.) (B: Delays diagnosis.) (C: Miss a treatable GN.) (E: Miss a treatable GN.) Source: Ch 0326, Diabetic Nephropathy; Ch 0322"
+  },
+  {
+   "q": "A 63-year-old man has hemoptysis, sinusitis with nasal ulcers, cavitating lung nodules, and RPGN with a creatinine of 5.1 mg/dL. PR3-ANCA is positive, and biopsy shows pauci-immune necrotizing crescentic GN. Besides glucocorticoids, which induction agent is recommended?",
+   "options": [
+    "Azathioprine",
+    "Methotrexate",
+    "Mycophenolate mofetil alone",
+    "Hydroxychloroquine",
+    "Rituximab or cyclophosphamide"
+   ],
+   "answer": 4,
+   "explain": "ANCA vasculitis induction is glucocorticoids plus cyclophosphamide or rituximab. Plasmapheresis is considered for RPGN or pulmonary hemorrhage. (A: Maintenance agent.) (B: Maintenance agent.) (C: Not standard induction.) (D: Not used.) Source: Ch 0326, ANCA Small-Vessel Vasculitis"
+  },
+  {
+   "q": "A 34-year-old man is found to have heavy proteinuria (5 g/day) and declining kidney function. He is HIV positive and not on therapy, and biopsy shows collapsing glomerulopathy. Which pattern is this?",
+   "options": [
+    "Membranous nephropathy",
+    "Collapsing variant of FSGS",
+    "Minimal change disease",
+    "IgA nephropathy",
+    "C3 glomerulopathy"
+   ],
+   "answer": 1,
+   "explain": "Collapsing glomerulopathy is an FSGS variant with rapid decline. HIV is a secondary cause. (A: Distinct histologic patterns.) (C: Distinct histologic patterns.) (D: Distinct histologic patterns.) (E: Distinct histologic patterns.) Source: Ch 0326, Focal Segmental Glomerulosclerosis; Table 326-4"
+  },
+  {
+   "q": "A 19-year-old man has microscopic hematuria, progressive CKD, and bilateral sensorineural hearing loss. His maternal uncle needed dialysis at 28. Eye exam shows anterior lenticonus. Which treatment is recommended to slow progression?",
+   "options": [
+    "Prednisone",
+    "Cyclophosphamide",
+    "Plasmapheresis",
+    "ACE inhibitor and blood pressure control",
+    "Eculizumab"
+   ],
+   "answer": 3,
+   "explain": "Alport syndrome (X-linked COL4A5 with deafness and lenticonus) is treated with BP control and ACE inhibitors (possibly SGLT2i). (A: Not effective in this genetic disease.) (B: Not effective in this genetic disease.) (C: Not effective in this genetic disease.) (E: Not effective in this genetic disease.) Source: Ch 0326, Alport's Syndrome"
+  },
+  {
+   "q": "A 72-year-old man develops livedo reticularis, painful blue toes, eosinophilia and a subacute creatinine rise 3 weeks after cardiac catheterization. Skin biopsy shows biconvex clefts in arterioles. What is the most appropriate management?",
+   "options": [
+    "Supportive care with BP and lipid control and smoking cessation",
+    "High-dose glucocorticoids",
+    "Thrombolysis",
+    "Plasmapheresis",
+    "Intensify anticoagulation"
+   ],
+   "answer": 0,
+   "explain": "No therapy reverses cholesterol emboli, and steroids don't help. Manage BP, lipids and smoking. (B: Steroids don't help.) (C: No therapy reverses embolic occlusions.) (D: Not indicated.) (E: Anticoagulants can precipitate emboli.) Source: Ch 0326, Cholesterol Emboli"
+  },
+  {
+   "q": "A 4-year-old girl develops bloody diarrhea after a petting-zoo visit. Five days later she has pallor, petechiae, oliguria, schistocytes, platelets of 42,000/µL and a creatinine of 2.8 mg/dL. Stool is positive for Shiga toxin. What is the most appropriate management?",
+   "options": [
+    "Ciprofloxacin",
+    "Eculizumab",
+    "Supportive care, without antibiotics",
+    "Daily plasmapheresis",
+    "Caplacizumab"
+   ],
+   "answer": 2,
+   "explain": "Shiga toxin HUS is treated supportively. Antibiotics may accelerate toxin release. (A: Antibiotics may worsen it.) (B: Eculizumab is for complement-mediated HUS.) (D: Plasmapheresis is for TTP.) (E: Caplacizumab is for refractory or relapsing TTP.) Source: Ch 0326, Thrombotic Microangiopathies"
+  },
+  {
+   "q": "A 66-year-old woman has nephrotic syndrome, macroglossia, and heart failure with thick ventricular walls on echocardiography. Abdominal fat pad aspirate shows apple-green birefringence with Congo red, and serum free λ light chains are markedly elevated. Which therapy is most appropriate if she is a transplant candidate?",
+   "options": [
+    "Colchicine",
+    "Melphalan followed by autologous hematopoietic cell transplantation",
+    "Treat the underlying chronic infection only",
+    "Rituximab alone",
+    "Eculizumab"
+   ],
+   "answer": 1,
+   "explain": "AL amyloidosis (λ, Congo red, macroglossia, cardiac involvement) is treated with melphalan followed by autologous HCT. Bortezomib-based regimens are used if she isn't a transplant candidate. (A: Not appropriate for AL.) (C: That approach is for AA amyloid.) (D: Not appropriate for AL.) (E: Not appropriate for AL.) Source: Ch 0326, Renal Amyloidosis"
+  },
+  {
+   "q": "A 37-year-old woman has adult-onset nephrotic syndrome. Biopsy shows normal light microscopy, negative immunofluorescence, and diffuse foot-process effacement. After 6 weeks of prednisone, proteinuria is unchanged. What is the most appropriate next step?",
+   "options": [
+    "Declare steroid resistance and start rituximab",
+    "Stop steroids; she has secondary FSGS",
+    "Continue steroids; adults aren't considered steroid-resistant until 4 months",
+    "Start plasmapheresis",
+    "Begin dialysis planning"
+   ],
+   "answer": 2,
+   "explain": "Adults with MCD respond more slowly (80–90% eventually remit) and aren't considered steroid-resistant until after 4 months. (A: Premature.) (B: Premature.) (D: Not indicated.) (E: Premature.) Source: Ch 0326, Minimal Change Disease"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0330-nephrolithiasis",
+ "name": "Nephrolithiasis (Harrison Ch 330)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 330: Nephrolithiasis.",
+ "chapter": "Nephrology",
+ "flashcards": [
+  {
+   "front": "Most common kidney stone type?",
+   "back": "Calcium oxalate (~75%)"
+  },
+  {
+   "front": "Stone frequency order?",
+   "back": "CaOx 75% > CaPhos 15% > uric acid 8% > struvite 1% > cystine <1%"
+  },
+  {
+   "front": "Drugs that form stones?",
+   "back": "Acyclovir, atazanavir, triamterene"
+  },
+  {
+   "front": "Recurrence after a first stone?",
+   "back": ">50% within 10 years"
+  },
+  {
+   "front": "Most important inhibitor of calcium stones?",
+   "back": "Urine citrate"
+  },
+  {
+   "front": "Effect of dietary calcium on stone risk?",
+   "back": "Lowers risk (binds gut oxalate); low-calcium diets are contraindicated"
+  },
+  {
+   "front": "Calcium supplements and stones?",
+   "back": "May increase risk (unlike dietary calcium)"
+  },
+  {
+   "front": "Vitamin C and stones?",
+   "back": "High-dose supplements ↑ CaOx stones in men (oxalate)"
+  },
+  {
+   "front": "Dietary factors raising stone risk?",
+   "back": "Animal protein, oxalate, sodium, sucrose, fructose"
+  },
+  {
+   "front": "Urine volume that doubles stone risk?",
+   "back": "<1 L/day"
+  },
+  {
+   "front": "Urine pH for uric acid vs calcium phosphate stones?",
+   "back": "Uric acid ≤5.5; calcium phosphate ≥6.5"
+  },
+  {
+   "front": "Stone type insensitive to urine pH?",
+   "back": "Calcium oxalate"
+  },
+  {
+   "front": "Conditions associated with calcium phosphate stones?",
+   "back": "Distal RTA, primary hyperparathyroidism"
+  },
+  {
+   "front": "Cystinuria inheritance and crystals?",
+   "back": "AR; hexagonal crystals"
+  },
+  {
+   "front": "Struvite stone organisms?",
+   "back": "Urease producers: Proteus, Klebsiella, Providencia (pH >8, staghorn)"
+  },
+  {
+   "front": "Renal colic radiation by location?",
+   "back": "Upper ureter → anterior; lower ureter → ipsilateral testicle/labium"
+  },
+  {
+   "front": "UVJ stone symptoms?",
+   "back": "Urgency/frequency mimicking cystitis (negative culture)"
+  },
+  {
+   "front": "Gold standard imaging for stones?",
+   "back": "Noncontrast helical CT"
+  },
+  {
+   "front": "Limitations of KUB and US for stones?",
+   "back": "KUB misses stones and obstruction; US misses most ureteral stones"
+  },
+  {
+   "front": "Analgesia for renal colic?",
+   "back": "Parenteral NSAID (ketorolac) — as effective as opioids"
+  },
+  {
+   "front": "Drug to aid stone passage?",
+   "back": "α-blocker"
+  },
+  {
+   "front": "IV fluids in renal colic?",
+   "back": "Maintain euvolemia; excess fluids don't help"
+  },
+  {
+   "front": "Indications for urologic stone intervention?",
+   "back": "Infection with obstruction, stone ≥6 mm/anatomic abnormality, intractable pain"
+  },
+  {
+   "front": "Obstructing stone with infection?",
+   "back": "Emergency: ureteral stent or percutaneous nephrostomy"
+  },
+  {
+   "front": "Best procedure for large upper-tract stones?",
+   "back": "Percutaneous nephrolithotomy"
+  },
+  {
+   "front": "Metabolic stone evaluation?",
+   "back": "Two 24-h urines on usual diet, serum chemistries, stone analysis"
+  },
+  {
+   "front": "Tests not recommended in stone evaluation?",
+   "back": "Calcium loading/restriction tests"
+  },
+  {
+   "front": "Urine volume goal for stone prevention?",
+   "back": "≥2 L/day"
+  },
+  {
+   "front": "Diet for hypercalciuric CaOx stone formers?",
+   "back": "~1200 mg dietary Ca, low sodium (<2.5 g), low animal protein"
+  },
+  {
+   "front": "Drug to lower urine calcium?",
+   "back": "Thiazide (with sodium restriction); ~50% fewer recurrences"
+  },
+  {
+   "front": "Bisphosphonates for stones?",
+   "back": "Only if low bone density; not for stone prevention alone"
+  },
+  {
+   "front": "Treatment of low urine citrate?",
+   "back": "Fruits/vegetables, then potassium citrate (avoid sodium salts)"
+  },
+  {
+   "front": "Primary hyperoxaluria type 1 therapy?",
+   "back": "siRNA (lumasiran, nedosiran)"
+  },
+  {
+   "front": "Uric acid stone prevention?",
+   "back": "Alkalinize urine to pH 6.5 with potassium citrate; low purine; allopurinol if needed"
+  },
+  {
+   "front": "Cystine stone prevention?",
+   "back": "High fluids, potassium citrate to pH 7.5, tiopronin (preferred) or penicillamine"
+  },
+  {
+   "front": "Struvite stone management?",
+   "back": "Complete urologic removal; prevent UTIs; acetohydroxamic acid if recurrent"
+  },
+  {
+   "front": "Calcium phosphate stone caution with alkali?",
+   "back": "Monitor urine pH (may increase risk)"
+  },
+  {
+   "front": "Long-term stone follow-up?",
+   "back": "Lifelong prevention; repeat 24-h urine ~annually; minimize radiation"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 38-year-old man has sudden severe left flank pain radiating to the left testicle, with nausea. Urinalysis shows 25 RBCs/hpf. Which imaging study is preferred to confirm the diagnosis?",
+   "options": [
+    "Noncontrast helical CT",
+    "Plain abdominal radiograph (KUB)",
+    "IV pyelogram",
+    "Contrast-enhanced MRI",
+    "Retrograde pyelography"
+   ],
+   "answer": 0,
+   "explain": "Noncontrast helical CT is the gold standard. It detects 1-mm stones and uric acid stones, and shows hydronephrosis and stranding. (B: KUB misses stones and doesn't show obstruction.) (C: Not preferred.) (D: Not preferred.) (E: Invasive.) Source: Ch 0330, Diagnosis and Intervention"
+  },
+  {
+   "q": "A 41-year-old woman with a 4-mm distal ureteral stone on CT has pain controlled in the ED and is tolerating oral fluids. She has no fever and normal kidney function. Which management is most appropriate?",
+   "options": [
+    "Urgent ureteroscopy",
+    "Percutaneous nephrolithotomy",
+    "Outpatient management with NSAIDs and an α-blocker to aid passage",
+    "Admission for IV fluids at 250 mL/h",
+    "Emergent ureteral stent placement"
+   ],
+   "answer": 2,
+   "explain": "Small stones usually pass. Parenteral or oral NSAIDs control pain as well as opioids, an α-blocker increases passage, and she can go home if pain is controlled and she tolerates fluids. Intervention is reserved for infection, stones ≥6 mm, anatomic abnormality, or intractable pain. (A: Not indicated.) (B: Not indicated.) (D: Excess fluids don't help.) (E: Not indicated.) Source: Ch 0330, Diagnosis and Intervention"
+  },
+  {
+   "q": "A 52-year-old woman has a fever of 39.2°C, right flank pain, and a WBC count of 18,000/µL. CT shows a 7-mm obstructing right proximal ureteral stone with hydronephrosis. Blood cultures are drawn and antibiotics started. What is the most important next step?",
+   "options": [
+    "Medical expulsive therapy with tamsulosin",
+    "Extracorporeal shockwave lithotripsy",
+    "Wait 48 hours for antibiotics to work",
+    "Urgent decompression with a ureteral stent or percutaneous nephrostomy",
+    "Increase IV fluids and repeat CT in 1 week"
+   ],
+   "answer": 3,
+   "explain": "Infection behind an obstructing stone (\"pus under pressure\") is a urologic emergency requiring immediate drainage by ureteral stent or percutaneous nephrostomy. (A: Delaying drainage is dangerous.) (B: Delaying drainage is dangerous.) (C: Delaying drainage is dangerous.) (E: Delaying drainage is dangerous.) Source: Ch 0330, Associated Medical Conditions; Clinical Presentation"
+  },
+  {
+   "q": "A 46-year-old man with recurrent calcium oxalate stones has 24-hour urine collections showing high urine calcium and a urine volume of 1.4 L. He has cut out dairy to prevent stones. Which dietary advice is most appropriate?",
+   "options": [
+    "Continue a low-calcium (400 mg/day) diet",
+    "Add calcium supplements at bedtime",
+    "Increase animal protein",
+    "Increase sodium intake to promote diuresis",
+    "Normal dietary calcium (~1200 mg/day) with low sodium and low animal protein, and more fluid to reach ≥2 L urine/day"
+   ],
+   "answer": 4,
+   "explain": "Dietary calcium restriction is harmful. An RCT showed 1200 mg calcium with low sodium and animal protein beat a 400-mg calcium diet. Urine volume should be ≥2 L/day. (A: Low calcium increases stones and bone loss.) (B: Supplements may increase risk.) (C: Increases calcium excretion.) (D: Increases calcium excretion.) Source: Ch 0330, Recommendations for Specific Stone Types: Calcium Oxalate"
+  },
+  {
+   "q": "A 50-year-old man with recurrent calcium oxalate stones has persistently high urine calcium despite dietary changes. Which medication is most appropriate?",
+   "options": [
+    "Thiazide diuretic, with dietary sodium restriction",
+    "Furosemide",
+    "A bisphosphonate solely for stone prevention",
+    "Sodium bicarbonate",
+    "Acetazolamide"
+   ],
+   "answer": 0,
+   "explain": "Thiazides (at higher than antihypertensive doses) lower urine calcium and reduce recurrence by about 50%. Sodium restriction is essential. (B: Not the recommended agent; thiazides lower urine calcium.) (C: Bisphosphonates aren't recommended solely for stones.) (D: Sodium salts increase urine calcium.) (E: Not indicated.) Source: Ch 0330, Calcium Oxalate"
+  },
+  {
+   "q": "A 58-year-old man with gout and type 2 diabetes passes a stone not visible on KUB but seen on CT, with a low Hounsfield density. 24-hour urine pH is 5.2. What is the mainstay of prevention?",
+   "options": [
+    "Thiazide diuretic",
+    "Potassium citrate to raise urine pH to about 6.5",
+    "Calcium restriction",
+    "Acetohydroxamic acid",
+    "Tiopronin"
+   ],
+   "answer": 1,
+   "explain": "Uric acid stones (radiolucent on KUB, seen on CT, low HU) form with urine pH ≤5.5. Alkalinizing to pH 6.5 with diet and potassium citrate is the mainstay. Add a xanthine oxidase inhibitor if needed. (A: For calcium stones.) (C: Not indicated.) (D: For struvite.) (E: For cystine.) Source: Ch 0330, Uric Acid"
+  },
+  {
+   "q": "A 24-year-old woman has recurrent bilateral stones since adolescence. Her brother has a similar history. Urine microscopy shows hexagonal crystals. Besides high fluid intake, which regimen is most appropriate?",
+   "options": [
+    "Allopurinol",
+    "Thiazide diuretic",
+    "Low-calcium diet",
+    "Potassium citrate to urine pH ~7.5 plus tiopronin",
+    "Sodium bicarbonate plus a low-oxalate diet"
+   ],
+   "answer": 3,
+   "explain": "Cystinuria (AR, hexagonal crystals) needs high fluid intake, potassium citrate to pH 7.5, and a cystine-binding drug (tiopronin preferred over penicillamine). (A: Not effective for cystine.) (B: Not effective for cystine.) (C: Not effective for cystine.) (E: Sodium increases cystine excretion.) Source: Ch 0330, Cystine"
+  },
+  {
+   "q": "A 67-year-old woman with a neurogenic bladder and recurrent UTIs from *Proteus mirabilis* has a large staghorn calculus filling the right renal pelvis. Urine pH is 8.2. What is the most appropriate management?",
+   "options": [
+    "Complete urologic removal of the stone, with prevention of UTIs",
+    "Long-term potassium citrate",
+    "Tamsulosin",
+    "Thiazide diuretic",
+    "Allopurinol"
+   ],
+   "answer": 0,
+   "explain": "Struvite stones (urease-producing *Proteus*, pH >8, staghorn) need complete urologic removal and UTI prevention. Acetohydroxamic acid can be considered for recurrent upper UTIs. (B: Doesn't treat struvite.) (C: Doesn't treat struvite.) (D: Doesn't treat struvite.) (E: Doesn't treat struvite.) Source: Ch 0330, Struvite"
+  },
+  {
+   "q": "A 35-year-old woman with distal renal tubular acidosis has recurrent stones. Urine pH is 7.0, and urine citrate is low. Which stone type is most likely?",
+   "options": [
+    "Uric acid",
+    "Calcium phosphate",
+    "Cystine",
+    "Struvite",
+    "Calcium oxalate only, independent of pH"
+   ],
+   "answer": 1,
+   "explain": "Calcium phosphate stones form at urine pH ≥6.5 and are common in distal RTA and primary hyperparathyroidism. (A: Uric acid needs acidic urine.) (C: No cystinuria features.) (D: Struvite needs urease infection.) (E: The high pH and dRTA point to calcium phosphate.) Source: Ch 0330, Calcium Phosphate; Urine pH"
+  },
+  {
+   "q": "A 44-year-old man had Roux-en-Y gastric bypass and now forms calcium oxalate stones. He takes 2 g of vitamin C daily. Which recommendation is most appropriate to lower urine oxalate?",
+   "options": [
+    "Restrict dietary calcium",
+    "Begin thiazide therapy only",
+    "Stop high-dose vitamin C supplements and keep adequate calcium intake with meals",
+    "Start allopurinol",
+    "Begin acetohydroxamic acid"
+   ],
+   "answer": 2,
+   "explain": "High-dose vitamin C raises urine oxalate, and stopping it is the only known way to reduce endogenous oxalate. Adequate calcium with meals binds gut oxalate, which matters after malabsorptive surgery. (A: Restricting calcium increases oxalate absorption.) (B: Doesn't address oxalate.) (D: Not indicated.) (E: For struvite.) Source: Ch 0330, Calcium Oxalate; Dietary Risk Factors"
+  },
+  {
+   "q": "A 47-year-old woman passed a first calcium oxalate stone 2 months ago and wants to prevent another. Before giving specific dietary or drug advice, what is the recommended evaluation?",
+   "options": [
+    "Calcium loading test",
+    "Single spot urine calcium/creatinine ratio",
+    "Serum oxalate measurement only",
+    "Two 24-hour urine collections on her usual diet, serum chemistries, and stone analysis",
+    "Annual contrast CT"
+   ],
+   "answer": 3,
+   "explain": "At least two 24-hour urine collections on the usual diet, plus serum electrolytes, creatinine, calcium, phosphorus, uric acid (PTH if indicated), and stone analysis, guide prevention. (A: Calcium loading tests aren't recommended.) (B: Insufficient.) (C: Insufficient.) (E: Contrast CT isn't needed; minimize radiation.) Source: Ch 0330, Evaluation for Stone Prevention"
+  },
+  {
+   "q": "A 39-year-old man has calcium oxalate stones and low urine citrate despite eating more fruits and vegetables. Which supplement is preferred?",
+   "options": [
+    "Sodium bicarbonate",
+    "Calcium carbonate",
+    "Ammonium chloride",
+    "Vitamin C",
+    "Potassium citrate"
+   ],
+   "answer": 4,
+   "explain": "Potassium citrate (or bicarbonate) raises urine citrate. Sodium salts are avoided because sodium raises urine calcium. (A: Sodium raises urine calcium.) (B: Wrong agent.) (C: Wrong agent.) (D: Raises oxalate.) Source: Ch 0330, Calcium Oxalate"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0334-diseases-of-the-esophagus",
+ "name": "Diseases of the Esophagus (Harrison Ch 334)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 334: Diseases of the Esophagus.",
+ "chapter": "Gastroenterology",
+ "flashcards": [
+  {
+   "front": "Dysphagia to solids and liquids suggests?",
+   "back": "Motility disorder (e.g., achalasia)"
+  },
+  {
+   "front": "Solid-only dysphagia suggests?",
+   "back": "Mechanical obstruction: stricture, ring, web, tumor"
+  },
+  {
+   "front": "Odynophagia suggests?",
+   "back": "Pill or infectious esophagitis (more than reflux)"
+  },
+  {
+   "front": "Most common cause of esophageal chest pain?",
+   "back": "GERD"
+  },
+  {
+   "front": "Most common hiatal hernia type?",
+   "back": "Type I sliding (~95%) → GERD"
+  },
+  {
+   "front": "Paraesophageal hernia risks?",
+   "back": "Gastric volvulus, strangulation → repair large/symptomatic"
+  },
+  {
+   "front": "Schatzki ring?",
+   "back": "Distal ring <13 mm → episodic solid dysphagia, meat impaction; dilate"
+  },
+  {
+   "front": "Plummer-Vinson syndrome?",
+   "back": "Proximal esophageal web + iron-deficiency anemia (middle-aged women)"
+  },
+  {
+   "front": "Zenker diverticulum?",
+   "back": "False diverticulum above cricopharyngeus (Killian's triangle): dysphagia, halitosis, aspiration"
+  },
+  {
+   "front": "Zenker treatment?",
+   "back": "Diverticulectomy + cricopharyngeal myotomy, or endoscopic myotomy"
+  },
+  {
+   "front": "Esophageal adenocarcinoma risk factors?",
+   "back": "GERD, Barrett's; distal; white men"
+  },
+  {
+   "front": "Esophageal SCC risk factors?",
+   "back": "Smoking, alcohol, caustic injury, HPV, achalasia"
+  },
+  {
+   "front": "Dysphagia lusoria?",
+   "back": "Aberrant right subclavian artery compressing the esophagus"
+  },
+  {
+   "front": "Achalasia pathophysiology?",
+   "back": "Loss of myenteric ganglion cells → impaired LES relaxation, absent peristalsis"
+  },
+  {
+   "front": "Achalasia barium findings?",
+   "back": "Dilated esophagus, air-fluid level, bird's-beak taper"
+  },
+  {
+   "front": "Most sensitive test for achalasia?",
+   "back": "Esophageal manometry"
+  },
+  {
+   "front": "Why endoscopy in achalasia?",
+   "back": "Exclude pseudoachalasia (cardia/distal tumor, up to 5%)"
+  },
+  {
+   "front": "Pseudoachalasia clues?",
+   "back": "Older age, onset <1 year, weight loss"
+  },
+  {
+   "front": "Durable achalasia treatments?",
+   "back": "Pneumatic dilation, Heller myotomy + partial fundoplication, POEM"
+  },
+  {
+   "front": "Achalasia treatment for poor procedural candidates?",
+   "back": "Botulinum toxin (~2/3 respond ≥6 months)"
+  },
+  {
+   "front": "Common complication after POEM?",
+   "back": "GERD (treated medically)"
+  },
+  {
+   "front": "Major complication of pneumatic dilation?",
+   "back": "Perforation (0.5–5%)"
+  },
+  {
+   "front": "Long-term cancer risk in achalasia?",
+   "back": "Squamous cell carcinoma (~17×)"
+  },
+  {
+   "front": "Distal esophageal spasm vs achalasia?",
+   "back": "DES: normal LES relaxation, premature contractions; 'corkscrew'"
+  },
+  {
+   "front": "Initial management of typical GERD?",
+   "back": "Empiric acid suppression (PPI) + weight loss"
+  },
+  {
+   "front": "GERD symptoms needing evaluation first?",
+   "back": "Chest pain (exclude cardiac); dysphagia (endoscopy)"
+  },
+  {
+   "front": "Acid suppression potency for healing esophagitis?",
+   "back": "P-CAB > PPI > H2RA"
+  },
+  {
+   "front": "Nocturnal GERD advice?",
+   "back": "Elevate head of bed; avoid eating before bed"
+  },
+  {
+   "front": "PPI adverse effects?",
+   "back": "AIN, hypomagnesemia, ↓B12/iron, C. difficile"
+  },
+  {
+   "front": "Fundoplication downsides?",
+   "back": "Dysphagia, inability to belch, bloating, reoperation"
+  },
+  {
+   "front": "Barrett's esophagus definition?",
+   "back": "Salmon-colored mucosa with intestinal metaplasia"
+  },
+  {
+   "front": "Barrett's cancer risk?",
+   "back": "0.1–0.3%/year; highest in obese white men in 50s–60s"
+  },
+  {
+   "front": "Barrett's with high-grade dysplasia?",
+   "back": "Endoscopic mucosal ablation"
+  },
+  {
+   "front": "Zollinger-Ellison and esophagitis?",
+   "back": "Severe esophagitis in ~50%"
+  },
+  {
+   "front": "EoE endoscopy?",
+   "back": "Rings, linear furrows, white exudates, edema, strictures"
+  },
+  {
+   "front": "EoE histologic threshold?",
+   "back": "≥15 eosinophils/hpf"
+  },
+  {
+   "front": "EoE first-line therapies?",
+   "back": "PPI, swallowed topical steroids, empiric elimination diet"
+  },
+  {
+   "front": "FDA-approved biologic for EoE?",
+   "back": "Dupilumab (IL-4/IL-13)"
+  },
+  {
+   "front": "Role of allergy testing in EoE?",
+   "back": "Poor at identifying trigger foods"
+  },
+  {
+   "front": "Ulcer pattern: peptic vs infectious vs pill?",
+   "back": "Peptic few/distal; infectious many/punctate; pill single/deep near carina"
+  },
+  {
+   "front": "CD4 count for infectious esophagitis in HIV?",
+   "back": "Common <100; rare >200"
+  },
+  {
+   "front": "Candida esophagitis with thrush?",
+   "back": "Empiric fluconazole 400 mg then 200 mg/d for 7–14 d"
+  },
+  {
+   "front": "Candida esophagitis not improving?",
+   "back": "Endoscopy with biopsy"
+  },
+  {
+   "front": "HSV esophagitis biopsy site and findings?",
+   "back": "Ulcer edges: ground-glass nuclei, Cowdry A, giant cells"
+  },
+  {
+   "front": "CMV esophagitis appearance and biopsy site?",
+   "back": "Large serpiginous distal ulcers; biopsy ulcer base"
+  },
+  {
+   "front": "CMV esophagitis treatment?",
+   "back": "IV ganciclovir or valganciclovir for 3–6 weeks"
+  },
+  {
+   "front": "Boerhaave syndrome?",
+   "back": "Transmural rupture at GE junction after forceful vomiting"
+  },
+  {
+   "front": "Confirming esophageal perforation?",
+   "back": "Water-soluble contrast swallow, then thin barium (CT most sensitive for air)"
+  },
+  {
+   "front": "Perforation treatment?",
+   "back": "NG suction, NPO, IV antibiotics, surgical repair if noncontained"
+  },
+  {
+   "front": "Mallory-Weiss tear?",
+   "back": "Nontransmural GE-junction tear after retching → hematemesis; usually self-limited"
+  },
+  {
+   "front": "Caustic ingestion workup?",
+   "back": "Early endoscopy (no oral burns doesn't exclude injury); no steroids"
+  },
+  {
+   "front": "Common pill esophagitis culprits?",
+   "back": "Doxycycline/tetracycline, KCl, iron, NSAIDs, bisphosphonates, quinidine"
+  },
+  {
+   "front": "Where do pills lodge?",
+   "back": "Mid-esophagus near aortic arch/carina"
+  },
+  {
+   "front": "Food impaction with inability to swallow saliva?",
+   "back": "Urgent endoscopic removal; avoid meat tenderizer"
+  },
+  {
+   "front": "Scleroderma esophagus?",
+   "back": "Hypotensive LES + absent contractility → severe GERD"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 44-year-old woman has 2 years of progressive dysphagia to both solids and liquids, regurgitation of undigested food at night, and a 5-kg weight loss. Barium swallow shows a dilated esophagus with an air-fluid level and smooth distal tapering. Which test establishes the diagnosis, after endoscopy excludes a mass?",
+   "options": [
+    "Esophageal manometry",
+    "24-hour pH monitoring",
+    "Chest CT",
+    "Gastric emptying study",
+    "Repeat barium swallow in 6 months"
+   ],
+   "answer": 0,
+   "explain": "Achalasia is diagnosed by manometry showing impaired LES relaxation and absent peristalsis. Manometry is the most sensitive test. Endoscopy excludes pseudoachalasia. (B: Tests for reflux, not achalasia.) (C: Used only if pseudoachalasia is suspected.) (D: Wrong organ.) (E: Delays diagnosis.) Source: Ch 0334, Achalasia"
+  },
+  {
+   "q": "A 72-year-old man has 4 months of dysphagia to solids and liquids, an 11-kg weight loss, and a barium study showing a \"bird's beak\" distal esophagus. Manometry shows absent peristalsis with impaired LES relaxation. What is the most appropriate next step?",
+   "options": [
+    "Pneumatic dilation",
+    "Laparoscopic Heller myotomy",
+    "Botulinum toxin injection",
+    "Upper endoscopy, with CT or EUS if nondiagnostic, to exclude malignancy",
+    "POEM"
+   ],
+   "answer": 3,
+   "explain": "Pseudoachalasia from a cardia or distal tumor accounts for up to 5% of suspected cases. It is more likely with older age, onset under 1 year, and weight loss. Endoscopy is mandatory, with CT or EUS if suspicion persists. (A: Treating before excluding cancer is inappropriate.) (B: Treating before excluding cancer is inappropriate.) (C: Treating before excluding cancer is inappropriate.) (E: Treating before excluding cancer is inappropriate.) Source: Ch 0334, Achalasia"
+  },
+  {
+   "q": "A 38-year-old woman has manometrically confirmed achalasia and no malignancy on endoscopy. She is healthy and wants durable treatment. Which option is most appropriate?",
+   "options": [
+    "Long-term nifedipine before meals",
+    "POEM (or laparoscopic Heller myotomy, or pneumatic dilation)",
+    "Botulinum toxin every 6 months",
+    "High-dose PPI",
+    "Esophagectomy"
+   ],
+   "answer": 1,
+   "explain": "The durable treatments are pneumatic dilation and LES myotomy (laparoscopic Heller or POEM). POEM outperformed dilation at 2 and 5 years and was similar to Heller. (A: CCBs are weak, temporizing therapy.) (C: Botulinum toxin is temporizing.) (D: PPIs don't treat achalasia.) (E: Esophagectomy is for refractory end-stage disease.) Source: Ch 0334, Achalasia"
+  },
+  {
+   "q": "A 50-year-old obese man has heartburn and regurgitation after meals three times a week. He has no dysphagia, weight loss, bleeding, or anemia. What is the most appropriate initial management?",
+   "options": [
+    "Upper endoscopy before any therapy",
+    "Esophageal manometry",
+    "Laparoscopic fundoplication",
+    "24-hour pH-impedance study",
+    "Empiric PPI trial with weight loss advice"
+   ],
+   "answer": 4,
+   "explain": "Heartburn is so strongly associated with GERD that empirical acid suppression is accepted management. Weight loss is the most broadly applicable lifestyle advice. Evaluate those who don't respond or have alarm features. (A: Reserved for nonresponders or alarm features.) (B: Reserved for nonresponders or alarm features.) (C: Not first line.) (D: Reserved for nonresponders or alarm features.) Source: Ch 0334, Gastroesophageal Reflux Disease"
+  },
+  {
+   "q": "A 33-year-old man with asthma and allergic rhinitis presents with a meat bolus impaction, his third episode of food sticking. After endoscopic removal, the esophagus shows multiple concentric rings, linear furrows and white exudates. Biopsies show 40 eosinophils/hpf. Which is an appropriate first-line treatment?",
+   "options": [
+    "Systemic prednisone 1 mg/kg for 3 months",
+    "Allergy skin testing to guide a targeted diet",
+    "Swallowed topical budesonide or fluticasone",
+    "Aggressive dilation to 20 mm at the next endoscopy, without medical therapy",
+    "Fundoplication"
+   ],
+   "answer": 2,
+   "explain": "EoE (≥15 eos/hpf, rings, furrows, exudates, atopy, food impaction) is treated first line with a PPI, swallowed topical steroids, or an empiric elimination diet. (A: Systemic steroids aren't recommended.) (B: Allergy testing has poor accuracy for identifying triggers.) (D: Dilation needs caution and doesn't treat inflammation.) (E: Not indicated.) Source: Ch 0334, Eosinophilic Esophagitis"
+  },
+  {
+   "q": "A 41-year-old man with HIV (CD4 count 45/µL) has severe odynophagia and oral thrush. What is the most appropriate initial management?",
+   "options": [
+    "Upper endoscopy with biopsy before treatment",
+    "IV ganciclovir",
+    "Oral acyclovir",
+    "Empiric oral fluconazole",
+    "Topical nystatin only"
+   ],
+   "answer": 3,
+   "explain": "With thrush and esophageal symptoms, empiric fluconazole is appropriate. Persistent symptoms should prompt endoscopy with biopsy. (A: Endoscopy is for persistent symptoms.) (B: Treats CMV without evidence of it.) (C: Treats HSV without evidence of it.) (E: Topical therapy is inadequate for esophagitis.) Source: Ch 0334, Candida Esophagitis"
+  },
+  {
+   "q": "A 52-year-old kidney transplant recipient has odynophagia. Endoscopy shows several large, shallow, serpiginous ulcers in the distal esophagus surrounded by normal mucosa. Biopsy of the ulcer base shows large intranuclear inclusions. What is the most appropriate treatment?",
+   "options": [
+    "Fluconazole",
+    "Acyclovir 200 mg five times daily",
+    "PPI only",
+    "Thalidomide",
+    "Ganciclovir IV (or valganciclovir) until healing"
+   ],
+   "answer": 4,
+   "explain": "CMV esophagitis (large serpiginous distal ulcers, inclusions at the ulcer base) is treated with ganciclovir 5 mg/kg IV q12h or valganciclovir 900 mg q12h until healing (3–6 weeks). (A: For Candida.) (B: For HSV.) (C: Inadequate.) (D: For idiopathic HIV ulcers.) Source: Ch 0334, Cytomegalovirus"
+  },
+  {
+   "q": "A 46-year-old man has severe retrosternal and upper abdominal pain after an episode of forceful vomiting following heavy drinking. He is tachycardic, and crepitus is palpable in the neck. Chest x-ray shows pneumomediastinum. Which test best confirms the diagnosis?",
+   "options": [
+    "Water-soluble contrast esophagram (Gastrografin), then thin barium if negative",
+    "Upper endoscopy",
+    "Echocardiogram",
+    "Serum lipase",
+    "Troponin"
+   ],
+   "answer": 0,
+   "explain": "Boerhaave perforation causes pneumomediastinum and subcutaneous emphysema. CT is most sensitive for mediastinal air, and the perforation is confirmed with a Gastrografin swallow followed by thin barium. (B: Not the confirmatory test listed.) (C: Not relevant.) (D: Not relevant.) (E: Not relevant.) Source: Ch 0334, Esophageal Perforation"
+  },
+  {
+   "q": "A 23-year-old woman wakes at 2 a.m. with sudden severe retrosternal pain and pain on swallowing. She started doxycycline for acne yesterday and took the last dose with a sip of water right before lying down. What is the most appropriate management?",
+   "options": [
+    "Urgent endoscopy with biopsy",
+    "CT angiography of the chest",
+    "Clinical diagnosis; supportive care, taking pills upright with plenty of water (± acid suppression)",
+    "Empiric fluconazole",
+    "Admission for IV acyclovir"
+   ],
+   "answer": 2,
+   "explain": "With a classic history of pill esophagitis (doxycycline, little water, lying down, sudden odynophagia waking her from sleep), no testing is needed. It usually heals in days to weeks; antisecretory drugs are often added. (A: Unnecessary with a classic history.) (B: Unnecessary with a classic history.) (D: No indication.) (E: No indication.) Source: Ch 0334, Pill Esophagitis"
+  },
+  {
+   "q": "A 3-year-old ingested a liquid drain cleaner 1 hour ago. He is drooling but has no visible oral burns. Which statement guides management?",
+   "options": [
+    "The absence of oral burns excludes esophageal injury",
+    "Early endoscopy is recommended to grade esophageal injury",
+    "Give high-dose glucocorticoids to prevent stricture",
+    "Induce vomiting",
+    "Give oral activated charcoal"
+   ],
+   "answer": 1,
+   "explain": "The absence of oral injury doesn't exclude esophageal injury. Early endoscopy is recommended to grade it. Steroids don't improve outcomes. (A: Absent oral burns don't exclude esophageal injury.) (C: Steroids aren't recommended.) (D: Not recommended in the chapter.) (E: Not recommended in the chapter.) Source: Ch 0334, Corrosive Esophagitis"
+  },
+  {
+   "q": "A 61-year-old man with long-standing GERD has salmon-colored mucosa 4 cm above the GE junction. Biopsies show intestinal metaplasia with high-grade dysplasia and no visible mass. What is the most appropriate management?",
+   "options": [
+    "Repeat endoscopy in 3 years",
+    "Esophagectomy",
+    "Double-dose PPI and repeat endoscopy in 5 years",
+    "Endoscopic mucosal ablation therapy",
+    "Fundoplication only"
+   ],
+   "answer": 3,
+   "explain": "Barrett's with high-grade dysplasia mandates intervention. Guidelines endorse endoscopic ablation over esophagectomy, which carries 3–10% mortality. (A: Inadequate for high-grade dysplasia.) (B: Historical approach with higher morbidity.) (C: Inadequate for high-grade dysplasia.) (E: Inadequate for high-grade dysplasia.) Source: Ch 0334, Complications (GERD)"
+  },
+  {
+   "q": "A 58-year-old man has a meat bolus stuck in his esophagus for 6 hours. He can't swallow his saliva and is spitting into a cup. What is the most appropriate management?",
+   "options": [
+    "Oral papain (meat tenderizer)",
+    "Observe overnight",
+    "Barium swallow",
+    "Ipecac to induce vomiting",
+    "Urgent endoscopic removal, then evaluation for an underlying cause"
+   ],
+   "answer": 4,
+   "explain": "Complete obstruction with inability to handle secretions needs endoscopic removal. Afterward, evaluate for EoE, Schatzki ring, stricture or cancer. (A: Meat tenderizer can injure the esophagus.) (B: Delays treatment.) (C: Delays treatment.) (D: Not recommended in the chapter.) Source: Ch 0334, Foreign Bodies and Food Impaction"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0335-peptic-ulcer-disease-and-related-disorders",
+ "name": "Peptic Ulcer Disease and Related Disorders (Harrison Ch 335)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 335: Peptic Ulcer Disease and Related Disorders.",
+ "chapter": "Gastroenterology",
+ "flashcards": [
+  {
+   "front": "Two main causes of peptic ulcer disease?",
+   "back": "H. pylori and NSAIDs/aspirin"
+  },
+  {
+   "front": "Non-Hp, non-NSAID ulcer causes?",
+   "back": "ZES, CMV/HSV, crack cocaine, bisphosphonates, KCl, clopidogrel, Crohn's, ischemia, radiation"
+  },
+  {
+   "front": "Most discriminating DU symptom?",
+   "back": "Pain waking from sleep (midnight–3 a.m.), relieved by food"
+  },
+  {
+   "front": "GU vs DU pain with food?",
+   "back": "GU pain may be precipitated by food; GU has more nausea/weight loss"
+  },
+  {
+   "front": "NSAID ulcers presenting first with a complication?",
+   "back": "Up to 87%"
+  },
+  {
+   "front": "Most common PUD complication?",
+   "back": "Bleeding"
+  },
+  {
+   "front": "Second most common PUD complication?",
+   "back": "Perforation (mortality >20%)"
+  },
+  {
+   "front": "Least common PUD complication?",
+   "back": "Gastric outlet obstruction (1–2%)"
+  },
+  {
+   "front": "Ulcer pain constant and radiating to the back?",
+   "back": "Penetration (DU → pancreas)"
+  },
+  {
+   "front": "Signs of gastric outlet obstruction?",
+   "back": "Early satiety, vomiting undigested food, weight loss, succussion splash"
+  },
+  {
+   "front": "Most common diagnosis in dyspepsia workups?",
+   "back": "Functional dyspepsia"
+  },
+  {
+   "front": "Dyspepsia age <60 without red flags?",
+   "back": "Test-and-treat H. pylori noninvasively"
+  },
+  {
+   "front": "Most accurate noninvasive H. pylori tests?",
+   "back": "Urea breath test and stool antigen (>95%)"
+  },
+  {
+   "front": "Why not serology to confirm H. pylori cure?",
+   "back": "Antibodies persist; can't distinguish active vs past"
+  },
+  {
+   "front": "Causes of false-negative H. pylori tests?",
+   "back": "Recent PPI, antibiotics, or bismuth"
+  },
+  {
+   "front": "Cimetidine side effects?",
+   "back": "Gynecomastia/impotence, CYP450 inhibition, confusion"
+  },
+  {
+   "front": "Antacid to avoid in renal failure?",
+   "back": "Magnesium (hypermagnesemia) and aluminum (neurotoxicity)"
+  },
+  {
+   "front": "Calcium carbonate overuse complication?",
+   "back": "Milk-alkali syndrome"
+  },
+  {
+   "front": "PPI timing?",
+   "back": "30 minutes before a meal"
+  },
+  {
+   "front": "Stopping long-term PPI?",
+   "back": "Taper over 1–2 weeks (rebound hypersecretion) ± H2 blocker"
+  },
+  {
+   "front": "PPI long-term associations?",
+   "back": "C. difficile, pneumonia, collagenous colitis, fracture, ↓B12/iron/Mg, CKD"
+  },
+  {
+   "front": "PPI–clopidogrel interaction?",
+   "back": "CYP2C19 competition; evidence mixed; still protect GI on DAPT"
+  },
+  {
+   "front": "Misoprostol contraindication?",
+   "back": "Pregnancy (uterine contractions/bleeding)"
+  },
+  {
+   "front": "Bismuth side effects?",
+   "back": "Black stools, black tongue, constipation"
+  },
+  {
+   "front": "Sucralfate caution?",
+   "back": "Avoid in renal insufficiency (aluminum)"
+  },
+  {
+   "front": "Who gets H. pylori eradication?",
+   "back": "All documented PUD, MALT lymphoma, long-term NSAID users, unexplained IDA, ITP"
+  },
+  {
+   "front": "When to avoid clarithromycin triple therapy?",
+   "back": "Prior macrolide exposure or resistance >15% or unknown"
+  },
+  {
+   "front": "Bismuth quadruple therapy components?",
+   "back": "PPI + bismuth + tetracycline + metronidazole, 10–14 days"
+  },
+  {
+   "front": "Optimal H. pylori treatment duration?",
+   "back": "14 days (better than 7–10)"
+  },
+  {
+   "front": "Most common cause of H. pylori treatment failure?",
+   "back": "Antibiotic resistance (also nonadherence)"
+  },
+  {
+   "front": "H. pylori salvage regimens?",
+   "back": "Bismuth quadruple, levofloxacin triple, rifabutin triple, high-dose dual"
+  },
+  {
+   "front": "Confirming H. pylori eradication?",
+   "back": "UBT or stool antigen ≥4 weeks after therapy, off PPI ≥7 days"
+  },
+  {
+   "front": "NSAID ulcer, NSAID continued?",
+   "back": "PPI (only PPIs heal despite ongoing NSAIDs)"
+  },
+  {
+   "front": "NSAID ulcer prophylaxis?",
+   "back": "PPI (misoprostol if PPI not tolerated)"
+  },
+  {
+   "front": "GI risk without CV risk needing NSAID?",
+   "back": "COX-2 inhibitor, or NSAID + PPI/misoprostol"
+  },
+  {
+   "front": "COX-2 inhibitor plus aspirin?",
+   "back": "GI advantage lost → add gastroprotection"
+  },
+  {
+   "front": "Gastric ulcer follow-up?",
+   "back": "Biopsy initially; repeat endoscopy at 8–12 weeks to document healing"
+  },
+  {
+   "front": "Definition of refractory ulcer?",
+   "back": "GU unhealed at 12 weeks; DU at 8 weeks"
+  },
+  {
+   "front": "Refractory ulcer workup?",
+   "back": "Adherence, H. pylori, surreptitious NSAIDs, smoking, malignancy, ZES (gastrin)"
+  },
+  {
+   "front": "Early dumping?",
+   "back": "15–30 min post-meal: cramps, diarrhea, tachycardia (hyperosmolar shift)"
+  },
+  {
+   "front": "Late dumping?",
+   "back": "90 min–3 h: vasomotor symptoms from reactive hypoglycemia"
+  },
+  {
+   "front": "Dumping treatment?",
+   "back": "Small meals, no simple sugars, no liquids with meals; acarbose; octreotide"
+  },
+  {
+   "front": "Afferent loop bacterial overgrowth?",
+   "back": "Bloating, diarrhea, fat/B12 malabsorption after Billroth II → antibiotics"
+  },
+  {
+   "front": "Bile reflux gastropathy treatment?",
+   "back": "Prokinetics, cholestyramine, sucralfate; Roux-en-Y if severe"
+  },
+  {
+   "front": "Gastrinoma triangle?",
+   "back": "Cystic/CBD junction, D2/D3 junction, pancreatic neck/body; duodenum most common site"
+  },
+  {
+   "front": "ZES association with MEN 1?",
+   "back": "~25%"
+  },
+  {
+   "front": "Clues to ZES?",
+   "back": "Ulcers beyond the bulb, refractory/recurrent, no Hp/NSAID, diarrhea, MEN 1"
+  },
+  {
+   "front": "First test for ZES?",
+   "back": "Fasting serum gastrin (hold PPI ≥7 days with H2RA cover)"
+  },
+  {
+   "front": "Secretin test result in ZES?",
+   "back": "Gastrin rise ≥120 pg/mL within 15 min"
+  },
+  {
+   "front": "Causes of high gastrin other than ZES?",
+   "back": "PPI, atrophic gastritis/pernicious anemia, H. pylori, renal failure, outlet obstruction"
+  },
+  {
+   "front": "ZES treatment?",
+   "back": "High-dose PPI; surgical resection if sporadic and nonmetastatic"
+  },
+  {
+   "front": "Stress ulcer prophylaxis indications?",
+   "back": "Mechanical ventilation, coagulopathy, multiorgan failure, severe burns"
+  },
+  {
+   "front": "Preferred stress ulcer prophylaxis?",
+   "back": "PPI"
+  },
+  {
+   "front": "Curling vs Cushing ulcer?",
+   "back": "Curling: burns; Cushing: head injury"
+  },
+  {
+   "front": "Type A gastritis?",
+   "back": "Autoimmune, body/fundus, pernicious anemia, very high gastrin, carcinoids"
+  },
+  {
+   "front": "Type B gastritis?",
+   "back": "H. pylori, antral → pangastritis; adenocarcinoma, MALT lymphoma"
+  },
+  {
+   "front": "Most specific antibody for pernicious anemia gastritis?",
+   "back": "Anti-intrinsic factor"
+  },
+  {
+   "front": "Intestinal metaplasia surveillance?",
+   "back": "Endoscopy every 3 years (no dysplasia)"
+  },
+  {
+   "front": "Ménétrier disease?",
+   "back": "Giant gastric folds + protein-losing gastropathy; cetuximab"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 42-year-old man has 6 weeks of epigastric burning that wakes him around 2 a.m. and improves with food. He has no weight loss, vomiting, bleeding or anemia, and takes no NSAIDs. What is the most appropriate next step?",
+   "options": [
+    "Upper endoscopy",
+    "Noninvasive H. pylori testing (urea breath or stool antigen), treating if positive",
+    "H. pylori serology to confirm cure after treatment",
+    "Barium upper GI series",
+    "Fasting serum gastrin"
+   ],
+   "answer": 1,
+   "explain": "In patients under 60 with uninvestigated dyspepsia and no red flags, test noninvasively for H. pylori and treat if positive. Endoscopy is reserved for older patients or those with red flags. (A: Not needed initially without red flags.) (C: Serology can't confirm cure.) (D: Barium is rarely used.) (E: ZES isn't suggested.) Source: Ch 0335, Diagnostic Evaluation; Approach and Therapy: Summary"
+  },
+  {
+   "q": "A 50-year-old woman has a duodenal ulcer on endoscopy, and the biopsy is positive for H. pylori. She took azithromycin for bronchitis last year, and local clarithromycin resistance is unknown. Which regimen is most appropriate?",
+   "options": [
+    "PPI + clarithromycin + amoxicillin for 7 days",
+    "PPI alone for 8 weeks",
+    "PPI + clarithromycin + metronidazole for 14 days",
+    "Amoxicillin monotherapy",
+    "Bismuth quadruple therapy (PPI, bismuth, tetracycline, metronidazole) for 10–14 days"
+   ],
+   "answer": 4,
+   "explain": "Avoid clarithromycin triple therapy with prior macrolide exposure, resistance >15%, or unknown resistance. Bismuth quadruple is often first line. (A: Clarithromycin-based, and 7 days is less effective than 14.) (B: Doesn't eradicate H. pylori.) (C: Clarithromycin-based.) (D: Monotherapy doesn't eradicate H. pylori.) Source: Ch 0335, Therapy of H. pylori; Table 335-4"
+  },
+  {
+   "q": "A 47-year-old man completed H. pylori treatment for a duodenal ulcer 5 weeks ago and is asymptomatic on a PPI. How should eradication be confirmed?",
+   "options": [
+    "H. pylori IgG serology now",
+    "Urea breath test now, while on the PPI",
+    "Urea breath test or stool antigen after stopping the PPI for at least 7 days",
+    "No testing is ever needed",
+    "Repeat endoscopy with rapid urease test while on the PPI"
+   ],
+   "answer": 2,
+   "explain": "Confirm eradication at least 4 weeks after therapy with UBT or monoclonal stool antigen, off antisecretory drugs for ≥7 days. (A: Serology falls slowly.) (B: PPIs cause false negatives.) (D: Confirmation is recommended.) (E: PPIs cause false negatives.) Source: Ch 0335, Approach and Therapy: Summary"
+  },
+  {
+   "q": "A 64-year-old woman has a 1.5-cm gastric body ulcer on endoscopy. Biopsies show no malignancy, and H. pylori is treated. What follow-up is recommended?",
+   "options": [
+    "No follow-up if symptoms resolve",
+    "CT abdomen in 1 year",
+    "Repeat endoscopy with biopsy at 8–12 weeks to document healing",
+    "Serum gastrin every 3 months",
+    "Barium study in 2 years"
+   ],
+   "answer": 2,
+   "explain": "GUs can be malignant, and ~70% of malignant GUs partially heal. Repeat endoscopy at 8–12 weeks, with biopsy if still present. (A: Inadequate cancer exclusion.) (B: Inadequate cancer exclusion.) (D: Inadequate cancer exclusion.) (E: Inadequate cancer exclusion.) Source: Ch 0335, Approach and Therapy: Summary"
+  },
+  {
+   "q": "A 72-year-old man with severe knee osteoarthritis must continue naproxen. He has a new duodenal ulcer, and H. pylori testing is negative. Which therapy will heal the ulcer while he continues the NSAID?",
+   "options": [
+    "Sucralfate",
+    "Famotidine 20 mg at bedtime",
+    "Antacids",
+    "Proton pump inhibitor",
+    "Misoprostol 100 µg daily"
+   ],
+   "answer": 3,
+   "explain": "Only PPIs heal GUs and DUs regardless of whether NSAIDs are stopped (Table 335-6). (A: Inadequate with ongoing NSAID use.) (B: Inadequate with ongoing NSAID use.) (C: Inadequate with ongoing NSAID use.) (E: Inadequate with ongoing NSAID use.) Source: Ch 0335, Therapy of NSAID-Related Injury; Table 335-6"
+  },
+  {
+   "q": "A 66-year-old woman with prior ulcer bleeding needs an anti-inflammatory for rheumatoid arthritis. She has no cardiovascular disease and isn't on aspirin. Which strategy is most appropriate?",
+   "options": [
+    "Ibuprofen alone at full dose",
+    "Celecoxib plus a PPI (or misoprostol)",
+    "Naproxen plus famotidine 20 mg daily",
+    "Indomethacin alone",
+    "Diclofenac with sucralfate"
+   ],
+   "answer": 1,
+   "explain": "High GI risk without CV risk: cautious COX-2 inhibitor plus PPI or misoprostol. (A: No gastroprotection.) (C: Low-dose H2 blocker is inadequate (high-dose famotidine is inferior to PPI).) (D: No gastroprotection.) (E: Sucralfate isn't recommended prophylaxis.) Source: Ch 0335, Table 335-7 and text"
+  },
+  {
+   "q": "A 38-year-old woman has recurrent duodenal and jejunal ulcers despite a PPI, watery diarrhea that improves on PPI therapy, and hypercalcemia. She is H. pylori negative and takes no NSAIDs. What is the best initial test?",
+   "options": [
+    "Fasting serum gastrin (after holding the PPI for about a week with H2-blocker cover)",
+    "Urea breath test",
+    "Colonoscopy",
+    "24-hour urine 5-HIAA",
+    "Secretin stimulation test while continuing high-dose PPI"
+   ],
+   "answer": 0,
+   "explain": "ZES (refractory ulcers beyond the bulb, diarrhea that improves with PPI, hypercalcemia suggesting MEN 1) is first evaluated with a fasting gastrin. Hold the PPI ≥7 days with H2RA cover. (B: Doesn't address ZES.) (C: Doesn't address ZES.) (D: Doesn't address ZES.) (E: PPI causes false-positive secretin tests.) Source: Ch 0335, Zollinger-Ellison Syndrome"
+  },
+  {
+   "q": "A 56-year-old man had a Billroth II gastrectomy. Twenty minutes after meals he gets crampy abdominal pain, diarrhea, palpitations and diaphoresis. What is the first-line treatment?",
+   "options": [
+    "Octreotide",
+    "Revision to Roux-en-Y",
+    "Frequent small meals low in simple sugars, avoiding liquids with meals",
+    "High-dose PPI",
+    "Cholestyramine"
+   ],
+   "answer": 2,
+   "explain": "Early dumping (15–30 min) responds to dietary modification: six small meals without simple carbohydrates and no liquids with meals. Octreotide is for refractory cases. (A: For diet-refractory cases.) (B: Not first line.) (D: Not dumping therapy.) (E: For bile reflux gastropathy.) Source: Ch 0335, Dumping Syndrome"
+  },
+  {
+   "q": "A 61-year-old man is in the ICU, intubated for ARDS, with a platelet count of 38,000/µL and an INR of 2.1. Which stress ulcer prophylaxis is preferred?",
+   "options": [
+    "No prophylaxis",
+    "Sucralfate via NG tube",
+    "Misoprostol",
+    "Antacids every 2 hours",
+    "A PPI (IV pantoprazole if enteral not possible)"
+   ],
+   "answer": 4,
+   "explain": "Mechanically ventilated patients with coagulopathy need prophylaxis. PPIs are superior to H2 blockers for preventing bleeding. (A: Bleeding mortality exceeds 40%.) (B: Not the preferred agent.) (C: Not the preferred agent.) (D: Not the preferred agent.) Source: Ch 0335, Stress-Related Mucosal Injury"
+  },
+  {
+   "q": "A 58-year-old woman with vitiligo and hypothyroidism has macrocytic anemia, a low B12, and a fasting gastrin of 900 pg/mL. Endoscopy shows atrophy of the gastric body with a spared antrum. What is the most likely explanation for the high gastrin?",
+   "options": [
+    "Achlorhydria from autoimmune (type A) gastritis",
+    "Gastrinoma",
+    "H. pylori antral gastritis",
+    "Renal failure",
+    "Gastric outlet obstruction"
+   ],
+   "answer": 0,
+   "explain": "Type A gastritis (body-predominant, antrum spared, pernicious anemia, autoimmune associations) causes achlorhydria with loss of feedback, giving very high gastrin. (B: The clinical picture fits atrophy.) (C: H. pylori gastritis is antral-predominant.) (D: The clinical picture fits atrophy.) (E: The clinical picture fits atrophy.) Source: Ch 0335, Type A Gastritis"
+  },
+  {
+   "q": "A 74-year-old woman on daily ibuprofen has sudden severe generalized abdominal pain. She is tachycardic with a rigid abdomen, and an upright chest x-ray shows free air under the diaphragm. What is the most likely diagnosis?",
+   "options": [
+    "Penetration into the pancreas",
+    "Gastric outlet obstruction",
+    "Biliary colic",
+    "Perforated peptic ulcer",
+    "Mallory-Weiss tear"
+   ],
+   "answer": 3,
+   "explain": "Sudden severe pain, tachycardia, rigidity and pneumoperitoneum indicate perforation. NSAID-related GU perforations are increasingly common in the elderly. (A: Penetration causes constant back pain.) (B: Obstruction causes vomiting.) (C: Biliary colic doesn't cause free air.) (E: Mallory-Weiss causes hematemesis.) Source: Ch 0335, PUD-Related Complications"
+  },
+  {
+   "q": "A 63-year-old man with a duodenal ulcer develops early satiety, vomiting of undigested food eaten hours earlier, and weight loss. Exam reveals a succussion splash. Which complication is most likely?",
+   "options": [
+    "Gastric outlet obstruction",
+    "Perforation",
+    "Posterior penetration",
+    "Ulcer bleeding",
+    "Afferent loop syndrome"
+   ],
+   "answer": 0,
+   "explain": "Early satiety, vomiting of undigested food, weight loss and a succussion splash indicate gastric outlet obstruction, the least common ulcer complication. (B: Doesn't fit.) (C: Doesn't fit.) (D: Doesn't fit.) (E: A post-Billroth II entity.) Source: Ch 0335, Gastric Outlet Obstruction"
+  },
+  {
+   "q": "A 55-year-old man has gastric MALT lymphoma confined to the stomach and is H. pylori positive. What is the most appropriate initial treatment?",
+   "options": [
+    "Total gastrectomy",
+    "R-CHOP chemotherapy",
+    "Radiation therapy alone",
+    "Observation without treatment",
+    "H. pylori eradication therapy"
+   ],
+   "answer": 4,
+   "explain": "Gastric MALT lymphoma depends on H. pylori. Eradication gives complete remission in 60–90%; stage with CT and EUS. (A: Not first line.) (B: Not first line.) (C: Not first line.) (D: Treatment is indicated.) Source: Ch 0335, Therapy of H. pylori; Gastritis"
+  },
+  {
+   "q": "A 52-year-old man has had two failed H. pylori regimens: clarithromycin triple, then bismuth quadruple, both taken correctly. Which option is most appropriate next?",
+   "options": [
+    "Repeat clarithromycin triple therapy for 14 days",
+    "PPI alone indefinitely",
+    "Stop treatment; persistent infection is harmless",
+    "Rifabutin-based triple or levofloxacin-based triple therapy, with susceptibility testing considered",
+    "Serology to confirm persistence before deciding"
+   ],
+   "answer": 3,
+   "explain": "Salvage options include rifabutin triple, levofloxacin triple, or high-dose dual therapy. Consider culture and susceptibility after two failures. Don't repeat clarithromycin. (A: Resistance is likely.) (B: Doesn't eradicate.) (C: Treatment should continue.) (E: Serology can't assess persistence after treatment.) Source: Ch 0335, Therapy of H. pylori; Table 335-5"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0337-inflammatory-bowel-disease",
+ "name": "Inflammatory Bowel Disease (Harrison Ch 337)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 337: Inflammatory Bowel Disease.",
+ "chapter": "Gastroenterology",
+ "flashcards": [
+  {
+   "front": "Smoking effect on UC vs CD?",
+   "back": "Protects against UC; causes/worsens CD"
+  },
+  {
+   "front": "Appendectomy and IBD?",
+   "back": "Protective for UC, not CD"
+  },
+  {
+   "front": "Strongest risk factor for IBD?",
+   "back": "First-degree relative with IBD"
+  },
+  {
+   "front": "UC distribution?",
+   "back": "Rectum always, continuous proximal extension"
+  },
+  {
+   "front": "CD distribution?",
+   "back": "Mouth to anus; terminal ileum most common; skip lesions; rectal sparing"
+  },
+  {
+   "front": "UC vs CD depth?",
+   "back": "UC mucosal; CD transmural (fistulas, strictures, abscesses)"
+  },
+  {
+   "front": "Histologic hallmark of CD?",
+   "back": "Noncaseating granulomas"
+  },
+  {
+   "front": "Histologic chronicity features of UC?",
+   "back": "Crypt distortion, basal plasma cells, crypt abscesses"
+  },
+  {
+   "front": "Cobblestoning and string sign?",
+   "back": "Crohn's disease"
+  },
+  {
+   "front": "Perianal disease prevalence in CD?",
+   "back": "About one-third (skin tags in 75–80%)"
+  },
+  {
+   "front": "Severe UC criteria (Montreal)?",
+   "back": "≥6 bloody stools + HR ≥90, T ≥37.5, Hb <10.5, ESR ≥30"
+  },
+  {
+   "front": "Fecal calprotectin use?",
+   "back": "Distinguishes IBD inflammation from IBS; predicts relapse/pouchitis"
+  },
+  {
+   "front": "Before diagnosing UC?",
+   "back": "Exclude infection incl. C. difficile; sigmoidoscopy with biopsy"
+  },
+  {
+   "front": "Toxic megacolon definition?",
+   "back": "Transverse/right colon >6 cm with loss of haustra in severe colitis"
+  },
+  {
+   "front": "Toxic megacolon triggers?",
+   "back": "Electrolyte abnormalities, opioids"
+  },
+  {
+   "front": "Toxic megacolon not improving?",
+   "back": "Urgent colectomy"
+  },
+  {
+   "front": "Impassable stricture in UC?",
+   "back": "Presume malignant → surgery"
+  },
+  {
+   "front": "High spiking fever in Crohn's?",
+   "back": "Abscess → CT-guided drainage"
+  },
+  {
+   "front": "Enterovesical fistula presentation?",
+   "back": "Recurrent UTIs, pneumaturia, fecaluria"
+  },
+  {
+   "front": "Kidney stones in Crohn's after ileal resection?",
+   "back": "Calcium oxalate (enteric hyperoxaluria)"
+  },
+  {
+   "front": "Best imaging for perianal Crohn's fistulas?",
+   "back": "Pelvic MRI"
+  },
+  {
+   "front": "CT vs MR enterography?",
+   "back": "Equally accurate; MR avoids radiation"
+  },
+  {
+   "front": "Capsule endoscopy caution in Crohn's?",
+   "back": "Avoid with strictures; patency capsule first"
+  },
+  {
+   "front": "Ischemic colitis pattern?",
+   "back": "Elderly, sudden LLQ pain + bright red blood; rectal sparing, splenic flexure"
+  },
+  {
+   "front": "Collagenous colitis?",
+   "back": "Normal colonoscopy, subepithelial collagen; older women; NSAIDs/PPIs"
+  },
+  {
+   "front": "Lymphocytic colitis association to exclude?",
+   "back": "Celiac disease"
+  },
+  {
+   "front": "EIMs that parallel bowel activity?",
+   "back": "Peripheral arthritis, erythema nodosum, episcleritis, aphthous ulcers"
+  },
+  {
+   "front": "EIMs independent of bowel activity?",
+   "back": "Ankylosing spondylitis, sacroiliitis, pyoderma gangrenosum, uveitis, PSC"
+  },
+  {
+   "front": "Pyoderma gangrenosum management?",
+   "back": "Steroids, infliximab, cyclosporine, dapsone; NOT debridement or colectomy"
+  },
+  {
+   "front": "PSC and UC relationship?",
+   "back": "~5% of UC have PSC; 50–75% of PSC have IBD"
+  },
+  {
+   "front": "PSC initial imaging?",
+   "back": "MRCP"
+  },
+  {
+   "front": "PSC cancer risks?",
+   "back": "Cholangiocarcinoma 10–15%; gallbladder polyps malignant; colon cancer"
+  },
+  {
+   "front": "PSC + IBD colonoscopy?",
+   "back": "Annually"
+  },
+  {
+   "front": "Mild–moderate UC first-line?",
+   "back": "5-ASA (oral ± rectal)"
+  },
+  {
+   "front": "Proctitis treatment?",
+   "back": "Mesalamine suppositories"
+  },
+  {
+   "front": "Topical 5-ASA vs topical steroid for distal UC?",
+   "back": "Topical 5-ASA more effective"
+  },
+  {
+   "front": "Sulfasalazine adverse effects?",
+   "back": "Agranulocytosis, hepatitis, reversible oligospermia, folate impairment"
+  },
+  {
+   "front": "5-ASA monitoring?",
+   "back": "Yearly renal function and urinalysis"
+  },
+  {
+   "front": "Role of glucocorticoids in IBD maintenance?",
+   "back": "None — induction only"
+  },
+  {
+   "front": "Antibiotics in UC?",
+   "back": "No role (except pouchitis)"
+  },
+  {
+   "front": "Thiopurine early adverse effect?",
+   "back": "Pancreatitis (3–4%, reversible)"
+  },
+  {
+   "front": "Pretreatment test for azathioprine?",
+   "back": "TPMT activity (deficiency → myelosuppression)"
+  },
+  {
+   "front": "Thiopurine malignancy risks?",
+   "back": "Lymphoma (~4×), HSTCL (young men + anti-TNF), nonmelanoma skin cancer"
+  },
+  {
+   "front": "Cyclosporine indication in UC?",
+   "back": "Severe UC refractory to IV steroids"
+  },
+  {
+   "front": "Cyclosporine seizure risk factors?",
+   "back": "Low magnesium, low cholesterol"
+  },
+  {
+   "front": "Most effective combination for moderate–severe IBD?",
+   "back": "Infliximab + azathioprine"
+  },
+  {
+   "front": "Screening before anti-TNF?",
+   "back": "Latent TB (PPD/IGRA) and hepatitis B"
+  },
+  {
+   "front": "Anti-TNF contraindications?",
+   "back": "Demyelinating disease, NYHA III–IV heart failure"
+  },
+  {
+   "front": "Anti-TNF loss of response with low level and high antibodies?",
+   "back": "Switch to another anti-TNF"
+  },
+  {
+   "front": "Anti-TNF failure with therapeutic levels?",
+   "back": "Switch to another drug class"
+  },
+  {
+   "front": "Gut-selective biologic?",
+   "back": "Vedolizumab (α4β7)"
+  },
+  {
+   "front": "Why natalizumab is not used?",
+   "back": "PML"
+  },
+  {
+   "front": "JAK inhibitor warnings?",
+   "back": "MI, stroke, VTE, cancer, death; zoster (Shingrix)"
+  },
+  {
+   "front": "Ozanimod adverse effects?",
+   "back": "Bradycardia/AV block, macular edema"
+  },
+  {
+   "front": "Exclusive enteral nutrition?",
+   "back": "Induces remission in CD (not UC)"
+  },
+  {
+   "front": "Operation of choice for UC?",
+   "back": "Proctocolectomy with ileal pouch–anal anastomosis"
+  },
+  {
+   "front": "Most common IPAA complication?",
+   "back": "Pouchitis → antibiotics"
+  },
+  {
+   "front": "IPAA in Crohn's?",
+   "back": "Generally contraindicated (pouch failure)"
+  },
+  {
+   "front": "Risk factors for post-op Crohn's recurrence?",
+   "back": "Smoking, penetrating disease, prior surgeries, young age"
+  },
+  {
+   "front": "IBD drugs to avoid in pregnancy?",
+   "back": "Methotrexate (stop 3 months prior), JAK inhibitors"
+  },
+  {
+   "front": "Live vaccines in infants exposed to anti-TNF in utero?",
+   "back": "Avoid until 12 months"
+  },
+  {
+   "front": "UC colonoscopic surveillance start?",
+   "back": "8–10 years after extensive colitis; every 1–2 years"
+  },
+  {
+   "front": "Flat dysplasia in UC?",
+   "back": "Colectomy (high-grade; most also for low-grade)"
+  },
+  {
+   "front": "Risk factor for severe COVID in IBD?",
+   "back": "Systemic glucocorticoids (not anti-TNF)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 26-year-old woman has 2 months of bloody diarrhea, urgency and tenesmus. Before attributing her symptoms to ulcerative colitis and starting therapy, what is the most important step?",
+   "options": [
+    "Stool studies for enteric pathogens, including *C. difficile* toxin, with flexible sigmoidoscopy and biopsy",
+    "ASCA and pANCA serologies",
+    "CT enterography",
+    "Empiric prednisone",
+    "Capsule endoscopy"
+   ],
+   "answer": 0,
+   "explain": "UC diagnosis requires excluding infection (stool cultures, *C. difficile* toxin, O&P, viruses as appropriate), with sigmoidoscopic appearance and rectal or colonic biopsy. (B: Serologies have unclear utility.) (C: Not the key initial step.) (D: Risky before excluding infection.) (E: Not the key initial step.) Source: Ch 0337, Laboratory, Endoscopic, and Radiographic Features (UC)"
+  },
+  {
+   "q": "A 31-year-old man has ulcerative proctitis limited to the distal 12 cm, with rectal bleeding and urgency. What is the most effective first-line therapy?",
+   "options": [
+    "Oral prednisone 40 mg",
+    "Mesalamine suppositories",
+    "Hydrocortisone enemas, preferred over mesalamine",
+    "Infliximab",
+    "Ciprofloxacin and metronidazole"
+   ],
+   "answer": 1,
+   "explain": "Mesalamine suppositories treat proctitis. Topical 5-ASA is more effective than topical steroids for distal UC. (A: Not first line for proctitis.) (C: Topical steroids are inferior to topical 5-ASA.) (D: Not first line for proctitis.) (E: Antibiotics have no role in UC.) Source: Ch 0337, 5-ASA Agents; Glucocorticoids"
+  },
+  {
+   "q": "A 35-year-old woman with pancolitis is admitted with 9 bloody stools a day, fever, and a heart rate of 112. Abdominal x-ray shows a transverse colon of 7.5 cm with loss of haustra. She has been taking loperamide and oxycodone. Besides stopping opioids and antidiarrheals, correcting electrolytes and giving IV steroids, what is the key principle?",
+   "options": [
+    "Start a colonoscopy to decompress",
+    "Give a barium enema to assess extent",
+    "Add oral mesalamine only",
+    "Discharge with oral budesonide",
+    "Urgent colectomy if no improvement with medical therapy"
+   ],
+   "answer": 4,
+   "explain": "Toxic megacolon (transverse or right colon >6 cm with loss of haustra) can be triggered by electrolyte abnormalities and narcotics. About half resolve medically; those who don't improve need urgent colectomy. (A: Endoscopy and barium risk perforation.) (B: Endoscopy and barium risk perforation.) (C: Inadequate.) (D: Inadequate.) Source: Ch 0337, Complications (UC)"
+  },
+  {
+   "q": "A 28-year-old woman with Crohn's ileocolitis is starting infliximab. Which test must be done before the first infusion?",
+   "options": [
+    "TPMT activity",
+    "Screening for latent TB (IGRA or PPD) and hepatitis B serologies",
+    "Echocardiogram",
+    "Bone marrow biopsy",
+    "HLA-B27"
+   ],
+   "answer": 1,
+   "explain": "All anti-TNF agents raise the risk of TB reactivation and HBV reactivation. Test for TB (PPD or QuantiFERON) and hepatitis B before starting. (A: TPMT is for thiopurines.) (C: Not routine (avoid anti-TNF in NYHA III–IV heart failure clinically).) (D: Not required.) (E: Not required.) Source: Ch 0337, Biologic Therapies; Table 337-9"
+  },
+  {
+   "q": "A 42-year-old man with Crohn's disease and prior ileal resection has recurrent calcium oxalate kidney stones. What is the mechanism?",
+   "options": [
+    "Hypercalciuria from vitamin D excess",
+    "Low urine pH",
+    "Malabsorbed fatty acids bind luminal calcium, freeing oxalate for colonic absorption",
+    "Cystinuria",
+    "Urease-producing infection"
+   ],
+   "answer": 2,
+   "explain": "With ileal dysfunction, unabsorbed fatty acids bind calcium, leaving oxalate free to be absorbed in the colon. This causes hyperoxaluria and calcium oxalate stones. (A: Not the mechanism in Crohn's.) (B: Not the mechanism in Crohn's.) (D: Not the mechanism in Crohn's.) (E: Not the mechanism in Crohn's.) Source: Ch 0337, Urologic"
+  },
+  {
+   "q": "A 24-year-old with Crohn's disease is about to start azathioprine. Which pretreatment test reduces the risk of severe myelosuppression?",
+   "options": [
+    "G6PD level",
+    "Serum ferritin",
+    "HLA-B*5801",
+    "Thiopurine methyltransferase (TPMT) activity or genotype",
+    "Urine porphyrins"
+   ],
+   "answer": 3,
+   "explain": "About 1 in 300 people lack TPMT activity and 11% are heterozygotes. They accumulate 6-thioguanine and are at risk of toxicity. (A: Relates to other drugs.) (B: Relates to other drugs.) (C: Relates to other drugs (allopurinol).) (E: Relates to other drugs.) Source: Ch 0337, Azathioprine and Mercaptopurine"
+  },
+  {
+   "q": "A 39-year-old man with ulcerative colitis has a painful, rapidly enlarging ulcer on the shin with violaceous, undermined borders. It started as a pustule after minor trauma. His colitis is quiet. Which management is inappropriate?",
+   "options": [
+    "Wide surgical debridement",
+    "Systemic glucocorticoids",
+    "Infliximab",
+    "Wound care with topical/intralesional therapy",
+    "Cyclosporine"
+   ],
+   "answer": 0,
+   "explain": "Pyoderma gangrenosum runs independently of bowel activity. It's treated with antibiotics, steroids, cyclosporine, infliximab, dapsone or intralesional steroids, not debridement or colectomy. (B: Accepted therapy.) (C: Accepted therapy.) (D: Accepted therapy.) (E: Accepted therapy.) Source: Ch 0337, Dermatologic; Table 337-7"
+  },
+  {
+   "q": "A 33-year-old man with ulcerative colitis has an ALP of 420 U/L and fatigue. MRCP shows multifocal strictures and dilations of intra- and extrahepatic ducts. Which surveillance is recommended?",
+   "options": [
+    "Colonoscopy every 10 years",
+    "No colonoscopy until 20 years of disease",
+    "Annual colonoscopy with biopsies, plus annual gallbladder ultrasound",
+    "Liver biopsy every year",
+    "CA 19-9 alone every 5 years"
+   ],
+   "answer": 2,
+   "explain": "PSC with IBD carries increased colon cancer risk, so colonoscopy with biopsies is done yearly. Gallbladder polyps are often malignant, so gallbladder ultrasound is done annually. (A: Inadequate.) (B: Inadequate.) (D: Not recommended.) (E: Not recommended.) Source: Ch 0337, Hepatobiliary; Cancer in IBD"
+  },
+  {
+   "q": "A 30-year-old woman with Crohn's disease in remission on methotrexate wants to become pregnant. What is the most appropriate advice?",
+   "options": [
+    "Continue methotrexate during pregnancy",
+    "Stop methotrexate at least 3 months before conception and switch to a pregnancy-compatible agent",
+    "Stop all IBD therapy at conception",
+    "Conceive now; methotrexate is safe in the first trimester",
+    "Switch to tofacitinib"
+   ],
+   "answer": 1,
+   "explain": "Methotrexate is teratogenic and should be stopped at least 3 months before conception. Patients should be in remission for 3–6 months before conceiving. (A: Unsafe.) (C: Unsafe; remission should be maintained.) (D: Unsafe.) (E: JAK inhibitors shouldn't be used in pregnancy.) Source: Ch 0337, IBD and Pregnancy"
+  },
+  {
+   "q": "A 46-year-old man with ulcerative colitis on infliximab has recurrent symptoms. His infliximab trough is undetectable and anti-infliximab antibodies are high. What is the best next step?",
+   "options": [
+    "Increase infliximab dose",
+    "Switch to a different class (e.g., vedolizumab) even if drug levels were therapeutic",
+    "Restart episodic infliximab infusions",
+    "Add prednisone indefinitely",
+    "Switch to another anti-TNF agent (e.g., adalimumab)"
+   ],
+   "answer": 4,
+   "explain": "High anti-infliximab antibodies with a low trough mean immunogenic failure, so switch to another anti-TNF. If drug levels were therapeutic with active disease, you would switch class instead. (A: Ineffective with high antibodies.) (B: Class switching applies when drug levels are therapeutic.) (C: Episodic dosing increases antibodies.) (D: Steroids have no maintenance role.) Source: Ch 0337, Side Effects of Anti-TNF Therapies"
+  },
+  {
+   "q": "A 58-year-old smoker with moderate-to-severe ulcerative colitis and prior DVT has failed an anti-TNF agent. Which drug class should generally be avoided?",
+   "options": [
+    "Vedolizumab",
+    "Ustekinumab",
+    "JAK inhibitors (tofacitinib, upadacitinib)",
+    "Mesalamine",
+    "Budesonide MMX"
+   ],
+   "answer": 2,
+   "explain": "The FDA warns of MI, stroke, VTE, cancer and death with JAK inhibitors. Patients over 50, smokers, and those with CV or clot history should consider alternatives. (A: Not restricted by these factors.) (B: Not restricted by these factors.) (D: Not restricted by these factors.) (E: Not restricted by these factors.) Source: Ch 0337, Small Molecules; Table 337-9"
+  },
+  {
+   "q": "A 45-year-old woman has had extensive ulcerative colitis for 10 years. Surveillance colonoscopy finds flat low-grade dysplasia in a random biopsy. What do most experts recommend?",
+   "options": [
+    "Repeat colonoscopy in 5 years",
+    "Increase mesalamine dose",
+    "Start infliximab and repeat colonoscopy in 3 years",
+    "Colectomy",
+    "Segmental resection of the involved area only"
+   ],
+   "answer": 3,
+   "explain": "For flat low-grade dysplasia, most investigators recommend immediate colectomy. Flat high-grade dysplasia also warrants colectomy. (A: Inadequate.) (B: Inadequate.) (C: Inadequate.) (E: Inappropriate in UC.) Source: Ch 0337, Management of Dysplasia and Cancer"
+  },
+  {
+   "q": "A 67-year-old woman has chronic watery diarrhea for 4 months. She takes a PPI and an NSAID daily. Colonoscopy is grossly normal, and biopsies show a thickened subepithelial collagen band with intraepithelial lymphocytes. What is the diagnosis?",
+   "options": [
+    "Ulcerative colitis",
+    "Crohn's disease",
+    "Ischemic colitis",
+    "Diversion colitis",
+    "Collagenous (microscopic) colitis"
+   ],
+   "answer": 4,
+   "explain": "Collagenous colitis shows normal endoscopy and a subepithelial collagen band. Typical patients are older women, with risk factors including NSAIDs, PPIs, β-blockers and smoking. (A: Abnormal mucosa and different histology.) (B: Abnormal mucosa and different histology.) (C: Abnormal mucosa and different histology.) (D: Abnormal mucosa and different histology.) Source: Ch 0337, The Atypical Colitides"
+  },
+  {
+   "q": "A 34-year-old woman with known ileal Crohn's disease has fever to 39.5°C, a tender RLQ mass, and leukocytosis. CT shows a 5-cm rim-enhancing fluid collection adjacent to the terminal ileum. What is the most appropriate initial management?",
+   "options": [
+    "Start infliximab",
+    "High-dose IV glucocorticoids",
+    "Exclusive enteral nutrition alone",
+    "Antibiotics and CT-guided percutaneous drainage",
+    "Start upadacitinib"
+   ],
+   "answer": 3,
+   "explain": "Crohn's abscesses (10–30% of patients) are treated with CT-guided percutaneous drainage, and most later need resection. Systemic steroids increase abscess risk. (A: Don't start immunosuppression over an undrained abscess.) (B: Worsens abscess risk.) (C: Inadequate.) (E: Don't start immunosuppression over an undrained abscess.) Source: Ch 0337, Complications (CD)"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0338-irritable-bowel-syndrome",
+ "name": "Irritable Bowel Syndrome (Harrison Ch 338)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 338: Irritable Bowel Syndrome.",
+ "chapter": "Gastroenterology",
+ "flashcards": [
+  {
+   "front": "Rome IV criteria for IBS?",
+   "back": "Abdominal pain ≥1 day/week for 3 months + ≥2 of: related to defecation, change in frequency, change in form"
+  },
+  {
+   "front": "Duration requirement for IBS?",
+   "back": "Criteria met for 3 months with onset ≥6 months before diagnosis"
+  },
+  {
+   "front": "Painless diarrhea — IBS?",
+   "back": "No; pain is required"
+  },
+  {
+   "front": "IBS sex distribution?",
+   "back": "Women 2–3× (80% of severe IBS)"
+  },
+  {
+   "front": "IBS subtypes?",
+   "back": "IBS-C, IBS-D, IBS-M (unstable over time)"
+  },
+  {
+   "front": "Postinfectious IBS risk?",
+   "back": ">10% after infectious enteritis (4×)"
+  },
+  {
+   "front": "Alarm features against IBS?",
+   "back": "Older onset, progression, bleeding, weight loss, nocturnal diarrhea, diarrhea despite fasting"
+  },
+  {
+   "front": "Labs arguing against IBS?",
+   "back": "Anemia, ↑ESR, blood/WBC in stool, stool >200–300 mL/day"
+  },
+  {
+   "front": "Baseline tests in IBS-D?",
+   "back": "CBC, fecal calprotectin/lactoferrin or CRP, celiac serology"
+  },
+  {
+   "front": "When is colonoscopy indicated in suspected IBS?",
+   "back": "Alarm features, onset after 40, or failed therapy"
+  },
+  {
+   "front": "Biopsies in chronic diarrhea colonoscopy?",
+   "back": "Random biopsies for microscopic colitis"
+  },
+  {
+   "front": "Diarrhea with gas — test?",
+   "back": "Lactose hydrogen breath test or lactose-free trial"
+  },
+  {
+   "front": "Bloating — test for SIBO?",
+   "back": "Glucose hydrogen breath test"
+  },
+  {
+   "front": "Best dietary therapy for IBS?",
+   "back": "Low FODMAP diet (restrict 2–6 weeks, reintroduce, personalize)"
+  },
+  {
+   "front": "Contraindication to low FODMAP diet?",
+   "back": "Eating disorders / avoidant restrictive eating"
+  },
+  {
+   "front": "Fiber type for IBS?",
+   "back": "Soluble (psyllium), not insoluble (wheat bran)"
+  },
+  {
+   "front": "Antispasmodic timing?",
+   "back": "30 min before meals (dicyclomine)"
+  },
+  {
+   "front": "Antidepressant effective in all IBS subtypes?",
+   "back": "Low-dose tricyclic"
+  },
+  {
+   "front": "IBS-D antidiarrheals?",
+   "back": "Loperamide, diphenoxylate-atropine, cholestyramine"
+  },
+  {
+   "front": "Rifaximin in IBS?",
+   "back": "IBS-D: 550 mg tid × 14 days; retreat on relapse"
+  },
+  {
+   "front": "Eluxadoline contraindications?",
+   "back": "Prior cholecystectomy, heavy alcohol use, prior pancreatitis"
+  },
+  {
+   "front": "Alosetron use?",
+   "back": "Severe IBS-D in women"
+  },
+  {
+   "front": "Guanylate cyclase-C agonists for IBS-C?",
+   "back": "Linaclotide, plecanatide (diarrhea)"
+  },
+  {
+   "front": "Lubiprostone mechanism and side effect?",
+   "back": "Chloride channel activator; nausea"
+  },
+  {
+   "front": "Tenapanor mechanism?",
+   "back": "NHE3 inhibitor (IBS-C)"
+  },
+  {
+   "front": "Tegaserod restriction?",
+   "back": "Women <65 without ischemic CV disease, ≤1 CV risk factor"
+  },
+  {
+   "front": "PEG vs lactulose?",
+   "back": "PEG better for frequency and pain"
+  },
+  {
+   "front": "Laxative to avoid in renal failure?",
+   "back": "Magnesium hydroxide (hypermagnesemia)"
+  },
+  {
+   "front": "Frequent sodium phosphate risks?",
+   "back": "Hyperphosphatemia, hypocalcemia, hypokalemia"
+  },
+  {
+   "front": "Probiotics in IBS?",
+   "back": "No AGA recommendation (low-quality data)"
+  },
+  {
+   "front": "IBS severity distribution?",
+   "back": "Mild 70%, moderate 25%, severe 5%"
+  },
+  {
+   "front": "Endocrine causes of constipation mimicking IBS?",
+   "back": "Hypothyroidism, hypoparathyroidism"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 27-year-old woman has 8 months of crampy lower abdominal pain about twice a week. The pain improves after defecation and comes with looser, more frequent stools. She has no bleeding, weight loss or nocturnal symptoms. Exam is normal. Which evaluation is most appropriate?",
+   "options": [
+    "Colonoscopy with biopsies",
+    "CT abdomen and pelvis",
+    "CBC, fecal calprotectin (or CRP), and celiac serology",
+    "Small-bowel capsule endoscopy",
+    "No testing at all"
+   ],
+   "answer": 2,
+   "explain": "Typical IBS-D without alarm features needs minimal testing. Check a CBC, rule out IBD with fecal calprotectin or lactoferrin and/or CRP, and do celiac serology. (A: Not needed without alarm features.) (B: Not needed without alarm features.) (D: Not needed without alarm features.) (E: Basic tests are recommended in IBS-D.) Source: Ch 0338, Approach to the Patient"
+  },
+  {
+   "q": "Which feature argues most strongly against a diagnosis of IBS in a patient with chronic diarrhea?",
+   "options": [
+    "Bloating and passage of mucus",
+    "Diarrhea that persists during a 48-hour fast and wakes the patient at night",
+    "Symptoms worsening with stress",
+    "Pain relieved by defecation",
+    "Small-volume loose stools"
+   ],
+   "answer": 1,
+   "explain": "Nocturnal diarrhea and diarrhea persisting after a 48-hour fast argue against IBS and suggest organic or secretory disease. (A: Typical of IBS.) (C: Typical of IBS.) (D: Typical of IBS.) (E: Typical of IBS.) Source: Ch 0338, Approach to the Patient"
+  },
+  {
+   "q": "A 52-year-old man has 3 months of new-onset alternating diarrhea and constipation with crampy pain. He has no prior GI history and no screening colonoscopy. What is the most appropriate step?",
+   "options": [
+    "Colonoscopy",
+    "Reassurance and fiber",
+    "Low FODMAP diet trial",
+    "Start a TCA",
+    "Rifaximin"
+   ],
+   "answer": 0,
+   "explain": "New symptoms with onset after age 40 (or alarm features, or failed therapy) warrant colonoscopy. (B: Premature without colonoscopy.) (C: Premature without colonoscopy.) (D: Premature without colonoscopy.) (E: Premature without colonoscopy.) Source: Ch 0338, Approach to the Patient"
+  },
+  {
+   "q": "A 31-year-old woman with IBS-D has bloating and loose stools that worsen with onions, garlic, wheat and apples. Which dietary approach has the best evidence?",
+   "options": [
+    "High insoluble fiber (wheat bran)",
+    "Gluten-free diet regardless of celiac testing",
+    "Prebiotic supplementation",
+    "Low FODMAP diet: 2–6 week restriction, then reintroduction to find triggers",
+    "Permanent elimination of all fruits"
+   ],
+   "answer": 3,
+   "explain": "A low FODMAP diet is the most effective dietary intervention (50–80% respond), mainly for pain and bloating. It uses a restriction, reintroduction and personalization sequence. (A: Insoluble fiber isn't supported.) (B: Not evidence based without celiac disease.) (C: Prebiotics often worsen symptoms.) (E: Avoid nutritionally depleted diets.) Source: Ch 0338, Low FODMAP Diet"
+  },
+  {
+   "q": "A 36-year-old man with IBS-D and bloating hasn't responded to loperamide. Which therapy is FDA approved for IBS-D and can be repeated if symptoms relapse?",
+   "options": [
+    "Polyethylene glycol",
+    "Linaclotide",
+    "Lubiprostone",
+    "Rifaximin 550 mg three times daily for 14 days",
+    "Tegaserod"
+   ],
+   "answer": 3,
+   "explain": "Rifaximin is FDA approved for IBS-D. Responders who relapse are more likely to respond to retreatment. (A: For IBS-C.) (B: For IBS-C.) (C: For IBS-C.) (E: For IBS-C.) Source: Ch 0338, Antibiotics"
+  },
+  {
+   "q": "A 44-year-old woman with IBS-D drinks heavily and had a cholecystectomy 3 years ago. Her doctor is considering eluxadoline. What is the main concern?",
+   "options": [
+    "QT prolongation",
+    "Hyperkalemia",
+    "Pancreatitis",
+    "Agranulocytosis",
+    "Ischemic colitis"
+   ],
+   "answer": 2,
+   "explain": "Eluxadoline carries a small risk of pancreatitis. Avoid it after cholecystectomy, with significant alcohol use, or with prior pancreatitis. (A: Not the cited concern.) (B: Not the cited concern.) (D: Not the cited concern.) (E: Not the cited concern.) Source: Ch 0338, Treatment"
+  },
+  {
+   "q": "A 29-year-old woman with IBS-C has hard, infrequent stools and pain despite psyllium. Which agent is a guanylate cyclase-C agonist approved for IBS-C?",
+   "options": [
+    "Alosetron",
+    "Eluxadoline",
+    "Loperamide",
+    "Cholestyramine",
+    "Linaclotide"
+   ],
+   "answer": 4,
+   "explain": "Linaclotide and plecanatide activate GC-C, raising cGMP, CFTR-mediated secretion and transit. Diarrhea is the main side effect. (A: Used for diarrhea.) (B: Used for diarrhea.) (C: Used for diarrhea.) (D: Used for diarrhea.) Source: Ch 0338, Secretagogues"
+  },
+  {
+   "q": "A 40-year-old woman with mixed-type IBS has frequent, painful cramping despite dietary changes. Which agent improves pain across all IBS subtypes, independent of mood?",
+   "options": [
+    "Opioid analgesics",
+    "Probiotics",
+    "Simethicone",
+    "Prebiotics",
+    "Low-dose tricyclic antidepressant"
+   ],
+   "answer": 4,
+   "explain": "TCAs work in all IBS subtypes, at lower doses and faster than for depression. (A: Not appropriate.) (B: AGA makes no recommendation.) (C: Data are conflicting.) (D: Prebiotics may worsen symptoms.) Source: Ch 0338, Treatment (antidepressants)"
+  },
+  {
+   "q": "A 68-year-old man with IBS-C and stage 4 CKD needs a laxative. Which should be avoided?",
+   "options": [
+    "Polyethylene glycol",
+    "Psyllium",
+    "Magnesium hydroxide",
+    "Linaclotide",
+    "Lactulose"
+   ],
+   "answer": 2,
+   "explain": "Chronic magnesium hydroxide can cause severe hypermagnesemia with renal impairment. (A: Not cited as dangerous in CKD.) (B: Not cited as dangerous in CKD.) (D: Not cited as dangerous in CKD.) (E: Not cited as dangerous in CKD.) Source: Ch 0338, Osmotic Laxatives"
+  },
+  {
+   "q": "A 34-year-old woman has 1 year of chronic watery diarrhea, has had loperamide failure, and has an elevated tissue transglutaminase IgA. What is the next step?",
+   "options": [
+    "Diagnose IBS-D and start rifaximin",
+    "Small-bowel biopsy by upper endoscopy to evaluate for celiac disease",
+    "Start eluxadoline",
+    "Low FODMAP diet only",
+    "Reassurance"
+   ],
+   "answer": 1,
+   "explain": "Celiac serology is part of the IBS-D workup. A positive result points to celiac disease, which must be pursued (confirmatory evaluation) before attributing symptoms to IBS. (A: Misses celiac disease.) (C: Misses celiac disease.) (D: Misses celiac disease.) (E: Misses celiac disease.) Source: Ch 0338, Approach to the Patient"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0339-diverticular-disease-and-common-anorectal-disorders",
+ "name": "Diverticular Disease and Common Anorectal Disorders (Harrison Ch 339)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 339: Diverticular Disease and Common Anorectal Disorders.",
+ "chapter": "Gastroenterology",
+ "flashcards": [
+  {
+   "front": "Diverticulosis prevalence over 60?",
+   "back": "About half"
+  },
+  {
+   "front": "Diverticula type and location in the West?",
+   "back": "Pseudodiverticula, sigmoid; rectum spared"
+  },
+  {
+   "front": "Diverticula location in Asian populations?",
+   "back": "Right colon/cecum (70%)"
+  },
+  {
+   "front": "Risk factors for diverticular disease?",
+   "back": "NSAIDs, aspirin, steroids, opioids, smoking, sedentary lifestyle"
+  },
+  {
+   "front": "Most common cause of hematochezia over 60?",
+   "back": "Diverticular bleeding"
+  },
+  {
+   "front": "Diverticular bleeding natural history?",
+   "back": "Usually stops spontaneously; 25% lifetime rebleed"
+  },
+  {
+   "front": "Ongoing diverticular bleed in stable patient?",
+   "back": "Angiography with superselective coil embolization"
+  },
+  {
+   "front": "Unlocalized massive lower GI bleed needing surgery?",
+   "back": "Subtotal colectomy"
+  },
+  {
+   "front": "Diverticulitis presentation?",
+   "back": "Fever, anorexia, LLQ pain, obstipation"
+  },
+  {
+   "front": "Diverticulitis imaging?",
+   "back": "Contrast CT abdomen/pelvis (wall >4 mm, fat stranding)"
+  },
+  {
+   "front": "Complications of diverticulitis?",
+   "back": "Abscess 16%, perforation 10%, stricture 5%, fistula 2%"
+  },
+  {
+   "front": "Colovesical fistula symptom?",
+   "back": "Pneumaturia"
+  },
+  {
+   "front": "Hinchey III vs IV?",
+   "back": "III purulent peritonitis; IV fecal peritonitis"
+  },
+  {
+   "front": "Antibiotics in uncomplicated diverticulitis?",
+   "back": "Not routinely needed in immunocompetent patients"
+  },
+  {
+   "front": "When to give antibiotics for diverticulitis?",
+   "back": "Immunocompromise, complicated disease, extensive inflammation, ASA III–IV, >5 d symptoms, ↑CRP/WBC"
+  },
+  {
+   "front": "Diverticulitis antibiotic regimen?",
+   "back": "3rd-gen cephalosporin (or cipro) + metronidazole, or amox-clav; ~5 days; oral = IV"
+  },
+  {
+   "front": "Diverticular abscess >3 cm with wall?",
+   "back": "CT-guided percutaneous drainage + antibiotics"
+  },
+  {
+   "front": "Contraindications to percutaneous abscess drainage?",
+   "back": "No access, pneumoperitoneum, fecal peritonitis"
+  },
+  {
+   "front": "Fecal peritonitis from diverticulitis?",
+   "back": "Hartmann procedure; no anastomosis"
+  },
+  {
+   "front": "Colonoscopy after diverticulitis?",
+   "back": "~6 weeks after first episode or complicated disease"
+  },
+  {
+   "front": "Nuts and popcorn in diverticulosis?",
+   "back": "No need to avoid (linked to lower recurrence)"
+  },
+  {
+   "front": "Elective colectomy after 2 uncomplicated attacks?",
+   "back": "Not mandatory; medical therapy can continue"
+  },
+  {
+   "front": "High perforation-risk groups in recurrent diverticulitis?",
+   "back": "Immunosuppressed, CKD, collagen-vascular disease (5×)"
+  },
+  {
+   "front": "Distal resection margin in sigmoid colectomy?",
+   "back": "Rectosigmoid (retained sigmoid doubles recurrence)"
+  },
+  {
+   "front": "Child with rectal prolapse — test?",
+   "back": "Sweat chloride (CF in 20%)"
+  },
+  {
+   "front": "Full-thickness prolapse vs hemorrhoidal prolapse?",
+   "back": "Circumferential folds vs radial grooves"
+  },
+  {
+   "front": "Rectal prolapse definitive treatment?",
+   "back": "Surgery: abdominal rectopexy (lower recurrence) or perineal (frail)"
+  },
+  {
+   "front": "Most common cause of fecal incontinence in women?",
+   "back": "Obstetric sphincter injury"
+  },
+  {
+   "front": "Absent anal wink?",
+   "back": "Neurogenic (S1) dysfunction"
+  },
+  {
+   "front": "Initial treatment for fecal incontinence?",
+   "back": "Biofeedback + stool bulking agents"
+  },
+  {
+   "front": "Sacral nerve stimulation indication?",
+   "back": "≥2 frank incontinence episodes per week"
+  },
+  {
+   "front": "Internal vs external hemorrhoids?",
+   "back": "Internal above dentate line (painless); external below (painful if thrombosed)"
+  },
+  {
+   "front": "Hemorrhoid bleeding with anemia?",
+   "back": "Rule out colorectal neoplasia"
+  },
+  {
+   "front": "Grade III hemorrhoids?",
+   "back": "Manual reduction → rubber band ligation or hemorrhoidectomy"
+  },
+  {
+   "front": "Grade IV hemorrhoids?",
+   "back": "Irreducible → hemorrhoidectomy"
+  },
+  {
+   "front": "Thrombosed external hemorrhoid <48 h?",
+   "back": "Excision with clot extraction"
+  },
+  {
+   "front": "Contraindications to hemorrhoid procedures?",
+   "back": "Immunocompromise, active proctitis"
+  },
+  {
+   "front": "Anorectal abscess treatment?",
+   "back": "Drainage (OR if diabetic/immunocompromised); antibiotics only for cellulitis/immunocompromise"
+  },
+  {
+   "front": "Recurrent perianal abscesses — consider?",
+   "back": "Diabetes, HIV, hematologic disease, Crohn's"
+  },
+  {
+   "front": "Fraction of abscesses forming fistulas?",
+   "back": "30–40%"
+  },
+  {
+   "front": "Goodsall's rule?",
+   "back": "Posterior external opening → posterior midline internal opening; anterior → radial"
+  },
+  {
+   "front": "Imaging for complex anal fistula?",
+   "back": "MRI"
+  },
+  {
+   "front": "Low vs high anal fistula treatment?",
+   "back": "Low: fistulotomy; high: seton then flap/LIFT"
+  },
+  {
+   "front": "Anal fissure location?",
+   "back": "Posterior midline (anterior less often)"
+  },
+  {
+   "front": "Lateral anal fissure?",
+   "back": "Evaluate for Crohn's, TB, syphilis, HIV, cancer"
+  },
+  {
+   "front": "Chronic fissure signs?",
+   "back": "Sentinel tag, hypertrophied papilla, exposed internal sphincter fibers"
+  },
+  {
+   "front": "Chronic anal fissure first-line?",
+   "back": "Topical nifedipine or botulinum toxin"
+  },
+  {
+   "front": "Lateral internal sphincterotomy downside?",
+   "back": "Incontinence (especially women)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 54-year-old healthy man has 2 days of LLQ pain, a temperature of 38.0°C, and a WBC count of 12,500/µL. CT shows sigmoid diverticula with wall thickening and pericolic fat stranding, with no abscess or free air. He tolerates oral fluids and has good support at home. What is the most appropriate management?",
+   "options": [
+    "Admit for IV piperacillin-tazobactam",
+    "Urgent sigmoid colectomy",
+    "Outpatient management with a clear/limited diet and analgesia; antibiotics aren't routinely required",
+    "Colonoscopy now",
+    "CT-guided drainage"
+   ],
+   "answer": 2,
+   "explain": "In immunocompetent patients with uncomplicated diverticulitis, antibiotics don't shorten recovery or reduce complications or recurrence. Outpatient care after ED observation is reasonable. (A: Not required.) (B: Not indicated.) (D: Colonoscopy comes ~6 weeks later.) (E: No abscess.) Source: Ch 0339, Medical Management of Diverticular Disease"
+  },
+  {
+   "q": "A 62-year-old woman has diverticulitis complicated by a 6-cm pericolic abscess with a well-defined wall. There's no free air and she is hemodynamically stable. What is the most appropriate next step?",
+   "options": [
+    "Antibiotics with CT-guided percutaneous drainage",
+    "Emergent Hartmann procedure",
+    "Antibiotics alone, discharge",
+    "Laparoscopic lavage",
+    "Colonoscopy to evaluate the abscess"
+   ],
+   "answer": 0,
+   "explain": "Abscesses >3 cm with a well-defined wall are drained percutaneously under CT along with antibiotics. Elective resection follows. (B: Reserved for failure or generalized peritonitis.) (C: Inadequate for this size.) (D: For Hinchey III.) (E: Contraindicated acutely.) Source: Ch 0339, Surgical Management (Hinchey Ib/II)"
+  },
+  {
+   "q": "A 70-year-old man on warfarin has painless, large-volume hematochezia. After resuscitation he is stable but continues to bleed. CT angiography shows active extravasation in the descending colon. What is the best next step?",
+   "options": [
+    "Total colectomy",
+    "Observation only",
+    "Upper endoscopy only",
+    "Barium enema",
+    "Mesenteric angiography with superselective coil embolization"
+   ],
+   "answer": 4,
+   "explain": "In a stable patient with ongoing diverticular bleeding, angiography with superselective coil embolization stops bleeding in 80% with <10% ischemia. (A: Surgery is for refractory or unstable patients.) (B: She's still bleeding.) (C: Doesn't localize a colonic source.) (D: Not therapeutic.) Source: Ch 0339, Diverticular Bleeding"
+  },
+  {
+   "q": "A 58-year-old man recovered from his first episode of uncomplicated sigmoid diverticulitis 6 weeks ago. He has never had a colonoscopy. What is recommended?",
+   "options": [
+    "Elective sigmoid colectomy",
+    "Colonoscopy",
+    "Lifelong antibiotics",
+    "Avoid nuts and popcorn",
+    "CT every 6 months"
+   ],
+   "answer": 1,
+   "explain": "Colonoscopy is recommended about 6 weeks after a first episode of diverticulitis. (A: Not required after one uncomplicated attack.) (C: Not indicated.) (D: The nut-avoidance advice is anecdotal; higher intake is linked to lower recurrence.) (E: Not indicated.) Source: Ch 0339, Colonoscopy; Medical Management"
+  },
+  {
+   "q": "A 66-year-old man has acute abdominal pain, diffuse peritonitis and free air. At laparotomy he has feculent peritonitis from a perforated sigmoid diverticulum (Hinchey IV). Which procedure is most appropriate?",
+   "options": [
+    "Resection with primary anastomosis without diversion",
+    "Laparoscopic lavage alone",
+    "Hartmann procedure (sigmoid resection with end colostomy)",
+    "Percutaneous drainage",
+    "Antibiotics alone"
+   ],
+   "answer": 2,
+   "explain": "With fecal peritonitis (Hinchey IV), no anastomosis should be attempted. Hartmann procedure (or washout with diversion) is used. (A: Contraindicated.) (B: Inadequate.) (D: Inadequate.) (E: Inadequate.) Source: Ch 0339, Surgical Management; Table 339-4"
+  },
+  {
+   "q": "A 3-year-old boy has recurrent rectal prolapse and poor weight gain. Which test should be done?",
+   "options": [
+    "Barium enema",
+    "Thyroid function only",
+    "Colonoscopy",
+    "Anorectal manometry",
+    "Sweat chloride test"
+   ],
+   "answer": 4,
+   "explain": "About 20% of children with rectal prolapse have cystic fibrosis. All children with prolapse need a sweat chloride test. (A: Not the priority test.) (B: Not the priority test.) (C: Not the priority test.) (D: Not the priority test.) Source: Ch 0339, Rectal Prolapse"
+  },
+  {
+   "q": "A 45-year-old man has severe, tearing anal pain with every bowel movement for 2 months, with a streak of blood on the paper. Exam shows a posterior midline fissure with a sentinel skin tag. Fiber and sitz baths haven't helped. What is the most appropriate next step?",
+   "options": [
+    "Lateral internal sphincterotomy as first-line",
+    "Topical nifedipine (or botulinum toxin injection)",
+    "Rubber band ligation",
+    "Incision and drainage",
+    "Oral antibiotics"
+   ],
+   "answer": 1,
+   "explain": "Chronic fissures (>6 weeks, sentinel tag) are treated first with topical nifedipine or botulinum toxin to lower sphincter tone (>80% heal). Sphincterotomy is reserved for failures. (A: Reserved for failures (incontinence risk).) (C: For hemorrhoids.) (D: For abscesses.) (E: Not indicated.) Source: Ch 0339, Anal Fissure"
+  },
+  {
+   "q": "A 31-year-old man has an anal fissure in the lateral position, along with weight loss and intermittent diarrhea. What is the most appropriate next step?",
+   "options": [
+    "Evaluate for Crohn's disease and other secondary causes (e.g., TB, syphilis, HIV, malignancy)",
+    "Topical nitroglycerin and reassurance",
+    "Lateral internal sphincterotomy",
+    "Hemorrhoidectomy",
+    "Fiber only"
+   ],
+   "answer": 0,
+   "explain": "A fissure that isn't posterior or anterior should prompt evaluation for Crohn's disease, TB, syphilis, HIV or malignancy. (B: Misses the underlying disease.) (C: Misses the underlying disease.) (D: Misses the underlying disease.) (E: Misses the underlying disease.) Source: Ch 0339, Anal Fissure"
+  },
+  {
+   "q": "A 38-year-old woman has painless bright red blood on the toilet paper and tissue that protrudes with defecation and must be pushed back in. Anoscopy confirms internal hemorrhoids. What is the appropriate treatment for this grade?",
+   "options": [
+    "Emergency hemorrhoidectomy",
+    "Sclerotherapy only",
+    "Topical nifedipine",
+    "Rubber band ligation (with fiber)",
+    "Lateral sphincterotomy"
+   ],
+   "answer": 3,
+   "explain": "Grade III internal hemorrhoids (prolapse needing manual reduction) are treated with fiber plus rubber band ligation, or hemorrhoidectomy. (A: Emergency surgery has more complications.) (B: For grades I–II.) (C: For fissures.) (E: For fissures.) Source: Ch 0339, Table 339-6"
+  },
+  {
+   "q": "A 52-year-old man with poorly controlled diabetes has a large, fluctuant, tender perianal mass and fever. What is the most appropriate management?",
+   "options": [
+    "Oral antibiotics and sitz baths",
+    "Office needle aspiration",
+    "Incision and drainage in the operating room under anesthesia",
+    "Seton placement and fistulotomy at once",
+    "MRI and observation"
+   ],
+   "answer": 2,
+   "explain": "Drainage is the standard. In diabetic or immunocompromised patients, drain in the OR because of the necrotizing infection risk. Antibiotics alone are inadequate. (A: Antibiotics alone are inadequate.) (B: Aspiration is inadequate.) (D: Fistula surgery isn't done acutely.) (E: Delays drainage.) Source: Ch 0339, Anorectal Abscess"
+  },
+  {
+   "q": "A 46-year-old woman has persistent drainage from a perianal opening 1 month after drainage of an abscess. Exam under anesthesia finds a transsphincteric fistula involving more than one-third of the sphincter. What is the most appropriate approach?",
+   "options": [
+    "Primary fistulotomy dividing the sphincter",
+    "Antibiotics alone",
+    "Observation; it will close spontaneously",
+    "Seton placement, followed by a sphincter-sparing procedure (advancement flap or LIFT)",
+    "Diverting colostomy"
+   ],
+   "answer": 3,
+   "explain": "Start with a seton. High transsphincteric fistulas then get sphincter-sparing repair (advancement flap, LIFT, glue) to avoid incontinence. (A: Fistulotomy is for intersphincteric or low fistulas.) (B: Inadequate.) (C: Inadequate.) (E: Excessive.) Source: Ch 0339, Fistula in Ano"
+  },
+  {
+   "q": "A 61-year-old multiparous woman has passive fecal incontinence. Endoanal ultrasound shows an anterior sphincter defect. Which intervention should be part of the initial management for all patients with fecal incontinence?",
+   "options": [
+    "Biofeedback (with stool-bulking agents)",
+    "Overlapping sphincteroplasty immediately",
+    "Colostomy",
+    "Sacral nerve stimulation as first step",
+    "Stem cell injection"
+   ],
+   "answer": 0,
+   "explain": "Biofeedback is risk-free and helps most patients, so it should be part of the initial plan for everyone, along with stool bulking. (B: Sphincteroplasty fails in 50% by 5 years and isn't first.) (C: Not initial.) (D: For refractory cases with ≥2 episodes per week.) (E: Investigational.) Source: Ch 0339, Fecal Incontinence"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0341-acute-intestinal-obstruction",
+ "name": "Acute Intestinal Obstruction (Harrison Ch 341)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 341: Acute Intestinal Obstruction.",
+ "chapter": "Gastroenterology",
+ "flashcards": [
+  {
+   "front": "Most common cause of small bowel obstruction?",
+   "back": "Postoperative adhesions (>50%)"
+  },
+  {
+   "front": "Most common cause of large bowel obstruction?",
+   "back": "Colorectal cancer (~2/3), then diverticulitis"
+  },
+  {
+   "front": "Most common carcinomatosis source causing SBO?",
+   "back": "Ovarian cancer"
+  },
+  {
+   "front": "Hernia type increased after Roux-en-Y bypass?",
+   "back": "Internal hernia"
+  },
+  {
+   "front": "Mortality of strangulated obstruction if operated >24–30 h?",
+   "back": "Triples (from ~8%)"
+  },
+  {
+   "front": "Electrolyte pattern with obstruction vomiting?",
+   "back": "Hypokalemic hypochloremic metabolic alkalosis"
+  },
+  {
+   "front": "Closed-loop obstruction causes?",
+   "back": "Volvulus, hernia; highest strangulation risk"
+  },
+  {
+   "front": "Cecal diameter with perforation risk?",
+   "back": ">10–12 cm (closed loop with competent ileocecal valve)"
+  },
+  {
+   "front": "Proximal vs distal SBO presentation?",
+   "back": "Proximal: early profuse vomiting, little distention; distal: distention, feculent vomiting"
+  },
+  {
+   "front": "Bowel sounds: SBO vs ileus?",
+   "back": "SBO high-pitched early, hypoactive later; ileus hypoactive from the start"
+  },
+  {
+   "front": "Signs of strangulation?",
+   "back": "Fever, tachycardia, localized peritonitis, pain out of proportion, leukocytosis, acidosis"
+  },
+  {
+   "front": "Lab test that reliably detects strangulation?",
+   "back": "None"
+  },
+  {
+   "front": "SBO plain film?",
+   "back": "Dilated loops >2.5 cm, air-fluid levels (staircase), little colonic gas"
+  },
+  {
+   "front": "Coffee bean sign?",
+   "back": "Sigmoid volvulus"
+  },
+  {
+   "front": "CT accuracy for closed-loop obstruction?",
+   "back": "Only ~60%"
+  },
+  {
+   "front": "Late CT signs of bowel necrosis?",
+   "back": "Pneumatosis, mesenteric venous gas, pneumoperitoneum"
+  },
+  {
+   "front": "Water-soluble contrast in cecum within 24 h?",
+   "back": "Predicts nonoperative resolution (~95%)"
+  },
+  {
+   "front": "Oral barium with possible obstruction?",
+   "back": "Never"
+  },
+  {
+   "front": "Initial SBO management?",
+   "back": "IV fluids, electrolytes, NG decompression, Foley, serial exams"
+  },
+  {
+   "front": "Proportion of SBO resolving nonoperatively?",
+   "back": "60–80% of selected cases"
+  },
+  {
+   "front": "Indications for SBO surgery?",
+   "back": "Complete obstruction, strangulation/closed loop, peritonitis, deterioration"
+  },
+  {
+   "front": "Electrolyte causes of ileus?",
+   "back": "Hypokalemia, hypomagnesemia, hyponatremia, uremia, hyperglycemia"
+  },
+  {
+   "front": "Drugs causing ileus?",
+   "back": "Opioids, anticholinergics, TCAs, haloperidol, antihistamines"
+  },
+  {
+   "front": "Peripheral μ-opioid antagonists for post-op ileus?",
+   "back": "Alvimopan, methylnaltrexone"
+  },
+  {
+   "front": "Ogilvie syndrome treatment?",
+   "back": "Exclude mechanical obstruction → IV neostigmine (cardiac monitoring, atropine ready)"
+  },
+  {
+   "front": "Sigmoid volvulus treatment?",
+   "back": "Endoscopic decompression, then elective resection"
+  },
+  {
+   "front": "Cecal volvulus treatment?",
+   "back": "Surgery"
+  },
+  {
+   "front": "Sigmoid volvulus risk factors?",
+   "back": "Elderly, institutionalized, psychotropics, chronic constipation"
+  },
+  {
+   "front": "Adult intussusception?",
+   "back": "Lead point (polyp/tumor) → primary resection"
+  },
+  {
+   "front": "Gallstone ileus treatment?",
+   "back": "Enterolithotomy; don't address gallbladder emergently"
+  },
+  {
+   "front": "Usual site of gallstone ileus?",
+   "back": "Ileum (via cholecystoduodenal fistula)"
+  },
+  {
+   "front": "Malignant colonic obstruction option?",
+   "back": "Stent (palliation or bridge to surgery)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 64-year-old woman with a prior hysterectomy has 24 hours of colicky periumbilical pain, distention and bilious vomiting, with no flatus for 12 hours. She is afebrile with mild diffuse tenderness and no peritoneal signs. X-ray shows dilated small-bowel loops with air-fluid levels and little colonic gas. What is the most appropriate initial management?",
+   "options": [
+    "Immediate laparotomy",
+    "IV fluids, electrolyte repletion, NG decompression and serial exams",
+    "Oral barium follow-through",
+    "Colonoscopy",
+    "Neostigmine"
+   ],
+   "answer": 1,
+   "explain": "Simple partial adhesive SBO without strangulation is first managed with fluids, electrolyte correction, NG decompression and serial exams. About 60–80% of selected cases resolve. (A: Surgery is for complete obstruction or strangulation.) (C: Never give oral barium with possible obstruction.) (D: Not indicated.) (E: For Ogilvie syndrome.) Source: Ch 0341, Treatment; Intraoperative Strategies"
+  },
+  {
+   "q": "The patient in Question 1 develops a fever of 38.8°C, a heart rate of 124, focal tenderness with guarding, a WBC of 19,000/µL with bandemia, and a rising lactate. What is the most appropriate next step?",
+   "options": [
+    "Continue NG decompression for 48 more hours",
+    "Water-soluble contrast challenge",
+    "Start alvimopan",
+    "Repeat x-ray in 12 hours",
+    "Urgent surgical exploration"
+   ],
+   "answer": 4,
+   "explain": "Fever, tachycardia, localized peritonitis, leukocytosis with immature forms and acidosis suggest strangulation. Mortality triples when surgery is delayed past 24–30 hours. (A: Delays surgery.) (B: Delays surgery.) (C: Delays surgery.) (D: Delays surgery.) Source: Ch 0341, Epidemiology; History and Physical; Laboratory"
+  },
+  {
+   "q": "An 82-year-old nursing home resident on antipsychotics with chronic constipation has acute massive abdominal distention, pain and obstipation. X-ray shows a large, inverted U-shaped \"coffee bean\" loop arising from the pelvis. There are no peritoneal signs. What is the most appropriate initial treatment?",
+   "options": [
+    "Endoscopic (sigmoidoscopic) decompression, followed by elective resection",
+    "Neostigmine IV",
+    "Emergent right hemicolectomy",
+    "Barium enema reduction",
+    "Observation with laxatives"
+   ],
+   "answer": 0,
+   "explain": "Sigmoid volvulus (elderly, institutionalized, psychotropics, coffee-bean sign) is decompressed endoscopically, and definitive correction is then scheduled electively. (B: For pseudo-obstruction.) (C: Wrong segment; surgery is for cecal volvulus.) (D: Barium isn't used.) (E: Delays treatment.) Source: Ch 0341, Volvulus"
+  },
+  {
+   "q": "A 70-year-old man is on day 4 after hip replacement and receiving opioids. He has marked colonic distention (cecum 11 cm) without mechanical obstruction on CT, and electrolytes have been corrected. What is the most appropriate pharmacologic therapy?",
+   "options": [
+    "Metoclopramide",
+    "Erythromycin",
+    "IV neostigmine with cardiac monitoring and atropine available",
+    "Loperamide",
+    "Oral barium"
+   ],
+   "answer": 2,
+   "explain": "For acute colonic pseudo-obstruction (Ogilvie), once mechanical obstruction is excluded, IV neostigmine is the most common therapy. It requires cardiac monitoring with atropine available. (A: Not the cited therapy.) (B: Not the cited therapy.) (D: Worsens dysmotility.) (E: Contraindicated.) Source: Ch 0341, Colonic Pseudo-Obstruction"
+  },
+  {
+   "q": "A 76-year-old woman has intermittent SBO symptoms. CT shows pneumobilia and an obstructing radiopaque mass in the distal ileum. What is the most appropriate operation?",
+   "options": [
+    "Enterolithotomy, without addressing the gallbladder emergently",
+    "Cholecystectomy with fistula repair and enterolithotomy at once",
+    "Right hemicolectomy",
+    "ERCP",
+    "Lithotripsy"
+   ],
+   "answer": 0,
+   "explain": "Gallstone ileus (stone through a cholecystoduodenal fistula, often lodging in the ileum) is treated by enterolithotomy. Addressing the gallbladder during urgent surgery isn't recommended. (B: Not recommended urgently.) (C: Not indicated.) (D: Not indicated.) (E: Not indicated.) Source: Ch 0341, Adult Intussusception and Gallstone Ileus"
+  },
+  {
+   "q": "A 55-year-old woman with a history of SBO is being evaluated for possible obstruction. Which study should never be given orally while obstruction is still possible?",
+   "options": [
+    "Water-soluble contrast (Gastrografin)",
+    "Barium",
+    "IV contrast for CT",
+    "Ultrasound gel",
+    "Oral water"
+   ],
+   "answer": 1,
+   "explain": "Oral barium should never be given until obstruction is excluded. It can form concretions and makes later CT or angiography uninterpretable. (A: Water-soluble contrast is used diagnostically and therapeutically.) (C: Acceptable.) (D: Acceptable.) (E: Acceptable.) Source: Ch 0341, Laboratory and Imaging Studies"
+  },
+  {
+   "q": "A 79-year-old man has 1 week of progressive distention and obstipation. CT shows a dilated colon to the sigmoid with a cecal diameter of 13 cm and an obstructing sigmoid mass. Why is this particularly urgent?",
+   "options": [
+    "Incompetent ileocecal valve decompresses the colon into the small bowel",
+    "Sigmoid masses don't cause ischemia",
+    "A competent ileocecal valve creates a closed loop, with cecal perforation risk above 10–12 cm",
+    "Colon cancer obstruction is always partial",
+    "Hypokalemia is the main risk"
+   ],
+   "answer": 2,
+   "explain": "Distal colonic obstruction with a competent ileocecal valve creates a closed loop. The cecum dilates and risks ischemic perforation, especially when larger than 10–12 cm. (A: Wrong.) (B: Wrong.) (D: Wrong.) (E: Wrong.) Source: Ch 0341, Pathophysiology"
+  },
+  {
+   "q": "A 47-year-old woman with known adhesive SBO is being managed nonoperatively. Water-soluble oral contrast given 8 hours ago is now seen in the cecum. What does this indicate?",
+   "options": [
+    "Need for urgent laparotomy",
+    "Closed-loop obstruction",
+    "Strangulation",
+    "High likelihood of resolution with nonoperative management",
+    "Need for barium follow-through"
+   ],
+   "answer": 3,
+   "explain": "Water-soluble contrast reaching the cecum within 4–24 hours predicts improvement with about 95% sensitivity and specificity. (A: The opposite.) (B: The opposite.) (C: The opposite.) (E: Barium is contraindicated.) Source: Ch 0341, Laboratory and Imaging Studies"
+  },
+  {
+   "q": "A 58-year-old man with severe hypokalemia (2.6 mEq/L) and hypomagnesemia after diuretic overuse has abdominal distention, hypoactive bowel sounds from the start, minimal colicky pain, and continued passage of some flatus. CT shows diffuse small- and large-bowel dilation without a transition point. What is the most likely diagnosis?",
+   "options": [
+    "Adhesive SBO",
+    "Sigmoid volvulus",
+    "Strangulated hernia",
+    "Gallstone ileus",
+    "Ileus from electrolyte abnormalities"
+   ],
+   "answer": 4,
+   "explain": "Ileus (functional obstruction) has hypoactive bowel sounds from the outset, little colicky pain and ongoing flatus. Hypokalemia and hypomagnesemia are classic causes. (A: Mechanical obstruction has a transition point.) (B: Mechanical obstruction has a transition point.) (C: Mechanical obstruction has a transition point.) (D: Mechanical obstruction has a transition point.) Source: Ch 0341, Table 341-3; History and Physical"
+  },
+  {
+   "q": "A 44-year-old woman with prior Roux-en-Y gastric bypass has intermittent severe abdominal pain and vomiting. Which cause of obstruction is particularly increased after this surgery?",
+   "options": [
+    "Carcinomatosis",
+    "Sigmoid volvulus",
+    "Gallstone ileus",
+    "Internal hernia",
+    "Meckel diverticulum"
+   ],
+   "answer": 3,
+   "explain": "Laparoscopic or open Roux-en-Y gastric bypass increases the risk of internal herniation. (A: Not specifically linked to bypass.) (B: Not specifically linked to bypass.) (C: Not specifically linked to bypass.) (E: Not specifically linked to bypass.) Source: Ch 0341, Epidemiology"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0342-acute-appendicitis-and-peritonitis",
+ "name": "Acute Appendicitis and Peritonitis (Harrison Ch 342)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 342: Acute Appendicitis and Peritonitis.",
+ "chapter": "Gastroenterology",
+ "flashcards": [
+  {
+   "front": "Peak age of appendicitis?",
+   "back": "10–19 years"
+  },
+  {
+   "front": "Perforation risk groups?",
+   "back": "<5 and >65 years"
+  },
+  {
+   "front": "Classic appendicitis pain sequence?",
+   "back": "Periumbilical → RLQ (McBurney) over 12–24 h"
+  },
+  {
+   "front": "Nausea timing: appendicitis vs gastroenteritis?",
+   "back": "Appendicitis: after pain; gastroenteritis: before"
+  },
+  {
+   "front": "Symptom whose absence questions appendicitis?",
+   "back": "Anorexia"
+  },
+  {
+   "front": "Fever frequency in simple appendicitis?",
+   "back": "10–20%; >38.3°C suggests complication"
+  },
+  {
+   "front": "Rovsing's sign?",
+   "back": "LLQ palpation → RLQ pain"
+  },
+  {
+   "front": "Obturator sign?",
+   "back": "Pain with internal hip rotation → pelvic appendix"
+  },
+  {
+   "front": "Psoas sign?",
+   "back": "Pain with right hip extension → retrocecal appendix"
+  },
+  {
+   "front": "Pelvic appendicitis symptoms?",
+   "back": "Dysuria, frequency, diarrhea, tenesmus; rectal tenderness"
+  },
+  {
+   "front": "Perforation near appendiceal base?",
+   "back": "Suspect another process (e.g., tumor)"
+  },
+  {
+   "front": "Pylephlebitis?",
+   "back": "Septic portal vein thrombosis with liver abscesses after perforation"
+  },
+  {
+   "front": "Leukocytosis in appendicitis?",
+   "back": "Mild–moderate in ~70%; left shift >95%"
+  },
+  {
+   "front": "Mandatory test in women with RLQ pain?",
+   "back": "Pregnancy test"
+  },
+  {
+   "front": "UA findings in appendicitis?",
+   "back": "Sterile pyuria/hematuria possible (adjacent ureter/bladder)"
+  },
+  {
+   "front": "Appendicitis US accuracy?",
+   "back": "Sensitivity ~0.86, specificity ~0.81 (operator dependent)"
+  },
+  {
+   "front": "Appendicitis CT accuracy?",
+   "back": "Sensitivity ≥0.94, specificity ≥0.95"
+  },
+  {
+   "front": "CT findings of appendicitis?",
+   "back": "Diameter >6 mm, wall thickening, non-filling lumen, stranding"
+  },
+  {
+   "front": "Nonvisualized appendix on imaging?",
+   "back": "Doesn't exclude appendicitis"
+  },
+  {
+   "front": "Uncertain appendicitis diagnosis?",
+   "back": "Observe and re-examine over 6–8 h; CT"
+  },
+  {
+   "front": "Analgesia in suspected appendicitis?",
+   "back": "Acceptable after initial exam"
+  },
+  {
+   "front": "Appendiceal abscess management?",
+   "back": "IV antibiotics + percutaneous drainage; interval appendectomy 6–12 weeks"
+  },
+  {
+   "front": "Fetal mortality with perforated appendicitis?",
+   "back": "~4× higher (5% → 20%)"
+  },
+  {
+   "front": "Appendix location in pregnancy?",
+   "back": "Displaced upward toward right flank/RUQ"
+  },
+  {
+   "front": "Fever/leukocytosis beyond post-op day 5?",
+   "back": "Intra-abdominal abscess"
+  },
+  {
+   "front": "Mortality perforated vs nonperforated appendicitis?",
+   "back": "~3% (up to 15% elderly) vs 0.1–0.5%"
+  },
+  {
+   "front": "Secondary vs primary peritonitis?",
+   "back": "Secondary: perforated viscus; primary: no source (ascites)"
+  },
+  {
+   "front": "Most common sources of secondary peritonitis?",
+   "back": "Appendix, diverticula, peptic ulcer"
+  },
+  {
+   "front": "Causes of aseptic peritonitis?",
+   "back": "Gastric juice, bile, pancreatic enzymes, blood, urine; FMF, SLE, porphyria"
+  },
+  {
+   "front": "Peritonitis with ascites in stable patient?",
+   "back": "Diagnostic paracentesis"
+  },
+  {
+   "front": "Free air with peritonitis?",
+   "back": "Surgical emergency"
+  },
+  {
+   "front": "Peritonitis mortality in elderly/immunocompromised?",
+   "back": ">40%"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 19-year-old man had vague periumbilical pain yesterday that has moved to the right lower quadrant, followed by anorexia and one episode of vomiting. Temperature is 37.8°C, with tenderness at McBurney's point and pain in the RLQ when the LLQ is palpated. WBC is 14,000/µL with a left shift. What is the most appropriate management?",
+   "options": [
+    "Discharge with antiemetics",
+    "Colonoscopy",
+    "Oral antibiotics and outpatient follow-up in 2 weeks",
+    "Barium enema",
+    "Surgical consultation for appendectomy (laparoscopic) after fluid resuscitation"
+   ],
+   "answer": 4,
+   "explain": "Classic appendicitis (migration of pain to the RLQ, anorexia, vomiting after pain, Rovsing's sign, left shift) warrants appendectomy, usually laparoscopic, after correcting fluids and electrolytes. (A: Dangerous.) (B: Not indicated.) (C: Dangerous.) (D: Not indicated.) Source: Ch 0342, Clinical Manifestations; Treatment"
+  },
+  {
+   "q": "A 25-year-old woman has RLQ pain and nausea. Before any imaging or surgical decision, which test is mandatory?",
+   "options": [
+    "Serum lipase only",
+    "Urine or serum pregnancy test",
+    "Stool culture",
+    "Abdominal x-ray",
+    "CA-125"
+   ],
+   "answer": 1,
+   "explain": "Every woman of childbearing age needs a pregnancy test. Ectopic pregnancy is a key mimic. (A: Not sufficient alone.) (C: Not mandatory.) (D: Not mandatory.) (E: Not mandatory.) Source: Ch 0342, Laboratory Testing"
+  },
+  {
+   "q": "A 28-year-old woman at 24 weeks' gestation has nausea and right-sided abdominal pain that is located higher than usual, near the right flank. Which statement is most accurate?",
+   "options": [
+    "Appendicitis is rare in pregnancy",
+    "CT with contrast is the required first test",
+    "Appendectomy should be delayed until after delivery",
+    "Perforation raises fetal mortality about fourfold, and ultrasound can aid early diagnosis",
+    "Pain location is always at McBurney's point"
+   ],
+   "answer": 3,
+   "explain": "Appendicitis is the most common extrauterine surgical emergency in pregnancy. The appendix shifts upward, and perforation increases fetal mortality from 5% to 20%. Ultrasound helps early diagnosis. (A: It's the most common extrauterine surgical emergency.) (B: Ultrasound is preferred first.) (C: Delay risks perforation.) (E: The appendix shifts upward.) Source: Ch 0342, Special Patient Populations"
+  },
+  {
+   "q": "A 40-year-old man has had RLQ pain for 6 days, a temperature of 38.5°C, and a tender RLQ mass. CT shows a 5-cm periappendiceal abscess. He is stable. What is the most appropriate management?",
+   "options": [
+    "Immediate appendectomy",
+    "Discharge on oral antibiotics",
+    "Colonoscopy now",
+    "Observation without antibiotics",
+    "Broad-spectrum IV antibiotics and percutaneous drainage, with interval appendectomy at 6–12 weeks"
+   ],
+   "answer": 4,
+   "explain": "A phlegmon or abscess (especially >3 cm) is managed with broad-spectrum antibiotics, percutaneous drainage, fluids and bowel rest. Interval appendectomy follows at 6–12 weeks. (A: Harder with active inflammation.) (B: Inadequate.) (C: Not now.) (D: Inadequate.) Source: Ch 0342, Treatment"
+  },
+  {
+   "q": "A 22-year-old woman has 12 hours of RLQ pain. Exam is equivocal, WBC is 10,800/µL, and ultrasound doesn't visualize the appendix. Which statement is correct?",
+   "options": [
+    "Nonvisualization of the appendix rules out appendicitis",
+    "A normal WBC rules out appendicitis",
+    "CT can be obtained when the diagnosis is uncertain, without increasing perforation risk",
+    "Pain medication must be withheld until surgery",
+    "A plain film is the most useful next test"
+   ],
+   "answer": 2,
+   "explain": "CT (sensitivity ≥0.94, specificity ≥0.95) is useful when the diagnosis is uncertain, and delaying surgery to get it doesn't increase perforation risk. (A: Nonvisualization doesn't exclude appendicitis.) (B: Leukocytosis is absent in about 30%.) (D: Analgesia is appropriate after the initial exam.) (E: Plain films are rarely helpful.) Source: Ch 0342, Imaging; Treatment"
+  },
+  {
+   "q": "A 31-year-old man reports nausea and vomiting that began before mild diffuse crampy pain, plus watery diarrhea, after his roommate had the same illness. Which feature best argues against appendicitis?",
+   "options": [
+    "Nausea and vomiting preceding the onset of pain",
+    "RLQ tenderness",
+    "Mild leukocytosis",
+    "Anorexia",
+    "Low-grade fever"
+   ],
+   "answer": 0,
+   "explain": "In appendicitis, nausea and vomiting follow the onset of pain. Nausea first suggests gastroenteritis. (B: Consistent with appendicitis.) (C: Consistent with appendicitis.) (D: Consistent with appendicitis.) (E: Consistent with appendicitis.) Source: Ch 0342, Clinical Manifestations"
+  },
+  {
+   "q": "Which physical sign suggests a retrocecal appendix?",
+   "options": [
+    "Rovsing's sign",
+    "Obturator sign",
+    "Murphy's sign",
+    "Iliopsoas sign (pain on right hip extension)",
+    "Cullen's sign"
+   ],
+   "answer": 3,
+   "explain": "Iliopsoas sign (pain on extending the right hip) suggests a retrocecal appendix. (A: Rovsing's sign is LLQ pressure causing RLQ pain.) (B: Obturator sign suggests a pelvic appendix.) (C: Murphy's sign is gallbladder.) (E: Cullen's sign is retroperitoneal hemorrhage.) Source: Ch 0342, Table 342-4"
+  },
+  {
+   "q": "A 68-year-old man had a laparoscopic appendectomy for perforated appendicitis. On postoperative day 6 he still has fever and leukocytosis. What is the most likely complication?",
+   "options": [
+    "Intra-abdominal abscess",
+    "Normal postoperative course",
+    "Pulmonary embolism as the only consideration",
+    "Drug fever only",
+    "Recurrent appendicitis"
+   ],
+   "answer": 0,
+   "explain": "Fever and leukocytosis are the most common postoperative findings. Persistence beyond 5 days suggests an intra-abdominal abscess. (B: Persistence beyond 5 days isn't normal.) (C: Abscess must be considered first.) (D: Abscess must be considered first.) (E: The appendix was removed.) Source: Ch 0342, Treatment"
+  },
+  {
+   "q": "A 58-year-old man with cirrhosis and ascites has fever and diffuse abdominal tenderness, with no free air. What is the most appropriate diagnostic step?",
+   "options": [
+    "Immediate laparotomy",
+    "Diagnostic paracentesis with cell count, protein, LDH and culture",
+    "Colonoscopy",
+    "Barium enema",
+    "Observation"
+   ],
+   "answer": 1,
+   "explain": "Over 90% of spontaneous bacterial peritonitis occurs with ascites. In stable patients with ascites, diagnostic paracentesis (protein, LDH, cell count) is indicated. (A: There's no free air.) (C: Not indicated.) (D: Not indicated.) (E: Not appropriate.) Source: Ch 0342, Acute Peritonitis"
+  },
+  {
+   "q": "A 47-year-old man has sudden severe generalized abdominal pain, board-like rigidity, tachycardia and hypotension. Upright x-ray shows free air under the diaphragm. What is the most appropriate management?",
+   "options": [
+    "Paracentesis",
+    "Outpatient antibiotics",
+    "Resuscitation, broad-spectrum antibiotics and urgent surgical source control",
+    "Repeat x-ray in 24 hours",
+    "Colonoscopy"
+   ],
+   "answer": 2,
+   "explain": "Secondary peritonitis from a perforated viscus (free air) is a surgical emergency. Treat with resuscitation, antibiotics and surgical correction. (A: Not appropriate.) (B: Not appropriate.) (D: Delays treatment.) (E: Not appropriate.) Source: Ch 0342, Acute Peritonitis"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0350-acute-viral-hepatitis",
+ "name": "Acute Viral Hepatitis (Harrison Ch 350)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 350: Acute Viral Hepatitis.",
+ "chapter": "Gastroenterology",
+ "flashcards": [
+  {
+   "front": "Hepatitis viruses spread fecal-orally?",
+   "back": "HAV and HEV"
+  },
+  {
+   "front": "Only DNA hepatitis virus?",
+   "back": "HBV"
+  },
+  {
+   "front": "HDV requirement?",
+   "back": "HBsAg (HBV helper function)"
+  },
+  {
+   "front": "Chronicity after acute HBV in adults vs neonates?",
+   "back": "Adults 1–10% (95–99% self-limited); neonates ~90%"
+  },
+  {
+   "front": "Chronicity after acute HCV?",
+   "back": "~85%"
+  },
+  {
+   "front": "Hepatitis with high fulminant risk in pregnancy?",
+   "back": "Hepatitis E (10–20%)"
+  },
+  {
+   "front": "Mean incubation HAV / HBV / HCV / HEV?",
+   "back": "~30 d / 60–90 d / ~50 d / ~40 d"
+  },
+  {
+   "front": "Prodrome before jaundice?",
+   "back": "Anorexia, nausea, altered taste/smell, malaise, arthralgias; dark urine 1–5 d before"
+  },
+  {
+   "front": "Most important prognostic lab in acute hepatitis?",
+   "back": "Prothrombin time"
+  },
+  {
+   "front": "Do aminotransferase levels predict severity?",
+   "back": "No"
+  },
+  {
+   "front": "Five tests for acute hepatitis?",
+   "back": "HBsAg, IgM anti-HAV, IgM anti-HBc, anti-HCV, HCV RNA"
+  },
+  {
+   "front": "Acute HAV marker?",
+   "back": "IgM anti-HAV"
+  },
+  {
+   "front": "Acute HBV markers?",
+   "back": "HBsAg + IgM anti-HBc"
+  },
+  {
+   "front": "HBV window period marker?",
+   "back": "IgM anti-HBc alone"
+  },
+  {
+   "front": "Chronic HBV markers?",
+   "back": "HBsAg >6 months + IgG anti-HBc"
+  },
+  {
+   "front": "Markers of HBV replication/infectivity?",
+   "back": "HBeAg and HBV DNA"
+  },
+  {
+   "front": "Anti-HBs only?",
+   "back": "Vaccinated"
+  },
+  {
+   "front": "Anti-HBs + IgG anti-HBc?",
+   "back": "Recovered from infection"
+  },
+  {
+   "front": "Gold standard for HCV diagnosis?",
+   "back": "HCV RNA"
+  },
+  {
+   "front": "Anti-HCV positive, RNA negative?",
+   "back": "Cleared infection (no protection from reinfection)"
+  },
+  {
+   "front": "HDV co-infection vs superinfection serology?",
+   "back": "Co-infection: IgM anti-HBc; superinfection: IgG anti-HBc"
+  },
+  {
+   "front": "HDV superinfection course?",
+   "back": "Severe, becomes chronic, accelerates cirrhosis"
+  },
+  {
+   "front": "Negative HBV serology and HDV?",
+   "back": "Excludes HDV"
+  },
+  {
+   "front": "Cause of false-positive IgM anti-HAV/anti-HBc?",
+   "back": "High-titer rheumatoid factor"
+  },
+  {
+   "front": "HBV perinatal transmission by maternal HBeAg?",
+   "back": "90% if HBeAg+; 10–15% if anti-HBe+"
+  },
+  {
+   "front": "Breastfeeding with maternal HBV or HCV?",
+   "back": "Allowed"
+  },
+  {
+   "front": "Current HBV screening recommendation?",
+   "back": "Universal adult screening (CDC 2023)"
+  },
+  {
+   "front": "Current HCV screening recommendation?",
+   "back": "All adults 18–79 once, plus every pregnancy"
+  },
+  {
+   "front": "HBV testing before which therapies?",
+   "back": "Chemotherapy/immunosuppression, anti-TNF, rituximab"
+  },
+  {
+   "front": "HEV transmission in the West?",
+   "back": "Undercooked pork (zoonotic, genotypes 3/4)"
+  },
+  {
+   "front": "HBV serum sickness–like prodrome?",
+   "back": "Arthritis, rash, angioedema, low complement (5–10%)"
+  },
+  {
+   "front": "HBV extrahepatic diseases?",
+   "back": "Polyarteritis nodosa, membranous GN, cryoglobulinemia"
+  },
+  {
+   "front": "HCV extrahepatic diseases?",
+   "back": "Cryoglobulinemia, porphyria cutanea tarda, lichen planus, lymphoma"
+  },
+  {
+   "front": "Most common viral cause of fulminant hepatitis?",
+   "back": "HBV (>50%, often with HDV)"
+  },
+  {
+   "front": "Signs of fulminant hepatic failure?",
+   "back": "Encephalopathy, shrinking liver, rising bilirubin/PT with falling ALT"
+  },
+  {
+   "front": "Chronic HBV after acute illness defined by?",
+   "back": "HBsAg >6 months (HBeAg >3 months)"
+  },
+  {
+   "front": "Factors accelerating HCV progression?",
+   "back": "Alcohol, HIV, older age at infection, steatosis, HBV co-infection"
+  },
+  {
+   "front": "Gianotti-Crosti syndrome?",
+   "back": "Childhood HBV: papular acrodermatitis"
+  },
+  {
+   "front": "Alcohol hepatitis vs viral by aminotransferases?",
+   "back": "Alcohol: AST/ALT rarely >400 (usually <200)"
+  },
+  {
+   "front": "Glucocorticoids in acute viral hepatitis?",
+   "back": "No value; may increase HBV chronicity"
+  },
+  {
+   "front": "Antivirals in acute HBV?",
+   "back": "Only fulminant or protracted (>4 wk): entecavir/tenofovir"
+  },
+  {
+   "front": "Treatment of acute HCV?",
+   "back": "Start full 8–12-week DAA course immediately"
+  },
+  {
+   "front": "Ribavirin in pregnancy (HEV)?",
+   "back": "Contraindicated (teratogenic)"
+  },
+  {
+   "front": "Chronic HEV in transplant recipients?",
+   "back": "Reduce immunosuppression ± ribavirin"
+  },
+  {
+   "front": "Hepatitis A postexposure prophylaxis?",
+   "back": "Vaccine within 14 d (≥12 months); IG if <12 months or contraindicated"
+  },
+  {
+   "front": "HAV PEP in immunocompromised or chronic liver disease?",
+   "back": "Vaccine + IG"
+  },
+  {
+   "front": "Who doesn't need HAV PEP?",
+   "back": "Casual contacts (office, school)"
+  },
+  {
+   "front": "Hepatitis B birth dose timing?",
+   "back": "Within 12 hours"
+  },
+  {
+   "front": "Infant of HBsAg+ mother?",
+   "back": "HBIG + vaccine within 12 h"
+  },
+  {
+   "front": "Maternal HBV DNA threshold for tenofovir?",
+   "back": ">2 × 10^5 IU/mL (third trimester)"
+  },
+  {
+   "front": "HBV needlestick PEP in unvaccinated?",
+   "back": "HBIG 0.06 mL/kg + vaccine series"
+  },
+  {
+   "front": "Universal adult HBV vaccination ages?",
+   "back": "19–59 (≥60 if at risk)"
+  },
+  {
+   "front": "Two-dose HBV vaccine?",
+   "back": "Heplisav-B"
+  },
+  {
+   "front": "HBV boosters?",
+   "back": "Only dialysis (anti-HBs <10) or immunosuppressed"
+  },
+  {
+   "front": "Post-vaccination anti-HBs testing?",
+   "back": "Adults yes; infants no"
+  },
+  {
+   "front": "HCV prophylaxis?",
+   "back": "No vaccine; IG ineffective"
+  },
+  {
+   "front": "HCV sexual transmission in monogamous couples?",
+   "back": "~1%; barrier precautions not required"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 28-year-old man has 5 days of malaise, nausea and dark urine, then jaundice. ALT is 2400 U/L. Serology shows HBsAg positive, IgM anti-HBc positive, HBeAg positive and anti-HBs negative. What is the diagnosis?",
+   "options": [
+    "Chronic hepatitis B with high infectivity",
+    "Acute hepatitis B",
+    "Resolved hepatitis B",
+    "Vaccine immunity",
+    "HBeAg-negative chronic hepatitis B"
+   ],
+   "answer": 1,
+   "explain": "HBsAg with IgM anti-HBc indicates acute hepatitis B. HBeAg is invariably present early in acute infection, indicating high infectivity. (A: Chronic infection has IgG anti-HBc.) (C: Recovery means anti-HBs present and HBsAg absent.) (D: Vaccine immunity shows anti-HBs only.) (E: HBeAg is positive here.) Source: Ch 0350, Table 350-5; Laboratory Features"
+  },
+  {
+   "q": "A 34-year-old woman recovering from acute hepatitis has negative HBsAg, negative anti-HBs, and positive IgM anti-HBc. What is the most likely interpretation?",
+   "options": [
+    "Acute hepatitis B in the \"window period\"",
+    "Prior vaccination",
+    "Chronic inactive carrier",
+    "False-positive due to rheumatoid factor in all cases",
+    "Hepatitis D superinfection"
+   ],
+   "answer": 0,
+   "explain": "IgM anti-HBc alone, with HBsAg cleared and anti-HBs not yet detectable, is the \"window\" of acute hepatitis B. (B: Vaccine produces anti-HBs only.) (C: A carrier has HBsAg or IgG anti-HBc.) (D: Rheumatoid factor can cause false positives, but not \"in all cases.\") (E: Requires HBsAg.) Source: Ch 0350, Table 350-5"
+  },
+  {
+   "q": "A health care worker has HBsAg negative, anti-HBs positive, and anti-HBc negative. What does this indicate?",
+   "options": [
+    "Recovery from natural infection",
+    "Window period",
+    "Chronic infection",
+    "Immunity from vaccination",
+    "Occult HBV infection"
+   ],
+   "answer": 3,
+   "explain": "Anti-HBs is the only marker produced by HBsAg vaccine. Natural infection also produces anti-HBc. (A: Natural recovery includes anti-HBc.) (B: Window period has IgM anti-HBc.) (C: Chronic infection has HBsAg.) (E: Not suggested.) Source: Ch 0350, Table 350-5; Laboratory Features"
+  },
+  {
+   "q": "A 41-year-old man with known chronic hepatitis B (stable for years) has an abrupt severe hepatitis flare after a stay in a Mediterranean country, where he injected drugs. HBsAg is positive, IgG anti-HBc is positive, IgM anti-HBc is negative, and anti-HDV is positive. What is the diagnosis?",
+   "options": [
+    "HBV/HDV co-infection",
+    "Acute hepatitis A",
+    "Precore mutant",
+    "Resolution of hepatitis B",
+    "HDV superinfection of chronic HBV, likely to become chronic and progressive"
+   ],
+   "answer": 4,
+   "explain": "Anti-HDV with IgG (not IgM) anti-HBc indicates HDV superinfection of chronic HBV. It's typically severe, invariably becomes chronic, and accelerates cirrhosis. (A: Co-infection shows IgM anti-HBc.) (B: Serology doesn't support it.) (C: Doesn't explain anti-HDV.) (D: HBsAg persists.) Source: Ch 0350, Laboratory Features (HDV); Complications"
+  },
+  {
+   "q": "A 30-year-old nurse sustains a needlestick from a patient with chronic hepatitis C. Six weeks later her ALT is elevated and HCV RNA is detectable. What is the recommended management?",
+   "options": [
+    "Wait 6 months for spontaneous clearance before considering treatment",
+    "Immune globulin",
+    "Glucocorticoids",
+    "Start a full 8- to 12-week course of a first-line DAA regimen now",
+    "Interferon monotherapy"
+   ],
+   "answer": 3,
+   "explain": "With 95–100% effective DAAs, waiting for spontaneous clearance is no longer advised. Treat acute HCV with a full 8–12-week first-line course; needlestick seroconverters are a key group. (A: Waiting is no longer advised.) (B: IG is ineffective for HCV.) (C: Steroids are useless.) (E: Outdated.) Source: Ch 0350, Treatment: Acute Viral Hepatitis"
+  },
+  {
+   "q": "A pregnant woman at 32 weeks has chronic hepatitis B with HBeAg positive and HBV DNA of 8 × 10⁷ IU/mL. Besides HBIG and vaccine for the newborn within 12 hours of birth, what is recommended?",
+   "options": [
+    "Tenofovir during the third trimester",
+    "Cesarean delivery to prevent transmission",
+    "Avoid breastfeeding",
+    "Interferon therapy during pregnancy",
+    "No additional measures"
+   ],
+   "answer": 0,
+   "explain": "For mothers with HBV DNA >2 × 10⁵ IU/mL, a third-trimester nucleoside analogue (tenofovir) further reduces perinatal transmission on top of HBIG plus vaccine within 12 hours. (B: Not recommended in the chapter.) (C: Breastfeeding isn't contraindicated.) (D: Not recommended in pregnancy.) (E: Additional measures are indicated.) Source: Ch 0350, Prophylaxis (Hepatitis B); Epidemiology"
+  },
+  {
+   "q": "A 25-year-old unvaccinated man's roommate (same household) was just diagnosed with acute hepatitis A. He is healthy, and the exposure was 5 days ago. What is the recommended postexposure prophylaxis?",
+   "options": [
+    "No prophylaxis",
+    "Immune globulin only",
+    "Hepatitis A vaccine",
+    "Hepatitis B vaccine",
+    "Ribavirin"
+   ],
+   "answer": 2,
+   "explain": "Since 2020, hepatitis A vaccine (not IG) is recommended for postexposure prophylaxis in persons aged ≥12 months. Give it as soon as possible within 14 days for close contacts. (A: Close contacts need prophylaxis.) (B: IG is reserved for infants <12 months, vaccine contraindications, or added for immunocompromise or chronic liver disease.) (D: Not indicated.) (E: Not indicated.) Source: Ch 0350, Prophylaxis (Hepatitis A)"
+  },
+  {
+   "q": "A 26-year-old woman at 30 weeks' gestation who recently returned from rural India develops jaundice, encephalopathy and an INR of 3.1. HAV, HBV and HCV serologies are negative. Which virus is most likely, and what is the key therapeutic caveat?",
+   "options": [
+    "Hepatitis A; give immune globulin",
+    "Hepatitis E; ribavirin is contraindicated in pregnancy",
+    "Hepatitis C; start DAAs immediately",
+    "Hepatitis D; give HBIG",
+    "CMV; start ganciclovir"
+   ],
+   "answer": 1,
+   "explain": "Hepatitis E (waterborne, endemic in India) causes fulminant hepatitis in up to 10–20% of pregnant women. Ribavirin, reported for severe HEV, is teratogenic and contraindicated in pregnancy. (A: Serology is negative and the picture fits HEV.) (C: Serology is negative.) (D: Requires HBV.) (E: Less consistent.) Source: Ch 0350, Prognosis; Treatment"
+  },
+  {
+   "q": "A 52-year-old man has acute icteric hepatitis B. On day 30 his INR is 1.1, bilirubin is falling, and he feels better. Which therapy is indicated?",
+   "options": [
+    "Prednisone to speed recovery",
+    "Entecavir",
+    "Supportive care only, with follow-up to confirm HBsAg clearance",
+    "Liver transplant evaluation",
+    "Pegylated interferon"
+   ],
+   "answer": 2,
+   "explain": "Acute hepatitis B in healthy adults resolves in ~99%. Antivirals are reserved for fulminant or protracted (>4 weeks) severe disease, and steroids are harmful. Confirm HBsAg clearance. (A: Steroids may increase chronicity.) (B: Not indicated for mild disease.) (D: Not indicated.) (E: Not indicated.) Source: Ch 0350, Treatment; Complications"
+  },
+  {
+   "q": "A 45-year-old man has jaundice, an AST of 280 U/L and an ALT of 120 U/L, with heavy daily alcohol use for 10 years. Which feature best distinguishes this from acute viral hepatitis?",
+   "options": [
+    "Jaundice",
+    "Elevated bilirubin",
+    "Hepatomegaly",
+    "Fever",
+    "Aminotransferases rarely exceeding 400 IU/L, with heavy drinking history"
+   ],
+   "answer": 4,
+   "explain": "In alcohol-associated hepatitis, aminotransferases are usually not much above 200 and almost always below 400 IU/L, with heavy drinking (≥40 g/d women, ≥60 g/d men for ≥6 months). (A: Shared by both.) (B: Shared by both.) (C: Shared by both.) (D: Shared by both.) Source: Ch 0350, Differential Diagnosis"
+  },
+  {
+   "q": "An unvaccinated 35-year-old man sustains a needlestick from an HBsAg-positive patient. What is the recommended postexposure prophylaxis?",
+   "options": [
+    "Hepatitis B immune globulin (0.06 mL/kg) plus a full hepatitis B vaccine series",
+    "Vaccine series only, starting in 1 month",
+    "Tenofovir for 28 days only",
+    "Immune globulin (standard IG) only",
+    "No prophylaxis; test in 6 months"
+   ],
+   "answer": 0,
+   "explain": "For percutaneous exposure to HBsAg-positive blood in an unvaccinated person, give HBIG 0.06 mL/kg as soon as possible plus a full vaccine series starting within a week. (B: Delayed and lacks HBIG.) (C: Not the recommendation.) (D: Standard IG efficacy is unproven.) (E: Prophylaxis is indicated.) Source: Ch 0350, Prophylaxis (Hepatitis B)"
+  },
+  {
+   "q": "A 22-year-old woman's husband has chronic hepatitis C. They're monogamous. She asks about preventing sexual transmission. What is the most appropriate advice?",
+   "options": [
+    "Condoms at every encounter are mandatory",
+    "She should receive hepatitis C vaccine",
+    "She should take immune globulin",
+    "Sexual transmission in stable monogamous couples is rare (~1%), and barrier precautions aren't required; avoid sharing razors and toothbrushes",
+    "Avoid all intimate contact"
+   ],
+   "answer": 3,
+   "explain": "Sexual transmission of HCV between monogamous partners is about 1%, and barrier precautions aren't recommended. Avoid sharing razors, toothbrushes and nail clippers. (A: Condoms are for multiple partners or STIs.) (B: There is no HCV vaccine.) (C: IG is ineffective.) (E: Unnecessary.) Source: Ch 0350, Prophylaxis (Hepatitis C); Epidemiology"
+  },
+  {
+   "q": "A 58-year-old man with acute hepatitis B develops confusion. His liver is shrinking on serial exams, bilirubin is rising, and INR has climbed to 4.0 while ALT is falling. What is the most important step?",
+   "options": [
+    "High-dose glucocorticoids",
+    "Plasmapheresis as definitive therapy",
+    "Outpatient follow-up",
+    "Hepatitis A vaccine",
+    "ICU care with nucleoside analogue (entecavir or tenofovir) and urgent transfer for liver transplant evaluation"
+   ],
+   "answer": 4,
+   "explain": "A shrinking liver, rising bilirubin and PT with falling ALT, and encephalopathy indicate fulminant hepatic failure. Give intensive support, an oral nucleoside analogue for HBV, and refer for transplant. (A: Steroids are ineffective.) (B: Plasmapheresis is unproven.) (C: Unsafe.) (D: Irrelevant.) Source: Ch 0350, Complications; Treatment"
+  },
+  {
+   "q": "A 48-year-old man has anti-HCV positive with undetectable HCV RNA on two occasions. He has never been treated. What is the interpretation?",
+   "options": [
+    "Active chronic hepatitis C",
+    "Spontaneously cleared hepatitis C, not protected against reinfection",
+    "Acute hepatitis C requiring treatment",
+    "Vaccine immunity",
+    "HCV infection in the window period"
+   ],
+   "answer": 1,
+   "explain": "Anti-HCV without HCV RNA means spontaneous or treatment-induced recovery. Antibody doesn't protect against reinfection. (A: Requires RNA.) (C: Requires RNA.) (D: There is no vaccine.) (E: RNA appears before antibody.) Source: Ch 0350, Laboratory Features"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0352-chronic-hepatitis",
+ "name": "Chronic Hepatitis (Harrison Ch 352)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 352: Chronic Hepatitis.",
+ "chapter": "Gastroenterology",
+ "flashcards": [
+  {
+   "front": "Grade vs stage in chronic hepatitis?",
+   "back": "Grade = necroinflammation; stage = fibrosis (F4 cirrhosis)"
+  },
+  {
+   "front": "Most important risk factor for HBV cirrhosis/HCC?",
+   "back": "HBV DNA level"
+  },
+  {
+   "front": "Inactive HBV carrier definition?",
+   "back": "HBsAg+, HBeAg−/anti-HBe+, DNA ≤10^3 IU/mL, normal ALT"
+  },
+  {
+   "front": "Immune-tolerant HBV phase?",
+   "back": "HBeAg+, very high DNA, normal ALT, minimal injury (young, perinatal)"
+  },
+  {
+   "front": "HBeAg-negative chronic hepatitis B?",
+   "back": "Precore/core-promoter mutant: lower DNA, flares, progression"
+  },
+  {
+   "front": "Autoantibodies/hyperglobulinemia in chronic HBV?",
+   "back": "Absent (vs AIH)"
+  },
+  {
+   "front": "HBeAg+ treatment threshold (AASLD)?",
+   "back": "DNA >2×10^4 IU/mL and ALT >2× ULN"
+  },
+  {
+   "front": "HBeAg− treatment threshold (AASLD)?",
+   "back": "DNA >2×10^3 IU/mL and ALT >2× ULN"
+  },
+  {
+   "front": "Gray-zone HBV factors favoring treatment?",
+   "back": "Age >40, family hx cirrhosis/HCC, extrahepatic disease, significant fibrosis, prior treatment"
+  },
+  {
+   "front": "HBV with compensated cirrhosis?",
+   "back": "Treat if DNA detectable regardless of ALT; indefinitely"
+  },
+  {
+   "front": "First-line HBV drugs?",
+   "back": "Entecavir, tenofovir (TDF/TAF), PEG-IFN"
+  },
+  {
+   "front": "Entecavir in HIV/HBV?",
+   "back": "Never monotherapy (selects HIV resistance)"
+  },
+  {
+   "front": "Entecavir in lamivudine-resistant HBV?",
+   "back": "Not preferred (resistance) → tenofovir"
+  },
+  {
+   "front": "TDF toxicities?",
+   "back": "Proximal tubulopathy, phosphate wasting, ↓bone density"
+  },
+  {
+   "front": "When TAF over TDF?",
+   "back": "CrCl <50–60, osteoporosis, renal risk, age >60"
+  },
+  {
+   "front": "PEG-IFN contraindications in HBV?",
+   "back": "Cirrhosis/decompensation, transplant, immunosuppression, pregnancy"
+  },
+  {
+   "front": "When to stop oral therapy in HBeAg+ HBV?",
+   "back": "12 months after HBeAg seroconversion (noncirrhotic)"
+  },
+  {
+   "front": "Duration in HBeAg− HBV?",
+   "back": "Indefinite (until HBsAg loss)"
+  },
+  {
+   "front": "HBV drug of choice in pregnancy?",
+   "back": "Tenofovir"
+  },
+  {
+   "front": "HBV reactivation prevention before chemo?",
+   "back": "Screen HBsAg/anti-HBc; prophylaxis if HBsAg+"
+  },
+  {
+   "front": "HBsAg−/anti-HBc+ needing prophylaxis?",
+   "back": "Rituximab/B-cell depletion or stem cell transplant"
+  },
+  {
+   "front": "Highest-risk drugs for HBV reactivation?",
+   "back": "B-cell depleting agents, anthracyclines, moderate/high-dose steroids ≥4 wk"
+  },
+  {
+   "front": "Duration of prophylaxis after rituximab?",
+   "back": "12 months"
+  },
+  {
+   "front": "Prevent HBV recurrence after liver transplant?",
+   "back": "Short HBIG + lifelong entecavir/tenofovir"
+  },
+  {
+   "front": "Chronic HDV therapy?",
+   "back": "PEG-IFN; bulevirtide (EU)"
+  },
+  {
+   "front": "HCV chronicity and cirrhosis rate?",
+   "back": "~85% chronic; ~20–25% cirrhosis at 20 years"
+  },
+  {
+   "front": "Most important factor in HCV progression?",
+   "back": "Duration of infection (plus alcohol, age, HIV, obesity)"
+  },
+  {
+   "front": "Does HCV RNA level predict progression?",
+   "back": "No"
+  },
+  {
+   "front": "HCC rate in HCV cirrhosis?",
+   "back": "1–4% per year"
+  },
+  {
+   "front": "HCV-associated cryoglobulinemia complications?",
+   "back": "Vasculitis, MPGN, B-cell lymphoma"
+  },
+  {
+   "front": "Who should receive HCV treatment?",
+   "back": "Anyone with detectable HCV RNA (except short life expectancy)"
+  },
+  {
+   "front": "SVR12?",
+   "back": "Undetectable HCV RNA 12 weeks after therapy = cure"
+  },
+  {
+   "front": "Pre-DAA workup?",
+   "back": "HCV RNA, genotype, renal function, HBsAg/anti-HBc, HIV, fibrosis stage"
+  },
+  {
+   "front": "Why test HBV before DAAs?",
+   "back": "HBV reactivation during HCV therapy"
+  },
+  {
+   "front": "Simplified HCV regimens?",
+   "back": "Sofosbuvir-velpatasvir 12 wk or glecaprevir-pibrentasvir 8 wk"
+  },
+  {
+   "front": "HCV DAAs contraindicated in decompensated cirrhosis?",
+   "back": "Protease inhibitors (glecaprevir, grazoprevir, voxilaprevir)"
+  },
+  {
+   "front": "HCV regimen in decompensated cirrhosis?",
+   "back": "Sofosbuvir + NS5A (velpatasvir/ledipasvir) ± ribavirin"
+  },
+  {
+   "front": "Sofosbuvir interaction?",
+   "back": "Amiodarone (± β-blocker) → severe bradycardia"
+  },
+  {
+   "front": "HCV retreatment after DAA failure?",
+   "back": "Sofosbuvir-velpatasvir-voxilaprevir 12 wk"
+  },
+  {
+   "front": "Ribavirin toxicities?",
+   "back": "Hemolytic anemia, teratogenicity"
+  },
+  {
+   "front": "Follow-up after SVR with cirrhosis?",
+   "back": "HCC ultrasound every 6 months"
+  },
+  {
+   "front": "Active injection drug use and HCV treatment?",
+   "back": "Not a contraindication"
+  },
+  {
+   "front": "AIH demographics?",
+   "back": "Women ~75%; bimodal (<30, >60)"
+  },
+  {
+   "front": "Type 1 AIH antibodies?",
+   "back": "ANA (homogeneous) + anti-smooth muscle; anti-SLA (worse)"
+  },
+  {
+   "front": "Type 2 AIH antibody?",
+   "back": "Anti-LKM1 (CYP2D6); children, Mediterranean"
+  },
+  {
+   "front": "Hallmark lab in AIH?",
+   "back": "Polyclonal hypergammaglobulinemia (↑IgG)"
+  },
+  {
+   "front": "AIH biopsy?",
+   "back": "Interface hepatitis with plasma cells, rosettes"
+  },
+  {
+   "front": "Drug trigger for AIH?",
+   "back": "Minocycline"
+  },
+  {
+   "front": "AIH initial treatment?",
+   "back": "Prednisone, then add azathioprine (steroid-sparing)"
+  },
+  {
+   "front": "Budesonide in AIH?",
+   "back": "Mild disease without cirrhosis"
+  },
+  {
+   "front": "AIH response definition?",
+   "back": ">50% ALT reduction by 4 weeks"
+  },
+  {
+   "front": "AIH therapy duration?",
+   "back": "≥24 months after biochemical remission; relapse ≥50–80% after stopping"
+  },
+  {
+   "front": "AIH poor prognostic signs?",
+   "back": "Multilobular collapse; bilirubin not improving after 2 weeks → transplant evaluation"
+  },
+  {
+   "front": "Second-line AIH agents?",
+   "back": "MMF, 6-MP; refractory: tacrolimus, rituximab"
+  },
+  {
+   "front": "Chronic hepatitis in adolescent — exclude?",
+   "back": "Wilson disease (ceruloplasmin, copper)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 36-year-old man has had HBsAg positive for 2 years. He is HBeAg positive, HBV DNA is 6 × 10⁶ IU/mL, ALT is 3 times the upper limit of normal, and elastography shows moderate fibrosis without cirrhosis. What is the most appropriate management?",
+   "options": [
+    "Observation with ALT every 6 months",
+    "Lamivudine",
+    "Entecavir or tenofovir",
+    "Hepatitis B immune globulin",
+    "Liver transplant referral"
+   ],
+   "answer": 2,
+   "explain": "HBeAg-positive chronic hepatitis B with DNA >2 × 10⁴ IU/mL and ALT >2× ULN meets treatment criteria. First-line oral agents are entecavir and tenofovir, which are potent with a high barrier to resistance. (A: Treatment is indicated.) (B: Lamivudine has high resistance.) (D: Not therapy for chronic hepatitis B.) (E: Premature.) Source: Ch 0352, Table 352-4; Treatment of Chronic Hepatitis B"
+  },
+  {
+   "q": "A 29-year-old woman from Vietnam has HBsAg positive, HBeAg negative, anti-HBe positive, HBV DNA of 400 IU/mL, and normal ALT on repeated testing. Elastography is normal. What is the correct classification and management?",
+   "options": [
+    "HBeAg-negative chronic hepatitis; start tenofovir",
+    "Inactive carrier; no treatment, periodic monitoring",
+    "Immune-tolerant phase; start PEG-IFN",
+    "Acute hepatitis B; start entecavir",
+    "Resolved infection; no follow-up needed"
+   ],
+   "answer": 1,
+   "explain": "HBsAg positive, HBeAg negative/anti-HBe positive, DNA ≤10³ IU/mL and normal ALT define the inactive carrier. Treatment isn't necessary, but she needs monitoring. (A: DNA is too low for HBeAg-negative chronic hepatitis.) (C: Immune tolerance is HBeAg positive with high DNA.) (D: Not acute.) (E: HBsAg persists.) Source: Ch 0352, Chronic Hepatitis B; Table 352-4"
+  },
+  {
+   "q": "A 58-year-old man with compensated HBV cirrhosis has HBV DNA of 800 IU/mL and normal ALT. Which approach is recommended?",
+   "options": [
+    "Observe because ALT is normal",
+    "PEG-IFN for 48 weeks",
+    "Treat only if HBV DNA exceeds 2 × 10⁴ IU/mL",
+    "Oral entecavir or tenofovir, continued indefinitely",
+    "Interferon plus ribavirin"
+   ],
+   "answer": 3,
+   "explain": "In compensated cirrhosis, treat whenever HBV DNA is detectable, regardless of ALT, with indefinite oral therapy. (A: Cirrhosis requires treatment.) (B: PEG-IFN is contraindicated in cirrhosis.) (C: No DNA threshold applies in cirrhosis.) (E: Not appropriate.) Source: Ch 0352, Table 352-4; Cirrhosis"
+  },
+  {
+   "q": "A 62-year-old woman with lymphoma is scheduled to receive rituximab-based chemotherapy. Screening shows HBsAg negative, anti-HBc positive and anti-HBs positive, with undetectable HBV DNA. What is the most appropriate step?",
+   "options": [
+    "No action needed because she is HBsAg negative",
+    "Hepatitis B vaccination",
+    "Start entecavir or tenofovir prophylaxis during therapy and for 12 months after",
+    "Defer chemotherapy indefinitely",
+    "HBIG monthly"
+   ],
+   "answer": 2,
+   "explain": "HBsAg-negative/anti-HBc-positive patients receiving B-cell-depleting therapy are at high reactivation risk. Give antiviral prophylaxis, continued 12 months after rituximab. (A: Reactivation risk is high with rituximab.) (B: Not protective here.) (D: Unnecessary.) (E: Not recommended.) Source: Ch 0352, Immunosuppression"
+  },
+  {
+   "q": "A 45-year-old man has HIV and chronic hepatitis B, and is not yet on antiretrovirals. His physician plans to start entecavir alone for HBV. What is the problem?",
+   "options": [
+    "Entecavir is ineffective against HBV",
+    "Entecavir has anti-HIV activity, and monotherapy can select HIV resistance; treat both with a tenofovir-containing ART regimen",
+    "Entecavir causes lactic acidosis in all HIV patients",
+    "HIV patients shouldn't receive HBV treatment",
+    "Entecavir must be combined with PEG-IFN"
+   ],
+   "answer": 1,
+   "explain": "Entecavir has low-level anti-HIV activity and can't be used as monotherapy in HIV/HBV co-infection. Treat both, preferably with tenofovir (TAF) plus emtricitabine-based ART. (A: Incorrect.) (C: Incorrect.) (D: Incorrect.) (E: Incorrect.) Source: Ch 0352, Entecavir; HIV Co-infection"
+  },
+  {
+   "q": "A 52-year-old man with chronic hepatitis C (genotype 1a), no cirrhosis on elastography, HBsAg negative, and no prior treatment asks about therapy. ALT is normal. What is the most appropriate recommendation?",
+   "options": [
+    "No treatment because ALT is normal",
+    "PEG-IFN plus ribavirin for 48 weeks",
+    "Wait until cirrhosis develops",
+    "Liver biopsy before any treatment decision",
+    "A pangenotypic DAA regimen such as glecaprevir-pibrentasvir for 8 weeks or sofosbuvir-velpatasvir for 12 weeks"
+   ],
+   "answer": 4,
+   "explain": "Everyone with detectable HCV RNA should be treated, including those with normal ALT. Simplified pangenotypic regimens (sofosbuvir-velpatasvir 12 weeks or glecaprevir-pibrentasvir 8 weeks) suit noncirrhotic, treatment-naïve, HBsAg-negative patients. (A: Normal ALT doesn't exclude treatment.) (B: Outdated.) (C: Delaying misses prevention.) (D: Noninvasive fibrosis assessment suffices.) Source: Ch 0352, Indications for Antiviral Therapy; Treatment Recommendations"
+  },
+  {
+   "q": "A 60-year-old woman with HCV and decompensated cirrhosis (ascites, encephalopathy) is being considered for DAA therapy. Which regimen is contraindicated?",
+   "options": [
+    "Glecaprevir-pibrentasvir",
+    "Sofosbuvir-velpatasvir with ribavirin",
+    "Sofosbuvir-ledipasvir with ribavirin",
+    "Sofosbuvir-velpatasvir for 24 weeks if ribavirin-ineligible",
+    "Referral to a transplant center"
+   ],
+   "answer": 0,
+   "explain": "Protease-inhibitor-containing regimens (glecaprevir, grazoprevir, voxilaprevir) can cause hepatic decompensation and are contraindicated in decompensated cirrhosis. Sofosbuvir plus an NS5A inhibitor ± ribavirin is used instead. (B: Appropriate options.) (C: Appropriate options.) (D: Appropriate options.) (E: Appropriate options.) Source: Ch 0352, Decompensated Cirrhosis; Choosing Among Treatment Options"
+  },
+  {
+   "q": "A 67-year-old man on amiodarone and metoprolol for atrial fibrillation has chronic HCV. Which DAA component carries a risk of serious bradycardia with his medications?",
+   "options": [
+    "Glecaprevir",
+    "Elbasvir",
+    "Sofosbuvir",
+    "Pibrentasvir",
+    "Grazoprevir"
+   ],
+   "answer": 2,
+   "explain": "Sofosbuvir-containing regimens aren't recommended with amiodarone, especially combined with β-blockers, because of serious bradycardia. (A: Not the cited interaction.) (B: Not the cited interaction.) (D: Not the cited interaction.) (E: Not the cited interaction.) Source: Ch 0352, Indications for Antiviral Therapy"
+  },
+  {
+   "q": "A 55-year-old man with HCV cirrhosis achieved SVR12 after sofosbuvir-velpatasvir. What follow-up is recommended?",
+   "options": [
+    "No further follow-up; he's cured",
+    "Repeat HCV RNA monthly for life",
+    "Liver biopsy annually",
+    "Continued HCC surveillance with ultrasound every 6 months",
+    "Lifelong ribavirin"
+   ],
+   "answer": 3,
+   "explain": "SVR greatly reduces but doesn't eliminate HCC risk in patients with cirrhosis or advanced fibrosis. Twice-yearly imaging surveillance continues. (A: Surveillance is still needed.) (B: Not needed.) (C: Not needed.) (E: Not indicated.) Source: Ch 0352, Treatment Recommendations"
+  },
+  {
+   "q": "A 24-year-old woman has fatigue, ALT of 640 U/L, IgG of 3.1 g/dL, ANA 1:640 (homogeneous) and positive anti-smooth muscle antibody. Viral serologies are negative and she drinks no alcohol. Biopsy shows interface hepatitis with plasma cells. What is the most appropriate initial treatment?",
+   "options": [
+    "Prednisone, followed by azathioprine as a steroid-sparing agent",
+    "Ursodeoxycholic acid",
+    "Entecavir",
+    "Observation",
+    "Liver transplant immediately"
+   ],
+   "answer": 0,
+   "explain": "Type 1 AIH (young woman, high IgG, homogeneous ANA, ASMA, interface hepatitis with plasma cells) is treated with glucocorticoids, adding azathioprine as a steroid-sparing maintenance agent. (B: For PBC.) (C: For HBV.) (D: Untreated severe AIH carries high mortality.) (E: Reserved for treatment failure or fulminant disease.) Source: Ch 0352, Treatment: Autoimmune Hepatitis"
+  },
+  {
+   "q": "Before adding azathioprine for the patient in Question 10, which test is recommended?",
+   "options": [
+    "G6PD activity",
+    "HLA-B*5701",
+    "Antimitochondrial antibody",
+    "Serum ceruloplasmin",
+    "Thiopurine methyltransferase activity"
+   ],
+   "answer": 4,
+   "explain": "Check TPMT activity before starting azathioprine, typically 7–14 days after steroids. (A: Unrelated.) (B: Unrelated.) (C: For PBC.) (D: For Wilson disease.) Source: Ch 0352, Treatment: Autoimmune Hepatitis"
+  },
+  {
+   "q": "A 30-year-old woman has been in biochemical remission from autoimmune hepatitis for 30 months on azathioprine and low-dose prednisone. She wants to stop all medications. What is the most accurate counseling?",
+   "options": [
+    "Relapse is rare after 2 years of remission",
+    "Relapse occurs in at least 50–80% after stopping, so most patients need indefinite maintenance",
+    "She can stop and never needs monitoring",
+    "Stopping is contraindicated in all cases",
+    "She should switch to entecavir"
+   ],
+   "answer": 1,
+   "explain": "After stopping, relapse occurs in at least 50% (81% at 3 years in one study), and most patients need indefinite maintenance. Each relapse raises cirrhosis risk. (A: Relapse is common.) (C: Monitoring is required.) (D: A trial off therapy is possible but often fails.) (E: Not applicable.) Source: Ch 0352, Treatment: Autoimmune Hepatitis"
+  },
+  {
+   "q": "A 16-year-old boy has chronic hepatitis with elevated aminotransferases, negative viral serologies, and a borderline-positive ANA. Mild tremor is noted. Which test is most important to exclude a key alternative diagnosis?",
+   "options": [
+    "Anti-LKM1",
+    "α-fetoprotein",
+    "Antimitochondrial antibody",
+    "Serum ceruloplasmin with serum and urinary copper",
+    "Ferritin"
+   ],
+   "answer": 3,
+   "explain": "In adolescents, Wilson disease can present as chronic hepatitis before Kayser-Fleischer rings or neurologic signs develop. Check ceruloplasmin and serum and urine copper (± liver copper). (A: Doesn't exclude Wilson disease.) (B: Doesn't exclude Wilson disease.) (C: Doesn't exclude Wilson disease.) (E: Doesn't exclude Wilson disease.) Source: Ch 0352, Differential Diagnosis (AIH)"
+  },
+  {
+   "q": "A 31-year-old woman with chronic hepatitis B (HBeAg positive, HBV DNA 3 × 10⁷ IU/mL, elevated ALT) wants to become pregnant soon. Which antiviral is preferred?",
+   "options": [
+    "Tenofovir",
+    "PEG-IFN",
+    "Entecavir",
+    "Adefovir",
+    "Telbivudine as first line"
+   ],
+   "answer": 0,
+   "explain": "Tenofovir is the drug of choice for HBV in pregnancy. Interferons should be avoided, and data on entecavir are lacking. (B: Avoid in pregnancy.) (C: Pregnancy data are lacking.) (D: Possible miscarriage risk.) (E: Not first line.) Source: Ch 0352, Pregnancy (HBV)"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0353-alcohol-associated-liver-disease",
+ "name": "Alcohol-Associated Liver Disease (Harrison Ch 353)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 353: Alcohol-Associated Liver Disease.",
+ "chapter": "Gastroenterology",
+ "flashcards": [
+  {
+   "front": "Unhealthy drinking definition?",
+   "back": "≥2 drinks/day women, ≥3/day men (1 drink ≈ 14 g)"
+  },
+  {
+   "front": "Binge drinking definition?",
+   "back": "≥4 drinks (women) / ≥5 (men) per occasion"
+  },
+  {
+   "front": "Fraction of heavy drinkers developing cirrhosis?",
+   "back": "10–20%"
+  },
+  {
+   "front": "Risk factors for ALD progression?",
+   "back": "Dose, binge/no meals, female sex, smoking, obesity/MASLD, viral hepatitis, PNPLA3"
+  },
+  {
+   "front": "Protective genetic variant for ALD?",
+   "back": "HSD17B13"
+  },
+  {
+   "front": "Leading indication for liver transplant in the US?",
+   "back": "Alcohol-associated liver disease"
+  },
+  {
+   "front": "Alcohol flushing in East Asians?",
+   "back": "ALDH2 deficiency (acetaldehyde accumulation)"
+  },
+  {
+   "front": "Alcohol hepatitis criteria?",
+   "back": "Heavy drinking >6 months, <60 d abstinence, rapid jaundice (bili >3)"
+  },
+  {
+   "front": "Aminotransferases in alcohol hepatitis?",
+   "back": "<400 IU/L, AST/ALT >1.5"
+  },
+  {
+   "front": "Labs atypical for alcohol hepatitis?",
+   "back": "AST <50 or >400, AST/ALT <1.5 → consider biopsy"
+  },
+  {
+   "front": "Typical ALD lab pattern?",
+   "back": "AST/ALT >1, AST rarely >300, ↑GGT"
+  },
+  {
+   "front": "ALD histology?",
+   "back": "Zone 3 macrovesicular steatosis, ballooning, Mallory-Denk bodies, chicken-wire fibrosis"
+  },
+  {
+   "front": "Elastography thresholds in ALD?",
+   "back": "<6 kPa normal; >8 ≥F3; >12.5 cirrhosis"
+  },
+  {
+   "front": "Alcohol use screening tool?",
+   "back": "AUDIT"
+  },
+  {
+   "front": "Workup in suspected alcohol hepatitis?",
+   "back": "Imaging (biliary obstruction, HCC), exclude viral/Wilson/AIH, infection screen"
+  },
+  {
+   "front": "Infection rate at admission in severe AH?",
+   "back": "12–26%"
+  },
+  {
+   "front": "Maddrey discriminant function?",
+   "back": "4.6 × (PT − control) + bilirubin"
+  },
+  {
+   "front": "Severe alcohol hepatitis threshold?",
+   "back": "MDF ≥32 or MELD >20"
+  },
+  {
+   "front": "Severe AH treatment?",
+   "back": "Prednisolone 40 mg/day × 4 weeks"
+  },
+  {
+   "front": "Steroid survival benefit in AH?",
+   "back": "28-day survival, not 6-month"
+  },
+  {
+   "front": "Steroid contraindications in AH?",
+   "back": "Uncontrolled infection, AKI/HRS, GI bleeding, HCC, pancreatitis, TB, HIV, shock"
+  },
+  {
+   "front": "Lille score nonresponse?",
+   "back": "≥0.45 at day 7 → stop steroids"
+  },
+  {
+   "front": "Steroid nonresponders in AH?",
+   "back": "Early transplant (selected) or palliative care"
+  },
+  {
+   "front": "Nutrition in alcohol hepatitis?",
+   "back": "Enteral 35–40 kcal/kg; zinc, thiamine, vitamin K"
+  },
+  {
+   "front": "Volume expansion in AH?",
+   "back": "IV albumin"
+  },
+  {
+   "front": "Most effective ALD therapy?",
+   "back": "Abstinence (steatosis/steatohepatitis reversible)"
+  },
+  {
+   "front": "Cirrhosis surveillance in ALD?",
+   "back": "Ultrasound ± AFP every 6 months; EGD for varices"
+  },
+  {
+   "front": "Long-term AH prognosis depends on?",
+   "back": "Abstinence and underlying cirrhosis"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 46-year-old man who drinks about 10 beers daily has 3 weeks of progressive jaundice, fever and tender hepatomegaly. His last drink was 4 days ago. AST is 210 U/L, ALT 95 U/L, bilirubin 14 mg/dL, and PT is 9 seconds above control. Maddrey discriminant function is about 55, and infection workup is negative. What is the most appropriate treatment?",
+   "options": [
+    "Prednisolone 40 mg daily for 28 days, with nutritional support",
+    "Pentoxifylline alone",
+    "Liver transplant immediately without a steroid trial",
+    "Observation only",
+    "Infliximab"
+   ],
+   "answer": 0,
+   "explain": "Severe alcohol-associated hepatitis (MDF ≥32 or MELD >20) without contraindications benefits from prednisolone 40 mg/day for 4 weeks, which improves 28-day survival. Give nutritional support too. (B: Not the recommended therapy.) (C: Transplant is for steroid nonresponders.) (D: Inadequate.) (E: Not recommended.) Source: Ch 0353, Treatment"
+  },
+  {
+   "q": "The patient in Question 1 has a Lille score of 0.62 after 7 days of prednisolone. What is the most appropriate next step?",
+   "options": [
+    "Double the prednisolone dose",
+    "Continue prednisolone for a total of 3 months",
+    "Add azathioprine",
+    "Stop glucocorticoids, and consider early transplant evaluation if he is a highly selected candidate (otherwise supportive/palliative care)",
+    "Start entecavir"
+   ],
+   "answer": 3,
+   "explain": "A Lille score ≥0.45 at day 7 identifies nonresponders, in whom steroids should stop. Early transplant may be considered in highly selected patients; otherwise give supportive or palliative care. (A: No benefit and adds infection risk.) (B: No benefit and adds infection risk.) (C: Not indicated.) (E: Not indicated.) Source: Ch 0353, Treatment"
+  },
+  {
+   "q": "A 52-year-old woman with suspected severe alcohol-associated hepatitis (MDF 48) has fever, positive blood cultures with *E. coli*, and AKI from hepatorenal physiology. What is the most appropriate approach regarding glucocorticoids?",
+   "options": [
+    "Start prednisolone immediately",
+    "Withhold glucocorticoids until infection is controlled, and treat infection and AKI first",
+    "Give high-dose methylprednisolone 1 g IV",
+    "Glucocorticoids are contraindicated forever",
+    "Give budesonide instead"
+   ],
+   "answer": 1,
+   "explain": "Uncontrolled infection or sepsis and AKI/hepatorenal syndrome are contraindications to glucocorticoids. Steroids can be used once infection is controlled. (A: Contraindicated now.) (C: Contraindicated now.) (D: Steroids can be used once infection is controlled.) (E: Not appropriate.) Source: Ch 0353, Treatment"
+  },
+  {
+   "q": "A 50-year-old man with heavy alcohol use has jaundice. His AST is 1,850 U/L and ALT 2,100 U/L after a recent episode of hypotension from a GI bleed. Which statement is most accurate?",
+   "options": [
+    "This is typical alcohol-associated hepatitis",
+    "Start prednisolone immediately",
+    "AST/ALT >1 confirms alcohol as the cause",
+    "Aminotransferases >400 IU/L are atypical for alcohol-associated hepatitis; consider ischemic hepatitis or another cause (biopsy if needed)",
+    "Transjugular biopsy is never indicated"
+   ],
+   "answer": 3,
+   "explain": "In alcohol-associated hepatitis, AST and ALT don't exceed 400 IU/L. Very high levels after hypotension suggest ischemic hepatitis; transjugular biopsy is recommended when confounders exist. (A: Doesn't fit.) (B: Doesn't fit.) (C: Doesn't fit.) (E: Biopsy is recommended with confounders.) Source: Ch 0353, Laboratory Findings; Diagnosis"
+  },
+  {
+   "q": "Which laboratory pattern is most typical of alcohol-associated steatohepatitis?",
+   "options": [
+    "AST/ALT ratio >1, AST rarely above 300 IU/L, elevated GGT",
+    "ALT 2,000 IU/L with ALT > AST",
+    "Isolated alkaline phosphatase elevation",
+    "Indirect hyperbilirubinemia only",
+    "Low GGT"
+   ],
+   "answer": 0,
+   "explain": "Alcohol-associated steatohepatitis typically shows AST/ALT >1, AST rarely above 300, and elevated GGT. (B: Suggests viral, toxic or ischemic injury.) (C: Not typical.) (D: Not typical.) (E: GGT is elevated.) Source: Ch 0353, Laboratory Findings"
+  },
+  {
+   "q": "A 44-year-old woman drinks 3 glasses of wine daily, smokes, and has obesity. Which factor does NOT increase her risk of progression to alcohol-associated cirrhosis?",
+   "options": [
+    "Female sex",
+    "Smoking",
+    "Obesity",
+    "Binge drinking without meals",
+    "HSD17B13 loss-of-function variant"
+   ],
+   "answer": 4,
+   "explain": "HSD17B13 variants are associated with reduced ALD risk. Female sex, smoking, obesity/MASLD and binge drinking without meals all increase progression. (A: Increases risk.) (B: Increases risk.) (C: Increases risk.) (D: Increases risk.) Source: Ch 0353, Risk Factors; Table 353-1"
+  },
+  {
+   "q": "A 58-year-old man has alcohol-associated cirrhosis and has been abstinent for 1 year. He is compensated. Which surveillance is recommended?",
+   "options": [
+    "Liver biopsy every year",
+    "CT every 3 years",
+    "Ultrasound with or without AFP every 6 months, plus screening endoscopy for varices",
+    "No surveillance once abstinent",
+    "AFP alone yearly"
+   ],
+   "answer": 2,
+   "explain": "Cirrhosis requires HCC surveillance (ultrasound ± AFP every 6 months) and endoscopic variceal screening, regardless of abstinence. (A: Not recommended.) (B: Not recommended.) (D: Surveillance continues after abstinence.) (E: Not recommended.) Source: Ch 0353, Treatment"
+  },
+  {
+   "q": "A 40-year-old man has heavy daily drinking for 15 years. Ultrasound shows steatosis, and elastography is 5.2 kPa. What is the most important intervention?",
+   "options": [
+    "Pioglitazone",
+    "Obeticholic acid",
+    "Liver transplant evaluation",
+    "Glucocorticoids",
+    "Sustained alcohol abstinence, with treatment of alcohol use disorder"
+   ],
+   "answer": 4,
+   "explain": "Prolonged abstinence is the most effective therapy, and steatosis and steatohepatitis are reversible. No drugs are approved. (A: Not recommended.) (B: Not recommended.) (C: Not indicated without advanced disease.) (D: Not indicated without severe AH.) Source: Ch 0353, Treatment"
+  },
+  {
+   "q": "In a hospitalized patient with alcohol-associated hepatitis and poor oral intake, which nutritional plan is recommended?",
+   "options": [
+    "Protein restriction to prevent encephalopathy",
+    "Enteral nutrition of 35–40 kcal/kg/day, with zinc, thiamine and vitamin K",
+    "Nothing by mouth for 1 week",
+    "IV dextrose alone",
+    "Iron supplementation for all"
+   ],
+   "answer": 1,
+   "explain": "Enteral nutrition of 35–40 kcal/kg with zinc, thiamine (B1) and vitamin K supplementation is recommended in alcohol-associated hepatitis. (A: Harmful.) (C: Harmful.) (D: Inadequate.) (E: Not recommended.) Source: Ch 0353, Treatment"
+  },
+  {
+   "q": "A 47-year-old East Asian woman reports facial flushing, nausea and palpitations after small amounts of alcohol. What is the mechanism?",
+   "options": [
+    "Alcohol dehydrogenase deficiency",
+    "CYP2E1 induction",
+    "Inherited ALDH2 deficiency causing acetaldehyde accumulation",
+    "Histamine release from mast cells",
+    "PNPLA3 variant"
+   ],
+   "answer": 2,
+   "explain": "Inherited ALDH2 deficiency, common in Asian populations, causes acetaldehyde accumulation, producing flushing and nausea. (A: Not the mechanism.) (B: Not the mechanism.) (D: Not the mechanism.) (E: Not the mechanism.) Source: Ch 0353, Pathogenesis"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0354-metabolic-dysfunction-associated-steatotic-liver-disease",
+ "name": "Metabolic Dysfunction–Associated Steatotic Liver Disease (Harrison Ch 354)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 354: Metabolic Dysfunction–Associated Steatotic Liver Disease.",
+ "chapter": "Gastroenterology",
+ "flashcards": [
+  {
+   "front": "MASLD definition?",
+   "back": "Steatosis + ≥1 cardiometabolic risk factor + alcohol <20 g/d women, <30 g/d men"
+  },
+  {
+   "front": "MetALD alcohol range?",
+   "back": "20–50 g/d women, 30–60 g/d men with metabolic risk"
+  },
+  {
+   "front": "MASLD prevalence in US adults?",
+   "back": "25–30%"
+  },
+  {
+   "front": "Fibrosis progression in steatosis vs MASH?",
+   "back": "1 stage/14 years vs 1 stage/7 years"
+  },
+  {
+   "front": "Main predictor of liver outcomes in MASLD?",
+   "back": "Fibrosis stage"
+  },
+  {
+   "front": "At-risk MASH?",
+   "back": "MASH with ≥F2 fibrosis"
+  },
+  {
+   "front": "Strongest risk factor for MASLD and fibrosis?",
+   "back": "Type 2 diabetes"
+  },
+  {
+   "front": "MASLD and diabetes relationship?",
+   "back": "Bidirectional; screen MASLD patients for T2DM"
+  },
+  {
+   "front": "Endocrine conditions linked to MASLD?",
+   "back": "Hypothyroidism, hypogonadism, GH deficiency, PCOS"
+  },
+  {
+   "front": "Key gene variant in MASLD?",
+   "back": "PNPLA3"
+  },
+  {
+   "front": "Normal ALT and MASLD?",
+   "back": "Normal ALT doesn't exclude MASLD"
+  },
+  {
+   "front": "HCV genotype causing steatosis?",
+   "back": "Genotype 3"
+  },
+  {
+   "front": "Drugs causing macrovesicular steatosis/steatohepatitis?",
+   "back": "Amiodarone, methotrexate, tamoxifen, glucocorticoids"
+  },
+  {
+   "front": "Drugs causing microvesicular steatosis?",
+   "back": "Valproate, tetracyclines, NRTIs, aspirin (Reye), cocaine"
+  },
+  {
+   "front": "Most accurate liver fat quantification?",
+   "back": "MRI-PDFF"
+  },
+  {
+   "front": "Who should be screened for MASLD fibrosis?",
+   "back": "T2DM, obesity with metabolic complications, family hx cirrhosis, significant alcohol"
+  },
+  {
+   "front": "FIB-4 components?",
+   "back": "Age, AST, ALT, platelets"
+  },
+  {
+   "front": "FIB-4 <1.3?",
+   "back": "Low risk → primary care; repeat every 1–2 years if metabolic risk"
+  },
+  {
+   "front": "FIB-4 ≥2.67?",
+   "back": "Second test: elastography or ELF"
+  },
+  {
+   "front": "VCTE LSM <8 kPa?",
+   "back": "Rules out advanced fibrosis"
+  },
+  {
+   "front": "VCTE LSM >12 kPa?",
+   "back": "Advanced fibrosis likely"
+  },
+  {
+   "front": "Factors falsely raising liver stiffness?",
+   "back": "Obesity, nonfasting, inflammation, congestion, iron"
+  },
+  {
+   "front": "When to biopsy in MASLD?",
+   "back": "Discordant/indeterminate NITs, competing diagnoses, diagnostic uncertainty"
+  },
+  {
+   "front": "Weight loss effect on MASLD?",
+   "back": "3–5% improves steatosis; >10% improves MASH/fibrosis"
+  },
+  {
+   "front": "Exercise recommendation in MASLD?",
+   "back": "≥150 min/week moderate (benefit independent of weight loss)"
+  },
+  {
+   "front": "Protective beverage in MASLD?",
+   "back": "Coffee (≥3 cups/day)"
+  },
+  {
+   "front": "Harmful dietary component in MASLD?",
+   "back": "Fructose/sugar-sweetened beverages"
+  },
+  {
+   "front": "FDA-approved drug for MASH?",
+   "back": "Resmetirom (THR-β agonist), F2–F3 without cirrhosis"
+  },
+  {
+   "front": "GLP-1 RA effect on MASH?",
+   "back": "Semaglutide resolves MASH (59% vs 17%)"
+  },
+  {
+   "front": "Pioglitazone in MASH?",
+   "back": "Resolves NASH; weight gain, bone loss, HF risk"
+  },
+  {
+   "front": "Vitamin E in MASH?",
+   "back": "800 IU/d improves histology in nondiabetics; safety concerns"
+  },
+  {
+   "front": "Metformin for MASH?",
+   "back": "Not recommended (no histologic benefit)"
+  },
+  {
+   "front": "Drugs with no benefit in MASH?",
+   "back": "Ursodeoxycholic acid, betaine, DPP-4 inhibitors, silymarin"
+  },
+  {
+   "front": "Statins in MASLD?",
+   "back": "Safe, including compensated cirrhosis; underused"
+  },
+  {
+   "front": "Bariatric surgery effect on MASH?",
+   "back": "~80% MASH resolution/fibrosis improvement at 1 year"
+  },
+  {
+   "front": "Liver cancer risk in MASLD cirrhosis?",
+   "back": "Up to 1–2% per year"
+  },
+  {
+   "front": "MASLD after liver transplant?",
+   "back": "Recurs (obesity, DM, steroids)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 52-year-old woman with obesity (BMI 34) and type 2 diabetes has hepatic steatosis on ultrasound and an ALT of 48 U/L. She drinks 1 glass of wine per week, and viral and autoimmune serologies are negative. FIB-4 is 2.9. What is the most appropriate next step?",
+   "options": [
+    "Reassurance and repeat FIB-4 in 5 years",
+    "Liver biopsy as the first step",
+    "Start ursodeoxycholic acid",
+    "Vibration-controlled transient elastography (or ELF test)",
+    "Start vitamin E and stop all statins"
+   ],
+   "answer": 3,
+   "explain": "FIB-4 ≥2.67 suggests moderate-to-high risk of advanced fibrosis. A secondary noninvasive test (VCTE or ELF) is next, before specialty referral or biopsy. (A: Inadequate.) (B: Biopsy isn't first.) (C: UDCA doesn't benefit MASH.) (E: Statins are safe.) Source: Ch 0354, Staging and Risk Stratification"
+  },
+  {
+   "q": "A 45-year-old man with MASLD has a FIB-4 of 0.9, prediabetes and hypertension. How should he be managed?",
+   "options": [
+    "Refer to hepatology for biopsy",
+    "Manage in primary care with lifestyle changes, repeating FIB-4 every 1–2 years",
+    "Start resmetirom",
+    "No follow-up needed",
+    "MR elastography now"
+   ],
+   "answer": 1,
+   "explain": "FIB-4 <1.3 has excellent negative predictive value, so manage in primary care. Patients with ≥2 metabolic risk factors or prediabetes/T2DM should repeat FIB-4 every 1–2 years. (A: Not needed.) (C: For at-risk MASH.) (D: Periodic reassessment is advised.) (E: Not needed.) Source: Ch 0354, Staging and Risk Stratification"
+  },
+  {
+   "q": "A 58-year-old man with biopsy-proven MASH and F3 fibrosis, no cirrhosis, has been unable to lose weight despite lifestyle measures. Which FDA-approved liver-directed drug is appropriate?",
+   "options": [
+    "Resmetirom",
+    "Ursodeoxycholic acid",
+    "Metformin as MASH therapy",
+    "Silymarin",
+    "DPP-4 inhibitor"
+   ],
+   "answer": 0,
+   "explain": "Resmetirom, a THR-β agonist, has accelerated FDA approval for at-risk MASH (F2–F3) without cirrhosis. (B: Doesn't benefit MASH.) (C: Not recommended for MASH.) (D: Doesn't benefit MASH.) (E: Doesn't benefit MASH.) Source: Ch 0354, Pharmacologic Therapies"
+  },
+  {
+   "q": "A 49-year-old woman with MASLD, LDL of 182 mg/dL, and an ALT of 62 U/L (1.5× upper limit of normal) was told to avoid statins because of her \"fatty liver.\" What is the correct advice?",
+   "options": [
+    "Statins are contraindicated in MASLD",
+    "Start statin only after ALT normalizes",
+    "Use fibrates instead",
+    "Avoid all lipid therapy",
+    "Statins are safe in MASLD, including compensated cirrhosis, and should be used for cardiovascular risk reduction"
+   ],
+   "answer": 4,
+   "explain": "Statins are safe across the MASLD spectrum, including compensated cirrhosis. Liver enzyme rises are no more common than in controls, and statins reduce CV risk (and possibly decompensation and HCC). (A: Statins aren't harmful here.) (B: Not required.) (C: Not the cited approach.) (D: Lipid therapy is indicated.) Source: Ch 0354, Statins"
+  },
+  {
+   "q": "A 40-year-old man with MASLD (steatosis only, FIB-4 0.8, elastography 5 kPa) asks how much weight he must lose to improve his liver. What is the most accurate counseling?",
+   "options": [
+    "Weight loss doesn't affect MASLD",
+    "Only >20% weight loss has any effect",
+    "3–5% loss improves steatosis, and >10% loss improves steatohepatitis and fibrosis",
+    "Rapid weight loss of >30% in 1 month is ideal",
+    "Exercise without weight loss has no benefit"
+   ],
+   "answer": 2,
+   "explain": "Weight loss of 3–5% improves steatosis, and >10% improves MASH and fibrosis. Exercise helps independently of weight loss. (A: Incorrect.) (B: Incorrect.) (D: Not recommended.) (E: Exercise helps on its own.) Source: Ch 0354, Lifestyle Modification"
+  },
+  {
+   "q": "A 63-year-old woman taking long-term medication develops steatosis with steatohepatitis and fibrosis. She has no metabolic risk factors and doesn't drink. Which medication is most likely responsible?",
+   "options": [
+    "Amiodarone",
+    "Lisinopril",
+    "Metoprolol",
+    "Levothyroxine",
+    "Amlodipine"
+   ],
+   "answer": 0,
+   "explain": "Amiodarone causes macrovesicular steatosis, steatohepatitis and fibrosis. (B: Not associated.) (C: Not associated.) (D: Not associated.) (E: Not associated.) Source: Ch 0354, Table 354-2"
+  },
+  {
+   "q": "A 47-year-old nondiabetic man with biopsy-proven MASH (F2) is interested in an inexpensive antioxidant that improved histology in PIVENS. Which statement about this agent is accurate?",
+   "options": [
+    "Vitamin E has proven antifibrotic effects",
+    "Vitamin E is first-line in diabetics",
+    "Vitamin E has no safety concerns",
+    "Vitamin E 800 IU/day improved steatohepatitis in nondiabetics, but long-term safety concerns (bleeding/hemorrhagic stroke, prostate cancer) temper its use",
+    "Vitamin E is FDA approved for MASH"
+   ],
+   "answer": 3,
+   "explain": "In PIVENS, vitamin E 800 IU/day improved NASH histology in nondiabetics (43% vs 19%). There's no proven antifibrotic effect, and safety concerns limit enthusiasm. (A: No proven antifibrotic effect.) (B: Studied in nondiabetics.) (C: Has safety concerns.) (E: Not FDA approved.) Source: Ch 0354, Pharmacologic Therapies (antioxidants)"
+  },
+  {
+   "q": "A 44-year-old woman with BMI 42, type 2 diabetes, OSA and biopsy-proven MASH with F2 fibrosis asks about bariatric surgery. What is the expected liver outcome?",
+   "options": [
+    "Bariatric surgery worsens MASH",
+    "MASH resolves and fibrosis improves in about 80% at 1 year, sustained if weight loss is maintained",
+    "No effect on liver histology",
+    "Restrictive procedures are more effective than malabsorptive ones",
+    "Bariatric surgery is contraindicated with MASH"
+   ],
+   "answer": 1,
+   "explain": "Bariatric surgery resolves MASH and improves fibrosis in about 80% at 1 year, maintained with sustained weight loss. Malabsorptive procedures are more effective. (A: Incorrect.) (C: Incorrect.) (D: The reverse.) (E: Incorrect.) Source: Ch 0354, Bariatric Surgery"
+  },
+  {
+   "q": "Which patient group should be screened for advanced fibrosis from MASLD?",
+   "options": [
+    "All adults in the general population",
+    "Healthy young adults with normal BMI",
+    "Adults with type 2 diabetes or obesity with metabolic complications",
+    "Only patients with elevated ALT",
+    "Only patients with jaundice"
+   ],
+   "answer": 2,
+   "explain": "General population screening isn't recommended. Targeted screening is advised for T2DM, obesity with metabolic complications, family history of cirrhosis, and significant alcohol use. (A: Not targeted.) (B: Not targeted.) (D: Normal ALT doesn't exclude MASLD.) (E: Too late.) Source: Ch 0354, Staging and Risk Stratification"
+  },
+  {
+   "q": "A 50-year-old man with diabetes and MASLD-related cirrhosis has elastography of 21 kPa and platelets of 98,000/µL. Which management element is essential?",
+   "options": [
+    "Discontinue statins",
+    "Begin ursodeoxycholic acid",
+    "Start resmetirom (approved for cirrhosis)",
+    "Annual liver biopsy",
+    "HCC surveillance and evaluation for varices/portal hypertension, plus transplant referral if decompensated"
+   ],
+   "answer": 4,
+   "explain": "MASLD cirrhosis carries 1–2%/year liver cancer risk and portal hypertension complications. It needs HCC surveillance, variceal assessment and transplant evaluation when indicated. (A: Statins are safe in compensated cirrhosis.) (B: UDCA isn't beneficial.) (C: Resmetirom is approved only without cirrhosis.) (D: Annual biopsy isn't recommended.) Source: Ch 0354, Natural History; Liver Transplantation"
+  }
+ ]
+},
 ];
