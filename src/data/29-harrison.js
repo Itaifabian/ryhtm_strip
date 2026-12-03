@@ -37936,4 +37936,3324 @@ const HARRISON_TOPICS = [
   }
  ]
 },
+{
+ "id": "harrison-ch0355-cirrhosis-and-its-complications",
+ "name": "Cirrhosis and Its Complications (Harrison Ch 355)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 355: Cirrhosis and Its Complications.",
+ "chapter": "Gastroenterology",
+ "flashcards": [
+  {
+   "front": "Definition of decompensated cirrhosis?",
+   "back": "Ascites, hepatic encephalopathy, or variceal bleeding"
+  },
+  {
+   "front": "Can cirrhosis regress?",
+   "back": "Yes, if the cause is removed (HCV cure, iron removal, abstinence)"
+  },
+  {
+   "front": "Alcohol cirrhosis PT response to vitamin K?",
+   "back": "Doesn't correct (synthetic failure)"
+  },
+  {
+   "front": "Zieve syndrome?",
+   "back": "Spur-cell hemolytic anemia in severe alcoholic hepatitis"
+  },
+  {
+   "front": "Biomarker of recent alcohol use?",
+   "back": "Phosphatidylethanol (PEth)"
+  },
+  {
+   "front": "Acetaminophen in cirrhosis?",
+   "back": "≤2 g/day acceptable if not actively drinking"
+  },
+  {
+   "front": "PBC demographics and antibody?",
+   "back": "Middle-aged women; AMA (~95%)"
+  },
+  {
+   "front": "PBC symptoms?",
+   "back": "Fatigue out of proportion, pruritus (worse at night), xanthelasma"
+  },
+  {
+   "front": "PBC labs?",
+   "back": "↑ALP/GGT, ↑IgM, AMA+"
+  },
+  {
+   "front": "AMA-negative cholestasis — exclude?",
+   "back": "PSC (cholangiography); consider biopsy, sp100/gp210"
+  },
+  {
+   "front": "PBC first-line therapy?",
+   "back": "Ursodeoxycholic acid 13–15 mg/kg/day"
+  },
+  {
+   "front": "PBC second-line agents?",
+   "back": "Obeticholic acid, elafibranor, seladelpar (avoid in decompensated cirrhosis)"
+  },
+  {
+   "front": "Cholestatic pruritus treatment?",
+   "back": "Cholestyramine, naltrexone, sertraline, rifampin, antihistamines"
+  },
+  {
+   "front": "Fat-soluble vitamin screening in PBC?",
+   "back": "When bilirubin >2 mg/dL"
+  },
+  {
+   "front": "PSC and IBD?",
+   "back": "60–80% have IBD (mainly UC); colonoscopy at diagnosis"
+  },
+  {
+   "front": "PSC antibody?",
+   "back": "pANCA (~65%)"
+  },
+  {
+   "front": "PSC diagnostic test?",
+   "back": "MRCP (multifocal strictures, beading)"
+  },
+  {
+   "front": "When ERCP in PSC?",
+   "back": "Suboptimal MRCP, new bilirubin rise, dominant stricture"
+  },
+  {
+   "front": "High-dose UDCA in PSC?",
+   "back": "Harmful (28–30 mg/kg)"
+  },
+  {
+   "front": "PSC dreaded complication?",
+   "back": "Cholangiocarcinoma"
+  },
+  {
+   "front": "Cardiac cirrhosis labs?",
+   "back": "↑ALP, AST > ALT; varices/HE unlikely"
+  },
+  {
+   "front": "Portal hypertension HVPG threshold?",
+   "back": ">5 mmHg; ≥10 clinically significant; >12 bleeding risk"
+  },
+  {
+   "front": "Presinusoidal portal hypertension causes?",
+   "back": "Schistosomiasis, congenital hepatic fibrosis"
+  },
+  {
+   "front": "Posthepatic portal hypertension causes?",
+   "back": "Budd-Chiari, IVC web, constrictive pericarditis, severe HF"
+  },
+  {
+   "front": "First sign of portal hypertension often?",
+   "back": "Splenomegaly/thrombocytopenia"
+  },
+  {
+   "front": "Mortality per variceal bleed?",
+   "back": "20–30%"
+  },
+  {
+   "front": "Variceal screening interval?",
+   "back": "At diagnosis, then q2 yr (active) or q3 yr (inactive)"
+  },
+  {
+   "front": "When to skip variceal screening?",
+   "back": "Elastography <20 kPa and normal platelets"
+  },
+  {
+   "front": "Primary prophylaxis of varices?",
+   "back": "NSBB (carvedilol preferred) or band ligation"
+  },
+  {
+   "front": "Propranolol/nadolol target?",
+   "back": "HR 55–60, SBP >90"
+  },
+  {
+   "front": "Acute variceal bleed bundle?",
+   "back": "Octreotide, ceftriaxone, restrictive transfusion (Hb 7–9), urgent EVL"
+  },
+  {
+   "front": "FFP in variceal bleeding?",
+   "back": "Not for INR correction unless coagulopathic bleeding elsewhere"
+  },
+  {
+   "front": "Bridge for uncontrolled variceal bleeding?",
+   "back": "Balloon tamponade or esophageal stent → TIPS"
+  },
+  {
+   "front": "Gastric varices bleeding?",
+   "back": "TIPS (± BRTO with splenorenal shunt)"
+  },
+  {
+   "front": "TIPS major complication?",
+   "back": "Hepatic encephalopathy (~20%)"
+  },
+  {
+   "front": "Secondary variceal prophylaxis?",
+   "back": "EVL to obliteration + NSBB; TIPS if recurrent"
+  },
+  {
+   "front": "Portal hypertensive gastropathy treatment?",
+   "back": "NSBB + iron; TIPS if refractory"
+  },
+  {
+   "front": "SAAG ≥1.1?",
+   "back": "Portal hypertension"
+  },
+  {
+   "front": "SAAG ≥1.1 with protein >2.5?",
+   "back": "Cardiac ascites"
+  },
+  {
+   "front": "SAAG <1.1?",
+   "back": "Infection or malignancy"
+  },
+  {
+   "front": "Ascitic protein <1.5 g/dL?",
+   "back": "Increased SBP risk"
+  },
+  {
+   "front": "Sodium restriction for ascites?",
+   "back": "2 g/day"
+  },
+  {
+   "front": "Diuretic regimen for ascites?",
+   "back": "Spironolactone 100 + furosemide 40, up to 400/160"
+  },
+  {
+   "front": "Refractory ascites options?",
+   "back": "Serial large-volume paracentesis or TIPS"
+  },
+  {
+   "front": "Albumin after LVP?",
+   "back": "6–8 g per liter removed if ≥5 L"
+  },
+  {
+   "front": "Survival after ascites onset?",
+   "back": "<50% at 2 years → transplant evaluation"
+  },
+  {
+   "front": "SBP diagnosis?",
+   "back": "Ascitic PMN >250/µL"
+  },
+  {
+   "front": "SBP organisms?",
+   "back": "E. coli/gut flora; multiple organisms → secondary peritonitis"
+  },
+  {
+   "front": "SBP treatment?",
+   "back": "IV 3rd-gen cephalosporin × 5 d + albumin 1.5 g/kg day 1, 1 g/kg day 3"
+  },
+  {
+   "front": "SBP prophylaxis indications?",
+   "back": "Variceal bleeding; prior SBP (quinolone)"
+  },
+  {
+   "front": "HRS-AKI definition?",
+   "back": "Cr rise ≥0.3 in 48 h or ≥50% without other cause"
+  },
+  {
+   "front": "HRS diagnostic step?",
+   "back": "Stop diuretics, albumin 1 g/kg/d × 48 h without improvement"
+  },
+  {
+   "front": "HRS treatment?",
+   "back": "Terlipressin (or norepinephrine) + albumin; transplant"
+  },
+  {
+   "front": "Ammonia in hepatic encephalopathy?",
+   "back": "Poor correlation; diagnosis is clinical"
+  },
+  {
+   "front": "HE precipitants?",
+   "back": "GI bleed, infection, volume depletion, hyponatremia, constipation, sedatives"
+  },
+  {
+   "front": "HE treatment?",
+   "back": "Lactulose to 2–3 soft stools/day; add rifaximin for recurrence"
+  },
+  {
+   "front": "Protein restriction in HE?",
+   "back": "Discouraged"
+  },
+  {
+   "front": "ACLF mortality?",
+   "back": "20–70% at 28 days"
+  },
+  {
+   "front": "Hepatopulmonary syndrome?",
+   "back": "Hypoxemia from intrapulmonary shunts; platypnea; bubble echo"
+  },
+  {
+   "front": "Portopulmonary hypertension diagnosis?",
+   "back": "RHC: ↑mPAP, ↑PVR, normal PCWP"
+  },
+  {
+   "front": "Nutrition goals in cirrhosis?",
+   "back": "35 kcal/kg/day; protein 1.2–1.5 g/kg/day; small frequent meals"
+  },
+  {
+   "front": "INR before procedures in cirrhosis?",
+   "back": "Routine correction not required"
+  },
+  {
+   "front": "Cholestatic coagulopathy fix?",
+   "back": "IV/IM vitamin K"
+  },
+  {
+   "front": "DVT prophylaxis in hospitalized cirrhotics?",
+   "back": "Generally recommended"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 56-year-old man with alcohol-associated cirrhosis has hematemesis, a blood pressure of 88/50 mm Hg and a hemoglobin of 6.4 g/dL. He is resuscitated with IV fluids. Besides urgent endoscopy, which combination is most appropriate before the procedure?",
+   "options": [
+    "FFP to normalize INR, and transfusion to Hb 12 g/dL",
+    "IV octreotide, IV ceftriaxone, and restrictive transfusion (threshold Hb 7, target 7–9 g/dL)",
+    "Propranolol IV bolus and FFP",
+    "Immediate TIPS before endoscopy in all patients",
+    "High-dose PPI alone"
+   ],
+   "answer": 1,
+   "explain": "Acute variceal bleeding is managed with vasoconstrictors (octreotide/somatostatin), prophylactic ceftriaxone before endoscopy, and restrictive transfusion (start at Hb <7, target 7–9). Don't use FFP to correct INR unless there is coagulopathic bleeding elsewhere. (A: Liberal transfusion worsens outcomes.) (C: NSBB isn't used acutely, and FFP isn't indicated.) (D: TIPS is for endoscopic failure or gastric varices.) (E: Inadequate.) Source: Ch 0355, Treatment: Variceal Hemorrhage"
+  },
+  {
+   "q": "A 60-year-old woman with compensated HCV cirrhosis (now cured) has medium-sized esophageal varices without prior bleeding. Heart rate is 82 and blood pressure 128/76 mm Hg. Which primary prophylaxis is preferred?",
+   "options": [
+    "Carvedilol",
+    "Isosorbide mononitrate alone",
+    "TIPS",
+    "No prophylaxis needed",
+    "Sclerotherapy"
+   ],
+   "answer": 0,
+   "explain": "For medium or large varices, primary prophylaxis is an NSBB or band ligation. Carvedilol is increasingly preferred: it lowers portal pressure more, needs no heart-rate goal, and may prevent decompensation. (B: Not recommended as monotherapy.) (C: Not for primary prophylaxis.) (D: Prophylaxis is indicated.) (E: Not the cited approach.) Source: Ch 0355, Treatment: Variceal Hemorrhage"
+  },
+  {
+   "q": "A 52-year-old man with cirrhosis and new-onset ascites undergoes diagnostic paracentesis. Serum albumin is 2.8 g/dL, ascitic albumin 0.9 g/dL, ascitic total protein 1.1 g/dL, and PMN count 80/µL. Which interpretation is correct?",
+   "options": [
+    "SAAG 1.9 indicates portal hypertension, and low protein (<1.5 g/dL) increases SBP risk",
+    "SAAG <1.1 suggests peritoneal carcinomatosis",
+    "PMN count indicates SBP",
+    "High protein suggests cardiac ascites",
+    "Fluid should be classified as exudate by Light's criteria"
+   ],
+   "answer": 0,
+   "explain": "SAAG = 2.8 − 0.9 = 1.9 (≥1.1), indicating portal hypertension. Ascitic protein <1.5 g/dL raises SBP risk, and PMN <250 excludes infection. (B: SAAG is ≥1.1.) (C: PMN is <250.) (D: Protein is low.) (E: SAAG has replaced the exudate/transudate classification.) Source: Ch 0355, Ascites (Diagnosis)"
+  },
+  {
+   "q": "A 64-year-old woman with cirrhosis and ascites is admitted with mild confusion and a creatinine rise from 1.0 to 1.6 mg/dL. She has no fever or abdominal pain. Paracentesis shows a PMN count of 620/µL with a single gram-negative rod on Gram stain. Besides IV cefotaxime or ceftriaxone, what should be given?",
+   "options": [
+    "Furosemide to protect the kidneys",
+    "Oral rifaximin alone",
+    "Large-volume paracentesis of 8 L without albumin",
+    "IV albumin 1.5 g/kg on day 1 and 1 g/kg on day 3",
+    "Exploratory laparotomy"
+   ],
+   "answer": 3,
+   "explain": "SBP (PMN >250, single organism) is treated with an IV third-generation cephalosporin for 5 days plus albumin 1.5 g/kg on day 1 and 1 g/kg on day 3, which reduces renal failure and improves survival. (A: Worsens renal function.) (B: Inadequate.) (C: Albumin is needed and large-volume tapping isn't indicated now.) (E: A single organism suggests SBP, not secondary peritonitis.) Source: Ch 0355, Spontaneous Bacterial Peritonitis"
+  },
+  {
+   "q": "A 58-year-old man with cirrhosis has ascites despite adherence to a 2 g sodium diet and spironolactone 400 mg plus furosemide 160 mg daily. Serum sodium is 128 mEq/L. He requires a 7-L paracentesis. What should accompany it?",
+   "options": [
+    "No replacement is needed",
+    "Normal saline 3 L",
+    "25% albumin, about 6–8 g per liter removed",
+    "Hypertonic saline",
+    "FFP"
+   ],
+   "answer": 2,
+   "explain": "After large-volume paracentesis of ≥5 L, give IV 25% albumin at 6–8 g per liter removed to prevent circulatory dysfunction. (A: Replacement is needed.) (B: Not recommended.) (D: Not recommended.) (E: Not recommended.) Source: Ch 0355, Treatment: Ascites"
+  },
+  {
+   "q": "A 61-year-old woman with cirrhosis is brought in confused and drowsy, with asterixis. She has been constipated for 4 days. Ammonia is mildly elevated. What is the most appropriate management?",
+   "options": [
+    "Repeat ammonia level to guide therapy",
+    "Restrict dietary protein to 20 g/day",
+    "Search for and treat precipitants, and give lactulose titrated to 2–3 soft stools daily",
+    "Neomycin as first-line therapy",
+    "Benzodiazepine for agitation"
+   ],
+   "answer": 2,
+   "explain": "Hepatic encephalopathy is a clinical diagnosis. Treat precipitants (here constipation; also check for bleeding, infection, volume and electrolytes) and give lactulose titrated to 2–3 soft stools daily. (A: Ammonia correlates poorly and isn't used to guide therapy.) (B: Protein restriction is discouraged.) (D: Neomycin has been replaced because of toxicity.) (E: Sedatives worsen encephalopathy.) Source: Ch 0355, Hepatic Encephalopathy"
+  },
+  {
+   "q": "A 55-year-old man with cirrhosis had two hospitalizations for hepatic encephalopathy in 3 months despite adherence to lactulose. What should be added?",
+   "options": [
+    "Metronidazole long-term",
+    "Flumazenil daily",
+    "Protein restriction",
+    "Rifaximin 550 mg twice daily",
+    "Neomycin long-term"
+   ],
+   "answer": 3,
+   "explain": "Rifaximin 550 mg twice daily added to lactulose is very effective at preventing recurrent encephalopathy. (A: Toxic and has been replaced.) (B: Not recommended.) (C: Protein restriction is discouraged.) (E: Toxic and has been replaced.) Source: Ch 0355, Treatment: Hepatic Encephalopathy"
+  },
+  {
+   "q": "A 57-year-old man with cirrhosis and tense ascites has creatinine rising from 1.1 to 2.6 mg/dL over a week. Diuretics were stopped and albumin 1 g/kg/day given for 48 hours without improvement. Urinalysis is bland, there's no shock or nephrotoxin exposure, and ultrasound is normal. What is the most appropriate treatment?",
+   "options": [
+    "More IV crystalloid",
+    "Restart furosemide",
+    "Hemodialysis as definitive therapy",
+    "NSAIDs for pain control",
+    "Terlipressin (or norepinephrine in ICU) with albumin, and transplant evaluation"
+   ],
+   "answer": 4,
+   "explain": "HRS-AKI (no response to stopping diuretics and 48 hours of albumin, other causes excluded) is treated with terlipressin or norepinephrine plus albumin. Liver transplant is the best therapy. (A: Ineffective.) (B: Harmful.) (C: Dialysis is only a bridge.) (D: Harmful.) Source: Ch 0355, Hepatorenal Syndrome"
+  },
+  {
+   "q": "A 50-year-old woman has fatigue and generalized pruritus that worsens at night. ALP is 410 U/L, GGT is elevated, ALT is 52 U/L, IgM is elevated, and antimitochondrial antibody is positive. Ultrasound shows a normal biliary tree. What is the first-line treatment?",
+   "options": [
+    "Prednisone",
+    "Ursodeoxycholic acid 13–15 mg/kg/day",
+    "Azathioprine",
+    "ERCP with stenting",
+    "Obeticholic acid as initial monotherapy regardless of disease stage"
+   ],
+   "answer": 1,
+   "explain": "PBC (middle-aged woman, pruritus, cholestatic enzymes, high IgM, AMA positive) is treated with UDCA 13–15 mg/kg/day. Obeticholic acid, elafibranor or seladelpar are added for inadequate response and avoided in decompensated cirrhosis. (A: Not first line.) (C: Not first line.) (D: Not indicated.) (E: Second line, not first.) Source: Ch 0355, Primary Biliary Cholangitis"
+  },
+  {
+   "q": "A 34-year-old man with ulcerative colitis has an ALP of 3 times the upper limit of normal, normal bilirubin, and negative AMA. What is the best next diagnostic test?",
+   "options": [
+    "Liver biopsy as the definitive test",
+    "Antimitochondrial antibody repeat",
+    "MRCP",
+    "HIDA scan",
+    "CT abdomen without contrast"
+   ],
+   "answer": 2,
+   "explain": "PSC (60–80% have IBD, mainly UC) requires cholangiography. MRCP is the initial imaging of choice and shows multifocal strictures with beading. (A: Biopsy isn't diagnostic.) (B: Not indicated.) (D: Not useful.) (E: Not useful.) Source: Ch 0355, Primary Sclerosing Cholangitis"
+  },
+  {
+   "q": "A 62-year-old woman with cirrhosis has dyspnea that worsens when upright and improves lying down. Room air saturation is 87% upright and 93% supine. Chest x-ray and pulmonary function tests are unremarkable. Which test confirms the most likely diagnosis?",
+   "options": [
+    "Contrast-enhanced (bubble) echocardiography showing intrapulmonary shunting",
+    "Right heart catheterization showing elevated PVR",
+    "Ventilation-perfusion scan",
+    "High-resolution CT",
+    "Bronchoscopy"
+   ],
+   "answer": 0,
+   "explain": "Hepatopulmonary syndrome (hypoxemia with platypnea/orthodeoxia and no lung disease) is confirmed by showing shunting on bubble echocardiography. (B: Right heart catheterization confirms portopulmonary hypertension.) (C: Not diagnostic.) (D: Not diagnostic.) (E: Not diagnostic.) Source: Ch 0355, Liver-Lung Syndromes"
+  },
+  {
+   "q": "A 59-year-old man with cirrhosis has an INR of 2.1 and platelets of 72,000/µL. He needs a diagnostic paracentesis. What is the most appropriate approach?",
+   "options": [
+    "Transfuse FFP to INR <1.5 first",
+    "Transfuse platelets to >100,000/µL first",
+    "Give vitamin K and wait 3 days",
+    "Defer paracentesis",
+    "Proceed without routine correction of INR; it doesn't reliably reflect bleeding risk in cirrhosis"
+   ],
+   "answer": 4,
+   "explain": "INR doesn't reliably measure clotting in cirrhosis because hemostasis is rebalanced. Routine correction before procedures isn't required. (A: Unnecessary correction.) (B: Unnecessary correction.) (C: Unnecessary delay.) (D: Unnecessary delay.) Source: Ch 0355, Abnormalities in Coagulation"
+  },
+  {
+   "q": "A 66-year-old man with well-compensated cirrhosis (inactive disease after HCV cure) had no varices on EGD 3 years ago. Elastography is 25 kPa and platelets are 95,000/µL. What is the recommended surveillance?",
+   "options": [
+    "No further endoscopy ever",
+    "Repeat upper endoscopy now (every 3 years with inactive disease)",
+    "EGD every 6 months",
+    "CT scan instead of endoscopy",
+    "Start band ligation empirically"
+   ],
+   "answer": 1,
+   "explain": "Screen with endoscopy every 2 years with active disease and every 3 years with inactive disease. Screening can be skipped only if stiffness is <20 kPa and platelets are normal, which isn't the case here. (A: He still needs screening.) (C: Too frequent.) (D: Not equivalent.) (E: No varices are documented.) Source: Ch 0355, Treatment: Variceal Hemorrhage"
+  },
+  {
+   "q": "A 48-year-old woman with cirrhosis has recurrent variceal bleeding despite band ligation plus carvedilol after a first bleed. What is the most appropriate next step for long-term prevention?",
+   "options": [
+    "Increase carvedilol only",
+    "Sclerotherapy alone",
+    "Long-term balloon tamponade",
+    "Transjugular intrahepatic portosystemic shunt (TIPS), with transplant evaluation",
+    "Splenectomy"
+   ],
+   "answer": 3,
+   "explain": "If variceal bleeding recurs despite band ligation plus NSBB, perform TIPS for long-term prevention. All TIPS patients should be considered for transplant. (A: Inadequate.) (B: Inadequate.) (C: Tamponade is only a bridge.) (E: Not indicated.) Source: Ch 0355, Treatment: Variceal Hemorrhage"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0357-diseases-of-the-gallbladder-and-bile-ducts",
+ "name": "Diseases of the Gallbladder and Bile Ducts (Harrison Ch 357)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 357: Diseases of the Gallbladder and Bile Ducts.",
+ "chapter": "Gastroenterology",
+ "flashcards": [
+  {
+   "front": "Most common gallstone type in the West?",
+   "back": "Cholesterol (>90%)"
+  },
+  {
+   "front": "Three mechanisms of cholesterol stones?",
+   "back": "Supersaturation, accelerated nucleation, gallbladder hypomotility"
+  },
+  {
+   "front": "Highest US gallstone prevalence?",
+   "back": "Native Americans"
+  },
+  {
+   "front": "Risk factors for cholesterol stones?",
+   "back": "Obesity, rapid weight loss, estrogen/OCP, pregnancy, TPN, fasting, octreotide, age"
+  },
+  {
+   "front": "Prevent gallstones during rapid weight loss?",
+   "back": "UDCA 500–600 mg/day"
+  },
+  {
+   "front": "Black pigment stone causes?",
+   "back": "Chronic hemolysis, alcohol cirrhosis, CF, ileal disease, ineffective erythropoiesis"
+  },
+  {
+   "front": "Brown pigment stone causes?",
+   "back": "Biliary infection/parasites; primary duct stones"
+  },
+  {
+   "front": "Sludge vs stone on ultrasound?",
+   "back": "Sludge layers and shifts without acoustic shadowing"
+  },
+  {
+   "front": "Best test for gallstones?",
+   "back": "Ultrasound (>95% accurate)"
+  },
+  {
+   "front": "HIDA: ducts seen, gallbladder not?",
+   "back": "Cystic duct obstruction (acute cholecystitis)"
+  },
+  {
+   "front": "Biliary colic duration?",
+   "back": "30 min–5 h; >5 h suggests cholecystitis"
+  },
+  {
+   "front": "Biliary pain with fever/rigors?",
+   "back": "Complication: cholecystitis, cholangitis, pancreatitis"
+  },
+  {
+   "front": "Asymptomatic gallstones management?",
+   "back": "Expectant; no prophylactic cholecystectomy (complications 0.1–0.3%/yr)"
+  },
+  {
+   "front": "Cholecystectomy indications?",
+   "back": "Frequent/severe symptoms, prior complication; consider stones >3 cm"
+  },
+  {
+   "front": "Laparoscopic cholecystectomy bile duct injury rate?",
+   "back": "0.2–0.6%"
+  },
+  {
+   "front": "UDCA dissolution candidates?",
+   "back": "Radiolucent cholesterol stones <10 mm (best <5 mm), functioning GB"
+  },
+  {
+   "front": "Acute cholecystitis triad?",
+   "back": "RUQ tenderness, fever, leukocytosis (+ Murphy sign)"
+  },
+  {
+   "front": "Acute cholecystitis US findings?",
+   "back": "Stones, wall thickening, pericholecystic fluid"
+  },
+  {
+   "front": "Bilirubin >5 mg/dL in cholecystitis?",
+   "back": "Suspect CBD stone"
+  },
+  {
+   "front": "Antibiotics for severe cholecystitis?",
+   "back": "Pip-tazo, carbapenem, ceftriaxone + metronidazole, or levofloxacin + metronidazole"
+  },
+  {
+   "front": "Timing of cholecystectomy for acute cholecystitis?",
+   "back": "Early laparoscopic within 48–72 h"
+  },
+  {
+   "front": "High-risk patient with cholecystitis?",
+   "back": "Percutaneous cholecystostomy, interval cholecystectomy"
+  },
+  {
+   "front": "Mirizzi syndrome?",
+   "back": "Cystic duct stone compressing CBD → jaundice"
+  },
+  {
+   "front": "Acalculous cholecystitis setting?",
+   "back": "Critically ill: burns, trauma, TPN/fasting, postpartum, major surgery"
+  },
+  {
+   "front": "Biliary dyskinesia criteria?",
+   "back": "Biliary pain, CCK-HIDA EF <40%, CCK reproduces pain"
+  },
+  {
+   "front": "Emphysematous cholecystitis?",
+   "back": "Elderly diabetic men; gas in GB wall; urgent surgery + antibiotics"
+  },
+  {
+   "front": "Gallbladder empyema?",
+   "back": "Sepsis picture → emergency surgery"
+  },
+  {
+   "front": "Free GB perforation clue?",
+   "back": "Transient pain relief then peritonitis (~30% mortality)"
+  },
+  {
+   "front": "Gallstone ileus findings?",
+   "back": "SBO + pneumobilia + ectopic stone at ileocecal valve"
+  },
+  {
+   "front": "Gallstone ileus surgery?",
+   "back": "Enterolithotomy; leave gallbladder/fistula"
+  },
+  {
+   "front": "Porcelain gallbladder?",
+   "back": "Low cancer risk; cholecystectomy not mandatory"
+  },
+  {
+   "front": "Gallbladder polyp cholecystectomy criteria?",
+   "back": "Symptoms, or >10 mm (age >50), with stones, or growth"
+  },
+  {
+   "front": "Most common cause of post-cholecystectomy symptoms?",
+   "back": "Non-biliary (IBS most often)"
+  },
+  {
+   "front": "Postcholecystectomy diarrhea treatment?",
+   "back": "Cholestyramine/colestipol"
+  },
+  {
+   "front": "Biliary atresia?",
+   "back": "Jaundice + pale stools in first month; Kasai procedure"
+  },
+  {
+   "front": "Choledochal cyst management?",
+   "back": "Excision (cholangiocarcinoma risk)"
+  },
+  {
+   "front": "Caroli disease?",
+   "back": "Intrahepatic duct ectasia: cholangitis, abscesses, brown stones"
+  },
+  {
+   "front": "Charcot triad?",
+   "back": "Biliary pain, jaundice, fever with chills"
+  },
+  {
+   "front": "Suppurative cholangitis treatment?",
+   "back": "Antibiotics + urgent ERCP with sphincterotomy"
+  },
+  {
+   "front": "Courvoisier sign?",
+   "back": "Palpable nontender GB with jaundice → malignancy"
+  },
+  {
+   "front": "Bilirubin ≥20 mg/dL in obstruction?",
+   "back": "Suggests neoplasm (stones rarely >15)"
+  },
+  {
+   "front": "Lab recovery after relieving obstruction?",
+   "back": "ALT fast, bilirubin 1–2 weeks, ALP slowest"
+  },
+  {
+   "front": "First test for suspected biliary obstruction?",
+   "back": "Ultrasound"
+  },
+  {
+   "front": "First choice to look for CBD stones?",
+   "back": "MRCP"
+  },
+  {
+   "front": "Most sensitive for ampullary stones?",
+   "back": "Endoscopic ultrasound"
+  },
+  {
+   "front": "When ERCP?",
+   "back": "When intervention likely (stones, stricture sampling/stent, sphincterotomy)"
+  },
+  {
+   "front": "When PTC?",
+   "back": "ERCP failed/contraindicated, proximal obstruction with dilated ducts"
+  },
+  {
+   "front": "Risk factors for CBD stones?",
+   "back": "Prior jaundice/pancreatitis, abnormal LFTs, dilated CBD"
+  },
+  {
+   "front": "CBD stones before laparoscopic cholecystectomy?",
+   "back": "Preoperative ERCP with sphincterotomy and extraction"
+  },
+  {
+   "front": "Hemobilia triad?",
+   "back": "Biliary pain, jaundice, GI bleeding (melena)"
+  },
+  {
+   "front": "Most common cause of extrinsic bile duct compression?",
+   "back": "Pancreatic head carcinoma"
+  },
+  {
+   "front": "Biliary flukes?",
+   "back": "Clonorchis, Opisthorchis, Fasciola → recurrent pyogenic cholangitis"
+  },
+  {
+   "front": "Test in all sclerosing cholangitis?",
+   "back": "Serum IgG4"
+  },
+  {
+   "front": "IgG4 cholangitis treatment?",
+   "back": "Glucocorticoids (azathioprine/rituximab for relapse)"
+  },
+  {
+   "front": "PSC dominant stricture?",
+   "back": "Balloon dilation preferred over stenting"
+  },
+  {
+   "front": "Small-duct PSC?",
+   "back": "Normal cholangiogram, PSC histology, IBD; better prognosis"
+  },
+  {
+   "front": "AIDS cholangiopathy organisms?",
+   "back": "Cryptosporidium, CMV, MAC, microsporidia"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 44-year-old woman has gallstones found incidentally on ultrasound done for kidney stones. She has never had abdominal pain. What is the most appropriate management?",
+   "options": [
+    "Laparoscopic cholecystectomy",
+    "Expectant management without surgery",
+    "Ursodeoxycholic acid indefinitely",
+    "ERCP",
+    "HIDA scan"
+   ],
+   "answer": 1,
+   "explain": "Most asymptomatic gallstones stay silent. Complications occur at 0.1–0.3% per year, and prophylactic cholecystectomy isn't warranted. (A: Not warranted.) (C: Not indicated.) (D: Not indicated.) (E: Not indicated.) Source: Ch 0357, Natural History; Treatment: Gallstones"
+  },
+  {
+   "q": "A 38-year-old woman has 14 hours of constant RUQ pain radiating to the right scapula, a temperature of 38.4°C, and a WBC of 14,200/µL. She has inspiratory arrest on RUQ palpation. Ultrasound shows gallstones, a thickened wall and pericholecystic fluid. Bilirubin is 1.4 mg/dL. After IV fluids and antibiotics, what is the best definitive management?",
+   "options": [
+    "Discharge with oral antibiotics, with elective surgery in 6–8 weeks",
+    "Ursodeoxycholic acid",
+    "Laparoscopic cholecystectomy within 72 hours",
+    "ERCP with sphincterotomy",
+    "Lithotripsy"
+   ],
+   "answer": 2,
+   "explain": "Uncomplicated acute cholecystitis is best treated with early laparoscopic cholecystectomy (within 48–72 hours). Complications aren't higher than with delayed surgery, and early surgery avoids recurrence. (A: Delayed surgery is reserved for high-risk patients or unclear diagnosis.) (B: Not definitive.) (D: For CBD stones.) (E: Not appropriate.) Source: Ch 0357, Treatment: Acute Cholecystitis"
+  },
+  {
+   "q": "A 79-year-old man with severe COPD and recent MI develops acute calculous cholecystitis with sepsis. He is judged too high-risk for surgery. What is the most appropriate intervention?",
+   "options": [
+    "Percutaneous cholecystostomy, with interval cholecystectomy if he recovers",
+    "Open cholecystectomy immediately",
+    "Antibiotics alone indefinitely",
+    "ERCP with sphincterotomy only",
+    "UDCA"
+   ],
+   "answer": 0,
+   "explain": "Seriously ill or debilitated patients can be managed with percutaneous cholecystostomy (or endoscopic drainage), followed by elective cholecystectomy later. (B: Too risky.) (C: Inadequate.) (D: Doesn't drain the gallbladder.) (E: Not appropriate.) Source: Ch 0357, Treatment: Acute Cholecystitis"
+  },
+  {
+   "q": "A 52-year-old man in the ICU for 2 weeks with burns and on TPN develops fever and RUQ tenderness. Ultrasound shows a distended gallbladder with wall thickening and pericholecystic fluid, without stones. What is the most likely diagnosis?",
+   "options": [
+    "Biliary dyskinesia",
+    "Gallbladder carcinoma",
+    "Mirizzi syndrome",
+    "Acute acalculous cholecystitis",
+    "Sphincter of Oddi dysfunction"
+   ],
+   "answer": 3,
+   "explain": "Acalculous cholecystitis occurs in critically ill patients (burns, trauma, prolonged fasting/TPN, major surgery). It carries more complications and needs early intervention. (A: Doesn't fit an acutely ill ICU patient.) (B: Doesn't fit.) (C: Requires a stone.) (E: Doesn't fit.) Source: Ch 0357, Acalculous Cholecystitis"
+  },
+  {
+   "q": "A 70-year-old diabetic man has severe RUQ pain, fever and crepitus over the RUQ. CT shows gas within the gallbladder wall. What is the most appropriate management?",
+   "options": [
+    "Oral antibiotics and outpatient follow-up",
+    "Elective cholecystectomy in 6 weeks",
+    "HIDA scan",
+    "UDCA",
+    "Urgent cholecystectomy with broad-spectrum antibiotics covering anaerobes"
+   ],
+   "answer": 4,
+   "explain": "Emphysematous cholecystitis (elderly men, diabetics, gas-forming organisms such as *C. perfringens*) carries high morbidity. Prompt surgery with antibiotics is mandatory. (A: Inadequate.) (B: Delay is dangerous.) (C: Not needed.) (D: Not appropriate.) Source: Ch 0357, Emphysematous Cholecystitis"
+  },
+  {
+   "q": "A 67-year-old woman has RUQ pain, jaundice, fever of 39.6°C with rigors, hypotension and confusion. Bilirubin is 6.8 mg/dL and ALP 480 U/L, and ultrasound shows a dilated CBD. After resuscitation and IV antibiotics, what is the most important next step?",
+   "options": [
+    "Urgent biliary decompression by ERCP with sphincterotomy",
+    "HIDA scan",
+    "Elective cholecystectomy next week",
+    "Observation for 48 hours on antibiotics alone",
+    "Liver biopsy"
+   ],
+   "answer": 0,
+   "explain": "Suppurative cholangitis (Charcot triad plus shock and confusion) has near-100% mortality without decompression. ERCP with sphincterotomy is the preferred initial procedure. (B: Delays drainage.) (C: Delays drainage.) (D: Response to antibiotics alone is poor.) (E: Not indicated.) Source: Ch 0357, Cholangitis"
+  },
+  {
+   "q": "A 71-year-old man has painless progressive jaundice, weight loss and pruritus. On exam his gallbladder is palpable and nontender. Bilirubin is 22 mg/dL. Which is the most likely cause?",
+   "options": [
+    "Choledocholithiasis",
+    "Malignant obstruction (e.g., pancreatic head carcinoma)",
+    "Acute cholecystitis",
+    "Gilbert syndrome",
+    "Hemolysis"
+   ],
+   "answer": 1,
+   "explain": "Painless jaundice, a palpable gallbladder (Courvoisier) and bilirubin ≥20 mg/dL suggest malignant obstruction. Stones rarely raise bilirubin above 15. (A: Bilirubin is too high and the gallbladder is palpable.) (C: Painful.) (D: Unconjugated and mild.) (E: Unconjugated and mild.) Source: Ch 0357, Obstructive Jaundice"
+  },
+  {
+   "q": "A 45-year-old woman with symptomatic cholelithiasis has bilirubin of 3.1 mg/dL and ALP of 290 U/L, and ultrasound shows a CBD of 9 mm. She is scheduled for laparoscopic cholecystectomy. What is the preferred approach to suspected CBD stones before surgery?",
+   "options": [
+    "Proceed with cholecystectomy only",
+    "HIDA scan",
+    "Ursodeoxycholic acid for 6 months first",
+    "CT without contrast",
+    "Preoperative ERCP with sphincterotomy and stone extraction (or MRCP first if probability is intermediate)"
+   ],
+   "answer": 4,
+   "explain": "Risk factors for CBD stones (abnormal LFTs, dilated CBD, prior jaundice) favor preoperative ERCP with sphincterotomy and extraction. MRCP is the first choice to assess for stones when intervention isn't yet certain. (A: May leave stones.) (B: Doesn't assess duct stones.) (C: Not appropriate.) (D: Not adequate.) Source: Ch 0357, Diagnosis and Treatment (Choledocholithiasis); Table 357-3"
+  },
+  {
+   "q": "A 74-year-old woman has small-bowel obstruction. Plain film shows air in the biliary tree and a calcified mass in the right lower quadrant. What is the most appropriate operation?",
+   "options": [
+    "Enterolithotomy (stone extraction), leaving the gallbladder and fistula alone",
+    "Cholecystectomy, fistula repair and enterolithotomy at one stage",
+    "Right hemicolectomy",
+    "ERCP",
+    "NG decompression only"
+   ],
+   "answer": 0,
+   "explain": "Gallstone ileus (SBO, pneumobilia, ectopic stone) is relieved by laparotomy with stone extraction. In general, the gallbladder and fistula are left alone. (B: Not recommended in general.) (C: Not indicated.) (D: Doesn't relieve ileal obstruction.) (E: Inadequate.) Source: Ch 0357, Fistula Formation and Gallstone Ileus"
+  },
+  {
+   "q": "A 36-year-old woman is starting a very-low-calorie diet expected to produce rapid weight loss. Which medication reduces her risk of developing gallstones?",
+   "options": [
+    "Octreotide",
+    "Clofibrate",
+    "Ursodeoxycholic acid",
+    "Estrogen",
+    "Cholestyramine"
+   ],
+   "answer": 2,
+   "explain": "UDCA 600 mg/day reduced gallstones during a very-low-calorie diet (3% vs 28%). (A: Increases risk.) (B: Increases risk.) (D: Increases risk.) (E: Not preventive.) Source: Ch 0357, Cholesterol Stones and Biliary Sludge"
+  },
+  {
+   "q": "A 49-year-old man had laparoscopic cholecystectomy 6 months ago and now has three or more watery stools daily. Workup for infection is negative. What is the most appropriate treatment?",
+   "options": [
+    "Repeat surgery for cystic duct stump",
+    "ERCP",
+    "Metronidazole",
+    "Bile acid sequestrant such as cholestyramine",
+    "Mesalamine"
+   ],
+   "answer": 3,
+   "explain": "Postcholecystectomy diarrhea (5–10%) results from increased colonic bile acid delivery and responds to cholestyramine or colestipol. (A: Stump syndrome is rarely the true cause.) (B: Not indicated.) (C: Not indicated.) (E: Not indicated.) Source: Ch 0357, Bile Salt–Induced Diarrhea"
+  },
+  {
+   "q": "A 55-year-old woman has an incidental 12-mm gallbladder polyp on ultrasound without gallstones. She is asymptomatic. What is recommended?",
+   "options": [
+    "No follow-up ever",
+    "Ursodeoxycholic acid",
+    "ERCP",
+    "Cholecystectomy (polyp >10 mm in a patient over 50), or monitoring if low-risk features per newer guidance",
+    "Polypectomy by colonoscopy"
+   ],
+   "answer": 3,
+   "explain": "Cholecystectomy is recommended for symptomatic polyps or for asymptomatic patients over 50 with polyps >10 mm, gallstones or growth. Newer guidance allows monitoring for 10–14 mm polyps with low-risk features. (A: Some management is needed.) (B: Not appropriate.) (C: Not appropriate.) (E: Not appropriate.) Source: Ch 0357, The Hyperplastic Cholecystoses (polyps)"
+  },
+  {
+   "q": "A 58-year-old man has jaundice and cholangiographic strictures suggestive of sclerosing cholangitis. He has no IBD but had prior autoimmune pancreatitis. Which test is most important before labeling this PSC?",
+   "options": [
+    "Antimitochondrial antibody",
+    "Serum IgG4",
+    "CA 19-9 only",
+    "HIDA scan",
+    "α-fetoprotein"
+   ],
+   "answer": 1,
+   "explain": "All patients with sclerosing cholangitis should have serum IgG4 checked. IgG4 cholangitis (often with autoimmune pancreatitis, especially without IBD) responds to glucocorticoids. (A: For PBC.) (C: Insufficient alone.) (D: Not relevant.) (E: Not relevant.) Source: Ch 0357, Sclerosing Cholangitis"
+  },
+  {
+   "q": "A 27-year-old woman with sickle cell disease has recurrent biliary colic. What type of gallstones is most likely?",
+   "options": [
+    "Cholesterol stones",
+    "Brown pigment stones from parasitic infection",
+    "Black pigment (calcium bilirubinate) stones",
+    "Struvite stones",
+    "Cystine stones"
+   ],
+   "answer": 2,
+   "explain": "Chronic hemolysis (sickle cell disease) produces black pigment (calcium bilirubinate) stones. (A: Not the hemolysis-related type.) (B: Brown stones come from infection or parasites.) (D: Not gallstone types.) (E: Not gallstone types.) Source: Ch 0357, Pigment Stones; Table 357-1"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0359-acute-and-chronic-pancreatitis",
+ "name": "Acute and Chronic Pancreatitis (Harrison Ch 359)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 359: Acute and Chronic Pancreatitis.",
+ "chapter": "Gastroenterology",
+ "flashcards": [
+  {
+   "front": "Two leading causes of acute pancreatitis?",
+   "back": "Gallstones (30–60%) and alcohol (15–30%)"
+  },
+  {
+   "front": "Gallstone size with highest pancreatitis risk?",
+   "back": "<5 mm (4× risk)"
+  },
+  {
+   "front": "Reducing post-ERCP pancreatitis?",
+   "back": "Prophylactic pancreatic duct stent and/or rectal indomethacin"
+  },
+  {
+   "front": "Triglyceride level causing pancreatitis?",
+   "back": "Usually >1000 mg/dL"
+  },
+  {
+   "front": "Drugs causing pancreatitis?",
+   "back": "Azathioprine/6-MP, sulfonamides, estrogens, tetracycline, valproate, 5-ASA, DPP-4 inhibitors"
+  },
+  {
+   "front": "Pancreas divisum role?",
+   "back": "Usually not causal alone"
+  },
+  {
+   "front": "Gene sufficient to cause pancreatitis?",
+   "back": "PRSS1 (cationic trypsinogen)"
+  },
+  {
+   "front": "Acute pancreatitis pain?",
+   "back": "Steady epigastric, radiating to back"
+  },
+  {
+   "front": "Cullen vs Grey Turner signs?",
+   "back": "Periumbilical vs flank discoloration (hemorrhage)"
+  },
+  {
+   "front": "Diagnosis of acute pancreatitis?",
+   "back": "2 of 3: typical pain, lipase/amylase ≥3× ULN, imaging"
+  },
+  {
+   "front": "Lipase vs amylase?",
+   "back": "Lipase more specific, stays elevated 7–14 days"
+  },
+  {
+   "front": "Does lipase level predict severity?",
+   "back": "No"
+  },
+  {
+   "front": "Spurious amylase elevation?",
+   "back": "Acidemia (DKA); macroamylasemia"
+  },
+  {
+   "front": "Falsely low amylase?",
+   "back": "Severe hypertriglyceridemia"
+  },
+  {
+   "front": "ALT >3× ULN in pancreatitis?",
+   "back": "Suggests gallstone etiology"
+  },
+  {
+   "front": "Initial imaging in acute pancreatitis?",
+   "back": "Ultrasound (gallstones, CBD)"
+  },
+  {
+   "front": "When to get CT in acute pancreatitis?",
+   "back": "At 3–5 days if not improving (not first 48–72 h)"
+  },
+  {
+   "front": "Hemoconcentration marker of severity?",
+   "back": "Hematocrit >44%"
+  },
+  {
+   "front": "BISAP components?",
+   "back": "BUN >25, impaired mental status, SIRS, age >60, pleural effusion"
+  },
+  {
+   "front": "Mild vs moderately severe vs severe pancreatitis?",
+   "back": "No organ failure/complications; transient OF <48 h; persistent OF >48 h"
+  },
+  {
+   "front": "No SIRS at 24 h?",
+   "back": "Organ failure/necrosis unlikely"
+  },
+  {
+   "front": "Interstitial vs necrotizing frequency?",
+   "back": "90–95% vs 5–10%"
+  },
+  {
+   "front": "Mortality with multiorgan failure in pancreatitis?",
+   "back": "~50%"
+  },
+  {
+   "front": "Most important initial treatment?",
+   "back": "Early IV fluids (lactated Ringer's), reassess q6–8 h"
+  },
+  {
+   "front": "Monitoring fluid adequacy?",
+   "back": "Falling hematocrit and BUN"
+  },
+  {
+   "front": "Feeding in mild pancreatitis?",
+   "back": "Early low-fat solid diet when hungry"
+  },
+  {
+   "front": "Feeding in severe pancreatitis?",
+   "back": "Enteral (gastric OK) after 2–3 days, not TPN"
+  },
+  {
+   "front": "Prophylactic antibiotics in necrotizing pancreatitis?",
+   "back": "Not recommended"
+  },
+  {
+   "front": "ERCP in gallstone pancreatitis?",
+   "back": "Within 24–48 h if cholangitis/biliary obstruction"
+  },
+  {
+   "front": "Cholecystectomy timing after mild gallstone pancreatitis?",
+   "back": "Same admission"
+  },
+  {
+   "front": "Hypertriglyceridemic pancreatitis treatment?",
+   "back": "IV insulin; NPO 24–36 h"
+  },
+  {
+   "front": "Pseudocyst definition and management?",
+   "back": "Encapsulated fluid >4 wk, no necrosis; drain only if symptomatic"
+  },
+  {
+   "front": "Walled-off necrosis?",
+   "back": "Encapsulated necrosis >4 weeks after necrotizing pancreatitis"
+  },
+  {
+   "front": "Infected necrosis management?",
+   "back": "Antibiotics; step-up drainage → endoscopic necrosectomy; delay 4–6 wk"
+  },
+  {
+   "front": "Pancreatic duct disruption/ascites?",
+   "back": "Bridging pancreatic stent ≥6 weeks"
+  },
+  {
+   "front": "Splenic vein thrombosis complication?",
+   "back": "Gastric varices"
+  },
+  {
+   "front": "Pseudoaneurysm bleeding?",
+   "back": "Angiographic embolization"
+  },
+  {
+   "front": "Purtscher retinopathy?",
+   "back": "Sudden blindness in acute pancreatitis"
+  },
+  {
+   "front": "Recurrent idiopathic pancreatitis — consider?",
+   "back": "Microlithiasis, hypertriglyceridemia, cancer/IPMN, hereditary, CF"
+  },
+  {
+   "front": "Most common cause of chronic pancreatitis?",
+   "back": "Alcohol (plus smoking)"
+  },
+  {
+   "front": "Chronic pancreatitis triad?",
+   "back": "Pain, steatorrhea/weight loss, diabetes (± calcifications)"
+  },
+  {
+   "front": "Exocrine insufficiency test?",
+   "back": "Fecal elastase-1"
+  },
+  {
+   "front": "Amylase/lipase in chronic pancreatitis?",
+   "back": "Usually not elevated (may be low)"
+  },
+  {
+   "front": "Initial imaging for chronic pancreatitis?",
+   "back": "CT (calcifications, dilated duct)"
+  },
+  {
+   "front": "Pancreatic enzyme dose?",
+   "back": "25,000–50,000 lipase units/meal (up to 100,000) ± PPI"
+  },
+  {
+   "front": "Bone disease in chronic pancreatitis?",
+   "back": "~65% osteopenia/osteoporosis"
+  },
+  {
+   "front": "Hemosuccus pancreaticus?",
+   "back": "Arterial bleeding into the pancreatic duct"
+  },
+  {
+   "front": "Pancreatic cancer risk in chronic pancreatitis?",
+   "back": "~4% at 20 years (higher with PRSS1/tropical)"
+  },
+  {
+   "front": "Pain with dilated pancreatic duct?",
+   "back": "Surgical ductal decompression"
+  },
+  {
+   "front": "Type 1 autoimmune pancreatitis?",
+   "back": "IgG4-related; older men; sausage pancreas, other organs; relapses"
+  },
+  {
+   "front": "Type 2 autoimmune pancreatitis?",
+   "back": "Duct-centric GEL; younger; IBD association; rare relapse"
+  },
+  {
+   "front": "AIP treatment?",
+   "back": "Prednisone 40 mg × 4 wk, taper 5 mg/wk; rituximab for relapses"
+  },
+  {
+   "front": "AIP not responding to steroids?",
+   "back": "Suspect pancreatic cancer"
+  },
+  {
+   "front": "HISORt criteria?",
+   "back": "Histology, imaging, serology (IgG4), other organs, response to therapy"
+  },
+  {
+   "front": "Hereditary pancreatitis?",
+   "back": "PRSS1 autosomal dominant; childhood onset; ~10% cancer"
+  },
+  {
+   "front": "Annular pancreas?",
+   "back": "Duodenal obstruction; duodenojejunostomy"
+  },
+  {
+   "front": "Macroamylasemia?",
+   "back": "High serum, low urine amylase; benign"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 48-year-old woman has severe epigastric pain radiating to her back and vomiting. Lipase is 1,850 U/L (ULN 60), ALT is 310 U/L (ULN 40), and ultrasound shows gallstones with a CBD of 6 mm. She is afebrile, bilirubin is 1.6 mg/dL, and she has no organ failure. She improves over 3 days. What is the most appropriate management?",
+   "options": [
+    "Urgent ERCP within 24 hours",
+    "Cholecystectomy during the same admission",
+    "Elective cholecystectomy in 3 months",
+    "Ursodeoxycholic acid only",
+    "Prophylactic imipenem"
+   ],
+   "answer": 1,
+   "explain": "Mild gallstone pancreatitis carries a high recurrence risk, so cholecystectomy should be done during the same admission. ERCP within 24–48 hours is reserved for cholangitis or biliary obstruction. (A: No cholangitis or obstruction.) (C: Delay risks recurrence.) (D: Not adequate.) (E: Prophylactic antibiotics aren't recommended.) Source: Ch 0359, Gallstone Pancreatitis; Follow-Up Care"
+  },
+  {
+   "q": "A 51-year-old man admitted with acute pancreatitis is in the emergency department with normal vital signs and no organ failure. What is the most important initial treatment?",
+   "options": [
+    "Early IV fluid resuscitation, preferably with lactated Ringer's, with serial reassessment",
+    "Prophylactic carbapenem",
+    "Contrast-enhanced CT within 12 hours",
+    "TPN",
+    "Octreotide infusion"
+   ],
+   "answer": 0,
+   "explain": "Early IV fluid resuscitation is the most important intervention, with lactated Ringer's preferred and serial bedside assessment (hematocrit, BUN). (B: Not recommended.) (C: CT isn't needed early.) (D: TPN isn't indicated.) (E: Not recommended.) Source: Ch 0359, Fluid Resuscitation"
+  },
+  {
+   "q": "On day 5, a patient with acute pancreatitis still has persistent fever and SIRS and isn't improving. What is the most appropriate imaging?",
+   "options": [
+    "Plain abdominal radiograph",
+    "HIDA scan",
+    "Contrast-enhanced CT abdomen to assess for necrosis and local complications",
+    "Upper GI series",
+    "No imaging is needed"
+   ],
+   "answer": 2,
+   "explain": "Contrast-enhanced CT is best done 3–5 days in for patients not responding to supportive care, to assess for necrosis and local complications. (A: Not adequate.) (B: Not adequate.) (D: Not adequate.) (E: Deterioration requires imaging.) Source: Ch 0359, Imaging in Acute Pancreatitis"
+  },
+  {
+   "q": "A 39-year-old man with uncontrolled diabetes has acute pancreatitis. Triglycerides are 3,400 mg/dL and glucose 410 mg/dL. Besides supportive care, what is the initial targeted therapy?",
+   "options": [
+    "Oral fenofibrate immediately with early oral feeding",
+    "Plasmapheresis as standard first-line for all",
+    "Emergency ERCP",
+    "IV insulin infusion, keeping the patient NPO for the first 24–36 hours",
+    "Heparin bolus as proven therapy"
+   ],
+   "answer": 3,
+   "explain": "In hypertriglyceridemic pancreatitis, treat hyperglycemia with IV insulin, which lowers triglycerides, and keep the patient fasting for the first 24–36 hours. Heparin and plasmapheresis have no proven benefit. (A: Early feeding should be withheld initially.) (B: Unproven.) (C: Not indicated.) (E: Unproven.) Source: Ch 0359, Hypertriglyceridemia"
+  },
+  {
+   "q": "A 56-year-old woman with severe necrotizing pancreatitis is on hospital day 4, has no signs of infection, and isn't eating. Which nutrition plan is preferred?",
+   "options": [
+    "TPN",
+    "IV dextrose alone",
+    "NPO until all pain resolves, regardless of duration",
+    "Oral clear liquids only for 2 weeks",
+    "Enteral feeding (nasogastric or nasojejunal)"
+   ],
+   "answer": 4,
+   "explain": "In more severe pancreatitis, enteral nutrition after 2–3 days is preferred over TPN. It maintains gut barrier integrity and has fewer complications, and gastric feeding is safe. (A: TPN has more complications.) (B: Inadequate.) (C: Prolonged fasting is harmful.) (D: Inadequate.) Source: Ch 0359, Nutritional Therapy"
+  },
+  {
+   "q": "A 62-year-old man has sterile necrotizing pancreatitis on CT with no fever or signs of infection. Should prophylactic antibiotics be given?",
+   "options": [
+    "Yes, a carbapenem for 14 days",
+    "Yes, fluconazole to prevent fungal infection",
+    "Only if lipase is over 10 times ULN",
+    "Yes, always when necrosis exceeds 30%",
+    "No; prophylactic antibiotics aren't recommended"
+   ],
+   "answer": 4,
+   "explain": "Prophylactic antibiotics don't improve survival in necrotizing pancreatitis and may promote fungal infection. Use antibiotics only with clinical decompensation or confirmed infection. (A: Not recommended.) (B: Not recommended.) (C: Lipase doesn't correlate with severity.) (D: Not recommended.) Source: Ch 0359, Necrosis; Severity"
+  },
+  {
+   "q": "Four weeks after severe acute pancreatitis, a 45-year-old man is eating well and asymptomatic. CT shows a 5-cm encapsulated homogeneous fluid collection adjacent to the pancreas without necrosis. What is the most appropriate management?",
+   "options": [
+    "Observation; drain only if symptomatic",
+    "Immediate surgical drainage",
+    "Percutaneous drainage now",
+    "Long-term antibiotics",
+    "Pancreatectomy"
+   ],
+   "answer": 0,
+   "explain": "A pseudocyst (encapsulated, homogeneous fluid >4 weeks after interstitial pancreatitis) needs intervention only if symptomatic. (B: Not indicated.) (C: Not indicated.) (D: Not indicated.) (E: Not indicated.) Source: Ch 0359, Pseudocyst; Table 359-2"
+  },
+  {
+   "q": "Five weeks into necrotizing pancreatitis, a 58-year-old woman develops fever, leukocytosis and gas within a walled-off necrotic collection on CT. Broad-spectrum antibiotics are started, but she remains septic. What is the preferred next step?",
+   "options": [
+    "Open surgical necrosectomy immediately",
+    "Continue antibiotics alone for 3 months",
+    "Step-up approach: percutaneous or endoscopic transluminal drainage, then endoscopic necrosectomy if needed",
+    "Total pancreatectomy",
+    "Discharge home on oral antibiotics"
+   ],
+   "answer": 2,
+   "explain": "Infected walled-off necrosis that doesn't respond to antibiotics is managed with a step-up approach. Endoscopic or percutaneous drainage comes first, then endoscopic necrosectomy if needed; surgery is rarely required. (A: Initial surgery is inferior to endoscopy.) (B: She is septic and failing antibiotics.) (D: Not indicated.) (E: Unsafe.) Source: Ch 0359, Necrosis"
+  },
+  {
+   "q": "A 58-year-old man with heavy alcohol and tobacco use has chronic epigastric pain, 12-kg weight loss, foul greasy stools and new diabetes. CT shows pancreatic calcifications and a dilated pancreatic duct. Fecal elastase is low. What is the cornerstone treatment for his steatorrhea?",
+   "options": [
+    "Low-fat diet alone",
+    "Metronidazole",
+    "Cholestyramine",
+    "Pancreatic enzyme replacement (e.g., 25,000–50,000 lipase units with each meal)",
+    "Octreotide"
+   ],
+   "answer": 3,
+   "explain": "Pancreatic enzyme replacement (25,000–50,000 lipase units per meal, up to 100,000, ± PPI) is the cornerstone of treatment for exocrine insufficiency. (A: Inadequate alone.) (B: Not indicated.) (C: Not indicated.) (E: Not indicated.) Source: Ch 0359, Treatment: Chronic Pancreatitis"
+  },
+  {
+   "q": "A 67-year-old man has painless obstructive jaundice and weight loss. CT shows a diffusely enlarged \"sausage-shaped\" pancreas with a capsule-like rim and an intrapancreatic bile duct stricture. Serum IgG4 is elevated, and he has bilateral submandibular gland swelling. Cancer workup is negative. What is the most appropriate therapy?",
+   "options": [
+    "Pancreaticoduodenectomy",
+    "Celiac plexus block",
+    "Pancreatic enzymes alone",
+    "Prednisone 40 mg daily for 4 weeks, then taper",
+    "Gemcitabine-based chemotherapy"
+   ],
+   "answer": 3,
+   "explain": "Type 1 autoimmune (IgG4-related) pancreatitis responds dramatically to prednisone 40 mg for 4 weeks, then a taper of 5 mg/week. A poor response should raise suspicion for cancer. (A: Unnecessary when the diagnosis is established.) (B: Not indicated.) (C: Doesn't treat the inflammation.) (E: Not indicated.) Source: Ch 0359, Autoimmune Pancreatitis"
+  },
+  {
+   "q": "A 41-year-old woman has a second episode of acute pancreatitis. She doesn't drink alcohol, triglycerides and calcium are normal, she takes no causative drugs, and abdominal ultrasound shows no gallstones. What is the most likely cause to pursue next?",
+   "options": [
+    "Pancreas divisum alone as definite cause",
+    "Occult microlithiasis (biliary sludge), evaluated with endoscopic ultrasound",
+    "Macroamylasemia",
+    "Mumps",
+    "Hypocalcemia"
+   ],
+   "answer": 1,
+   "explain": "In recurrent acute pancreatitis without an obvious cause, up to two-thirds have occult microlithiasis. EUS is very sensitive for small stones. (A: Divisum is rarely causal on its own.) (C: Not a cause of pancreatitis.) (D: Unlikely.) (E: Hypercalcemia, not hypocalcemia, causes pancreatitis.) Source: Ch 0359, Recurrent Acute Pancreatitis"
+  },
+  {
+   "q": "A 34-year-old man with type 1 diabetes in DKA has epigastric pain and a serum amylase of 3 times ULN. Serum lipase is normal and CT shows a normal pancreas. What is the best explanation?",
+   "options": [
+    "Acute necrotizing pancreatitis",
+    "Chronic pancreatitis",
+    "Spurious hyperamylasemia from acidemia",
+    "Pancreatic cancer",
+    "Autoimmune pancreatitis"
+   ],
+   "answer": 2,
+   "explain": "Acidemia (pH ≤7.32) can spuriously elevate serum amylase, as in DKA. Lipase is more specific. (A: Lipase and CT are normal.) (B: Lipase and CT are normal.) (D: Lipase and CT are normal.) (E: Lipase and CT are normal.) Source: Ch 0359, Laboratory Data"
+  },
+  {
+   "q": "A 63-year-old man is admitted with acute pancreatitis. His BUN is 31 mg/dL and he is confused (GCS 14). He meets SIRS criteria and has a left pleural effusion. What does this suggest?",
+   "options": [
+    "Mild pancreatitis suitable for discharge",
+    "BISAP score ≥3, indicating increased mortality risk and the need for closer monitoring",
+    "Need for immediate surgery",
+    "Prophylactic antibiotics are mandatory",
+    "Lipase level predicts severity better than these findings"
+   ],
+   "answer": 1,
+   "explain": "BISAP components are BUN >25, impaired mental status, SIRS, age >60 and pleural effusion. Three or more indicate increased mortality and warrant step-down or ICU monitoring. (A: High-risk features are present.) (C: Surgery isn't indicated.) (D: Not recommended.) (E: Lipase doesn't correlate with severity.) Source: Ch 0359, Assessment of Severity; Table 359-3"
+  },
+  {
+   "q": "A 29-year-old man has had recurrent pancreatitis since age 10. His father and grandfather had the same, and he now has calcifications and steatorrhea. Which statement is correct?",
+   "options": [
+    "This is hereditary pancreatitis (PRSS1, autosomal dominant) with an increased lifetime risk of pancreatic cancer",
+    "Pancreas divisum alone explains the familial pattern",
+    "Cancer risk is no higher than baseline",
+    "This is autosomal recessive cystic fibrosis in all cases",
+    "Steroids will reverse the disease"
+   ],
+   "answer": 0,
+   "explain": "Hereditary pancreatitis (PRSS1, autosomal dominant) begins in childhood, leads to calcification, diabetes and steatorrhea, and carries about a 10% cumulative pancreatic cancer risk. (B: Divisum doesn't explain the pattern.) (C: Cancer risk is increased.) (D: Inheritance is autosomal dominant.) (E: Steroids don't help.) Source: Ch 0359, Hereditary Pancreatitis"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0364-anaphylaxis",
+ "name": "Anaphylaxis (Harrison Ch 364)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 364: Anaphylaxis.",
+ "chapter": "Allergy & Immunology",
+ "flashcards": [
+  {
+   "front": "Common anaphylaxis triggers?",
+   "back": "Drugs, foods, Hymenoptera stings"
+  },
+  {
+   "front": "Most common anaphylaxis manifestation?",
+   "back": "Cutaneous (>90%): urticaria, flushing"
+  },
+  {
+   "front": "Biphasic anaphylaxis frequency?",
+   "back": "10–20% (recurrence ≥1 h after resolution)"
+  },
+  {
+   "front": "Comorbidity worsening anaphylaxis outcomes?",
+   "back": "Asthma (also cardiovascular disease)"
+  },
+  {
+   "front": "First-line anaphylaxis treatment?",
+   "back": "IM epinephrine 0.3–0.5 mL of 1:1000, repeat q5–20 min"
+  },
+  {
+   "front": "Delay in epinephrine?",
+   "back": ">20 min → poor outcomes"
+  },
+  {
+   "front": "Role of antihistamines/steroids in anaphylaxis?",
+   "back": "Adjuncts after stabilization only"
+  },
+  {
+   "front": "Refractory hypotension in anaphylaxis?",
+   "back": "IV fluids and vasopressors"
+  },
+  {
+   "front": "β-blockers and anaphylaxis?",
+   "back": "May blunt epinephrine response"
+  },
+  {
+   "front": "Tryptase timing?",
+   "back": "Peaks 60–90 min; measurable up to ~5 h"
+  },
+  {
+   "front": "20% + 2 rule?",
+   "back": "Acute tryptase > 1.2 × baseline + 2 ng/mL = mast cell activation"
+  },
+  {
+   "front": "Sting anaphylaxis with hypotension — screen for?",
+   "back": "Systemic mastocytosis (baseline tryptase)"
+  },
+  {
+   "front": "Atopy is a risk factor for which anaphylaxis?",
+   "back": "Food, latex, radiocontrast, exercise-induced, idiopathic (not drugs/stings)"
+  },
+  {
+   "front": "Alpha-gal syndrome?",
+   "back": "Lone star tick bites → delayed (3–6 h) anaphylaxis to red meat; cetuximab"
+  },
+  {
+   "front": "Non-IgE (direct mast cell) triggers?",
+   "back": "NMBAs, quinolones, radiocontrast, opiates, vancomycin, NSAIDs"
+  },
+  {
+   "front": "Paclitaxel reactions?",
+   "back": "Cremophor complement activation; nab-paclitaxel safer"
+  },
+  {
+   "front": "Carboplatin allergy risk?",
+   "back": "Rises with number of infusions"
+  },
+  {
+   "front": "Scombroid poisoning?",
+   "back": "Histamine in spoiled tuna/mackerel/mahi-mahi; normal tryptase; antihistamines"
+  },
+  {
+   "front": "Hereditary angioedema lab?",
+   "back": "Low C4 during attacks (no urticaria)"
+  },
+  {
+   "front": "Acquired angioedema lab?",
+   "back": "Low C1q"
+  },
+  {
+   "front": "Capillary leak syndrome clue?",
+   "back": "Severe hypotension unresponsive to epinephrine/antihistamines"
+  },
+  {
+   "front": "Long-term anaphylaxis management?",
+   "back": "Avoid trigger; epinephrine autoinjector with training"
+  },
+  {
+   "front": "Venom immunotherapy indication?",
+   "back": "Sting anaphylaxis + positive venom IgE testing"
+  },
+  {
+   "front": "Venom immunotherapy duration?",
+   "back": "3–5 years; lifelong if severe or mastocytosis"
+  },
+  {
+   "front": "Peanut allergy persistence?",
+   "back": "~80% lifelong"
+  },
+  {
+   "front": "LEAP trial?",
+   "back": "Early peanut (4–11 mo) in high-risk infants prevents ≥80% of allergy"
+  },
+  {
+   "front": "Peanut oral immunotherapy?",
+   "back": "Raises threshold; not a cure"
+  },
+  {
+   "front": "Drug desensitization?",
+   "back": "Temporary tolerance via escalating doses; maintained with regular dosing"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 24-year-old woman eats a cookie containing peanuts and within 10 minutes develops generalized hives, throat tightness, wheezing and a blood pressure of 78/40 mm Hg. What is the first and most important treatment?",
+   "options": [
+    "IV diphenhydramine",
+    "IV methylprednisolone",
+    "Intramuscular epinephrine 0.3–0.5 mg (1 mg/mL), repeated every 5–20 minutes as needed",
+    "Nebulized albuterol alone",
+    "Oral cetirizine and observation"
+   ],
+   "answer": 2,
+   "explain": "IM epinephrine (0.3–0.5 mL of 1:1000), repeated every 5–20 minutes as needed, is first-line. Failure to give epinephrine within 20 minutes predicts poor outcomes. (A: Adjunct only, after stabilization.) (B: Adjunct only, after stabilization.) (D: Insufficient for hypotension and airway edema.) (E: Inadequate.) Source: Ch 0364, Treatment"
+  },
+  {
+   "q": "A patient treated for anaphylaxis in the ED recovers completely within 1 hour. What explains the need for continued observation?",
+   "options": [
+    "Epinephrine causes delayed hypotension",
+    "Biphasic reactions occur in 10–20% of cases, with symptoms returning an hour or more after resolution",
+    "Tryptase must normalize before discharge",
+    "All anaphylaxis is biphasic",
+    "Antihistamines cause rebound urticaria"
+   ],
+   "answer": 1,
+   "explain": "About 10–20% of anaphylaxis is biphasic, with symptoms recurring an hour or more after initial resolution. (A: Incorrect.) (C: Tryptase normalization isn't the discharge criterion.) (D: 80–90% are uniphasic.) (E: Incorrect.) Source: Ch 0364, Clinical Manifestations"
+  },
+  {
+   "q": "A 55-year-old man has his first severe hypotensive anaphylaxis after a wasp sting. After recovery, which laboratory test is most important to screen for an underlying disorder?",
+   "options": [
+    "C4 level",
+    "Urine metanephrines",
+    "IgE to peanut",
+    "Baseline serum tryptase (screening for systemic mastocytosis)",
+    "Urine 5-HIAA"
+   ],
+   "answer": 3,
+   "explain": "Severe hypotensive sting anaphylaxis is the most common initial presentation of systemic mastocytosis. Check a baseline tryptase. (A: C4 tests for hereditary angioedema.) (B: Metanephrines test for pheochromocytoma.) (C: Irrelevant.) (E: 5-HIAA tests for carcinoid.) Source: Ch 0364, Predisposing Factors; Table 364-1"
+  },
+  {
+   "q": "The patient in Question 3 has venom-specific IgE confirmed on testing. What long-term management is recommended besides carrying an epinephrine autoinjector?",
+   "options": [
+    "Daily oral antihistamines alone",
+    "Venom immunotherapy for 3–5 years (lifelong in some)",
+    "Prophylactic prednisone during summer",
+    "No further management",
+    "Omalizumab monotherapy"
+   ],
+   "answer": 1,
+   "explain": "Documented sting anaphylaxis with confirmatory IgE testing warrants venom immunotherapy for 3–5 years. It's lifelong after severe reactions or with mastocytosis. (A: Not protective.) (C: Not protective.) (D: Further management is indicated.) (E: Not protective.) Source: Ch 0364, Venom Immunotherapy"
+  },
+  {
+   "q": "A 46-year-old man from Tennessee who hikes frequently and has had multiple tick bites wakes at 2 a.m. with hives, abdominal cramping and lightheadedness. He ate a hamburger at 9 p.m. Which diagnosis is most likely?",
+   "options": [
+    "Scombroid poisoning",
+    "Hereditary angioedema",
+    "Food poisoning from Staphylococcus",
+    "Alpha-gal syndrome (delayed anaphylaxis to mammalian meat)",
+    "Idiopathic urticaria"
+   ],
+   "answer": 3,
+   "explain": "Alpha-gal IgE after lone star tick bites causes anaphylaxis 3–6 hours after eating beef, pork or lamb. (A: Scombroid is immediate and fish-related.) (B: HAE lacks urticaria.) (C: Not consistent.) (E: Not consistent.) Source: Ch 0364, Predisposing Factors (alpha-gal syndrome)"
+  },
+  {
+   "q": "Thirty minutes after eating grilled tuna, a 30-year-old woman develops flushing, a peppery taste, oral itching, headache and nausea. Her dining companion has the same symptoms. Serum tryptase drawn 1 hour later is normal. What is the most likely diagnosis?",
+   "options": [
+    "IgE-mediated fish allergy",
+    "Systemic mastocytosis",
+    "Carcinoid syndrome",
+    "Hereditary angioedema",
+    "Scombroid poisoning from histamine in improperly stored fish"
+   ],
+   "answer": 4,
+   "explain": "Scombroid poisoning is caused by exogenous histamine from bacterial decarboxylation of histidine in improperly stored tuna, mackerel or mahi-mahi. Tryptase is normal, and others who shared the meal are affected. (A: Tryptase would typically rise, and companions wouldn't be affected.) (B: Not consistent.) (C: Not consistent.) (D: Not consistent.) Source: Ch 0364, Non-IgE Food Anaphylaxis; Table 364-1"
+  },
+  {
+   "q": "A 38-year-old woman has recurrent episodes of painless, nonpruritic swelling of the face and abdomen without urticaria, unresponsive to antihistamines and epinephrine. Which laboratory finding during an attack supports the most likely diagnosis?",
+   "options": [
+    "Low C4",
+    "Elevated tryptase",
+    "Elevated urine metanephrines",
+    "Elevated urine 5-HIAA",
+    "Elevated IgE to peanut"
+   ],
+   "answer": 0,
+   "explain": "Hereditary angioedema shows decreased C4 during attacks, presents without urticaria, and doesn't respond to anaphylaxis treatment. (B: Suggests mast cell activation.) (C: Suggests pheochromocytoma.) (D: Suggests carcinoid.) (E: Suggests food allergy.) Source: Ch 0364, Table 364-1"
+  },
+  {
+   "q": "A 62-year-old woman with ovarian cancer had anaphylaxis during her 9th carboplatin infusion. Carboplatin remains her best treatment option. What is the most appropriate approach?",
+   "options": [
+    "Permanently abandon platinum therapy",
+    "Rechallenge at full dose with antihistamine premedication",
+    "Rapid drug desensitization under specialist supervision",
+    "Switch to cisplatin without precautions",
+    "Give carboplatin orally"
+   ],
+   "answer": 2,
+   "explain": "Desensitization induces temporary tolerance in reactive patients who need the drug. It's proven for platinum agents and is done with an allergy specialist. (A: Unnecessary when desensitization is available.) (B: Dangerous.) (D: Dangerous.) (E: Not applicable.) Source: Ch 0364, Desensitization"
+  },
+  {
+   "q": "Parents of a 6-month-old with severe eczema and egg allergy ask about peanuts. Based on the LEAP trial, what is the most appropriate advice?",
+   "options": [
+    "Avoid peanuts until age 3",
+    "Avoid peanuts for life",
+    "Introduce peanuts only after negative IgE testing at age 5",
+    "Breastfeed exclusively until 12 months, then introduce peanuts",
+    "Early introduction of peanut protein (between 4 and 11 months) to reduce the risk of peanut allergy"
+   ],
+   "answer": 4,
+   "explain": "LEAP showed early peanut introduction in high-risk infants aged 4–11 months (eczema and/or egg allergy) prevented 80% or more of peanut allergy, even in those already sensitized. (A: Avoidance increased allergy.) (B: Avoidance increased allergy.) (C: Avoidance increased allergy.) (D: Delaying introduction increased allergy.) Source: Ch 0364, Preventative Tolerance Induction to Peanuts"
+  },
+  {
+   "q": "A 58-year-old man with hypertension controlled on metoprolol develops anaphylaxis from a bee sting and responds poorly to repeated IM epinephrine. What is the most likely contributing factor?",
+   "options": [
+    "β-blocker therapy attenuating the response to epinephrine",
+    "Hypokalemia",
+    "Mastocytosis is impossible in men",
+    "Epinephrine is ineffective in sting anaphylaxis",
+    "Atopy"
+   ],
+   "answer": 0,
+   "explain": "β-blockers may blunt the adrenergic response to epinephrine. Alternative antihypertensives may be considered in patients at risk of needing it. (B: Not cited.) (C: False.) (D: False.) (E: Atopy isn't a risk factor for sting reactions.) Source: Ch 0364, Treatment"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0368-systemic-lupus-erythematosus",
+ "name": "Systemic Lupus Erythematosus (Harrison Ch 368)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 368: Systemic Lupus Erythematosus.",
+ "chapter": "Rheumatology",
+ "flashcards": [
+  {
+   "front": "SLE sex ratio?",
+   "back": "~90% women (childbearing age)"
+  },
+  {
+   "front": "EULAR/ACR 2019 entry criterion?",
+   "back": "ANA ≥1:80, then ≥10 points"
+  },
+  {
+   "front": "Malar rash vs rosacea?",
+   "back": "Malar rash spares nasolabial folds"
+  },
+  {
+   "front": "Subacute cutaneous lupus antibody?",
+   "back": "Anti-Ro (SSA)"
+  },
+  {
+   "front": "Discoid lupus lesion?",
+   "back": "Scaly, atrophic, scarring, pigment change"
+  },
+  {
+   "front": "Lupus arthritis character?",
+   "back": "Nonerosive polyarthritis; Jaccoud deformity (reducible)"
+  },
+  {
+   "front": "Single joint pain out of proportion in steroid-treated SLE?",
+   "back": "Avascular necrosis"
+  },
+  {
+   "front": "Lupus nephritis screening?",
+   "back": "UPCR every 3 months"
+  },
+  {
+   "front": "When to biopsy in lupus?",
+   "back": "UPCR >0.5 g/g or declining renal function"
+  },
+  {
+   "front": "Labs predicting lupus nephritis flare?",
+   "back": "Rising anti-dsDNA, falling C3/C4"
+  },
+  {
+   "front": "Most common pulmonary manifestation of SLE?",
+   "back": "Pleuritis"
+  },
+  {
+   "front": "Most common cardiac manifestation of SLE?",
+   "back": "Pericarditis"
+  },
+  {
+   "front": "Libman-Sacks endocarditis?",
+   "back": "Sterile verrucous endocarditis; antiphospholipid antibodies; emboli"
+  },
+  {
+   "front": "Leukopenia type in SLE?",
+   "back": "Lymphopenia (not usually neutropenia)"
+  },
+  {
+   "front": "Major cause of death after 5 years of SLE?",
+   "back": "Accelerated atherosclerosis (MI, stroke)"
+  },
+  {
+   "front": "Best screening test for SLE?",
+   "back": "ANA (95%)"
+  },
+  {
+   "front": "Most specific SLE antibody?",
+   "back": "Anti-Sm"
+  },
+  {
+   "front": "Antibody tracking SLE activity/nephritis?",
+   "back": "Anti-dsDNA"
+  },
+  {
+   "front": "Anti-Ro associations?",
+   "back": "Neonatal lupus/heart block, SCLE, sicca, ANA-negative SLE"
+  },
+  {
+   "front": "Antiribosomal P association?",
+   "back": "CNS lupus"
+  },
+  {
+   "front": "Anti-RNP association?",
+   "back": "Overlap syndromes, pulmonary hypertension"
+  },
+  {
+   "front": "Antiphospholipid antibodies in SLE?",
+   "back": "~50%: thrombosis, fetal loss, thrombocytopenia"
+  },
+  {
+   "front": "Disease activity monitoring in SLE?",
+   "back": "Anti-dsDNA, C3/C4, CBC, UPCR, eGFR quarterly"
+  },
+  {
+   "front": "Drug for all SLE patients?",
+   "back": "Hydroxychloroquine"
+  },
+  {
+   "front": "Hydroxychloroquine benefits?",
+   "back": "↓flares, ↑survival, ↓renal disease/atherosclerosis; safe in pregnancy"
+  },
+  {
+   "front": "HCQ dose and monitoring?",
+   "back": "≤5 mg/kg/day; retinal exam baseline and yearly"
+  },
+  {
+   "front": "Smoking and HCQ?",
+   "back": "Reduces efficacy"
+  },
+  {
+   "front": "NSAID cautions in SLE?",
+   "back": "Aseptic meningitis, HTN, renal injury, ↑ALT, MI"
+  },
+  {
+   "front": "SLE steroid target?",
+   "back": "Taper to ≤5 mg/day prednisone"
+  },
+  {
+   "front": "IV pulse steroids in SLE?",
+   "back": "Nephritis, severe CNS/vascular, life-threatening cytopenias"
+  },
+  {
+   "front": "SLE biologics for skin/joints?",
+   "back": "Belimumab (anti-BAFF), anifrolumab (anti-IFNAR)"
+  },
+  {
+   "front": "Class III/IV lupus nephritis induction?",
+   "back": "Steroids + MMF or cyclophosphamide; ACEi/ARB"
+  },
+  {
+   "front": "MMF preferred in which groups?",
+   "back": "Black and Hispanic patients"
+  },
+  {
+   "front": "Lupus nephritis add-on agents?",
+   "back": "Voclosporin, belimumab"
+  },
+  {
+   "front": "Lupus nephritis maintenance?",
+   "back": "MMF (superior) or azathioprine (pregnancy)"
+  },
+  {
+   "front": "Cyclophosphamide fertility protection?",
+   "back": "GnRH agonist"
+  },
+  {
+   "front": "Lupus nephritis 12–24 month target?",
+   "back": "UPCR <0.5–0.7 g/day"
+  },
+  {
+   "front": "Duration of immunosuppression for lupus nephritis?",
+   "back": "≥36 months total (KDIGO)"
+  },
+  {
+   "front": "Lupus serositis treatment?",
+   "back": "Colchicine/anti-inflammatories"
+  },
+  {
+   "front": "Lupus hemolytic anemia/severe ITP refractory?",
+   "back": "Rituximab"
+  },
+  {
+   "front": "Anticoagulant for SLE with APS?",
+   "back": "Warfarin (not DOACs)"
+  },
+  {
+   "front": "Drug-induced lupus antibody?",
+   "back": "Antihistone (~75%)"
+  },
+  {
+   "front": "Highest-risk drug for DIL?",
+   "back": "Procainamide (~30%); also hydralazine, isoniazid, minocycline, anti-TNF"
+  },
+  {
+   "front": "DIL organ involvement?",
+   "back": "Rarely kidney or CNS; serositis, arthralgia common"
+  },
+  {
+   "front": "Contraception with antiphospholipid antibodies?",
+   "back": "Progestin-only (IUD, implant); avoid estrogen"
+  },
+  {
+   "front": "Pregnancy-safe SLE drugs?",
+   "back": "HCQ, azathioprine, tacrolimus, prednisone"
+  },
+  {
+   "front": "Teratogenic SLE drugs?",
+   "back": "MMF, methotrexate, warfarin"
+  },
+  {
+   "front": "Aspirin in SLE pregnancy?",
+   "back": "Low-dose for preeclampsia prevention"
+  },
+  {
+   "front": "When to avoid pregnancy in SLE?",
+   "back": "PAH, prior arterial thrombosis, severe organ damage"
+  },
+  {
+   "front": "Anti-Ro pregnancy surveillance?",
+   "back": "Fetal echo for congenital heart block"
+  },
+  {
+   "front": "HCQ and neonatal heart block?",
+   "back": "Reduces recurrence"
+  },
+  {
+   "front": "Steroid damage in SLE?",
+   "back": "Cataracts, fractures, AVN, diabetes (even at 5 mg)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 26-year-old woman has 3 months of fatigue, symmetric small-joint arthralgias of the hands, a photosensitive facial rash sparing the nasolabial folds, and painless oral ulcers. Which test is the best initial screening test for the suspected diagnosis?",
+   "options": [
+    "Antinuclear antibody (ANA)",
+    "Anti-Smith antibody",
+    "Antihistone antibody",
+    "Rheumatoid factor",
+    "Anti-Ro antibody"
+   ],
+   "answer": 0,
+   "explain": "ANA is the best screening test for SLE because nearly all patients have it. It is sensitive but not specific. (B: Specific but insensitive.) (C: Points to drug-induced lupus.) (D: Points to RA.) (E: Not the screen.) Source: Ch 0368, Autoantibodies; Table 368-2"
+  },
+  {
+   "q": "Which autoantibody is most specific for SLE?",
+   "options": [
+    "ANA",
+    "Anti-Smith (anti-Sm)",
+    "Anti-Ro (SSA)",
+    "Antihistone",
+    "Anti-RNP"
+   ],
+   "answer": 1,
+   "explain": "Anti-Sm is the most specific SLE autoantibody. Anti-dsDNA is also highly specific and tracks disease activity. (A: Sensitive, not specific.) (C: Not SLE-specific.) (D: Not SLE-specific.) (E: Not SLE-specific.) Source: Ch 0368, Table 368-2"
+  },
+  {
+   "q": "A 31-year-old woman with SLE on hydroxychloroquine has a urine protein-to-creatinine ratio of 1.4 g/g, rising anti-dsDNA titers, low C3 and C4, and an active urinary sediment. Creatinine is normal. What is the most appropriate next step?",
+   "options": [
+    "Increase hydroxychloroquine and recheck in 6 months",
+    "Start NSAIDs",
+    "Kidney biopsy to classify lupus nephritis",
+    "Start prednisone 5 mg daily alone",
+    "Start warfarin"
+   ],
+   "answer": 2,
+   "explain": "UPCR >0.5 or declining function prompts kidney biopsy, because classification (III/IV/V) guides therapy. Rising anti-dsDNA and falling complements signal active nephritis. (A: Inadequate.) (B: Inadequate.) (D: Inadequate.) (E: Not indicated without APS.) Source: Ch 0368, Renal Manifestations"
+  },
+  {
+   "q": "A 28-year-old Black woman has biopsy-proven class IV lupus nephritis with proteinuria of 3.2 g/day. Which induction regimen is most appropriate?",
+   "options": [
+    "Hydroxychloroquine alone",
+    "Azathioprine monotherapy",
+    "Prednisone 5 mg daily only",
+    "Methotrexate weekly",
+    "Glucocorticoids plus mycophenolate mofetil (with ACEi/ARB), ± belimumab or voclosporin"
+   ],
+   "answer": 4,
+   "explain": "Class III/IV nephritis induction uses glucocorticoids plus MMF (preferred in Black and Hispanic patients) or cyclophosphamide, with ACEi/ARB. Belimumab or voclosporin can be added. (A: Inadequate.) (B: Azathioprine is a maintenance agent.) (C: Inadequate.) (D: Not for nephritis.) Source: Ch 0368, Renal Disease: Combination Therapies"
+  },
+  {
+   "q": "A 65-year-old man develops fever, arthralgias, pleuritic chest pain and a positive ANA after months of a new antiarrhythmic drug. Anti-dsDNA is negative and creatinine and urinalysis are normal. Which antibody and drug are most likely?",
+   "options": [
+    "Anti-dsDNA; amiodarone",
+    "Anti-Sm; digoxin",
+    "Antihistone; procainamide",
+    "Anti-Ro; metoprolol",
+    "Antimitochondrial; flecainide"
+   ],
+   "answer": 2,
+   "explain": "Drug-induced lupus causes serositis and arthralgias with antihistone antibodies and rarely involves the kidneys. Procainamide carries the highest risk (~30%), and the condition resolves after stopping the drug. (A: Antibody–drug pairing is wrong.) (B: Antibody–drug pairing is wrong.) (D: Antibody–drug pairing is wrong.) (E: Antibody–drug pairing is wrong.) Source: Ch 0368, Drug-Induced Lupus"
+  },
+  {
+   "q": "A 30-year-old woman with SLE and positive anti-Ro (SSA) antibodies is 18 weeks pregnant. Which complication requires specific fetal surveillance?",
+   "options": [
+    "Congenital heart block (fetal echocardiography)",
+    "Neural tube defects",
+    "Fetal macrosomia",
+    "Fetal hyperthyroidism",
+    "Polyhydramnios from fetal diabetes"
+   ],
+   "answer": 0,
+   "explain": "Anti-Ro antibodies cross the placenta and can cause neonatal lupus, including congenital heart block. Refer for fetal echocardiography; HCQ reduces recurrence. (B: Not associated.) (C: Not associated.) (D: Not associated.) (E: Not associated.) Source: Ch 0368, Neonatal Lupus"
+  },
+  {
+   "q": "A 27-year-old woman with SLE controlled on hydroxychloroquine and mycophenolate mofetil wants to become pregnant. What is the most appropriate medication change?",
+   "options": [
+    "Stop hydroxychloroquine and continue mycophenolate",
+    "Stop all medications at conception",
+    "Add warfarin",
+    "Continue hydroxychloroquine and switch mycophenolate to azathioprine before conception (aspirin during pregnancy)",
+    "Switch to methotrexate"
+   ],
+   "answer": 3,
+   "explain": "MMF and methotrexate are teratogenic. Azathioprine and tacrolimus are safe, HCQ should continue, and low-dose aspirin prevents preeclampsia. Conceive in remission. (A: Stopping HCQ worsens outcomes and MMF is teratogenic.) (B: Stopping all treatment worsens outcomes.) (C: Warfarin is teratogenic.) (E: Methotrexate is teratogenic.) Source: Ch 0368, Pregnancy"
+  },
+  {
+   "q": "A 34-year-old woman with SLE and persistently positive lupus anticoagulant and anticardiolipin antibodies requests contraception. Which method is most appropriate?",
+   "options": [
+    "Combined estrogen-progestin pill",
+    "Levonorgestrel intrauterine device or etonogestrel implant",
+    "Transdermal estrogen patch",
+    "Vaginal estrogen ring",
+    "No contraception is needed"
+   ],
+   "answer": 1,
+   "explain": "Avoid estrogen with antiphospholipid antibodies. Progestin-only methods (levonorgestrel IUD, implant) are safe. (A: Estrogen raises thrombosis risk.) (C: Estrogen raises thrombosis risk.) (D: Estrogen raises thrombosis risk.) (E: Contraception planning is needed.) Source: Ch 0368, Contraception/Hormone Replacement"
+  },
+  {
+   "q": "A 40-year-old woman with SLE on prednisone 20 mg daily for 2 years has severe right groin pain out of proportion to other joints, worse with weight bearing. Radiographs are normal. What is the most likely diagnosis?",
+   "options": [
+    "Lupus synovitis",
+    "Septic arthritis",
+    "Avascular necrosis of the femoral head",
+    "Osteoarthritis",
+    "Trochanteric bursitis"
+   ],
+   "answer": 2,
+   "explain": "Pain in a single hip out of proportion to other joints, especially with glucocorticoid use, suggests avascular necrosis. (A: Less consistent with steroid exposure and a single joint.) (B: Less consistent.) (D: Less consistent.) (E: Less consistent.) Source: Ch 0368, Musculoskeletal Manifestations"
+  },
+  {
+   "q": "A 38-year-old woman with SLE has taken hydroxychloroquine 5 mg/kg/day for 6 years. Which monitoring is recommended?",
+   "options": [
+    "Monthly liver tests",
+    "Annual retinal examination (baseline and yearly)",
+    "Serial echocardiograms",
+    "Quarterly audiometry",
+    "Annual bone marrow biopsy"
+   ],
+   "answer": 1,
+   "explain": "HCQ maculopathy risk rises with dose and duration. Retinal exams at baseline and yearly are recommended. (A: Not specific to HCQ toxicity.) (C: Not specific to HCQ toxicity.) (D: Not specific to HCQ toxicity.) (E: Not specific to HCQ toxicity.) Source: Ch 0368, Antimalarials"
+  },
+  {
+   "q": "A 25-year-old woman with SLE has acute pericarditis with mild pain, no tamponade, and stable renal function. Which therapy is appropriate as part of initial management?",
+   "options": [
+    "High-dose IV cyclophosphamide",
+    "Pericardiectomy",
+    "Warfarin",
+    "Plasmapheresis",
+    "NSAIDs/colchicine (anti-inflammatory therapy), avoiding glucocorticoids if possible"
+   ],
+   "answer": 4,
+   "explain": "Lupus pericarditis can typically be managed with anti-inflammatory drugs, colchicine or anti-IL-1 therapy without glucocorticoids. Tamponade is rare. (A: Excessive.) (B: Excessive.) (C: Wrong.) (D: Excessive.) Source: Ch 0368, Cardiac Manifestations; Therapies for Other Organs"
+  },
+  {
+   "q": "A 33-year-old woman with SLE and prior DVT has confirmed antiphospholipid syndrome. Which long-term anticoagulant is preferred?",
+   "options": [
+    "Rivaroxaban",
+    "Apixaban",
+    "Dabigatran",
+    "Aspirin alone",
+    "Warfarin"
+   ],
+   "answer": 4,
+   "explain": "Concomitant APS should be treated with warfarin for long-term anticoagulation rather than DOACs. (A: DOACs are not preferred.) (B: DOACs are not preferred.) (C: DOACs are not preferred.) (D: Inadequate after thrombosis.) Source: Ch 0368, Therapies for Other Organ-Based Systems"
+  },
+  {
+   "q": "A 29-year-old woman with SLE treated with high-dose prednisone develops acute psychosis. Lumbar puncture and MRI are pending. Which possibilities must be excluded before attributing it to neuropsychiatric lupus?",
+   "options": [
+    "Hypercalcemia only",
+    "Hypothyroidism only",
+    "Vitamin B12 deficiency only",
+    "Steroid-induced psychosis and infectious encephalitis",
+    "No exclusion is necessary"
+   ],
+   "answer": 3,
+   "explain": "Acute psychosis can occur in SLE, but glucocorticoid-induced psychosis and infectious encephalitis must be ruled out first. (A: Incomplete.) (B: Incomplete.) (C: Incomplete.) (E: Exclusion is required.) Source: Ch 0368, Nervous System Manifestations"
+  },
+  {
+   "q": "A 36-year-old woman with SLE on hydroxychloroquine smokes 1 pack per day and has persistent cutaneous disease. What advice best addresses an important modifiable factor?",
+   "options": [
+    "Smoking cessation, because tobacco reduces antimalarial efficacy",
+    "Double the hydroxychloroquine dose above 5 mg/kg",
+    "Stop sunscreen use",
+    "Start estrogen therapy",
+    "Discontinue all therapy"
+   ],
+   "answer": 0,
+   "explain": "Tobacco may interfere with antimalarial efficacy, and smoking avoidance is part of essential lupus care. (B: Exceeds the recommended ≤5 mg/kg dosing.) (C: Sunscreen is essential.) (D: Inappropriate.) (E: Inappropriate.) Source: Ch 0368, Essential Approaches and Antimalarials"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0370-rheumatoid-arthritis",
+ "name": "Rheumatoid Arthritis (Harrison Ch 370)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 370: Rheumatoid Arthritis.",
+ "chapter": "Rheumatology",
+ "flashcards": [
+  {
+   "front": "RA joint pattern?",
+   "back": "Symmetric small joints: wrists, MCPs, PIPs, MTPs; DIPs and thoracolumbar spine spared"
+  },
+  {
+   "front": "RA morning stiffness?",
+   "back": ">1 hour, improves with activity"
+  },
+  {
+   "front": "Swan-neck deformity?",
+   "back": "PIP hyperextension + DIP flexion"
+  },
+  {
+   "front": "Boutonnière deformity?",
+   "back": "PIP flexion + DIP hyperextension"
+  },
+  {
+   "front": "Cervical spine concern in RA?",
+   "back": "Atlantoaxial subluxation → myelopathy (check before intubation)"
+  },
+  {
+   "front": "Strongest environmental RA risk?",
+   "back": "Smoking (synergy with shared epitope)"
+  },
+  {
+   "front": "Oral bacterium linked to ACPA?",
+   "back": "Porphyromonas gingivalis (PAD citrullination)"
+  },
+  {
+   "front": "Fever >38.3°C in RA?",
+   "back": "Suspect vasculitis or infection"
+  },
+  {
+   "front": "Rheumatoid nodules association?",
+   "back": "Seropositive erosive disease; accelerated by methotrexate"
+  },
+  {
+   "front": "Most common pulmonary RA manifestation?",
+   "back": "Pleuritis (exudative effusion)"
+  },
+  {
+   "front": "RA-ILD patterns?",
+   "back": "UIP or NSIP (HRCT)"
+  },
+  {
+   "front": "Most common cardiac RA site?",
+   "back": "Pericardium"
+  },
+  {
+   "front": "Felty syndrome?",
+   "back": "RA + neutropenia + splenomegaly"
+  },
+  {
+   "front": "Most common cause of death in RA?",
+   "back": "Cardiovascular disease"
+  },
+  {
+   "front": "Lymphoma risk in RA?",
+   "back": "2–4× (diffuse large B-cell)"
+  },
+  {
+   "front": "Rheumatoid vasculitis features?",
+   "back": "Skin ulcers, digital infarcts, mononeuritis multiplex"
+  },
+  {
+   "front": "Most common hematologic abnormality in RA?",
+   "back": "Anemia of chronic disease"
+  },
+  {
+   "front": "2010 ACR/EULAR RA threshold?",
+   "back": "Score ≥6/10 (joints, serology, acute-phase reactants, duration)"
+  },
+  {
+   "front": "RF sensitivity and specificity?",
+   "back": "~75% sensitive; not specific"
+  },
+  {
+   "front": "Conditions with positive RF?",
+   "back": "Sjögren, SLE, cryoglobulinemia, endocarditis, HBV/HCV, healthy 1–5%"
+  },
+  {
+   "front": "Anti-CCP specificity?",
+   "back": "~95%; predicts erosive disease"
+  },
+  {
+   "front": "RA synovial fluid WBC?",
+   "back": "5000–50,000/µL (neutrophils)"
+  },
+  {
+   "front": "Earliest RA x-ray finding?",
+   "back": "Periarticular osteopenia"
+  },
+  {
+   "front": "Typical first site of RA erosion in the feet?",
+   "back": "Lateral 5th MTP"
+  },
+  {
+   "front": "Most sensitive RA imaging?",
+   "back": "MRI (bone marrow edema predicts erosions)"
+  },
+  {
+   "front": "RS3PE?",
+   "back": "Seronegative synovitis with pitting edema; low-dose prednisone"
+  },
+  {
+   "front": "First-line DMARD for RA?",
+   "back": "Methotrexate 10–25 mg/week + folic acid"
+  },
+  {
+   "front": "Methotrexate toxicities?",
+   "back": "Hepatotoxicity, myelosuppression, pneumonitis, stomatitis, teratogenic"
+  },
+  {
+   "front": "Methotrexate monitoring?",
+   "back": "CBC, creatinine, LFTs every 2–3 months"
+  },
+  {
+   "front": "Methotrexate in renal impairment?",
+   "back": "Reduce dose (renal clearance)"
+  },
+  {
+   "front": "Sulfasalazine baseline test?",
+   "back": "G6PD"
+  },
+  {
+   "front": "Hydroxychloroquine role in RA?",
+   "back": "Mild disease/adjunct; doesn't slow radiographic progression"
+  },
+  {
+   "front": "Oral triple therapy?",
+   "back": "Methotrexate + sulfasalazine + hydroxychloroquine"
+  },
+  {
+   "front": "Step-up after MTX failure?",
+   "back": "Triple therapy or MTX + anti-TNF/non-TNF biologic (3–6 months)"
+  },
+  {
+   "front": "Anti-TNF screening?",
+   "back": "Latent TB (PPD/IGRA); treat ≥1 month before; hepatitis B"
+  },
+  {
+   "front": "Anti-TNF contraindications?",
+   "back": "Active infection, chronic HBV, NYHA III/IV HF"
+  },
+  {
+   "front": "Abatacept mechanism?",
+   "back": "CTLA4-Ig blocks CD28-CD80/86 costimulation"
+  },
+  {
+   "front": "Rituximab in RA?",
+   "back": "After TNF failure; better if seropositive; HBV reactivation, PML"
+  },
+  {
+   "front": "IL-6R inhibitor cautions?",
+   "back": "↑LDL, cytopenias, ↑LFTs, GI perforation (diverticulitis)"
+  },
+  {
+   "front": "JAK inhibitor risks?",
+   "back": "Infection/zoster, thrombosis, MACE, malignancy (elderly)"
+  },
+  {
+   "front": "After TNF failure?",
+   "back": "Switch mechanism (e.g., abatacept) often better"
+  },
+  {
+   "front": "RA remission definition?",
+   "back": "TJC ≤1, SJC ≤1, CRP ≤1 mg/dL, patient global ≤1, or SDAI ≤3.3"
+  },
+  {
+   "front": "Glucocorticoid roles in RA?",
+   "back": "Bridge, flares, intra-articular, extra-articular disease; minimize chronic use"
+  },
+  {
+   "front": "Before intra-articular steroid?",
+   "back": "Exclude septic arthritis"
+  },
+  {
+   "front": "RA in pregnancy?",
+   "back": "~75% improve, postpartum flare"
+  },
+  {
+   "front": "Safest DMARDs in pregnancy?",
+   "back": "Hydroxychloroquine, sulfasalazine (anti-TNF acceptable until 3rd trimester)"
+  },
+  {
+   "front": "DMARDs contraindicated in pregnancy?",
+   "back": "Methotrexate, leflunomide"
+  },
+  {
+   "front": "RA-ILD treatment?",
+   "back": "High-dose steroids + azathioprine/MMF/rituximab"
+  },
+  {
+   "front": "Exercise in RA?",
+   "back": "150 min/week moderate–vigorous activity"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 42-year-old woman who smokes has 3 months of symmetric swelling of the MCP and PIP joints and wrists, with 90 minutes of morning stiffness. DIP joints are spared. Which test is most specific for the suspected diagnosis?",
+   "options": [
+    "Rheumatoid factor",
+    "Anti-cyclic citrullinated peptide (anti-CCP) antibody",
+    "Antinuclear antibody",
+    "ESR",
+    "HLA-B27"
+   ],
+   "answer": 1,
+   "explain": "Anti-CCP has about the same sensitivity as RF but ~95% specificity, and it best predicts erosive disease. RF also occurs in Sjögren, SLE, infections and healthy people. (A: RF isn't specific.) (C: Not specific.) (D: Not specific.) (E: Associated with spondyloarthritis.) Source: Ch 0370, Laboratory Features"
+  },
+  {
+   "q": "A newly diagnosed patient with moderately active seropositive RA has no contraindications. Which is the most appropriate initial DMARD?",
+   "options": [
+    "Methotrexate weekly with daily folic acid",
+    "Hydroxychloroquine alone indefinitely",
+    "Infliximab monotherapy",
+    "Chronic prednisone 20 mg daily alone",
+    "NSAIDs alone"
+   ],
+   "answer": 0,
+   "explain": "Methotrexate (10–25 mg/week with folic acid) is the DMARD of first choice and the anchor drug for combinations. (B: HCQ is for mild disease or as an adjunct.) (C: Biologics usually follow MTX failure.) (D: Chronic steroids should be avoided.) (E: NSAIDs are adjunctive only.) Source: Ch 0370, Treatment; Approach to the Patient"
+  },
+  {
+   "q": "After 4 months of methotrexate 20 mg weekly, a 50-year-old man with RA still has 6 swollen joints and an elevated CRP. What is the most appropriate next step?",
+   "options": [
+    "Continue methotrexate unchanged for another year",
+    "Stop methotrexate and start NSAIDs",
+    "Step up: add a TNF inhibitor (or non-TNF biologic) or use triple therapy (MTX + SSZ + HCQ)",
+    "Add long-term prednisone 15 mg daily alone",
+    "Refer for joint replacement"
+   ],
+   "answer": 2,
+   "explain": "With a treat-to-target approach, inadequate response after 3–6 months calls for escalation. Options are triple therapy or MTX plus an anti-TNF or non-TNF biologic. (A: Delays escalation.) (B: NSAIDs aren't disease-modifying.) (D: Steroid monotherapy isn't appropriate.) (E: Premature.) Source: Ch 0370, Approach to the Patient"
+  },
+  {
+   "q": "Before starting adalimumab for RA, which screening is mandatory?",
+   "options": [
+    "Echocardiogram",
+    "Latent tuberculosis testing (PPD or IGRA), with hepatitis B testing",
+    "Bone marrow biopsy",
+    "Colonoscopy",
+    "HLA-B27"
+   ],
+   "answer": 1,
+   "explain": "Screen for latent TB before anti-TNF therapy and treat LTBI for at least 1 month before starting. Anti-TNF is contraindicated in chronic hepatitis B. (A: Not mandatory.) (C: Not mandatory.) (D: Not mandatory.) (E: Not mandatory.) Source: Ch 0370, Anti-TNF Agents; Table 370-2"
+  },
+  {
+   "q": "A 58-year-old woman with RA and NYHA class III heart failure needs biologic therapy after methotrexate failure. Which class should be avoided?",
+   "options": [
+    "Abatacept",
+    "Rituximab",
+    "Tocilizumab",
+    "TNF-α inhibitors",
+    "Hydroxychloroquine"
+   ],
+   "answer": 3,
+   "explain": "TNF inhibitors are contraindicated in NYHA class III/IV heart failure. (A: Not contraindicated for this reason.) (B: Not contraindicated for this reason.) (C: Not contraindicated for this reason.) (E: Not a biologic.) Source: Ch 0370, Anti-TNF Agents"
+  },
+  {
+   "q": "A 65-year-old woman with long-standing nodular seropositive RA has recurrent infections. Labs show neutropenia, and exam reveals splenomegaly. What is the diagnosis?",
+   "options": [
+    "Sjögren syndrome",
+    "Drug-induced lupus",
+    "Hairy cell leukemia",
+    "Polymyalgia rheumatica",
+    "Felty syndrome"
+   ],
+   "answer": 4,
+   "explain": "Felty syndrome is RA plus neutropenia plus splenomegaly, typically late in severe nodular seropositive disease. (A: Doesn't explain neutropenia and splenomegaly.) (B: Doesn't explain neutropenia and splenomegaly.) (C: Doesn't explain the RA association.) (D: Doesn't explain neutropenia and splenomegaly.) Source: Ch 0370, Hematologic (Felty)"
+  },
+  {
+   "q": "A 60-year-old man with RA is scheduled for elective surgery under general anesthesia. He reports neck pain and occasional tingling in both hands. Which complication must be evaluated before intubation?",
+   "options": [
+    "Lumbar spinal stenosis",
+    "Cricoarytenoid ankylosis only",
+    "Atlantoaxial (C1–C2) subluxation",
+    "Thoracic kyphosis",
+    "Temporomandibular ankylosis"
+   ],
+   "answer": 2,
+   "explain": "Atlantoaxial subluxation can cause compressive myelopathy and must be considered with neck manipulation such as intubation. (A: RA spares the lumbar spine.) (B: Less critical.) (D: RA spares the thoracic spine.) (E: Less critical.) Source: Ch 0370, Clinical Features"
+  },
+  {
+   "q": "A 30-year-old woman with RA well controlled on methotrexate plans pregnancy in 6 months. What is the best advice?",
+   "options": [
+    "Continue methotrexate through pregnancy",
+    "Stop methotrexate before conception and switch to a pregnancy-compatible agent (e.g., hydroxychloroquine/sulfasalazine)",
+    "Switch to leflunomide",
+    "Start a JAK inhibitor",
+    "Stop all therapy and accept flares"
+   ],
+   "answer": 1,
+   "explain": "Methotrexate and leflunomide are teratogenic. HCQ and sulfasalazine are the safest DMARDs in pregnancy. (A: Teratogenic.) (C: Teratogenic.) (D: Insufficient data; stop at conception.) (E: Active disease worsens outcomes.) Source: Ch 0370, Pregnancy"
+  },
+  {
+   "q": "A 55-year-old man starting sulfasalazine for RA should have which test checked first because of the risk of hemolysis?",
+   "options": [
+    "TPMT activity",
+    "HLA-B*5801",
+    "Serum ceruloplasmin",
+    "G6PD level",
+    "Anti-CCP titer"
+   ],
+   "answer": 3,
+   "explain": "Sulfasalazine can cause hemolytic anemia in G6PD deficiency, so check G6PD at baseline. (A: For thiopurines.) (B: For allopurinol.) (C: For Wilson disease.) (E: Not related.) Source: Ch 0370, Table 370-2"
+  },
+  {
+   "q": "A 48-year-old woman with RA develops progressive dry cough and exertional dyspnea. HRCT shows peripheral reticulation with honeycombing at the bases. She has been on methotrexate for 3 years. Which statement is correct?",
+   "options": [
+    "HRCT is not useful",
+    "ILD never occurs in RA",
+    "Pleural effusion is never seen in RA",
+    "RA-associated ILD (UIP pattern) is possible, and DMARDs such as methotrexate and leflunomide can themselves cause pulmonary toxicity",
+    "Methotrexate should be increased"
+   ],
+   "answer": 3,
+   "explain": "RA-ILD (UIP or NSIP) occurs in up to 12% of patients and is diagnosed by HRCT. Methotrexate and leflunomide can also cause pulmonary toxicity. (A: HRCT is diagnostic.) (B: ILD does occur in RA.) (C: Pleuritis is the most common pulmonary manifestation.) (E: Increasing methotrexate is unsafe.) Source: Ch 0370, Pulmonary; Treatment of Extraarticular Manifestations"
+  },
+  {
+   "q": "A 66-year-old woman with RA on tocilizumab has a history of recurrent diverticulitis. Which adverse effect is of particular concern?",
+   "options": [
+    "Retinal toxicity",
+    "Hemolytic anemia",
+    "Lower gastrointestinal perforation",
+    "Drug-induced lupus",
+    "Pancreatitis"
+   ],
+   "answer": 2,
+   "explain": "IL-6R inhibitors increase the rate of GI perforation and should be avoided with prior diverticulitis or a recent ulcer. (A: Not tied to tocilizumab.) (B: Not tied to tocilizumab.) (D: Not tied to tocilizumab.) (E: Not tied to tocilizumab.) Source: Ch 0370, Anti-IL-6 Receptor Agents"
+  },
+  {
+   "q": "A 35-year-old man with acute polyarthritis of the hands 1 week after a viral illness tests weakly positive for RF. Which feature favors a self-limited viral arthritis over early RA?",
+   "options": [
+    "Positive anti-CCP at high titer",
+    "Erosions on hand radiographs",
+    "Rheumatoid nodules",
+    "Symptom duration over 1 year",
+    "Resolution within 2–3 weeks"
+   ],
+   "answer": 4,
+   "explain": "Viral syndromes can mimic RA and cause transient RF positivity, usually lasting only 2–3 weeks. (A: Favors RA.) (B: Favors RA.) (C: Favors RA.) (D: Favors RA.) Source: Ch 0370, Diagnosis"
+  },
+  {
+   "q": "A 72-year-old woman with seronegative RA has CKD stage 3b (eGFR 38). Which consideration regarding methotrexate is most important?",
+   "options": [
+    "Methotrexate is renally cleared; adjust or reduce the dose for decreased renal function",
+    "Methotrexate is hepatically cleared only, so no adjustment is needed",
+    "Double the dose to overcome CKD",
+    "Methotrexate is contraindicated in all elderly patients",
+    "Folic acid should be stopped in CKD"
+   ],
+   "answer": 0,
+   "explain": "Methotrexate is mostly renally cleared, so reduce the dose with declining renal function, as is common in older patients. (B: Incorrect.) (C: Dangerous.) (D: Overstated.) (E: Folic acid reduces toxicity.) Source: Ch 0370, Elderly Patients"
+  },
+  {
+   "q": "A 50-year-old woman with RA had an inadequate response to two TNF inhibitors. Which approach is supported?",
+   "options": [
+    "Hydroxychloroquine monotherapy",
+    "A third TNF inhibitor is always superior",
+    "Stop all DMARDs",
+    "Chronic high-dose prednisone as the only therapy",
+    "Switch to a biologic with a different mechanism (e.g., abatacept or rituximab if seropositive)"
+   ],
+   "answer": 4,
+   "explain": "After TNF failure, switching to a biologic with a different mechanism (e.g., abatacept, or rituximab especially if seropositive) may be more effective than another TNF inhibitor. (A: Inadequate.) (B: Not supported.) (C: Inappropriate.) (D: Inappropriate.) Source: Ch 0370, Approach to the Patient; Rituximab"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0374-spondyloarthritis",
+ "name": "Spondyloarthritis (Harrison Ch 374)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 374: Spondyloarthritis.",
+ "chapter": "Rheumatology",
+ "flashcards": [
+  {
+   "front": "SpA vs RA joint pattern?",
+   "back": "SpA: asymmetric mono-/oligoarthritis (≤4 joints) of large lower-limb joints (usually knee) with enthesitis/dactylitis; RA: symmetric polyarticular MCP/PIP"
+  },
+  {
+   "front": "Conditions under peripheral SpA?",
+   "back": "Psoriatic arthritis, IBD-associated arthritis, reactive arthritis, undifferentiated pSpA (sometimes SAPHO, acne- and hidradenitis-associated arthritis)"
+  },
+  {
+   "front": "r-axSpA (AS) vs nr-axSpA distinction?",
+   "back": "Definite sacroiliitis on plain x-ray (grade 2 bilateral or grade 3–4 unilateral/bilateral) = r-axSpA; lower grade = nr-axSpA"
+  },
+  {
+   "front": "Do r-axSpA and nr-axSpA differ in treatment?",
+   "back": "No — same clinical features, similar burden, identical treatment principles"
+  },
+  {
+   "front": "Unique pathologic feature of SpA?",
+   "back": "Inflammatory bone loss coexists with pathologic new bone formation (SI joints, anterior spinal ligaments, entheses) → bamboo spine"
+  },
+  {
+   "front": "HLA-B27 frequency in r-axSpA vs healthy?",
+   "back": "85–90% of r-axSpA (50–90% nr-axSpA) vs ~5% of healthy Caucasians"
+  },
+  {
+   "front": "Risk of axSpA if HLA-B27+?",
+   "back": "5%; 20% if HLA-B27+ first-degree relative of an affected person"
+  },
+  {
+   "front": "HLA-B27 subtypes NOT associated with axSpA?",
+   "back": "HLA-B*2706 and B*2709 (B*2704/B*2705 confer risk)"
+  },
+  {
+   "front": "IL-17 vs IL-23 blockade in axSpA vs IBD?",
+   "back": "IL-17A blockade works in axSpA, IL-23 inhibition doesn't; IL-23 blockers approved in IBD, IL-17A inhibitors contraindicated in active IBD"
+  },
+  {
+   "front": "Inflammatory back pain features?",
+   "back": "Onset <40–45 y, insidious, morning stiffness >30 min, night pain after midnight, better with exercise, worse with rest, >50% relief with full-dose NSAIDs in 48 h"
+  },
+  {
+   "front": "Mechanical back pain features?",
+   "back": "Onset 20–65 y, stiffness <30 min, pain late in day, worse with activity, better with rest, limited NSAID relief"
+  },
+  {
+   "front": "Fraction of IBP patients with demonstrable axial inflammation?",
+   "back": "Only 15%"
+  },
+  {
+   "front": "Modified New York criteria for definite AS?",
+   "back": "≥1 clinical (LBP >3 mo better with exercise/not rest; limited lumbar motion; reduced chest expansion) + 1 radiographic (bilateral grade ≥2 or unilateral grade 3–4 sacroiliitis)"
+  },
+  {
+   "front": "Sacroiliitis grade 4?",
+   "back": "Total ankylosis"
+  },
+  {
+   "front": "Sacroiliitis grade 3?",
+   "back": "Unequivocal abnormality: erosions, sclerosis, widening/narrowing, or partial ankylosis"
+  },
+  {
+   "front": "Male:female ratio r-axSpA vs nr-axSpA?",
+   "back": "2:1 vs 1:1"
+  },
+  {
+   "front": "Most common nonspinal joint in axSpA?",
+   "back": "Hip (groin pain radiating to medial thigh/knee)"
+  },
+  {
+   "front": "Peripheral arthritis frequency in axSpA?",
+   "back": "30–40%; asymmetric oligoarticular, large lower-limb joints"
+  },
+  {
+   "front": "Most common extramusculoskeletal manifestation of axSpA?",
+   "back": "Acute anterior uveitis (40%): acute, anterior, unilateral, episodic; pain, redness, photophobia, miosis"
+  },
+  {
+   "front": "Frequency of IBD, gut inflammation, psoriasis, osteoporosis in axSpA?",
+   "back": "Frank IBD 10%; subclinical gut inflammation up to 50%; psoriasis 10%; osteoporosis 40%"
+  },
+  {
+   "front": "Renal manifestations of axSpA?",
+   "back": "IgA nephropathy (any time, microscopic hematuria); AA amyloidosis with nephrotic syndrome (late, uncontrolled)"
+  },
+  {
+   "front": "Cardiac manifestations of axSpA?",
+   "back": "Conduction blocks (any stage); aortic valve insufficiency (late)"
+  },
+  {
+   "front": "Pulmonary manifestations of axSpA?",
+   "back": "Apical/upper-lobe fibrosis, cavitary lesions; late restrictive disease and sleep apnea from rib cage/cervical changes"
+  },
+  {
+   "front": "Late neurologic complication of AS with urinary hesitancy and saddle anesthesia?",
+   "back": "Cauda equina syndrome (arachnoiditis of lumbosacral roots)"
+  },
+  {
+   "front": "Risk factors for osteoproliferation in axSpA?",
+   "back": "Male sex, persistent inflammation (MRI, high CRP), existing syndesmophytes, HLA-B27, smoking"
+  },
+  {
+   "front": "Sensitivity of ESR/CRP in active axSpA?",
+   "back": "Elevated in only 30–40%"
+  },
+  {
+   "front": "Initial imaging of SI joints in suspected axSpA?",
+   "back": "Single AP or Ferguson pelvic x-ray; oblique views add little and add gonadal radiation"
+  },
+  {
+   "front": "Syndesmophyte vs osteophyte orientation?",
+   "back": "Syndesmophytes vertical (axSpA); osteophytes horizontal (spinal OA)"
+  },
+  {
+   "front": "Romanus lesion?",
+   "back": "'Shiny corner' sign — erosions at vertebral corners in axSpA, with vertebral squaring"
+  },
+  {
+   "front": "Earliest MRI finding in axSpA?",
+   "back": "Active inflammation (osteitis/bone marrow edema) of SI joints, may be the only abnormality"
+  },
+  {
+   "front": "Who can have false-positive SI osteitis on MRI?",
+   "back": "Athletes, postpartum women, normal individuals especially >40 — risk of overdiagnosis"
+  },
+  {
+   "front": "Next step if pelvic x-ray negative but axSpA suspected?",
+   "back": "MRI of SI joints; positive → nr-axSpA"
+  },
+  {
+   "front": "Fraction of chronic back pain due to axSpA?",
+   "back": "Only 4–5%; consider mechanical causes first"
+  },
+  {
+   "front": "DISH features?",
+   "back": "Ligament ossification ≥4 contiguous vertebrae, flowing osteophytes on right thoracic spine, normal SI joints; obese diabetic men >50"
+  },
+  {
+   "front": "Osteitis condensans ilii features?",
+   "back": "Multiparous women; triangular sclerosis on iliac side of SI joint; no erosions"
+  },
+  {
+   "front": "Disease activity and function indices in axSpA?",
+   "back": "Activity: BASDAI or ASDAS; function: BASFI; mobility: BASMI"
+  },
+  {
+   "front": "Role of MRI in monitoring axSpA activity?",
+   "back": "Not indicated; imaging only to rule out inflammation or fracture if pain persists/relapses"
+  },
+  {
+   "front": "First-line therapy for axSpA?",
+   "back": "Exercise/physical therapy + NSAIDs at highest tolerable dose continuously in active disease (no NSAID preferred)"
+  },
+  {
+   "front": "Role of sulfasalazine/methotrexate in axSpA?",
+   "back": "Peripheral arthritis and enthesitis only — not axial disease"
+  },
+  {
+   "front": "When to escalate axSpA to a biologic?",
+   "back": "Active disease despite 4-week trial of full-dose NSAIDs → TNFi or IL-17i"
+  },
+  {
+   "front": "Screening before biologics/JAKi in axSpA?",
+   "back": "Latent TB, hepatitis B, hepatitis C"
+  },
+  {
+   "front": "TNFi choice with uveitis or IBD?",
+   "back": "Monoclonal antibodies (adalimumab, infliximab, etc.) preferred over etanercept (soluble receptor)"
+  },
+  {
+   "front": "Primary vs secondary TNFi failure in axSpA?",
+   "back": "Primary → switch to IL-17i or JAKi; secondary (loses effect after benefit) → alternative TNFi"
+  },
+  {
+   "front": "When is JAKi used in axSpA?",
+   "back": "After TNFi failure (FDA: inadequate response/intolerance to ≥1 TNFi)"
+  },
+  {
+   "front": "Systemic glucocorticoids in axSpA?",
+   "back": "No efficacy — avoid"
+  },
+  {
+   "front": "Why avoid steroid injection at lower-limb weight-bearing entheses?",
+   "back": "Risk of tendon rupture"
+  },
+  {
+   "front": "Infection signatures of TNFi vs JAKi vs IL-17i?",
+   "back": "TNFi: TB reactivation; JAKi: herpes zoster; IL-17i: mucocutaneous Candida"
+  },
+  {
+   "front": "TNFi adverse effects besides infection?",
+   "back": "Demyelinating disease, worsening CHF, paradoxical psoriasis-like lesions"
+  },
+  {
+   "front": "IL-17i adverse effects?",
+   "back": "Candida, leukopenia, new or worsening IBD"
+  },
+  {
+   "front": "JAKi risks (who is highest risk)?",
+   "back": "MACE and cancers (lymphoma, lung); age ≥65, smokers, CVD or malignancy history"
+  },
+  {
+   "front": "Surgery for refractory hip disease in axSpA?",
+   "back": "Total hip arthroplasty"
+  },
+  {
+   "front": "Most common site of vertebral fracture in AS?",
+   "back": "Lower cervical spine (~10% of AS), often with neurologic compromise; suspect when pain changes"
+  },
+  {
+   "front": "PsA prevalence among psoriasis patients?",
+   "back": "~30%; skin first in ~80%, simultaneous ~10%, arthritis first ~10%"
+  },
+  {
+   "front": "Moll and Wright PsA phenotypes?",
+   "back": "Asymmetric oligoarthritis, symmetric polyarthritis, DIP arthritis, spondylitis, arthritis mutilans"
+  },
+  {
+   "front": "Why is DIP arthritis linked to nail psoriasis?",
+   "back": "Nail bed closely linked to DIP joint"
+  },
+  {
+   "front": "Nail involvement in PsA vs psoriasis alone?",
+   "back": "~90% vs 40%"
+  },
+  {
+   "front": "Nail matrix vs nail bed psoriatic changes?",
+   "back": "Matrix: pitting, leukonychia, crumbling, red lunula spots; bed: onycholysis, subungual hyperkeratosis, oil drop, splinter hemorrhages"
+  },
+  {
+   "front": "Axial PsA vs AS radiographic differences?",
+   "back": "PsA: asymmetric/unilateral sacroiliitis, nonmarginal chunky syndesmophytes, frequent cervical involvement"
+  },
+  {
+   "front": "Comorbidities of PsA?",
+   "back": "CV risk as high as diabetes, metabolic syndrome, fatty liver, depression/suicidality; malignancy not increased"
+  },
+  {
+   "front": "Where to look for hidden psoriasis?",
+   "back": "Scalp, umbilicus, below breasts, natal/gluteal cleft, genitals, nails"
+  },
+  {
+   "front": "HLA-B27 frequency in PsA?",
+   "back": "20% overall; 50% of axial PsA"
+  },
+  {
+   "front": "Synovial fluid indicating inflammatory (non-septic, non-crystal) arthritis?",
+   "back": "WBC >2000 with no crystals and negative Gram stain/culture"
+  },
+  {
+   "front": "Characteristic PsA x-ray findings?",
+   "back": "Marginal erosions with fluffy new bone formation, pencil-in-cup, ray ankylosis, acro-osteolysis; periarticular osteopenia absent"
+  },
+  {
+   "front": "CASPAR criteria?",
+   "back": "Inflammatory articular disease + ≥3 points: current psoriasis 2 (or history/family history 1), nail dystrophy 1, RF negative 1, dactylitis 1, juxta-articular new bone 1"
+  },
+  {
+   "front": "csDMARD preferred in PsA with relevant psoriasis?",
+   "back": "Methotrexate"
+  },
+  {
+   "front": "csDMARDs in predominantly axial PsA?",
+   "back": "Avoid — use bDMARD or JAKi after NSAID failure"
+  },
+  {
+   "front": "Biologic for PsA with predominant skin disease?",
+   "back": "IL-12/23, IL-17, or IL-23 inhibitors over TNFi"
+  },
+  {
+   "front": "Biologic for PsA with comorbid uveitis?",
+   "back": "Monoclonal anti-TNF"
+  },
+  {
+   "front": "PsA therapies for comorbid IBD?",
+   "back": "Monoclonal anti-TNF, IL-12/23i, IL-23i, or JAKi; avoid IL-17i in active IBD"
+  },
+  {
+   "front": "Abatacept in PsA?",
+   "back": "No efficacy for skin, nails, axial; modest for peripheral arthritis; doesn't slow radiographic progression"
+  },
+  {
+   "front": "Agents that don't slow PsA radiographic progression?",
+   "back": "csDMARDs, PDE4 inhibitors (apremilast), TYK2 inhibitors, abatacept"
+  },
+  {
+   "front": "Does adding MTX to TNFi help in PsA?",
+   "back": "No improvement in efficacy vs biologic alone"
+  },
+  {
+   "front": "Organisms triggering reactive arthritis?",
+   "back": "Yersinia, Campylobacter, Salmonella, Shigella, Chlamydia"
+  },
+  {
+   "front": "Time from infection to reactive arthritis?",
+   "back": "1 day to 4 weeks"
+  },
+  {
+   "front": "Mucocutaneous features of reactive arthritis?",
+   "back": "Uveitis/conjunctivitis, erythema nodosum, oral ulcers, circinate balanitis, keratoderma blennorrhagica"
+  },
+  {
+   "front": "HLA-B27 in reactive arthritis?",
+   "back": "50–80%"
+  },
+  {
+   "front": "Key diagnostic test in reactive arthritis workup?",
+   "back": "HLA-B27 and molecular testing for Chlamydia trachomatis; offer Chlamydia screening to all"
+  },
+  {
+   "front": "Acute reactive arthritis treatment?",
+   "back": "NSAIDs; intra-articular steroids for mono/oligo; short-term low-dose systemic steroids for polyarticular"
+  },
+  {
+   "front": "Long-term antibiotics for chronic reactive arthritis?",
+   "back": "Not recommended"
+  },
+  {
+   "front": "Chronic reactive arthritis treatment?",
+   "back": ">6 mo with inadequate response: sulfasalazine, methotrexate, or TNFi"
+  },
+  {
+   "front": "Is HLA-B27 a risk factor for IBD?",
+   "back": "No"
+  },
+  {
+   "front": "TNFi effective in IBD-associated SpA?",
+   "back": "Monoclonal antibodies, not etanercept (soluble receptor)"
+  },
+  {
+   "front": "NSAIDs in IBD-associated arthritis?",
+   "back": "Helpful but may flare IBD — temporary use only"
+  },
+  {
+   "front": "Vedolizumab and SpA?",
+   "back": "Up to 15% develop new-onset or flaring axSpA/pSpA"
+  },
+  {
+   "front": "SAPHO syndrome?",
+   "back": "Synovitis, acne, pustulosis, hyperostosis, osteitis; sternoclavicular/anterior chest wall; Propionibacterium acnes; pamidronate in case reports"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 26-year-old man has had 8 months of low back and buttock pain. It wakes him after midnight, causes 1 hour of morning stiffness, and improves with exercise. Exam shows reduced lumbar flexion. Which is the most appropriate initial imaging study?",
+   "options": [
+    "MRI of the lumbar spine",
+    "Anteroposterior radiograph of the pelvis",
+    "Oblique radiographs of the sacroiliac joints",
+    "Lateral radiograph of the lumbar spine",
+    "Nuclear medicine bone scan"
+   ],
+   "answer": 1,
+   "explain": "A single AP (or Ferguson) pelvic view is enough to image the SI joints for suspected axSpA. Oblique views add little and add gonadal radiation, and plain spine films are generally avoided in chronic back pain. (A: MRI comes after a negative radiograph or for early disease, and imaging targets the SI joints.) (C: Oblique views add little and increase radiation.) (D: Spine radiographs should generally be avoided.) (E: Not a recommended test.) Source: Ch 0374, Axial SpA — Diagnosis"
+  },
+  {
+   "q": "A 29-year-old man with radiographic axial spondyloarthritis has persistent back pain and stiffness after 4 weeks of full-dose naproxen and a home exercise program. He has no peripheral arthritis, uveitis or bowel symptoms. Screening for latent TB, hepatitis B and hepatitis C is negative. What is the most appropriate next step?",
+   "options": [
+    "Add methotrexate",
+    "Add sulfasalazine",
+    "Start oral prednisone",
+    "Start tofacitinib",
+    "Start a TNF inhibitor"
+   ],
+   "answer": 4,
+   "explain": "If disease stays active after a 4-week trial of full-dose NSAIDs, escalate to a biologic (TNFi or IL-17i). Screen for TB, HBV and HCV first. (A: csDMARDs don't help axial disease.) (B: Sulfasalazine helps peripheral disease only.) (C: Systemic glucocorticoids have no efficacy in axSpA.) (D: The FDA reserves JAKi for after TNFi failure.) Source: Ch 0374, Table 374-5"
+  },
+  {
+   "q": "A 34-year-old woman with axial spondyloarthritis has had two episodes of acute anterior uveitis. Her back disease remains active despite NSAIDs, and a biologic is planned. Which agent is least preferred?",
+   "options": [
+    "Etanercept",
+    "Adalimumab",
+    "Infliximab",
+    "Certolizumab pegol",
+    "Golimumab"
+   ],
+   "answer": 0,
+   "explain": "No TNFi is preferred, except with concomitant uveitis or IBD. Then TNF monoclonal antibodies are preferred over the soluble receptor etanercept. (B: A monoclonal antibody; preferred in uveitis.) (C: A monoclonal antibody; preferred in uveitis.) (D: A monoclonal antibody; preferred in uveitis.) (E: A monoclonal antibody; preferred in uveitis.) Source: Ch 0374, Table 374-5"
+  },
+  {
+   "q": "A 31-year-old man with axial spondyloarthritis does well on secukinumab for 4 months. He then develops bloody diarrhea, and colonoscopy shows Crohn colitis. Which is the most appropriate change in therapy?",
+   "options": [
+    "Increase secukinumab to 300 mg every 4 weeks",
+    "Switch to ixekizumab",
+    "Switch to adalimumab",
+    "Switch to etanercept",
+    "Add a continuous COX-2 selective NSAID"
+   ],
+   "answer": 2,
+   "explain": "IL-17 inhibitors can cause new or worse IBD and are contraindicated in active IBD. Monoclonal anti-TNF treats both the gut and axial disease. (A: Continues an IL-17 inhibitor.) (B: Also an IL-17 inhibitor.) (D: The soluble receptor isn't effective in IBD.) (E: NSAIDs may flare IBD.) Source: Ch 0374, Treatment: Axial SpA; IBD-Associated Arthritis"
+  },
+  {
+   "q": "A 60-year-old man has had ankylosing spondylitis for 30 years and a fused cervical spine. He slipped on ice yesterday. His chronic neck pain is now more severe and different in character, and his cervical radiograph is unrevealing. What is the most appropriate next step?",
+   "options": [
+    "Reassure and increase his NSAID dose",
+    "Start physical therapy for neck mobility",
+    "Measure ESR and CRP",
+    "Further cross-sectional imaging of the cervical spine",
+    "Begin oral glucocorticoids for an inflammatory flare"
+   ],
+   "answer": 3,
+   "explain": "Vertebral fractures affect ~10% of AS patients, most often the lower cervical spine, often with neurologic compromise. Suspect one when pain changes in intensity or character; imaging such as MRI is used to rule out spinal fracture. (A: Misses a possibly unstable fracture.) (B: Misses a possibly unstable fracture.) (C: Doesn't evaluate for fracture.) (E: Systemic steroids have no role and miss the fracture.) Source: Ch 0374, Complications; Monitoring"
+  },
+  {
+   "q": "A 64-year-old obese man with type 2 diabetes has an incidental chest radiograph finding. It shows flowing ossification along the right anterolateral thoracic spine spanning five contiguous vertebrae. Sacroiliac joints on pelvic radiograph are normal. Which is the most likely diagnosis?",
+   "options": [
+    "Diffuse idiopathic skeletal hyperostosis",
+    "Radiographic axial spondyloarthritis",
+    "Psoriatic spondylitis",
+    "Osteitis condensans ilii",
+    "Spinal osteoarthritis"
+   ],
+   "answer": 0,
+   "explain": "DISH causes noninflammatory ossification of ≥4 contiguous vertebrae, with flowing osteophytes typically on the right thoracic spine. SI joints are normal, and it occurs in obese diabetic men >50. (B: Requires sacroiliitis.) (C: Usually causes sacroiliitis and chunky syndesmophytes.) (D: An iliac-side SI-joint finding.) (E: OA osteophytes are horizontal, not flowing over ≥4 levels.) Source: Ch 0374, Differential Diagnosis"
+  },
+  {
+   "q": "A 32-year-old woman who delivered her third child 4 months ago has low back pain. Pelvic radiograph shows triangular sclerosis on the iliac side of both sacroiliac joints without erosions. Which is the most likely diagnosis?",
+   "options": [
+    "Radiographic axial spondyloarthritis",
+    "Septic sacroiliitis",
+    "Diffuse idiopathic skeletal hyperostosis",
+    "Osteitis condensans ilii",
+    "Psoriatic sacroiliitis"
+   ],
+   "answer": 3,
+   "explain": "OCI affects multiparous women and shows triangular sclerosis on the iliac side of the SI joint. The absence of erosions distinguishes it from axSpA. (A: Would show erosions.) (B: Not supported by bilateral, erosion-free findings.) (C: A spinal ligament ossification disorder.) (E: Usually unilateral, with erosions.) Source: Ch 0374, Differential Diagnosis"
+  },
+  {
+   "q": "A 38-year-old woman with plaque psoriasis over 15% of her body surface area has active arthritis of the wrist, two MCP joints and a dactylitic toe. Methotrexate failed to control her disease. Which is the most appropriate next agent?",
+   "options": [
+    "Abatacept",
+    "Leflunomide",
+    "An IL-17 inhibitor",
+    "Long-term oral prednisone",
+    "Etanercept added to methotrexate"
+   ],
+   "answer": 2,
+   "explain": "With predominant skin disease plus musculoskeletal disease, IL-12/23, IL-17 or IL-23 inhibitors are preferred over TNFi. They are superior for skin clearance. (A: Doesn't treat skin and is only modest for joints.) (B: Another csDMARD after failure; doesn't address the skin preference.) (D: Systemic steroids should be avoided.) (E: Adding MTX to TNFi doesn't improve efficacy, and TNFi is less effective for skin.) Source: Ch 0374, Table 374-7"
+  },
+  {
+   "q": "A 45-year-old man with psoriasis has 3 days of a swollen, warm right knee. Synovial fluid shows 18,000 WBC/µL with no crystals under polarized light, and Gram stain is negative. Culture is pending. Which condition does this result most strongly suggest?",
+   "options": [
+    "Gout",
+    "Osteoarthritis",
+    "Calcium pyrophosphate deposition disease",
+    "Septic arthritis",
+    "An inflammatory spondyloarthritis such as psoriatic arthritis"
+   ],
+   "answer": 4,
+   "explain": "WBC >2000/µL with no crystals and a negative Gram stain and culture indicates immune-mediated inflammatory arthritis. In this setting it suggests SpA such as PsA. (A: Crystals would be seen.) (B: Noninflammatory fluid.) (C: Crystals would be seen.) (D: Gram stain is negative; the diagnosis requires a positive Gram stain or culture.) Source: Ch 0374, PsA — Diagnosis"
+  },
+  {
+   "q": "A 24-year-old man develops a swollen left knee and right ankle 2 weeks after a diarrheal illness. He also has bilateral conjunctivitis and painless shallow ulcers on the glans penis. Joint aspirate shows inflammatory fluid with negative Gram stain and culture. Besides NSAIDs, which is the most appropriate additional step?",
+   "options": [
+    "Prolonged doxycycline plus rifampin",
+    "Start a TNF inhibitor",
+    "Molecular testing for Chlamydia trachomatis",
+    "High-dose systemic glucocorticoids",
+    "Start methotrexate"
+   ],
+   "answer": 2,
+   "explain": "ReA workup centers on HLA-B27 and molecular testing for C. trachomatis, and all patients should be offered Chlamydia screening. Acute joint disease is treated with NSAIDs and local steroids. (A: Long-term antibiotics are not recommended.) (B: For chronic, refractory ReA.) (D: Only short-term low-dose steroids are used, for polyarthritis.) (E: For chronic ReA.) Source: Ch 0374, Reactive Arthritis"
+  },
+  {
+   "q": "A 30-year-old man has reactive arthritis that began 7 months ago after Salmonella enteritis. He still has knee and ankle synovitis despite scheduled NSAIDs and two intra-articular glucocorticoid injections. What is the most appropriate next step?",
+   "options": [
+    "Ciprofloxacin for 3 months",
+    "Start sulfasalazine",
+    "Doxycycline plus rifampin for 6 months",
+    "Repeat stool cultures",
+    "Bilateral arthroscopic synovectomy"
+   ],
+   "answer": 1,
+   "explain": "Chronic ReA (>6 months with inadequate response to acute management) is treated like peripheral SpA: sulfasalazine, MTX, or even TNFi. (A: Routine long-term antibiotics are not recommended.) (C: Unreplicated data in Chlamydia ReA; not recommended.) (D: Low yield once arthritis has developed.) (E: Not indicated.) Source: Ch 0374, Treatment: Reactive Arthritis"
+  },
+  {
+   "q": "A 27-year-old woman has 1 year of inflammatory back pain, recurrent heel enthesitis and elevated CRP. Pelvic radiograph shows no definite sacroiliitis. She has no red flags. What is the most appropriate next diagnostic step?",
+   "options": [
+    "Repeat the pelvic radiograph in 3 months",
+    "Lateral radiograph of the lumbar spine",
+    "HLA-B27 testing alone to make the diagnosis",
+    "MRI of the sacroiliac joints",
+    "Diagnose fibromyalgia and start duloxetine"
+   ],
+   "answer": 3,
+   "explain": "If radiographs show no definite sacroiliitis, MRI of the SI joints can show early osteitis. A positive MRI supports nr-axSpA (Fig 374-2). (A: Delays diagnosis.) (B: Spine films should be avoided and are insensitive early.) (C: HLA-B27 is supportive but not diagnostic alone.) (E: Women with SpA are commonly misdiagnosed with fibromyalgia.) Source: Ch 0374, Axial SpA — Diagnosis"
+  },
+  {
+   "q": "A 36-year-old man with psoriatic arthritis has persistent heel pain from Achilles enthesitis despite NSAIDs. He asks about a glucocorticoid injection. What is the most appropriate response?",
+   "options": [
+    "Inject the Achilles insertion under ultrasound guidance",
+    "Inject the Achilles insertion with a large-volume steroid dose",
+    "Prefer systemic glucocorticoids over a local injection",
+    "Inject the posterior tibial tendon sheath instead",
+    "Avoid injection at this weight-bearing enthesis because of the rupture risk"
+   ],
+   "answer": 4,
+   "explain": "Glucocorticoid injections around lower-extremity weight-bearing entheses should be avoided because of tendon rupture risk. (A: Still an injection at a weight-bearing enthesis.) (B: Still an injection at a weight-bearing enthesis.) (C: Systemic steroids should be avoided in PsA.) (D: Not the affected site.) Source: Ch 0374, Table 374-7"
+  },
+  {
+   "q": "A 43-year-old man with ulcerative colitis has been in clinical remission on vedolizumab for 6 months. He now has new inflammatory back pain and a swollen knee, and MRI shows sacroiliitis. Which therapy best treats both his bowel and joint disease?",
+   "options": [
+    "Infliximab",
+    "Etanercept",
+    "Secukinumab",
+    "Continue vedolizumab and add scheduled NSAIDs indefinitely",
+    "Add methotrexate for axial disease"
+   ],
+   "answer": 0,
+   "explain": "Monoclonal anti-TNF antibodies (not the soluble receptor) treat IBD as well as axial and peripheral SpA. Vedolizumab is gut-selective, and up to 15% develop new or flaring SpA on it. (B: Not effective in IBD.) (C: Anti-IL-17 is contraindicated in IBD.) (D: NSAIDs may flare IBD.) (E: csDMARDs don't treat axial disease.) Source: Ch 0374, Treatment: IBD-Associated Arthritis"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0375-the-vasculitis-syndromes",
+ "name": "The Vasculitis Syndromes (Harrison Ch 375)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 375: The Vasculitis Syndromes.",
+ "chapter": "Rheumatology",
+ "flashcards": [
+  {
+   "front": "Clinical features that should suggest vasculitis?",
+   "back": "Palpable purpura, pulmonary infiltrates + microscopic hematuria, chronic sinusitis, mononeuritis multiplex, unexplained ischemic events, GN with multisystem disease"
+  },
+  {
+   "front": "First step in workup of suspected vasculitis?",
+   "back": "Exclude mimics, especially infection (endocarditis, DGI, histoplasmosis, syphilis, etc.), before empirical immunosuppression"
+  },
+  {
+   "front": "Drug/toxin mimics of vasculitis?",
+   "back": "Cocaine, levamisole, amphetamines, ergot alkaloids, methysergide, arsenic"
+  },
+  {
+   "front": "Role of blind biopsy in vasculitis?",
+   "back": "Very low yield — avoid; biopsy involved tissue"
+  },
+  {
+   "front": "cANCA antigen and disease?",
+   "back": "Proteinase-3; >90% of active GPA"
+  },
+  {
+   "front": "pANCA antigen and diseases?",
+   "back": "Myeloperoxidase; MPA, EGPA, isolated crescentic GN, some GPA"
+  },
+  {
+   "front": "Non-MPO pANCA associations?",
+   "back": "IBD, autoimmune diseases, drugs, endocarditis, CF airway infections"
+  },
+  {
+   "front": "Immune-complex vasculitides?",
+   "back": "IgA vasculitis, lupus vasculitis, serum sickness/cutaneous vasculitis, HCV cryoglobulinemia, HBV vasculitis"
+  },
+  {
+   "front": "Daily cyclophosphamide administration and monitoring?",
+   "back": "All at once in the morning with lots of fluid; CBC every 1–2 wk; keep WBC >3000 and ANC >1500; monitor for bladder cancer indefinitely"
+  },
+  {
+   "front": "Test before starting azathioprine?",
+   "back": "TPMT (low levels → severe cytopenia)"
+  },
+  {
+   "front": "Methotrexate contraindication in vasculitis patients?",
+   "back": "Renal insufficiency (renally eliminated → toxicity)"
+  },
+  {
+   "front": "Screening before rituximab?",
+   "back": "Hepatitis B (reactivation); also monitor immunoglobulins"
+  },
+  {
+   "front": "PJP prophylaxis in ANCA vasculitis?",
+   "back": "TMP-SMX during induction with glucocorticoids + another immunosuppressant; consider continuing during maintenance (esp. rituximab, lymphopenia)"
+  },
+  {
+   "front": "Cyclophosphamide toxicities?",
+   "back": "Marrow suppression, cystitis, bladder carcinoma, gonadal suppression, hypogammaglobulinemia, pulmonary fibrosis, myelodysplasia, teratogenicity"
+  },
+  {
+   "front": "Tocilizumab/sarilumab toxicities?",
+   "back": "Cytopenias, hepatotoxicity, hyperlipidemia, GI perforation, infections"
+  },
+  {
+   "front": "GPA classic triad?",
+   "back": "Granulomatous vasculitis of upper and lower respiratory tract + glomerulonephritis"
+  },
+  {
+   "front": "GPA renal biopsy finding?",
+   "back": "Pauci-immune focal segmental necrotizing (crescentic) GN; granulomas rare"
+  },
+  {
+   "front": "Most common GPA manifestation?",
+   "back": "Upper airway (95%): sinusitis, bloody nasal discharge, septal perforation/saddle nose, otitis media"
+  },
+  {
+   "front": "Subglottic stenosis frequency in GPA and treatment?",
+   "back": "~16%; dilation + local glucocorticoid injection"
+  },
+  {
+   "front": "Organ responsible for most GPA mortality?",
+   "back": "Kidney (GN in 77%)"
+  },
+  {
+   "front": "Fever in GPA usually indicates?",
+   "back": "More often secondary (upper airway) infection than disease activity"
+  },
+  {
+   "front": "Anti-PR3 sensitivity in active vs inactive GPA?",
+   "back": "~90% active; 60–70% inactive; up to 20% ANCA-negative"
+  },
+  {
+   "front": "ANCA positive predictive value in GPA by presentation?",
+   "back": "90% with active GN; 30–60% with sinus/lung disease without renal disease → biopsy"
+  },
+  {
+   "front": "Highest-yield biopsy site in GPA?",
+   "back": "Lung"
+  },
+  {
+   "front": "Midline destructive lesion with facial skin erosion, EBV+?",
+   "back": "Extranodal NK/T-cell lymphoma, nasal type (skin erosion very rare in GPA)"
+  },
+  {
+   "front": "Cocaine/levamisole clues vs GPA?",
+   "back": "Cocaine: anti-human neutrophil elastase ANCA; levamisole: cutaneous infarcts, granulocytopenia"
+  },
+  {
+   "front": "Relapse rate of GPA after remission?",
+   "back": "50–70%"
+  },
+  {
+   "front": "Rising ANCA titer alone in GPA remission?",
+   "back": "Don't escalate therapy — only 43% relapse within 1 y; treat objective activity"
+  },
+  {
+   "front": "Is active GN in GPA ever nonsevere?",
+   "back": "No — always severe even with normal renal function"
+  },
+  {
+   "front": "Induction for severe GPA/MPA?",
+   "back": "Cyclophosphamide or rituximab + glucocorticoids (reduced-dose OK), consider avacopan"
+  },
+  {
+   "front": "When is daily cyclophosphamide favored over rituximab?",
+   "back": "RPGN with creatinine >4.0 mg/dL or pulmonary hemorrhage requiring mechanical ventilation"
+  },
+  {
+   "front": "Rituximab vs cyclophosphamide in relapsing GPA?",
+   "back": "Rituximab superior"
+  },
+  {
+   "front": "Avacopan mechanism and role?",
+   "back": "C5a receptor inhibitor; allows rapid glucocorticoid withdrawal in severe GPA/MPA induction"
+  },
+  {
+   "front": "Plasma exchange indication in GPA/MPA?",
+   "back": "Concomitant anti-GBM antibody; no proven benefit for ESRD/death otherwise"
+  },
+  {
+   "front": "Timing of plasma exchange with rituximab?",
+   "back": "Separate by ≥48 h"
+  },
+  {
+   "front": "GPA maintenance after cyclophosphamide induction?",
+   "back": "Stop cyclophosphamide at 3–6 mo; switch to rituximab (fewer relapses than azathioprine), azathioprine, MTX, or MMF"
+  },
+  {
+   "front": "Duration of GPA maintenance?",
+   "back": "At least 2 years, then individualized"
+  },
+  {
+   "front": "Treatment of nonsevere GPA?",
+   "back": "MTX or MMF + glucocorticoids (or rituximab); cyclophosphamide rarely if ever justified"
+  },
+  {
+   "front": "Biologics that failed in GPA?",
+   "back": "Etanercept (should not be used), belimumab, abatacept"
+  },
+  {
+   "front": "MPA vs GPA distinguishing features?",
+   "back": "MPA: no granulomas, no upper airway disease or lung nodules; ANCA 75% mostly anti-MPO"
+  },
+  {
+   "front": "MPA renal and lung involvement?",
+   "back": "GN ≥79%; alveolar hemorrhage 12%"
+  },
+  {
+   "front": "EGPA defining features?",
+   "back": "Asthma, peripheral and tissue eosinophilia, extravascular granulomas, multisystem vasculitis"
+  },
+  {
+   "front": "Second most common manifestation of EGPA?",
+   "back": "Mononeuritis multiplex (up to 72%)"
+  },
+  {
+   "front": "EGPA ANCA?",
+   "back": "~48%, usually anti-MPO"
+  },
+  {
+   "front": "Leading cause of death in EGPA and implication?",
+   "back": "Myocardial involvement (39%) → echocardiogram in all new patients"
+  },
+  {
+   "front": "Treatment of fulminant/cardiac EGPA?",
+   "back": "Daily cyclophosphamide + prednisone, then azathioprine or methotrexate"
+  },
+  {
+   "front": "Mepolizumab role in EGPA?",
+   "back": "300 mg SC monthly for relapsing/refractory non-severe disease (steroid-dependent asthma, sinus); not for severe disease"
+  },
+  {
+   "front": "PAN vessels and what it spares?",
+   "back": "Small/medium muscular arteries (renal, visceral); spares pulmonary arteries; no GN, granulomas, or eosinophilia"
+  },
+  {
+   "front": "PAN finding that suggests MPA instead?",
+   "back": "Venule involvement"
+  },
+  {
+   "front": "Infections/conditions associated with PAN?",
+   "back": "Hepatitis B (immune complexes), hepatitis C, hairy cell leukemia, DADA2"
+  },
+  {
+   "front": "DADA2 relevance?",
+   "back": "PAN-like vasculitis, childhood onset, responds to TNF inhibitors"
+  },
+  {
+   "front": "PAN organ involvement?",
+   "back": "MSK 64%, renal 60% (HTN), peripheral nerve 51%, GI 44%, skin 43%, cardiac 36%, testicular/ovarian pain 25%, CNS 23%"
+  },
+  {
+   "front": "Required screening in all PAN patients?",
+   "back": "Hepatitis B and C"
+  },
+  {
+   "front": "ANCA in PAN?",
+   "back": "Rarely found"
+  },
+  {
+   "front": "PAN diagnosis without accessible tissue?",
+   "back": "Catheter-directed dye arteriogram (renal/hepatic/visceral aneurysms); CTA/MRA lack resolution"
+  },
+  {
+   "front": "Best biopsy sites in PAN?",
+   "back": "Symptomatic sites: nodular skin lesions, painful testes, nerve/muscle"
+  },
+  {
+   "front": "Main causes of death in PAN?",
+   "back": "GI complications (bowel infarction/perforation) and cardiovascular causes"
+  },
+  {
+   "front": "Treatment of HBV-associated PAN?",
+   "back": "Antiviral therapy essential; immunosuppression for severe vasculitis then withdrawn"
+  },
+  {
+   "front": "GCA vessel involvement?",
+   "back": "Medium/large arteries; carotid branches (temporal) plus aorta and main branches"
+  },
+  {
+   "front": "GCA age and genetic association?",
+   "back": "Almost exclusively >50 y; HLA-DR4 / DRB1*04"
+  },
+  {
+   "front": "PMR in GCA and progression?",
+   "back": "PMR in 40–50% of GCA; 10–20% of isolated PMR later develop GCA"
+  },
+  {
+   "front": "Cranial GCA symptoms?",
+   "back": "Headache, tender thickened temporal artery, scalp pain, jaw/tongue claudication"
+  },
+  {
+   "front": "Dreaded GCA complication?",
+   "back": "Ischemic optic neuropathy → sudden blindness"
+  },
+  {
+   "front": "GCA large-vessel manifestations?",
+   "back": "Subclavian stenosis (arm claudication), thoracic > abdominal aortic aneurysm (18× risk)"
+  },
+  {
+   "front": "Common liver test abnormality in GCA?",
+   "back": "Elevated alkaline phosphatase"
+  },
+  {
+   "front": "Why can't CRP/ESR be used on tocilizumab?",
+   "back": "IL-6 blockade suppresses hepatic acute-phase proteins → normal values regardless of activity or infection"
+  },
+  {
+   "front": "Temporal artery biopsy technique?",
+   "back": "3–5 cm segment with serial sections (skip lesions)"
+  },
+  {
+   "front": "GCA ultrasound sign?",
+   "back": "Noncompressible 'halo' of temporal ± axillary arteries"
+  },
+  {
+   "front": "Should GCA treatment wait for biopsy?",
+   "back": "No — biopsy can show vasculitis after ~14 days of steroids"
+  },
+  {
+   "front": "Initial GCA treatment?",
+   "back": "Prednisone 40–60 mg/d ×~1 month then taper (usually ≥2 y)"
+  },
+  {
+   "front": "GCA with ocular symptoms?",
+   "back": "Methylprednisolone 1000 mg daily ×3 days"
+  },
+  {
+   "front": "Steroid-sparing agent proven in GCA?",
+   "back": "Tocilizumab (162 mg SC weekly/every other week + 26-wk prednisone taper)"
+  },
+  {
+   "front": "Aspirin in GCA?",
+   "back": "81 mg daily may reduce cranial ischemic complications — consider if no contraindication"
+  },
+  {
+   "front": "PMR diagnosis?",
+   "back": "Shoulder/hip girdle stiffness and pain, ↑ESR/CRP, no GCA features, prompt response to low-dose prednisone; CK normal, RF/anti-CCP negative"
+  },
+  {
+   "front": "PMR treatment?",
+   "back": "Prednisone 10–20 mg/d; sarilumab only for steroid-refractory/relapsing disease"
+  },
+  {
+   "front": "Takayasu arteritis typical patient and vessels?",
+   "back": "Adolescent girls/young women; aortic arch and branches (subclavian 93%)"
+  },
+  {
+   "front": "Takayasu clinical clues?",
+   "back": "Absent/decreased pulses, arm BP discrepancy, bruits, arm claudication, hypertension"
+  },
+  {
+   "front": "Takayasu diagnosis?",
+   "back": "MR or CT arteriography of the entire aorta and branches; tissue rarely needed"
+  },
+  {
+   "front": "Takayasu treatment?",
+   "back": "Prednisone 40–60 mg/d; MTX for refractory; revascularize only once inflammation controlled (unless urgent)"
+  },
+  {
+   "front": "IgA vasculitis features?",
+   "back": "Palpable purpura on buttocks/legs, arthralgias, GI symptoms (colicky pain, bleeding, intussusception), GN; children 4–7"
+  },
+  {
+   "front": "IgA vasculitis labs?",
+   "back": "Normal platelets, normal complement, ↑IgA in half"
+  },
+  {
+   "front": "IgA vasculitis skin biopsy?",
+   "back": "Leukocytoclastic vasculitis with IgA and C3 deposition"
+  },
+  {
+   "front": "What prednisone helps in IgA vasculitis?",
+   "back": "Edema, arthralgias, abdominal pain — not skin or renal disease"
+  },
+  {
+   "front": "Cryoglobulinemic vasculitis main association and renal lesion?",
+   "back": "Hepatitis C; membranoproliferative GN (80% of renal lesions)"
+  },
+  {
+   "front": "Cryoglobulinemia labs?",
+   "back": "Cryoprecipitates, RF almost always positive, hypocomplementemia (90%), test HCV Ab and RNA"
+  },
+  {
+   "front": "First-line treatment of HCV cryoglobulinemic vasculitis?",
+   "back": "HCV antiviral therapy; rituximab for active vasculitis"
+  },
+  {
+   "front": "Most common vasculitis in clinical practice?",
+   "back": "Cutaneous vasculitis (postcapillary venule leukocytoclastic vasculitis)"
+  },
+  {
+   "front": "Key principle in cutaneous vasculitis workup?",
+   "back": "Search for a cause (drug, infection, underlying disease) and exclude systemic vasculitis"
+  },
+  {
+   "front": "Primary CNS vasculitis confirmation and key mimic?",
+   "back": "Brain + leptomeningeal biopsy; RCVS (thunderclap headache, reversible angiographic changes)"
+  },
+  {
+   "front": "Cogan syndrome?",
+   "back": "Interstitial keratitis + vestibuloauditory symptoms ± aortitis; early glucocorticoids after hearing loss"
+  },
+  {
+   "front": "Kawasaki complication and timing?",
+   "back": "Coronary artery aneurysms (~25%), weeks 3–4"
+  },
+  {
+   "front": "Kawasaki treatment?",
+   "back": "IVIG 2 g/kg single infusion + aspirin 100 mg/kg/d ×14 d then 3–5 mg/kg/d"
+  },
+  {
+   "front": "Drugs with best evidence for ANCA vasculitis?",
+   "back": "Hydralazine and propylthiouracil"
+  },
+  {
+   "front": "Serum sickness timing?",
+   "back": "7–10 days after primary exposure; 2–4 days after re-exposure"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 74-year-old woman has 3 weeks of new right temporal headache, scalp tenderness and pain in her jaw when chewing. She has no visual symptoms. The right temporal artery is thickened and tender. ESR is 96 mm/h. A temporal artery biopsy can be scheduled in 5 days. What is the most appropriate next step?",
+   "options": [
+    "Wait for the biopsy result before treating",
+    "Start low-dose prednisone 10–20 mg/d",
+    "Start prednisone 40–60 mg/d now",
+    "Order a PET scan before deciding on therapy",
+    "Start methotrexate monotherapy"
+   ],
+   "answer": 2,
+   "explain": "Start GCA therapy (prednisone 40–60 mg/d) without delay pending diagnostic studies. Temporal artery biopsy may still show vasculitis after ~14 days of glucocorticoids. (A: Delaying treatment risks vision loss.) (B: The PMR dose, too low for GCA.) (D: The role of PET is unclear, and it delays therapy.) (E: MTX is only a possible steroid-sparing agent.) Source: Ch 0375, GCA — Diagnosis; Treatment"
+  },
+  {
+   "q": "A 78-year-old man with suspected giant cell arteritis develops sudden partial loss of vision in his left eye. What is the most appropriate immediate treatment?",
+   "options": [
+    "IV methylprednisolone 1000 mg daily for 3 days",
+    "Oral prednisone 10 mg daily",
+    "Aspirin alone",
+    "Tocilizumab alone",
+    "Infliximab"
+   ],
+   "answer": 0,
+   "explain": "With ocular signs or symptoms, consider IV methylprednisolone 1000 mg daily for 3 days to protect remaining vision. (B: Inadequate dose.) (C: Aspirin is only an adjunct.) (D: Tocilizumab is a steroid-sparing add-on.) (E: Infliximab showed no benefit.) Source: Ch 0375, Treatment: Giant Cell Arteritis"
+  },
+  {
+   "q": "A 52-year-old man has chronic bloody nasal discharge, cavitary lung nodules, hematuria with red cell casts, and a creatinine of 2.1 mg/dL. Anti-proteinase-3 ANCA is positive, and renal biopsy shows pauci-immune crescentic glomerulonephritis. Anti-GBM antibody is negative. Which is the most appropriate induction regimen?",
+   "options": [
+    "Trimethoprim-sulfamethoxazole alone",
+    "Methotrexate plus glucocorticoids",
+    "Plasma exchange alone",
+    "Rituximab plus glucocorticoids",
+    "Etanercept plus glucocorticoids"
+   ],
+   "answer": 3,
+   "explain": "Active glomerulonephritis is always severe disease. Induction is cyclophosphamide or rituximab plus glucocorticoids. Daily cyclophosphamide is favored only if creatinine is >4.0 mg/dL or there is pulmonary hemorrhage requiring ventilation. (A: Never used alone beyond sinonasal disease.) (B: For nonsevere disease.) (C: No benefit for ESRD or death; used when anti-GBM is positive.) (E: Etanercept should not be used in GPA.) Source: Ch 0375, Remission Induction of Severe Disease"
+  },
+  {
+   "q": "A 48-year-old woman with granulomatosis with polyangiitis has been in remission on maintenance therapy for 2 years. She has no symptoms, a normal exam and a normal urinalysis. Her PR3-ANCA titer has risen fourfold since her last visit. What is the most appropriate management?",
+   "options": [
+    "Restart high-dose glucocorticoids",
+    "Continue current therapy and monitor for objective disease activity",
+    "Start cyclophosphamide",
+    "Add plasma exchange",
+    "Perform a blind renal biopsy"
+   ],
+   "answer": 1,
+   "explain": "Changes in ANCA should not be used to measure disease activity. Only 43% relapsed within 1 year of a rise, so a rise alone shouldn't prompt more immunosuppression. (A: Not indicated without objective activity.) (C: Not indicated without objective activity.) (D: Not indicated.) (E: Blind biopsies have very low yield.) Source: Ch 0375, Treatment: GPA"
+  },
+  {
+   "q": "A 60-year-old man begins induction therapy for microscopic polyangiitis with glucocorticoids and cyclophosphamide. His WBC count is normal. Which additional medication should be started?",
+   "options": [
+    "Fluconazole",
+    "Valacyclovir",
+    "Isoniazid",
+    "Warfarin",
+    "Trimethoprim-sulfamethoxazole"
+   ],
+   "answer": 4,
+   "explain": "Patients with GPA or MPA on induction with glucocorticoids plus another immunosuppressant should receive Pneumocystis prophylaxis, such as TMP-SMX. PCP can occur even with a normal WBC. (A: Not the recommended prophylaxis.) (B: Not the recommended prophylaxis.) (C: Not the recommended prophylaxis.) (D: Routine anticoagulation isn't recommended.) Source: Ch 0375, General Principles of Treatment"
+  },
+  {
+   "q": "A 55-year-old woman with granulomatosis with polyangiitis completed cyclophosphamide induction and will switch to azathioprine for maintenance. Which test should be performed before starting azathioprine?",
+   "options": [
+    "Thiopurine methyltransferase (TPMT) activity",
+    "G6PD level",
+    "HLA-B*5801",
+    "Serum IgG levels only",
+    "Pulmonary function testing"
+   ],
+   "answer": 0,
+   "explain": "Assay TPMT before azathioprine, because inadequate levels can cause severe cytopenia. (B: Not the enzyme that metabolizes azathioprine.) (C: Not related to azathioprine metabolism.) (D: Monitored with rituximab.) (E: Not required for azathioprine.) Source: Ch 0375, General Principles of Treatment"
+  },
+  {
+   "q": "A 50-year-old man has fever, weight loss, new hypertension, left foot drop, right wrist drop and testicular pain. Urinalysis shows no red cell casts. ANCA is negative, and eosinophils are normal. Which test is most important in his initial workup?",
+   "options": [
+    "Anti-GBM antibody",
+    "Cryoglobulins",
+    "Hepatitis B serologies",
+    "Anti-dsDNA",
+    "Bronchoscopy with lavage"
+   ],
+   "answer": 2,
+   "explain": "This presentation suggests PAN: mononeuritis multiplex, testicular pain, hypertension, no GN, ANCA negative. All patients should be screened for hepatitis B and C, because HBV-associated PAN needs antiviral therapy. (A: PAN doesn't cause GN.) (B: Cryoglobulinemia causes purpura, low complement and GN.) (D: Not suggested by the presentation.) (E: PAN spares the pulmonary arteries.) Source: Ch 0375, Polyarteritis Nodosa"
+  },
+  {
+   "q": "In the same patient, no skin, nerve or testicular tissue is readily available for biopsy. Which study is most appropriate to establish the diagnosis?",
+   "options": [
+    "CT angiography of the abdomen",
+    "MR angiography of the abdomen",
+    "Renal ultrasound with Doppler",
+    "Blind renal biopsy",
+    "Catheter-directed mesenteric and renal arteriography"
+   ],
+   "answer": 4,
+   "explain": "Without accessible tissue, a catheter-directed dye arteriogram showing small- and medium-artery aneurysms is sufficient. MRA and CTA lack the resolution. (A: Insufficient resolution.) (B: Insufficient resolution.) (C: Doesn't show the involved vessels.) (D: Blind biopsies have low yield.) Source: Ch 0375, PAN — Diagnosis"
+  },
+  {
+   "q": "A 45-year-old woman with adult-onset asthma and chronic sinusitis develops mononeuritis multiplex and a purpuric rash. Her eosinophil count is 3800/µL, and MPO-ANCA is positive. Which test should be performed in all newly diagnosed patients with this condition?",
+   "options": [
+    "Bone marrow biopsy",
+    "Echocardiography",
+    "Temporal artery biopsy",
+    "Colonoscopy",
+    "Serum IgE level"
+   ],
+   "answer": 1,
+   "explain": "In EGPA, myocardial involvement is the most frequent cause of death (39%). Echocardiography should be performed in all newly diagnosed patients because it may change therapy. (A: Not routinely required.) (C: For GCA.) (D: Not routinely required.) (E: Not specified as required.) Source: Ch 0375, Treatment: EGPA"
+  },
+  {
+   "q": "A 58-year-old man has palpable purpura on his legs, arthralgias and a sensory neuropathy. Labs show low C4, positive rheumatoid factor, circulating cryoglobulins and positive hepatitis C RNA. Creatinine is normal. Which is the most appropriate first-line therapy?",
+   "options": [
+    "High-dose glucocorticoids alone",
+    "Plasma exchange",
+    "Cyclophosphamide",
+    "Direct-acting antiviral therapy for hepatitis C",
+    "Colchicine"
+   ],
+   "answer": 3,
+   "explain": "Antiviral therapy is first line for HCV-associated cryoglobulinemic vasculitis. Improvement depends on viral clearance. (A: Complete response in only 7%.) (B: Anecdotal, with significant risk.) (C: Anecdotal, with significant risk.) (E: For idiopathic cutaneous vasculitis.) Source: Ch 0375, Treatment: Cryoglobulinemic Vasculitis"
+  },
+  {
+   "q": "A 24-year-old woman has 6 months of fatigue, night sweats and left arm pain with use. The left radial pulse is diminished, systolic blood pressure is 30 mm Hg lower in the left arm, and there is a left subclavian bruit. ESR is elevated. Which is the most appropriate diagnostic study?",
+   "options": [
+    "MR or CT angiography of the aorta and its branches",
+    "Temporal artery biopsy",
+    "Left subclavian artery biopsy",
+    "Antinuclear antibody",
+    "Nerve conduction studies"
+   ],
+   "answer": 0,
+   "explain": "Suspect Takayasu arteritis in a young woman with decreased pulses, an arm BP discrepancy or bruits. Confirm by complete MR or CT arteriography of the aorta and its branches. Tissue is rarely needed. (B: For GCA in patients >50.) (C: Tissue is rarely available or needed.) (D: Not diagnostic.) (E: Not relevant.) Source: Ch 0375, Takayasu Arteritis — Diagnosis"
+  },
+  {
+   "q": "A 3-year-old boy has had 6 days of fever, bilateral conjunctival injection, red cracked lips, erythema of the palms with swelling, and a unilateral tender cervical lymph node. Which is the most appropriate treatment?",
+   "options": [
+    "Oral prednisone alone",
+    "Oral amoxicillin",
+    "Supportive care only",
+    "Aspirin alone",
+    "IV immune globulin 2 g/kg plus high-dose aspirin"
+   ],
+   "answer": 4,
+   "explain": "Kawasaki disease: early high-dose IVIG (2 g/kg over 10 h) with aspirin (100 mg/kg/d for 14 days, then 3–5 mg/kg/d) reduces coronary artery abnormalities. (A: Not the described therapy.) (B: Not an infection.) (C: Coronary aneurysms occur in ~25% untreated.) (D: Inadequate without IVIG.) Source: Ch 0375, Kawasaki's Disease"
+  },
+  {
+   "q": "A 71-year-old woman has 2 months of morning stiffness and aching in her shoulders, neck and hips. She has no headache, jaw claudication or visual symptoms. ESR is 62 mm/h, CK is normal, and RF and anti-CCP are negative. What is the most appropriate treatment?",
+   "options": [
+    "Prednisone 60 mg/d",
+    "Prednisone 10–20 mg/d",
+    "Methotrexate monotherapy",
+    "Sarilumab",
+    "Infliximab"
+   ],
+   "answer": 1,
+   "explain": "Isolated PMR responds promptly to prednisone 10–20 mg/d. (A: The GCA dose.) (C: Only ~1 mg prednisone-sparing effect.) (D: Reserved for steroid-refractory or relapsing PMR.) (E: Didn't reduce relapse or steroid needs.) Source: Ch 0375, Polymyalgia Rheumatica"
+  },
+  {
+   "q": "A 39-year-old woman with Graves disease on propylthiouracil for 18 months develops palpable purpura, hematuria with red cell casts and a positive MPO-ANCA. She has no pulmonary hemorrhage, and renal function is mildly reduced. Besides treating according to severity, what is the most important step?",
+   "options": [
+    "Add methimazole to propylthiouracil",
+    "Continue propylthiouracil at a lower dose",
+    "Add hydralazine for blood pressure control",
+    "Discontinue propylthiouracil",
+    "Start plasma exchange"
+   ],
+   "answer": 3,
+   "explain": "Propylthiouracil and hydralazine have the best evidence for causing ANCA-associated vasculitis. Discontinue the drug, then treat based on severity. (A: The causative drug must be stopped.) (B: The causative drug must be stopped.) (C: Hydralazine also causes ANCA vasculitis.) (E: Not indicated without anti-GBM or the most fulminant disease.) Source: Ch 0375, Drug-Induced Vasculitis"
+  }
+ ]
+},
 ];

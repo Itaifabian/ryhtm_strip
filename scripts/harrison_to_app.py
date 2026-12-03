@@ -40,6 +40,9 @@ CHAPTER_MAP = {
     321: "Nephrology", 322: "Nephrology", 326: "Nephrology", 330: "Nephrology",
     334: "Gastroenterology", 335: "Gastroenterology", 337: "Gastroenterology", 338: "Gastroenterology", 339: "Gastroenterology", 341: "Gastroenterology", 342: "Gastroenterology",
     350: "Gastroenterology", 352: "Gastroenterology", 353: "Gastroenterology", 354: "Gastroenterology",
+    355: "Gastroenterology", 357: "Gastroenterology", 359: "Gastroenterology",
+    364: "Allergy & Immunology",
+    368: "Rheumatology", 370: "Rheumatology", 374: "Rheumatology", 375: "Rheumatology",
     20: "Infectious Diseases", 21: "Infectious Diseases", 22: "Infectious Diseases",
 }
 DEFAULT_CHAPTER = "General Medicine"
