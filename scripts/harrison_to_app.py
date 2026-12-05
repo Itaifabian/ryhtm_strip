@@ -44,6 +44,8 @@ CHAPTER_MAP = {
     364: "Allergy & Immunology",
     368: "Rheumatology", 370: "Rheumatology", 374: "Rheumatology", 375: "Rheumatology", 383: "Rheumatology", 384: "Rheumatology",
     395: "Endocrinology", 396: "Endocrinology", 397: "Endocrinology", 398: "Endocrinology", 415: "Endocrinology", 416: "Endocrinology",
+    417: "Endocrinology", 419: "Endocrinology", 422: "Endocrinology", 423: "Endocrinology",
+    436: "Neurology", 438: "Neurology", 440: "Neurology",
     20: "Infectious Diseases", 21: "Infectious Diseases", 22: "Infectious Diseases",
 }
 DEFAULT_CHAPTER = "General Medicine"

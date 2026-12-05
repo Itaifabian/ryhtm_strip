@@ -44672,4 +44672,3342 @@ const HARRISON_TOPICS = [
   }
  ]
 },
+{
+ "id": "harrison-ch0417-diabetes-mellitus-complications",
+ "name": "Diabetes Mellitus: Complications (Harrison Ch 417)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 417: Diabetes Mellitus: Complications.",
+ "chapter": "Endocrinology",
+ "flashcards": [
+  {
+   "front": "Microvascular complications of diabetes?",
+   "back": "Retinopathy/macular edema, neuropathy, nephropathy — usually 2nd decade of hyperglycemia"
+  },
+  {
+   "front": "Macrovascular complications of diabetes?",
+   "back": "CHD, PAD, cerebrovascular disease, heart failure"
+  },
+  {
+   "front": "DCCT microvascular reductions?",
+   "back": "Retinopathy −47%, albuminuria −39%, nephropathy −54%, neuropathy −60%"
+  },
+  {
+   "front": "DCCT/EDIC legacy effect?",
+   "back": "CV events −57%, mortality −33% despite later equal A1c (metabolic memory)"
+  },
+  {
+   "front": "UKPDS A1c-microvascular relationship?",
+   "back": "Each 1% A1c reduction → 35% fewer microvascular complications"
+  },
+  {
+   "front": "UKPDS key BP finding?",
+   "back": "BP control reduced complications more than glycemic control"
+  },
+  {
+   "front": "BP goal in diabetes?",
+   "back": "<130/80 mmHg"
+  },
+  {
+   "front": "Leading cause of new blindness age 20–74?",
+   "back": "Diabetic retinopathy"
+  },
+  {
+   "front": "Nonproliferative retinopathy findings?",
+   "back": "Microaneurysms, blot hemorrhages, cotton-wool spots; later venous beading, IRMA"
+  },
+  {
+   "front": "Hallmark of proliferative retinopathy?",
+   "back": "Neovascularization → vitreous hemorrhage, fibrosis, retinal detachment"
+  },
+  {
+   "front": "Best predictors of retinopathy?",
+   "back": "Duration of diabetes and glycemic control"
+  },
+  {
+   "front": "Transient retinopathy worsening?",
+   "back": "First 6–12 months of improved glycemic control; GLP-1 RA with rapid improvement"
+  },
+  {
+   "front": "Lipid drug that may slow retinopathy?",
+   "back": "Fenofibrate"
+  },
+  {
+   "front": "Adequate retinopathy screening?",
+   "back": "Dilated exam by eye professional or retinal photography (not nondilated PCP exam)"
+  },
+  {
+   "front": "Treatment of PDR or macular edema?",
+   "back": "Panretinal laser photocoagulation and/or intravitreal anti-VEGF; vitrectomy for hemorrhage/traction"
+  },
+  {
+   "front": "Aspirin and retinopathy?",
+   "back": "No effect; may continue with anti-VEGF injections"
+  },
+  {
+   "front": "Leading cause of ESRD?",
+   "back": "Diabetic nephropathy (20–40% of patients with diabetes)"
+  },
+  {
+   "front": "T1DM CKD without retinopathy?",
+   "back": "Search for alternative cause of kidney disease"
+  },
+  {
+   "front": "Albuminuria screening timing?",
+   "back": "Annually; 5 years after T1DM onset, at diagnosis of T2DM; UACR + eGFR"
+  },
+  {
+   "front": "Confirming elevated UACR?",
+   "back": "2–3 measurements over 3–6 months"
+  },
+  {
+   "front": "Causes of false-high UACR?",
+   "back": "Exercise, infection, fever, CHF, marked hyperglycemia or HTN, prostate disease"
+  },
+  {
+   "front": "Albuminuria categories?",
+   "back": "Moderately increased 30–299 mg/g; severely increased ≥300 mg/g"
+  },
+  {
+   "front": "Type IV RTA in diabetes?",
+   "back": "Hyporeninemic hypoaldosteronism → hyperkalemia and acidosis, worsened by ACEi/ARB/MRA"
+  },
+  {
+   "front": "Contrast in diabetes?",
+   "back": "Hydrate; monitor creatinine 24–48 h; hold metformin until renal function confirmed"
+  },
+  {
+   "front": "Nephropathy-slowing therapies?",
+   "back": "Glycemic control, BP <130/80, ACEi/ARB, SGLT2i (T2DM), finerenone"
+  },
+  {
+   "front": "RAAS blockade without HTN or albuminuria?",
+   "back": "Doesn't prevent diabetic kidney disease — not indicated"
+  },
+  {
+   "front": "Acceptable creatinine rise after ACEi/ARB?",
+   "back": "Up to 30%"
+  },
+  {
+   "front": "UACR reduction goal if ≥300?",
+   "back": "30% reduction"
+  },
+  {
+   "front": "SGLT2i in diabetic CKD?",
+   "back": "Add to ACEi/ARB if eGFR >20, any albuminuria; ineffective <20"
+  },
+  {
+   "front": "Finerenone?",
+   "back": "Nonsteroidal MRA reducing CKD progression and CV events in T2DM with albuminuric CKD"
+  },
+  {
+   "front": "Nephrology referral in diabetic CKD?",
+   "back": "eGFR <30, UACR >300, hematuria or rapid decline"
+  },
+  {
+   "front": "Protein intake in diabetic kidney disease?",
+   "back": "0.8 g/kg/day"
+  },
+  {
+   "front": "Hemodialysis problems in diabetes?",
+   "back": "Hypotension (autonomic), vascular access difficulty, retinopathy progression, higher mortality"
+  },
+  {
+   "front": "Initial BP therapy if >150/90 in diabetes?",
+   "back": "Two antihypertensive agents"
+  },
+  {
+   "front": "Antihypertensive choice without albuminuria?",
+   "back": "ACEi/ARB, thiazide-like, DHP CCB equally effective"
+  },
+  {
+   "front": "Neuropathy risk factors in diabetes?",
+   "back": "Duration, glycemic control, high BMI, smoking, HTN, high TG, ASCVD"
+  },
+  {
+   "front": "Most common diabetic neuropathy?",
+   "back": "Distal symmetric polyneuropathy (up to 50% asymptomatic)"
+  },
+  {
+   "front": "Cardiac autonomic neuropathy signs?",
+   "back": "Resting tachycardia, reduced HR variability, orthostatic hypotension, QTc prolongation"
+  },
+  {
+   "front": "Autonomic neuropathy and hypoglycemia?",
+   "back": "Reduced epinephrine response → hypoglycemia unawareness"
+  },
+  {
+   "front": "Diabetic sweating abnormality?",
+   "back": "Upper-body hyperhidrosis, foot anhidrosis (cracking, ulcers)"
+  },
+  {
+   "front": "Most common diabetic cranial mononeuropathy?",
+   "back": "CN III — ptosis, ophthalmoplegia, pupil spared"
+  },
+  {
+   "front": "Diabetic amyotrophy?",
+   "back": "Lumbar plexus/femoral polyradiculopathy: thigh pain + proximal weakness; resolves 6–12 months"
+  },
+  {
+   "front": "First-line agents for painful diabetic neuropathy?",
+   "back": "Pregabalin/gabapentin, duloxetine/venlafaxine, TCAs, Na-channel blockers, capsaicin"
+  },
+  {
+   "front": "Opioids in painful neuropathy?",
+   "back": "Not first line (tapentadol modest efficacy, addiction risk)"
+  },
+  {
+   "front": "B12 in diabetic neuropathy?",
+   "back": "Check — metformin lowers B12; pernicious anemia more common in T1DM"
+  },
+  {
+   "front": "Orthostatic hypotension in T1DM — what to exclude?",
+   "back": "Addison disease (autoimmune polyendocrine)"
+  },
+  {
+   "front": "Gastroparesis management?",
+   "back": "Small frequent low-fat low-fiber meals; avoid opioids/GLP-1 RA; short-term metoclopramide"
+  },
+  {
+   "front": "Diarrhea in T1DM — test?",
+   "back": "Celiac disease (anti-tTG)"
+  },
+  {
+   "front": "Diabetic cystopathy management?",
+   "back": "Scheduled voiding or self-catheterization"
+  },
+  {
+   "front": "Earliest sign of diabetic neuropathy in men?",
+   "back": "Erectile dysfunction / retrograde ejaculation"
+  },
+  {
+   "front": "Screening asymptomatic diabetics for CHD?",
+   "back": "Not recommended; evaluate even atypical symptoms"
+  },
+  {
+   "front": "Revascularization choice in diabetic multivessel CHD?",
+   "back": "CABG + optimal medical therapy likely better than PCI"
+  },
+  {
+   "front": "T2DM + ASCVD drug choice?",
+   "back": "SGLT2i or GLP-1 RA (SGLT2i preferred if CKD/HF)"
+  },
+  {
+   "front": "Aspirin primary prevention in diabetes?",
+   "back": "Consider if >50 with ≥1 risk factor; not if <50 without risk factors"
+  },
+  {
+   "front": "Aspirin secondary prevention dose?",
+   "back": "75–162 mg/d (clopidogrel if allergic)"
+  },
+  {
+   "front": "Typical diabetic dyslipidemia?",
+   "back": "High TG, low HDL, small dense LDL"
+  },
+  {
+   "front": "Statin for diabetes + ASCVD?",
+   "back": "High-intensity, ≥50% LDL reduction, LDL <55; add ezetimibe/PCSK9i"
+  },
+  {
+   "front": "Statin for diabetes 40–75 without ASCVD?",
+   "back": "Moderate intensity (high intensity, LDL <70 if risk factors)"
+  },
+  {
+   "front": "TG >500 on statin in diabetes?",
+   "back": "Icosapent ethyl or fenofibrate"
+  },
+  {
+   "front": "Statin-intolerant diabetic with ASCVD?",
+   "back": "PCSK9 inhibitor/inclisiran or bempedoic acid"
+  },
+  {
+   "front": "Mechanisms of diabetic foot ulcers?",
+   "back": "Neuropathy, abnormal biomechanics (Charcot, claw toes), PAD, poor healing, anhidrosis"
+  },
+  {
+   "front": "Amputation risk after diabetic foot ulcer?",
+   "back": "14–24%"
+  },
+  {
+   "front": "ABI screening in diabetes?",
+   "back": "Consider if >50 with risk factors"
+  },
+  {
+   "front": "Diabetic foot education?",
+   "back": "Proper footwear, daily inspection, hygiene/moisturizing, no barefoot walking, no self-treatment"
+  },
+  {
+   "front": "Diagnosis of infected diabetic ulcer?",
+   "back": "Clinical; culture debrided base/deep tissue, not superficial swab"
+  },
+  {
+   "front": "Probe-to-bone positive?",
+   "back": "Osteomyelitis likely; MRI most specific"
+  },
+  {
+   "front": "Five evidence-based ulcer interventions?",
+   "back": "Off-loading, debridement, physiologic dressings, revascularization, antibiotics"
+  },
+  {
+   "front": "Mild diabetic foot infection antibiotics?",
+   "back": "Dicloxacillin, early cephalosporin, amoxicillin-clavulanate (TMP-SMX/doxycycline/clindamycin if MRSA risk)"
+  },
+  {
+   "front": "Severe diabetic foot infection antibiotics?",
+   "back": "Vancomycin + β-lactam/β-lactamase inhibitor or carbapenem"
+  },
+  {
+   "front": "Infections nearly unique to diabetes?",
+   "back": "Rhinocerebral mucormycosis, emphysematous cholecystitis/pyelonephritis, malignant otitis externa"
+  },
+  {
+   "front": "Malignant otitis externa organism?",
+   "back": "Pseudomonas aeruginosa"
+  },
+  {
+   "front": "Asymptomatic bacteriuria in diabetes?",
+   "back": "Don't treat except pregnancy or urologic procedure"
+  },
+  {
+   "front": "Necrobiosis lipoidica?",
+   "back": "Young women; pretibial plaques with atrophic center, may ulcerate"
+  },
+  {
+   "front": "Diabetic dermopathy?",
+   "back": "Pigmented pretibial patches ('shin spots'), elderly men"
+  },
+  {
+   "front": "Insulin injection-site skin changes prevention?",
+   "back": "Rotate injection sites"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 45-year-old man with type 2 diabetes has a spot urine albumin-to-creatinine ratio (UACR) of 85 mg/g on routine screening. He ran a half-marathon the day before. eGFR is 82. What is the most appropriate next step?",
+   "options": [
+    "Repeat UACR, aiming for 2–3 measurements over 3–6 months",
+    "Start an ACE inhibitor today",
+    "Renal biopsy",
+    "Refer to nephrology",
+    "24-hour urine protein only"
+   ],
+   "answer": 0,
+   "explain": "An elevated UACR should be confirmed on 2–3 occasions over 3–6 months. Strenuous exercise, infection, fever, CHF, marked hyperglycemia or hypertension can falsely raise it. (B: Albuminuria isn't yet confirmed.) (C: Not indicated.) (D: Not indicated at this stage.) (E: UACR is the recommended test.) Source: Ch 0417, Renal Complications"
+  },
+  {
+   "q": "A 58-year-old woman with type 2 diabetes and hypertension has a persistent UACR of 450 mg/g and an eGFR of 52. She already takes lisinopril at the maximum tolerated dose, and blood pressure is 128/78. Which addition is recommended to slow CKD progression?",
+   "options": [
+    "Add losartan",
+    "SGLT-2 inhibitor",
+    "Hydrochlorothiazide",
+    "Glipizide",
+    "Low-protein diet of 0.4 g/kg/day"
+   ],
+   "answer": 1,
+   "explain": "In T2DM with CKD and eGFR >20, adding an SGLT-2 inhibitor to an ACEi/ARB is recommended at any level of albuminuria. It reduces CKD progression and CV events. (A: ACEi + ARB combination has no benefit.) (C: Doesn't slow CKD progression here.) (D: No renal benefit.) (E: The recommended protein intake is 0.8 g/kg/day.) Source: Ch 0417, Treatment: Diabetic Nephropathy"
+  },
+  {
+   "q": "Two weeks after starting losartan for diabetic kidney disease with albuminuria, a patient's creatinine rises from 1.2 to 1.45 mg/dL (21%). Potassium is 4.8 mEq/L. What is the most appropriate action?",
+   "options": [
+    "Stop losartan",
+    "Switch to an ACE inhibitor",
+    "Continue losartan and monitor creatinine and potassium",
+    "Add an ACE inhibitor",
+    "Order renal artery Doppler immediately"
+   ],
+   "answer": 2,
+   "explain": "After starting an ACEi/ARB, titrate to the maximum tolerated dose while monitoring creatinine and potassium. A creatinine rise of up to 30% is acceptable. (A: The rise is within the acceptable range.) (B: They are considered equivalent.) (D: Combination isn't beneficial.) (E: Not indicated for a <30% rise.) Source: Ch 0417, Hypertension — Albuminuria or CKD"
+  },
+  {
+   "q": "A 32-year-old man with type 1 diabetes for 8 years has an eGFR of 48, a UACR of 600 mg/g and microscopic hematuria. Dilated retinal examination shows no retinopathy. What is the most appropriate next step?",
+   "options": [
+    "Attribute it to diabetic nephropathy and maximize the ACE inhibitor",
+    "Start an SGLT-2 inhibitor",
+    "Repeat the eye examination in 2 years",
+    "Increase insulin",
+    "Evaluate for an alternative cause of kidney disease with nephrology referral"
+   ],
+   "answer": 4,
+   "explain": "In T1DM, nephropathy usually coexists with retinopathy. CKD without retinopathy, plus atypical features such as hematuria, should prompt a search for other causes and nephrology referral. (A: Misses an alternative diagnosis.) (B: Doesn't address the atypical features.) (C: Not the issue.) (D: Not the issue.) Source: Ch 0417, Renal Complications; Treatment"
+  },
+  {
+   "q": "A 52-year-old woman with type 2 diabetes asks whether the fundoscopic exam her primary care physician does at each visit is enough for retinopathy screening. What is the most appropriate response?",
+   "options": [
+    "Yes, an undilated office exam is sufficient",
+    "A dilated exam by an eye care professional, or retinal photography, is required",
+    "Screening is needed only if vision changes",
+    "Fluorescein angiography is required yearly",
+    "Screening is needed only every 10 years"
+   ],
+   "answer": 1,
+   "explain": "Routine nondilated exams by primary care or diabetes providers are inadequate. A dilated exam by an optometrist or ophthalmologist, or retinal photography with remote reading, is required. (A: Inadequate.) (C: Retinopathy is often asymptomatic until advanced.) (D: Not the screening test.) (E: Too infrequent.) Source: Ch 0417, Treatment: Diabetic Retinopathy"
+  },
+  {
+   "q": "A 60-year-old man with type 2 diabetes has neovascularization of the optic disc on dilated examination. He takes aspirin for coronary disease. Which management is most appropriate?",
+   "options": [
+    "Panretinal laser photocoagulation and/or intravitreal anti-VEGF therapy, continuing aspirin",
+    "Stop aspirin and observe",
+    "Rapidly lower HbA1c with a GLP-1 receptor agonist alone",
+    "Observation for 1 year",
+    "Vitrectomy for all patients"
+   ],
+   "answer": 0,
+   "explain": "Proliferative retinopathy is treated with panretinal laser and/or intravitreal anti-VEGF. Aspirin doesn't affect retinopathy, and antiplatelets can continue. (B: Aspirin is needed and doesn't worsen retinopathy.) (C: Rapid improvement with GLP-1 RAs can worsen retinopathy and doesn't treat neovascularization.) (D: Risks vision loss.) (E: For vitreous hemorrhage or macular traction.) Source: Ch 0417, Treatment: Diabetic Retinopathy"
+  },
+  {
+   "q": "A 67-year-old woman with long-standing type 2 diabetes has sudden diplopia and a droopy right eyelid. The right eye is deviated down and out, and the pupils are equal and reactive. Which is the most likely diagnosis?",
+   "options": [
+    "Posterior communicating artery aneurysm",
+    "Myasthenia gravis",
+    "Diabetic oculomotor (CN III) mononeuropathy",
+    "Horner syndrome",
+    "Graves ophthalmopathy"
+   ],
+   "answer": 2,
+   "explain": "Diabetic CN III mononeuropathy causes diplopia, ptosis and ophthalmoplegia with normal pupillary constriction. (A: Typically involves the pupil.) (B: Pupils spared but no fixed down-and-out eye; fluctuating.) (D: Miosis, no ophthalmoplegia.) (E: Proptosis, restrictive myopathy.) Source: Ch 0417, Mononeuropathy"
+  },
+  {
+   "q": "A 59-year-old man with type 2 diabetes has burning foot pain that is worse at night. B12 level is normal. Which is an appropriate first-line treatment?",
+   "options": [
+    "Oxycodone",
+    "Tapentadol",
+    "Insulin intensification as the sole therapy",
+    "Pregabalin or duloxetine",
+    "Metoclopramide"
+   ],
+   "answer": 3,
+   "explain": "Gabapentinoids and SNRIs (as well as Na-channel blockers, TCAs and capsaicin) have efficacy for painful DSPN. (A: Opioids aren't first line.) (B: Modest efficacy, addiction risk, not first line.) (C: Evidence for glycemic control improving painful neuropathy is lacking.) (E: For gastroparesis.) Source: Ch 0417, Treatment: Diabetic Neuropathy"
+  },
+  {
+   "q": "A 41-year-old woman with type 1 diabetes, retinopathy and neuropathy has early satiety, bloating and postprandial vomiting. Scintigraphy shows delayed gastric emptying. She recently started semaglutide for weight loss. Which is the most appropriate management?",
+   "options": [
+    "Increase semaglutide",
+    "Long-term daily metoclopramide for years",
+    "Add oxycodone for pain",
+    "High-fiber diet",
+    "Stop semaglutide; small, frequent, low-fat, low-fiber meals"
+   ],
+   "answer": 4,
+   "explain": "For gastroparesis, avoid drugs that slow gastric emptying (GLP-1 RAs, opioids) and use smaller, frequent, low-fat, low-fiber meals. (A: Worsens emptying.) (B: Metoclopramide is restricted to short-term use.) (C: Opioids slow emptying.) (D: Fiber worsens symptoms.) Source: Ch 0417, Treatment: GI/GU Dysfunction"
+  },
+  {
+   "q": "A 55-year-old man with type 2 diabetes, no ASCVD, hypertension and smoking has an LDL of 118 mg/dL. Which lipid therapy is recommended?",
+   "options": [
+    "No statin, because he has no ASCVD",
+    "High-intensity statin targeting a ≥50% LDL reduction and LDL <70 mg/dL",
+    "Fenofibrate alone",
+    "Niacin plus a statin",
+    "Ezetimibe alone"
+   ],
+   "answer": 1,
+   "explain": "For patients aged 40–75 with ASCVD risk factors, ADA advises a high-intensity statin to cut LDL by 50%, targeting <70 mg/dL. (A: Statins are indicated at 40–75 even without ASCVD.) (C: Fibrates are for TG >500 on a statin.) (D: Adds no benefit.) (E: Add-on, not first line.) Source: Ch 0417, Dyslipidemia"
+  },
+  {
+   "q": "A 44-year-old woman with type 2 diabetes for 2 years has no hypertension, dyslipidemia, smoking, albuminuria or family history of premature ASCVD. Should she take aspirin for primary prevention?",
+   "options": [
+    "No, because her cardiovascular risk is low",
+    "Yes, 325 mg daily",
+    "Yes, 81 mg daily for all patients with diabetes",
+    "Yes, clopidogrel instead",
+    "Yes, after age 40 in all patients with diabetes"
+   ],
+   "answer": 0,
+   "explain": "Aspirin isn't recommended for primary prevention in people with diabetes at low cardiovascular risk (<50 years with no risk factors). It's considered for those >50 with ≥1 risk factor. (B: Not indicated.) (C: Not for all patients.) (D: Clopidogrel is for aspirin allergy in secondary prevention.) (E: The threshold is >50 with risk factors.) Source: Ch 0417, Treatment: Cardiovascular Disease"
+  },
+  {
+   "q": "A 63-year-old man with type 2 diabetes has a 2-cm plantar ulcer under the first metatarsal head for 6 weeks. A sterile blunt probe touches bone. Which imaging study is most specific for the likely complication?",
+   "options": [
+    "Ultrasound",
+    "Plain radiograph only",
+    "CT",
+    "Bone scan",
+    "MRI of the foot"
+   ],
+   "answer": 4,
+   "explain": "A wound that probes to bone is highly likely to have osteomyelitis. MRI is the most specific imaging modality. (A: Not adequate.) (B: Insensitive early.) (C: Less specific.) (D: An alternative, less specific.) Source: Ch 0417, Lower Extremity Complications"
+  },
+  {
+   "q": "A 72-year-old man with poorly controlled diabetes has severe ear pain with purulent otorrhea for 2 weeks. Granulation tissue is seen in the external canal, and he has a new facial nerve palsy. Which organism is most likely?",
+   "options": [
+    "Streptococcus pneumoniae",
+    "Mucor species",
+    "Staphylococcus epidermidis",
+    "Pseudomonas aeruginosa",
+    "Haemophilus influenzae"
+   ],
+   "answer": 3,
+   "explain": "Invasive (\"malignant\") otitis externa in diabetes is usually due to Pseudomonas aeruginosa. It can progress to osteomyelitis and meningitis. (A: Causes routine otitis.) (B: Causes rhinocerebral mucormycosis.) (C: Not typical.) (E: Causes routine otitis.) Source: Ch 0417, Infections"
+  },
+  {
+   "q": "A 50-year-old woman with type 2 diabetes has a blood pressure of 158/96 mm Hg on repeated measurements. She has no albuminuria. What is the most appropriate initial antihypertensive approach?",
+   "options": [
+    "Lifestyle changes alone for 6 months",
+    "ACE inhibitor plus ARB",
+    "Start two antihypertensive agents",
+    "β-blocker monotherapy",
+    "Single agent; reassess in 1 year"
+   ],
+   "answer": 2,
+   "explain": "In diabetes, BP >150/90 mm Hg should be treated initially with two antihypertensive medications, along with lifestyle changes. The goal is <130/80. (A: Inadequate.) (B: No benefit from combining ACEi and ARB.) (D: Not preferred initial therapy.) (E: Inadequate.) Source: Ch 0417, Hypertension"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0419-disorders-of-lipoprotein-metabolism",
+ "name": "Disorders of Lipoprotein Metabolism (Harrison Ch 419)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 419: Disorders of Lipoprotein Metabolism.",
+ "chapter": "Endocrinology",
+ "flashcards": [
+  {
+   "front": "Friedewald formula and limitation?",
+   "back": "LDL = TC − HDL − TG/5; invalid if TG >400 (and in FDBL)"
+  },
+  {
+   "front": "Alternative when Friedewald invalid?",
+   "back": "Direct LDL-C or non-HDL-C (TC − HDL)"
+  },
+  {
+   "front": "Age to screen children for FH?",
+   "back": "9–11 years"
+  },
+  {
+   "front": "Severe hypertriglyceridemia definition and main risk?",
+   "back": "Fasting TG >500 mg/dL; acute pancreatitis"
+  },
+  {
+   "front": "Familial chylomicronemia syndrome genes?",
+   "back": "LPL (most common), APOC2, APOA5, GPIHBP1, LMF1 — autosomal recessive"
+  },
+  {
+   "front": "FCS features?",
+   "back": "TG >1000, creamy plasma, pancreatitis, eruptive xanthomas, lipemia retinalis, hepatosplenomegaly; no premature ASCVD"
+  },
+  {
+   "front": "FCS treatment?",
+   "back": "Dietary fat ≤15 g/d + fat-soluble vitamins; FFP for apoC-II deficiency in pancreatitis"
+  },
+  {
+   "front": "Familial partial lipodystrophy?",
+   "back": "AD (LMNA, PPARG); loss of limb/buttock fat, insulin resistance, HTG, fatty liver, ↑ASCVD"
+  },
+  {
+   "front": "Generalized lipodystrophy treatment?",
+   "back": "Recombinant leptin"
+  },
+  {
+   "front": "Secondary causes of high TG?",
+   "back": "Obesity/insulin resistance/T2DM, high-carb diet, alcohol, estrogen, steroids, isotretinoin, β-blockers, bile acid resins, CKD, nephrotic, pregnancy"
+  },
+  {
+   "front": "Most important medical cause of high LDL?",
+   "back": "Hypothyroidism — check TSH"
+  },
+  {
+   "front": "Other secondary causes of high LDL?",
+   "back": "Cholestasis (Lp-X), nephrotic syndrome, Cushing, cyclosporine, sirolimus, steroids"
+  },
+  {
+   "front": "LDL threshold suggesting FH?",
+   "back": ">190 mg/dL without secondary cause"
+  },
+  {
+   "front": "FH genes?",
+   "back": "LDLR (most), APOB (familial defective apoB), PCSK9 gain of function — AD"
+  },
+  {
+   "front": "Heterozygous FH prevalence?",
+   "back": "~1/250"
+  },
+  {
+   "front": "FH physical findings?",
+   "back": "Tendon xanthomas (Achilles, hand extensors), corneal arcus"
+  },
+  {
+   "front": "Untreated heterozygous FH MI risk in men?",
+   "back": "~50% before age 60"
+  },
+  {
+   "front": "Cascade screening in FH?",
+   "back": "Screen first-degree relatives (50% affected, AD)"
+  },
+  {
+   "front": "Heterozygous FH treatment?",
+   "back": "High-intensity statin → ezetimibe, PCSK9i, bempedoic acid, BAS → LDL apheresis"
+  },
+  {
+   "front": "Homozygous FH features?",
+   "back": "LDL 400 to >1000, planar xanthomas in childhood, aortic root stenosis, coronary ostial disease"
+  },
+  {
+   "front": "HoFH-specific drugs?",
+   "back": "Lomitapide (MTP inhibitor), mipomersen (apoB ASO), evinacumab (ANGPTL3 Ab)"
+  },
+  {
+   "front": "Sitosterolemia clues?",
+   "back": "Severe hypercholesterolemia without family history, poor statin response, hemolysis, splenomegaly, macrothrombocytes"
+  },
+  {
+   "front": "Sitosterolemia treatment?",
+   "back": "Diet, ezetimibe, bile acid sequestrants"
+  },
+  {
+   "front": "Lysosomal acid lipase deficiency?",
+   "back": "↑LDL, ↓HDL, fatty liver → cirrhosis in nonobese; sebelipase alfa"
+  },
+  {
+   "front": "Familial dysbetalipoproteinemia genotype?",
+   "back": "ApoE2/E2 (plus a second hit)"
+  },
+  {
+   "front": "FDBL lipid pattern?",
+   "back": "TC and TG elevated to similar degree, normal HDL"
+  },
+  {
+   "front": "Pathognomonic xanthomas of FDBL?",
+   "back": "Palmar crease and tuberoeruptive xanthomas"
+  },
+  {
+   "front": "FDBL treatment?",
+   "back": "Diet/weight loss; statins first line (fibrates, ezetimibe, PCSK9i)"
+  },
+  {
+   "front": "Familial combined hyperlipidemia?",
+   "back": "Common (1/100–200); variable ↑TG/↑LDL, low HDL, high apoB; ~20% of CHD <60"
+  },
+  {
+   "front": "ApoE4 association?",
+   "back": "Alzheimer disease, slightly higher LDL; not FDBL"
+  },
+  {
+   "front": "Abetalipoproteinemia?",
+   "back": "MTTP; absent apoB; fat malabsorption, spinocerebellar degeneration, retinopathy; parents normal; high-dose vitamin E"
+  },
+  {
+   "front": "Homozygous hypobetalipoproteinemia vs abetalipoproteinemia?",
+   "back": "Hypobeta: parents have low LDL (co-dominant); abeta: parents normal"
+  },
+  {
+   "front": "PCSK9 loss-of-function effect?",
+   "back": "LDL ↓30–40%, CHD protection"
+  },
+  {
+   "front": "Low HDL definitions?",
+   "back": "<40 mg/dL men, <50 mg/dL women"
+  },
+  {
+   "front": "Is HDL a treatment target?",
+   "back": "No — risk marker only"
+  },
+  {
+   "front": "Drugs lowering HDL?",
+   "back": "Anabolic steroids, testosterone, β-blockers"
+  },
+  {
+   "front": "Tangier disease?",
+   "back": "ABCA1; HDL <5, orange tonsils, hepatosplenomegaly, neuropathy"
+  },
+  {
+   "front": "LCAT deficiency?",
+   "back": "Corneal opacities; complete form adds hemolytic anemia and progressive CKD"
+  },
+  {
+   "front": "High TG with normal/high HDL?",
+   "back": "Think alcohol, estrogen, FDBL"
+  },
+  {
+   "front": "Workup for TG >150?",
+   "back": "Fasting glucose/HbA1c"
+  },
+  {
+   "front": "Workup for LDL >160?",
+   "back": "TSH; consider liver and kidney disease"
+  },
+  {
+   "front": "Severe HTG lifestyle?",
+   "back": "Stop alcohol, restrict fat and simple carbs, exercise, weight loss, control diabetes"
+  },
+  {
+   "front": "Drugs for TG >500 despite lifestyle?",
+   "back": "Fibrates or omega-3 fatty acids (3–4 g/d)"
+  },
+  {
+   "front": "Fibrate adverse effects?",
+   "back": "Myopathy with statins (gemfibrozil), ↑creatinine, gallstones, potentiate warfarin"
+  },
+  {
+   "front": "Omega-3 with CV event reduction?",
+   "back": "Icosapent ethyl (EPA)"
+  },
+  {
+   "front": "Primary prevention statin threshold?",
+   "back": "10-year ASCVD risk >7.5% (age >40)"
+  },
+  {
+   "front": "Risk enhancers for borderline statin decision?",
+   "back": "ApoB, Lp(a), hs-CRP, coronary calcium score"
+  },
+  {
+   "front": "Statin LDL reduction and dose doubling?",
+   "back": "30–55%; doubling adds ~6%"
+  },
+  {
+   "front": "Statin myopathy risk factors?",
+   "back": "Age, frailty, CKD, macrolides, azoles, immunosuppressants, gemfibrozil"
+  },
+  {
+   "front": "CK monitoring on statins?",
+   "back": "Only if muscle symptoms; not routine"
+  },
+  {
+   "front": "Ezetimibe mechanism and effect?",
+   "back": "NPC1L1 inhibitor; LDL ↓18%; second-line add-on reducing CV events"
+  },
+  {
+   "front": "PCSK9 inhibitor effect?",
+   "back": "LDL ↓~60%, ↓CV events; also ↓Lp(a); inclisiran siRNA q6mo"
+  },
+  {
+   "front": "Bempedoic acid?",
+   "back": "ACL inhibitor, few myalgias; LDL ↓18–23%; ↑uric acid/gout, gallstones; ↓MACE in statin-intolerant"
+  },
+  {
+   "front": "Bile acid sequestrant cautions?",
+   "back": "Raise TG — avoid in HTG; bloating, constipation"
+  },
+  {
+   "front": "Lipid drug of choice in pregnancy/children?",
+   "back": "Bile acid sequestrants"
+  },
+  {
+   "front": "LDL apheresis indications?",
+   "back": "On max therapy: CHD + LDL >200, or no CHD + LDL >300"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 34-year-old man has an LDL-C of 236 mg/dL with normal triglycerides. He has thickened Achilles tendons, and his father had an MI at 46. TSH, liver tests and urinalysis are normal. Besides starting a high-intensity statin, which step is most important?",
+   "options": [
+    "Fenofibrate",
+    "Screening of his first-degree relatives",
+    "Coronary angiography",
+    "Niacin",
+    "Repeat lipids in 5 years"
+   ],
+   "answer": 1,
+   "explain": "FH is autosomal dominant, so ~50% of first-degree relatives are affected. Family-based cascade screening is very effective. (A: Doesn't lower LDL.) (C: Not indicated without symptoms.) (D: Not recommended.) (E: Treatment is needed now.) Source: Ch 0419, Familial Hypercholesterolemia"
+  },
+  {
+   "q": "A 52-year-old woman has a new LDL-C of 205 mg/dL, up from 120 mg/dL 2 years ago. She notes fatigue, constipation and weight gain. What should be checked before starting lipid-lowering therapy?",
+   "options": [
+    "Lipoprotein(a)",
+    "ApoB",
+    "TSH",
+    "Coronary calcium score",
+    "Genetic FH panel"
+   ],
+   "answer": 2,
+   "explain": "Hypothyroidism is the most important medical cause of elevated LDL-C. Check TSH in patients with elevated LDL-C, especially an unexplained rise. (A: Risk stratification, not a secondary cause.) (B: Risk stratification.) (D: Risk stratification.) (E: Exclude secondary causes first.) Source: Ch 0419, Secondary Factors That Elevate LDL-C"
+  },
+  {
+   "q": "A 45-year-old man is admitted with acute pancreatitis. Triglycerides are 2,400 mg/dL. He drinks 6–8 beers daily and has poorly controlled type 2 diabetes. After the acute episode, which long-term measure is most important?",
+   "options": [
+    "Bile acid sequestrant",
+    "Continue alcohol in moderation",
+    "High-carbohydrate, low-fat diet",
+    "Stop alcohol, restrict dietary fat and simple sugars, improve glycemic control, and add a fibrate or fish oil if TG stays >500",
+    "Ezetimibe"
+   ],
+   "answer": 3,
+   "explain": "Severe HTG is managed with lifestyle measures: stop alcohol, restrict fat and simple carbohydrates, control diabetes. Use fibrates or omega-3s if TG remains >500. (A: Raises TG.) (B: Alcohol should be eliminated.) (C: Simple carbohydrates raise TG.) (E: Targets LDL.) Source: Ch 0419, Treatment: Severe Hypertriglyceridemia"
+  },
+  {
+   "q": "A patient's lipid panel shows total cholesterol 260 mg/dL, HDL 38 mg/dL and triglycerides 520 mg/dL. How should LDL-C be assessed?",
+   "options": [
+    "Use the Friedewald formula",
+    "Measure LDL-C directly or use non-HDL-C",
+    "Assume LDL-C is normal",
+    "Repeat after a high-fat meal",
+    "Measure HDL subfractions"
+   ],
+   "answer": 1,
+   "explain": "The Friedewald formula can't be used when TG is >400 mg/dL. LDL-C can be measured directly, and non-HDL-C is easily calculated. (A: Invalid at this TG level.) (C: Not appropriate.) (D: Makes it worse.) (E: Not clinically used.) Source: Ch 0419, Screening"
+  },
+  {
+   "q": "A 48-year-old man has orange-yellow discoloration of his palmar creases and papules on his elbows. Total cholesterol is 410 mg/dL, triglycerides 450 mg/dL and HDL 45 mg/dL. He has claudication. Which genotype is most likely?",
+   "options": [
+    "Heterozygous LDLR mutation",
+    "Biallelic LPL mutations",
+    "PCSK9 gain of function",
+    "ABCA1 deficiency",
+    "ApoE2/E2"
+   ],
+   "answer": 4,
+   "explain": "Familial dysbetalipoproteinemia (apoE2/E2) causes similarly elevated cholesterol and TG with normal HDL. Palmar crease and tuberoeruptive xanthomas are virtually pathognomonic, and PAD is prominent. (A: Isolated ↑LDL with tendon xanthomas.) (B: FCS with eruptive xanthomas.) (C: FH phenotype.) (D: Tangier disease.) Source: Ch 0419, Familial Dysbetalipoproteinemia"
+  },
+  {
+   "q": "A 10-year-old girl has recurrent abdominal pain and two episodes of pancreatitis. Fasting triglycerides are 3,200 mg/dL, and the plasma has a creamy top layer. Exam shows clusters of yellow papules on the buttocks and opalescent retinal vessels. What is the cornerstone of management?",
+   "options": [
+    "Very low dietary fat intake (as little as ~15 g/day) with fat-soluble vitamins",
+    "High-intensity statin",
+    "Bile acid sequestrant",
+    "PCSK9 inhibitor",
+    "High-carbohydrate diet"
+   ],
+   "answer": 0,
+   "explain": "FCS with chylomicronemia is managed with marked dietary fat restriction (as little as 15 g/day) and fat-soluble vitamins to prevent pancreatitis. Fibrates and fish oil are usually ineffective. (B: Not the core therapy.) (C: Raises TG.) (D: Targets LDL.) (E: Raises TG.) Source: Ch 0419, Familial Chylomicronemia Syndrome"
+  },
+  {
+   "q": "A 62-year-old man on atorvastatin 80 mg develops symmetric thigh aching. What is the most appropriate initial step?",
+   "options": [
+    "Stop the statin permanently and never rechallenge",
+    "Routine CK every 3 months thereafter",
+    "Add gemfibrozil",
+    "Ignore the symptoms",
+    "Check serum CK to distinguish myopathy from myalgia"
+   ],
+   "answer": 4,
+   "explain": "With muscle symptoms on a statin, check CK to distinguish myopathy from myalgia. Routine CK monitoring isn't needed in asymptomatic patients. (A: Premature.) (B: Not recommended.) (C: Increases myopathy risk.) (D: Should be evaluated.) Source: Ch 0419, Statins"
+  },
+  {
+   "q": "A 29-year-old woman with heterozygous FH is planning pregnancy within 3 months and wants LDL lowering until then. Which drug class is preferred?",
+   "options": [
+    "Statin",
+    "Bile acid sequestrant",
+    "PCSK9 inhibitor",
+    "Bempedoic acid",
+    "Fibrate"
+   ],
+   "answer": 1,
+   "explain": "Bile acid sequestrants aren't systemically absorbed. They are the cholesterol-lowering drug of choice in women who are pregnant, lactating or trying to conceive. (A: Not preferred when conceiving.) (C: Not the stated choice.) (D: Not the stated choice.) (E: Targets TG.) Source: Ch 0419, Bile Acid Sequestrants"
+  },
+  {
+   "q": "A 66-year-old man with a prior MI has an LDL-C of 98 mg/dL on atorvastatin 80 mg. Which is the most appropriate next addition?",
+   "options": [
+    "Ezetimibe",
+    "Niacin",
+    "Fenofibrate",
+    "Fish oil",
+    "Bile acid sequestrant as first add-on"
+   ],
+   "answer": 0,
+   "explain": "Ezetimibe added to a statin reduces cardiovascular events. It is generally the second-line add-on for further LDL lowering in ASCVD with LDL >70. (B: Not recommended.) (C: Targets TG.) (D: Targets TG.) (E: Fourth- or fifth-line.) Source: Ch 0419, Cholesterol Absorption Inhibitor"
+  },
+  {
+   "q": "A 55-year-old woman without ASCVD has a calculated 10-year ASCVD risk of 6.2% and an LDL-C of 155 mg/dL. She is unsure about starting a statin. Which test may help refine the decision?",
+   "options": [
+    "Lipid panel after a high-fat meal",
+    "Carotid ultrasound for intima-media thickness only",
+    "Coronary artery calcium score",
+    "Exercise stress test",
+    "HDL subfractions"
+   ],
+   "answer": 2,
+   "explain": "In borderline-risk patients, apoB, Lp(a), hs-CRP or a coronary artery calcium score (women >50) can help decide on statin therapy. (A: Not useful.) (B: Not the cited test.) (D: Not for risk refinement.) (E: Not clinically used.) Source: Ch 0419, Pharmacologic Therapy (Hypercholesterolemia)"
+  },
+  {
+   "q": "A 24-year-old competitive bodybuilder has an HDL-C of 12 mg/dL, normal triglycerides and LDL-C of 140 mg/dL. Which history is most important?",
+   "options": [
+    "Fish intake",
+    "Vegan diet",
+    "Use of anabolic steroids",
+    "Alcohol intake",
+    "Family history of pancreatitis"
+   ],
+   "answer": 2,
+   "explain": "Anabolic steroids lower HDL-C, sometimes dramatically. A young man with unexplained very low HDL needs a careful medication and supplement history. (A: Doesn't explain this.) (B: Lowers HDL, but LDL would also be low.) (D: Raises HDL.) (E: Not relevant.) Source: Ch 0419, Anabolic Steroids and Testosterone"
+  },
+  {
+   "q": "A 19-year-old man with no family history of high cholesterol has an LDL-C of 320 mg/dL, tendon xanthomas, episodes of hemolysis, splenomegaly and large platelets. A statin had little effect. Which treatment is most effective?",
+   "options": [
+    "Higher-dose statin alone",
+    "Fibrate",
+    "Fish oil",
+    "Ezetimibe with dietary plant-sterol restriction",
+    "Niacin"
+   ],
+   "answer": 3,
+   "explain": "Sitosterolemia (hemolysis, splenomegaly, macrothrombocytes, poor statin response) is best treated with diet, cholesterol-absorption inhibitors and bile acid sequestrants. (A: Poor response.) (B: Not effective here.) (C: Not effective here.) (E: Not effective here.) Source: Ch 0419, Sitosterolemia"
+  },
+  {
+   "q": "A 3-year-old boy has steatorrhea and failure to thrive. Later he develops areflexia, ataxia and night blindness. Plasma cholesterol and triglycerides are extremely low, apoB is undetectable, and his parents' lipids are normal. What is the key treatment?",
+   "options": [
+    "Statin",
+    "Liver transplantation first",
+    "PCSK9 inhibitor",
+    "High-dose vitamin E with a low-fat diet",
+    "Plasma exchange"
+   ],
+   "answer": 3,
+   "explain": "Abetalipoproteinemia (MTTP; parents normal) causes vitamin E deficiency with spinocerebellar degeneration and retinopathy. Treat early with high-dose vitamin E and a low-fat diet. (A: LDL is already absent.) (B: Not first-line.) (C: LDL is already absent.) (E: Not indicated.) Source: Ch 0419, Abetalipoproteinemia"
+  },
+  {
+   "q": "A 15-year-old has enlarged orange tonsils, hepatosplenomegaly and episodic peripheral neuropathy. HDL-C is 3 mg/dL. Which gene is most likely affected?",
+   "options": [
+    "ABCA1",
+    "LCAT",
+    "LDLR",
+    "APOE",
+    "MTTP"
+   ],
+   "answer": 0,
+   "explain": "Tangier disease (ABCA1) causes extremely low HDL, enlarged orange tonsils, hepatosplenomegaly and peripheral neuropathy. (B: Corneal opacities and renal disease.) (C: FH.) (D: Dysbetalipoproteinemia.) (E: Abetalipoproteinemia.) Source: Ch 0419, Tangier Disease"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0422-disorders-of-the-parathyroid-gland-and-calcium-homeostasis",
+ "name": "Disorders of the Parathyroid Gland and Calcium Homeostasis (Harrison Ch 422)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 422: Disorders of the Parathyroid Gland and Calcium Homeostasis.",
+ "chapter": "Endocrinology",
+ "flashcards": [
+  {
+   "front": "Two causes accounting for >90% of hypercalcemia?",
+   "back": "Primary hyperparathyroidism and malignancy"
+  },
+  {
+   "front": "Primary hyperparathyroidism labs?",
+   "back": "↑Ca, ↓/normal phosphate, elevated or inappropriately normal PTH"
+  },
+  {
+   "front": "Most common cause of PHPT?",
+   "back": "Single adenoma (~80%)"
+  },
+  {
+   "front": "MEN 1 components?",
+   "back": "Parathyroid, pituitary, pancreatic tumors (ZES) — MEN1/menin"
+  },
+  {
+   "front": "MEN 2A components?",
+   "back": "Medullary thyroid cancer, pheochromocytoma, hyperparathyroidism (RET)"
+  },
+  {
+   "front": "Gene in parathyroid carcinoma and HPT–jaw tumor?",
+   "back": "CDC73 (HRPT2/parafibromin)"
+  },
+  {
+   "front": "Parathyroid carcinoma clue?",
+   "back": "Calcium 14–15 mg/dL, severe disease; remove without capsule rupture"
+  },
+  {
+   "front": "Ectopic parathyroid adenoma sites?",
+   "back": "Thymus, thyroid, pericardium, retroesophageal (6–10%)"
+  },
+  {
+   "front": "Osteitis fibrosa cystica findings?",
+   "back": "Subperiosteal resorption of phalanges, tuft resorption, brown tumors (osteoclasts in Howship lacunae)"
+  },
+  {
+   "front": "Bone site most affected in PHPT?",
+   "back": "Cortical (distal radius, hip) more than cancellous (spine)"
+  },
+  {
+   "front": "Surgical indications in asymptomatic PHPT?",
+   "back": "Ca >1 mg/dL above normal, CrCl <60, stones/nephrocalcinosis, high urine Ca with stone risk, T-score ≤−2.5 or vertebral fracture, age <50"
+  },
+  {
+   "front": "Monitoring nonoperated PHPT?",
+   "back": "Ca and 25OHD yearly, eGFR yearly, DXA every 1–2 years (3 sites)"
+  },
+  {
+   "front": "Preoperative parathyroid localization?",
+   "back": "Neck US, sestamibi SPECT, choline PET/CT, 4D-CT"
+  },
+  {
+   "front": "Intraoperative PTH criterion for cure?",
+   "back": ">50% drop to normal"
+  },
+  {
+   "front": "Medical therapy effects in PHPT?",
+   "back": "Bisphosphonates ↑BMD without lowering Ca; cinacalcet ↓Ca/PTH without ↑BMD"
+  },
+  {
+   "front": "Hungry bone syndrome risk factors?",
+   "back": "Osteitis fibrosa (undermineralized bone), vitamin D deficiency"
+  },
+  {
+   "front": "Refractory post-parathyroidectomy hypocalcemia — check?",
+   "back": "Magnesium"
+  },
+  {
+   "front": "PTH predicting no permanent hypoparathyroidism?",
+   "back": ">15 pg/mL at 12–24 h post-op"
+  },
+  {
+   "front": "Lithium hypercalcemia management?",
+   "back": "Stop lithium if possible; surgery only if ↑Ca/PTH persists off lithium; cinacalcet"
+  },
+  {
+   "front": "FHH genetics?",
+   "back": "AD loss-of-function CaSR (FHH1), GNA11, AP2S1"
+  },
+  {
+   "front": "FHH features?",
+   "back": "Lifelong mild ↑Ca (~11), normal/mildly ↑PTH, renal Ca reabsorption >99%"
+  },
+  {
+   "front": "Calcium/creatinine clearance ratio in FHH vs PHPT?",
+   "back": "<0.01 FHH; >0.02 PHPT"
+  },
+  {
+   "front": "Parathyroidectomy in FHH?",
+   "back": "Not curative — avoid (except neonatal severe hyperparathyroidism)"
+  },
+  {
+   "front": "Jansen disease?",
+   "back": "Activating PTH1R: ↑Ca, ↓phos, low PTH, short-limbed dwarfism"
+  },
+  {
+   "front": "Malignancy hypercalcemia PTH?",
+   "back": "Suppressed"
+  },
+  {
+   "front": "Humoral hypercalcemia of malignancy tumors?",
+   "back": "Squamous cell (lung), renal, bladder, colorectal — PTHrP"
+  },
+  {
+   "front": "Osteolytic hypercalcemia tumors?",
+   "back": "Myeloma, leukemia, lymphoma, breast cancer"
+  },
+  {
+   "front": "1,25-D–mediated malignancy hypercalcemia?",
+   "back": "Lymphoma, ovarian dysgerminoma"
+  },
+  {
+   "front": "Vitamin D intoxication diagnosis and treatment?",
+   "back": "25(OH)D >100 ng/mL; stop vitamin D, hydrate, glucocorticoids"
+  },
+  {
+   "front": "Sarcoidosis hypercalcemia mechanism?",
+   "back": "Unregulated macrophage 1α-hydroxylase → ↑1,25(OH)2D, ↓PTH; glucocorticoids"
+  },
+  {
+   "front": "Williams syndrome?",
+   "back": "Supravalvular aortic stenosis, elfin facies, intellectual disability, infantile hypercalcemia"
+  },
+  {
+   "front": "Hypercalcemia in hyperthyroidism?",
+   "back": "Up to 20% mild; treat hyperthyroidism"
+  },
+  {
+   "front": "Immobilization hypercalcemia?",
+   "back": "Adolescents/spinal cord injury; adults with Paget"
+  },
+  {
+   "front": "Vitamin A toxicity calcium?",
+   "back": "12–14 mg/dL with 50,000–100,000 U/d; stop; hydrocortisone"
+  },
+  {
+   "front": "Tertiary hyperparathyroidism?",
+   "back": "Autonomous monoclonal parathyroid in long-standing CKD — parathyroidectomy"
+  },
+  {
+   "front": "Milk-alkali syndrome triad?",
+   "back": "Hypercalcemia, metabolic alkalosis, renal failure (calcium carbonate)"
+  },
+  {
+   "front": "First test in hypercalcemia?",
+   "back": "Intact PTH"
+  },
+  {
+   "front": "Chronic (>1 y) asymptomatic hypercalcemia?",
+   "back": "PHPT likely; malignancy very unlikely"
+  },
+  {
+   "front": "Mild hypercalcemia (<12) treatment?",
+   "back": "Hydration"
+  },
+  {
+   "front": "Severe hypercalcemia (≥15) treatment?",
+   "back": "IV saline, IV zoledronate/pamidronate or denosumab, calcitonin first 24–48 h; loop diuretic only after rehydration"
+  },
+  {
+   "front": "Calcitonin limitation?",
+   "back": "Tachyphylaxis within 24–48 h — bridge only"
+  },
+  {
+   "front": "Bisphosphonate onset in hypercalcemia?",
+   "back": "1–2 days; zoledronate lasts >3 weeks"
+  },
+  {
+   "front": "Bisphosphonate adverse effects?",
+   "back": "Fever, hypocalcemia/hypophosphatemia, osteonecrosis of jaw, atypical femoral fracture"
+  },
+  {
+   "front": "Strongest antiresorptive for refractory malignant hypercalcemia?",
+   "back": "Denosumab 120 mg SC"
+  },
+  {
+   "front": "Hypercalcemias responsive to glucocorticoids?",
+   "back": "Myeloma, lymphoma, leukemia, breast cancer, vitamin D intoxication, sarcoidosis"
+  },
+  {
+   "front": "Hypercalcemia with renal failure — treatment of choice?",
+   "back": "Dialysis"
+  },
+  {
+   "front": "When does dietary calcium restriction help?",
+   "back": "Absorptive (vitamin D–mediated) hypercalcemia, not malignancy"
+  },
+  {
+   "front": "Most common cause of acquired hypoparathyroidism?",
+   "back": "Neck surgery"
+  },
+  {
+   "front": "DiGeorge syndrome?",
+   "back": "22q11 deletion: hypoparathyroidism, thymic aplasia, cardiac/facial defects"
+  },
+  {
+   "front": "APS1 hypoparathyroidism association?",
+   "back": "AIRE; mucocutaneous candidiasis, adrenal failure"
+  },
+  {
+   "front": "HDR syndrome?",
+   "back": "GATA3: hypoparathyroidism, deafness, renal dysplasia"
+  },
+  {
+   "front": "Pseudohypocalcemia in ICU?",
+   "back": "Hypoalbuminemia — check ionized calcium"
+  },
+  {
+   "front": "Hypocalcemia ECG?",
+   "back": "QT prolongation"
+  },
+  {
+   "front": "More sensitive tetany sign?",
+   "back": "Trousseau (vs Chvostek)"
+  },
+  {
+   "front": "Hypocalcemia from hypomagnesemia mechanism and treatment?",
+   "back": "↓PTH secretion and PTH resistance; parenteral magnesium"
+  },
+  {
+   "front": "Hypoparathyroidism treatment and calcium target?",
+   "back": "Calcitriol + calcium; keep Ca low-normal; thiazide + low Na to ↓urine Ca"
+  },
+  {
+   "front": "New PTH therapy for hypoparathyroidism?",
+   "back": "Palopegteriparatide (sustained PTH 1-34 prodrug)"
+  },
+  {
+   "front": "ADH1?",
+   "back": "Activating CaSR: hypocalcemia with hypercalciuria; Ca/vitamin D worsens stones/nephrocalcinosis"
+  },
+  {
+   "front": "Pseudohypoparathyroidism labs?",
+   "back": "↓Ca, ↑phos, ↑PTH"
+  },
+  {
+   "front": "PHP1A?",
+   "back": "Maternal GNAS mutation: AHO (short 4th/5th metacarpals, round face, obesity) + PTH and TSH resistance"
+  },
+  {
+   "front": "Pseudopseudohypoparathyroidism?",
+   "back": "Paternal GNAS: AHO with normal Ca and PTH"
+  },
+  {
+   "front": "Low Ca + high phosphate (normal kidneys)?",
+   "back": "Hypoparathyroidism or pseudohypoparathyroidism"
+  },
+  {
+   "front": "Low Ca + low phosphate?",
+   "back": "Vitamin D deficiency/ineffective vitamin D (secondary hyperparathyroidism)"
+  },
+  {
+   "front": "VDDR type II?",
+   "back": "VDR mutation: rickets, hypocalcemia, alopecia, ↑1,25D"
+  },
+  {
+   "front": "Drugs causing vitamin D–related hypocalcemia?",
+   "back": "Anticonvulsants, rifampin, azoles; antiresorptives (bisphosphonates/denosumab)"
+  },
+  {
+   "front": "CKD PTH target and caution?",
+   "back": "PTH 100–300 pg/mL; avoid oversuppression (adynamic bone)"
+  },
+  {
+   "front": "Calcium in acute hyperphosphatemia?",
+   "back": "Avoid unless symptomatic — metastatic calcification; lower phosphate"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 41-year-old man has had a serum calcium of 10.9–11.1 mg/dL for 6 years. PTH is 58 pg/mL (inappropriately normal), and he has no symptoms. His mother also had \"high calcium.\" Which test best distinguishes the likely diagnoses before considering surgery?",
+   "options": [
+    "Sestamibi scan",
+    "Calcium-to-creatinine clearance ratio from a urine collection",
+    "Serum 1,25-dihydroxyvitamin D",
+    "PTHrP",
+    "Neck ultrasound"
+   ],
+   "answer": 1,
+   "explain": "FHH causes lifelong mild hypercalcemia with normal or mildly raised PTH, and parathyroidectomy doesn't cure it. A calcium/creatinine clearance ratio <0.01 suggests FHH, while >0.02 suggests PHPT. Genetic testing confirms. (A: Localization comes only after FHH is excluded.) (C: Not discriminating.) (D: For malignancy.) (E: Localization, not diagnosis.) Source: Ch 0422, Familial Hypocalciuric Hypercalcemia"
+  },
+  {
+   "q": "A 46-year-old woman has asymptomatic primary hyperparathyroidism. Serum calcium is 10.9 mg/dL (upper normal 10.5), creatinine clearance is 95 mL/min, and DXA shows a lowest T-score of −1.8. She has no stones and no vertebral fractures. What is the most appropriate recommendation?",
+   "options": [
+    "Observation with annual calcium only",
+    "Cinacalcet indefinitely",
+    "Bisphosphonate alone",
+    "Thiazide diuretic",
+    "Parathyroidectomy"
+   ],
+   "answer": 4,
+   "explain": "In asymptomatic PHPT, age <50 is itself an indication for surgery. The others are calcium >1 mg/dL above normal, CrCl <60, stones, T-score ≤−2.5 or vertebral fracture. (A: She meets surgical criteria.) (B: Lowers calcium but not BMD.) (C: Raises BMD but doesn't cure.) (D: Can worsen hypercalcemia.) Source: Ch 0422, Table 422-2"
+  },
+  {
+   "q": "A 66-year-old man who smokes has 6 weeks of weight loss, confusion and a serum calcium of 14.2 mg/dL. PTH is undetectable, and chest CT shows a central lung mass. Which mediator most likely explains his hypercalcemia?",
+   "options": [
+    "PTH-related peptide",
+    "Ectopic PTH",
+    "1,25-dihydroxyvitamin D",
+    "Local osteolytic cytokines from bone metastases only",
+    "Calcitonin deficiency"
+   ],
+   "answer": 0,
+   "explain": "Humoral hypercalcemia of malignancy from squamous cell carcinomas (such as lung) is mediated by PTHrP, with suppressed PTH. (B: Ectopic PTH is very rare.) (C: Typical of lymphoma.) (D: A different mechanism; a central lung mass suggests humoral.) (E: Not a cause.) Source: Ch 0422, Malignancy-Related Hypercalcemia"
+  },
+  {
+   "q": "A 70-year-old woman with metastatic breast cancer is lethargic. Serum calcium is 15.4 mg/dL, creatinine 1.6 mg/dL (baseline 0.9), and she has dry mucous membranes. What is the most appropriate initial management?",
+   "options": [
+    "Furosemide alone",
+    "Oral phosphate",
+    "IV normal saline, plus calcitonin and IV zoledronate",
+    "Glucocorticoids alone",
+    "Restrict dietary calcium only"
+   ],
+   "answer": 2,
+   "explain": "Severe hypercalcemia (≥15 mg/dL) needs rapid treatment. Start IV saline rehydration, give calcitonin for rapid effect (tachyphylaxis in 24–48 h) and an IV bisphosphonate for sustained effect. (A: Loop diuretics only after rehydration.) (B: Limited role.) (D: Glucocorticoids help selected cancers but aren't sufficient alone.) (E: Ineffective in resorptive hypercalcemia.) Source: Ch 0422, Treatment: General Approach; Table 422-4"
+  },
+  {
+   "q": "A 38-year-old woman with pulmonary sarcoidosis has a serum calcium of 12.1 mg/dL, suppressed PTH and elevated 1,25-dihydroxyvitamin D. Which treatment is most effective for the hypercalcemia?",
+   "options": [
+    "Parathyroidectomy",
+    "Glucocorticoids",
+    "Cinacalcet",
+    "Thiazide diuretic",
+    "Vitamin D supplementation"
+   ],
+   "answer": 1,
+   "explain": "In sarcoidosis, granuloma macrophages make excess 1,25(OH)2D. Glucocorticoids block this production and its effects, along with limiting sun, vitamin D and calcium. (A: PTH is suppressed.) (C: PTH is suppressed.) (D: Worsens calcium.) (E: Worsens calcium.) Source: Ch 0422, Sarcoidosis and Other Granulomatous Diseases"
+  },
+  {
+   "q": "A 55-year-old man takes high-dose vitamin D supplements he bought online. Serum calcium is 13 mg/dL, PTH is suppressed, and 25-hydroxyvitamin D is 260 ng/mL. He has stopped the supplement and is being hydrated, but calcium remains high after several days. What should be added?",
+   "options": [
+    "Calcitriol",
+    "Cinacalcet",
+    "Prednisone",
+    "Parathyroidectomy",
+    "Thiazide diuretic"
+   ],
+   "answer": 2,
+   "explain": "Vitamin D intoxication (25OHD >100 ng/mL) may persist for weeks because of fat stores. Glucocorticoids (prednisone 40–100 mg/d) usually normalize calcium within days. (A: Worsens calcium.) (B: PTH is suppressed.) (D: Not parathyroid-mediated.) (E: Raises calcium.) Source: Ch 0422, Vitamin D Intoxication"
+  },
+  {
+   "q": "A 44-year-old woman on lithium for bipolar disorder has a calcium of 11.2 mg/dL with a mildly elevated PTH. Her psychiatrist says an alternative mood stabilizer is feasible. What is the most appropriate step?",
+   "options": [
+    "Immediate four-gland parathyroidectomy",
+    "Sestamibi scan and adenoma removal",
+    "Start a bisphosphonate",
+    "Add hydrochlorothiazide",
+    "Switch from lithium if possible and recheck calcium and PTH off lithium"
+   ],
+   "answer": 4,
+   "explain": "Lithium hypercalcemia usually reverses when lithium is stopped. Surgery is recommended only if hypercalcemia and elevated PTH persist off lithium. (A: Premature.) (B: Premature.) (C: Not indicated.) (D: Raises calcium.) Source: Ch 0422, Lithium Therapy"
+  },
+  {
+   "q": "A 60-year-old woman has persistent hypocalcemia with tetany 2 days after successful parathyroidectomy, despite oral calcium. She has a history of heavy alcohol use. Which lab is most important to check?",
+   "options": [
+    "Serum magnesium",
+    "Serum calcitonin",
+    "PTHrP",
+    "1,25-dihydroxyvitamin D",
+    "TSH"
+   ],
+   "answer": 0,
+   "explain": "Unexpected or refractory post-parathyroidectomy hypocalcemia should prompt a check for hypomagnesemia. It impairs PTH secretion and action. (B: Not relevant.) (C: Not relevant.) (D: Less immediately important.) (E: Not relevant.) Source: Ch 0422, Treatment: PHPT (Postoperative)"
+  },
+  {
+   "q": "A 16-year-old girl has short stature, a round face, obesity and short fourth metacarpals. Labs show calcium 7.2 mg/dL, phosphate 6.1 mg/dL, normal creatinine, PTH 240 pg/mL and a mildly elevated TSH. Which is the most likely diagnosis?",
+   "options": [
+    "Postsurgical hypoparathyroidism",
+    "Vitamin D deficiency",
+    "DiGeorge syndrome",
+    "Pseudohypoparathyroidism type 1A",
+    "Pseudopseudohypoparathyroidism"
+   ],
+   "answer": 3,
+   "explain": "PHP1A causes hypocalcemia and hyperphosphatemia with elevated PTH, Albright hereditary osteodystrophy features, and resistance at other Gsα receptors (TSH). (A: No surgery history; PTH would be low.) (B: Phosphate would be low.) (C: PTH would be low.) (E: Calcium and PTH are normal in PPHP.) Source: Ch 0422, Pseudohypoparathyroidism"
+  },
+  {
+   "q": "A 52-year-old man with alcohol use disorder has carpopedal spasm. Calcium is 6.9 mg/dL, magnesium 0.6 mEq/L, phosphate normal, and PTH inappropriately low. What is the most appropriate treatment?",
+   "options": [
+    "Oral calcium alone",
+    "Calcitriol alone",
+    "Parenteral magnesium repletion",
+    "PTH injections",
+    "Thiazide diuretic"
+   ],
+   "answer": 2,
+   "explain": "Severe hypomagnesemia impairs PTH secretion and action. Parenteral magnesium repletion rapidly reverses the hypocalcemia. (A: Won't correct it until Mg is replaced.) (B: Won't correct it until Mg is replaced.) (D: Doesn't fix the Mg deficit.) (E: Not indicated.) Source: Ch 0422, Hypomagnesemia"
+  },
+  {
+   "q": "A 35-year-old woman has permanent hypoparathyroidism after thyroidectomy and takes calcitriol and calcium. Which serum calcium target is most appropriate?",
+   "options": [
+    "High-normal to mildly elevated",
+    "Mid-to-upper normal range",
+    "12 mg/dL to prevent tetany",
+    "Low-normal or just below normal",
+    "No target; dose to symptoms only"
+   ],
+   "answer": 3,
+   "explain": "Calcium/calcitriol therapy worsens hypercalciuria. Keep serum calcium at the lower end of normal or just below to avoid nephrocalcinosis, stones and CKD. (A: Increases renal complications.) (B: Increases hypercalciuria.) (C: Dangerous.) (E: Monitoring targets are needed.) Source: Ch 0422, Treatment: Hypoparathyroidism"
+  },
+  {
+   "q": "A 28-year-old woman has lifelong mild hypocalcemia with low-normal PTH and high urinary calcium. Her father has the same pattern. A calcium-sensing receptor gain-of-function mutation is identified. What is the major risk of treating her aggressively with calcium and calcitriol?",
+   "options": [
+    "Hypercalciuria with nephrocalcinosis and kidney stones",
+    "Osteoporosis",
+    "Pancreatitis",
+    "Hypothyroidism",
+    "Parathyroid carcinoma"
+   ],
+   "answer": 0,
+   "explain": "In ADH1 (activating CaSR), treating with vitamin D and calcium worsens the already excessive urinary calcium. This leads to stones, ectopic calcification and irreversible renal damage. (B: Not the principal risk.) (C: Not the principal risk.) (D: Not related.) (E: Not related.) Source: Ch 0422, CaSR Mutations"
+  },
+  {
+   "q": "A 78-year-old housebound woman has a calcium of 8.1 mg/dL, phosphate 2.2 mg/dL, alkaline phosphatase elevated and PTH 110 pg/mL. Creatinine is normal. Which is the most likely cause?",
+   "options": [
+    "Hypoparathyroidism",
+    "Pseudohypoparathyroidism",
+    "Hypomagnesemia",
+    "Primary hyperparathyroidism",
+    "Vitamin D deficiency"
+   ],
+   "answer": 4,
+   "explain": "Low calcium with low phosphate and secondary hyperparathyroidism points to absent or ineffective vitamin D. Excess PTH causes renal phosphate wasting and osteomalacia. (A: Phosphate would be high and PTH low.) (B: Phosphate would be high.) (C: PTH would be low.) (D: Calcium would be high.) Source: Ch 0422, Differential Diagnosis of Hypocalcemia"
+  },
+  {
+   "q": "A 62-year-old man takes large amounts of calcium carbonate antacids for dyspepsia. Calcium is 13.2 mg/dL, bicarbonate 34 mEq/L, creatinine 2.4 mg/dL (baseline 1.0), and PTH is suppressed. Which is the most likely diagnosis?",
+   "options": [
+    "Primary hyperparathyroidism",
+    "Milk-alkali syndrome",
+    "Sarcoidosis",
+    "Hypercalcemia of malignancy",
+    "Familial hypocalciuric hypercalcemia"
+   ],
+   "answer": 1,
+   "explain": "Milk-alkali syndrome from excess calcium carbonate causes hypercalcemia, metabolic alkalosis and renal failure. Acute forms reverse when calcium and alkali are stopped. (A: PTH would be elevated.) (C: No alkalosis link.) (D: The antacid history and metabolic alkalosis point to milk-alkali syndrome.) (E: Mild lifelong hypercalcemia with normal PTH.) Source: Ch 0422, Milk-Alkali Syndrome"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0423-osteoporosis",
+ "name": "Osteoporosis (Harrison Ch 423)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 423: Osteoporosis.",
+ "chapter": "Endocrinology",
+ "flashcards": [
+  {
+   "front": "WHO BMD definition of osteoporosis?",
+   "back": "T-score ≤ −2.5 at lumbar spine, femoral neck or total hip"
+  },
+  {
+   "front": "T-score range for osteopenia (low bone density)?",
+   "back": "−1.0 to −2.5"
+  },
+  {
+   "front": "T-score vs Z-score?",
+   "back": "T-score compares with young adults (age 30) of same sex/race; Z-score compares with age- and sex-matched peers"
+  },
+  {
+   "front": "Significance of a low Z-score?",
+   "back": "Suggests a secondary cause of osteoporosis"
+  },
+  {
+   "front": "Where do most fractures in postmenopausal women occur by BMD?",
+   "back": "In the osteopenic range (>50%) — hence absolute fracture risk (FRAX) guides treatment"
+  },
+  {
+   "front": "Fractures excluded from the fragility fracture definition?",
+   "back": "Fingers, toes, face, skull"
+  },
+  {
+   "front": "Which fractures should trigger osteoporosis evaluation?",
+   "back": "Any fracture in a woman >50 or a man >60, traumatic or not"
+  },
+  {
+   "front": "Hip fracture 1-year mortality?",
+   "back": "20–25% (higher in men and African Americans); ~30% of survivors need long-term care"
+  },
+  {
+   "front": "Proportion of vertebral fractures recognized clinically?",
+   "back": "About one-third (~70% asymptomatic)"
+  },
+  {
+   "front": "Imminent fracture risk?",
+   "back": "Risk of a new fracture is highest in the first 12–24 months after a fracture (~20% of women within 2 years)"
+  },
+  {
+   "front": "Independent clinical predictors of fracture?",
+   "back": "Prior fragility fracture, family history of hip fracture, low BMI, smoking, excess alcohol"
+  },
+  {
+   "front": "Why do diabetic patients fracture at higher BMD?",
+   "back": "AGE collagen cross-linking makes bone brittle, plus falls"
+  },
+  {
+   "front": "Most common cause of drug-induced osteoporosis?",
+   "back": "Glucocorticoids"
+  },
+  {
+   "front": "Drugs associated with osteoporosis (Table 423-3)?",
+   "back": "Glucocorticoids, excess thyroxine, cyclosporine, cytotoxics, anticonvulsants, aromatase inhibitors, GnRH agonists/ADT, heparin, lithium, aluminum, SSRIs, PPIs, TZDs"
+  },
+  {
+   "front": "Diabetes drugs that lower fracture risk?",
+   "back": "Metformin and GLP-1 receptor agonists (TZDs and insulin raise it)"
+  },
+  {
+   "front": "Endocrine causes of secondary osteoporosis?",
+   "back": "Cushing's, hyperparathyroidism, thyrotoxicosis, diabetes, acromegaly, adrenal insufficiency, hypogonadism, hyperprolactinemia"
+  },
+  {
+   "front": "Hematologic causes of secondary osteoporosis?",
+   "back": "Multiple myeloma, lymphoma/leukemia, PTHrP, mastocytosis, hemophilia, thalassemia"
+  },
+  {
+   "front": "Key cytokine axis in osteoclast activation?",
+   "back": "RANKL binds RANK on osteoclast precursors; osteoprotegerin is the decoy receptor"
+  },
+  {
+   "front": "Sclerostin?",
+   "back": "Osteocyte protein that inhibits Wnt signaling and bone formation; suppressed by loading and PTH; target of romosozumab"
+  },
+  {
+   "front": "How does estrogen deficiency cause bone loss?",
+   "back": "↑RANKL and ↓osteoprotegerin → more osteoclasts; more remodeling sites and resorption-formation imbalance"
+  },
+  {
+   "front": "Earliest skeletal consequence of estrogen deficiency?",
+   "back": "Vertebral fractures (trabecular bone, 80% of bone surface)"
+  },
+  {
+   "front": "Adequate calcium intake age 19–50? Age ≥51?",
+   "back": "1000 mg/d; 1200 mg/d"
+  },
+  {
+   "front": "Adequate calcium intake age 9–18?",
+   "back": "1300 mg/d"
+  },
+  {
+   "front": "Maximum calcium per single supplement dose?",
+   "back": "≤600 mg (absorption falls at higher doses)"
+  },
+  {
+   "front": "Elemental calcium in calcium carbonate?",
+   "back": "400 mg/g (40%)"
+  },
+  {
+   "front": "Calcium carbonate vs citrate timing?",
+   "back": "Carbonate needs acid → take with food; citrate any time"
+  },
+  {
+   "front": "Before starting calcium in a patient with kidney stones?",
+   "back": "Measure 24-h urine calcium"
+  },
+  {
+   "front": "Target 25(OH)D for skeletal health?",
+   "back": ">30 ng/mL (75 nmol/L)"
+  },
+  {
+   "front": "Usual vitamin D dose in osteoporosis? Safe upper intake?",
+   "back": "1000–2000 IU/d; up to 4000 IU/d"
+  },
+  {
+   "front": "Does vitamin D reduce fractures in vitamin D–sufficient older adults?",
+   "back": "No; calcium + vitamin D helps the deficient (e.g., institutionalized elderly)"
+  },
+  {
+   "front": "Preferred DXA site?",
+   "back": "Total hip (best predicts hip fracture, reproducible)"
+  },
+  {
+   "front": "What falsely raises spine BMD in older adults?",
+   "back": "Osteophytes / spinal spondylosis"
+  },
+  {
+   "front": "Serial DXA scans should be done how?",
+   "back": "On the same machine, ideally same technician"
+  },
+  {
+   "front": "FRAX outputs?",
+   "back": "10-year probability of major osteoporotic fracture (spine, hip, wrist, humerus) and hip fracture"
+  },
+  {
+   "front": "US FRAX treatment thresholds?",
+   "back": "Major osteoporotic ≥20% and/or hip ≥3% (10-year)"
+  },
+  {
+   "front": "FRAX limitations?",
+   "back": "No fall risk, glucocorticoid dose or diabetes; ignores recency and number of fractures"
+  },
+  {
+   "front": "BMD testing indications by age?",
+   "back": "All women ≥65 and men ≥70; younger postmenopausal women and men 50–69 with risk factors"
+  },
+  {
+   "front": "Glucocorticoid dose triggering BMD testing?",
+   "back": "Prednisone >5 mg/d (or equivalent) for >3 months"
+  },
+  {
+   "front": "Vertebral imaging indications by T-score?",
+   "back": "Women ≥70 / men ≥80 with T <−1.0; women 65–69 / men 70–79 with T <−1.5"
+  },
+  {
+   "front": "Vertebral imaging indications by risk factor (age ≥50)?",
+   "back": "Low-trauma adult fracture, historical height loss ≥1.5 in (4 cm), long-term glucocorticoids"
+  },
+  {
+   "front": "Routine labs in osteoporosis?",
+   "back": "CBC, serum and 24-h urine calcium, renal and liver tests, 25(OH)D, TSH (testosterone in men)"
+  },
+  {
+   "front": "24-h urine calcium <50 mg suggests?",
+   "back": "Malnutrition or malabsorption (e.g., celiac disease)"
+  },
+  {
+   "front": "24-h urine calcium >300 mg suggests? Treatment if renal leak?",
+   "back": "Hypercalciuria; thiazide diuretic"
+  },
+  {
+   "front": "Osteoporosis with flushing, rash, diarrhea → test?",
+   "back": "Serum tryptase or 24-h urine histamine (mastocytosis)"
+  },
+  {
+   "front": "Preferred resorption and formation markers?",
+   "back": "Resorption: fasting morning serum CTX; formation: P1NP"
+  },
+  {
+   "front": "Main clinical use of bone turnover markers?",
+   "back": "Monitoring response: baseline and 3–6 months after starting; 30–40% fall is significant"
+  },
+  {
+   "front": "Significant DXA change in an individual?",
+   "back": ">~3% spine, >~6% hip; repeat about every 2 years"
+  },
+  {
+   "front": "Initial management of acute vertebral compression fracture?",
+   "back": "Analgesics, early mobilization, short bed rest only, soft brace, muscle relaxants/heat; resolves in 6–10 weeks"
+  },
+  {
+   "front": "Vertebral fracture pain persisting beyond 6–10 weeks?",
+   "back": "Consider multiple myeloma or another bone disorder"
+  },
+  {
+   "front": "When to avoid vertebral augmentation specifically?",
+   "back": "Vertebral fractures after denosumab discontinuation (adjacent fracture risk)"
+  },
+  {
+   "front": "Very-high-risk patients who get anabolic therapy first?",
+   "back": "Recent fracture (12–24 mo), ≥2 fragility fractures, fracture on antiresorptive, FRAX hip >4.5% or major >30%"
+  },
+  {
+   "front": "Ideal sequence for very high fracture risk?",
+   "back": "Anabolic followed by antiresorptive"
+  },
+  {
+   "front": "WHI estrogen-progestin risks?",
+   "back": "MI +29%, stroke +40%, VTE ×2, breast cancer +26%; colon cancer −37%; hip and spine fractures −34%"
+  },
+  {
+   "front": "WHI estrogen-only arm differences?",
+   "back": "No ↑MI and ↓breast cancer, but still ↑VTE and stroke"
+  },
+  {
+   "front": "Raloxifene benefits?",
+   "back": "Vertebral fractures −30–50%; ER+ invasive breast cancer ~−65%; no ↑uterine cancer"
+  },
+  {
+   "front": "Raloxifene risks?",
+   "back": "DVT, hot flashes, possible stroke death; no proven nonvertebral fracture benefit; usually avoided >70"
+  },
+  {
+   "front": "Bisphosphonate mechanism?",
+   "back": "Taken up at remodeling sites; inhibit farnesyl pyrophosphate synthase → osteoclast apoptosis"
+  },
+  {
+   "front": "Oral bisphosphonate administration?",
+   "back": "Full glass of plain water after overnight fast; upright and nothing else by mouth ≥30 min (ibandronate 1 h)"
+  },
+  {
+   "front": "Oral bisphosphonate contraindications?",
+   "back": "Esophageal stricture, achalasia, poor esophageal emptying; eGFR <30–35"
+  },
+  {
+   "front": "Zoledronic acid fracture reductions?",
+   "back": "Vertebral −70%, nonvertebral −25%, hip −40%; after hip fracture recurrent fracture −35% and mortality −28%"
+  },
+  {
+   "front": "Zoledronic acid acute-phase reaction?",
+   "back": "~25% of bisphosphonate-naive patients: fever, myalgia, headache for 2–3 days; prevented by dexamethasone"
+  },
+  {
+   "front": "MRONJ risk factors and prevention?",
+   "back": "Dental extraction/implants, cancer doses, poor dental hygiene, diabetes, glucocorticoids; do dental work before starting"
+  },
+  {
+   "front": "Atypical femoral fracture features?",
+   "back": "Subtrochanteric/shaft, transverse with medial beak, noncomminuted; prodromal thigh/groin pain; ↑after 5–7 y"
+  },
+  {
+   "front": "Atypical femoral fracture found — what else?",
+   "back": "Image the other femur (bilateral ~50%)"
+  },
+  {
+   "front": "Denosumab mechanism and dosing?",
+   "back": "Anti-RANKL monoclonal antibody, SC every 6 months"
+  },
+  {
+   "front": "Denosumab fracture reductions?",
+   "back": "Vertebral −68%, hip −40%, nonvertebral −20%; BMD keeps rising without plateau"
+  },
+  {
+   "front": "Denosumab caution in CKD?",
+   "back": "Severe hypocalcemia with eGFR <30 or dialysis — monitor calcium"
+  },
+  {
+   "front": "Risk of stopping denosumab and prevention?",
+   "back": "Rebound turnover → rapid bone loss and multiple vertebral fractures; transition to a bisphosphonate"
+  },
+  {
+   "front": "Drug holidays — which drugs?",
+   "back": "Possible with bisphosphonates; avoid with denosumab and anabolics"
+  },
+  {
+   "front": "Calcitonin role and concern?",
+   "back": "Weak; small vertebral benefit, may relieve acute fracture pain; possible ↑cancer risk"
+  },
+  {
+   "front": "Teriparatide fracture reductions?",
+   "back": "Vertebral −65%, nonvertebral −53%"
+  },
+  {
+   "front": "Why is intermittent PTH anabolic?",
+   "back": "Daily injections stimulate osteoblasts via Wnt; continuous PTH elevation loses cortical bone"
+  },
+  {
+   "front": "Teriparatide osteosarcoma status?",
+   "back": "Seen in rodents; human registries show no increase — FDA dropped the 2-year lifetime limit"
+  },
+  {
+   "front": "After a course of teriparatide?",
+   "back": "Follow with an antiresorptive (bisphosphonate or denosumab)"
+  },
+  {
+   "front": "Romosozumab mechanism and regimen?",
+   "back": "Anti-sclerostin antibody; ↑formation and ↓resorption; monthly SC for 1 year"
+  },
+  {
+   "front": "Romosozumab contraindication?",
+   "back": "Prior MI or stroke (↑CV events vs alendronate in ARCH)"
+  },
+  {
+   "front": "Why is sodium fluoride not used?",
+   "back": "↑BMD but ↑nonvertebral fractures"
+  },
+  {
+   "front": "Testosterone for osteoporosis in men?",
+   "back": "↑BMD but no fracture reduction; high-risk hypogonadal men need osteoporosis drugs too"
+  },
+  {
+   "front": "Glucocorticoid-induced osteoporosis — timing and pattern?",
+   "back": "Fracture risk rises within 3 months; trabecular > cortical; any route; alternate-day dosing doesn't help"
+  },
+  {
+   "front": "Main mechanism of glucocorticoid bone loss?",
+   "back": "Inhibited osteoblast function and ↑osteoblast apoptosis (plus ↓calcium absorption, ↑urine calcium, ↓sex steroids, myopathy)"
+  },
+  {
+   "front": "DXA site if only one can be measured in a glucocorticoid user?",
+   "back": "Spine if <60 years, hip if >60 years"
+  },
+  {
+   "front": "Approved treatments for glucocorticoid-induced osteoporosis?",
+   "back": "Alendronate, risedronate, zoledronic acid, teriparatide; denosumab beat risedronate; no romosozumab data"
+  },
+  {
+   "front": "Falls interventions?",
+   "back": "Balance/functional exercise (falls −25%), tai chi, home safety, vision, review sedatives and orthostatic drugs, hip protectors"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 62-year-old woman has a DXA scan after a wrist fracture from a fall from standing. Femoral neck T-score is −1.8 and lumbar spine T-score is −1.4. Her FRAX 10-year probability is 23% for major osteoporotic fracture and 2.1% for hip fracture. What is the most appropriate management?",
+   "options": [
+    "Calcium and vitamin D alone, with repeat DXA in 5 years",
+    "Reassure her, because her T-scores are only in the osteopenic range",
+    "Start pharmacologic osteoporosis therapy",
+    "Vertebroplasty",
+    "Hormone therapy for primary prevention"
+   ],
+   "answer": 2,
+   "explain": "Treatment thresholds in the United States are a FRAX 10-year major osteoporotic fracture probability ≥20% and/or hip fracture probability ≥3%. A minimal-trauma fracture with osteopenia is also an indication. (A: Undertreats a patient above the treatment threshold.) (B: >50% of fractures occur in the osteopenic range; absolute risk drives treatment.) (D: For selected painful vertebral fractures only.) (E: USPSTF advises against hormone therapy for disease prevention.) Source: Ch 0423, Indications for Bone Mass Measurement; Pharmacologic Treatment"
+  },
+  {
+   "q": "A 66-year-old woman with no fractures and no risk factors asks whether she needs a bone density test. Which statement is correct?",
+   "options": [
+    "DXA is indicated now because she is 65 or older",
+    "DXA is indicated only if she has had a fracture",
+    "DXA is indicated only after age 70",
+    "Heel ultrasound replaces DXA for diagnosis in women her age",
+    "DXA is indicated only if she takes glucocorticoids"
+   ],
+   "answer": 0,
+   "explain": "BMD testing is indicated for all women aged ≥65 and men aged ≥70 regardless of clinical risk factors (Table 423-4). (B: Fracture after 50 is a separate indication.) (C: Age 70 is the threshold for men.) (D: Ultrasound is a screening tool; DXA is the diagnostic standard.) (E: Glucocorticoids are a separate indication.) Source: Ch 0423, Table 423-4"
+  },
+  {
+   "q": "A 58-year-old man has a vertebral compression fracture and a lumbar spine T-score of −2.9 (Z-score −2.4). Serum calcium, creatinine, liver tests, CBC and TSH are normal. Which test is most important to add?",
+   "options": [
+    "Bone biopsy with double tetracycline labeling",
+    "Serum osteocalcin",
+    "Fluorescein angiography",
+    "Serum estradiol",
+    "Serum testosterone"
+   ],
+   "answer": 4,
+   "explain": "Testosterone levels should be checked in men with osteoporosis. A low Z-score also points to a secondary cause. (A: Largely replaced by BMD and markers; used mainly in CKD-MBD.) (B: A turnover marker, not a secondary-cause test.) (C: Irrelevant.) (D: Not the recommended test in men.) Source: Ch 0423, Routine Laboratory Evaluation"
+  },
+  {
+   "q": "A 64-year-old woman with osteoporosis has a 24-hour urine calcium of 35 mg on her usual diet, mild iron-deficiency anemia and low serum cholesterol. She has no GI symptoms. Which test is most appropriate next?",
+   "options": [
+    "24-hour urine histamine",
+    "Tissue transglutaminase IgA antibody",
+    "Serum PTHrP",
+    "1-mg overnight dexamethasone suppression test",
+    "Renal ultrasound"
+   ],
+   "answer": 1,
+   "explain": "Low urine calcium (<50 mg/24 h), anemia and low cholesterol suggest malabsorption. Asymptomatic celiac disease is diagnosed with tTG-IgA. (A: For suspected mastocytosis (flushing, rash, diarrhea).) (C: For hypercalcemia with low PTH.) (D: For suspected Cushing's syndrome.) (E: Doesn't evaluate malabsorption.) Source: Ch 0423, Routine Laboratory Evaluation"
+  },
+  {
+   "q": "A 70-year-old woman is starting oral alendronate for osteoporosis. Which administration instruction is correct?",
+   "options": [
+    "Take it with breakfast and a glass of orange juice to improve absorption",
+    "Take it at bedtime and then lie down",
+    "Take it with a calcium carbonate tablet",
+    "Take it with a full glass of plain water after an overnight fast and remain upright for at least 30 minutes",
+    "Take it with coffee, but wait 10 minutes before lying down"
+   ],
+   "answer": 3,
+   "explain": "Oral bisphosphonates are poorly absorbed: take with a full glass of water after an overnight fast, stay upright ≥30 min, and avoid food and other fluids for 30 min. (A: Food and juice block absorption.) (B: Lying down risks esophagitis.) (C: Calcium blocks absorption.) (E: Coffee impairs absorption; 10 min is too short.) Source: Ch 0423, Bisphosphonates"
+  },
+  {
+   "q": "A 68-year-old woman has taken alendronate for 7 years. She reports 3 months of dull right groin and lateral thigh pain without trauma. Hip radiograph shows focal lateral cortical thickening of the subtrochanteric femur. Which is the most appropriate next step besides stopping alendronate?",
+   "options": [
+    "Image the contralateral femur",
+    "Switch to denosumab",
+    "Begin a running program to strengthen the hip",
+    "Start calcitonin nasal spray",
+    "Reassure her that this is osteoarthritis"
+   ],
+   "answer": 0,
+   "explain": "Atypical femoral fractures are bilateral ~50% of the time, so the other femur should be checked. Prodromal groin or thigh pain and cortical thickening after 5–7 years of bisphosphonate use are typical. (B: Denosumab also carries AFF risk; antiresorptives are generally avoided after AFF.) (C: Requires modified weight-bearing, not loading.) (D: Doesn't address the stress fracture.) (E: The pattern is classic for AFF.) Source: Ch 0423, Common Bisphosphonate Adverse Events"
+  },
+  {
+   "q": "A 71-year-old woman has received denosumab every 6 months for 5 years. Her BMD goals have been met, and she wants to stop. What is the most appropriate plan?",
+   "options": [
+    "Stop denosumab with no further therapy, as its effect persists for years",
+    "Stop denosumab and start calcitonin",
+    "Stop denosumab and transition to a bisphosphonate",
+    "Stop denosumab and schedule vertebroplasty for prophylaxis",
+    "Continue denosumab but take a 1-year drug holiday first"
+   ],
+   "answer": 2,
+   "explain": "Stopping denosumab causes rebound bone turnover, rapid bone loss and multiple vertebral fractures. A bisphosphonate (e.g., zoledronic acid at the missed dose, or oral therapy for 12–24 months) prevents this. (A: Its effect wears off rapidly.) (B: Too weak to prevent rebound.) (D: Vertebral augmentation should be avoided after denosumab discontinuation.) (E: Drug holidays should be avoided with denosumab.) Source: Ch 0423, Denosumab"
+  },
+  {
+   "q": "A 74-year-old woman with osteoporosis had two vertebral fractures in the past 8 months. She had an ischemic stroke 2 years ago. Which agent should be avoided?",
+   "options": [
+    "Teriparatide",
+    "Zoledronic acid",
+    "Denosumab",
+    "Abaloparatide",
+    "Romosozumab"
+   ],
+   "answer": 4,
+   "explain": "Romosozumab increased cardiovascular events versus alendronate in ARCH, so it is avoided with a history of MI or stroke. (A: No CV warning; appropriate for very high risk.) (B: An antiresorptive option.) (C: An antiresorptive option.) (D: No CV warning.) Source: Ch 0423, Romosozumab"
+  },
+  {
+   "q": "A 54-year-old postmenopausal woman has a spine T-score of −2.6, no fractures and a strong family history of ER-positive breast cancer. She has no hot flashes and no history of thrombosis. Which agent addresses both her bone density and breast cancer risk?",
+   "options": [
+    "Tamoxifen",
+    "Raloxifene",
+    "Calcitonin",
+    "Ibandronate",
+    "Testosterone"
+   ],
+   "answer": 1,
+   "explain": "Raloxifene reduces vertebral fractures and ER-positive invasive breast cancer (~65%), without increasing uterine cancer. (A: Not FDA approved for osteoporosis and raises uterine cancer risk.) (C: No breast benefit and possible cancer concern.) (D: No breast benefit.) (E: Not indicated.) Source: Ch 0423, SERMs"
+  },
+  {
+   "q": "A 78-year-old man is admitted for a hip fracture after a fall at home. He has never been treated for osteoporosis. Which therapy has been shown after hip fracture to reduce both recurrent fracture and mortality?",
+   "options": [
+    "Raloxifene",
+    "Sodium fluoride",
+    "Nasal calcitonin",
+    "Zoledronic acid",
+    "Testosterone"
+   ],
+   "answer": 3,
+   "explain": "In older adults within 3 months of hip fracture, zoledronic acid reduced recurrent fractures by 35% and mortality by 28%. (A: No proven nonvertebral or hip benefit.) (B: Increases nonvertebral fractures.) (C: No nonvertebral benefit.) (E: No fracture reduction.) Source: Ch 0423, Bisphosphonates"
+  },
+  {
+   "q": "A 45-year-old woman with lupus is starting prednisone 20 mg daily, expected to continue for at least 6 months. Which is the most appropriate bone-health step?",
+   "options": [
+    "Calcium and vitamin D, DXA, and evaluation for osteoporosis therapy now",
+    "No evaluation until she has taken prednisone for 1 year",
+    "Switch to alternate-day prednisone to protect bone",
+    "Sodium fluoride",
+    "Bone turnover markers only"
+   ],
+   "answer": 0,
+   "explain": "Fracture risk rises within 3 months of glucocorticoids, and everyone on long-term therapy (>3 months) needs calcium/vitamin D, DXA and treatment assessment. (B: Bone loss is fastest in the first months.) (C: Alternate-day dosing doesn't reduce skeletal effects.) (D: Increases fractures.) (E: Not a substitute for DXA.) Source: Ch 0423, Glucocorticoid-Induced Osteoporosis"
+  },
+  {
+   "q": "A 76-year-old woman with osteoporosis started oral alendronate 4 months ago. Her physician wants an early measure of response before repeat DXA. Which test is preferred?",
+   "options": [
+    "Serum alkaline phosphatase at any time of day",
+    "Repeat DXA now",
+    "Fasting morning serum C-telopeptide (CTX) compared with baseline",
+    "Serum 1,25-dihydroxyvitamin D",
+    "Heel ultrasound"
+   ],
+   "answer": 2,
+   "explain": "Resorption markers fall within ~3 months of antiresorptive therapy. Fasting morning serum CTX before and 3–6 months after starting gives an earlier response estimate than DXA. (A: Not the preferred marker, and diurnal variation matters.) (B: BMD change takes years to exceed detection limits; repeat about every 2 years.) (D: Not a turnover marker.) (E: Not a monitoring tool.) Source: Ch 0423, Biochemical Markers; Treatment Monitoring"
+  },
+  {
+   "q": "A 69-year-old woman has severe back pain 2 days after lifting a box. Radiographs show a new L1 compression fracture without neurologic deficits. Which is the most appropriate initial management?",
+   "options": [
+    "Strict bed rest for 6 weeks",
+    "Analgesics and early mobilization",
+    "Immediate kyphoplasty",
+    "Rigid thoracolumbar brace for 6 months",
+    "Surgical fusion"
+   ],
+   "answer": 1,
+   "explain": "Acute vertebral fractures are treated with analgesics and early mobilization, which prevents immobilization bone loss. Pain usually resolves in 6–10 weeks. (A: Only short periods of bed rest help.) (C: Efficacy is doubtful; reserved for a subset with continuing pain.) (D: A soft brace may help earlier mobilization.) (E: Not indicated.) Source: Ch 0423, Management of Patients with Fractures"
+  },
+  {
+   "q": "A 67-year-old woman takes omeprazole for Barrett esophagus and needs calcium supplementation. Which calcium preparation and timing is most appropriate?",
+   "options": [
+    "Calcium carbonate on an empty stomach",
+    "Calcium carbonate 1500 mg once daily",
+    "Calcium gluconate, because it has the highest elemental calcium content",
+    "Calcium citrate, taken at any time, in doses of ≤600 mg at a time",
+    "No supplement, because PPIs increase calcium absorption"
+   ],
+   "answer": 3,
+   "explain": "Calcium carbonate needs acid for solubility, but citrate can be taken at any time. Single doses should be ≤600 mg because absorption falls at higher doses. (A: Carbonate should be taken with food.) (B: Exceeds the single-dose limit and is poorly absorbed with a PPI.) (C: Gluconate has low elemental calcium (40 mg per 500 mg).) (E: Acid suppression impairs carbonate absorption, and PPIs are linked to higher fracture risk.) Source: Ch 0423, Nutritional Recommendations; Table 423-8"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0436-seizures-and-epilepsy",
+ "name": "Seizures and Epilepsy (Harrison Ch 436)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 436: Seizures and Epilepsy.",
+ "chapter": "Neurology",
+ "flashcards": [
+  {
+   "front": "Seizure vs epilepsy?",
+   "back": "Seizure: transient event from abnormal neuronal activity; epilepsy: enduring risk of recurrent unprovoked seizures (≥2 unprovoked seizures)"
+  },
+  {
+   "front": "Does a provoked seizure (correctable cause) mean epilepsy?",
+   "back": "No"
+  },
+  {
+   "front": "ILAE 2017 focal seizure descriptors?",
+   "back": "Awareness intact or impaired; motor or nonmotor onset; evolution to bilateral tonic-clonic"
+  },
+  {
+   "front": "Historical clue that a convulsion had focal onset?",
+   "back": "A preceding aura"
+  },
+  {
+   "front": "Jacksonian march?",
+   "back": "Focal motor seizure spreading from fingers up the limb over seconds to minutes"
+  },
+  {
+   "front": "Todd's paralysis?",
+   "back": "Postictal focal paresis lasting minutes to hours"
+  },
+  {
+   "front": "Epilepsia partialis continua?",
+   "back": "Focal motor seizure persisting hours to days; often refractory"
+  },
+  {
+   "front": "Temporal lobe aura features?",
+   "back": "Acrid smells, metallic taste, rising epigastric sensation, fear, déjà vu, micropsia/macropsia"
+  },
+  {
+   "front": "Focal seizure with impaired awareness — typical sequence?",
+   "back": "Aura → motionless stare → automatisms (lip smacking, picking) → postictal confusion and amnesia"
+  },
+  {
+   "front": "Typical absence seizure features?",
+   "back": "Seconds-long lapses, no loss of posture, no postictal confusion; blinking/chewing; age 4–10; mistaken for ADHD"
+  },
+  {
+   "front": "Typical absence EEG?",
+   "back": "Generalized symmetric 3-Hz spike-and-wave, provoked by hyperventilation"
+  },
+  {
+   "front": "Atypical absence EEG and associations?",
+   "back": "≤2.5-Hz slow spike-wave; structural brain disease, developmental delay; less drug-responsive"
+  },
+  {
+   "front": "Generalized tonic-clonic seizure phases?",
+   "back": "Tonic (ictal cry, cyanosis, tongue biting) 10–20 s → clonic; ≤1 min; then postictal flaccidity, incontinence, confusion"
+  },
+  {
+   "front": "Most common seizure type from metabolic derangement?",
+   "back": "Generalized tonic-clonic"
+  },
+  {
+   "front": "Atonic seizures?",
+   "back": "1–2 s loss of tone ('drop attacks') with head injury risk; seen in Lennox-Gastaut"
+  },
+  {
+   "front": "Epileptic spasms EEG?",
+   "back": "Hypsarrhythmia, with electrodecremental response during spasms"
+  },
+  {
+   "front": "Juvenile myoclonic epilepsy features?",
+   "back": "Early adolescence; morning myoclonic jerks after waking; provoked by sleep deprivation; GTCs, sometimes absences"
+  },
+  {
+   "front": "JME prognosis?",
+   "back": "Responds well to drugs but complete remission is uncommon"
+  },
+  {
+   "front": "Lennox-Gastaut triad?",
+   "back": "Multiple seizure types (tonic, atonic, atypical absence), slow <3-Hz spike-wave EEG, developmental delay"
+  },
+  {
+   "front": "Most common syndrome with focal impaired-awareness seizures?",
+   "back": "Mesial temporal lobe epilepsy"
+  },
+  {
+   "front": "MTLE MRI findings?",
+   "back": "Hippocampal sclerosis: small hippocampus, ↑T2 signal, loss of internal architecture; small temporal lobe"
+  },
+  {
+   "front": "MTLE history and treatment response?",
+   "back": "Febrile seizures, early onset; often drug-refractory but responds well to surgery"
+  },
+  {
+   "front": "SCN1A mutation syndrome and drug caution?",
+   "back": "Dravet syndrome / GEFS+; avoid sodium channel blockers (phenytoin, lamotrigine)"
+  },
+  {
+   "front": "GLUT1 deficiency (SLC2A1) treatment?",
+   "back": "Ketogenic diet"
+  },
+  {
+   "front": "ALDH7A1 mutation treatment?",
+   "back": "Pyridoxine"
+  },
+  {
+   "front": "CDKL5 deficiency disorder drug?",
+   "back": "Ganaxolone"
+  },
+  {
+   "front": "Lafora disease?",
+   "back": "AR progressive myoclonus epilepsy (EPM2A); polyglucosan inclusions; death within 10 years"
+  },
+  {
+   "front": "Neonatal seizure causes?",
+   "back": "Hypoxia-ischemia, hemorrhage, infection, hypoglycemia, hypocalcemia, hypomagnesemia, pyridoxine deficiency, drug withdrawal"
+  },
+  {
+   "front": "Seizure causes in young adults (18–35)?",
+   "back": "Trauma, alcohol withdrawal, illicit drugs, brain tumor, autoantibodies"
+  },
+  {
+   "front": "Most common cause of new epilepsy after age 65?",
+   "back": "Cerebrovascular disease (~50%)"
+  },
+  {
+   "front": "Clue to autoimmune epilepsy?",
+   "back": "Previously normal person with fulminant seizures plus psychiatric and cognitive symptoms → serum/CSF autoantibodies"
+  },
+  {
+   "front": "Febrile seizure age range and peak?",
+   "back": "3 months–5 years; peak 18–24 months; on the rising phase (first day) of fever"
+  },
+  {
+   "front": "Simple vs complex febrile seizure?",
+   "back": "Simple: single, brief, symmetric; complex: repeated, >15 min or focal"
+  },
+  {
+   "front": "Febrile seizure recurrence and epilepsy risk?",
+   "back": "~One-third recur; simple → no ↑epilepsy; complex → 2–5%"
+  },
+  {
+   "front": "Post-traumatic epilepsy risk after penetrating wound/depressed fracture/hemorrhage?",
+   "back": "30–50% (closed head injury with contusion 5–25%)"
+  },
+  {
+   "front": "Acute poststroke seizures commoner after which stroke type?",
+   "back": "Hemorrhagic"
+  },
+  {
+   "front": "Antimicrobials that cause seizures?",
+   "back": "β-lactams, quinolones, isoniazid, acyclovir, ganciclovir; chloroquine, mefloquine"
+  },
+  {
+   "front": "Analgesics and psychotropics that cause seizures?",
+   "back": "Meperidine, tramadol, fentanyl, local anesthetics; bupropion, clozapine, lithium"
+  },
+  {
+   "front": "Withdrawal states causing seizures?",
+   "back": "Alcohol, baclofen, short-acting benzodiazepines and barbiturates, zolpidem"
+  },
+  {
+   "front": "Flumazenil seizure risk?",
+   "back": "Seizures in benzodiazepine-dependent patients"
+  },
+  {
+   "front": "Basic labs after a first seizure?",
+   "back": "CBC, electrolytes, glucose, calcium, magnesium, renal and liver tests, urinalysis, toxicology screen"
+  },
+  {
+   "front": "When is LP mandatory after a seizure?",
+   "back": "Any suspicion of meningitis/encephalitis, and in all HIV-infected patients"
+  },
+  {
+   "front": "Sensitivity of the first routine interictal EEG in epilepsy?",
+   "back": "Normal in 50–80% of people with epilepsy"
+  },
+  {
+   "front": "EEG activating procedures?",
+   "back": "Hyperventilation, photic stimulation, sleep, sleep deprivation"
+  },
+  {
+   "front": "Imaging after a new-onset seizure?",
+   "back": "MRI (superior to CT) for almost all; emergent CT if infection/mass suspected and MRI unavailable"
+  },
+  {
+   "front": "Who may skip imaging after a seizure?",
+   "back": "Children with an unambiguous benign generalized epilepsy (e.g., absence)"
+  },
+  {
+   "front": "Seizure vs syncope: duration of movements?",
+   "back": "Seizure 30–60 s; syncope never >15 s"
+  },
+  {
+   "front": "Seizure vs syncope: postevent confusion?",
+   "back": "Seizure minutes to hours; syncope <5 min"
+  },
+  {
+   "front": "Seizure vs syncope: facial appearance?",
+   "back": "Seizure: cyanosis, frothing; syncope: pallor"
+  },
+  {
+   "front": "Unreliable discriminators between seizure and syncope?",
+   "back": "Incontinence and headache"
+  },
+  {
+   "front": "Psychogenic seizure features?",
+   "back": "Side-to-side head turning, eye closure, asynchronous flailing, pelvic thrusting, preserved awareness, waxing-waning"
+  },
+  {
+   "front": "Best test for suspected psychogenic seizures?",
+   "back": "Video-EEG monitoring"
+  },
+  {
+   "front": "Prolactin after seizures?",
+   "back": "Rises within 30 min after most generalized seizures, not psychogenic; unreliable"
+  },
+  {
+   "front": "Treat a single unprovoked seizure if?",
+   "back": "Prior brain insult, epileptiform EEG, significant imaging abnormality, or nocturnal seizure"
+  },
+  {
+   "front": "Seizure from bupropion or cocaine — antiseizure drug?",
+   "back": "Usually not; avoid the precipitant"
+  },
+  {
+   "front": "First-line drugs for focal seizures?",
+   "back": "Lamotrigine, carbamazepine, oxcarbazepine, eslicarbazepine, phenytoin, levetiracetam"
+  },
+  {
+   "front": "First-line drugs for generalized tonic-clonic seizures?",
+   "back": "Lamotrigine, valproate (levetiracetam also an initial choice)"
+  },
+  {
+   "front": "First-line drugs for typical absence?",
+   "back": "Ethosuximide, valproate, lamotrigine"
+  },
+  {
+   "front": "First-line drugs for atypical absence, myoclonic, atonic?",
+   "back": "Valproate, lamotrigine, topiramate"
+  },
+  {
+   "front": "Drugs that can worsen some generalized seizures?",
+   "back": "Carbamazepine, oxcarbazepine, phenytoin"
+  },
+  {
+   "front": "Ethosuximide limitations?",
+   "back": "Absence only — not useful for tonic-clonic or focal; rare marrow suppression"
+  },
+  {
+   "front": "Preferred drug for women of childbearing age with mixed generalized seizures?",
+   "back": "Levetiracetam rather than valproate"
+  },
+  {
+   "front": "HLA-B*1502 significance?",
+   "back": "Asian ancestry; SJS/TEN with carbamazepine, phenytoin, oxcarbazepine, lamotrigine"
+  },
+  {
+   "front": "Carbamazepine adverse effects?",
+   "back": "Aplastic anemia, leukopenia, hepatotoxicity, hyponatremia, rash; autoinduction over 3–5 weeks"
+  },
+  {
+   "front": "Oxcarbazepine advantage over carbamazepine?",
+   "back": "No toxic epoxide intermediate; fewer drug interactions"
+  },
+  {
+   "front": "Phenytoin kinetics pitfall?",
+   "back": "Nonlinear kinetics — small dose increases cause toxicity (dizziness, diplopia, ataxia)"
+  },
+  {
+   "front": "Phenytoin chronic adverse effects?",
+   "back": "Gingival hyperplasia, hirsutism, facial coarsening, lymphadenopathy, osteomalacia, rash"
+  },
+  {
+   "front": "Lamotrigine main risk and mitigation?",
+   "back": "Rash → Stevens-Johnson; low starting dose and slow titration"
+  },
+  {
+   "front": "Lamotrigine interactions?",
+   "back": "Valproate raises levels (start lower); enzyme inducers and estrogen OCPs lower levels (>50%)"
+  },
+  {
+   "front": "Levetiracetam advantage and drawback?",
+   "back": "No significant drug interactions; irritability, anxiety, mood changes"
+  },
+  {
+   "front": "Valproate adverse effects?",
+   "back": "Hepatotoxicity, thrombocytopenia, hyperammonemia, weight gain, tremor, alopecia, hyperandrogenism, neural tube defects"
+  },
+  {
+   "front": "Highest risk of fatal valproate hepatotoxicity?",
+   "back": "Children <2 years, especially on polytherapy or with inborn errors"
+  },
+  {
+   "front": "Topiramate adverse effects?",
+   "back": "Psychomotor slowing, speech problems, paresthesias, kidney stones, glaucoma, weight loss, hypohidrosis"
+  },
+  {
+   "front": "Felbamate serious toxicities?",
+   "back": "Aplastic anemia and hepatic failure"
+  },
+  {
+   "front": "Lacosamide cardiac effect?",
+   "back": "PR interval prolongation"
+  },
+  {
+   "front": "Phenobarbital adverse effects by age?",
+   "back": "Sedation in adults, hyperactivity in children"
+  },
+  {
+   "front": "Low albumin and a 'subtherapeutic' total level?",
+   "back": "Free fraction is higher — check free level; change dose only if seizures persist"
+  },
+  {
+   "front": "When are antiseizure drug levels most useful?",
+   "back": "Adherence, suspected toxicity, prepregnancy baseline, initiation"
+  },
+  {
+   "front": "When to increase an antiseizure drug dose?",
+   "back": "After steady state (≥5 half-lives)"
+  },
+  {
+   "front": "Best candidates to stop antiseizure drugs?",
+   "back": "Seizure free 1–5 y, single seizure type (generalized), normal exam/IQ, no family history, normal EEG"
+  },
+  {
+   "front": "How to stop antiseizure drugs?",
+   "back": "After ~2 years seizure free; taper over 2–3 months; most relapses within 3 months (no driving/swimming)"
+  },
+  {
+   "front": "Proportion refractory to drugs?",
+   "back": "~Half fail the first drug; ~30% remain refractory"
+  },
+  {
+   "front": "Temporal lobectomy outcome?",
+   "back": "~70% seizure free; 15–25% more have ≥90% reduction; complications <5%"
+  },
+  {
+   "front": "Corpus callosotomy indication?",
+   "back": "Disabling atonic/tonic drop attacks (e.g., Lennox-Gastaut)"
+  },
+  {
+   "front": "Vagus nerve stimulation side effects?",
+   "back": "Hoarseness, throat pain, dyspnea (recurrent laryngeal activation)"
+  },
+  {
+   "front": "When to treat generalized convulsive status epilepticus?",
+   "back": "Seizures lasting >5 minutes"
+  },
+  {
+   "front": "Most common cause of status epilepticus?",
+   "back": "Antiseizure drug withdrawal or noncompliance"
+  },
+  {
+   "front": "Status epilepticus first-line drug?",
+   "back": "IV benzodiazepine (lorazepam 0.1 mg/kg or midazolam)"
+  },
+  {
+   "front": "Status epilepticus second step?",
+   "back": "IV fosphenytoin 20 mg/kg, valproate 20–30 mg/kg or levetiracetam 20–30 mg/kg"
+  },
+  {
+   "front": "Refractory status epilepticus?",
+   "back": "IV midazolam, propofol or pentobarbital infusion plus further antiseizure drugs"
+  },
+  {
+   "front": "Persistent coma after convulsions stop?",
+   "back": "EEG to exclude nonconvulsive status (essential after paralysis)"
+  },
+  {
+   "front": "Antidepressants in epilepsy?",
+   "back": "SSRIs have minimal seizure effect; TCAs lower the threshold"
+  },
+  {
+   "front": "Postictal psychosis pattern?",
+   "back": "After a seizure cluster, lucid interval up to a week, then days–weeks of psychosis"
+  },
+  {
+   "front": "SUDEP?",
+   "back": "Sudden unexpected death in epilepsy — young people with convulsive seizures, often at night"
+  },
+  {
+   "front": "US driving rule for epilepsy?",
+   "back": "Most states require 3–18 months seizure free"
+  },
+  {
+   "front": "Catamenial epilepsy timing?",
+   "back": "Just before/during menses and at ovulation (high estrogen, low progesterone)"
+  },
+  {
+   "front": "Seizure frequency in pregnancy?",
+   "back": "Unchanged ~50%, increased ~30%, decreased ~20%; check levels monthly (risk if >35% fall)"
+  },
+  {
+   "front": "Malformation risk with maternal epilepsy?",
+   "back": "5–6% vs 2–3%; 10–20% with three drugs; valproate 7–20%"
+  },
+  {
+   "front": "Antiseizure drugs in pregnancy — strategy?",
+   "back": "Continue effective therapy; monotherapy at lowest effective dose; folate 1–4 mg/d"
+  },
+  {
+   "front": "Enzyme inducers in late pregnancy?",
+   "back": "Maternal oral vitamin K 20 mg/d last 2 weeks; newborn IM vitamin K 1 mg"
+  },
+  {
+   "front": "Antiseizure drugs that reduce OCP efficacy?",
+   "back": "Carbamazepine, phenytoin, phenobarbital, topiramate → IUD/LARC"
+  },
+  {
+   "front": "Breastfeeding on antiseizure drugs?",
+   "back": "Encouraged unless infant lethargy or poor feeding"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 7-year-old girl's teacher reports frequent episodes of staring with rapid eyelid fluttering lasting a few seconds, after which she immediately resumes her activity. Her grades have declined. Neurologic examination is normal. Which finding is most likely during hyperventilation on EEG?",
+   "options": [
+    "Hypsarrhythmia",
+    "Generalized 3-Hz spike-and-wave discharges",
+    "Periodic complexes once per second",
+    "Right anterior temporal spikes",
+    "Slow spike-and-wave at 1.5–2 Hz"
+   ],
+   "answer": 1,
+   "explain": "Typical absence seizures (age 4–10, \"daydreaming,\" falling school performance) show generalized symmetric 3-Hz spike-and-wave discharges, provoked by hyperventilation. (A: Seen with infantile epileptic spasms.) (C: Seen in Creutzfeldt-Jakob disease.) (D: Seen in mesial temporal lobe epilepsy.) (E: Slow (≤2.5 Hz) spike-wave suggests atypical absence/Lennox-Gastaut.) Source: Ch 0436, Typical Absence Seizures"
+  },
+  {
+   "q": "A 16-year-old boy has brief jerks of both arms most mornings shortly after waking, sometimes making him spill his breakfast. Last week, after an all-night party, he had a generalized tonic-clonic seizure. Which is the most likely diagnosis?",
+   "options": [
+    "Lennox-Gastaut syndrome",
+    "Mesial temporal lobe epilepsy",
+    "Childhood absence epilepsy",
+    "Juvenile myoclonic epilepsy",
+    "Benign sleep myoclonus"
+   ],
+   "answer": 3,
+   "explain": "JME begins in early adolescence with bilateral myoclonic jerks most frequent after awakening, provoked by sleep deprivation, often with generalized tonic-clonic seizures. (A: Childhood onset, multiple seizure types, developmental delay.) (B: Focal seizures with impaired awareness.) (C: Staring spells in younger children.) (E: Physiologic jerks while falling asleep.) Source: Ch 0436, Juvenile Myoclonic Epilepsy"
+  },
+  {
+   "q": "A 28-year-old woman has seizures that begin with a rising epigastric sensation and a feeling of déjà vu, followed by a blank stare, lip smacking and fumbling hand movements for 1 minute, then confusion. She had a prolonged febrile seizure at age 2. MRI is most likely to show which finding?",
+   "options": [
+    "A small left hippocampus with increased T2 signal and loss of internal architecture",
+    "Lissencephaly",
+    "Periventricular calcified nodules",
+    "Diffuse cortical atrophy",
+    "A normal study in nearly all such cases"
+   ],
+   "answer": 0,
+   "explain": "This is mesial temporal lobe epilepsy (aura, stare, automatisms, prior febrile seizures). MRI shows hippocampal sclerosis: small hippocampus, increased T2 signal and loss of internal architecture. (B: A neuronal migration disorder with developmental delay.) (C: Tuberous sclerosis.) (D: Not characteristic.) (E: High-resolution MRI usually detects hippocampal sclerosis.) Source: Ch 0436, Mesial Temporal Lobe Epilepsy Syndrome; Table 436-3"
+  },
+  {
+   "q": "A 20-month-old boy has a single 3-minute generalized tonic-clonic seizure on the first day of a febrile illness from otitis media. He returns to baseline within an hour, and his neurologic examination and development are normal. His parents ask about future epilepsy. Which statement is correct?",
+   "options": [
+    "His risk of epilepsy is 2–5%",
+    "Daily prophylactic phenobarbital is indicated",
+    "Most children with febrile seizures have a recurrence",
+    "A seizure on the first day of fever suggests meningitis rather than a febrile seizure",
+    "Simple febrile seizures do not increase the risk of epilepsy"
+   ],
+   "answer": 4,
+   "explain": "A single, brief, generalized febrile seizure is simple. Simple febrile seizures don't increase epilepsy risk; complex ones (repeated, >15 min or focal) carry a 2–5% risk. (A: The risk for complex febrile seizures.) (B: Not indicated.) (C: About one-third recur.) (D: Febrile seizures typically occur on the rising phase of fever, during the first day.) Source: Ch 0436, Causes According to Age"
+  },
+  {
+   "q": "A 34-year-old man has his first generalized tonic-clonic seizure. He has no history of brain injury, the seizure occurred while awake, and his neurologic examination, MRI and EEG are normal. Which statement about starting an antiseizure drug is most accurate?",
+   "options": [
+    "All patients with a first unprovoked seizure must start lifelong therapy",
+    "Treatment is mandatory because the recurrence risk exceeds 90%",
+    "Treatment can reasonably be deferred, though occupational factors such as driving may influence the decision",
+    "He should start carbamazepine and valproate together",
+    "An LP is required before deciding"
+   ],
+   "answer": 2,
+   "explain": "Risk factors favoring treatment after one unprovoked seizure are prior brain insult, epileptiform EEG, significant imaging abnormality or a nocturnal seizure. He has none, so treatment can be deferred; employment or driving may tip the decision. (A: Not required after a single unprovoked seizure.) (B: Recurrence estimates are 31–71% at 12 months.) (D: Monotherapy is the goal.) (E: LP is for suspected infection or HIV.) Source: Ch 0436, When to Initiate Antiseizure Drug Therapy"
+  },
+  {
+   "q": "A 42-year-old woman with focal epilepsy controlled on carbamazepine is admitted with confusion. Serum sodium is 121 mEq/L. Which statement best explains this finding?",
+   "options": [
+    "Carbamazepine causes hyponatremia",
+    "Carbamazepine causes hypernatremia, so another cause must be sought",
+    "Hyponatremia is characteristic of levetiracetam, not carbamazepine",
+    "Hyponatremia indicates nonconvulsive status epilepticus",
+    "She has psychogenic seizures"
+   ],
+   "answer": 0,
+   "explain": "Hyponatremia is a recognized systemic adverse effect of carbamazepine (Table 436-9). (B: Carbamazepine lowers, not raises, sodium.) (C: Levetiracetam's adverse effects are mood changes, not hyponatremia.) (D: Hyponatremia can cause seizures, not the reverse.) (E: No support.) Source: Ch 0436, Table 436-9"
+  },
+  {
+   "q": "A 25-year-old Han Chinese man with new focal seizures is being considered for carbamazepine. Which test should be performed first?",
+   "options": [
+    "Thiopurine methyltransferase activity",
+    "G6PD level",
+    "SCN1A sequencing",
+    "HLA-B*1502 genotyping",
+    "Serum ammonia"
+   ],
+   "answer": 3,
+   "explain": "People of Asian descent carrying HLA-B*1502 are at high risk of serious skin reactions (SJS/TEN) from carbamazepine, phenytoin, oxcarbazepine and lamotrigine. (A: For thiopurines.) (B: For oxidant drugs such as dapsone.) (C: Relevant to Dravet syndrome.) (E: Relevant to valproate toxicity.) Source: Ch 0436, Selection of Antiseizure Drugs"
+  },
+  {
+   "q": "A 31-year-old woman with focal seizures well controlled on lamotrigine starts a combined estrogen-progestin oral contraceptive. Two months later her seizures return. What is the most likely explanation?",
+   "options": [
+    "Lamotrigine induces metabolism of the contraceptive",
+    "Estrogen induces lamotrigine glucuronidation, lowering its level",
+    "Progestins are proconvulsant at contraceptive doses",
+    "She has developed lamotrigine-induced Stevens-Johnson syndrome",
+    "Oral contraceptives inhibit lamotrigine absorption only in the first trimester"
+   ],
+   "answer": 1,
+   "explain": "Estrogen-containing contraceptives induce lamotrigine glucuronidation and can lower its levels by >50%. (A: Lamotrigine isn't the enzyme inducer here; carbamazepine, phenytoin, phenobarbital and topiramate reduce OCP efficacy.) (C: Not the mechanism.) (D: Rash occurs mainly during initiation.) (E: Fabricated.) Source: Ch 0436, Contraception"
+  },
+  {
+   "q": "A 54-year-old man with epilepsy on phenytoin has a total phenytoin level of 7 μg/mL (therapeutic range 10–20). He has had no seizures in 2 years. His serum albumin is 2.1 g/dL from nephrotic syndrome. What is the most appropriate action?",
+   "options": [
+    "Increase phenytoin by 50%",
+    "Switch to valproate",
+    "Add levetiracetam",
+    "Load with IV fosphenytoin",
+    "Continue the current dose and consider measuring a free phenytoin level"
+   ],
+   "answer": 4,
+   "explain": "Low albumin raises the free fraction, so a \"subtherapeutic\" total level may still be adequate. Change the dose only if seizures persist, and monitor free levels. (A: Risks toxicity; phenytoin has nonlinear kinetics.) (B: No indication to switch.) (C: Seizures are controlled.) (D: Not indicated.) Source: Ch 0436, Initiation and Monitoring of Therapy"
+  },
+  {
+   "q": "A 23-year-old woman with juvenile myoclonic epilepsy is planning pregnancy within the next year. She is currently taking no medication after recently moving. Which drug is the most appropriate initial choice?",
+   "options": [
+    "Valproic acid",
+    "Carbamazepine",
+    "Levetiracetam",
+    "Phenytoin",
+    "Ethosuximide"
+   ],
+   "answer": 2,
+   "explain": "Levetiracetam, rather than valproate, is increasingly the initial drug for women with mixed generalized seizures, because of valproate's teratogenicity and hyperandrogenism. (A: Effective but teratogenic (neural tube defects, 7–20% adverse fetal outcomes).) (B: Can worsen some generalized seizures.) (D: Can worsen some generalized seizures; cosmetic effects.) (E: Only treats absence seizures, not myoclonic or tonic-clonic.) Source: Ch 0436, Antiseizure Drug Selection for Generalized Seizures"
+  },
+  {
+   "q": "A 38-year-old man has had continuous generalized tonic-clonic seizure activity for 7 minutes. His airway is supported, IV access is established and glucose is normal. Which is the most appropriate first medication?",
+   "options": [
+    "IV lorazepam",
+    "IV propofol infusion",
+    "IV pentobarbital",
+    "Oral levetiracetam",
+    "IV ketamine"
+   ],
+   "answer": 0,
+   "explain": "Generalized convulsive status epilepticus is treated once seizures last >5 minutes. The first drug is an IV benzodiazepine (lorazepam 0.1 mg/kg, or midazolam). (B: For refractory status.) (C: For refractory status.) (D: Oral route is inappropriate; IV levetiracetam is the second step.) (E: For late refractory status.) Source: Ch 0436, Status Epilepticus; Fig 436-5"
+  },
+  {
+   "q": "A 45-year-old man received lorazepam and fosphenytoin for generalized convulsive status epilepticus. The convulsions stopped 40 minutes ago, but he remains comatose with occasional subtle twitching of the right fingers. Which is the most appropriate next step?",
+   "options": [
+    "Observe for spontaneous awakening over 24 hours",
+    "Order an MRI and wait for results before further treatment",
+    "Give flumazenil",
+    "Obtain an urgent EEG",
+    "Start oral phenytoin maintenance only"
+   ],
+   "answer": 3,
+   "explain": "After 30–45 minutes, status epilepticus may become subtle (finger twitching, eye movements). A patient who remains comatose after convulsions stop needs an EEG to exclude ongoing status. (A: Delays treatment of ongoing seizures.) (B: Doesn't diagnose electrographic seizures.) (C: Can precipitate seizures in benzodiazepine-exposed patients.) (E: Inadequate if status persists.) Source: Ch 0436, Status Epilepticus"
+  },
+  {
+   "q": "A 22-year-old woman has episodes of shaking lasting 10 minutes, with side-to-side head movements, eyes tightly closed, asynchronous flailing of the limbs and pelvic thrusting. She answers questions during some episodes. Routine EEG and MRI are normal. Which is the most appropriate test to establish the diagnosis?",
+   "options": [
+    "Serum prolactin 6 hours after an event",
+    "Inpatient video-EEG monitoring",
+    "Repeat routine EEG with hyperventilation",
+    "CT of the head",
+    "Tilt-table test"
+   ],
+   "answer": 1,
+   "explain": "Head turning, eye closure, asynchronous movements, pelvic thrusting and preserved awareness suggest psychogenic seizures. Video-EEG monitoring is the most useful test. (A: Prolactin is useful only within 30 min and is unreliable.) (C: Interictal EEG doesn't capture events.) (D: Not diagnostic.) (E: For syncope.) Source: Ch 0436, Psychogenic Seizures"
+  },
+  {
+   "q": "A 27-year-old woman with epilepsy controlled on carbamazepine is 36 weeks pregnant. Which intervention is recommended to prevent neonatal hemorrhage?",
+   "options": [
+    "Stop carbamazepine 2 weeks before delivery",
+    "Switch to valproate for the last month",
+    "Oral vitamin K for the mother in the last 2 weeks of pregnancy and IM vitamin K for the newborn",
+    "Fresh frozen plasma for the newborn at birth",
+    "Increase folate to 10 mg/d"
+   ],
+   "answer": 2,
+   "explain": "Enzyme-inducing drugs cause vitamin K–dependent factor deficiency in ~50% of newborns. Give the mother oral vitamin K (20 mg/d) for the last 2 weeks and the infant 1 mg IM at birth. (A: Uncontrolled seizures are more dangerous.) (B: Valproate is the most teratogenic and doesn't address vitamin K.) (D: Not the recommended prophylaxis.) (E: Folate (1–4 mg/d) is for neural tube defects.) Source: Ch 0436, Pregnancy"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0438-ischemic-stroke",
+ "name": "Ischemic Stroke (Harrison Ch 438)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 438: Ischemic Stroke.",
+ "chapter": "Neurology",
+ "flashcards": [
+  {
+   "front": "Ischemic penumbra?",
+   "back": "Ischemic but reversibly dysfunctional tissue around the infarct core; imaged by CT/MR perfusion; the target of revascularization"
+  },
+  {
+   "front": "Time to neuronal death at zero cerebral blood flow?",
+   "back": "4–10 minutes"
+  },
+  {
+   "front": "Factors that worsen ischemic brain injury?",
+   "back": "Fever and hyperglycemia (>200 mg/dL)"
+  },
+  {
+   "front": "Tests required before IV thrombolysis?",
+   "back": "Only brain imaging (noncontrast CT) and finger-stick glucose"
+  },
+  {
+   "front": "Clinical features favoring hemorrhage over ischemia?",
+   "back": "Depressed consciousness, higher BP, worsening after onset (none reliable — CT needed)"
+  },
+  {
+   "front": "Stroke onset time for a wake-up stroke?",
+   "back": "When the patient went to bed (last seen normal)"
+  },
+  {
+   "front": "Acute stroke BP threshold without thrombolysis?",
+   "back": "Lower only if >220/120, malignant hypertension or myocardial ischemia"
+  },
+  {
+   "front": "BP threshold before and during thrombolysis?",
+   "back": "≤185/110 mm Hg"
+  },
+  {
+   "front": "Why avoid routine BP lowering in acute stroke?",
+   "back": "Collateral flow to the penumbra is pressure dependent"
+  },
+  {
+   "front": "Brain vs heart BP conflict in acute stroke?",
+   "back": "β1-blocker (esmolol) reduces cardiac work while maintaining BP"
+  },
+  {
+   "front": "Glucose target in acute stroke?",
+   "back": "60–180 mg/dL; intensive control doesn't help"
+  },
+  {
+   "front": "DVT prophylaxis after stroke?",
+   "back": "SC heparin/LMWH or pneumatic compression (proven, safe alternative)"
+  },
+  {
+   "front": "Timing of post-stroke cerebral edema?",
+   "back": "Peaks day 2–3; mass effect up to ~10 days"
+  },
+  {
+   "front": "Hemicraniectomy for malignant MCA infarct?",
+   "back": "Halves mortality; survivors do better; less but significant benefit >60"
+  },
+  {
+   "front": "Cerebellar infarct danger?",
+   "back": "Edema → hydrocephalus or brainstem compression → coma, respiratory arrest; suboccipital decompression"
+  },
+  {
+   "front": "Cerebellar stroke mimic and clue to dissection?",
+   "back": "Mimics labyrinthitis; head or neck pain suggests vertebral dissection"
+  },
+  {
+   "front": "IV alteplase dose?",
+   "back": "0.9 mg/kg (max 90 mg): 10% bolus, rest over 60 min"
+  },
+  {
+   "front": "Tenecteplase dose and advantage?",
+   "back": "0.25 mg/kg (max 25 mg) single bolus; no infusion, easier transfer"
+  },
+  {
+   "front": "NINDS rtPA results?",
+   "back": "Minimal disability 44% vs 32%; symptomatic ICH 6.4% vs 0.6%; ≤3 h"
+  },
+  {
+   "front": "Thrombolysis time window?",
+   "back": "≤4.5 h from last seen normal (ECASS III for 3–4.5 h)"
+  },
+  {
+   "front": "Thrombolysis contraindications (Table 438-1)?",
+   "back": "Sustained BP >185/110, bleeding diathesis, recent head injury/ICH, major surgery ≤14 d, GI bleed ≤21 d, recent MI"
+  },
+  {
+   "front": "CT findings excluding thrombolysis?",
+   "back": "Hemorrhage or edema >1/3 of MCA territory"
+  },
+  {
+   "front": "Post-thrombolysis precautions?",
+   "back": "No antithrombotics 24 h; avoid urinary catheter ≥2 h; avoid arterial/central lines; frequent BP"
+  },
+  {
+   "front": "Neurologic decline during thrombolysis?",
+   "back": "Stop infusion, give cryoprecipitate, emergent brain imaging"
+  },
+  {
+   "front": "Is TIA an indication for thrombolysis?",
+   "back": "No — resolving symptoms are a contraindication"
+  },
+  {
+   "front": "Large-vessel occlusions treated by thrombectomy?",
+   "back": "Intracranial ICA, MCA (M1/M2), basilar"
+  },
+  {
+   "front": "Thrombectomy <6 h outcome?",
+   "back": "mRS 0–2 in 46% vs 26.5%; mortality benefit"
+  },
+  {
+   "front": "Thrombectomy 6–24 h selection?",
+   "back": "Perfusion imaging showing small core and salvageable tissue (DAWN to 24 h, DEFUSE-3 to 16 h)"
+  },
+  {
+   "front": "Should eligible patients get IV lysis before thrombectomy?",
+   "back": "Yes (tenecteplase favored for transfer)"
+  },
+  {
+   "front": "Hyperdense MCA sign?",
+   "back": "Highly specific but poorly sensitive (~20%) for MCA occlusion"
+  },
+  {
+   "front": "Only antiplatelet proven for acute ischemic stroke?",
+   "back": "Aspirin within 48 h (IST, CAST)"
+  },
+  {
+   "front": "Heparin for acute atherothrombotic stroke?",
+   "back": "Not warranted — no benefit, ↑hemorrhage"
+  },
+  {
+   "front": "Anticoagulation vs aspirin for arterial dissection?",
+   "back": "No difference; recurrence ~2%"
+  },
+  {
+   "front": "Constraint-induced movement therapy?",
+   "back": "Immobilizing the unaffected side improves hemiparesis, even years later"
+  },
+  {
+   "front": "Two causes to prioritize in stroke workup?",
+   "back": "Atrial fibrillation and carotid atherosclerosis (proven prevention)"
+  },
+  {
+   "front": "Hollenhorst plaques?",
+   "back": "Retinal cholesterol emboli — suggest artery-to-artery embolism"
+  },
+  {
+   "front": "Cardioembolic stroke clinical hallmark?",
+   "back": "Sudden onset with maximal deficit at onset"
+  },
+  {
+   "front": "Most common cause of cerebral embolism?",
+   "back": "Nonrheumatic atrial fibrillation (~5%/yr stroke risk)"
+  },
+  {
+   "front": "Paroxysmal vs permanent AF stroke risk?",
+   "back": "Same"
+  },
+  {
+   "front": "CHA2DS2-VASc points?",
+   "back": "CHF 1, HTN 1, age ≥75 2, DM 1, stroke/TIA 2, vascular disease 1, age 65–74 1, female 1"
+  },
+  {
+   "front": "CHA2DS2-VASc treatment thresholds?",
+   "back": "0 → aspirin or none; 1 → aspirin or OAC; ≥2 → OAC"
+  },
+  {
+   "front": "Apixaban vs warfarin (ARISTOTLE)?",
+   "back": "Superior for stroke/embolism with less major bleeding"
+  },
+  {
+   "front": "Reversal agents for DOACs?",
+   "back": "Dabigatran → idarucizumab; apixaban/rivaroxaban → andexanet alfa"
+  },
+  {
+   "front": "AF patient who can't take anticoagulants?",
+   "back": "Aspirin + clopidogrel (↑bleeding) or left atrial appendage occlusion"
+  },
+  {
+   "front": "Cryptogenic embolic stroke — monitoring?",
+   "back": "Ambulatory ECG ≥30 days (AF found in ~20%); consider loop recorder"
+  },
+  {
+   "front": "Anticoagulation for ESUS?",
+   "back": "Not superior to antiplatelets (even with atrial cardiopathy)"
+  },
+  {
+   "front": "Rheumatic heart disease with AF or mechanical valve?",
+   "back": "VKA (DOACs not studied/less effective)"
+  },
+  {
+   "front": "Mechanical valve INR targets?",
+   "back": "Aortic bileaflet 2.5 (2–3); mitral 3.0 (2.5–3.5)"
+  },
+  {
+   "front": "Anticoagulation after acute MI?",
+   "back": "3 months with anterior Q-wave MI, LV dysfunction, CHF, mural thrombus or AF"
+  },
+  {
+   "front": "Infective endocarditis with stroke — antithrombotics?",
+   "back": "Avoid anticoagulation and thrombolytics"
+  },
+  {
+   "front": "Mycotic aneurysm presentation?",
+   "back": "Septic emboli → SAH or intracerebral hemorrhage"
+  },
+  {
+   "front": "Bubble study positive on transcranial Doppler but echo normal?",
+   "back": "Consider pulmonary AVM"
+  },
+  {
+   "front": "PFO closure indication?",
+   "back": "Cryptogenic embolic stroke with larger PFO after neurology + cardiology review (~1%/yr absolute reduction)"
+  },
+  {
+   "front": "PFO with DVT or hypercoagulable state?",
+   "back": "Oral anticoagulation"
+  },
+  {
+   "front": "Dominant mechanism of large-vessel brain ischemia?",
+   "back": "Artery-to-artery embolism (not local thrombosis)"
+  },
+  {
+   "front": "Symptomatic carotid stenosis definition?",
+   "back": "Stroke or TIA in that territory within 6 months"
+  },
+  {
+   "front": "Carotid near-occlusion stroke risk?",
+   "back": "Lower than high-grade stenosis"
+  },
+  {
+   "front": "Intracranial atherosclerosis epidemiology and recurrence?",
+   "back": "Commoner in Asian and African-American patients; ~15%/yr recurrence"
+  },
+  {
+   "front": "Cervical artery dissection features?",
+   "back": "Age <60; painful; precedes stroke by hours–days; trauma, chiropractic, EDS IV, Marfan, FMD"
+  },
+  {
+   "front": "Which dissections cause SAH?",
+   "back": "Intracranial (thin adventitia, pseudoaneurysm), not extracranial"
+  },
+  {
+   "front": "Small-vessel stroke mechanism and prevention?",
+   "back": "Lipohyalinosis/atherothrombosis of penetrating arteries; BP control"
+  },
+  {
+   "front": "Most significant modifiable stroke risk factor?",
+   "back": "Hypertension"
+  },
+  {
+   "front": "Warfarin RRR for AF stroke vs aspirin?",
+   "back": "68% vs 21%"
+  },
+  {
+   "front": "Hypercoagulable states mainly cause?",
+   "back": "Venous sinus thrombosis"
+  },
+  {
+   "front": "Cerebral venous sinus thrombosis risk factors?",
+   "back": "OCPs (especially with prothrombin G20210A), pregnancy/postpartum, IBD, meningitis, dehydration, thrombophilia"
+  },
+  {
+   "front": "Venous sinus thrombosis presentation and imaging?",
+   "back": "Headache, focal signs (paraparesis), seizures, ↑ICP; CT often normal → MR/CT venography"
+  },
+  {
+   "front": "Venous sinus thrombosis treatment?",
+   "back": "IV heparin even with hemorrhage; oral anticoagulation 3–6 months (indefinite with thrombophilia)"
+  },
+  {
+   "front": "Sickle cell stroke prevention?",
+   "back": "Transcranial Doppler screening; high MCA velocity → exchange transfusion"
+  },
+  {
+   "front": "Antiphospholipid syndrome stroke prevention?",
+   "back": "Long-term warfarin (INR 2–3)"
+  },
+  {
+   "front": "Giant cell arteritis main neurologic complication?",
+   "back": "Blindness (posterior ciliary arteries); stroke rare"
+  },
+  {
+   "front": "CNS vasculitis diagnosis and caution?",
+   "back": "Angiography beading or brain biopsy; exclude TB/infection before glucocorticoids ± cyclophosphamide"
+  },
+  {
+   "front": "Moyamoya features?",
+   "back": "Distal ICA/proximal MCA-ACA occlusion, 'puff of smoke' collaterals; Asian youth; hemorrhage risk; bypass"
+  },
+  {
+   "front": "PRES features?",
+   "back": "Headache, visual symptoms, fluctuating signs; occipital edema; eclampsia, postpartum, sympathomimetics; reversible"
+  },
+  {
+   "front": "RCVS features and treatment?",
+   "back": "Thunderclap headache mimicking SAH, severe HTN, segmental vasoconstriction; oral calcium channel blockers"
+  },
+  {
+   "front": "Leukoaraiosis?",
+   "back": "Periventricular white matter small-vessel disease from hypertension → subcortical dementia"
+  },
+  {
+   "front": "CADASIL?",
+   "back": "NOTCH3 AD arteriopathy: small-vessel strokes, migraine with aura, dementia, anterior temporal white matter lesions"
+  },
+  {
+   "front": "TIA definition update?",
+   "back": "Brief symptoms (usually <1 h); infarct on imaging = stroke regardless of duration"
+  },
+  {
+   "front": "Stroke risk after TIA?",
+   "back": "10–15% in 3 months, most within 2 days"
+  },
+  {
+   "front": "ABCD2 components?",
+   "back": "Age ≥60 (1), BP >140/90 (1), unilateral weakness (2) or speech only (1), duration ≥60 (2) or 10–59 min (1), diabetes (1)"
+  },
+  {
+   "front": "DAPT after TIA/minor stroke?",
+   "back": "Aspirin + clopidogrel for 21 days, then monotherapy"
+  },
+  {
+   "front": "Clopidogrel nonresponders and alternative?",
+   "back": "CYP2C19 poor metabolizers (common in Asians) → ticagrelor + aspirin"
+  },
+  {
+   "front": "Long-term aspirin + clopidogrel for stroke prevention?",
+   "back": "Not recommended — ↑bleeding, no benefit (MATCH, CHARISMA, SPS3)"
+  },
+  {
+   "front": "Aspirin mechanism?",
+   "back": "Irreversible platelet COX acetylation → ↓thromboxane A2 for platelet life (8 d)"
+  },
+  {
+   "front": "Clopidogrel adverse effects?",
+   "back": "Rash; rarely TTP"
+  },
+  {
+   "front": "Dipyridamole + aspirin efficacy and side effect?",
+   "back": "Better than aspirin (ESPS-II, ESPRIT), equal to clopidogrel (PRoFESS); headache"
+  },
+  {
+   "front": "Statin target after ischemic stroke?",
+   "back": "High-intensity (atorvastatin 80/rosuvastatin 40), LDL <70 mg/dL; PCSK9i if intolerant"
+  },
+  {
+   "front": "Antihypertensives best supported for stroke prevention?",
+   "back": "Thiazides and ACE inhibitors"
+  },
+  {
+   "front": "Warfarin for noncardioembolic or intracranial atherosclerotic stroke?",
+   "back": "No benefit over aspirin; more bleeding (WARSS, WASID)"
+  },
+  {
+   "front": "Intracranial stenosis — stent or medical therapy?",
+   "back": "Medical (DAPT, statin, BP control); stenting harmful (SAMMPRIS)"
+  },
+  {
+   "front": "NASCET result for symptomatic ≥70% stenosis?",
+   "back": "2-year stroke 26% medical vs 9% CEA (NNT ~12)"
+  },
+  {
+   "front": "Carotid endarterectomy timing and center requirement?",
+   "back": "Within 2 weeks of symptoms; perioperative morbidity/mortality ≤6%"
+  },
+  {
+   "front": "Carotid surgery harmful at what stenosis?",
+   "back": "<30% (ECST)"
+  },
+  {
+   "front": "Asymptomatic carotid stenosis surgical benefit?",
+   "back": "≥60%: ~50% RRR but ~1%/yr absolute; perioperative risk higher in women"
+  },
+  {
+   "front": "Annual stroke risk asymptomatic vs symptomatic carotid stenosis?",
+   "back": "~2%/yr vs ~13%/yr"
+  },
+  {
+   "front": "CREST stenting vs CEA?",
+   "back": "Stenting more periprocedural stroke; CEA more MI; combined outcomes equal"
+  },
+  {
+   "front": "CEA or stent for patients ≥70?",
+   "back": "CEA (less morbid than stenting)"
+  },
+  {
+   "front": "EC-IC bypass for atherosclerotic occlusion?",
+   "back": "Ineffective"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 66-year-old man develops left hemiparesis and dysarthria; he was last seen normal 2 hours ago. Noncontrast head CT shows no hemorrhage. Blood pressure is 196/112 mm Hg on repeated measurements, and he is a candidate for IV thrombolysis. What is the most appropriate next step?",
+   "options": [
+    "Withhold thrombolysis permanently because of the blood pressure",
+    "Give thrombolysis without treating the blood pressure",
+    "Lower blood pressure to below 120/80 mm Hg before thrombolysis",
+    "Lower blood pressure to ≤185/110 mm Hg, then give thrombolysis",
+    "Obtain a lipid panel and PT/PTT before any treatment"
+   ],
+   "answer": 3,
+   "explain": "BP >185/110 mm Hg must be lowered when thrombolysis is anticipated; sustained BP >185/110 despite treatment is a contraindication. (A: Not contraindicated if BP can be lowered.) (B: Sustained BP >185/110 raises hemorrhage risk.) (C: Routine lowering below thresholds can worsen outcomes.) (E: Only brain imaging and glucose are required before thrombolysis.) Source: Ch 0438, Medical Support; Table 438-1"
+  },
+  {
+   "q": "A 72-year-old woman has an acute ischemic stroke without large-vessel occlusion, last seen normal 9 hours ago. She did not receive thrombolysis. Blood pressure is 178/98 mm Hg, and she has no chest pain or end-organ damage. What is the most appropriate blood pressure management?",
+   "options": [
+    "Do not lower it acutely",
+    "IV nicardipine to a target of 140/90 mm Hg",
+    "Sublingual nifedipine",
+    "IV labetalol to reduce blood pressure by 50%",
+    "Start lisinopril and hydrochlorothiazide immediately to reach <130/80"
+   ],
+   "answer": 0,
+   "explain": "Without thrombolysis, BP is lowered only if >220/120 mm Hg or with malignant hypertension or myocardial ischemia; collateral flow is pressure dependent. (B: Below the threshold; may worsen outcomes.) (C: Abrupt lowering harms the penumbra.) (D: Excessive lowering.) (E: Permissive hypertension in the first days; long-term targets come later.) Source: Ch 0438, Medical Support"
+  },
+  {
+   "q": "A 70-year-old woman receiving IV alteplase for acute ischemic stroke becomes drowsy and develops a new headache and vomiting 40 minutes into the infusion. What is the most appropriate immediate action?",
+   "options": [
+    "Complete the infusion, then obtain CT",
+    "Give IV heparin",
+    "Stop the infusion, give cryoprecipitate and obtain emergent brain imaging",
+    "Give a second bolus of alteplase",
+    "Insert a urinary catheter"
+   ],
+   "answer": 2,
+   "explain": "For neurologic decline during thrombolysis, stop the infusion, give cryoprecipitate and reimage the brain emergently. (A: Continuing risks hemorrhage expansion.) (B: No antithrombotics for 24 h.) (D: Would worsen bleeding.) (E: Avoid urinary catheterization for ≥2 h.) Source: Ch 0438, Table 438-1"
+  },
+  {
+   "q": "A 64-year-old man awakens with right hemiparesis and aphasia; he went to bed normal 9 hours earlier. CT shows no hemorrhage, CTA shows a left M1 occlusion, and CT perfusion shows a small core with a large region of salvageable tissue. Which treatment is most appropriate?",
+   "options": [
+    "IV alteplase alone",
+    "Mechanical thrombectomy",
+    "IV heparin infusion",
+    "Aspirin and observation only",
+    "Hemicraniectomy"
+   ],
+   "answer": 1,
+   "explain": "Beyond 4.5 h, thrombolysis isn't given. For 6–24 h with favorable perfusion imaging and a large-vessel occlusion, thrombectomy improves outcome (DAWN 47% vs 13%). Onset is defined as when he went to bed. (A: Wake-up onset puts him beyond the window.) (C: Routine heparin isn't warranted.) (D: Forgoes proven benefit.) (E: For malignant edema, not reperfusion.) Source: Ch 0438, Endovascular Revascularization"
+  },
+  {
+   "q": "A 55-year-old man has a large right MCA infarct. On day 2 he becomes increasingly drowsy, with a new right pupil dilation. CT shows midline shift. Which intervention has been shown to reduce mortality by about half in this setting?",
+   "options": [
+    "Induced hypothermia",
+    "High-dose dexamethasone",
+    "Fluid restriction with hypovolemia",
+    "IV alteplase",
+    "Decompressive hemicraniectomy"
+   ],
+   "answer": 4,
+   "explain": "In pooled European trials, hemicraniectomy reduced mortality by 50% with better outcomes in survivors. Patients >60 benefit less but still significantly. (A: Unproven; adds nothing to hemicraniectomy.) (B: Not supported.) (C: Hypovolemia worsens infarction.) (D: Doesn't treat edema.) Source: Ch 0438, Medical Support"
+  },
+  {
+   "q": "A 48-year-old man has acute vertigo, vomiting and gait ataxia after a chiropractic neck adjustment 2 days ago, with left posterior neck pain. MRI shows a left cerebellar infarct. Twelve hours later he becomes lethargic. Which is the main concern requiring possible emergency surgery?",
+   "options": [
+    "Labyrinthitis",
+    "Hemorrhagic transformation from aspirin",
+    "Edema causing hydrocephalus or brainstem compression",
+    "Basilar migraine",
+    "Seizure"
+   ],
+   "answer": 2,
+   "explain": "Even small cerebellar edema can cause hydrocephalus or brainstem compression, coma and respiratory arrest. Suboccipital decompression is indicated for deterioration. Neck pain after manipulation suggests vertebral dissection. (A: A mimic; infarct is confirmed.) (B: Less likely as the main concern.) (D: Doesn't fit.) (E: Doesn't explain the course.) Source: Ch 0438, Medical Support; Artery-to-Artery Embolic Stroke"
+  },
+  {
+   "q": "A 67-year-old woman has a 25-minute episode of right arm and leg weakness that fully resolved. Blood pressure is 152/88 mm Hg, and she has diabetes. MRI shows no infarct. Which is the most appropriate antithrombotic treatment, assuming no atrial fibrillation or significant carotid stenosis?",
+   "options": [
+    "Aspirin plus clopidogrel for 21 days, then a single antiplatelet",
+    "IV alteplase",
+    "Long-term aspirin plus clopidogrel indefinitely",
+    "Warfarin with target INR 2–3",
+    "No antithrombotic therapy, because the MRI is normal"
+   ],
+   "answer": 0,
+   "explain": "After TIA or minor stroke, aspirin plus clopidogrel for the first 21 days beats aspirin alone. This TIA scores 5 on ABCD² (age, BP, weakness, 10–59 min, diabetes). (B: Resolving symptoms contraindicate thrombolysis.) (C: Long-term DAPT increases bleeding without benefit (MATCH, CHARISMA, SPS3).) (D: Warfarin isn't better than aspirin for noncardioembolic stroke.) (E: TIA is a clinical diagnosis; normal imaging doesn't exclude it.) Source: Ch 0438, Treatment: Transient Ischemic Attack; Table 438-5"
+  },
+  {
+   "q": "A 74-year-old man with hypertension and diabetes has an ischemic stroke and is found to have paroxysmal atrial fibrillation on telemetry. Creatinine is normal. What is the best long-term antithrombotic therapy?",
+   "options": [
+    "Aspirin alone, because the atrial fibrillation is paroxysmal",
+    "Aspirin plus clopidogrel",
+    "Aspirin plus extended-release dipyridamole",
+    "Apixaban",
+    "No therapy until a second stroke"
+   ],
+   "answer": 3,
+   "explain": "Paroxysmal AF carries the same stroke risk as chronic AF. With prior stroke (CHA₂DS₂-VASc ≥2), oral anticoagulation is indicated. Apixaban beat warfarin with less bleeding. (A: Inadequate; aspirin reduces AF stroke only ~21%.) (B: For patients who can't take anticoagulants.) (C: For noncardioembolic stroke.) (E: Unsafe.) Source: Ch 0438, Anticoagulation Therapy and Embolic Stroke Prevention"
+  },
+  {
+   "q": "A 69-year-old man has a left hemispheric TIA. Carotid duplex and CTA show 80% stenosis of the left internal carotid artery. The hospital's perioperative stroke and death rate for endarterectomy is 3%. What is the most appropriate management?",
+   "options": [
+    "Medical therapy alone; reassess in 1 year",
+    "Carotid endarterectomy, ideally within 2 weeks",
+    "Extracranial-to-intracranial bypass",
+    "Warfarin with target INR 2–3",
+    "Repeat duplex in 6 months"
+   ],
+   "answer": 1,
+   "explain": "Symptomatic ≥70% stenosis with perioperative risk ≤6% warrants endarterectomy (NASCET: 26% → 9% at 2 years). Benefit is greatest within 2 weeks. (A: Forgoes large benefit.) (C: Ineffective.) (D: Anticoagulation isn't standard for carotid disease.) (E: Delays needed surgery.) Source: Ch 0438, Treatment: Carotid Atherosclerosis"
+  },
+  {
+   "q": "A 58-year-old man has a minor stroke due to 80% stenosis of the left middle cerebral artery. What is the most appropriate management?",
+   "options": [
+    "Intracranial stenting",
+    "Warfarin with target INR 2–3",
+    "EC-IC bypass",
+    "Carotid endarterectomy",
+    "Aspirin plus clopidogrel, high-intensity statin and aggressive blood pressure control"
+   ],
+   "answer": 4,
+   "explain": "In SAMMPRIS, aggressive medical therapy (aspirin, clopidogrel, statin, BP control) was far safer than stenting (stroke or death 5.8% vs 14.7%). (A: Harmful.) (B: WASID: no better than aspirin, with more bleeding and deaths.) (C: Ineffective.) (D: Treats cervical carotid stenosis, not intracranial MCA.) Source: Ch 0438, Intracranial Atherosclerosis"
+  },
+  {
+   "q": "A 29-year-old woman taking oral contraceptives has 4 days of worsening headache, then a focal seizure and leg weakness. CT shows a small hemorrhagic venous infarct. MR venography shows superior sagittal sinus thrombosis. What is the most appropriate treatment?",
+   "options": [
+    "IV heparin",
+    "Withhold anticoagulation because of the hemorrhage",
+    "Aspirin alone",
+    "IV alteplase",
+    "Emergency hemicraniectomy"
+   ],
+   "answer": 0,
+   "explain": "IV heparin reduces morbidity and mortality in venous sinus thrombosis, regardless of intracranial hemorrhage. (B: Hemorrhage doesn't preclude heparin here.) (C: Inadequate acutely.) (D: Not standard.) (E: Not indicated for this presentation.) Source: Ch 0438, Less Common Causes of Stroke"
+  },
+  {
+   "q": "A 9-year-old boy with sickle cell anemia has an abnormally high middle cerebral artery velocity on routine transcranial Doppler screening. He has never had a stroke. Which intervention most reduces his stroke risk?",
+   "options": [
+    "Daily aspirin",
+    "Warfarin",
+    "Regular exchange transfusion",
+    "Carotid endarterectomy",
+    "No intervention until symptoms develop"
+   ],
+   "answer": 2,
+   "explain": "High MCA velocity on transcranial Doppler predicts stroke in sickle cell anemia. Aggressive exchange transfusion dramatically lowers the risk, which rises again if stopped. (A: Not the proven therapy.) (B: Not indicated.) (D: Irrelevant.) (E: The point of screening is prevention.) Source: Ch 0438, Less Common Causes of Stroke"
+  },
+  {
+   "q": "A 41-year-old woman with recurrent thromboses, two miscarriages and persistently positive lupus anticoagulant has an ischemic stroke. Which long-term antithrombotic therapy is preferred?",
+   "options": [
+    "Aspirin 81 mg alone",
+    "Clopidogrel",
+    "Aspirin plus extended-release dipyridamole",
+    "Warfarin with target INR 2–3",
+    "No therapy"
+   ],
+   "answer": 3,
+   "explain": "Antiphospholipid syndrome probably requires long-term anticoagulation. The authors use warfarin with target INR 2–3. (A: Inadequate for APS.) (B: Inadequate for APS.) (C: For noncardioembolic stroke.) (E: Unsafe.) Source: Ch 0438, Less Common Causes of Stroke; Anticoagulation Therapy and Noncardiogenic Stroke"
+  },
+  {
+   "q": "A 50-year-old man has a cryptogenic embolic stroke. Extensive workup, including 30-day ambulatory monitoring, is unrevealing except for a large patent foramen ovale with right-to-left shunting on bubble study. He has no DVT or thrombophilia. After neurology and cardiology consultation, which option reduces recurrent stroke compared with antiplatelet therapy alone?",
+   "options": [
+    "Warfarin indefinitely",
+    "Percutaneous PFO closure",
+    "Rivaroxaban",
+    "Carotid stenting",
+    "Intracranial stenting"
+   ],
+   "answer": 1,
+   "explain": "In cryptogenic stroke with a larger PFO, device closure reduced recurrent stroke (HR 0.41, ~1%/year absolute). (A: For PFO with DVT or hypercoagulability.) (C: Xa inhibitors failed in embolic stroke of undetermined source.) (D: No carotid lesion.) (E: Harmful and irrelevant.) Source: Ch 0438, Cardioembolic Stroke; Patent Foramen Ovale"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0440-subarachnoid-hemorrhage",
+ "name": "Subarachnoid Hemorrhage (Harrison Ch 440)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 440: Subarachnoid Hemorrhage.",
+ "chapter": "Neurology",
+ "flashcards": [
+  {
+   "front": "Most common cause of nontraumatic SAH?",
+   "back": "Ruptured saccular (berry) aneurysm"
+  },
+  {
+   "front": "Perimesencephalic SAH?",
+   "back": "Idiopathic, benign, probably venous; angiography negative"
+  },
+  {
+   "front": "Prevalence of intracranial aneurysms?",
+   "back": "~2% of adults"
+  },
+  {
+   "front": "Aneurysmal SAH mortality?",
+   "back": "~35% (one-third die before admission); >half of survivors have deficits"
+  },
+  {
+   "front": "Rebleeding risk of an untreated ruptured aneurysm?",
+   "back": "~20% in 2 weeks, 30% in the first month (peak first 7 days), then ~3%/yr; 50% mortality"
+  },
+  {
+   "front": "Proportion of aneurysms in the anterior circulation?",
+   "back": "~89% (MCA 34%, ICA 30%, ACom 12%, PCom 12%)"
+  },
+  {
+   "front": "Multiple aneurysms frequency?",
+   "back": "~20% (often mirror sites)"
+  },
+  {
+   "front": "Where do saccular aneurysms form?",
+   "back": "At bifurcations of large–medium intracranial arteries; rupture at the dome"
+  },
+  {
+   "front": "Unruptured aneurysm sites with higher rupture risk?",
+   "back": "Basilar bifurcation and PCom origin"
+  },
+  {
+   "front": "Aneurysm size that rarely bleeds?",
+   "back": "<3 mm"
+  },
+  {
+   "front": "Who may benefit from prophylactic treatment of an unruptured aneurysm?",
+   "back": "Younger patients with aneurysms >10 mm (depends on procedural risk)"
+  },
+  {
+   "front": "Giant aneurysm size, sites and rupture risk?",
+   "back": ">25 mm; terminal ICA, MCA bifurcation, basilar top; 8–10%/yr"
+  },
+  {
+   "front": "Mycotic aneurysm location and cause?",
+   "back": "Distal to the first bifurcation of circle of Willis arteries; septic emboli from endocarditis"
+  },
+  {
+   "front": "Key feature of SAH headache?",
+   "back": "Sudden onset (often with exertion); 'worst headache' with neck stiffness and vomiting"
+  },
+  {
+   "front": "Transient loss of consciousness in SAH?",
+   "back": "Nearly half — sudden ICP rise at rupture"
+  },
+  {
+   "front": "Sentinel bleed?",
+   "back": "Small aneurysmal leak; any sudden unexplained headache should be investigated"
+  },
+  {
+   "front": "Thunderclap migraine diagnosis requires?",
+   "back": "Definitive workup excluding aneurysm and other intracranial pathology first"
+  },
+  {
+   "front": "CN III palsy with dilated pupil and retro-orbital pain?",
+   "back": "Expanding PCom–ICA junction aneurysm"
+  },
+  {
+   "front": "CN VI palsy from an aneurysm suggests location?",
+   "back": "Cavernous sinus"
+  },
+  {
+   "front": "ACom aneurysm hematoma deficits?",
+   "back": "Hemiparesis, aphasia, abulia"
+  },
+  {
+   "front": "Hunt-Hess grades 3, 4, 5?",
+   "back": "3 somnolent/confused; 4 stupor with motor deficit; 5 coma, posturing or flaccid"
+  },
+  {
+   "front": "Mortality for Hunt-Hess 4–5?",
+   "back": "Up to 60%"
+  },
+  {
+   "front": "CT sensitivity for SAH?",
+   "back": ">95% within 72 h"
+  },
+  {
+   "front": "Next step if CT negative for suspected SAH?",
+   "back": "Lumbar puncture (if no mass or obstructive hydrocephalus)"
+  },
+  {
+   "front": "Xanthochromia timing?",
+   "back": "Appears 6–12 h, peaks 48 h, lasts 1–4 weeks"
+  },
+  {
+   "front": "When is LP done before imaging in suspected SAH?",
+   "back": "Only if CT is unavailable"
+  },
+  {
+   "front": "Aneurysm localization after SAH?",
+   "back": "Four-vessel catheter angiography (or CTA); can coil in the same session"
+  },
+  {
+   "front": "Modified Fisher grade 4 and vasospasm risk?",
+   "back": "Thick SAH with intraventricular blood; ~40%"
+  },
+  {
+   "front": "ECG changes in SAH?",
+   "back": "ST/T changes, deep symmetric T inversions, prolonged QRS/QT"
+  },
+  {
+   "front": "Neurogenic stunned myocardium echo pattern?",
+   "back": "Wall motion abnormalities following sympathetic nerves, apical sparing; reversible"
+  },
+  {
+   "front": "Four causes of delayed neurologic deficit after SAH?",
+   "back": "Rerupture, hydrocephalus, delayed cerebral ischemia (vasospasm), hyponatremia"
+  },
+  {
+   "front": "Acute hydrocephalus after SAH — treatment?",
+   "back": "External ventricular drain"
+  },
+  {
+   "front": "Chronic hydrocephalus after SAH — features and treatment?",
+   "back": "Gait difficulty, incontinence, impaired mentation weeks–months later; VP shunt"
+  },
+  {
+   "front": "Delayed cerebral ischemia incidence and timing?",
+   "back": "~30%; day 4–14, most often day 7"
+  },
+  {
+   "front": "Leading cause of delayed morbidity/death after SAH?",
+   "back": "Delayed cerebral ischemia (vasospasm)"
+  },
+  {
+   "front": "Vasospasm monitoring?",
+   "back": "Daily transcranial Doppler (↑velocity), CTA/CT perfusion; catheter angiography definitive"
+  },
+  {
+   "front": "Hyponatremia mechanism after SAH?",
+   "back": "Cerebral salt wasting (ANP/BNP) — natriuresis with hypovolemia"
+  },
+  {
+   "front": "Hyponatremia treatment after SAH?",
+   "back": "Normal saline + oral salt, 3% saline if needed; never fluid-restrict"
+  },
+  {
+   "front": "Why avoid fluid restriction in SAH?",
+   "back": "Hypovolemia and hypotension precipitate delayed cerebral ischemia"
+  },
+  {
+   "front": "Timing of aneurysm repair?",
+   "back": "Early — within 24 h at many centers"
+  },
+  {
+   "front": "ISAT result?",
+   "back": "Coiling: death/dependency 24% vs 31% with clipping at 1 y; slightly more rebleeding"
+  },
+  {
+   "front": "When is clipping preferred?",
+   "back": "Aneurysm not coilable, or parenchymal hematoma needs evacuation"
+  },
+  {
+   "front": "BP target before aneurysm repair (alert patient)?",
+   "back": "SBP <160 (nicardipine, clevidipine, labetalol)"
+  },
+  {
+   "front": "Stuporous SAH patient — ICP management?",
+   "back": "Emergent ventriculostomy; CPP target 60–70 mmHg"
+  },
+  {
+   "front": "Volume goal in SAH?",
+   "back": "Euvolemia; avoid hypervolemia; strictly avoid hypovolemia"
+  },
+  {
+   "front": "Antiseizure drug in SAH?",
+   "back": "Only if seizures (or high risk): levetiracetam ≤7 days; avoid phenytoin"
+  },
+  {
+   "front": "Jerking/posturing at SAH onset?",
+   "back": "Usually ICP surge, not seizure"
+  },
+  {
+   "front": "Glucocorticoids and antifibrinolytics in SAH?",
+   "back": "Neither recommended routinely"
+  },
+  {
+   "front": "Nimodipine dose and effect?",
+   "back": "60 mg PO q4h; improves outcome (neuroprotective); watch hypotension"
+  },
+  {
+   "front": "Symptomatic vasospasm treatment?",
+   "back": "Induced hypertension (phenylephrine/norepinephrine) with euvolemia"
+  },
+  {
+   "front": "Prophylactic induced hypertension?",
+   "back": "Not recommended — worse outcomes"
+  },
+  {
+   "front": "Refractory vasospasm?",
+   "back": "Balloon angioplasty (durable) or intra-arterial verapamil/nicardipine (~24 h)"
+  },
+  {
+   "front": "DVT prophylaxis in SAH?",
+   "back": "Pneumatic compression for all; SC heparin/LMWH from 1–2 days after repair"
+  },
+  {
+   "front": "Anticoagulation with an untreated ruptured aneurysm?",
+   "back": "Contraindicated"
+  },
+  {
+   "front": "DVT/PE days after clipping vs after coiling?",
+   "back": "Clipping → IVC filter; coiling → heparin"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 46-year-old woman has a sudden, severe headache that peaked within seconds while lifting weights 18 hours ago, with neck stiffness and vomiting. Neurologic examination is nonfocal. Noncontrast head CT is normal. What is the most appropriate next step?",
+   "options": [
+    "Discharge with a triptan for thunderclap migraine",
+    "MRI of the brain in 2 weeks",
+    "Lumbar puncture to look for xanthochromia",
+    "EEG",
+    "Start nimodipine and observe"
+   ],
+   "answer": 2,
+   "explain": "CT detects blood in >95% within 72 h. If CT is negative without mass or obstructive hydrocephalus, LP should look for subarachnoid blood; xanthochromia appears within 6–12 h. (A: Thunderclap migraine requires a definitive workup to exclude aneurysm first.) (B: Delays diagnosis while rebleeding risk is high.) (D: Not diagnostic.) (E: Treats a diagnosis not yet established.) Source: Ch 0440, Laboratory Evaluation and Imaging"
+  },
+  {
+   "q": "A 52-year-old man has 3 days of left retro-orbital pain and new double vision. Examination shows left ptosis, the left eye deviated down and out, and a dilated, poorly reactive left pupil. What is the most likely cause?",
+   "options": [
+    "Expanding posterior communicating–internal carotid junction aneurysm",
+    "Diabetic oculomotor mononeuropathy",
+    "Cavernous sinus aneurysm",
+    "Myasthenia gravis",
+    "Migraine with aura"
+   ],
+   "answer": 0,
+   "explain": "A third nerve palsy with pupillary dilation and pain above or behind the eye suggests an expanding aneurysm at the PCom–ICA junction. (B: Typically pupil-sparing.) (C: Causes a sixth nerve palsy.) (D: Pupils are spared.) (E: Doesn't cause a fixed CN III palsy with a dilated pupil.) Source: Ch 0440, Clinical Manifestations"
+  },
+  {
+   "q": "A 58-year-old woman with CT-confirmed aneurysmal SAH is alert, with a severe headache. Blood pressure is 186/104 mm Hg. The aneurysm will be coiled in the morning. Which blood pressure management is most appropriate?",
+   "options": [
+    "No treatment until after the aneurysm is secured",
+    "Induce hypertension to a mean arterial pressure of 120 mm Hg",
+    "Sublingual nifedipine to normalize pressure quickly",
+    "Hypotonic fluids to dilute catecholamines",
+    "IV nicardipine or labetalol to bring systolic pressure below 160 mm Hg"
+   ],
+   "answer": 4,
+   "explain": "Before repair in an alert patient, it's reasonable to lower systolic pressure below 160 mm Hg with nicardipine, clevidipine or labetalol, limiting variability while keeping perfusion. (A: Uncontrolled hypertension risks rerupture.) (B: Induced hypertension is for symptomatic vasospasm after repair, not prophylaxis.) (C: Causes uncontrolled drops.) (D: Hypotonic fluids worsen hyponatremia and edema.) Source: Ch 0440, Treatment: Subarachnoid Hemorrhage"
+  },
+  {
+   "q": "A 49-year-old woman is admitted with aneurysmal SAH, which was coiled on day 1. Which medication improves outcomes by reducing delayed cerebral ischemia?",
+   "options": [
+    "Dexamethasone",
+    "Oral nimodipine 60 mg every 4 hours",
+    "Tranexamic acid",
+    "Phenytoin",
+    "IV verapamil infusion for 21 days"
+   ],
+   "answer": 1,
+   "explain": "Nimodipine 60 mg PO every 4 h improves outcome, likely by preventing ischemic injury rather than vasospasm itself. Watch for hypotension. (A: Not recommended routinely.) (C: Antifibrinolytics increase DCI and DVT without functional benefit.) (D: Phenytoin worsens outcomes in SAH.) (E: Intra-arterial verapamil is a short-lived rescue therapy, not prophylaxis.) Source: Ch 0440, Treatment: Subarachnoid Hemorrhage"
+  },
+  {
+   "q": "On day 7 after aneurysmal SAH (aneurysm coiled on day 1), a 55-year-old man becomes confused and develops new left arm weakness. CT shows no new hemorrhage or hydrocephalus. Transcranial Doppler shows markedly elevated right MCA velocities. What is the most appropriate initial treatment?",
+   "options": [
+    "Fluid restriction",
+    "Lower blood pressure to systolic <120 mm Hg",
+    "IV alteplase",
+    "Induced hypertension with a vasopressor such as phenylephrine, keeping him euvolemic",
+    "Emergency craniotomy"
+   ],
+   "answer": 3,
+   "explain": "Symptomatic vasospasm (day 4–14, peak day 7) is treated by raising perfusion pressure: euvolemia plus vasopressors (phenylephrine or norepinephrine), with close monitoring. Angioplasty is for refractory cases. (A: Hypovolemia precipitates ischemia.) (B: Lowering pressure worsens ischemia.) (C: Not indicated.) (E: Not the treatment for vasospasm.) Source: Ch 0440, Delayed Cerebral Ischemia"
+  },
+  {
+   "q": "On day 5 after aneurysmal SAH, a 61-year-old woman's serum sodium falls from 138 to 126 mEq/L. She has high urine output, rising BUN and orthostatic tachycardia. What is the most appropriate management?",
+   "options": [
+    "Isotonic saline with oral salt, adding hypertonic saline if needed",
+    "Free-water restriction to 800 mL/day",
+    "Furosemide",
+    "Demeclocycline",
+    "Rapid correction to 140 mEq/L within 6 hours"
+   ],
+   "answer": 0,
+   "explain": "Cerebral salt wasting causes natriuresis and volume depletion. Treat with normal saline and oral salt, adding 3% saline if needed. Fluid restriction risks ischemia. (B: Contraindicated; hypovolemia precipitates delayed cerebral ischemia.) (C: Worsens volume depletion.) (D: For SIADH, and worsens volume status here.) (E: Risks osmotic demyelination.) Source: Ch 0440, Hyponatremia; Treatment"
+  },
+  {
+   "q": "On day 2 after aneurysmal SAH, a 44-year-old man becomes increasingly stuporous. His aneurysm was coiled, and there is no new bleeding on CT, but the lateral and third ventricles are enlarged. What is the most appropriate treatment?",
+   "options": [
+    "Mannitol only",
+    "Immediate ventriculoperitoneal shunt",
+    "External ventricular drain",
+    "Lumbar puncture repeated daily",
+    "High-dose glucocorticoids"
+   ],
+   "answer": 2,
+   "explain": "Acute hydrocephalus causing stupor or coma is treated with an external ventricular drain. A shunt is for chronic hydrocephalus. (A: Doesn't relieve obstructive hydrocephalus.) (B: Reserved for chronic hydrocephalus.) (D: Not appropriate for an acutely stuporous patient with enlarged ventricles.) (E: Not recommended.) Source: Ch 0440, Delayed Neurologic Deficits"
+  },
+  {
+   "q": "A 50-year-old woman with SAH from a ruptured basilar tip aneurysm is awaiting endovascular repair. She had a brief tonic posturing episode at the moment of headache onset, and has had no seizures since. Which antiseizure strategy is most appropriate?",
+   "options": [
+    "Phenytoin load and maintenance for 6 months",
+    "Valproate for 3 months",
+    "Phenytoin prophylaxis for 7 days",
+    "Lifelong levetiracetam",
+    "No routine long-term antiseizure drug; if a drug is used, choose one such as levetiracetam for ≤7 days"
+   ],
+   "answer": 4,
+   "explain": "Jerking and posturing at the moment of rupture usually reflect the sudden ICP rise, not seizures. If an antiseizure drug is used, give levetiracetam for ≤7 days. (A: Phenytoin increases morbidity and mortality; the duration is too long.) (B: Duration not supported.) (C: Phenytoin should be avoided.) (D: Not indicated.) Source: Ch 0440, Treatment: Subarachnoid Hemorrhage"
+  },
+  {
+   "q": "A 57-year-old man with aneurysmal SAH has diffuse T-wave inversions, a prolonged QT interval and a mildly elevated troponin. Echocardiography shows regional wall motion abnormalities with apical sparing that do not follow a coronary distribution. What is the most likely explanation?",
+   "options": [
+    "Acute anterior STEMI requiring emergency catheterization",
+    "Catecholamine-mediated neurogenic myocardial injury",
+    "Hypertrophic cardiomyopathy",
+    "Pulmonary embolism",
+    "Pericarditis"
+   ],
+   "answer": 1,
+   "explain": "SAH causes catecholamine-mediated myocardial injury: ECG changes, troponin leak, and wall motion abnormalities that follow sympathetic nerves with apical sparing. It is reversible. (A: The pattern doesn't follow a coronary distribution.) (C: Doesn't fit.) (D: Doesn't explain the echo pattern.) (E: Doesn't fit.) Source: Ch 0440, Laboratory Evaluation and Imaging"
+  },
+  {
+   "q": "Two days after surgical clipping of a ruptured MCA aneurysm, a 63-year-old woman develops a proximal DVT. What is the most appropriate management?",
+   "options": [
+    "Full-dose IV heparin immediately",
+    "Warfarin with target INR 2–3",
+    "Observation without treatment",
+    "Inferior vena cava filter",
+    "Alteplase"
+   ],
+   "answer": 3,
+   "explain": "Systemic anticoagulation is a relative contraindication for several days after craniotomy. Early DVT/PE after clipping is managed with an IVC filter; after coiling, heparin is preferred. (A: Risky in the first days after craniotomy.) (B: Same concern.) (C: A proximal DVT needs management to prevent PE.) (E: Contraindicated.) Source: Ch 0440, Treatment: Subarachnoid Hemorrhage"
+  }
+ ]
+},
 ];
