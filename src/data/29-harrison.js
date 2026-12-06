@@ -51114,4 +51114,2590 @@ const HARRISON_TOPICS = [
   }
  ]
 },
+{
+ "id": "harrison-ch0463-psychiatric-disorders",
+ "name": "Psychiatric Disorders (Harrison Ch 463)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 463: Psychiatric Disorders.",
+ "chapter": "Psychiatry",
+ "flashcards": [
+  {
+   "front": "When to refer to psychiatry from primary care?",
+   "back": "Psychosis, mania, severe depression/anxiety, PTSD, suicidal/homicidal ideation, first-line failure"
+  },
+  {
+   "front": "Proportion of anxiety with a medical cause?",
+   "back": "~One-third"
+  },
+  {
+   "front": "Panic attack time course?",
+   "back": "Peaks within 10 min, resolves within ~1 h; may wake from sleep"
+  },
+  {
+   "front": "Panic disorder duration criterion?",
+   "back": "≥1 month of worry about attacks or behavior change"
+  },
+  {
+   "front": "Medical mimics of panic disorder?",
+   "back": "Pheochromocytoma, thyrotoxicosis, hypoglycemia, arrhythmia, mitral valve prolapse"
+  },
+  {
+   "front": "Agoraphobia?",
+   "back": "Fear of places where escape is difficult; progressive restriction; often unreported"
+  },
+  {
+   "front": "Depression comorbidity in panic disorder?",
+   "back": "~75% develop major depression"
+  },
+  {
+   "front": "First-line drug for panic disorder and starting dose?",
+   "back": "SSRI at 1/3–1/2 usual antidepressant dose"
+  },
+  {
+   "front": "Role of benzodiazepines in panic disorder?",
+   "back": "Early and sporadic relief (alprazolam, clonazepam)"
+  },
+  {
+   "front": "Duration of panic disorder drug treatment after response?",
+   "back": "1–2 years"
+  },
+  {
+   "front": "GAD criteria?",
+   "back": "Excessive worry ≥6 months + ≥3 of restlessness, fatigue, poor concentration, irritability, muscle tension, sleep problems"
+  },
+  {
+   "front": "GAD comorbidity?",
+   "back": ">80% have depression, dysthymia or social phobia"
+  },
+  {
+   "front": "Preferred long-term GAD treatment?",
+   "back": "SSRI/SNRI (escitalopram, paroxetine, duloxetine, venlafaxine)"
+  },
+  {
+   "front": "Max usual benzodiazepine course?",
+   "back": "4–6 weeks (tolerance, dependence)"
+  },
+  {
+   "front": "Benzodiazepines safe in liver disease?",
+   "back": "Lorazepam, oxazepam (glucuronide conjugation)"
+  },
+  {
+   "front": "Benzodiazepine with highest abuse potential profile?",
+   "back": "Rapidly absorbed lipophilic agents (diazepam)"
+  },
+  {
+   "front": "Short-acting benzodiazepine problems?",
+   "back": "Interdose anxiety, early-morning insomnia, rebound, hard to taper"
+  },
+  {
+   "front": "Benzodiazepine taper?",
+   "back": "~10% every 1–2 weeks over 6–12 weeks; switch to long-acting if needed"
+  },
+  {
+   "front": "Benzodiazepine withdrawal features?",
+   "back": "Anxiety, depression, diaphoresis, autonomic arousal, rarely seizures"
+  },
+  {
+   "front": "Buspirone features?",
+   "back": "5-HT1A partial agonist; nonsedating, no dependence; weeks to work; tid"
+  },
+  {
+   "front": "Buspirone niche?",
+   "back": "Anxiety/agitation in dementia or head injury"
+  },
+  {
+   "front": "Triazolam risk in elderly?",
+   "back": "Confusion and delirium"
+  },
+  {
+   "front": "Performance anxiety treatment?",
+   "back": "Propranolol 20–40 mg 2 h before"
+  },
+  {
+   "front": "Social anxiety disorder drugs?",
+   "back": "Paroxetine, sertraline, fluvoxamine CR, venlafaxine XR; MAOIs"
+  },
+  {
+   "front": "Why add CBT to phobia drug treatment?",
+   "back": "Relapse high with medication alone"
+  },
+  {
+   "front": "PTSD symptom clusters?",
+   "back": "Intrusion, avoidance, negative cognition/mood, arousal; >1 month"
+  },
+  {
+   "front": "FDA-approved PTSD drugs?",
+   "back": "Sertraline, paroxetine"
+  },
+  {
+   "front": "Most effective PTSD psychotherapies?",
+   "back": "Trauma-focused CBT, EMDR, prolonged exposure"
+  },
+  {
+   "front": "Debriefing after trauma?",
+   "back": "Doesn't prevent PTSD; may worsen symptoms"
+  },
+  {
+   "front": "Drugs to avoid in early aftermath of trauma?",
+   "back": "Benzodiazepines and SSRIs"
+  },
+  {
+   "front": "OCD time criterion and clues?",
+   "back": ">1 h/day; chafed red hands, patchy hair loss"
+  },
+  {
+   "front": "OCD neuroanatomy?",
+   "back": "Orbitofrontal cortex, caudate, globus pallidus"
+  },
+  {
+   "front": "OCD first-line drugs?",
+   "back": "SSRIs (as effective as clomipramine, better tolerated)"
+  },
+  {
+   "front": "OCD psychotherapy?",
+   "back": "Exposure and response prevention"
+  },
+  {
+   "front": "Drug classes commonly causing depression?",
+   "back": "Antihypertensives, lipid-lowering, antiarrhythmics, glucocorticoids"
+  },
+  {
+   "front": "Antidepressant contraindicated with bundle branch block?",
+   "back": "TCAs"
+  },
+  {
+   "front": "First-line antidepressant in cardiac patients?",
+   "back": "SSRIs"
+  },
+  {
+   "front": "Cancers with highest depression rates?",
+   "back": "Pancreas and oropharynx (40–50%)"
+  },
+  {
+   "front": "Antidepressants with glucose effects?",
+   "back": "MAOIs → hypoglycemia; TCAs → hyperglycemia"
+  },
+  {
+   "front": "Antidepressant for depression with chronic pain?",
+   "back": "SNRI (duloxetine, levomilnacipran)"
+  },
+  {
+   "front": "Major depressive episode criteria?",
+   "back": "≥5 symptoms ≥2 weeks including depressed mood or anhedonia"
+  },
+  {
+   "front": "Grief vs major depression?",
+   "back": "Grief: waves of loss, self-esteem preserved; MDE: pervasive mood, worthlessness"
+  },
+  {
+   "front": "Depression secondary to medical illness/substances?",
+   "back": "10–15%"
+  },
+  {
+   "front": "Suicide risk factors in depression?",
+   "back": "Prior attempts, hopelessness, medical illness, substance abuse, isolation"
+  },
+  {
+   "front": "Symptoms raising near-term suicide risk?",
+   "back": "Anxiety, panic, agitation"
+  },
+  {
+   "front": "Depression suicide rate and physician contact?",
+   "back": "4–5%; most saw a physician within 1 month"
+  },
+  {
+   "front": "Persistent depressive disorder?",
+   "back": "≥2 years of milder chronic depressive symptoms"
+  },
+  {
+   "front": "Best predictor of depression recurrence?",
+   "back": "Number of prior episodes"
+  },
+  {
+   "front": "Seasonal affective disorder features?",
+   "back": "Women; anergy, hypersomnia, weight gain, carbohydrate craving; light therapy"
+  },
+  {
+   "front": "Sleep findings in depression?",
+   "back": "↓REM latency, ↑REM density, ↓slow-wave sleep"
+  },
+  {
+   "front": "Neuroendocrine findings in depression?",
+   "back": "↑cortisol/CRH, dexamethasone nonsuppression, blunted TSH response to TRH"
+  },
+  {
+   "front": "Antidepressant response rate?",
+   "back": "60–70% respond to any drug at adequate dose for 6–8 weeks"
+  },
+  {
+   "front": "When to judge antidepressant response?",
+   "back": "~6 weeks at target dose (~2 months overall)"
+  },
+  {
+   "front": "Duration after depression remission?",
+   "back": "≥6–9 months; indefinite if ≥2 episodes"
+  },
+  {
+   "front": "Augmentation options in resistant depression?",
+   "back": "Lithium, thyroid hormone, atypical antipsychotics (aripiprazole, quetiapine XR, brexpiprazole)"
+  },
+  {
+   "front": "TCA overdose risk and prescribing?",
+   "back": "Lethal (~2 g; desipramine highest); prescribe ≤10-day supply if suicidal"
+  },
+  {
+   "front": "TCA best tolerated in elderly?",
+   "back": "Nortriptyline"
+  },
+  {
+   "front": "SSRI side effects?",
+   "back": "GI upset, insomnia, sexual dysfunction, akathisia"
+  },
+  {
+   "front": "SSRI sexual dysfunction remedies?",
+   "back": "Dose ↓, drug holiday, bupropion, amantadine, bethanechol, buspirone"
+  },
+  {
+   "front": "Fluoxetine half-life implication?",
+   "back": "~7 days with metabolite; 5 weeks to steady state/washout"
+  },
+  {
+   "front": "SSRI with most withdrawal symptoms?",
+   "back": "Paroxetine"
+  },
+  {
+   "front": "SSRI with fewest drug interactions?",
+   "back": "Sertraline (escitalopram minimal P450)"
+  },
+  {
+   "front": "SSRIs inhibiting CYP2D6?",
+   "back": "Fluoxetine, paroxetine (↑type 1C antiarrhythmics)"
+  },
+  {
+   "front": "Serotonin syndrome features?",
+   "back": "Myoclonus, agitation, cramping, hyperpyrexia, hypertension"
+  },
+  {
+   "front": "Absolute antidepressant contraindication?",
+   "back": "SSRI + MAOI"
+  },
+  {
+   "front": "Bupropion profile?",
+   "back": "No sexual/sedating/anticholinergic effects; lowers seizure threshold"
+  },
+  {
+   "front": "Venlafaxine monitoring?",
+   "back": "Diastolic blood pressure"
+  },
+  {
+   "front": "Mirtazapine side effects?",
+   "back": "Sedation, weight gain"
+  },
+  {
+   "front": "Trazodone rare side effect?",
+   "back": "Priapism"
+  },
+  {
+   "front": "MAOI niche and risk?",
+   "back": "Atypical depression; tyramine hypertensive crisis"
+  },
+  {
+   "front": "ECT indications?",
+   "back": "Treatment-resistant and psychotic (delusional) depression"
+  },
+  {
+   "front": "Rapid-acting antidepressant reducing suicidality?",
+   "back": "Ketamine / intranasal esketamine"
+  },
+  {
+   "front": "Postpartum depression neurosteroids?",
+   "back": "Brexanolone (IV 60 h), zuranolone (oral)"
+  },
+  {
+   "front": "Manic episode duration?",
+   "back": "≥1 week (any duration if hospitalized)"
+  },
+  {
+   "front": "Hypomania criteria?",
+   "back": "≥4 days; no marked impairment, psychosis or hospitalization"
+  },
+  {
+   "front": "Bipolar II?",
+   "back": "Hypomania + major depression"
+  },
+  {
+   "front": "Cyclothymia?",
+   "back": "≥2 years of subthreshold hypomanic and depressive periods"
+  },
+  {
+   "front": "Rapid cycling?",
+   "back": "≥4 episodes/year; women; thyroid or antidepressant-related"
+  },
+  {
+   "front": "Clues to bipolarity in a depressed patient?",
+   "back": "Childhood onset, antidepressant failures, atypical features, irritability/impulsivity"
+  },
+  {
+   "front": "Secondary causes of mania?",
+   "back": "Stimulants, hyperthyroidism, AIDS, Huntington's, Wilson's, FTD, stroke"
+  },
+  {
+   "front": "Lithium target level?",
+   "back": "0.8–1.2 meq/L"
+  },
+  {
+   "front": "Drugs raising lithium levels?",
+   "back": "Thiazides, tetracyclines, NSAIDs"
+  },
+  {
+   "front": "Lithium common side effects?",
+   "back": "GI, fine tremor, polyuria/thirst, weight gain, acne, hypothyroidism"
+  },
+  {
+   "front": "Lithium toxicity signs?",
+   "back": "Coarse tremor, ataxia, dysarthria, confusion"
+  },
+  {
+   "front": "Unique lithium benefit?",
+   "back": "Reduces suicide risk (level ≥0.8 meq/L)"
+  },
+  {
+   "front": "Mood stabilizer for rapid cycling or mixed mania?",
+   "back": "Valproate"
+  },
+  {
+   "front": "Valproate serious toxicities?",
+   "back": "Hepatotoxicity, pancreatitis, SJS"
+  },
+  {
+   "front": "Carbamazepine serious toxicities?",
+   "back": "Hyponatremia, agranulocytosis, SJS"
+  },
+  {
+   "front": "Lamotrigine key risk?",
+   "back": "Stevens-Johnson syndrome"
+  },
+  {
+   "front": "Approved drugs for bipolar depression?",
+   "back": "Lurasidone, olanzapine-fluoxetine, quetiapine"
+  },
+  {
+   "front": "Antidepressants in bipolar maintenance?",
+   "back": "Avoid — mania switch and cycle acceleration"
+  },
+  {
+   "front": "Factitious disorder vs malingering?",
+   "back": "Factitious: sick role gratification; malingering: external reward"
+  },
+  {
+   "front": "Common factitious presentations?",
+   "back": "Diarrhea, FUO, GI bleeding, hematuria, seizures, hypoglycemia"
+  },
+  {
+   "front": "Somatic symptom disorder management?",
+   "back": "Regular brief scheduled visits; avoid tests/surgery; don't confront"
+  },
+  {
+   "front": "ARFID vs anorexia?",
+   "back": "ARFID lacks fear of weight gain and body image distortion"
+  },
+  {
+   "front": "Anorexia labs?",
+   "back": "Leukopenia, ↑BUN; hypokalemic metabolic alkalosis if purging"
+  },
+  {
+   "front": "Anorexia exam findings?",
+   "back": "Lanugo, hypotension, hypothermia, bradycardia, amenorrhea"
+  },
+  {
+   "front": "Anorexia treatment?",
+   "back": "Eating-disorder CBT/MANTRA; no proven drug; gain 0.5–1 lb/week"
+  },
+  {
+   "front": "Why slow weight gain in anorexia?",
+   "back": "Prevent refeeding syndrome"
+  },
+  {
+   "front": "Bulimia nervosa criteria and weight?",
+   "back": "Binge + compensation ≥1/week for 3 months; normal or overweight"
+  },
+  {
+   "front": "Bulimia exam findings?",
+   "back": "Dental erosion, parotid enlargement"
+  },
+  {
+   "front": "Bulimia treatment?",
+   "back": "SSRI + CBT/interpersonal therapy"
+  },
+  {
+   "front": "Binge-eating disorder vs bulimia?",
+   "back": "No compensatory behaviors; better prognosis"
+  },
+  {
+   "front": "Personality disorder clusters?",
+   "back": "A odd (paranoid, schizoid, schizotypal); B dramatic (antisocial, borderline, histrionic, narcissistic); C anxious (avoidant, dependent, OCPD)"
+  },
+  {
+   "front": "Evidence-based therapy for personality disorders?",
+   "back": "Dialectical behavior therapy"
+  },
+  {
+   "front": "Schizophrenia duration criteria?",
+   "back": "≥2 symptoms for 1 month; continuous signs ≥6 months"
+  },
+  {
+   "front": "Schizophreniform vs brief psychotic disorder?",
+   "back": "Schizophreniform: <6 months; brief psychotic: <1 month"
+  },
+  {
+   "front": "Schizoaffective disorder?",
+   "back": "Schizophrenia symptoms + independent mood episodes"
+  },
+  {
+   "front": "Schizophrenia prognostic determinant?",
+   "back": "Response to antipsychotics (negative symptoms → poor)"
+  },
+  {
+   "front": "Schizophrenia suicide rate?",
+   "back": "~10%"
+  },
+  {
+   "front": "Schizophrenia risk if both parents affected?",
+   "back": "40% (MZ twin 50%)"
+  },
+  {
+   "front": "Antipsychotic first-episode response?",
+   "back": "~70%; full remission 6–8 weeks"
+  },
+  {
+   "front": "High vs low potency antipsychotic side effects?",
+   "back": "High: EPS; low: sedation, anticholinergic, orthostasis"
+  },
+  {
+   "front": "Clozapine indication and benefits?",
+   "back": "Treatment-resistant schizophrenia; reduces suicide; no prolactin rise"
+  },
+  {
+   "front": "Clozapine serious toxicities?",
+   "back": "Agranulocytosis (~1%), seizures (~10%)"
+  },
+  {
+   "front": "Antipsychotics with most metabolic effects?",
+   "back": "Clozapine, olanzapine, quetiapine"
+  },
+  {
+   "front": "Antipsychotic with QT prolongation, minimal weight gain?",
+   "back": "Ziprasidone"
+  },
+  {
+   "front": "Relapse after stopping antipsychotics?",
+   "back": "60% within 6 months"
+  },
+  {
+   "front": "Antipsychotic nonadherence option?",
+   "back": "Long-acting injectable"
+  },
+  {
+   "front": "Treatment of antipsychotic parkinsonism and akathisia?",
+   "back": "Benztropine/trihexyphenidyl; beta-blocker for akathisia"
+  },
+  {
+   "front": "Neuroleptic malignant syndrome?",
+   "back": "Hyperthermia, autonomic instability, rigidity, ↑CK"
+  },
+  {
+   "front": "Tardive dyskinesia features and treatment?",
+   "back": "Buccolinguomasticatory movements; valbenazine (VMAT2 inhibitor)"
+  },
+  {
+   "front": "First obligation when abuse is discovered?",
+   "back": "Ensure safety — safety plan, stop perpetrator, resources"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 26-year-old woman has recurrent sudden episodes of palpitations, sweating, trembling and fear of dying that peak within minutes. She worries constantly about the next attack. Thyroid function and ECG are normal. She wants long-term treatment. What is the most appropriate initial regimen?",
+   "options": [
+    "Sertraline 25 mg daily, started below the usual antidepressant dose",
+    "Sertraline 200 mg daily from the start",
+    "Propranolol 20 mg before stressful events only",
+    "Daily alprazolam as sole long-term therapy",
+    "Haloperidol"
+   ],
+   "answer": 0,
+   "explain": "SSRIs are the cornerstone of panic disorder treatment and should start at one-third to one-half of the usual antidepressant dose (e.g., sertraline 25–50 mg). (B: Panic patients are sensitive to activation.) (C: For performance anxiety.) (D: Benzodiazepines are useful early, not as sole chronic therapy.) (E: Not indicated.) Source: Ch 0463, Treatment: Panic Disorder"
+  },
+  {
+   "q": "A 32-year-old woman has 3 months of episodic anxiety, tremor, palpitations and weight loss. She has no psychiatric history. Before diagnosing an anxiety disorder, which test is most important?",
+   "options": [
+    "Polysomnography",
+    "Thyroid function tests",
+    "Brain MRI",
+    "Electroencephalogram",
+    "Serum lithium level"
+   ],
+   "answer": 1,
+   "explain": "About one-third of patients presenting with anxiety have a medical cause. Thyrotoxicosis must be excluded. (A: Not relevant.) (C: Not indicated.) (D: Not indicated.) (E: Not relevant.) Source: Ch 0463, Anxiety Disorders"
+  },
+  {
+   "q": "A 35-year-old man has 1 year of excessive worry about work, finances and his children's health on most days. He has muscle tension, irritability, poor concentration and difficulty sleeping. He has no panic attacks. Which treatment is preferred for long-term management?",
+   "options": [
+    "Long-term diazepam",
+    "Propranolol before events",
+    "Escitalopram",
+    "Haloperidol",
+    "Methylphenidate"
+   ],
+   "answer": 2,
+   "explain": "GAD (excessive worry for ≥6 months with ≥3 associated symptoms) is treated with escitalopram, paroxetine, duloxetine or venlafaxine, which may be preferable to benzodiazepines for chronic anxiety. (A: Tolerance and dependence; limit to 4–6 weeks.) (B: For performance anxiety.) (D: Not indicated.) (E: Not indicated.) Source: Ch 0463, Treatment: Generalized Anxiety Disorder"
+  },
+  {
+   "q": "A 60-year-old man with alcohol-related cirrhosis needs a short course of a benzodiazepine for severe anxiety. Which agent is least likely to accumulate?",
+   "options": [
+    "Diazepam",
+    "Chlordiazepoxide",
+    "Flurazepam",
+    "Clonazepam",
+    "Lorazepam"
+   ],
+   "answer": 4,
+   "explain": "Lorazepam and oxazepam are metabolized by conjugation rather than oxidation, so they don't accumulate in hepatic impairment. (A: Long-acting, with active metabolites.) (B: Same.) (C: Same.) (D: Long-acting.) Source: Ch 0463, Treatment: Generalized Anxiety Disorder"
+  },
+  {
+   "q": "A 29-year-old violinist has tremor, palpitations and sweating only when performing in public. She is otherwise well. What is the most appropriate treatment?",
+   "options": [
+    "Propranolol 20–40 mg about 2 hours before performances",
+    "Daily clozapine",
+    "Lithium",
+    "Phenelzine",
+    "Haloperidol before performances"
+   ],
+   "answer": 0,
+   "explain": "Beta-blockers such as propranolol 20–40 mg 2 hours before the event are particularly effective for performance anxiety. (B: Not indicated.) (C: Not indicated.) (D: For generalized social phobia.) (E: Not indicated.) Source: Ch 0463, Treatment: Phobic Disorders"
+  },
+  {
+   "q": "A 41-year-old firefighter has 4 months of nightmares and flashbacks of a fatal fire, avoidance of the fire station, hypervigilance and an exaggerated startle response. Which management is most appropriate?",
+   "options": [
+    "Psychological debriefing alone",
+    "Sertraline with trauma-focused cognitive-behavioral therapy",
+    "Long-term alprazolam as primary therapy",
+    "Haloperidol",
+    "No treatment; symptoms resolve spontaneously"
+   ],
+   "answer": 1,
+   "explain": "PTSD (intrusion, avoidance, arousal for >1 month) responds to SSRIs (sertraline and paroxetine are FDA-approved) and trauma-focused CBT, EMDR or prolonged exposure. (A: Doesn't prevent PTSD and may worsen it.) (C: Not appropriate as primary therapy.) (D: Not indicated.) (E: PTSD is chronic and recurrent.) Source: Ch 0463, Treatment: Stress Disorders"
+  },
+  {
+   "q": "A 24-year-old woman spends 3 hours daily washing her hands because of fear of contamination. Her hands are chafed and red. Which pharmacotherapy is first-line with the most favorable side-effect profile?",
+   "options": [
+    "Clomipramine",
+    "Alprazolam",
+    "Fluoxetine",
+    "Bupropion",
+    "Lithium"
+   ],
+   "answer": 2,
+   "explain": "In OCD, fluoxetine, fluvoxamine, paroxetine and sertraline are as effective as clomipramine with a more benign side-effect profile. (A: Poorly tolerated.) (B: Not first-line.) (D: Not approved for OCD.) (E: Not indicated.) Source: Ch 0463, Treatment: Obsessive-Compulsive Disorder"
+  },
+  {
+   "q": "A 52-year-old man with treatment-resistant depression takes phenelzine. A covering physician plans to switch him to fluoxetine the next day. What is the main concern?",
+   "options": [
+    "Hypoglycemia",
+    "Agranulocytosis",
+    "Tardive dyskinesia",
+    "Serotonin syndrome",
+    "Hypothyroidism"
+   ],
+   "answer": 3,
+   "explain": "MAOIs combined with SSRIs cause serotonin syndrome, an absolute contraindication. (A: Not the main concern.) (B: Clozapine/carbamazepine.) (C: Antipsychotics.) (E: Lithium.) Source: Ch 0463, Table 463-3"
+  },
+  {
+   "q": "A 64-year-old man develops major depression 2 months after a myocardial infarction. His ECG shows left bundle branch block. Which antidepressant is most appropriate?",
+   "options": [
+    "Sertraline",
+    "Amitriptyline",
+    "Imipramine",
+    "Desipramine",
+    "Nortriptyline"
+   ],
+   "answer": 0,
+   "explain": "TCAs are contraindicated in bundle branch block. SSRIs don't cause ECG changes and are reasonable first-line drugs in cardiac patients. (B: TCA.) (C: TCA.) (D: TCA.) (E: TCA.) Source: Ch 0463, Depression in Association with Medical Illness"
+  },
+  {
+   "q": "A 30-year-old woman with her first major depressive episode reaches remission after 8 weeks of escitalopram. She asks how long to continue. What is the best advice?",
+   "options": [
+    "Stop now that she is in remission",
+    "Taper over 2 weeks",
+    "Continue for at least 6–9 months",
+    "Continue for 2 weeks",
+    "Lifelong treatment is mandatory after a first episode"
+   ],
+   "answer": 2,
+   "explain": "Drug treatment should continue for at least 6–9 months to prevent relapse. Indefinite maintenance is considered after two or more episodes. (A: Relapse risk.) (B: Relapse risk.) (D: Relapse risk.) (E: Considered after ≥2 episodes, not mandatory after one.) Source: Ch 0463, Treatment: Depressive Disorders"
+  },
+  {
+   "q": "A 45-year-old woman with bipolar I disorder has a stable lithium level of 0.9 meq/L. Her primary care physician starts hydrochlorothiazide for hypertension. Two weeks later she has coarse tremor, ataxia and slurred speech. What is the most likely explanation?",
+   "options": [
+    "Thiazide-induced hyponatremia only",
+    "Lithium toxicity from thiazide-induced rise in lithium level",
+    "Hypothyroidism from lithium",
+    "Stroke",
+    "Neuroleptic malignant syndrome"
+   ],
+   "answer": 1,
+   "explain": "Thiazides raise lithium levels. Coarse tremor, ataxia and dysarthria are signs of lithium neurotoxicity. (A: Doesn't explain the neurotoxicity.) (C: Causes slowing, not ataxia.) (D: Less likely.) (E: Requires an antipsychotic.) Source: Ch 0463, Table 463-9"
+  },
+  {
+   "q": "A 33-year-old woman with bipolar disorder has had five mood episodes in the past year, several with mixed dysphoric features. Which mood stabilizer may be more effective than lithium for her?",
+   "options": [
+    "Fluoxetine",
+    "Bupropion",
+    "Haloperidol",
+    "Buspirone",
+    "Valproic acid"
+   ],
+   "answer": 4,
+   "explain": "Valproic acid may be more effective than lithium in rapid cycling (≥4 episodes/year) and mixed or dysphoric mania. (A: Antidepressants can accelerate cycling.) (B: Same.) (C: Not a maintenance mood stabilizer.) (D: Not a mood stabilizer.) Source: Ch 0463, Treatment: Bipolar Disorder"
+  },
+  {
+   "q": "A 28-year-old man with schizophrenia has had persistent hallucinations and delusions despite adequate trials of risperidone and olanzapine. He has made two suicide attempts. Clozapine is planned. What monitoring is required?",
+   "options": [
+    "Monthly lithium levels",
+    "Serial thyroid function tests",
+    "Weekly liver biopsy",
+    "Regular white blood cell counts",
+    "Serum prolactin every week"
+   ],
+   "answer": 3,
+   "explain": "Clozapine, for treatment-resistant schizophrenia and with superior suicide prevention, causes agranulocytosis in about 1%. Regular WBC monitoring is required. (A: Not relevant.) (B: Not relevant.) (C: Absurd.) (E: Clozapine doesn't raise prolactin.) Source: Ch 0463, Treatment: Schizophrenia"
+  },
+  {
+   "q": "A 63-year-old woman treated with haloperidol for 10 years develops repetitive lip smacking, tongue protrusion and chewing movements. What treatment is approved for this condition?",
+   "options": [
+    "Benztropine",
+    "Increasing haloperidol",
+    "Propranolol",
+    "Dantrolene",
+    "Valbenazine"
+   ],
+   "answer": 4,
+   "explain": "Tardive dyskinesia (buccolinguomasticatory movements after long-term antipsychotics) can be treated with valbenazine, a VMAT2 inhibitor. (A: For parkinsonism and dystonia.) (B: Worsens long-term risk.) (C: For akathisia.) (D: For NMS.) Source: Ch 0463, Treatment: Schizophrenia"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0464-alcohol-and-alcohol-use-disorders",
+ "name": "Alcohol and Alcohol Use Disorders (Harrison Ch 464)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 464: Alcohol and Alcohol Use Disorders.",
+ "chapter": "Psychiatry",
+ "flashcards": [
+  {
+   "front": "SBIRT?",
+   "back": "Screening, brief intervention, referral to treatment"
+  },
+  {
+   "front": "Standard drink?",
+   "back": "10–12 g ethanol: 12 oz beer, 4 oz wine, 1.5 oz 80-proof spirit"
+  },
+  {
+   "front": "BAC from one drink?",
+   "back": "~0.02 g/dL"
+  },
+  {
+   "front": "AUD effect on life span?",
+   "back": "Shortened ~10 years"
+  },
+  {
+   "front": "Main site of alcohol absorption?",
+   "back": "Proximal small intestine"
+  },
+  {
+   "front": "Alcohol metabolism pathway?",
+   "back": "ADH → acetaldehyde → ALDH → acetate; MEOS at high levels"
+  },
+  {
+   "front": "Acute vs chronic alcohol receptor effects?",
+   "back": "Acute ↑GABA-A, ↓NMDA; withdrawal ↓GABA, ↑NMDA"
+  },
+  {
+   "front": "Alcohol-induced hypoglycemia?",
+   "back": "Fasting heavy drinking → hypoglycemia in 6–36 h (↓gluconeogenesis)"
+  },
+  {
+   "front": "Alcoholic ketoacidosis labs?",
+   "back": "↑ketones, mild ↑glucose, large anion gap, mild–moderate ↑lactate"
+  },
+  {
+   "front": "BAC 0.08 g/dL?",
+   "back": "Legal limit; ↓complex cognition and motor performance"
+  },
+  {
+   "front": "Lethal BAC range (nontolerant)?",
+   "back": "0.30–0.40 g/dL"
+  },
+  {
+   "front": "Types of alcohol tolerance?",
+   "back": "Metabolic, cellular (pharmacodynamic), behavioral"
+  },
+  {
+   "front": "Protracted alcohol withdrawal?",
+   "back": "Sleep problems and anxiety up to 4–6 months"
+  },
+  {
+   "front": "Blackout?",
+   "back": "Temporary anterograde amnesia while awake during drinking"
+  },
+  {
+   "front": "Alcohol effect on sleep?",
+   "back": "Disrupts sleep, ↓REM/deep sleep, worsens sleep apnea"
+  },
+  {
+   "front": "Alcoholic neuropathy and cerebellar degeneration rates?",
+   "back": "Neuropathy ~10%; cerebellar degeneration ~1%"
+  },
+  {
+   "front": "Wernicke vs Korsakoff?",
+   "back": "Wernicke: ophthalmoparesis, ataxia, encephalopathy; Korsakoff: severe amnesia"
+  },
+  {
+   "front": "Brain atrophy in AUD?",
+   "back": "Ventricular enlargement/sulcal widening in ~50%; reversible with abstinence"
+  },
+  {
+   "front": "Depression in AUD — how many resolve with abstinence?",
+   "back": "About half resolve within ~1 month without antidepressants"
+  },
+  {
+   "front": "Why take alcohol history in new psychiatric symptoms?",
+   "back": "Alcohol-induced syndromes are temporary and need no long-term drugs"
+  },
+  {
+   "front": "Alcohol GI bleeding causes?",
+   "back": "Hemorrhagic gastritis, Mallory-Weiss tear"
+  },
+  {
+   "front": "Cirrhosis rate in AUD?",
+   "back": "~15%"
+  },
+  {
+   "front": "Alcohol and breast cancer?",
+   "back": "1.5 drinks/day → 1.4× risk"
+  },
+  {
+   "front": "Alcohol hematologic effects?",
+   "back": "↑MCV, ↓WBC function, mild thrombocytopenia (resolves in ~1 week)"
+  },
+  {
+   "front": "Alcohol and TB skin test?",
+   "back": "Possible false negative (impaired delayed hypersensitivity)"
+  },
+  {
+   "front": "Alcohol and blood pressure?",
+   "back": "≥3 drinks/day → dose-dependent hypertension, reversible within weeks"
+  },
+  {
+   "front": "Holiday heart?",
+   "back": "Arrhythmia (e.g., paroxysmal tachycardia/AF) after binge without heart disease"
+  },
+  {
+   "front": "Alcoholic cardiomyopathy?",
+   "back": "Dilation of all four chambers, heart failure, arrhythmias, mural thrombi"
+  },
+  {
+   "front": "Fetal alcohol syndrome features?",
+   "back": "Epicanthal folds, poor ear concha, small teeth, ASD/VSD, palmar crease, microcephaly, ID"
+  },
+  {
+   "front": "Safe alcohol amount in pregnancy?",
+   "back": "None defined — abstain completely"
+  },
+  {
+   "front": "Alcohol bone complication?",
+   "back": "Osteonecrosis of femoral head, low bone density"
+  },
+  {
+   "front": "DSM-5 AUD criteria and severity?",
+   "back": "≥2 of 11 in 12 months; mild 2–3, moderate 4–5, severe ≥6"
+  },
+  {
+   "front": "AUD heritability?",
+   "back": "~60%; 4× risk in children of affected parent"
+  },
+  {
+   "front": "Genetic factor protecting against AUD?",
+   "back": "ALDH variant causing flushing (East Asians)"
+  },
+  {
+   "front": "Genetic factor predicting AUD?",
+   "back": "Low level of response to alcohol"
+  },
+  {
+   "front": "Spontaneous AUD remission?",
+   "back": "≥20%"
+  },
+  {
+   "front": "Best lab markers of heavy drinking?",
+   "back": "GGT (>35 U) + carbohydrate-deficient transferrin (combined)"
+  },
+  {
+   "front": "Other labs suggesting heavy drinking?",
+   "back": "MCV ≥91, uric acid >7 mg/dL"
+  },
+  {
+   "front": "AUDIT score suggesting harmful use?",
+   "back": "≥8"
+  },
+  {
+   "front": "First priority in severe intoxication?",
+   "back": "Vital signs — airway, arrhythmia, BP; screen for other depressants/opioids"
+  },
+  {
+   "front": "Managing aggression in intoxication?",
+   "back": "Reassurance, team; low-dose lorazepam or IM olanzapine"
+  },
+  {
+   "front": "FRAMES?",
+   "back": "Feedback, Responsibility, Advice, Menu, Empathy, Self-efficacy"
+  },
+  {
+   "front": "Alcohol withdrawal timeline?",
+   "back": "Onset 5–10 h, peak days 2–3, improve by day 4–5"
+  },
+  {
+   "front": "Alcohol withdrawal seizure and DT rates?",
+   "back": "Seizures ~2%; DTs ~1%"
+  },
+  {
+   "front": "Risk factors for withdrawal seizures/DTs?",
+   "back": "Older age, medical problems, other drug use, heavier drinking"
+  },
+  {
+   "front": "First step before alcohol withdrawal treatment?",
+   "back": "Thorough exam for liver disease, GI bleeding, arrhythmia, infection, electrolytes"
+  },
+  {
+   "front": "Thiamine in alcohol withdrawal?",
+   "back": "Oral 50–100 mg daily ≥1 week + B vitamins"
+  },
+  {
+   "front": "IV fluids in alcohol withdrawal?",
+   "back": "Avoid unless bleeding, vomiting, diarrhea (usually overhydrated)"
+  },
+  {
+   "front": "Drug class of choice for alcohol withdrawal?",
+   "back": "Benzodiazepines"
+  },
+  {
+   "front": "Typical day-1 withdrawal dosing?",
+   "back": "Chlordiazepoxide 25–50 mg or diazepam 10 mg PO q4–6h; taper over 5 days"
+  },
+  {
+   "front": "When to hold benzodiazepine dose?",
+   "back": "Patient sleeping or orthostatic"
+  },
+  {
+   "front": "Benzodiazepine for withdrawal with liver failure?",
+   "back": "Short-acting (e.g., lorazepam) every 4 h"
+  },
+  {
+   "front": "Outpatient detox criteria?",
+   "back": "Good health, mild withdrawal at low BAC, no prior DTs or seizures"
+  },
+  {
+   "front": "DT mortality and setting?",
+   "back": "Up to 5%; ICU"
+  },
+  {
+   "front": "Refractory DT treatment?",
+   "back": "Propofol or dexmedetomidine"
+  },
+  {
+   "front": "Antipsychotics in alcohol withdrawal?",
+   "back": "Not recommended — ↑seizure risk"
+  },
+  {
+   "front": "Withdrawal seizure treatment?",
+   "back": "Adequate benzodiazepine; phenytoin no better"
+  },
+  {
+   "front": "Duration of outpatient contact after abstinence?",
+   "back": "≥6 months, preferably 1 year"
+  },
+  {
+   "front": "Insomnia in early recovery?",
+   "back": "Reassurance + sleep hygiene; avoid depressant hypnotics"
+  },
+  {
+   "front": "Naltrexone for AUD?",
+   "back": "Opioid antagonist; oral or 380 mg IM monthly; ↓reward, shortens relapses"
+  },
+  {
+   "front": "Acamprosate for AUD?",
+   "back": "NMDA inhibitor ~2 g/day tid; ↓protracted withdrawal"
+  },
+  {
+   "front": "Disulfiram mechanism?",
+   "back": "ALDH inhibitor → acetaldehyde reaction with drinking"
+  },
+  {
+   "front": "Disulfiram cautions?",
+   "back": "Dangerous reaction with heart disease, stroke, diabetes, HTN; neuropathy, hepatotoxicity, psychosis"
+  },
+  {
+   "front": "How to maximize disulfiram effect?",
+   "back": "Supervised administration (e.g., by spouse)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 48-year-old man admitted for elective knee surgery develops hand tremor, anxiety, sweating, insomnia and a pulse of 112 on hospital day 2. He drinks 10 beers daily. He is oriented, and there are no hallucinations. What is the most appropriate treatment?",
+   "options": [
+    "Haloperidol 5 mg IV",
+    "Chlordiazepoxide orally every 4–6 hours, then taper over about 5 days",
+    "Phenytoin loading",
+    "Observation only",
+    "IV normal saline at 200 mL/h"
+   ],
+   "answer": 1,
+   "explain": "Alcohol withdrawal starts 5–10 hours after reduced intake and peaks on days 2–3. It is controlled with a benzodiazepine (e.g., chlordiazepoxide 25–50 mg PO every 4–6 h on day 1), tapered over about 5 days. (A: Antipsychotics aren't recommended and raise seizure risk.) (C: No better than benzodiazepines.) (D: Withdrawal is active.) (E: IV fluids should be avoided without a specific indication.) Source: Ch 0464, Alcohol Withdrawal"
+  },
+  {
+   "q": "A 55-year-old man on day 3 of alcohol withdrawal becomes confused, agitated and disoriented, with fluctuating consciousness, tremor, a pulse of 140 and BP 180/105. He is transferred to the ICU. What is the most appropriate initial pharmacologic treatment?",
+   "options": [
+    "Haloperidol as primary therapy",
+    "Phenytoin loading",
+    "High-dose intravenous benzodiazepine",
+    "Propofol before any benzodiazepine",
+    "Thiamine alone"
+   ],
+   "answer": 2,
+   "explain": "Delirium tremens is a medical emergency managed in the ICU with high-dose benzodiazepines. Propofol or dexmedetomidine is added only if refractory. (A: Antipsychotics aren't recommended; they may raise seizure risk.) (B: Not more effective than benzodiazepines.) (D: Reserved for cases refractory to benzodiazepines.) (E: Supportive, not treatment of DTs.) Source: Ch 0464, Alcohol Withdrawal (DTs)"
+  },
+  {
+   "q": "A 60-year-old woman with decompensated alcohol-related cirrhosis and ascites begins withdrawing from alcohol. Which benzodiazepine strategy is most appropriate?",
+   "options": [
+    "Chlordiazepoxide every 6 hours",
+    "Diazepam every 8 hours",
+    "Flurazepam at bedtime",
+    "A short-acting agent such as lorazepam given every 4 hours",
+    "No benzodiazepines, because of liver disease"
+   ],
+   "answer": 3,
+   "explain": "Short-half-life benzodiazepines can be used with serious liver impairment but must be given every 4 hours to avoid level fluctuations that raise seizure risk. (A: Accumulates.) (B: Accumulates.) (C: Accumulates and is a hypnotic.) (E: Benzodiazepines remain the treatment.) Source: Ch 0464, Alcohol Withdrawal"
+  },
+  {
+   "q": "A 50-year-old man has a single generalized tonic-clonic seizure 24 hours after his last drink. He is now postictal but recovering, with tremor and tachycardia. What is the most appropriate treatment for seizure prevention?",
+   "options": [
+    "Phenytoin load",
+    "Gabapentin",
+    "Levetiracetam lifelong",
+    "Carbamazepine",
+    "An adequate dose of a benzodiazepine"
+   ],
+   "answer": 4,
+   "explain": "Withdrawal seizures rarely need more than an adequate benzodiazepine dose. Phenytoin and gabapentin are no more effective, and the risk has passed before therapeutic levels are reached. (A: Not more effective.) (B: Not more effective.) (C: Not indicated.) (D: Not standard.) Source: Ch 0464, Alcohol Withdrawal"
+  },
+  {
+   "q": "A 45-year-old woman who drinks heavily is starting supervised outpatient withdrawal. She has no vomiting, diarrhea or bleeding, and her vital signs are stable. Which supportive measure is most appropriate?",
+   "options": [
+    "Oral thiamine 50–100 mg daily with multiple B vitamins",
+    "Routine IV fluids",
+    "IV dextrose before thiamine",
+    "Daily IV magnesium for 1 week",
+    "Prophylactic haloperidol"
+   ],
+   "answer": 0,
+   "explain": "Offer nutrition and oral B vitamins, including thiamine 50–100 mg daily for a week or more. Avoid IV fluids unless there is bleeding, vomiting or diarrhea. (B: Most are normally or over-hydrated.) (C: Not indicated in this stable outpatient.) (D: Not stated.) (E: Antipsychotics aren't recommended.) Source: Ch 0464, Alcohol Withdrawal"
+  },
+  {
+   "q": "A 52-year-old man denies heavy drinking, but his physician suspects it. Which pair of blood tests has the best combined accuracy for identifying regular heavy alcohol use?",
+   "options": [
+    "AST and ALT",
+    "γ-Glutamyl transferase and carbohydrate-deficient transferrin",
+    "Bilirubin and albumin",
+    "Lipase and amylase",
+    "Ferritin and transferrin saturation"
+   ],
+   "answer": 1,
+   "explain": "GGT (>35 U) and CDT (>20 U/L or >2.6%) each have ≥60% sensitivity and specificity for heavy drinking, and the combination is more accurate than either. (A: Not the best markers.) (C: Not the best markers.) (D: Not the best markers.) (E: Not the best markers.) Source: Ch 0464, Identification of Patients with Alcohol Use Disorders"
+  },
+  {
+   "q": "A 40-year-old man with alcohol use disorder who drinks 12 drinks daily reports depressed mood, poor sleep and guilt for 3 weeks. He has no prior depressive episodes. He agrees to stop drinking. What is the most appropriate approach to his depression?",
+   "options": [
+    "Start an SSRI immediately",
+    "Start lithium",
+    "Support abstinence and reassess mood after about 4 weeks before starting an antidepressant",
+    "Start an antipsychotic",
+    "Start trazodone for mood and sleep"
+   ],
+   "answer": 2,
+   "explain": "About half of depressive episodes in AUD are substance-induced and resolve within a month of abstinence without antidepressants. (A: Premature.) (B: Not indicated.) (D: Not indicated.) (E: Not indicated.) Source: Ch 0464, Psychiatric Comorbidity"
+  },
+  {
+   "q": "A 38-year-old man with no history of diabetes presents after a 3-day binge with persistent vomiting and poor oral intake. Glucose is 140 mg/dL, anion gap 24, and serum ketones are strongly positive, with mildly elevated lactate. What is the most likely diagnosis?",
+   "options": [
+    "Diabetic ketoacidosis",
+    "Methanol poisoning",
+    "Starvation ketosis only",
+    "Alcoholic ketoacidosis",
+    "Lactic acidosis from sepsis"
+   ],
+   "answer": 3,
+   "explain": "Alcoholic ketoacidosis shows raised ketones, a mild rise in glucose, a large anion gap and a mild–moderate rise in lactate. It can be mistaken for DKA. (A: Glucose would be much higher.) (B: Would need visual symptoms/osmolar gap; not supported here.) (C: Doesn't produce a gap this large.) (E: Not the main process.) Source: Ch 0464, Pharmacology and Nutritional Impact of Ethanol"
+  },
+  {
+   "q": "A 44-year-old woman with alcohol use disorder completes detoxification and wants medication to reduce relapse. She takes no opioids. Naltrexone is chosen. What is its mechanism of benefit?",
+   "options": [
+    "Inhibits aldehyde dehydrogenase, causing an aversive reaction",
+    "Inhibits NMDA receptors to reduce protracted withdrawal",
+    "Enhances GABA-A receptor activity",
+    "Inhibits alcohol dehydrogenase",
+    "Blocks opioid receptors, reducing the reward from drinking"
+   ],
+   "answer": 4,
+   "explain": "Naltrexone blocks opioid receptors, reducing ventral tegmental dopamine reward activity and the pleasure of drinking. This may shorten relapses. (A: Disulfiram.) (B: Acamprosate.) (C: Benzodiazepine.) (D: Not naltrexone's action.) Source: Ch 0464, Medications for the Alcohol Rehabilitation Treatment Phase"
+  },
+  {
+   "q": "Which medication for alcohol use disorder works by inhibiting NMDA receptors, reducing mild symptoms of protracted withdrawal?",
+   "options": [
+    "Acamprosate",
+    "Disulfiram",
+    "Naltrexone",
+    "Chlordiazepoxide",
+    "Varenicline"
+   ],
+   "answer": 0,
+   "explain": "Acamprosate (~2 g/d in three doses) inhibits NMDA receptors and reduces mild protracted withdrawal symptoms. (B: ALDH inhibitor.) (C: Opioid antagonist.) (D: Withdrawal treatment.) (E: Investigational.) Source: Ch 0464, Medications for the Alcohol Rehabilitation Treatment Phase"
+  },
+  {
+   "q": "A 62-year-old man with alcohol use disorder, coronary artery disease and poorly controlled hypertension asks about disulfiram. What is the major concern?",
+   "options": [
+    "It causes opioid withdrawal",
+    "The disulfiram-alcohol reaction can be dangerous with heart disease and hypertension",
+    "It is ineffective unless given intramuscularly",
+    "It causes severe hypoglycemia alone",
+    "It must be combined with naltrexone"
+   ],
+   "answer": 1,
+   "explain": "Disulfiram inhibits ALDH. Drinking then causes acetaldehyde accumulation with vomiting and autonomic instability, which is dangerous with heart disease, stroke, diabetes or hypertension. (A: Naltrexone in opioid users.) (C: Oral.) (D: Not stated.) (E: Not required.) Source: Ch 0464, Medications for the Alcohol Rehabilitation Treatment Phase"
+  },
+  {
+   "q": "A 35-year-old previously healthy man presents with palpitations the morning after a wedding where he drank heavily. ECG shows atrial fibrillation. Echocardiogram is normal. What is the most likely diagnosis?",
+   "options": [
+    "Alcoholic cardiomyopathy",
+    "Wernicke encephalopathy",
+    "Holiday heart syndrome",
+    "Takotsubo cardiomyopathy",
+    "Pericarditis"
+   ],
+   "answer": 2,
+   "explain": "Holiday heart is atrial or ventricular arrhythmia after heavy drinking in someone with no other evidence of heart disease. (A: Would show LV dilation and impairment.) (B: Neurologic.) (D: Stress-related wall motion abnormality.) (E: Not suggested.) Source: Ch 0464, Cardiovascular System"
+  },
+  {
+   "q": "A newborn of a mother who drank heavily throughout pregnancy has microcephaly, epicanthal folds, poorly formed ears and a ventricular septal defect. What is the best counseling for future pregnancies?",
+   "options": [
+    "One drink daily is safe after the first trimester",
+    "Wine is safer than spirits",
+    "Only binge drinking causes harm",
+    "Abstain from alcohol completely during pregnancy",
+    "Alcohol is safe in the third trimester"
+   ],
+   "answer": 3,
+   "explain": "Fetal alcohol syndrome includes epicanthal folds, poorly formed ear concha, septal defects and microcephaly. The amount and timing that cause harm are undefined, so pregnant women should abstain completely. (A: No safe amount is defined.) (B: Ethanol is the toxin regardless of beverage.) (C: No safe pattern is defined.) (E: No safe timing is defined.) Source: Ch 0464, Fetal Development"
+  },
+  {
+   "q": "Which patient is the best candidate for outpatient alcohol detoxification?",
+   "options": [
+    "A man with prior delirium tremens",
+    "A woman with a withdrawal seizure last year",
+    "A man with pneumonia and severe withdrawal",
+    "A man with severe tremor and hallucinations despite a high blood alcohol level",
+    "A healthy woman with mild withdrawal signs, low blood alcohol and no prior seizures or DTs"
+   ],
+   "answer": 4,
+   "explain": "Outpatient detoxification suits patients in good physical condition with mild withdrawal despite low blood alcohol and no history of DTs or withdrawal seizures. (A: Needs inpatient care.) (B: Needs inpatient care.) (C: Needs inpatient care.) (D: Severe withdrawal despite high BAC predicts a severe course.) Source: Ch 0464, Alcohol Withdrawal"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0467-opioid-related-disorders",
+ "name": "Opioid-Related Disorders (Harrison Ch 467)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 467: Opioid-Related Disorders.",
+ "chapter": "Psychiatry",
+ "flashcards": [
+  {
+   "front": "DSM-5 opioid use disorder threshold?",
+   "back": "Problems in ≥2 areas over 12 months"
+  },
+  {
+   "front": "Most common first illicit drug in adolescents since 2007?",
+   "back": "Prescription opioids (surpassed marijuana)"
+  },
+  {
+   "front": "Main source of diverted opioids for adolescents?",
+   "back": "Family members"
+  },
+  {
+   "front": "Most clinically relevant opioid receptor?",
+   "back": "Mu"
+  },
+  {
+   "front": "Mu receptor actions?",
+   "back": "Analgesia, euphoria, ↓respiration, ↓GI motility, sedation, cough/appetite suppression"
+  },
+  {
+   "front": "Kappa receptor actions?",
+   "back": "Dysphoria, psychotic symptoms, diuresis, sedation, analgesia"
+  },
+  {
+   "front": "Opioid cellular mechanism?",
+   "back": "G protein → ↓cAMP + open GIRK K⁺ channels → hyperpolarization"
+  },
+  {
+   "front": "Opioid reward pathway?",
+   "back": "VTA → nucleus accumbens dopamine via inhibition of GABA neurons"
+  },
+  {
+   "front": "Why oral/transdermal opioids give little 'high'?",
+   "back": "High requires rapid rise in brain levels (IV/smoked)"
+  },
+  {
+   "front": "Mechanism of opioid withdrawal?",
+   "back": "Upregulated cAMP–PKA–CREB in locus coeruleus → noradrenergic overactivity"
+  },
+  {
+   "front": "How fast can opioid tolerance develop?",
+   "back": "6–8 weeks of daily use"
+  },
+  {
+   "front": "Opioid with longest duration?",
+   "back": "Buprenorphine (blocks withdrawal up to 3 days)"
+  },
+  {
+   "front": "Opioid withdrawal onset after heroin?",
+   "back": "8–10 h"
+  },
+  {
+   "front": "Earliest opioid withdrawal signs?",
+   "back": "Lacrimation, rhinorrhea, yawning, sweating"
+  },
+  {
+   "front": "Later opioid withdrawal signs?",
+   "back": "Gooseflesh, chills, N/V, myalgia, involuntary movements, hyperthermia, HTN"
+  },
+  {
+   "front": "Acute opioid withdrawal duration?",
+   "back": "7–10 days"
+  },
+  {
+   "front": "Protracted opioid abstinence?",
+   "back": "26–30 weeks: hypotension, bradycardia, hypothermia, mydriasis, ↓CO₂ response"
+  },
+  {
+   "front": "Opioid endocrine effects?",
+   "back": "↓cortisol, ↓sex hormones, ↑prolactin, ↓TSH, ↑GH"
+  },
+  {
+   "front": "Opioid cardiac risk (methadone)?",
+   "back": "QT prolongation, sudden death"
+  },
+  {
+   "front": "Drugs lowering methadone levels?",
+   "back": "CYP3A4 inducers: rifampin, carbamazepine"
+  },
+  {
+   "front": "Why check for other withdrawal in opioid withdrawal?",
+   "back": "Concurrent alcohol/sedative withdrawal is more dangerous"
+  },
+  {
+   "front": "MPTP?",
+   "back": "Illicit meperidine byproduct causing parkinsonism"
+  },
+  {
+   "front": "Xylazine in fentanyl?",
+   "back": "↑respiratory depression; skin necrosis, amputation risk"
+  },
+  {
+   "front": "Opioid overdose signs?",
+   "back": "Slow shallow breathing, miosis, bradycardia, hypothermia, stupor/coma"
+  },
+  {
+   "front": "When does mydriasis occur in opioid overdose?",
+   "back": "Only with significant brain anoxia"
+  },
+  {
+   "front": "Naloxone dose and onset?",
+   "back": "0.4–2.0 mg IV/IM/ETT; IV onset ~1–2 min"
+  },
+  {
+   "front": "Naloxone infusion dose?",
+   "back": "1/2–2/3 of reversing dose per hour"
+  },
+  {
+   "front": "Goal of naloxone dosing?",
+   "back": "Restore respiration without precipitating withdrawal"
+  },
+  {
+   "front": "Why naloxone infusion after long-acting opioid overdose?",
+   "back": "Naloxone lasts hours; infuse 24–72 h"
+  },
+  {
+   "front": "Naloxone dose for fentanyl?",
+   "back": "~2× usual; ≥10 mg total possible"
+  },
+  {
+   "front": "Nalmefene vs naloxone?",
+   "back": "More potent, longer-acting"
+  },
+  {
+   "front": "Limited naloxone response?",
+   "back": "Consider other sedatives, especially benzodiazepines"
+  },
+  {
+   "front": "Flumazenil risks?",
+   "back": "Seizures, ↑ICP; short-acting"
+  },
+  {
+   "front": "Opioids causing seizures?",
+   "back": "Meperidine (polydrug), high-dose tramadol; newborns"
+  },
+  {
+   "front": "Why primary buprenorphine overdose is rare?",
+   "back": "Partial agonist — antagonism ↑ with dose"
+  },
+  {
+   "front": "Principle of detoxification?",
+   "back": "Substitute longer-acting oral equivalent, stabilize, taper"
+  },
+  {
+   "front": "Buprenorphine vs clonidine for detox?",
+   "back": "Buprenorphine better symptoms, retention, completion"
+  },
+  {
+   "front": "When can buprenorphine precipitate withdrawal?",
+   "back": "Fentanyl dependence or methadone >80 mg/day"
+  },
+  {
+   "front": "Clonidine for opioid withdrawal?",
+   "back": "α2-agonist ↓NE outflow; non-narcotic, not addictive"
+  },
+  {
+   "front": "Lofexidine advantage?",
+   "back": "Fewer hypotensive effects than clonidine"
+  },
+  {
+   "front": "α2-agonist adverse effects?",
+   "back": "Dizziness, sedation, lethargy, dry mouth"
+  },
+  {
+   "front": "Ultrarapid opioid detox?",
+   "back": "Under anesthesia; highly controversial (risk, mortality)"
+  },
+  {
+   "front": "Methadone maintenance dose and half-life?",
+   "back": "80–150 mg; half-life 24–36 h"
+  },
+  {
+   "front": "Benefits of methadone maintenance?",
+   "back": "↓IV use, crime, HIV risk, mortality"
+  },
+  {
+   "front": "Buprenorphine maintenance dose?",
+   "back": "4–32 mg sublingual daily"
+  },
+  {
+   "front": "Buprenorphine setting advantage?",
+   "back": "Office-based primary care"
+  },
+  {
+   "front": "Why buprenorphine combined with naloxone?",
+   "back": "↓abuse liability (4:1 ratio)"
+  },
+  {
+   "front": "Buprenorphine limitation?",
+   "back": "Only for patients needing ≤60–70 mg methadone-equivalent"
+  },
+  {
+   "front": "Buprenorphine retention?",
+   "back": "Up to 70% at 6 months"
+  },
+  {
+   "front": "Naltrexone prerequisite?",
+   "back": "Complete opioid detoxification"
+  },
+  {
+   "front": "Naltrexone formulation improving adherence?",
+   "back": "Monthly injection"
+  },
+  {
+   "front": "Naltrexone LFT threshold?",
+   "back": "Avoid if >3× normal"
+  },
+  {
+   "front": "Medication-free program with good outcomes?",
+   "back": "Residential therapeutic community 6–18 months"
+  },
+  {
+   "front": "Opioid prescribing to prevent misuse?",
+   "back": "Shortest course needed; dispose of leftovers"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 25-year-old man is found unresponsive. His respiratory rate is 4/min, his pupils are pinpoint, his pulse is 52 and his temperature is 35.4°C. A syringe is found nearby. After airway support, what is the most appropriate next step?",
+   "options": [
+    "Naloxone 0.4–2.0 mg IV",
+    "Flumazenil",
+    "Wait for urine toxicology before treatment",
+    "Physostigmine",
+    "Activated charcoal"
+   ],
+   "answer": 0,
+   "explain": "Slow shallow breathing, miosis, bradycardia, hypothermia and coma suggest opioid overdose. Treat clinically with naloxone 0.4–2.0 mg IV, IM or by ETT, with onset in about 1–2 minutes. (B: For benzodiazepines; may cause seizures.) (C: Management is clinical, not delayed for toxicology.) (D: Not indicated.) (E: Airway and naloxone come first.) Source: Ch 0467, Treatment: Opioid Overdose; Table 467-2"
+  },
+  {
+   "q": "A 34-year-old woman with a methadone overdose responds to IV naloxone with restored breathing. Thirty minutes later she is talking. What is the most appropriate ongoing management?",
+   "options": [
+    "Discharge after 1 hour of observation",
+    "Give a large naloxone bolus to fully reverse all opioid effect",
+    "Start a continuous naloxone infusion with close monitoring for 24–72 hours",
+    "Start buprenorphine immediately",
+    "Give flumazenil"
+   ],
+   "answer": 2,
+   "explain": "Naloxone lasts only a few hours and methadone much longer. An IV naloxone drip with close monitoring gives continuous antagonism for 24–72 hours, at 1/2–2/3 of the reversing dose per hour. (A: Renarcotization risk.) (B: The goal is to reverse respiratory depression without precipitating withdrawal.) (D: Not acute overdose management.) (E: For benzodiazepines.) Source: Ch 0467, Treatment: Opioid Overdose"
+  },
+  {
+   "q": "A 29-year-old man with a suspected opioid overdose has only a partial response to repeated naloxone. Which co-ingestion should be considered most strongly?",
+   "options": [
+    "Cocaine",
+    "A benzodiazepine",
+    "Caffeine",
+    "Amphetamine",
+    "Nicotine"
+   ],
+   "answer": 1,
+   "explain": "When naloxone has limited effect, consider other sedatives, most commonly benzodiazepines. (A: Stimulants don't cause this picture.) (C: Not sedating.) (D: Not sedating.) (E: Not sedating.) Source: Ch 0467, Treatment: Opioid Overdose"
+  },
+  {
+   "q": "A 40-year-old man who stopped heroin 9 hours ago presents with lacrimation, rhinorrhea, yawning and sweating. He later develops gooseflesh, muscle aches and vomiting. Which brain mechanism best explains these symptoms?",
+   "options": [
+    "Excess dopamine release in the nucleus accumbens",
+    "Inhibition of GIRK potassium channels in the medulla",
+    "Excess GABA activity in the cortex",
+    "Serotonin depletion in raphe nuclei",
+    "Noradrenergic hyperactivity in the locus coeruleus from upregulated cAMP signaling"
+   ],
+   "answer": 4,
+   "explain": "Chronic opioids upregulate the cAMP–PKA–CREB cascade in locus coeruleus neurons. On withdrawal, the result is unopposed noradrenergic overactivity. (A: The reward pathway is deficient in withdrawal.) (B: Opioids activate GIRK channels.) (C: Not the mechanism.) (D: Not the mechanism.) Source: Ch 0467, Neurobiology; Fig. 467-1"
+  },
+  {
+   "q": "A 30-year-old woman wants supervised opioid withdrawal management and prefers a non-opioid, non-addictive medication. Which agent relieves symptoms by suppressing central noradrenergic hyperactivity, with fewer hypotensive effects than clonidine?",
+   "options": [
+    "Naltrexone",
+    "Methadone",
+    "Lofexidine",
+    "Buprenorphine",
+    "Flumazenil"
+   ],
+   "answer": 2,
+   "explain": "Lofexidine, a clonidine analogue approved in 2018, suppresses LC noradrenergic hyperactivity with fewer hypotensive effects. It is non-narcotic. (A: Antagonist; requires completed detox.) (B: Opioid agonists.) (D: Opioid agonists.) (E: Benzodiazepine antagonist.) Source: Ch 0467, Opioid Withdrawal"
+  },
+  {
+   "q": "A 36-year-old man on methadone 120 mg daily wants to switch to buprenorphine. He takes his first buprenorphine dose the next morning. What adverse effect is most likely?",
+   "options": [
+    "Respiratory depression",
+    "Serotonin syndrome",
+    "Seizures",
+    "Precipitated opioid withdrawal",
+    "Hypertensive crisis"
+   ],
+   "answer": 3,
+   "explain": "Buprenorphine is a partial agonist and can precipitate withdrawal in patients on fentanyl or methadone maintenance doses above 80 mg daily. (A: Partial agonism limits this.) (B: Not stated.) (C: Not stated.) (E: Not stated.) Source: Ch 0467, Buprenorphine for Detoxification"
+  },
+  {
+   "q": "A 32-year-old woman with opioid use disorder wants maintenance treatment from her primary care physician, without attending a specialized clinic. Which medication is most appropriate?",
+   "options": [
+    "Methadone",
+    "Sublingual buprenorphine-naloxone",
+    "Clonidine",
+    "Flumazenil",
+    "Oral morphine"
+   ],
+   "answer": 1,
+   "explain": "Unlike methadone, buprenorphine (combined with naloxone 4:1) can be prescribed once daily in an office-based primary care setting. (A: Requires a specialized program per the chapter's contrast.) (C: For withdrawal, not maintenance.) (D: Not an opioid treatment.) (E: Not a maintenance agent.) Source: Ch 0467, Medications for Preventing Relapse"
+  },
+  {
+   "q": "A 44-year-old man on methadone maintenance develops recurrent syncope. Which test is most important?",
+   "options": [
+    "Electrocardiogram for QT prolongation",
+    "Liver biopsy",
+    "Brain MRI",
+    "Tilt-table test only",
+    "Serum lipase"
+   ],
+   "answer": 0,
+   "explain": "Methadone can prolong the QT interval and cause sudden death. Cardiac monitoring for QT prolongation is advised. (B: Not relevant.) (C: Not first.) (D: Misses QT.) (E: Not relevant.) Source: Ch 0467, Pharmacology; Methadone Maintenance"
+  },
+  {
+   "q": "A 38-year-old man stable on methadone maintenance is started on rifampin for latent tuberculosis. Two weeks later he reports yawning, rhinorrhea and muscle aches. What is the most likely cause?",
+   "options": [
+    "Rifampin hepatotoxicity",
+    "Tuberculosis reactivation",
+    "Methadone overdose",
+    "Serotonin syndrome",
+    "CYP3A4 induction lowering methadone levels"
+   ],
+   "answer": 4,
+   "explain": "CYP3A4 inducers such as rifampin and carbamazepine interact with opioid maintenance, lowering methadone levels and precipitating withdrawal symptoms. (A: Doesn't produce withdrawal.) (B: Doesn't produce withdrawal.) (C: Opposite picture.) (D: Not the picture.) Source: Ch 0467, Pharmacology"
+  },
+  {
+   "q": "A 27-year-old man who has completed opioid detoxification wants a non-opioid relapse-prevention medication. His LFTs are normal. Which medication best fits?",
+   "options": [
+    "Monthly injectable naltrexone",
+    "Methadone",
+    "Buprenorphine",
+    "Lofexidine long term",
+    "Oxycodone taper"
+   ],
+   "answer": 0,
+   "explain": "Naltrexone is a pure antagonist, started after detoxification. Monthly injection markedly improves adherence, retention and drug use. (B: Opioid agonists.) (C: Opioid agonists.) (D: For withdrawal, not maintenance.) (E: Opioid.) Source: Ch 0467, Opioid Antagonist Medications"
+  },
+  {
+   "q": "A 26-year-old man who injects illicit fentanyl presents with necrotic skin wounds on his forearms and legs. Which adulterant is most likely responsible?",
+   "options": [
+    "MPTP",
+    "Levamisole",
+    "Xylazine",
+    "Naloxone",
+    "Methanol"
+   ],
+   "answer": 2,
+   "explain": "Xylazine added to fentanyl increases respiratory depression and causes necrosis, with a risk of limb amputation. (A: Parkinsonism from illicit meperidine synthesis.) (B: Not discussed in this chapter.) (D: Reversal agent.) (E: Not discussed.) Source: Ch 0467, Pharmacology"
+  },
+  {
+   "q": "Which opioid in overdose is most associated with seizures, in addition to respiratory depression?",
+   "options": [
+    "High-dose tramadol",
+    "Morphine",
+    "Oxycodone",
+    "Buprenorphine",
+    "Hydrocodone"
+   ],
+   "answer": 0,
+   "explain": "Opioids rarely cause seizures except meperidine in polydrug use, high-dose tramadol and in newborns. (B: Not seizure-associated.) (C: Not seizure-associated.) (D: Not seizure-associated.) (E: Not seizure-associated.) Source: Ch 0467, Treatment: Opioid Overdose"
+  },
+  {
+   "q": "A 48-year-old woman has severe pain after a fracture and is prescribed a short opioid course. What advice best reduces adolescent diversion?",
+   "options": [
+    "Keep leftover pills in the medicine cabinet for future pain",
+    "Share leftover pills only with family members",
+    "Refill automatically for 3 months",
+    "Dispose of remaining opioids once pain resolves",
+    "Switch to IV opioids at home"
+   ],
+   "answer": 3,
+   "explain": "Leftover opioids saved in the medicine cabinet are diverted by adolescents, mainly through family members, so patients should dispose of them. (A: Leads to diversion.) (B: Family members are the main source of diversion.) (C: Use the shortest course the pain warrants.) (E: Not appropriate.) Source: Ch 0467, Prevention"
+  },
+  {
+   "q": "Which pharmacologic property explains why primary buprenorphine overdose is nearly impossible?",
+   "options": [
+    "It is a pure opioid antagonist",
+    "It is a partial mu agonist whose antagonist activity increases with dose",
+    "It has a very short half-life",
+    "It is not absorbed sublingually",
+    "It acts only on kappa receptors"
+   ],
+   "answer": 1,
+   "explain": "Buprenorphine is a partial agonist whose opioid antagonist activity increases with dose. (A: Naltrexone.) (C: It has the longest half-life.) (D: It is given sublingually.) (E: Mu (and nociceptin).) Source: Ch 0467, Treatment: Opioid Overdose"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0470-poisoning-and-drug-overdose",
+ "name": "Poisoning and Drug Overdose (Harrison Ch 470)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 470: Poisoning and Drug Overdose.",
+ "chapter": "Emergency Medicine",
+ "flashcards": [
+  {
+   "front": "Pharmaceutical most often implicated in fatal poisoning?",
+   "back": "Acetaminophen"
+  },
+  {
+   "front": "Leading cause of poisoning death overall?",
+   "back": "Carbon monoxide"
+  },
+  {
+   "front": "Typical poison exposure profile?",
+   "back": "Accidental, single agent, home, minor, child <6 years"
+  },
+  {
+   "front": "Focal neurologic findings in suspected poisoning?",
+   "back": "Uncommon — evaluate for structural CNS lesion"
+  },
+  {
+   "front": "Most reliable poor-prognosis sign in stimulant poisoning/withdrawal?",
+   "back": "Elevated core temperature"
+  },
+  {
+   "front": "Four physiologic states in poisoning?",
+   "back": "Stimulated, depressed, discordant, normal"
+  },
+  {
+   "front": "Causes of stimulated state?",
+   "back": "Sympathomimetics, anticholinergics, hallucinogens, withdrawal"
+  },
+  {
+   "front": "Causes of depressed state?",
+   "back": "Sympatholytics, cholinergics, opioids, sedative-hypnotics"
+  },
+  {
+   "front": "Causes of discordant state?",
+   "back": "Asphyxiants, AGMA inducers, CNS syndromes, membrane-active agents"
+  },
+  {
+   "front": "'Toxic time-bombs'?",
+   "back": "Slowly absorbed/distributed, toxic metabolite, or metabolic disruptors — normal early exam"
+  },
+  {
+   "front": "Anticholinergic vs sympathomimetic skin?",
+   "back": "Anticholinergic hot, dry, flushed; sympathomimetic diaphoretic"
+  },
+  {
+   "front": "Pupils in anticholinergic vs sympathomimetic?",
+   "back": "Both dilated; anticholinergic poorly reactive"
+  },
+  {
+   "front": "Stimulant with reflex bradycardia?",
+   "back": "Selective α1 agonist (decongestant)"
+  },
+  {
+   "front": "Stimulant with hypotension and hypokalemia?",
+   "back": "β2 agonist"
+  },
+  {
+   "front": "Stimulants causing rotatory nystagmus?",
+   "back": "Phencyclidine, ketamine"
+  },
+  {
+   "front": "Limb ischemia with stimulation?",
+   "back": "Ergot alkaloids"
+  },
+  {
+   "front": "Most pronounced miosis?",
+   "back": "Opioid and cholinergic poisoning"
+  },
+  {
+   "front": "Marked CV depression without CNS depression?",
+   "back": "Direct/peripheral sympatholytic (BB, CCB)"
+  },
+  {
+   "front": "AGMA toxins (classic)?",
+   "back": "Methanol, ethylene glycol, salicylate (also iron)"
+  },
+  {
+   "front": "Causes of low anion gap?",
+   "back": "Bromide, calcium, iodine, lithium, magnesium"
+  },
+  {
+   "front": "Osmolal gap threshold and causes?",
+   "back": ">10 mmol/L: alcohols, glycols, acetone, mannitol"
+  },
+  {
+   "front": "Ketosis without acidosis toxin?",
+   "back": "Isopropyl alcohol (acetone)"
+  },
+  {
+   "front": "Toxins causing hypoglycemia?",
+   "back": "β-blockers, ethanol, insulin, sulfonylureas, quinine, salicylates"
+  },
+  {
+   "front": "Toxins causing hyperglycemia?",
+   "back": "CCBs, β-agonists, caffeine, theophylline, iron"
+  },
+  {
+   "front": "Toxins causing hyperkalemia?",
+   "back": "β-blockers, cardiac glycosides, α-agonists, fluoride"
+  },
+  {
+   "front": "Toxins causing hypocalcemia?",
+   "back": "Ethylene glycol, fluoride, oxalate"
+  },
+  {
+   "front": "Radiopaque ingestions?",
+   "back": "Chloral hydrate, heavy metals/iron, packets, iodine, potassium, enteric-coated, salicylates"
+  },
+  {
+   "front": "Common false-positive opiate screen?",
+   "back": "Fluoroquinolones"
+  },
+  {
+   "front": "Drugs missed by urine screens?",
+   "back": "Synthetic cannabinoids, bath salts, kratom"
+  },
+  {
+   "front": "When are qualitative drug screens useful?",
+   "back": "Severe/unexplained toxicity: coma, seizures, instability, acidosis"
+  },
+  {
+   "front": "Drugs with useful quantitative levels?",
+   "back": "Acetaminophen, alcohols, digoxin, iron, lithium, salicylate, theophylline, anticonvulsants"
+  },
+  {
+   "front": "Diagnostic reversal of dystonia?",
+   "back": "Benztropine or diphenhydramine"
+  },
+  {
+   "front": "Asymptomatic 6 h after ingestion?",
+   "back": "Usually safe to discharge — unless toxic time-bomb"
+  },
+  {
+   "front": "Empiric therapy for altered mental status in poisoning?",
+   "back": "IV glucose, naloxone, thiamine"
+  },
+  {
+   "front": "Overdose vs therapeutic kinetics?",
+   "back": "Onset sooner, peak later, last longer"
+  },
+  {
+   "front": "Rebound level after dialysis?",
+   "back": "Lithium (tissue redistribution)"
+  },
+  {
+   "front": "Gag reflex and intubation?",
+   "back": "Not reliable indicator"
+  },
+  {
+   "front": "Sympathetic SVT + hypertension first-line?",
+   "back": "Benzodiazepines"
+  },
+  {
+   "front": "Why avoid β-blocker alone in cocaine toxicity?",
+   "back": "Unopposed α → worse hypertension, vasospasm"
+  },
+  {
+   "front": "Toxicologic VT first-line?",
+   "back": "Sodium bicarbonate"
+  },
+  {
+   "front": "Antiarrhythmics contraindicated in TCA toxicity?",
+   "back": "Class IA, IC, III"
+  },
+  {
+   "front": "IV lipid emulsion use?",
+   "back": "Membrane-active agents, local anesthetics, TCAs, CCBs"
+  },
+  {
+   "front": "Toxicologic seizures first-line?",
+   "back": "Benzodiazepines, then barbiturates"
+  },
+  {
+   "front": "Anticonvulsant contraindicated in toxicologic seizures?",
+   "back": "Phenytoin (worse, especially theophylline)"
+  },
+  {
+   "front": "Isoniazid seizure antidote?",
+   "back": "High-dose pyridoxine"
+  },
+  {
+   "front": "GI decontamination timing evidence?",
+   "back": "Insufficient data >1 h after ingestion"
+  },
+  {
+   "front": "Activated charcoal dose?",
+   "back": "1 g/kg"
+  },
+  {
+   "front": "Substances poorly bound by charcoal?",
+   "back": "Acids, alkalis, cyanide, fluoride, iron, lithium"
+  },
+  {
+   "front": "Why no charcoal for corrosives?",
+   "back": "Obscures endoscopy"
+  },
+  {
+   "front": "Gastric lavage contraindications?",
+   "back": "Corrosives, hydrocarbons, unprotected airway, bleeding risk, combative"
+  },
+  {
+   "front": "Role of ipecac?",
+   "back": "None"
+  },
+  {
+   "front": "Whole-bowel irrigation indications?",
+   "back": "Drug packets, foreign bodies, iron, lithium, heavy metals"
+  },
+  {
+   "front": "Leaking cocaine packets?",
+   "back": "Immediate surgery"
+  },
+  {
+   "front": "Dilution indication?",
+   "back": "Corrosive ingestion only"
+  },
+  {
+   "front": "Multiple-dose charcoal drugs?",
+   "back": "Theophylline, phenobarbital, carbamazepine, dapsone, quinine"
+  },
+  {
+   "front": "Urinary alkalinization targets?",
+   "back": "Salicylates, phenobarbital, methotrexate, chlorpropamide"
+  },
+  {
+   "front": "Urinary alkalinization contraindications?",
+   "back": "CHF, renal failure, cerebral edema"
+  },
+  {
+   "front": "Properties of dialyzable toxins?",
+   "back": "MW <500, water-soluble, low protein binding, Vd <1 L/kg"
+  },
+  {
+   "front": "Toxins removed by dialysis?",
+   "back": "Carbamazepine, ethylene glycol, isopropanol, lithium, methanol, theophylline, salicylate, valproate"
+  },
+  {
+   "front": "Theophylline dialysis thresholds?",
+   "back": "80–100 μg/mL acute; 40–60 μg/mL chronic"
+  },
+  {
+   "front": "Physostigmine contraindications?",
+   "back": "Asthma, conduction defects, hypotension, VT"
+  },
+  {
+   "front": "TCA toxicity ECG?",
+   "back": "↑PR, QRS, QT; rightward terminal QRS"
+  },
+  {
+   "front": "β-blocker overdose antidote?",
+   "back": "Glucagon (high-dose insulin if refractory)"
+  },
+  {
+   "front": "CCB overdose treatment?",
+   "back": "Calcium + glucagon; high-dose insulin, lipid emulsion"
+  },
+  {
+   "front": "Glucose clue: BB vs CCB overdose?",
+   "back": "BB hypoglycemia; CCB hyperglycemia"
+  },
+  {
+   "front": "Digoxin Fab indications?",
+   "back": "Unstable arrhythmia, Mobitz II/3rd-degree block, K >5.5 (acute)"
+  },
+  {
+   "front": "Cyanide breath odor?",
+   "back": "Bitter almonds"
+  },
+  {
+   "front": "Hydrogen sulfide odor?",
+   "back": "Rotten eggs"
+  },
+  {
+   "front": "Cyanide antidote?",
+   "back": "Hydroxocobalamin or nitrite + thiosulfate"
+  },
+  {
+   "front": "Methemoglobinemia sign?",
+   "back": "Gray-brown cyanosis unresponsive to O₂; normal PO₂"
+  },
+  {
+   "front": "Methylene blue indications and contraindication?",
+   "back": "MetHb >30% or symptomatic; avoid in G6PD deficiency"
+  },
+  {
+   "front": "Ethylene glycol clues?",
+   "back": "↑osmolar gap, calcium oxalate crystals, hypocalcemia, renal failure"
+  },
+  {
+   "front": "Methanol clues?",
+   "back": "↑osmolar gap, AGMA, visual symptoms, retinal edema"
+  },
+  {
+   "front": "Toxic alcohol antidote?",
+   "back": "Fomepizole or ethanol"
+  },
+  {
+   "front": "Iron antidote and threshold?",
+   "back": "Deferoxamine; level >500 μg/dL or systemic toxicity"
+  },
+  {
+   "front": "Salicylate acid-base?",
+   "back": "Respiratory alkalosis + AGMA"
+  },
+  {
+   "front": "Salicylate dialysis indications?",
+   "back": "Coma, cerebral/pulmonary edema, renal failure, level >100 mg/dL acute"
+  },
+  {
+   "front": "Lithium toxicity features?",
+   "back": "GI, ataxia, myoclonus, encephalopathy, nephrogenic DI, low anion gap"
+  },
+  {
+   "front": "Lithium dialysis threshold?",
+   "back": "Neurologic toxicity or level >4 meq/L acute"
+  },
+  {
+   "front": "Serotonin syndrome treatment?",
+   "back": "Stop drug, benzodiazepines, cyproheptadine"
+  },
+  {
+   "front": "Quinine toxicity syndrome?",
+   "back": "Cinchonism: tinnitus, hearing loss, vertigo, headache; blindness"
+  },
+  {
+   "front": "Prescribing for suicidal patients?",
+   "back": "Limited supply and refills"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 19-year-old woman is agitated and picking at the air after taking a large amount of an over-the-counter sleep aid. Temperature is 38.6°C and pulse 130. Her skin is hot, dry and flushed, her pupils are dilated and poorly reactive, bowel sounds are absent, and her bladder is distended. Which toxidrome is present?",
+   "options": [
+    "Sympathomimetic",
+    "Cholinergic",
+    "Anticholinergic",
+    "Opioid",
+    "Serotonin syndrome"
+   ],
+   "answer": 2,
+   "explain": "The anticholinergic toxidrome is physiologic stimulation with hot, dry, flushed skin, decreased bowel sounds, urinary retention and marked, poorly reactive mydriasis. Antihistamines such as diphenhydramine are a common cause. (A: Causes diaphoresis, increased bowel activity and some pupillary reactivity.) (B: Physiologic depression with miosis.) (D: Depression with miosis.) (E: Diaphoresis, diarrhea, hyperreflexia.) Source: Ch 0470, The Stimulated Physiologic State; Table 470-4"
+  },
+  {
+   "q": "A 34-year-old man overdoses on amitriptyline. He is drowsy, with a pulse of 125 and BP 85/50. ECG shows QRS 150 ms and runs of wide-complex tachycardia. What is the most appropriate treatment?",
+   "options": [
+    "Hypertonic sodium bicarbonate",
+    "Procainamide",
+    "Flecainide",
+    "Amiodarone",
+    "Physostigmine"
+   ],
+   "answer": 0,
+   "explain": "For ventricular tachyarrhythmias from TCAs and other membrane-active agents, hypertonic sodium bicarbonate is indicated. Class IA, IC and III antiarrhythmics are contraindicated. (B: Class IA; contraindicated.) (C: Class IC; contraindicated.) (D: Class III; contraindicated.) (E: Contraindicated with non-anticholinergic cardiovascular toxicity such as conduction defects.) Source: Ch 0470, Cardiovascular Therapy; Table 470-4"
+  },
+  {
+   "q": "A 27-year-old man has a generalized seizure after a stimulant overdose. What is the most appropriate first-line treatment for his seizure?",
+   "options": [
+    "Phenytoin loading",
+    "Haloperidol",
+    "Propranolol",
+    "IV lorazepam",
+    "Physostigmine"
+   ],
+   "answer": 3,
+   "explain": "Seizures from excessive catecholamine stimulation are best treated with GABA enhancers: benzodiazepines first, barbiturates second. (A: Contraindicated in toxicologic seizures (worse outcomes, especially theophylline).) (B: For dopaminergic psychosis, not seizures.) (C: β-blockers can be hazardous in sympathetic hyperactivity.) (E: For anticholinergic poisoning.) Source: Ch 0470, Central Nervous System Therapies"
+  },
+  {
+   "q": "A 22-year-old woman taking treatment for latent tuberculosis ingests her entire bottle of pills. She develops recurrent seizures unresponsive to lorazepam, with severe lactic acidosis. What is the most appropriate antidote?",
+   "options": [
+    "Naloxone",
+    "High-dose IV pyridoxine",
+    "Flumazenil",
+    "Fomepizole",
+    "Deferoxamine"
+   ],
+   "answer": 1,
+   "explain": "Isoniazid interferes with pyridoxal-5-phosphate, which is needed for GABA synthesis. Seizures may require high-dose pyridoxine. (A: Opioids.) (C: Benzodiazepines.) (D: Toxic alcohols.) (E: Iron.) Source: Ch 0470, Central Nervous System Therapies; Table 470-4"
+  },
+  {
+   "q": "A 3-year-old ingests many of his mother's iron tablets. He is vomiting, with abdominal pain and diarrhea. Abdominal x-ray shows many radiopaque tablets in the bowel. Which decontamination method is most appropriate?",
+   "options": [
+    "Activated charcoal 1 g/kg",
+    "Syrup of ipecac",
+    "A cathartic alone",
+    "Dilution with milk",
+    "Whole-bowel irrigation with polyethylene glycol"
+   ],
+   "answer": 4,
+   "explain": "Iron is ionized and poorly adsorbed by charcoal. Whole-bowel irrigation suits large iron ingestions and agents poorly bound by charcoal. (A: Poor iron binding.) (B: No longer has a role.) (C: No proven benefit.) (D: Only for corrosives.) Source: Ch 0470, Gastrointestinal Decontamination; Table 470-4"
+  },
+  {
+   "q": "A 30-year-old man who used cocaine has agitation, diaphoresis, a temperature of 38.5°C, pulse 140, BP 200/115 and chest pain. What is the most appropriate initial treatment?",
+   "options": [
+    "IV benzodiazepines",
+    "IV propranolol alone",
+    "Haloperidol",
+    "IV metoprolol alone",
+    "Physostigmine"
+   ],
+   "answer": 0,
+   "explain": "For sympathetic hyperactivity, benzodiazepines are the priority. β-blockers alone can worsen hypertension and vasospasm through unopposed α stimulation. (B: Unopposed α.) (C: For dopaminergic psychosis, not first-line here.) (D: Unopposed α.) (E: For anticholinergic poisoning.) Source: Ch 0470, Cardiovascular Therapy; Table 470-4"
+  },
+  {
+   "q": "A 45-year-old man presents with apparent drunkenness, then vomiting, blurred vision and \"snowstorm\" visual clouding. He has a large anion gap acidosis and an elevated osmolal gap. Fundoscopy shows retinal edema. In addition to bicarbonate, what is the most appropriate treatment?",
+   "options": [
+    "Deferoxamine",
+    "Physostigmine",
+    "Fomepizole",
+    "Naloxone",
+    "Methylene blue"
+   ],
+   "answer": 2,
+   "explain": "Methanol causes ethanol-like intoxication, an elevated osmolal gap, then AGMA with visual and retinal toxicity from formic acid. It is treated with fomepizole or ethanol, plus folate. (A: Iron.) (B: Anticholinergic.) (D: Opioid.) (E: Methemoglobinemia.) Source: Ch 0470, Table 470-4"
+  },
+  {
+   "q": "A 52-year-old woman ingests a large quantity of aspirin. She has tinnitus, vomiting and hyperventilation. Blood gas shows respiratory alkalosis with an anion gap metabolic acidosis. She is alert, with no renal failure. In addition to IV fluids and glucose, what therapy enhances elimination?",
+   "options": [
+    "Acidification of the urine with ammonium chloride",
+    "Multiple-dose activated charcoal with sorbitol",
+    "Gastric lavage",
+    "Urinary alkalinization with IV sodium bicarbonate",
+    "Flumazenil"
+   ],
+   "answer": 3,
+   "explain": "Urinary alkalinization (urine pH ≥7.5) traps salicylate in the urine and enhances its excretion. (A: Acid diuresis is never indicated.) (B: Sorbitol is contraindicated with multiple-dose charcoal, and salicylate isn't on the MDAC list.) (C: Not an elimination method.) (E: Benzodiazepines.) Source: Ch 0470, Urinary Alkalinization; Table 470-4"
+  },
+  {
+   "q": "A 60-year-old man overdoses on sustained-release verapamil. He has BP 70/40, complete heart block and a glucose of 280 mg/dL. Which treatment is most appropriate?",
+   "options": [
+    "Flumazenil",
+    "IV calcium and glucagon, with high-dose insulin and dextrose if refractory",
+    "Physostigmine",
+    "Sodium nitrite",
+    "Fomepizole"
+   ],
+   "answer": 1,
+   "explain": "CCB poisoning causes AV block, hypotension and hyperglycemia. Calcium and glucagon are first, with high-dose insulin (with glucose and potassium), lipid emulsion and pacing for refractory cases. (A: Benzodiazepines.) (C: Anticholinergic.) (D: Cyanide.) (E: Toxic alcohols.) Source: Ch 0470, Table 470-4"
+  },
+  {
+   "q": "A 70-year-old woman takes a large intentional overdose of digoxin. She has nausea, visual changes, second-degree Mobitz II AV block and a potassium of 6.2 meq/L. What is the most appropriate treatment?",
+   "options": [
+    "IV calcium for hyperkalemia",
+    "Transvenous pacing as first-line",
+    "Procainamide",
+    "Hemodialysis",
+    "Digoxin-specific antibody fragments"
+   ],
+   "answer": 4,
+   "explain": "Digoxin-specific Fab fragments are indicated for compromising dysrhythmias, Mobitz II or third-degree block, and potassium >5.5 meq/L in acute poisoning. (A: Not the specified treatment.) (B: Internal pacing can increase ventricular irritability; reserve for refractory cases.) (C: Not indicated.) (D: Not listed for digoxin.) Source: Ch 0470, Table 470-4"
+  },
+  {
+   "q": "A 28-year-old man receives topical benzocaine for endoscopy. He develops gray-brown cyanosis that does not improve with supplemental oxygen. PO₂ is normal, and the methemoglobin fraction by co-oximetry is 35%. He has no known enzyme deficiencies. What is the most appropriate treatment?",
+   "options": [
+    "Hydroxocobalamin",
+    "Hyperbaric oxygen first-line",
+    "IV methylene blue",
+    "Sodium thiosulfate",
+    "Physostigmine"
+   ],
+   "answer": 2,
+   "explain": "Methemoglobinemia (local anesthetics, dapsone, nitrites) causes cyanosis unresponsive to oxygen. IV methylene blue is given for a fraction >30% or symptomatic hypoxemia; it is contraindicated in G6PD deficiency. (A: Cyanide.) (B: For severe or refractory cases.) (D: Cyanide.) (E: Anticholinergic.) Source: Ch 0470, Table 470-4"
+  },
+  {
+   "q": "A 50-year-old woman ingested 20 tablets of sustained-release diltiazem 6 hours ago. She remains asymptomatic, with normal vital signs and ECG. What is the most appropriate disposition?",
+   "options": [
+    "Admit for continued cardiac monitoring because toxicity may be delayed ≥12 hours",
+    "Discharge, because she is asymptomatic at 6 hours",
+    "Discharge with outpatient follow-up in 1 week",
+    "Give syrup of ipecac and discharge",
+    "Discharge after a negative urine drug screen"
+   ],
+   "answer": 0,
+   "explain": "Most patients asymptomatic at 6 hours can be discharged, but toxic time-bombs need longer observation. CCB onset may be delayed ≥12 hours after sustained-release overdose. (B: Ignores the sustained-release exception.) (C: Ignores the sustained-release exception.) (D: No role.) (E: Screens don't change management here.) Source: Ch 0470, General Principles; Table 470-4"
+  },
+  {
+   "q": "A 40-year-old firefighter is pulled from a burning building with coma, hypotension and severe lactic acidosis. Carboxyhemoglobin is moderately elevated. Which antidote is most appropriate in addition to high-dose oxygen?",
+   "options": [
+    "Methylene blue",
+    "Physostigmine",
+    "Deferoxamine",
+    "IV hydroxocobalamin",
+    "Glucagon"
+   ],
+   "answer": 3,
+   "explain": "Coma, metabolic acidosis and cardiovascular dysfunction in a fire victim warrant IV hydroxocobalamin (or nitrite and thiosulfate) for cyanide, plus high-dose oxygen. (A: Methemoglobinemia.) (B: Anticholinergic.) (C: Iron.) (E: β-blocker.) Source: Ch 0470, Table 470-4"
+  },
+  {
+   "q": "A 35-year-old woman with epilepsy overdoses on phenobarbital and remains comatose. She is intubated with normal bowel sounds. Which elimination method is specifically recommended for phenobarbital?",
+   "options": [
+    "Acid diuresis",
+    "Multiple-dose activated charcoal without sorbitol",
+    "Syrup of ipecac",
+    "Whole-bowel irrigation",
+    "Exchange transfusion"
+   ],
+   "answer": 1,
+   "explain": "Multiple-dose activated charcoal (0.5–1 g/kg every 2–4 h) enhances elimination of phenobarbital, theophylline, carbamazepine, dapsone and quinine. Cathartics are contraindicated with it. (A: Never indicated.) (C: No role.) (D: For packets, metals and poorly adsorbed agents.) (E: For hemolysis and methemoglobinemia.) Source: Ch 0470, Multiple-Dose Activated Charcoal"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0489-caring-for-the-geriatric-patient",
+ "name": "Caring for the Geriatric Patient (Harrison Ch 489)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 489: Caring for the Geriatric Patient.",
+ "chapter": "Geriatrics",
+ "flashcards": [
+  {
+   "front": "Fastest-growing population segment?",
+   "back": "Age >80"
+  },
+  {
+   "front": "Multimorbidity in those >80?",
+   "back": "~Half have 3 chronic conditions; 1/3 have ≥4"
+  },
+  {
+   "front": "5M's of geriatrics?",
+   "back": "Mentation, Medications, Mobility, Multicomplexity, Matters most"
+  },
+  {
+   "front": "Core of the 5M's?",
+   "back": "What matters most to the patient"
+  },
+  {
+   "front": "Feeding tubes in advanced dementia?",
+   "back": "Don't — offer oral assisted feeding"
+  },
+  {
+   "front": "First-line for behavioral symptoms of dementia?",
+   "back": "Nonpharmacologic — not antipsychotics"
+  },
+  {
+   "front": "Choosing Wisely HbA1c advice?",
+   "back": "Avoid drugs other than metformin to reach HbA1c <7.5%"
+  },
+  {
+   "front": "Benzodiazepines first-line for insomnia/agitation/delirium in elderly?",
+   "back": "No (Choosing Wisely)"
+  },
+  {
+   "front": "Asymptomatic bacteriuria in older adults?",
+   "back": "Don't treat"
+  },
+  {
+   "front": "Polypharmacy screen question?",
+   "back": "Taking ≥5 routine medications?"
+  },
+  {
+   "front": "Fall screening questions?",
+   "back": "Fallen in past year? Afraid of falling? Trouble with stairs/chairs?"
+  },
+  {
+   "front": "Incontinence screening question with best yield?",
+   "back": "'Do you wear pads?'"
+  },
+  {
+   "front": "Weight loss screen threshold?",
+   "back": "<100 lb or ≥10 lb unintentional loss over 6 months"
+  },
+  {
+   "front": "Hearing screen positive — first step?",
+   "back": "Check for cerumen impaction"
+  },
+  {
+   "front": "Mini-Cog?",
+   "back": "3-item recall + clock drawing"
+  },
+  {
+   "front": "Foot exam clue: no socks?",
+   "back": "Difficulty donning socks (e.g., hip arthritis)"
+  },
+  {
+   "front": "Capacity vs competence?",
+   "back": "Capacity: clinical, decision-specific; competence: legal (court)"
+  },
+  {
+   "front": "Before declaring lack of capacity, exclude?",
+   "back": "Poor information, sensory impairment, language, literacy, acute illness"
+  },
+  {
+   "front": "Capacity assessment tools?",
+   "back": "MacCAT-T, CCTI"
+  },
+  {
+   "front": "Fatal crash risk ≥85 years?",
+   "back": "Up to 9× higher"
+  },
+  {
+   "front": "Best driving evaluation?",
+   "back": "Neuropsychological testing + on-road OT evaluation"
+  },
+  {
+   "front": "Anemia, abnormal TFTs, ↑LFTs in elderly?",
+   "back": "Not normal aging — evaluate"
+  },
+  {
+   "front": "Colorectal screening age 76–85?",
+   "back": "Only if never screened and fit for treatment"
+  },
+  {
+   "front": "Routine vaccines for older adults?",
+   "back": "Influenza, pneumococcal, shingles (+ COVID/RSV per CDC)"
+  },
+  {
+   "front": "HYVET result?",
+   "back": "Treating HTN in ≥80 (target ≤150) ↓stroke, HF, mortality"
+  },
+  {
+   "front": "SPRINT exclusions?",
+   "back": "Diabetes, prior stroke, HF, standing SBP <110"
+  },
+  {
+   "front": "SBP target for healthy older adult, low fall risk?",
+   "back": "<130"
+  },
+  {
+   "front": "SBP target with diabetes, HF or postural hypotension?",
+   "back": "Higher (e.g., <150)"
+  },
+  {
+   "front": "Hypoglycemia ED visits in diabetics ≥75?",
+   "back": "2× risk"
+  },
+  {
+   "front": "ADA HbA1c for healthy older adults?",
+   "back": "7–7.5%"
+  },
+  {
+   "front": "First-line diabetes drug in elderly?",
+   "back": "Metformin (OK with eGFR ≥30)"
+  },
+  {
+   "front": "Sulfonylurea contraindicated in elderly?",
+   "back": "Glyburide (long-acting); glipizide preferred"
+  },
+  {
+   "front": "Insulin regimen to avoid long term in elderly?",
+   "back": "Sliding scale"
+  },
+  {
+   "front": "Statins in ≥75 for secondary prevention?",
+   "back": "Yes — moderate to high dose after MI/stroke"
+  },
+  {
+   "front": "Statins with life expectancy ≤1 year?",
+   "back": "Discontinue (↑QOL, no ↑CV events)"
+  },
+  {
+   "front": "Most common cause of chronic pain in elderly?",
+   "back": "Osteoarthritis"
+  },
+  {
+   "front": "First-line pharmacologic OA treatment in elderly?",
+   "back": "Acetaminophen 1 g 2–3×/day"
+  },
+  {
+   "front": "PPI risks in elderly?",
+   "back": "Pneumonia, osteoporosis, C. difficile, ?dementia"
+  },
+  {
+   "front": "Tramadol cautions?",
+   "back": "Contraindicated with seizures; serotonin toxicity with SSRIs/SNRIs"
+  },
+  {
+   "front": "Duloxetine dosing in elderly pain?",
+   "back": "Start 20 mg, max 60 mg"
+  },
+  {
+   "front": "Bowel regimen with opioids?",
+   "back": "Fluids, bulk agent, senna or PEG (docusate variable)"
+  },
+  {
+   "front": "Does age alone predict chemotherapy harm?",
+   "back": "No — comorbidity and function do"
+  },
+  {
+   "front": "Most common cause of anemia in elderly?",
+   "back": "Iron deficiency"
+  },
+  {
+   "front": "Unexplained anemia of aging?",
+   "back": "Normocytic, mild, low retic, low/normal EPO; >1/3 of cases"
+  },
+  {
+   "front": "Transfusion threshold after orthopedic surgery in elderly?",
+   "back": "Hb <8"
+  },
+  {
+   "front": "HF prevalence ≥80?",
+   "back": "~20%; two-thirds HFpEF"
+  },
+  {
+   "front": "Annual fall rates?",
+   "back": "1/3 community; 1/2 long-term care"
+  },
+  {
+   "front": "Unexplained falls in dementia — common cause?",
+   "back": "Postural hypotension/syncope (up to half)"
+  },
+  {
+   "front": "Drugs causing bradycardia and falls?",
+   "back": "β-blockers, cholinesterase inhibitors"
+  },
+  {
+   "front": "Brain imaging after fall can be avoided if?",
+   "back": "No head trauma, no neuro signs, no anticoagulation (monitor 48–72 h)"
+  },
+  {
+   "front": "Most effective fall interventions?",
+   "back": "PT strength/balance, Tai Chi"
+  },
+  {
+   "front": "Vitamin D dose for falls?",
+   "back": "≥800 IU/day; 60,000 IU monthly ↑falls"
+  },
+  {
+   "front": "Why fall alert system?",
+   "back": "Prevents long lie → rhabdomyolysis"
+  },
+  {
+   "front": "AF + high fall risk?",
+   "back": "Anticoagulate (stroke > bleeding risk); consider LAA closure"
+  },
+  {
+   "front": "Postural hypotension drugs?",
+   "back": "Midodrine, fludrocortisone, droxidopa"
+  },
+  {
+   "front": "Main drugs causing ADE hospitalizations?",
+   "back": "Warfarin/antiplatelets, insulin/hypoglycemics"
+  },
+  {
+   "front": "Potentially inappropriate drug lists?",
+   "back": "Beers criteria, STOPP"
+  },
+  {
+   "front": "Prescribing cascade example?",
+   "back": "Diuretic for amlodipine edema"
+  },
+  {
+   "front": "Renal dosing formula in elderly?",
+   "back": "Cockcroft-Gault (underestimates CrCl — safer)"
+  },
+  {
+   "front": "Drugs to consider deprescribing?",
+   "back": "Antihypertensives with hypotension, benzos, anticholinergics, PPIs, statins/aspirin at end of life"
+  },
+  {
+   "front": "Delirium in hospitalized elderly?",
+   "back": "Up to 40%"
+  },
+  {
+   "front": "CAM criteria?",
+   "back": "Acute/fluctuating + inattention + (disorganized thinking or altered LOC)"
+  },
+  {
+   "front": "Delirium antipsychotic options?",
+   "back": "Low-dose risperidone 0.25–0.5 mg or quetiapine 12.5–50 mg"
+  },
+  {
+   "front": "Benzodiazepine to avoid in delirium?",
+   "back": "Alprazolam (use low-dose lorazepam if needed)"
+  },
+  {
+   "front": "MCI prevalence and progression?",
+   "back": "~20% >70; 15–20%/year progress"
+  },
+  {
+   "front": "Dementia prevalence at 85?",
+   "back": "30–40%"
+  },
+  {
+   "front": "Dementia with Lewy bodies features?",
+   "back": "Early parkinsonism, fluctuating attention, visual hallucinations; up to 25%"
+  },
+  {
+   "front": "Dementia labs?",
+   "back": "CBC, CMP, TSH, B12 ± syphilis, HIV"
+  },
+  {
+   "front": "New agitation in dementia — consider?",
+   "back": "Medical precipitants; pain → acetaminophen trial"
+  },
+  {
+   "front": "Cholinesterase inhibitor adverse effects?",
+   "back": "GI, nightmares, bradycardia, syncope, falls"
+  },
+  {
+   "front": "Memantine adverse effects?",
+   "back": "Dizziness, headache, confusion, constipation"
+  },
+  {
+   "front": "Anti-amyloid antibody concerns?",
+   "back": "No major cognitive impact; intracerebral hemorrhage, cost"
+  },
+  {
+   "front": "Urinary incontinence prevalence >65?",
+   "back": "1/3 women, 15–20% men; 60–80% nursing homes"
+  },
+  {
+   "front": "Most important complication of incontinence/OAB?",
+   "back": "Falls rushing to toilet"
+  },
+  {
+   "front": "OAB symptoms?",
+   "back": "Urgency, frequency (≥q2h), nocturia"
+  },
+  {
+   "front": "Tool to distinguish stress vs urge?",
+   "back": "3IQ questionnaire"
+  },
+  {
+   "front": "Most common incontinence type in older women?",
+   "back": "Mixed (urge more bothersome)"
+  },
+  {
+   "front": "Estrogen in incontinence?",
+   "back": "Topical may help; oral worsens incontinence"
+  },
+  {
+   "front": "Postvoid residual interpretation?",
+   "back": "0–100 normal; 100–200 symptom-based; >200 abnormal"
+  },
+  {
+   "front": "Drug causing stress incontinence via cough?",
+   "back": "ACE inhibitors"
+  },
+  {
+   "front": "Drugs causing edema → nocturia?",
+   "back": "CCBs, gabapentin, pregabalin, TZDs"
+  },
+  {
+   "front": "Stress incontinence first-line?",
+   "back": "Pelvic muscle (Kegel) exercises"
+  },
+  {
+   "front": "Urge/OAB drug therapy?",
+   "back": "Antimuscarinics or β3-agonists (no anticholinergic effects)"
+  },
+  {
+   "front": "Man with OAB, normal PVR, failed α-blocker?",
+   "back": "Add antimuscarinic or β3-agonist"
+  },
+  {
+   "front": "Incontinence with cognitive impairment?",
+   "back": "Prompted voiding, habit training, pads"
+  },
+  {
+   "front": "Insomnia prevalence >65?",
+   "back": "~30%"
+  },
+  {
+   "front": "RLS risk factors?",
+   "back": "Family history, iron deficiency, antihistamines, antidepressants; women 2×"
+  },
+  {
+   "front": "Nap rule for insomnia?",
+   "back": "≤1 nap/day, ≤30 min"
+  },
+  {
+   "front": "Stimulus control rule?",
+   "back": "Out of bed if not asleep within 20 min"
+  },
+  {
+   "front": "Safer options for sleep-onset insomnia in elderly?",
+   "back": "Melatonin or low-dose trazodone"
+  },
+  {
+   "front": "Fried frailty criteria?",
+   "back": "Weight loss, weakness, exhaustion, slowness, low activity"
+  },
+  {
+   "front": "Frailty and BMI?",
+   "back": "U-shaped relationship"
+  },
+  {
+   "front": "Frailty interventions?",
+   "back": "Physical activity + nutritional supplementation"
+  },
+  {
+   "front": "Elder abuse incidence?",
+   "back": "≥8–10% per year"
+  },
+  {
+   "front": "How to screen for elder abuse?",
+   "back": "Interview patient alone"
+  },
+  {
+   "front": "Fracture suggesting punch vs fall?",
+   "back": "Jaw/zygomatic (punch) vs orbital/nasal (fall)"
+  },
+  {
+   "front": "Signs of financial abuse?",
+   "back": "Can't pay for meds/food, missed appointments, unexplained weight loss"
+  },
+  {
+   "front": "CPR survival in nursing home residents?",
+   "back": "Almost zero"
+  },
+  {
+   "front": "CPR survival in hospitalized ≥65?",
+   "back": "<20%"
+  },
+  {
+   "front": "Hip fracture co-management benefit?",
+   "back": "↓complications and length of stay"
+  },
+  {
+   "front": "Project RED core?",
+   "back": "Discharge advocate; med reconciliation; call 2–3 days post-discharge"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "An 84-year-old man is hospitalized for pneumonia. On day 2 he becomes acutely confused and inattentive and pulls out his IV line. He is hallucinating and is trying to climb out of bed. Reorientation, family presence and environmental measures have failed. What is the most appropriate medication?",
+   "options": [
+    "Alprazolam 0.5 mg",
+    "Low-dose quetiapine at night",
+    "Diphenhydramine 50 mg",
+    "High-dose haloperidol",
+    "Diazepam 10 mg"
+   ],
+   "answer": 1,
+   "explain": "If a delirious patient is a danger to self or others, or has hallucinations, low-dose risperidone (0.25–0.5 mg) or quetiapine (12.5–50 mg at night) may be effective. More sedating antipsychotics and benzodiazepines should be avoided. (A: Avoid; dependence risk.) (C: Anticholinergic; worsens cognition.) (D: Avoid more sedating, high doses.) (E: Benzodiazepine; avoid.) Source: Ch 0489, Cognitive Impairment: Management"
+  },
+  {
+   "q": "An 80-year-old woman has new confusion. Using the Confusion Assessment Method, which feature is required for a diagnosis of delirium, along with acute onset and fluctuating course?",
+   "options": [
+    "Visual hallucinations",
+    "Fever",
+    "Memory loss for remote events",
+    "Inattention",
+    "Agitation"
+   ],
+   "answer": 3,
+   "explain": "CAM requires acute onset and fluctuating course, plus inattention, plus either disorganized thinking or altered level of consciousness. (A: Not required.) (B: Not required.) (C: Not required.) (E: Not required.) Source: Ch 0489, Cognitive Impairment: Evaluation"
+  },
+  {
+   "q": "An 82-year-old man with type 2 diabetes, eGFR 45 and mild cognitive impairment takes glyburide. He has had two hypoglycemic episodes, and his HbA1c is 6.6%. Which change is most appropriate?",
+   "options": [
+    "Stop glyburide and use an agent with low hypoglycemia risk, such as metformin",
+    "Add sliding-scale insulin",
+    "Increase glyburide",
+    "Switch to multiple daily insulin injections",
+    "Target an HbA1c below 6.5%"
+   ],
+   "answer": 0,
+   "explain": "Glyburide is long-acting and contraindicated in older adults. Metformin is first-line, has low hypoglycemia risk and can be used with eGFR ≥30. The HbA1c target is about 7–7.5%. (B: Avoid sliding scale.) (C: Worsens hypoglycemia.) (D: Too complex and risky.) (E: Harms outweigh benefits.) Source: Ch 0489, Diabetes; Table 489-4"
+  },
+  {
+   "q": "A 79-year-old woman with heart failure, CKD and knee osteoarthritis wants oral pain medication. Nonpharmacologic therapy has been started. What is the most appropriate first-line oral analgesic?",
+   "options": [
+    "Naproxen with a proton pump inhibitor",
+    "Ibuprofen as needed",
+    "Acetaminophen 1 g 2–3 times daily",
+    "Oxycodone extended-release",
+    "Celecoxib"
+   ],
+   "answer": 2,
+   "explain": "Given NSAID toxicity in older adults (GI bleeding, renal injury, fluid retention, HF), acetaminophen 1 g 2–3 times daily is the basis of pharmacologic OA treatment. (A: NSAID risks outweigh benefits, and the PPI adds its own risks.) (B: NSAID.) (D: Reserved for failure, and started short-acting.) (E: NSAID.) Source: Ch 0489, Osteoarthritis and Chronic Pain"
+  },
+  {
+   "q": "An 81-year-old man with nonvalvular atrial fibrillation has fallen twice in the past year without serious injury. His physician is considering stopping anticoagulation because of fall risk. What is the most appropriate approach?",
+   "options": [
+    "Stop anticoagulation because falls outweigh stroke risk",
+    "Switch to aspirin alone",
+    "Stop all antithrombotic therapy",
+    "Hospitalize for observation",
+    "Continue anticoagulation, address fall risk, and consider left atrial appendage closure"
+   ],
+   "answer": 4,
+   "explain": "In older people at high fall risk with AF, the risk of life-threatening bleeding is substantially lower than the risk of stroke. Anticoagulation is generally preferred, and LAA closure should be considered. (A: Stroke risk is greater.) (B: Not the recommendation.) (C: Not the recommendation.) (D: Not indicated.) Source: Ch 0489, Falls: Management"
+  },
+  {
+   "q": "A 76-year-old woman is brought to the ED after tripping on a rug. She has a bruised hip. She did not hit her head, has no neurologic symptoms or signs, and takes no anticoagulants. Hip x-ray is negative. Which approach to brain imaging is reasonable?",
+   "options": [
+    "CT head is mandatory for all older patients who fall",
+    "Avoid brain imaging and monitor over 48–72 hours for indications",
+    "Obtain MRI brain",
+    "Obtain EEG",
+    "Obtain a carotid ultrasound"
+   ],
+   "answer": 1,
+   "explain": "It's reasonable to avoid brain imaging when there is no head trauma, no neurologic findings and no anticoagulation, and to monitor over 48–72 hours. (A: Not mandatory.) (C: Not indicated.) (D: Only if seizure is suspected.) (E: Not indicated.) Source: Ch 0489, Falls: Management"
+  },
+  {
+   "q": "A 78-year-old woman with recurrent falls and low vitamin D asks about supplementation. Which regimen is associated with an increased risk of falls?",
+   "options": [
+    "Vitamin D 800 IU daily",
+    "Vitamin D 1000 IU daily",
+    "Strength and balance training plus vitamin D 800 IU daily",
+    "Vitamin D 60,000 IU once monthly",
+    "Tai Chi without vitamin D"
+   ],
+   "answer": 3,
+   "explain": "High-dose vitamin D (60,000 IU monthly) has been associated with increased falls. At least 800 IU/day is probably favorable. (A: Favorable.) (B: Favorable.) (C: Favorable.) (E: Tai Chi is effective.) Source: Ch 0489, Falls: Management"
+  },
+  {
+   "q": "An 88-year-old man with metastatic cancer and an estimated life expectancy of less than 6 months takes atorvastatin for primary prevention. What is the best recommendation?",
+   "options": [
+    "Discontinue the statin",
+    "Increase to high-intensity statin",
+    "Add ezetimibe",
+    "Continue indefinitely",
+    "Check a lipid panel every 3 months"
+   ],
+   "answer": 0,
+   "explain": "In older adults with life expectancy up to 1 year, stopping statins improved quality of life and reduced pill burden without increasing cardiovascular events. (B: Benefit requires long-term use.) (C: Same.) (D: Same.) (E: Same.) Source: Ch 0489, Hyperlipidemia"
+  },
+  {
+   "q": "A 77-year-old man has urgency, frequency and nocturia despite tamsulosin and finasteride. His postvoid residual is 40 mL. What is the most appropriate next step?",
+   "options": [
+    "Indwelling catheter",
+    "Stop tamsulosin",
+    "Add an antimuscarinic or β3-adrenergic agonist",
+    "Oral estrogen",
+    "Intermittent self-catheterization"
+   ],
+   "answer": 2,
+   "explain": "In men with OAB and a normal postvoid residual who don't respond to an α-blocker (± 5α-reductase inhibitor), adding an antimuscarinic or β3-agonist may help, with very low retention risk. (A: Not indicated with a normal PVR.) (B: Not indicated.) (D: Oral estrogens worsen incontinence.) (E: Not indicated with a normal PVR.) Source: Ch 0489, Urinary Incontinence: Management"
+  },
+  {
+   "q": "A 70-year-old woman leaks urine when she coughs, sneezes or lifts groceries. She has no urgency. Postvoid residual is normal. What is the primary initial treatment?",
+   "options": [
+    "Oral estrogen",
+    "Antimuscarinic medication",
+    "Indwelling catheter",
+    "α-Blocker",
+    "Pelvic muscle (Kegel) exercises"
+   ],
+   "answer": 4,
+   "explain": "Stress incontinence (leakage with cough or lifting) is treated first with pelvic muscle exercises and behavioral measures. (A: Contraindicated.) (B: For urge.) (C: Not indicated.) (D: For men with prostate enlargement.) Source: Ch 0489, Table 489-12"
+  },
+  {
+   "q": "A 74-year-old man reports difficulty falling asleep for several months. He drinks coffee in the afternoon and naps for 2 hours daily. He has no snoring or leg symptoms. What is the most appropriate initial management?",
+   "options": [
+    "Zolpidem nightly",
+    "Sleep hygiene and stimulus-control therapy",
+    "Lorazepam at bedtime",
+    "Diphenhydramine nightly",
+    "Referral for polysomnography"
+   ],
+   "answer": 1,
+   "explain": "Nonpharmacologic management is first-line: avoid caffeine after lunch, limit naps to one of ≤30 minutes, and use stimulus control (get out of bed if not asleep in 20 minutes). (A: Hypnotics aren't first choice.) (C: Hangover, falls, rebound.) (D: Anticholinergic.) (E: For suspected OSA, RLS or PLMS.) Source: Ch 0489, Sleep Disorders; Table 489-13"
+  },
+  {
+   "q": "An 83-year-old woman with dementia arrives with her son, who says she fell. Exam shows a mandibular fracture, bruises in several stages of healing, and abrasions on both wrists. What is the most appropriate next step?",
+   "options": [
+    "Accept the fall explanation and discharge",
+    "Interview the patient with her son present",
+    "Order a bone density scan only",
+    "Interview the patient alone and report suspected abuse to adult protective services",
+    "Start a fall-prevention program only"
+   ],
+   "answer": 3,
+   "explain": "Injuries in different stages of healing, restraint abrasions and a jaw fracture (more typical of a punch than a fall) suggest physical abuse. Interview the patient alone and report to the appropriate agency. (A: Ignores red flags.) (B: Screen without the caregiver.) (C: Misses abuse.) (E: Misses abuse.) Source: Ch 0489, Table 489-14"
+  },
+  {
+   "q": "A 79-year-old woman is assessed for frailty using the Fried phenotype. Which finding is one of the five Fried criteria?",
+   "options": [
+    "Unintentional weight loss",
+    "Urinary incontinence",
+    "Polypharmacy",
+    "Hearing loss",
+    "Depression"
+   ],
+   "answer": 0,
+   "explain": "Fried's frailty phenotype is unintentional weight loss, weakness, exhaustion, slowness and low activity. (B: Not a Fried criterion.) (C: Not a Fried criterion.) (D: Not a Fried criterion.) (E: Not a Fried criterion.) Source: Ch 0489, Frailty"
+  },
+  {
+   "q": "An 86-year-old nursing home resident with moderate Alzheimer's disease develops new agitation and calling out over 3 days. She cannot describe symptoms. Vital signs are normal. What is the most appropriate next step?",
+   "options": [
+    "Start haloperidol",
+    "Start lorazepam",
+    "Medical evaluation for precipitants and a therapeutic trial of acetaminophen for possible pain",
+    "Physical restraints",
+    "Increase donepezil"
+   ],
+   "answer": 2,
+   "explain": "New behavioral symptoms in dementia need a medical evaluation for treatable precipitants. Pain is hard to detect, so consider a therapeutic trial of acetaminophen. (A: Antipsychotics aren't first choice.) (B: Avoid benzodiazepines.) (D: Improper restraint use is listed as physical abuse.) (E: Doesn't address the precipitant.) Source: Ch 0489, Cognitive Impairment: Management"
+  }
+ ]
+},
 ];
