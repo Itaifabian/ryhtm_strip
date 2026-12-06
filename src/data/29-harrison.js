@@ -48010,4 +48010,3108 @@ const HARRISON_TOPICS = [
   }
  ]
 },
+{
+ "id": "harrison-ch0441-migraine-and-other-primary-headache-disorders",
+ "name": "Migraine and Other Primary Headache Disorders (Harrison Ch 441)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 441: Migraine and Other Primary Headache Disorders.",
+ "chapter": "Neurology",
+ "flashcards": [
+  {
+   "front": "Most common primary headache? Most disabling?",
+   "back": "Tension-type headache; migraine"
+  },
+  {
+   "front": "Migraine prevalence?",
+   "back": "~15% of women and 6% of men per year"
+  },
+  {
+   "front": "Four phases of migraine?",
+   "back": "Premonitory, aura (20–25%), headache, postdrome"
+  },
+  {
+   "front": "Migraine premonitory symptoms?",
+   "back": "Yawning, sleepiness, fatigue, brain fog, mood change, neck discomfort, polyuria, food cravings"
+  },
+  {
+   "front": "Common migraine triggers?",
+   "back": "Altered sleep, hunger, stress let-down, exertion, weather change, menses, alcohol, nitrates"
+  },
+  {
+   "front": "Migraine diagnostic criteria?",
+   "back": "4–72 h attacks; ≥2 of unilateral/throbbing/movement-aggravated/moderate–severe; plus nausea or photophobia+phonophobia"
+  },
+  {
+   "front": "Chronic migraine definition?",
+   "back": "≥15 headache days/month with ≥8 migraine days"
+  },
+  {
+   "front": "Practical migraine vs TTH distinction?",
+   "back": "Migraine has associated features; TTH is featureless"
+  },
+  {
+   "front": "Visual snow vs aura?",
+   "back": "Visual snow: pan-field static; aura: scintillating zigzags moving across the field"
+  },
+  {
+   "front": "Familial hemiplegic migraine genes?",
+   "back": "FHM1 CACNA1A (~50%), FHM2 ATP1A2 (~20%), FHM3 SCN1A"
+  },
+  {
+   "front": "Neuropeptides released in migraine?",
+   "back": "CGRP and PACAP"
+  },
+  {
+   "front": "Triptan vs ditan receptor targets?",
+   "back": "Triptans 5-HT1B/1D (vasoconstrictive + neural); ditans 5-HT1F (neural only)"
+  },
+  {
+   "front": "Migraine with brainstem aura?",
+   "back": "New name for basilar(-type) migraine"
+  },
+  {
+   "front": "Vestibular migraine?",
+   "back": "Migraine with prominent vertigo; ~one-third of vertigo referrals"
+  },
+  {
+   "front": "MIDAS grade IV?",
+   "back": "Severe disability, score >20"
+  },
+  {
+   "front": "If more drug needed within 60 min of acute migraine treatment?",
+   "back": "Increase dose next time or switch class"
+  },
+  {
+   "front": "Repeat dosing at 2 h: triptan vs gepant?",
+   "back": "Triptan ineffective; gepant effective"
+  },
+  {
+   "front": "OTC combination approved for mild–moderate migraine?",
+   "back": "Acetaminophen + aspirin + caffeine"
+  },
+  {
+   "front": "Aspirin + metoclopramide efficacy?",
+   "back": "Comparable to one dose of oral sumatriptan"
+  },
+  {
+   "front": "Most efficacious triptans?",
+   "back": "Rizatriptan and eletriptan"
+  },
+  {
+   "front": "Slower but better-tolerated triptans?",
+   "back": "Naratriptan and frovatriptan"
+  },
+  {
+   "front": "When to take a triptan in migraine with aura?",
+   "back": "After the aura ends, once headache starts"
+  },
+  {
+   "front": "Triptan contraindications?",
+   "back": "Ischemic cardiac, cerebrovascular or peripheral vascular disease"
+  },
+  {
+   "front": "How to reduce headache recurrence after sumatriptan?",
+   "back": "Add naproxen 500 mg"
+  },
+  {
+   "front": "Ergotamine vs triptans?",
+   "back": "More nausea but less recurrence; avoid nauseating doses"
+  },
+  {
+   "front": "Migraine with early vomiting — options?",
+   "back": "Nasal zolmitriptan/zavegepant, SC sumatriptan 6 mg, rectal sumatriptan"
+  },
+  {
+   "front": "Gepants?",
+   "back": "CGRP receptor antagonists (rimegepant, ubrogepant, zavegepant); acute and preventive; very well tolerated"
+  },
+  {
+   "front": "Lasmiditan advantage and precautions?",
+   "back": "No vascular effects (OK with CV disease); dizziness ~15%; no driving for 8 h"
+  },
+  {
+   "front": "Role of oral dopamine antagonists in migraine?",
+   "back": "Improve gastric absorption and nausea (gastroparesis during attacks)"
+  },
+  {
+   "front": "ED migraine: prochlorperazine vs hydromorphone?",
+   "back": "Prochlorperazine superior"
+  },
+  {
+   "front": "Why avoid opioids in migraine?",
+   "back": "Don't treat mechanism, reduce later triptan response, habituation, overuse headache"
+  },
+  {
+   "front": "Medications most likely to cause medication-overuse headache?",
+   "back": "Opioid- or barbiturate-containing analgesics"
+  },
+  {
+   "front": "Acute medication frequency warranting caution?",
+   "back": "≥2 headache days per week"
+  },
+  {
+   "front": "When to start migraine prevention?",
+   "back": "≥4 migraine days/month or poor response to acute therapy"
+  },
+  {
+   "front": "Onset and duration of migraine preventives?",
+   "back": "Lag 2–12 weeks; continue 6–12 months then taper"
+  },
+  {
+   "front": "FDA-approved migraine preventives?",
+   "back": "Propranolol, timolol, valproate, topiramate, CGRP mAbs, rimegepant, atogepant"
+  },
+  {
+   "front": "CGRP monoclonal antibodies?",
+   "back": "Eptinezumab (IV q12wk), erenumab, fremanezumab, galcanezumab (SC)"
+  },
+  {
+   "front": "Beta blocker preventive contraindication?",
+   "back": "Asthma"
+  },
+  {
+   "front": "Topiramate side effects?",
+   "back": "Paresthesias, cognitive slowing, weight loss, glaucoma, kidney stones"
+  },
+  {
+   "front": "Preventives to avoid in women of reproductive age?",
+   "back": "Topiramate and valproate (fetal risk)"
+  },
+  {
+   "front": "Botulinum toxin for migraine?",
+   "back": "Chronic migraine only (155 U); negative in episodic"
+  },
+  {
+   "front": "Phenelzine precautions?",
+   "back": "MAOI: avoid tyramine, decongestants, meperidine"
+  },
+  {
+   "front": "Menstrual migraine prevention options?",
+   "back": "Night ergotamine, estrogen patches, rimegepant during menses"
+  },
+  {
+   "front": "Tension-type headache features?",
+   "back": "Bilateral bandlike pressure, builds slowly, no nausea/photophobia/throbbing; chronic ≥15 days/month"
+  },
+  {
+   "front": "Acute TTH treatment?",
+   "back": "Acetaminophen, aspirin, NSAIDs; triptans don't help pure TTH"
+  },
+  {
+   "front": "Only proven preventive for chronic TTH?",
+   "back": "Amitriptyline"
+  },
+  {
+   "front": "TAC hallmark?",
+   "back": "Short unilateral severe attacks with ipsilateral cranial autonomic symptoms"
+  },
+  {
+   "front": "Common TAC misdiagnosis?",
+   "back": "'Sinus headache' — decongestants ineffective"
+  },
+  {
+   "front": "Photophobia pattern in TACs?",
+   "back": "Unilateral, on the side of the pain"
+  },
+  {
+   "front": "Cluster attack duration and timing?",
+   "back": "15–180 min; same hour daily, ~50% nocturnal"
+  },
+  {
+   "front": "Cluster demographics and behavior?",
+   "back": "Men 3:1; restless, pacing/rocking during attacks"
+  },
+  {
+   "front": "Chronic cluster definition?",
+   "back": "<3 months of remission without treatment"
+  },
+  {
+   "front": "Cluster alcohol trigger?",
+   "back": "Yes (not PH or SUNCT)"
+  },
+  {
+   "front": "Cluster brain region?",
+   "back": "Posterior hypothalamus"
+  },
+  {
+   "front": "Acute cluster treatment?",
+   "back": "100% O2 10–12 L/min 15–20 min; sumatriptan 6 mg SC; nasal sumatriptan/zolmitriptan"
+  },
+  {
+   "front": "Oral sumatriptan in cluster?",
+   "back": "Not effective"
+  },
+  {
+   "front": "Short-term cluster prevention?",
+   "back": "Prednisone course, greater occipital nerve block, galcanezumab"
+  },
+  {
+   "front": "First-line long-term cluster prevention?",
+   "back": "Verapamil (160–960 mg/d); alternatives lithium, topiramate, melatonin"
+  },
+  {
+   "front": "Verapamil ECG monitoring in cluster?",
+   "back": "Baseline; 10 days after each increase >240 mg/d; every 6 months (heart block in ~20%)"
+  },
+  {
+   "front": "Paroxysmal hemicrania features?",
+   "back": "2–30 min attacks, >5/day, autonomic features, F = M"
+  },
+  {
+   "front": "Paroxysmal hemicrania treatment?",
+   "back": "Indomethacin (complete response); verapamil not useful"
+  },
+  {
+   "front": "PH needing >200 mg/d indomethacin suggests?",
+   "back": "Secondary PH (sellar/pituitary lesion) → MRI"
+  },
+  {
+   "front": "SUNCT attack duration and triggers?",
+   "back": "5–240 s; cutaneous triggers without refractory period"
+  },
+  {
+   "front": "SUNCT vs trigeminal neuralgia?",
+   "back": "TN: minimal autonomic signs and a clear refractory period"
+  },
+  {
+   "front": "SUNCT prevention and acute?",
+   "back": "Lamotrigine (best), topiramate, gabapentin; IV lidocaine"
+  },
+  {
+   "front": "Workup for SUNCT/SUNA?",
+   "back": "MRI with pituitary views and pituitary function tests"
+  },
+  {
+   "front": "Hemicrania continua?",
+   "back": "Continuous unilateral pain with exacerbations; women 2:1; complete indomethacin response"
+  },
+  {
+   "front": "Primary cough headache — exclude?",
+   "back": "Chiari malformation, posterior fossa/CSF obstruction, aneurysm, carotid/vertebrobasilar disease"
+  },
+  {
+   "front": "Primary cough headache treatment?",
+   "back": "Indomethacin; LP helps ~one-third"
+  },
+  {
+   "front": "Exercise headache secondary causes?",
+   "back": "Cardiac cephalgia (angina), pheochromocytoma, intracranial lesions, carotid stenosis"
+  },
+  {
+   "front": "SAH and sexual activity?",
+   "back": "5–12% of SAH are precipitated by intercourse"
+  },
+  {
+   "front": "Sex headache prevention?",
+   "back": "Propranolol or diltiazem; indomethacin/gepant/frovatriptan 30–45 min before"
+  },
+  {
+   "front": "Thunderclap headache differential?",
+   "back": "Sentinel aneurysm bleed, RCVS, dissection, cerebral venous thrombosis, MAOI-tyramine, pheochromocytoma"
+  },
+  {
+   "front": "First thunderclap headache workup?",
+   "back": "CT or MRI/MRA plus CSF examination"
+  },
+  {
+   "front": "Primary stabbing headache?",
+   "back": "Seconds-long irregular ice-pick stabs, no autonomic features; indomethacin"
+  },
+  {
+   "front": "Nummular headache?",
+   "back": "Fixed coin-shaped 1–6 cm pain; exclude local skin/bone lesions"
+  },
+  {
+   "front": "Hypnic headache features?",
+   "back": "Women >60; wakes from sleep, 15–30 min, up to 3×/night"
+  },
+  {
+   "front": "Hypnic headache secondary cause and treatment?",
+   "back": "Nocturnal hypertension (24-h BP monitoring); bedtime lithium or caffeine"
+  },
+  {
+   "front": "New daily persistent headache types?",
+   "back": "Migrainous (treat like migraine) or featureless (very refractory)"
+  },
+  {
+   "front": "Indomethacin-responsive headaches?",
+   "back": "Paroxysmal hemicrania, hemicrania continua, cough, exercise, sex, stabbing headache"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 28-year-old woman has recurrent headaches lasting about 24 hours, about twice a month. The pain is left-sided and throbbing, worse when climbing stairs, and accompanied by nausea and sensitivity to light and noise. Neurologic examination is normal. Which is the most likely diagnosis?",
+   "options": [
+    "Tension-type headache",
+    "Migraine without aura",
+    "Cluster headache",
+    "Hemicrania continua",
+    "Medication-overuse headache"
+   ],
+   "answer": 1,
+   "explain": "Recurrent 4–72 h attacks with ≥2 of unilateral, throbbing, movement-aggravated or moderate–severe pain, plus nausea or photophobia and phonophobia, meet migraine criteria. (A: TTH is featureless.) (C: Attacks are 15–180 min with autonomic features.) (D: Continuous unilateral pain.) (E: Requires frequent analgesic use.) Source: Ch 0441, Table 441-3"
+  },
+  {
+   "q": "A 34-year-old woman with migraine with aura asks when she should take her sumatriptan. Her attacks begin with 20 minutes of zigzag lines, followed by headache. What is the best advice?",
+   "options": [
+    "Take it as soon as the visual aura begins",
+    "Take it the evening before an expected attack",
+    "Take it only if the headache persists more than 24 hours",
+    "Take it with a second dose at 2 hours if the first fails",
+    "Take it after the aura ends, once the headache starts"
+   ],
+   "answer": 4,
+   "explain": "Triptans are generally not effective during the aura and should be taken after the aura ends and the headache begins. (A: Ineffective during aura.) (B: Triptans aren't preventive.) (C: Early treatment works best.) (D: Repeat triptan at 2 h is safe but ineffective.) Source: Ch 0441, Triptans"
+  },
+  {
+   "q": "A 58-year-old man with coronary artery disease and a prior stent has frequent disabling migraine attacks not relieved by NSAIDs. Which acute treatment is most appropriate?",
+   "options": [
+    "Lasmiditan",
+    "Sumatriptan",
+    "Rizatriptan",
+    "Ergotamine with caffeine",
+    "Dihydroergotamine nasal spray"
+   ],
+   "answer": 0,
+   "explain": "Lasmiditan acts at 5-HT1F receptors without vascular effects, filling a gap for patients with cardiovascular or cerebrovascular disease. (B: Triptans are contraindicated with ischemic heart disease.) (C: Same.) (D: Ergots also stimulate vascular 5-HT1 receptors.) (E: Same vascular concern.) Source: Ch 0441, Ditans"
+  },
+  {
+   "q": "A 41-year-old woman with migraine has headaches on 18 days per month. She takes a butalbital-containing analgesic almost daily. Which is the most likely contributing diagnosis?",
+   "options": [
+    "Cluster headache",
+    "Idiopathic intracranial hypertension",
+    "Paroxysmal hemicrania",
+    "Medication-overuse headache",
+    "New daily persistent headache"
+   ],
+   "answer": 3,
+   "explain": "Frequent use of acute medications, especially opioid or barbiturate-containing analgesics, induces refractory daily headache. (A: Short unilateral attacks with autonomic features.) (B: No supporting features.) (C: Short frequent unilateral attacks.) (E: Doesn't account for the overuse.) Source: Ch 0441, Medication-Overuse Headache"
+  },
+  {
+   "q": "A 26-year-old woman with asthma and episodic migraine on 6 days per month wants preventive treatment. Which preventive is contraindicated for her?",
+   "options": [
+    "Amitriptyline",
+    "A CGRP monoclonal antibody, stopped before conception",
+    "Propranolol",
+    "Candesartan",
+    "Melatonin"
+   ],
+   "answer": 2,
+   "explain": "Beta blockers are contraindicated in asthma. (A: Acceptable preventive.) (B: Effective and well tolerated.) (D: Acceptable preventive.) (E: Has trial evidence.) Source: Ch 0441, Table 441-6"
+  },
+  {
+   "q": "A 35-year-old man has excruciating right retro-orbital pain lasting 45 minutes, occurring every night at about 2 AM for the past 3 weeks, with right eye tearing, redness and nasal congestion. He paces the room during attacks. A similar period occurred last year. Which acute treatment is most appropriate?",
+   "options": [
+    "Oral sumatriptan",
+    "100% oxygen at 10–12 L/min via face mask",
+    "Oral naproxen",
+    "Indomethacin",
+    "Intranasal decongestant"
+   ],
+   "answer": 1,
+   "explain": "Cluster attacks respond to 100% oxygen at 10–12 L/min for 15–20 min, or SC sumatriptan. (A: Oral sumatriptan is ineffective in cluster headache.) (C: Too slow and ineffective.) (D: For paroxysmal hemicrania and hemicrania continua.) (E: Decongestants don't help TACs.) Source: Ch 0441, Treatment: Cluster Headache"
+  },
+  {
+   "q": "The same patient starts verapamil for long-term prevention of cluster headache, with plans to titrate the dose above 240 mg/day. Which monitoring is required?",
+   "options": [
+    "Baseline ECG and repeat ECG after dose increases",
+    "Monthly liver function tests",
+    "Serum drug levels every week",
+    "Annual echocardiography",
+    "No monitoring is needed at cluster doses"
+   ],
+   "answer": 0,
+   "explain": "Verapamil can cause heart block; ~20% develop ECG abnormalities. Get a baseline ECG, repeat 10 days after each increase above 240 mg/day, and every 6 months long term. (B: Not the main concern.) (C: Not used.) (D: Not required.) (E: Cluster doses are often far higher than cardiac doses.) Source: Ch 0441, Treatment: Cluster Headache"
+  },
+  {
+   "q": "A 45-year-old woman has 10–15 daily attacks of severe left orbital pain lasting 10 minutes, with ipsilateral lacrimation and rhinorrhea. Which treatment is expected to abolish the attacks completely?",
+   "options": [
+    "Verapamil",
+    "Oxygen",
+    "Lithium",
+    "Oral sumatriptan",
+    "Indomethacin"
+   ],
+   "answer": 4,
+   "explain": "Paroxysmal hemicrania (frequent, short unilateral attacks with autonomic features, women as often as men) responds completely to indomethacin. (A: Effective for cluster, not PH.) (B: For cluster headache.) (C: For cluster headache.) (D: Ineffective.) Source: Ch 0441, Paroxysmal Hemicrania"
+  },
+  {
+   "q": "A 50-year-old man has dozens of daily attacks of stabbing right periorbital pain lasting 30–60 seconds with marked right conjunctival injection and tearing. Attacks can be triggered by touching his face, with no refractory period. Indomethacin was ineffective. After MRI with pituitary views, which preventive drug is most effective?",
+   "options": [
+    "Verapamil",
+    "Indomethacin at a higher dose",
+    "Lamotrigine",
+    "Propranolol",
+    "Prednisone"
+   ],
+   "answer": 2,
+   "explain": "SUNCT (5–240 s attacks with conjunctival injection and tearing, cutaneous triggers, no refractory period) is best prevented with lamotrigine. (A: Cluster prevention.) (B: SUNCT doesn't respond to indomethacin.) (D: Migraine prevention.) (E: Cluster short-term prevention.) Source: Ch 0441, SUNCT/SUNA"
+  },
+  {
+   "q": "A 52-year-old man has sudden, severe headaches lasting a few minutes, brought on only by coughing, sneezing or straining. Neurologic examination is normal. What is the most important next step?",
+   "options": [
+    "Start indomethacin",
+    "Reassure him that it is benign",
+    "Start propranolol",
+    "MRI of the brain to exclude a Chiari malformation or posterior fossa lesion",
+    "Sumatriptan before coughing"
+   ],
+   "answer": 3,
+   "explain": "Serious causes must be excluded before diagnosing benign cough headache, including Chiari malformation and lesions obstructing CSF pathways. (A: Treatment only after excluding structural causes.) (B: Premature.) (C: Not the treatment.) (E: Not indicated.) Source: Ch 0441, Primary Cough Headache"
+  },
+  {
+   "q": "A 39-year-old woman has a constant bilateral pressing headache on 20 days per month for a year. There is no nausea, photophobia, phonophobia or worsening with activity. Examination is normal. Which preventive treatment has proven efficacy?",
+   "options": [
+    "Sertraline",
+    "Amitriptyline",
+    "Onabotulinumtoxin A",
+    "Diazepam",
+    "Sumatriptan daily"
+   ],
+   "answer": 1,
+   "explain": "For chronic TTH, amitriptyline is the only proven preventive. (A: SSRIs aren't effective.) (C: Negative trials in chronic TTH.) (D: Benzodiazepines aren't effective.) (E: Triptans don't help pure TTH.) Source: Ch 0441, Treatment: Tension-Type Headache"
+  },
+  {
+   "q": "A 67-year-old woman wakes at about 3 AM several nights a week with a moderate generalized headache lasting 20 minutes, without nausea or autonomic features. Examination is normal. Besides imaging, which evaluation is recommended?",
+   "options": [
+    "24-hour ambulatory blood pressure monitoring",
+    "Temporal artery biopsy",
+    "Polysomnography only",
+    "Lumbar puncture",
+    "Serum prolactin"
+   ],
+   "answer": 0,
+   "explain": "Hypnic headache (women >60, awakening from sleep) has poorly controlled hypertension as its main secondary consideration. 24-h BP monitoring is recommended. (B: No GCA features.) (C: Not the recommended test.) (D: Not indicated.) (E: Not relevant.) Source: Ch 0441, Hypnic Headache"
+  },
+  {
+   "q": "A 36-year-old woman presents with a sudden, severe headache that reached maximal intensity within a minute while she was resting. She has no history of headache. Which is the most appropriate approach?",
+   "options": [
+    "Diagnose primary thunderclap headache and give a triptan",
+    "Prescribe indomethacin for presumed sex headache",
+    "Begin migraine prevention",
+    "Neuroimaging and CSF examination",
+    "Reassure her and follow up in 1 month"
+   ],
+   "answer": 3,
+   "explain": "The first sudden-onset severe headache must be investigated with neuroimaging (CT or MRI/MRA) and CSF examination to exclude SAH, RCVS, dissection and venous thrombosis. (A: Primary thunderclap headache is a diagnosis of exclusion.) (B: No sexual trigger, and serious causes come first.) (C: Inappropriate.) (E: Dangerous.) Source: Ch 0441, Primary Thunderclap Headache"
+  },
+  {
+   "q": "A 30-year-old woman with migraine has frequent recurrence of headache several hours after sumatriptan relieves the initial pain. Which strategy is supported by randomized trials to reduce recurrence?",
+   "options": [
+    "Take a second dose of sumatriptan routinely at 2 hours",
+    "Add oral hydromorphone",
+    "Combine sumatriptan with naproxen 500 mg",
+    "Switch to butalbital-containing analgesics",
+    "Add caffeine 500 mg"
+   ],
+   "answer": 2,
+   "explain": "Adding naproxen 500 mg to sumatriptan augments its effect and reduces headache recurrence. (A: Repeat triptan dosing at 2 h is ineffective.) (B: Opioids are suboptimal and may reduce future triptan response.) (D: Risks medication-overuse headache.) (E: Not supported.) Source: Ch 0441, Triptans"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0442-alzheimer-s-disease",
+ "name": "Alzheimer's Disease (Harrison Ch 442)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 442: Alzheimer's Disease.",
+ "chapter": "Neurology",
+ "flashcards": [
+  {
+   "front": "Share of dementia due to Alzheimer disease?",
+   "back": "60–70%"
+  },
+  {
+   "front": "AD pathologic hallmarks?",
+   "back": "Neuritic Aβ plaques, neurofibrillary tangles (hyperphosphorylated tau), vascular amyloid"
+  },
+  {
+   "front": "Where does AD atrophy begin?",
+   "back": "Medial temporal lobes (entorhinal cortex, hippocampus)"
+  },
+  {
+   "front": "Nonamnestic AD presentations?",
+   "back": "Posterior cortical atrophy (visual), logopenic aphasia, corticobasal, frontal/dysexecutive"
+  },
+  {
+   "front": "Logopenic aphasia features?",
+   "back": "Naming and repetition difficulty"
+  },
+  {
+   "front": "MCI definition and progression?",
+   "back": "Objective memory deficit with preserved function; ~50% to dementia over 4 y (~12%/yr)"
+  },
+  {
+   "front": "Preclinical AD?",
+   "back": "Biomarker-positive amyloid without symptoms; precedes symptoms by ≥20 years"
+  },
+  {
+   "front": "Typical AD delusions?",
+   "back": "Simple — theft, infidelity, misidentification"
+  },
+  {
+   "front": "Most common cause of death in AD?",
+   "back": "Aspiration"
+  },
+  {
+   "front": "Typical AD duration?",
+   "back": "8–10 years (range 1–25)"
+  },
+  {
+   "front": "Autopsy confirmation rate of clinical AD diagnosis?",
+   "back": "~70–80%"
+  },
+  {
+   "front": "AD mimics in the elderly (biomarker negative)?",
+   "back": "LATE (TDP-43), PART, Lewy body disease, vascular, FTLD"
+  },
+  {
+   "front": "Early gait disturbance with mild memory loss suggests?",
+   "back": "Vascular dementia or NPH"
+  },
+  {
+   "front": "Early parkinsonism + fluctuating alertness + visual hallucinations?",
+   "back": "Dementia with Lewy bodies"
+  },
+  {
+   "front": "Rapid dementia over weeks–months with myoclonus and rigidity?",
+   "back": "Creutzfeldt-Jakob disease"
+  },
+  {
+   "front": "Behavioral change, intact navigation, anterior atrophy?",
+   "back": "Frontotemporal dementia"
+  },
+  {
+   "front": "Main purpose of CT/MRI in suspected AD?",
+   "back": "Exclude tumor, vascular disease, white matter disease, NPH"
+  },
+  {
+   "front": "FDG-PET pattern in AD?",
+   "back": "Posterior temporoparietal hypometabolism"
+  },
+  {
+   "front": "Amyloid PET in cognitively normal elderly?",
+   "back": "~25% positive"
+  },
+  {
+   "front": "Value of a negative amyloid PET in dementia?",
+   "back": "Makes AD unlikely"
+  },
+  {
+   "front": "CSF biomarkers of AD?",
+   "back": "↓Aβ42 and Aβ42/Aβ40 ratio; ↑p-tau181/p-tau217; total tau nonspecific"
+  },
+  {
+   "front": "Factors confounding plasma AD biomarkers?",
+   "back": "Reduced creatinine clearance, high BMI"
+  },
+  {
+   "front": "AD prevalence by age?",
+   "back": "3% at 65–74, 17% at 75–84, 32% ≥85"
+  },
+  {
+   "front": "Most important AD risk factors?",
+   "back": "Age and family history"
+  },
+  {
+   "front": "Proportion of autosomal dominant AD?",
+   "back": "1–2%"
+  },
+  {
+   "front": "Diabetes and AD risk?",
+   "back": "~3× increased"
+  },
+  {
+   "front": "Toxic vs nontoxic APP products?",
+   "back": "β→γ secretase: Aβ42 toxic, Aβ40 nontoxic; α secretase → nontoxic P3"
+  },
+  {
+   "front": "Neurotransmitter loss in AD?",
+   "back": "Acetylcholine (nucleus basalis of Meynert); also norepinephrine, serotonin"
+  },
+  {
+   "front": "Why does Down syndrome cause AD?",
+   "back": "Extra APP gene copy (chromosome 21); AD pathology in all surviving past 40"
+  },
+  {
+   "front": "Most common cause of early-onset familial AD?",
+   "back": "PSEN1 (chromosome 14), 40–70%; mean onset 45"
+  },
+  {
+   "front": "PSEN2 features?",
+   "back": "Chromosome 1; Volga German families; onset ~53, longer course"
+  },
+  {
+   "front": "Presenilin function?",
+   "back": "Part of γ-secretase; mutations ↑Aβ42"
+  },
+  {
+   "front": "ApoE chromosome and alleles?",
+   "back": "Chromosome 19; ε2 (protective), ε3, ε4 (risk)"
+  },
+  {
+   "front": "ApoE ε4 risk magnitude?",
+   "back": "One allele ~3×; two alleles 10–15×; each allele ~10 years earlier onset"
+  },
+  {
+   "front": "Is ApoE ε4 necessary or sufficient for AD?",
+   "back": "Neither"
+  },
+  {
+   "front": "When is ApoE testing recommended?",
+   "back": "Before anti-amyloid antibody therapy (ARIA risk)"
+  },
+  {
+   "front": "TREM2 homozygous mutation?",
+   "back": "Nasu-Hakola disease (frontal dementia + bone cysts)"
+  },
+  {
+   "front": "Cholinesterase inhibitors for AD?",
+   "back": "Donepezil, rivastigmine, galantamine — mild to severe AD"
+  },
+  {
+   "front": "Cholinesterase inhibitor side effects?",
+   "back": "Nausea, diarrhea, cramps, vivid dreams, bradycardia, muscle cramps"
+  },
+  {
+   "front": "Memantine mechanism and indication?",
+   "back": "NMDA antagonist; moderate–severe AD (not mild)"
+  },
+  {
+   "front": "Typical AD drug sequence?",
+   "back": "ChEI at mild stage; add memantine at moderate stage"
+  },
+  {
+   "front": "ChEIs or memantine in MCI?",
+   "back": "Not proven effective"
+  },
+  {
+   "front": "Lecanemab target, dosing, effect?",
+   "back": "Aβ protofibrils; IV every 2 weeks; 27% slowing on CDR-SB at 18 months"
+  },
+  {
+   "front": "Donanemab target, dosing, effect?",
+   "back": "Pyroglutamate Aβ in plaques; IV monthly; 22–28% slowing; stopped after amyloid clearance"
+  },
+  {
+   "front": "Who benefited most from donanemab?",
+   "back": "Low–medium tau burden"
+  },
+  {
+   "front": "Eligibility for anti-amyloid antibodies?",
+   "back": "MCI or mild dementia with biomarker-confirmed amyloid; AD-consistent syndrome"
+  },
+  {
+   "front": "ARIA-E vs ARIA-H?",
+   "back": "E: edema/effusion (FLAIR); H: microbleeds/siderosis (GRE/SWI)"
+  },
+  {
+   "front": "Strongest ARIA risk factor?",
+   "back": "ApoE ε4 homozygosity (boxed warning)"
+  },
+  {
+   "front": "Contraindications to anti-amyloid antibodies?",
+   "back": "Uncontrolled HTN, extensive CAA (>4 microbleeds or ≥1 siderosis), anticoagulation"
+  },
+  {
+   "front": "Antiplatelets with anti-amyloid therapy?",
+   "back": "Single antiplatelet doesn't raise ARIA risk"
+  },
+  {
+   "front": "When to permanently stop anti-amyloid therapy?",
+   "back": "Severe symptoms, >2 ARIA recurrences, macrohemorrhage or >10 new microbleeds, >1 new siderosis"
+  },
+  {
+   "front": "Stroke symptoms on lecanemab/donanemab?",
+   "back": "Immediate MRI; avoid thrombolysis (fatal hemorrhages)"
+  },
+  {
+   "front": "Antidepressant of choice in AD?",
+   "back": "SSRI (e.g., escitalopram) — low anticholinergic effect"
+  },
+  {
+   "front": "Antiseizure drug in AD?",
+   "back": "Levetiracetam"
+  },
+  {
+   "front": "Only FDA-approved drug for AD agitation?",
+   "back": "Brexpiprazole"
+  },
+  {
+   "front": "Antipsychotic warning in dementia?",
+   "back": "Boxed warning — increased mortality in elderly with dementia"
+  },
+  {
+   "front": "Drugs to avoid in AD?",
+   "back": "Strong anticholinergics: diphenhydramine, oxybutynin"
+  },
+  {
+   "front": "Supplements/drugs without RCT benefit for AD?",
+   "back": "Estrogen, statins, vitamin E, ginkgo"
+  },
+  {
+   "front": "CJD diagnostic features?",
+   "back": "Periodic EEG complexes; cortical ribboning and basal ganglia hyperintensity on DWI/FLAIR; death <1 y"
+  },
+  {
+   "front": "CJD differential?",
+   "back": "Encephalitis, Hashimoto encephalopathy, CNS vasculitis, lymphoma, paraneoplastic/autoimmune"
+  },
+  {
+   "front": "NPH triad?",
+   "back": "Magnetic/apractic gait, executive dementia, urinary urgency/incontinence"
+  },
+  {
+   "front": "NPH imaging?",
+   "back": "Ventricles enlarged out of proportion to atrophy, propped-open sylvian fissures, crowded dorsal gyri, patent aqueduct"
+  },
+  {
+   "front": "NPH CSF and pressure?",
+   "back": "Opening pressure high-normal; normal CSF"
+  },
+  {
+   "front": "NPH supportive test?",
+   "back": "High-volume LP (30–50 mL) or lumbar drainage with gait assessment"
+  },
+  {
+   "front": "NPH shunt response?",
+   "back": "30–50%; gait improves more than cognition; positive AD biomarkers predict poor response"
+  },
+  {
+   "front": "NPH vs AD imaging clue?",
+   "back": "Hippocampal atrophy favors AD"
+  },
+  {
+   "front": "Intracranial hypotension?",
+   "back": "Orthostatic headache worse with Valsalva; CSF leak; patch the leak"
+  },
+  {
+   "front": "Marchiafava-Bignami disease?",
+   "back": "Corpus callosum degeneration with dementia and seizures; Italian red wine drinkers"
+  },
+  {
+   "front": "Wernicke encephalopathy triad and treatment?",
+   "back": "Confusion, ataxia, diplopia; IV thiamine 100 mg × 3 days then oral"
+  },
+  {
+   "front": "Korsakoff syndrome?",
+   "back": "Anterograde amnesia, confabulation, intact immediate memory; irreversible; mammillary atrophy"
+  },
+  {
+   "front": "Structure most linked to Korsakoff memory loss?",
+   "back": "Dorsomedial thalamus"
+  },
+  {
+   "front": "B12 deficiency neurologic picture?",
+   "back": "Posterior column + corticospinal signs, neuropathy, dementia"
+  },
+  {
+   "front": "Causes of B12 deficiency?",
+   "back": "Pernicious anemia, H2 blockers, metformin, vegan diet, malabsorption"
+  },
+  {
+   "front": "Why measure B12 even with a normal CBC?",
+   "back": "Neurologic damage can occur without anemia"
+  },
+  {
+   "front": "B12 replacement for pernicious anemia?",
+   "back": "1000 μg IM daily ×1 week, weekly ×1 month, then monthly for life"
+  },
+  {
+   "front": "HIV-associated dementia features?",
+   "back": "Psychomotor slowing, apathy, memory impairment; 20–30% of advanced HIV"
+  },
+  {
+   "front": "Anti-NMDA receptor encephalitis?",
+   "back": "Young women with ovarian teratoma; psychiatric symptoms, memory loss, seizures"
+  },
+  {
+   "front": "LGI1 antibody hallmark?",
+   "back": "Faciobrachial dystonic seizures"
+  },
+  {
+   "front": "Lead poisoning features and treatment?",
+   "back": "Abdominal pain, neuropathy, gum lines, basophilic stippling, ↑urine porphyrins; EDTA"
+  },
+  {
+   "front": "Arsenic poisoning features and treatment?",
+   "back": "Neuropathy, skin pigmentation, Mees' lines; dimercaprol"
+  },
+  {
+   "front": "Chronic traumatic encephalopathy pathology?",
+   "back": "Tau NFTs in sulcal depths, perivascular"
+  },
+  {
+   "front": "Transient global amnesia?",
+   "back": "Sudden anterograde amnesia >50 y after emotion/exertion; alert, repetitive questions; resolves in hours"
+  },
+  {
+   "front": "MLD and ALD diagnostic tests?",
+   "back": "MLD: ↓arylsulfatase A; ALD: ↑very-long-chain fatty acids"
+  },
+  {
+   "front": "Psychogenic fugue vs neurologic amnesia?",
+   "back": "Fugue: loss of personal identity with preserved new learning"
+  },
+  {
+   "front": "Depression pseudodementia features?",
+   "back": "Abrupt onset, vegetative symptoms, intact memory on careful testing; responds to treatment"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 72-year-old woman has 2 years of gradually worsening memory. She repeats questions and misplaces items but still manages her finances and household independently. Formal testing confirms impaired delayed recall. What is the most appropriate term for her condition, and what is her approximate risk of progressing to dementia over 4 years?",
+   "options": [
+    "Subjective cognitive decline; <5%",
+    "Dementia; 100%",
+    "Mild cognitive impairment; about 50%",
+    "Normal aging; no increased risk",
+    "Pseudodementia; about 90%"
+   ],
+   "answer": 2,
+   "explain": "Memory loss noticed and confirmed on testing, with preserved function, is MCI. About 50% (roughly 12% per year) progress to dementia over 4 years. (A: Self-perceived decline not confirmed on testing.) (B: Function is preserved.) (D: Objective impairment exceeds aging.) (E: No depression features.) Source: Ch 0442, Clinical Manifestations"
+  },
+  {
+   "q": "A 76-year-old man has 3 years of progressive memory loss, difficulty with finances and getting lost while driving. Neurologic examination is otherwise normal. Labs including B12 and TSH are normal. MRI shows bilateral hippocampal and parietal atrophy. Which FDG-PET pattern is most expected?",
+   "options": [
+    "Posterior temporoparietal hypometabolism",
+    "Frontal and anterior temporal hypometabolism",
+    "Occipital hypometabolism with preserved posterior cingulate",
+    "Basal ganglia hypermetabolism",
+    "Normal metabolism"
+   ],
+   "answer": 0,
+   "explain": "FDG-PET in AD shows hypometabolism in the posterior temporal-parietal cortex. (B: Typical of FTD.) (C: Not the AD pattern.) (D: Not characteristic.) (E: Not expected with this degree of atrophy.) Source: Ch 0442, Diagnosis"
+  },
+  {
+   "q": "A 74-year-old woman with dementia has a positive amyloid PET scan. Her clinical presentation is classic behavioral-variant frontotemporal dementia with marked frontal atrophy. Which interpretation is most appropriate?",
+   "options": [
+    "The amyloid PET proves Alzheimer disease as the sole cause",
+    "Amyloid PET is never positive in cognitively normal older adults",
+    "A positive scan rules out frontotemporal lobar degeneration",
+    "FTLD may be the primary cause, with incidental amyloid pathology",
+    "She should start lecanemab regardless of the clinical syndrome"
+   ],
+   "answer": 3,
+   "explain": "About 25% of cognitively normal older adults have positive amyloid PET. In classic FTD with positive AD biomarkers, FTLD may be primary, with incidental preclinical AD. (A: Biomarkers don't prove AD is the primary cause.) (B: About 25% are positive.) (C: Positive amyloid doesn't exclude FTLD.) (E: Non-AD clinical syndromes should not be treated regardless of biomarkers.) Source: Ch 0442, Diagnosis"
+  },
+  {
+   "q": "A 49-year-old man has progressive memory loss. His father and paternal grandmother developed dementia in their 40s. Which gene is most likely mutated?",
+   "options": [
+    "APOE ε4",
+    "Presenilin-1",
+    "TREM2",
+    "NOTCH3",
+    "MAPT"
+   ],
+   "answer": 1,
+   "explain": "PSEN1 mutations are the most common cause of early-onset autosomal dominant familial AD (40–70%), with mean onset around 45. (A: A risk allele, not autosomal dominant causation.) (C: Modest risk; homozygosity causes Nasu-Hakola disease.) (D: CADASIL.) (E: Associated with FTD, not discussed here as an AD cause.) Source: Ch 0442, Pathology (genetics)"
+  },
+  {
+   "q": "A 70-year-old woman with mild Alzheimer dementia is starting donepezil. Which adverse effect should she be warned about?",
+   "options": [
+    "Hyperkalemia",
+    "Constipation and urinary retention",
+    "Tachycardia",
+    "Weight gain",
+    "Nausea, diarrhea, vivid dreams and bradycardia"
+   ],
+   "answer": 4,
+   "explain": "Cholinesterase inhibitors cause GI symptoms (nausea, diarrhea, cramps), vivid dreams, bradycardia and muscle cramps. (A: Not an effect.) (B: Anticholinergic effects; ChEIs are procholinergic.) (C: They cause bradycardia.) (D: Not typical.) Source: Ch 0442, Neurotransmitter-Based Therapies"
+  },
+  {
+   "q": "A 78-year-old man with Alzheimer disease has progressed from mild to moderate dementia despite donepezil 10 mg daily. Which addition is most appropriate?",
+   "options": [
+    "Memantine",
+    "Vitamin E",
+    "Ginkgo biloba",
+    "Estrogen",
+    "A second cholinesterase inhibitor"
+   ],
+   "answer": 0,
+   "explain": "A common approach is to start a cholinesterase inhibitor at the mild stage and add memantine at the moderate stage. (B: No efficacy in RCTs.) (C: No efficacy in RCTs.) (D: No efficacy in RCTs.) (E: Not the recommended step.) Source: Ch 0442, Neurotransmitter-Based Therapies"
+  },
+  {
+   "q": "A 69-year-old woman with mild cognitive impairment has positive CSF amyloid biomarkers and is considering lecanemab. Which test should be done before starting treatment to inform her risk of adverse effects?",
+   "options": [
+    "Tau PET",
+    "EEG",
+    "APOE genotyping",
+    "Presenilin-1 sequencing",
+    "Serum vitamin E level"
+   ],
+   "answer": 2,
+   "explain": "ARIA risk rises with each APOE ε4 allele and is highest in homozygotes, so genotyping is recommended before anti-amyloid antibodies. (A: Prognostic, not required.) (B: Not needed.) (D: Only for early-onset familial AD.) (E: Irrelevant.) Source: Ch 0442, Therapies Targeting Amyloid-β"
+  },
+  {
+   "q": "A 71-year-old man receiving lecanemab for early Alzheimer disease develops sudden right arm weakness and aphasia. What is the most appropriate next step?",
+   "options": [
+    "IV alteplase immediately after a noncontrast CT",
+    "Increase the lecanemab dose",
+    "Start warfarin",
+    "Obtain an immediate MRI before considering thrombolysis",
+    "Continue the infusion schedule and observe"
+   ],
+   "answer": 3,
+   "explain": "Patients on anti-amyloid antibodies with stroke-like symptoms need an immediate MRI to distinguish stroke from ARIA. Fatal hemorrhages after thrombolysis have been reported, so treatment is considered a contraindication to thrombolysis. (A: Risks catastrophic hemorrhage.) (B: Inappropriate.) (C: Inappropriate.) (E: Ignores possible ARIA or stroke.) Source: Ch 0442, Therapies Targeting Amyloid-β"
+  },
+  {
+   "q": "A 73-year-old woman with Alzheimer disease is being evaluated for donanemab. Which finding is a contraindication?",
+   "options": [
+    "Low-dose aspirin use",
+    "Ongoing warfarin therapy for atrial fibrillation",
+    "A MoCA score consistent with mild dementia",
+    "One APOE ε4 allele",
+    "Positive amyloid PET"
+   ],
+   "answer": 1,
+   "explain": "Anticoagulation may increase ARIA-H, so experts exclude patients on anticoagulants. A single antiplatelet agent doesn't raise ARIA risk. (A: Not a contraindication.) (C: Mild dementia is eligible.) (D: Increases risk but isn't itself a contraindication.) (E: Required for eligibility.) Source: Ch 0442, Therapies Targeting Amyloid-β"
+  },
+  {
+   "q": "An 82-year-old woman with moderate Alzheimer disease has new insomnia and nocturnal urinary frequency. Her daughter asks about over-the-counter diphenhydramine and her doctor's suggestion of oxybutynin. What is the best advice?",
+   "options": [
+    "Both are preferred first-line options",
+    "Diphenhydramine is safe because it is over the counter",
+    "Oxybutynin improves cognition",
+    "Add a benzodiazepine instead",
+    "Avoid both because of strong anticholinergic effects"
+   ],
+   "answer": 4,
+   "explain": "Medications with strong anticholinergic effects, including diphenhydramine sleep aids and oxybutynin, should be vigilantly avoided in AD. (A: Both are anticholinergic.) (B: OTC status doesn't make it safe.) (C: Worsens cognition.) (D: Sedatives worsen confusion in the elderly.) Source: Ch 0442, Additional Therapies"
+  },
+  {
+   "q": "A 74-year-old man has 1 year of a wide-based, shuffling \"magnetic\" gait, urinary urgency with incontinence and mild executive slowing. MRI shows enlarged lateral ventricles out of proportion to sulcal atrophy, with a patent aqueduct. Which test can support the diagnosis and the likely benefit of shunting?",
+   "options": [
+    "High-volume lumbar puncture (30–50 mL) with gait assessment",
+    "Amyloid PET",
+    "EEG",
+    "Serum ammonia",
+    "Carotid duplex"
+   ],
+   "answer": 0,
+   "explain": "In NPH, transient improvement after removing 30–50 mL of CSF (or inpatient lumbar drainage) supports the diagnosis, though it isn't consistently predictive. (B: Positive AD biomarkers predict poorer shunt response but don't diagnose NPH.) (C: Not useful.) (D: For hepatic encephalopathy.) (E: Irrelevant.) Source: Ch 0442, Other Causes of Dementia (NPH)"
+  },
+  {
+   "q": "A 66-year-old woman has rapidly progressive cognitive decline over 3 months, with myoclonus and rigidity. EEG shows periodic complexes. Which MRI finding is most characteristic of the likely diagnosis?",
+   "options": [
+    "Bilateral hippocampal atrophy only",
+    "Mammillary body atrophy",
+    "Cortical ribboning and basal ganglia hyperintensity on diffusion-weighted imaging",
+    "Enlarged ventricles with crowded dorsal gyri",
+    "Periventricular white matter lesions perpendicular to the ventricles"
+   ],
+   "answer": 2,
+   "explain": "CJD has periodic EEG complexes and cortical ribboning with basal ganglia hyperintensities on DWI/FLAIR. (A: Suggests AD.) (B: Korsakoff syndrome.) (D: NPH.) (E: Suggests MS.) Source: Ch 0442, Other Causes of Dementia"
+  },
+  {
+   "q": "A 58-year-old woman on metformin for 10 years has memory decline, gait unsteadiness, loss of vibration and position sense in the feet, and bilateral Babinski signs. Hemoglobin and MCV are normal. What is the most appropriate next step?",
+   "options": [
+    "Reassure her, because a normal CBC excludes B12 deficiency",
+    "Measure serum vitamin B12",
+    "Start donepezil",
+    "Order amyloid PET",
+    "Start thiamine"
+   ],
+   "answer": 1,
+   "explain": "Posterior column and corticospinal signs with dementia suggest B12 deficiency (metformin is a risk). Neurologic damage can occur without anemia, so measure B12 rather than relying on the CBC. (A: A normal CBC doesn't exclude deficiency.) (C: Treats a different cause.) (D: Not indicated first.) (E: For Wernicke encephalopathy.) Source: Ch 0442, Other Causes of Dementia"
+  },
+  {
+   "q": "A 62-year-old man suddenly cannot form new memories after shoveling snow. He is alert, knows his identity, repeatedly asks where he is and what day it is, and has no other neurologic deficits. He recovers fully within 8 hours. What is the most likely diagnosis?",
+   "options": [
+    "Korsakoff syndrome",
+    "Psychogenic fugue",
+    "Alzheimer disease",
+    "Transient global amnesia",
+    "Creutzfeldt-Jakob disease"
+   ],
+   "answer": 3,
+   "explain": "TGA: sudden anterograde amnesia in a person >50, often after exertion or emotion, alert with repetitive questioning, no other deficits, resolving within hours. (A: Permanent amnesia after thiamine deficiency.) (B: Fugue involves loss of personal identity.) (C: Gradual, not abrupt and transient.) (E: Rapidly progressive, not transient.) Source: Ch 0442, Other Causes of Dementia"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0446-parkinson-s-disease",
+ "name": "Parkinson's Disease (Harrison Ch 446)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 446: Parkinson's Disease.",
+ "chapter": "Neurology",
+ "flashcards": [
+  {
+   "front": "PD mean age of onset and lifetime risk?",
+   "back": "~60 years; ~3% men, 2% women"
+  },
+  {
+   "front": "PD pathologic hallmarks?",
+   "back": "Loss of SNc dopamine neurons, ↓striatal dopamine, α-synuclein Lewy bodies/neurites"
+  },
+  {
+   "front": "Cardinal motor features of PD?",
+   "back": "Bradykinesia, rest tremor, rigidity, postural instability"
+  },
+  {
+   "front": "Premotor features of PD?",
+   "back": "Constipation, anosmia, REM sleep behavior disorder, cardiac denervation"
+  },
+  {
+   "front": "Braak hypothesis?",
+   "back": "α-Synuclein pathology may start in gut/olfactory system/dorsal vagal nucleus and spread to SNc and cortex"
+  },
+  {
+   "front": "Share of parkinsonism due to PD?",
+   "back": "~75%"
+  },
+  {
+   "front": "UK Brain Bank features predicting PD?",
+   "back": "Rest tremor, asymmetry, good levodopa response (>90% accuracy)"
+  },
+  {
+   "front": "No response to adequate levodopa trial?",
+   "back": "Question the PD diagnosis (atypical or secondary parkinsonism)"
+  },
+  {
+   "front": "Dopamine imaging pattern in PD?",
+   "back": "Reduced asymmetric striatal uptake, worst in posterior putamen, caudate relatively spared"
+  },
+  {
+   "front": "Can dopamine imaging separate PD from MSA/PSP?",
+   "back": "No — both show striatal dopamine loss"
+  },
+  {
+   "front": "α-Synuclein seeding amplification assay?",
+   "back": "CSF/skin test with very high sensitivity and specificity for PD"
+  },
+  {
+   "front": "When to consider genetic PD?",
+   "back": "Strong family history, onset <40, Ashkenazi or North African Berber ancestry"
+  },
+  {
+   "front": "Features of atypical parkinsonism?",
+   "back": "Early speech/gait problems, no rest tremor, symmetric, poor levodopa response, faster course"
+  },
+  {
+   "front": "MSA features?",
+   "back": "Parkinsonism + cerebellar signs and/or autonomic failure (orthostatic hypotension), poor levodopa response"
+  },
+  {
+   "front": "MSA pathology?",
+   "back": "α-Synuclein glial cytoplasmic inclusions in oligodendrocytes"
+  },
+  {
+   "front": "MSA MRI signs?",
+   "back": "Putaminal rim (MSA-p); hot cross bun pons, cerebellar atrophy (MSA-c)"
+  },
+  {
+   "front": "PSP features?",
+   "back": "Slow saccades, impaired downgaze, eyelid apraxia, neck hyperextension, early falls"
+  },
+  {
+   "front": "PSP MRI sign and pathology?",
+   "back": "Hummingbird sign (midbrain atrophy, pons spared); tau tangles"
+  },
+  {
+   "front": "Corticobasal syndrome?",
+   "back": "Asymmetric dystonic clumsy limb + apraxia, cortical sensory loss, myoclonus, alien limb; tau"
+  },
+  {
+   "front": "Most common cause of secondary parkinsonism?",
+   "back": "Dopamine-blocking drugs (neuroleptics, including metoclopramide)"
+  },
+  {
+   "front": "Non-neuroleptic drugs causing parkinsonism?",
+   "back": "Tetrabenazine, flunarizine/cinnarizine, amiodarone, lithium"
+  },
+  {
+   "front": "Toxins damaging globus pallidus?",
+   "back": "Carbon monoxide, manganese (atypical picture, poor levodopa response)"
+  },
+  {
+   "front": "MPTP?",
+   "back": "Illicit heroin-like by-product; MPP+ mitochondrial toxin kills dopamine neurons"
+  },
+  {
+   "front": "Dopa-responsive dystonia gene and features?",
+   "back": "GTP-cyclohydrolase 1; levodopa-responsive, normal fluorodopa PET, no dyskinesias"
+  },
+  {
+   "front": "When to suspect dopa-responsive dystonia?",
+   "back": "Parkinsonism under age 20, especially with dystonia"
+  },
+  {
+   "front": "Why exclude Wilson disease in young parkinsonism?",
+   "back": "Copper chelators prevent progression"
+  },
+  {
+   "front": "Hallucinations/dementia before parkinsonism?",
+   "back": "Dementia with Lewy bodies"
+  },
+  {
+   "front": "Essential tremor features?",
+   "back": "High-frequency (6–10 Hz) symmetric postural and kinetic tremor"
+  },
+  {
+   "front": "Possible protective factors for PD?",
+   "back": "Caffeine, smoking, NSAIDs, calcium channel blockers"
+  },
+  {
+   "front": "Most common known genetic form of PD?",
+   "back": "LRRK2 (autosomal dominant; G2019S)"
+  },
+  {
+   "front": "LRRK2 populations and phenotype?",
+   "back": "~25% PD in Ashkenazi Jews and North African Berbers; typical PD, slower, less cognitive decline"
+  },
+  {
+   "front": "Strongest genetic risk factor for PD?",
+   "back": "GBA1 (glucocerebrosidase)"
+  },
+  {
+   "front": "GBA1 PD features?",
+   "back": "Faster progression, more cognitive impairment; link from Gaucher disease; lysosomal dysfunction"
+  },
+  {
+   "front": "SNCA gene dosage in PD?",
+   "back": "Duplication or triplication of normal α-synuclein causes PD (triplication worse)"
+  },
+  {
+   "front": "Most common early-onset genetic PD?",
+   "back": "PRKN (parkin), autosomal recessive; often leg dystonia, slow course, rare dementia"
+  },
+  {
+   "front": "Parkin/PINK1 function?",
+   "back": "Mitophagy (clearance of damaged mitochondria)"
+  },
+  {
+   "front": "Basal ganglia firing in PD?",
+   "back": "↑STN and GPi output → excess thalamic inhibition → ↓cortical motor activity"
+  },
+  {
+   "front": "Why give carbidopa with levodopa?",
+   "back": "Blocks peripheral decarboxylation → less nausea, vomiting, orthostatic hypotension"
+  },
+  {
+   "front": "Most effective symptomatic PD therapy?",
+   "back": "Levodopa (gold standard; improves life span)"
+  },
+  {
+   "front": "Managing levodopa nausea?",
+   "back": "Low dose, slow titration, extra carbidopa, with food, or domperidone"
+  },
+  {
+   "front": "Levodopa half-life?",
+   "back": "60–90 minutes"
+  },
+  {
+   "front": "Wearing-off?",
+   "back": "Benefit of each levodopa dose shortens toward the drug half-life"
+  },
+  {
+   "front": "On-off phenomenon?",
+   "back": "Rapid unpredictable switching between on and off states"
+  },
+  {
+   "front": "Peak-dose dyskinesia?",
+   "back": "Usually choreiform; at peak levodopa level and maximal benefit"
+  },
+  {
+   "front": "Diphasic dyskinesia?",
+   "back": "Stereotyped leg movements as dose kicks in and wears off; relieved by higher dose"
+  },
+  {
+   "front": "Risk factors for levodopa motor complications?",
+   "back": "Younger age, higher doses, female, more severe disease"
+  },
+  {
+   "front": "How to minimize motor complications?",
+   "back": "Lowest effective levodopa dose + polypharmacy"
+  },
+  {
+   "front": "Dopamine dysregulation syndrome?",
+   "back": "Addictive craving and overuse of levodopa"
+  },
+  {
+   "front": "Punding?",
+   "back": "Purposeless stereotyped handling, sorting or dismantling of objects"
+  },
+  {
+   "front": "Main causes of disability in advanced PD?",
+   "back": "Nondopaminergic features — falls and dementia"
+  },
+  {
+   "front": "Ergot dopamine agonist toxicities?",
+   "back": "Cardiac valvular damage, pulmonary fibrosis"
+  },
+  {
+   "front": "Non-ergot dopamine agonists?",
+   "back": "Pramipexole, ropinirole, rotigotine patch; apomorphine (parenteral/sublingual)"
+  },
+  {
+   "front": "Dopamine agonists vs levodopa?",
+   "back": "Less effective but less dyskinesia"
+  },
+  {
+   "front": "Chronic dopamine agonist side effects?",
+   "back": "Hallucinations, cognitive impairment, leg edema, sleep attacks, impulse-control disorders"
+  },
+  {
+   "front": "Impulse-control disorders with dopamine agonists?",
+   "back": "Gambling, hypersexuality, compulsive eating and shopping"
+  },
+  {
+   "front": "Apomorphine uses?",
+   "back": "SC rescue for off episodes, continuous SC infusion, sublingual film"
+  },
+  {
+   "front": "MAO-B inhibitors in PD?",
+   "back": "Selegiline, rasagiline, safinamide; monotherapy early or adjunct"
+  },
+  {
+   "front": "Do MAO-B inhibitors cause a cheese effect?",
+   "back": "No at clinical doses (MAO-A inhibition does)"
+  },
+  {
+   "front": "ADAGIO result?",
+   "back": "Rasagiline 1 mg positive delayed-start (possible disease modification); 2 mg not"
+  },
+  {
+   "front": "COMT inhibitor action?",
+   "back": "Block peripheral levodopa metabolism → longer half-life, less off time"
+  },
+  {
+   "front": "Tolcapone monitoring?",
+   "back": "Liver function (rare fatal hepatotoxicity)"
+  },
+  {
+   "front": "COMT inhibitor side effects?",
+   "back": "Dyskinesia, nausea, diarrhea, harmless urine discoloration"
+  },
+  {
+   "front": "Istradefylline?",
+   "back": "Adenosine A2A antagonist; reduces off time, not dyskinesia"
+  },
+  {
+   "front": "Amantadine role in PD?",
+   "back": "Only oral drug reducing dyskinesia without worsening parkinsonism"
+  },
+  {
+   "front": "Amantadine side effects?",
+   "back": "Cognitive impairment, livedo reticularis, weight gain; withdrawal if stopped abruptly"
+  },
+  {
+   "front": "Anticholinergics in PD?",
+   "back": "Mainly tremor; urinary dysfunction, glaucoma, cognitive impairment in elderly"
+  },
+  {
+   "front": "On-demand therapies for off periods?",
+   "back": "Inhaled levodopa, SC apomorphine, sublingual apomorphine"
+  },
+  {
+   "front": "Continuous dopaminergic therapies?",
+   "back": "Levodopa-carbidopa intestinal gel, SC levodopa or apomorphine infusion"
+  },
+  {
+   "front": "STN lesion risk?",
+   "back": "Hemiballismus"
+  },
+  {
+   "front": "DBS targets and indication?",
+   "back": "STN or GPi; disabling tremor or motor complications uncontrolled by drugs"
+  },
+  {
+   "front": "DBS limitations?",
+   "back": "Not better than levodopa; doesn't stop falls/dementia"
+  },
+  {
+   "front": "DBS stimulation side effects?",
+   "back": "Ocular/speech problems, twitches, paresthesias, depression, rarely suicide"
+  },
+  {
+   "front": "GPi vs STN DBS?",
+   "back": "Comparable; GPi may cause less depression"
+  },
+  {
+   "front": "Fetal transplant complication?",
+   "back": "Graft-induced dyskinesia; grafts developed Lewy pathology"
+  },
+  {
+   "front": "Hallucinations in PD vs AD?",
+   "back": "PD: visual, formed, nonthreatening"
+  },
+  {
+   "front": "First step in PD psychosis?",
+   "back": "Withdraw anticholinergics, amantadine, dopamine agonists; then lower levodopa"
+  },
+  {
+   "front": "Antipsychotics for PD psychosis?",
+   "back": "Clozapine (monitor counts), quetiapine, pimavanserin (5-HT2A inverse agonist)"
+  },
+  {
+   "front": "PD dementia cognitive profile?",
+   "back": "Executive and attention deficits; language, memory, calculation relatively spared"
+  },
+  {
+   "front": "DLB vs PD dementia timing?",
+   "back": "Dementia before or within 1 year of motor onset = DLB; later = PDD"
+  },
+  {
+   "front": "Order of drug withdrawal in PD cognitive impairment?",
+   "back": "Anticholinergics → amantadine → agonists → COMT inhibitors → MAO-B inhibitors"
+  },
+  {
+   "front": "Depression in PD?",
+   "back": "~50%; underdiagnosed; treat with antidepressants"
+  },
+  {
+   "front": "PD orthostatic hypotension treatment?",
+   "back": "Salt, head-of-bed elevation → fludrocortisone or midodrine; droxidopa"
+  },
+  {
+   "front": "Prominent early orthostatic hypotension with parkinsonism?",
+   "back": "Consider MSA"
+  },
+  {
+   "front": "REM sleep behavior disorder significance?",
+   "back": "Often precedes PD by years; most develop α-synucleinopathy (PD/MSA)"
+  },
+  {
+   "front": "RBD treatment?",
+   "back": "Clonazepam 0.5–1 mg at bedtime"
+  },
+  {
+   "front": "Freezing management?",
+   "back": "Off-freezing may respond to dopaminergic therapy; sensory cues (marching, stepping over a line)"
+  },
+  {
+   "front": "AAN initial levodopa recommendation?",
+   "back": "Start immediately at low doses (≤400 mg/day)"
+  },
+  {
+   "front": "Who should start with levodopa?",
+   "back": "Elderly, severe disability, cognitive impairment, comorbidities, uncertain diagnosis"
+  },
+  {
+   "front": "Nonpharmacologic therapy recommended for all PD?",
+   "back": "Exercise"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 64-year-old man has 1 year of a resting tremor of the right hand, slowness, and right-sided rigidity. To distinguish early Parkinson disease from essential tremor, dopamine transporter SPECT is ordered. Which finding is most consistent with Parkinson disease?",
+   "options": [
+    "Normal, symmetric striatal uptake",
+    "Reduced, asymmetric uptake most marked in the posterior putamen, with relative caudate sparing",
+    "Reduced uptake confined to the caudate nucleus",
+    "Increased uptake in the putamen bilaterally",
+    "Reduced uptake in the cerebellum"
+   ],
+   "answer": 1,
+   "explain": "Dopamine imaging in PD shows reduced, asymmetric striatal uptake, most pronounced in the posterior putamen with relative caudate sparing, reflecting degeneration of nigrostriatal terminals. (A: Seen in essential tremor or normal individuals.) (C: The caudate is relatively spared.) (D: Uptake is reduced.) (E: Not a striatal finding.) Source: Ch 0446, Diagnosis and Fig. 446-3"
+  },
+  {
+   "q": "A 68-year-old woman has 2 years of frequent backward falls, slowed speech and stiffness without tremor. Examination shows slow vertical saccades with markedly impaired downgaze, neck hyperextension and symmetric bradykinesia. Levodopa produced no benefit. Midsagittal MRI is most likely to show which finding?",
+   "options": [
+    "\"Hot cross bun\" sign in the pons",
+    "Putaminal rim hyperintensity",
+    "Asymmetric frontoparietal cortical atrophy",
+    "Midbrain atrophy with relative preservation of the pons (\"hummingbird sign\")",
+    "Enlarged ventricles with crowded dorsal gyri"
+   ],
+   "answer": 3,
+   "explain": "PSP features slow saccades, impaired vertical (especially downward) gaze, neck hyperextension, early falls and poor levodopa response (Richardson form). MRI shows midbrain atrophy with pontine preservation (hummingbird sign). (A: MSA-c.) (B: MSA-p.) (C: Corticobasal syndrome.) (E: NPH.) Source: Ch 0446, Atypical Parkinsonism"
+  },
+  {
+   "q": "A 59-year-old man has 18 months of symmetric parkinsonism, gait ataxia, dysarthria, and lightheadedness on standing with a 35-mm Hg drop in systolic pressure. Levodopa gave minimal benefit. Which pathologic finding is most characteristic of the likely diagnosis?",
+   "options": [
+    "α-Synuclein glial cytoplasmic inclusions in oligodendrocytes",
+    "Tau-positive neurofibrillary tangles in the midbrain",
+    "Amyloid plaques in the hippocampus",
+    "Achromatic neurons with tau deposits in the cortex",
+    "Lewy bodies restricted to the substantia nigra"
+   ],
+   "answer": 0,
+   "explain": "MSA combines atypical parkinsonism with cerebellar and autonomic (orthostatic hypotension) features. Its hallmark is α-synuclein glial cytoplasmic inclusions in oligodendrocytes. (B: PSP.) (C: Alzheimer disease.) (D: Corticobasal syndrome.) (E: Not characteristic; MSA inclusions are glial.) Source: Ch 0446, Atypical Parkinsonism"
+  },
+  {
+   "q": "A 71-year-old woman with diabetic gastroparesis has taken metoclopramide for 6 months. She now has symmetric bradykinesia and rigidity. What is the most appropriate management?",
+   "options": [
+    "Start carbidopa-levodopa",
+    "Start pramipexole",
+    "Refer for deep brain stimulation",
+    "Start rasagiline",
+    "Discontinue metoclopramide"
+   ],
+   "answer": 4,
+   "explain": "Dopamine-blocking agents are the most common cause of secondary parkinsonism, and metoclopramide is a neuroleptic. The offending drug should be stopped. (A: Treats the symptom while the cause remains.) (B: Same.) (C: Inappropriate.) (D: Same.) Source: Ch 0446, Secondary Parkinsonism"
+  },
+  {
+   "q": "A 27-year-old man has progressive parkinsonism and elevated liver enzymes. Why is it particularly important to identify the cause in this patient?",
+   "options": [
+    "He likely carries an LRRK2 mutation, which requires kinase inhibitors",
+    "He likely has MSA, which requires midodrine",
+    "Wilson disease is possible, and its progression can be prevented with copper chelators",
+    "He likely has PSP, which responds to levodopa",
+    "Liver disease is a contraindication to all PD treatment"
+   ],
+   "answer": 2,
+   "explain": "Onset before 40 and liver disease suggest Wilson disease. It is particularly important to rule out because copper chelators can prevent progression. (A: LRRK2 inhibitors are investigational, and liver disease points elsewhere.) (B: MSA isn't suggested by liver disease.) (D: Not suggested by liver disease.) (E: False.) Source: Ch 0446, Table 446-3 and Other Neurodegenerative Disorders"
+  },
+  {
+   "q": "A 14-year-old girl has 1 year of foot dystonia and mild parkinsonism. She has a dramatic, sustained response to low-dose levodopa without dyskinesias. Fluorodopa PET is normal. Which gene is most likely affected?",
+   "options": [
+    "LRRK2",
+    "GTP-cyclohydrolase 1",
+    "GBA1",
+    "SNCA",
+    "MAPT"
+   ],
+   "answer": 1,
+   "explain": "Dopa-responsive dystonia, from GTP-cyclohydrolase 1 mutations, impairs dopamine synthesis without neuronal degeneration. The result is levodopa response, normal fluorodopa PET and no dyskinesias. (A: Causes degenerative PD.) (C: Causes degenerative PD.) (D: Causes degenerative PD.) (E: PSP/FTD.) Source: Ch 0446, Dopa-Responsive Dystonia"
+  },
+  {
+   "q": "A 58-year-old man with Parkinson disease treated with pramipexole has lost a large sum of money gambling online, which he had never done before. What is the most appropriate management?",
+   "options": [
+    "Reduce or discontinue pramipexole",
+    "Add a second dopamine agonist",
+    "Start an SSRI and continue pramipexole unchanged",
+    "Add selegiline",
+    "Increase the pramipexole dose to the maximum"
+   ],
+   "answer": 0,
+   "explain": "Dopamine agonists cause impulse-control disorders (pathologic gambling, hypersexuality, compulsive eating and shopping). These are dose-related, so the agonist should be reduced or stopped. (B: Worsens the problem.) (C: Leaves the cause in place.) (D: Not the solution.) (E: Worsens the problem.) Source: Ch 0446, Dopamine Agonists"
+  },
+  {
+   "q": "A 66-year-old woman with 9 years of Parkinson disease on carbidopa-levodopa has disabling choreiform movements that occur about 1 hour after each dose, when her motor control is otherwise best. Which oral drug is most appropriate to reduce these movements without worsening parkinsonism?",
+   "options": [
+    "Trihexyphenidyl",
+    "Entacapone",
+    "Rasagiline",
+    "Amantadine",
+    "Istradefylline"
+   ],
+   "answer": 3,
+   "explain": "Amantadine is the only oral agent shown in controlled studies to reduce dyskinesia without worsening parkinsonism. (A: For tremor; cognitive side effects.) (B: Increases dopaminergic effect and can worsen dyskinesia.) (C: Same.) (E: Reduces off time, not dyskinesia.) Source: Ch 0446, Other Medical Therapies"
+  },
+  {
+   "q": "A 70-year-old man with Parkinson disease and wearing-off is started on tolcapone because entacapone failed. Which monitoring is required?",
+   "options": [
+    "Serial ECGs for QT prolongation",
+    "Weekly complete blood counts",
+    "Urinalysis because the urine may darken",
+    "Serum sodium levels",
+    "Periodic liver function tests"
+   ],
+   "answer": 4,
+   "explain": "Rare fatal hepatotoxicity occurs with tolcapone, so periodic liver function monitoring is required. (A: Not required.) (B: Clozapine.) (C: Urine discoloration is harmless.) (D: Not required.) Source: Ch 0446, COMT Inhibitors"
+  },
+  {
+   "q": "A 74-year-old man with Parkinson disease takes carbidopa-levodopa, pramipexole, amantadine and trihexyphenidyl. He now has formed, nonthreatening visual hallucinations of people in the room. What is the most appropriate first step?",
+   "options": [
+    "Start clozapine",
+    "Increase levodopa",
+    "Discontinue trihexyphenidyl",
+    "Start haloperidol",
+    "Stop carbidopa-levodopa abruptly"
+   ],
+   "answer": 2,
+   "explain": "In PD psychosis, first withdraw agents less effective than levodopa (anticholinergics, amantadine, dopamine agonists), then lower levodopa if needed. Atypical neuroleptics follow. (A: Comes after drug reduction and needs blood count monitoring.) (B: Worsens psychosis.) (D: A dopamine blocker that worsens parkinsonism.) (E: PD drugs shouldn't be withdrawn abruptly.) Source: Ch 0446, Management of Nonmotor Features"
+  },
+  {
+   "q": "A 61-year-old woman with 12 years of Parkinson disease has severe wearing-off and disabling dyskinesias despite optimized polypharmacy. Her cognition is intact and she responds well to each levodopa dose. Which statement about deep brain stimulation (DBS) is correct?",
+   "options": [
+    "DBS provides antiparkinsonian benefit superior to levodopa's best response",
+    "DBS prevents the development of falls and dementia",
+    "DBS of the STN or GPi reduces off time and dyskinesias, and GPi may be associated with less depression",
+    "DBS is contraindicated in patients with dyskinesias",
+    "DBS requires a permanent destructive brain lesion"
+   ],
+   "answer": 2,
+   "explain": "STN or GPi DBS improves tremor, off time and dyskinesias in patients with uncontrolled motor complications. Results are comparable, but GPi may cause less depression. (A: Not superior to levodopa.) (B: Nondopaminergic features still progress.) (D: Dyskinesias are a main indication.) (E: DBS avoids a lesion.) Source: Ch 0446, Surgical Treatment"
+  },
+  {
+   "q": "A 63-year-old man's wife reports that for 5 years he has punched and shouted during sleep, as if acting out his dreams. He has no daytime neurologic symptoms. Which statement is most accurate?",
+   "options": [
+    "Haloperidol is first-line treatment",
+    "Most cases eventually develop an α-synucleinopathy such as PD or MSA; low-dose clonazepam usually controls it",
+    "It is a psychiatric disorder unrelated to neurodegeneration",
+    "It occurs during non-REM sleep",
+    "It is caused by dopamine agonist excess"
+   ],
+   "answer": 1,
+   "explain": "REM sleep behavior disorder often precedes PD by years, and most cases eventually develop an α-synucleinopathy (PD or MSA). Clonazepam 0.5–1 mg at bedtime is usually effective. (A: Not first-line.) (C: Linked to neurodegeneration.) (D: Occurs in REM sleep.) (E: Not the cause; it precedes treatment.) Source: Ch 0446, Sleep Disturbances"
+  },
+  {
+   "q": "A 72-year-old woman with Parkinson disease has lightheadedness on standing and a near-fall. Her systolic pressure drops 25 mm Hg on standing. What is the most appropriate initial management?",
+   "options": [
+    "Start droxidopa",
+    "Start erythropoietin",
+    "Start vasopressin",
+    "Stop all levodopa immediately",
+    "Increase dietary salt and elevate the head of the bed"
+   ],
+   "answer": 4,
+   "explain": "Initial treatment of orthostatic hypotension in PD is added dietary salt and head-of-bed elevation, followed by fludrocortisone or midodrine. (A: Mild, transient benefit; not first.) (B: For severe or refractory cases.) (C: For severe or refractory cases.) (D: Abrupt withdrawal is inappropriate.) Source: Ch 0446, Autonomic Disturbances"
+  },
+  {
+   "q": "An 81-year-old man is newly diagnosed with Parkinson disease. He has significant gait disability, mild cognitive impairment and several comorbidities. Which initial therapy is most appropriate?",
+   "options": [
+    "Low-dose carbidopa-levodopa",
+    "Pramipexole",
+    "Trihexyphenidyl",
+    "Deep brain stimulation",
+    "No treatment until disability worsens"
+   ],
+   "answer": 0,
+   "explain": "Most physicians start levodopa in the elderly and in patients with more severe disability, cognitive impairment or comorbidities. (B: Agonists cause hallucinations, cognitive impairment and sleep attacks in the elderly.) (C: Cognitive and urinary side effects.) (D: Not initial therapy.) (E: He already has functional disability.) Source: Ch 0446, Current Management of PD"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0455-multiple-sclerosis",
+ "name": "Multiple Sclerosis (Harrison Ch 455)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 455: Multiple Sclerosis.",
+ "chapter": "Neurology",
+ "flashcards": [
+  {
+   "front": "MS typical onset age and sex ratio?",
+   "back": "20–40 years; women ~3:1"
+  },
+  {
+   "front": "Most common initial MS symptoms?",
+   "back": "Sensory loss (37%), optic neuritis (36%), weakness (35%), paresthesias (24%)"
+  },
+  {
+   "front": "Radiologically isolated syndrome?",
+   "back": "Incidental MS-like MRI lesions without symptoms"
+  },
+  {
+   "front": "Sensory level on the trunk localizes to?",
+   "back": "Spinal cord"
+  },
+  {
+   "front": "Optic neuritis features?",
+   "back": "↓acuity, color desaturation, central field loss, pain with eye movement, afferent pupillary defect"
+  },
+  {
+   "front": "Uveitis with optic neuritis suggests?",
+   "back": "Alternative diagnosis — sarcoidosis or lymphoma"
+  },
+  {
+   "front": "Type of weakness in MS?",
+   "back": "Upper motor neuron; exercise-induced weakness characteristic"
+  },
+  {
+   "front": "MS facial palsy vs Bell's palsy?",
+   "back": "MS: no ipsilateral taste loss or retroauricular pain"
+  },
+  {
+   "front": "Internuclear ophthalmoplegia?",
+   "back": "Impaired adduction from ipsilateral MLF lesion; nystagmus of abducting eye"
+  },
+  {
+   "front": "Bilateral INO suggests?",
+   "back": "MS"
+  },
+  {
+   "front": "One-and-a-half syndrome?",
+   "back": "Horizontal gaze palsy + INO"
+  },
+  {
+   "front": "MS cerebellar speech?",
+   "back": "Scanning dysarthria"
+  },
+  {
+   "front": "MS paroxysmal symptoms?",
+   "back": "10 s–2 min, 5–40/day, no LOC; Lhermitte, tonic spasms; respond to low-dose anticonvulsants"
+  },
+  {
+   "front": "Lhermitte's symptom?",
+   "back": "Electric shock down the back with neck flexion"
+  },
+  {
+   "front": "Trigeminal neuralgia features suggesting MS?",
+   "back": "Onset <50, bilateral, objective sensory loss, nonparoxysmal pain"
+  },
+  {
+   "front": "Uhthoff's phenomenon?",
+   "back": "Symptom worsening with heat (shower, exercise, fever) from conduction block"
+  },
+  {
+   "front": "Detrusor hyperreflexia vs dyssynergia symptoms?",
+   "back": "Hyperreflexia: urgency, frequency, incontinence; dyssynergia: hesitancy, retention, overflow, UTIs"
+  },
+  {
+   "front": "Most common cause of work disability in MS?",
+   "back": "Fatigue"
+  },
+  {
+   "front": "Depression prevalence in MS?",
+   "back": "~50%"
+  },
+  {
+   "front": "RRMS share at onset?",
+   "back": "~90%"
+  },
+  {
+   "front": "SPMS definition?",
+   "back": "Begins as RRMS, then progressive worsening independent of attacks"
+  },
+  {
+   "front": "PPMS features?",
+   "back": "~10%; progressive from onset; even sex ratio; onset ~40; faster disability"
+  },
+  {
+   "front": "PIRA?",
+   "back": "Progression independent of relapse activity — drives disability in all MS forms"
+  },
+  {
+   "front": "EDSS 4.0 and 6.0?",
+   "back": "4.0: walks ~500 m unaided; 6.0: unilateral assistance to walk 100 m"
+  },
+  {
+   "front": "MS geographic pattern?",
+   "back": "Highest in temperate zones; 10–20× lower in tropics"
+  },
+  {
+   "front": "EBV and MS?",
+   "back": "Seronegative ~20× lower risk; mononucleosis >2× risk; seroconversion near-universal prerequisite"
+  },
+  {
+   "front": "Environmental MS risk factors?",
+   "back": "EBV, smoking, vitamin D deficiency"
+  },
+  {
+   "front": "Strongest MS genetic risk?",
+   "back": "HLA-DRB1*1501 (DR2)"
+  },
+  {
+   "front": "MS risk if identical twin affected?",
+   "back": "1 in 3 (fraternal 1 in 15; sibling 1 in 25)"
+  },
+  {
+   "front": "MS lesion vs vasculitis pathology?",
+   "back": "Perivenular inflammation with BBB disruption but vessel wall preserved"
+  },
+  {
+   "front": "Shadow plaques?",
+   "back": "Partially remyelinated MS lesions"
+  },
+  {
+   "front": "Main cause of irreversible MS disability?",
+   "back": "Axonal and neuronal loss"
+  },
+  {
+   "front": "Clinically definite MS?",
+   "back": "≥2 attacks (>24 h, ≥1 month apart) with signs of ≥2 noncontiguous white matter lesions"
+  },
+  {
+   "front": "McDonald dissemination in space?",
+   "back": "≥1 T2 lesion in ≥2 of: periventricular, juxtacortical, infratentorial, spinal cord"
+  },
+  {
+   "front": "McDonald dissemination in time?",
+   "back": "Simultaneous enhancing + nonenhancing lesions, or new lesion on follow-up MRI"
+  },
+  {
+   "front": "PPMS diagnostic criteria?",
+   "back": "1 year progression + 2 of: brain lesion, ≥2 cord lesions, positive CSF"
+  },
+  {
+   "front": "Gadolinium enhancement in MS?",
+   "back": "Active inflammation (BBB breakdown); lasts <1 month"
+  },
+  {
+   "front": "Dawson's fingers?",
+   "back": "Lesions perpendicular to ventricles (perivenous demyelination)"
+  },
+  {
+   "front": "T1 black holes?",
+   "back": "Irreversible demyelination and axonal loss"
+  },
+  {
+   "front": "MRI measure best correlated with MS disability?",
+   "back": "Brain and especially spinal cord atrophy"
+  },
+  {
+   "front": "Central vein sign?",
+   "back": "Vein within plaque on susceptibility-weighted MRI; supports MS"
+  },
+  {
+   "front": "CSF in MS?",
+   "back": "Mild mononuclear pleocytosis, ↑IgG index, oligoclonal bands (>90%), normal/mild ↑protein"
+  },
+  {
+   "front": "CSF red flags against MS?",
+   "back": ">75 cells/μL, neutrophils, protein >100 mg/dL"
+  },
+  {
+   "front": "When are evoked potentials most useful?",
+   "back": "In clinically uninvolved pathways; delayed latency suggests demyelination"
+  },
+  {
+   "front": "Red flags for an MS mimic?",
+   "back": "Age <15 or >60, progressive from onset, posterior fossa/cord only, no visual/sensory/bladder symptoms"
+  },
+  {
+   "front": "Symptoms uncommon in MS?",
+   "back": "Aphasia, parkinsonism, chorea, neuropathy, fever, headache, seizures, coma"
+  },
+  {
+   "front": "Severe/bilateral optic neuritis or severe myelitis?",
+   "back": "Consider NMO, MOGAD, GFAP autoimmunity"
+  },
+  {
+   "front": "Labs for all suspected MS?",
+   "back": "ESR, B12, ANA, treponemal antibody"
+  },
+  {
+   "front": "Pseudoexacerbation?",
+   "back": "Worsening from heat, fever or infection — steroids inappropriate"
+  },
+  {
+   "front": "Acute MS relapse treatment?",
+   "back": "IV methylprednisolone 500–1000 mg/d × 3–5 days ± oral taper"
+  },
+  {
+   "front": "Steroid-refractory fulminant MS attack?",
+   "back": "Plasma exchange"
+  },
+  {
+   "front": "Who should receive MS disease-modifying therapy?",
+   "back": "All relapsing MS and high-risk clinically isolated syndrome"
+  },
+  {
+   "front": "Preferred first-line approach per chapter?",
+   "back": "High-efficacy therapy: anti-CD20 or natalizumab if JCV-negative"
+  },
+  {
+   "front": "Anti-CD20 agents for MS?",
+   "back": "Ocrelizumab, ofatumumab, ublituximab (rituximab off-label)"
+  },
+  {
+   "front": "Natalizumab major risk and requirement?",
+   "back": "PML; JC virus antibody negative, retest every 6 months"
+  },
+  {
+   "front": "Drugs with rebound after stopping?",
+   "back": "Natalizumab and S1P modulators"
+  },
+  {
+   "front": "Alemtuzumab complications?",
+   "back": "Thyroid autoimmunity (~25%), ITP, malignancy, infection"
+  },
+  {
+   "front": "S1P modulator mechanism?",
+   "back": "Trap lymphocytes in lymphoid organs"
+  },
+  {
+   "front": "S1P pretreatment tests?",
+   "back": "CBC, LFTs, ECG, eye exam; VZV vaccine if seronegative"
+  },
+  {
+   "front": "Fingolimod first-dose risk?",
+   "back": "Bradycardia/heart block → 6-h ECG observation"
+  },
+  {
+   "front": "Fingolimod eye complication?",
+   "back": "Macular edema"
+  },
+  {
+   "front": "Siponimod dosing determinant?",
+   "back": "CYP2C9 genotype"
+  },
+  {
+   "front": "Dimethyl fumarate side effects?",
+   "back": "GI upset, flushing, lymphopenia, LFT changes, rare PML"
+  },
+  {
+   "front": "Glatiramer acetate reaction?",
+   "back": "~15% transient flushing, chest tightness, dyspnea, palpitations, anxiety"
+  },
+  {
+   "front": "Interferon-β side effects?",
+   "back": "Flu-like symptoms, LFT abnormalities, lymphopenia, neutralizing antibodies"
+  },
+  {
+   "front": "Teriflunomide mechanism and key risk?",
+   "back": "DHODH inhibitor (pyrimidine synthesis); long-lasting teratogenicity"
+  },
+  {
+   "front": "Teriflunomide elimination?",
+   "back": "Cholestyramine or activated charcoal"
+  },
+  {
+   "front": "Cladribine risks?",
+   "back": "Malignancy, teratogenicity, infection including PML"
+  },
+  {
+   "front": "Only drug convincingly modifying PPMS?",
+   "back": "Ocrelizumab (↓progression 25%)"
+  },
+  {
+   "front": "Active SPMS options?",
+   "back": "Ocrelizumab or siponimod"
+  },
+  {
+   "front": "Autologous HSCT in MS?",
+   "back": "Effective in relapsing MS; largely ineffective in progressive"
+  },
+  {
+   "front": "Vitamin D in MS?",
+   "back": "Correct deficiency in all (D3 ~4000 IU/day)"
+  },
+  {
+   "front": "Unproven MS therapies to avoid?",
+   "back": "CCSVI surgery, high-dose biotin, chelation, amalgam removal, antivirals, special diets"
+  },
+  {
+   "front": "MS bladder management guide?",
+   "back": "Urodynamic testing"
+  },
+  {
+   "front": "Preferred drug for MS detrusor hyperreflexia?",
+   "back": "β3 agonist (mirabegron, vibegron) over anticholinergics"
+  },
+  {
+   "front": "Atonic bladder vs dyssynergia drugs?",
+   "back": "Atonic: bethanechol; dyssynergia: phenoxybenzamine or terazosin; often catheterization"
+  },
+  {
+   "front": "Postvoid residual predisposing to UTI?",
+   "back": ">200 mL"
+  },
+  {
+   "front": "MS spasticity drugs?",
+   "back": "Baclofen, tizanidine, diazepam, dantrolene; intrathecal baclofen pump"
+  },
+  {
+   "front": "Spasticity triggers to avoid?",
+   "back": "Infections, fecal impaction, bed sores"
+  },
+  {
+   "front": "Dalfampridine use and risk?",
+   "back": "4-aminopyridine improves walking; seizures at high doses"
+  },
+  {
+   "front": "MS fatigue/somnolence drugs?",
+   "back": "Modafinil, armodafinil, methylphenidate"
+  },
+  {
+   "front": "MS heat sensitivity management?",
+   "back": "Heat avoidance, air-conditioning, cooling garments"
+  },
+  {
+   "front": "Favorable MS prognostic features?",
+   "back": "Optic neuritis or sensory onset, <2 relapses in year 1, minimal impairment at 5 y"
+  },
+  {
+   "front": "Unfavorable MS prognostic features?",
+   "back": "Older onset, male, early disability, motor signs in year 1"
+  },
+  {
+   "front": "MS and pregnancy?",
+   "back": "Fewer attacks in pregnancy (esp. 3rd trimester); more in first 3 months postpartum"
+  },
+  {
+   "front": "DMT strategy before conception?",
+   "back": "Switch to anti-CD20; stop infusions 3–4 months before conceiving"
+  },
+  {
+   "front": "Marburg variant?",
+   "back": "Fulminant MS, no remissions, may be fatal in 1–2 years"
+  },
+  {
+   "front": "Tumefactive MS?",
+   "back": "Solitary expansile demyelinating lesion mimicking tumor; may need biopsy"
+  },
+  {
+   "front": "Balo's concentric sclerosis?",
+   "back": "Concentric rings of demyelination and remyelination"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 28-year-old woman has 4 days of blurred vision in the right eye, washed-out colors and pain with eye movement. She has a right afferent pupillary defect and a normal fundus. Which additional finding would most strongly suggest a diagnosis other than MS?",
+   "options": [
+    "Uveitis on slit-lamp examination",
+    "Central scotoma",
+    "Later optic disc pallor",
+    "Periventricular T2 lesions on MRI",
+    "CSF oligoclonal bands"
+   ],
+   "answer": 0,
+   "explain": "Uveitis is uncommon in MS-related optic neuritis and should raise the possibility of sarcoidosis or lymphoma. (B: Typical of optic neuritis.) (C: Typical of optic neuritis.) (D: Supports MS.) (E: Supports MS.) Source: Ch 0455, Clinical Manifestations (optic neuritis)"
+  },
+  {
+   "q": "A 31-year-old woman with MS has horizontal diplopia. On right gaze, her left eye fails to adduct and her right eye shows nystagmus on abduction. Convergence is preserved. Where is the lesion?",
+   "options": [
+    "Right medial longitudinal fasciculus",
+    "Left medial longitudinal fasciculus",
+    "Left abducens nucleus",
+    "Right oculomotor nerve",
+    "Left paramedian pontine reticular formation"
+   ],
+   "answer": 1,
+   "explain": "INO is impaired adduction of one eye from a lesion in the ipsilateral MLF, with nystagmus in the abducting eye. The left eye fails to adduct, so the lesion is in the left MLF. (A: Would impair right-eye adduction.) (C: Causes ipsilateral gaze palsy.) (D: Not this pattern.) (E: Causes horizontal gaze palsy.) Source: Ch 0455, Clinical Manifestations (diplopia)"
+  },
+  {
+   "q": "A 35-year-old woman with relapsing MS has 2 days of worsening leg weakness, a recurrence of her prior deficits. She has a temperature of 38.6°C, dysuria, and a urinalysis showing pyuria and nitrites. There are no new neurologic findings. What is the most appropriate management?",
+   "options": [
+    "IV methylprednisolone 1 g daily for 5 days",
+    "Plasma exchange",
+    "Treat the urinary tract infection; glucocorticoids are not indicated",
+    "Switch her disease-modifying therapy",
+    "Add dalfampridine"
+   ],
+   "answer": 2,
+   "explain": "Worsening with fever or infection is a pseudoexacerbation, for which glucocorticoids are inappropriate. Treat the infection. (A: Steroids are for true relapses.) (B: For fulminant steroid-refractory attacks.) (D: Not breakthrough disease.) (E: Symptomatic therapy for walking, not this.) Source: Ch 0455, Acute Attacks"
+  },
+  {
+   "q": "A 29-year-old man with MS has 5 days of new right leg weakness and numbness that makes walking difficult. He is afebrile and urinalysis is normal. Which treatment is most appropriate?",
+   "options": [
+    "Oral prednisone 10 mg daily for 1 month",
+    "IVIG",
+    "Plasma exchange",
+    "IV methylprednisolone 500–1000 mg daily for 3–5 days",
+    "No treatment, because steroids worsen long-term outcome"
+   ],
+   "answer": 3,
+   "explain": "Moderate–severe attacks are treated with IV methylprednisolone 500–1000 mg/d for 3–5 days, with or without an oral taper. This shortens attacks. (A: Inadequate.) (B: Not standard.) (C: For steroid-refractory fulminant attacks.) (E: False; long-term effect is unclear, not harmful.) Source: Ch 0455, Acute Attacks"
+  },
+  {
+   "q": "A 40-year-old woman has a severe demyelinating attack with paraplegia that has not improved after a 5-day course of high-dose IV methylprednisolone. What is the most appropriate next treatment?",
+   "options": [
+    "Repeat oral prednisone taper",
+    "Interferon-β",
+    "Baclofen pump",
+    "Dalfampridine",
+    "Plasma exchange"
+   ],
+   "answer": 4,
+   "explain": "Plasma exchange may benefit fulminant demyelinating attacks unresponsive to glucocorticoids. (A: Insufficient.) (B: Disease-modifying, not acute rescue.) (C: For chronic spasticity.) (D: For chronic walking impairment.) Source: Ch 0455, Acute Attacks"
+  },
+  {
+   "q": "A 26-year-old woman has a first episode of right optic neuritis. Brain MRI shows T2 lesions in periventricular and juxtacortical white matter. One periventricular lesion enhances with gadolinium and the others do not; none are symptomatic. Which statement is correct?",
+   "options": [
+    "She meets criteria for MS, with dissemination in space and time on a single MRI",
+    "MS cannot be diagnosed until a second clinical attack occurs",
+    "MS requires lesions in all four MS-typical regions",
+    "Only spinal cord lesions satisfy dissemination in space",
+    "Gadolinium enhancement excludes MS"
+   ],
+   "answer": 0,
+   "explain": "Periventricular plus juxtacortical lesions satisfy dissemination in space (2 of 4 regions). Simultaneous asymptomatic enhancing and nonenhancing lesions satisfy dissemination in time. (B: MRI can substitute for the second attack.) (C: Only 2 of 4 regions needed.) (D: Any 2 of the 4 regions.) (E: Enhancement marks active MS lesions.) Source: Ch 0455, Table 455-4"
+  },
+  {
+   "q": "A 33-year-old man has a subacute myelopathy and is being evaluated for MS. Which CSF finding most suggests an alternative diagnosis?",
+   "options": [
+    "Two oligoclonal bands not present in serum",
+    "120 cells/μL with neutrophils, and protein 140 mg/dL",
+    "Elevated IgG index",
+    "8 mononuclear cells/μL",
+    "Normal total protein"
+   ],
+   "answer": 1,
+   "explain": "More than 75 cells/μL, neutrophils, or protein above 100 mg/dL should raise concern that the patient doesn't have MS. (A: Found in more than 90% of MS.) (C: Typical of MS.) (D: Mild pleocytosis occurs in about 25%.) (E: Typical of MS.) Source: Ch 0455, Cerebrospinal Fluid"
+  },
+  {
+   "q": "A 30-year-old woman with highly active relapsing MS is considering natalizumab. Which test must be done before starting and repeated during treatment?",
+   "options": [
+    "CYP2C9 genotype",
+    "ECG with 6-hour monitoring",
+    "Serum JC virus antibody",
+    "Thyroid function tests monthly",
+    "Ophthalmologic examination for macular edema"
+   ],
+   "answer": 2,
+   "explain": "Natalizumab's major risk is PML. It can be given safely only if serum JC virus antibodies are absent, with repeat testing every 6 months. (A: Siponimod.) (B: Fingolimod.) (D: Alemtuzumab autoimmunity.) (E: S1P modulators.) Source: Ch 0455, Table 455-6"
+  },
+  {
+   "q": "A 34-year-old man with relapsing MS starts fingolimod. Which precaution is required with the first dose?",
+   "options": [
+    "Pretreatment with cholestyramine",
+    "Premedication with NSAIDs for flu-like symptoms",
+    "Monthly platelet counts for 4 years",
+    "Six-hour observation with ECG monitoring for bradycardia or heart block",
+    "Testing for neutralizing antibodies"
+   ],
+   "answer": 3,
+   "explain": "Fingolimod can cause bradycardia or heart block with the first dose, so 6 hours of observation with ECG monitoring is required. (A: Teriflunomide elimination.) (B: Interferon.) (C: Alemtuzumab ITP monitoring.) (E: Interferon/natalizumab.) Source: Ch 0455, Table 455-6"
+  },
+  {
+   "q": "A 47-year-old man has 2 years of steadily progressive spastic paraparesis without any relapses. MRI shows periventricular and spinal cord lesions, and CSF has oligoclonal bands. Which agent has been convincingly shown to modify the course of his disease?",
+   "options": [
+    "Interferon-β",
+    "Glatiramer acetate",
+    "Natalizumab",
+    "High-dose biotin",
+    "Ocrelizumab"
+   ],
+   "answer": 4,
+   "explain": "In PPMS, ocrelizumab reduced disability progression by 25% and is the only agent convincingly shown to modify the course. (A: Not shown in PPMS.) (B: Not shown in PPMS.) (C: Not shown in PPMS.) (D: No benefit in progressive MS.) Source: Ch 0455, PPMS"
+  },
+  {
+   "q": "A 29-year-old woman with relapsing MS asks how pregnancy will affect her disease. What is the most accurate answer?",
+   "options": [
+    "Relapses decrease during pregnancy, especially in the third trimester, and increase in the first 3 months postpartum",
+    "Relapses increase throughout pregnancy",
+    "Pregnancy permanently worsens the course of MS",
+    "Relapses are unchanged throughout pregnancy and the postpartum period",
+    "The postpartum period has the lowest relapse rate"
+   ],
+   "answer": 0,
+   "explain": "Attacks are fewer during gestation (especially the last trimester) and more frequent in the first 3 postpartum months. The overall course across the pregnancy year is unaffected. (B: Relapses decrease.) (C: Course unchanged.) (D: The rate changes.) (E: Postpartum is the highest-risk period.) Source: Ch 0455, Pregnancy-Related Issues"
+  },
+  {
+   "q": "A 45-year-old woman with MS has urinary urgency, frequency and nocturia with a low postvoid residual. Evening fluid restriction and timed voiding failed. She also reports mild cognitive slowing. Which medication is preferred?",
+   "options": [
+    "Oxybutynin",
+    "Mirabegron",
+    "Bethanechol",
+    "Tolterodine",
+    "Phenoxybenzamine"
+   ],
+   "answer": 1,
+   "explain": "For detrusor hyperreflexia, β3 agonists (mirabegron, vibegron) are preferred over anticholinergics, because anticholinergic effects can worsen cognitive dysfunction. (A: Anticholinergic.) (C: For atonic bladder.) (D: Anticholinergic.) (E: For dyssynergia.) Source: Ch 0455, Symptomatic Therapies"
+  },
+  {
+   "q": "A 50-year-old man with MS has leg weakness that limits his walking speed. Extended-release 4-aminopyridine (dalfampridine) is considered. What is its principal safety concern?",
+   "options": [
+    "Hepatotoxicity",
+    "Progressive multifocal leukoencephalopathy",
+    "Seizures at high doses",
+    "Heart block",
+    "Thyroid autoimmunity"
+   ],
+   "answer": 2,
+   "explain": "Potassium channel blockers can improve walking. The principal concern is seizures at high doses. (A: Not the main concern.) (B: Natalizumab/fumarates.) (D: Fingolimod.) (E: Alemtuzumab.) Source: Ch 0455, Symptomatic Therapies"
+  },
+  {
+   "q": "A 32-year-old woman taking teriflunomide for MS plans to become pregnant. What is the most appropriate step?",
+   "options": [
+    "Continue teriflunomide through pregnancy",
+    "Stop teriflunomide 1 week before conception",
+    "Switch to alemtuzumab during pregnancy",
+    "Stop teriflunomide and perform an accelerated elimination with cholestyramine or activated charcoal",
+    "Switch to cladribine"
+   ],
+   "answer": 3,
+   "explain": "Teriflunomide has long-lasting teratogenicity and requires an elimination protocol with cholestyramine or activated charcoal. (A: Teratogenic.) (B: Persists for a long time without elimination.) (C: Inappropriate.) (E: Also teratogenic.) Source: Ch 0455, Table 455-6"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0458-guillain-barr-syndrome-and-other-immune-mediated-neuropathies",
+ "name": "Guillain-Barré Syndrome and Other Immune-Mediated Neuropathies (Harrison Ch 458)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 458: Guillain-Barré Syndrome and Other Immune-Mediated Neuropathies.",
+ "chapter": "Neurology",
+ "flashcards": [
+  {
+   "front": "GBS core presentation?",
+   "back": "Rapidly evolving ascending areflexic paralysis over hours–days ± dysesthesias"
+  },
+  {
+   "front": "Facial involvement in GBS?",
+   "back": "Facial diparesis in ~50%"
+  },
+  {
+   "front": "Pain in early GBS?",
+   "back": "Neck, shoulder, back or spinal pain in ~50%"
+  },
+  {
+   "front": "Proportion of GBS needing ventilation?",
+   "back": "Up to 30%"
+  },
+  {
+   "front": "Predictors of ventilation in GBS?",
+   "back": "Severe weakness on admission, rapid progression, facial/bulbar weakness in week 1"
+  },
+  {
+   "front": "Fever at GBS onset?",
+   "back": "Casts doubt on the diagnosis"
+  },
+  {
+   "front": "Early bladder dysfunction or sensory level with weakness?",
+   "back": "Think spinal cord disease, not GBS"
+  },
+  {
+   "front": "When does GBS plateau?",
+   "back": "Almost always within 4 weeks"
+  },
+  {
+   "front": "GBS autonomic features?",
+   "back": "BP fluctuations, postural hypotension, arrhythmias — can be fatal"
+  },
+  {
+   "front": "Most common GBS subtype in the West?",
+   "back": "AIDP (~90%)"
+  },
+  {
+   "front": "AMAN features?",
+   "back": "Children/young adults, China and Mexico, C. jejuni; axonal; anti-GD1a"
+  },
+  {
+   "front": "AMSAN prognosis?",
+   "back": "Slow, often incomplete recovery"
+  },
+  {
+   "front": "Miller Fisher syndrome triad?",
+   "back": "Ophthalmoplegia, ataxia, areflexia (no limb weakness)"
+  },
+  {
+   "front": "Miller Fisher antibody?",
+   "back": "Anti-GQ1b (>90%)"
+  },
+  {
+   "front": "Why GQ1b targets eye muscles?",
+   "back": "Extraocular motor nerves are enriched in GQ1b"
+  },
+  {
+   "front": "Bickerstaff brainstem encephalitis?",
+   "back": "CNS form of the anti-GQ1b spectrum"
+  },
+  {
+   "front": "Pharyngeal-cervical-brachial variant antibody?",
+   "back": "Anti-GT1a"
+  },
+  {
+   "front": "GBS bulbar/facial variant after CMV?",
+   "back": "Anti-GM2 antibodies"
+  },
+  {
+   "front": "GBS antecedent infection timing and frequency?",
+   "back": "~70% after infection 1–3 weeks earlier"
+  },
+  {
+   "front": "Most common specific GBS trigger?",
+   "back": "Campylobacter jejuni (20–30%); also CMV, EBV"
+  },
+  {
+   "front": "Other GBS-associated infections?",
+   "back": "HIV, hepatitis E, Zika, Mycoplasma"
+  },
+  {
+   "front": "COVID vaccines and GBS?",
+   "back": "↑risk with adenovirus-vector vaccines, not mRNA"
+  },
+  {
+   "front": "Seasonal flu vaccine GBS risk?",
+   "back": "<1 per million"
+  },
+  {
+   "front": "Conditions associated with GBS?",
+   "back": "Lymphoma (Hodgkin), HIV, SLE, immune checkpoint inhibitors"
+  },
+  {
+   "front": "GBS pathogenesis mechanism?",
+   "back": "Molecular mimicry — C. jejuni glycolipids cross-react with gangliosides"
+  },
+  {
+   "front": "AIDP vs AMAN site of attack?",
+   "back": "AIDP: Schwann cell surface; AMAN: motor nodes of Ranvier"
+  },
+  {
+   "front": "Why AIDP can recover quickly?",
+   "back": "Conduction block with intact axons; remyelination"
+  },
+  {
+   "front": "GBS CSF?",
+   "back": "↑protein (100–1000 mg/dL), no pleocytosis; may be normal first 48 h"
+  },
+  {
+   "front": "Sustained CSF pleocytosis in suspected GBS?",
+   "back": "Consider viral myelitis, HIV, leukemia/lymphoma, neurosarcoidosis"
+  },
+  {
+   "front": "Earliest EDx findings in AIDP?",
+   "back": "Prolonged F-wave and distal latencies, ↓CMAP amplitude"
+  },
+  {
+   "front": "Sural sparing?",
+   "back": "Normal sural SNAP with abnormal arm SNAPs — not length-dependent neuropathy"
+  },
+  {
+   "front": "AMAN EDx?",
+   "back": "↓CMAP amplitude without conduction slowing"
+  },
+  {
+   "front": "Brighton criteria onset-to-nadir interval?",
+   "back": "12 hours to 28 days, then plateau"
+  },
+  {
+   "front": "Brighton CSF criterion?",
+   "back": "↑protein with WBC <50/μL"
+  },
+  {
+   "front": "When to treat suspected GBS?",
+   "back": "Immediately; don't wait for CSF/EDx changes"
+  },
+  {
+   "front": "GBS mimic with early loss of pupillary reactivity?",
+   "back": "Botulism"
+  },
+  {
+   "front": "GBS mimic with abdominal pain, seizures, psychosis?",
+   "back": "Porphyria"
+  },
+  {
+   "front": "GBS mimics with CSF pleocytosis?",
+   "back": "Polio, acute flaccid myelitis, Lyme, CMV polyradiculitis"
+  },
+  {
+   "front": "GBS treatment options?",
+   "back": "IVIg 2 g/kg over 5 days or plasmapheresis — equally effective"
+  },
+  {
+   "front": "IVIg + PLEX combination in GBS?",
+   "back": "Not better than either alone"
+  },
+  {
+   "front": "Glucocorticoids in GBS?",
+   "back": "Not effective"
+  },
+  {
+   "front": "No improvement after IVIg in GBS?",
+   "back": "Not an indication to switch to PLEX"
+  },
+  {
+   "front": "GBS relapse within a month after early improvement?",
+   "back": "Brief retreatment with the original therapy"
+  },
+  {
+   "front": "PLEX effect in GBS?",
+   "back": "Ventilation 27%→14%; full recovery at 1 y 55%→68%"
+  },
+  {
+   "front": "Key ICU monitoring in GBS?",
+   "back": "Vital capacity, rhythm, BP, nutrition, DVT prophylaxis"
+  },
+  {
+   "front": "GBS recovery and mortality?",
+   "back": "~85% full functional recovery; mortality <5% (pulmonary)"
+  },
+  {
+   "front": "Poor prognostic factors in GBS?",
+   "back": "Axonal damage, older age, fulminant course, treatment delay, ↑neurofilament light, high anti-GM1"
+  },
+  {
+   "front": "GBS late relapses?",
+   "back": "5–10%; many reclassified as CIDP"
+  },
+  {
+   "front": "CIDP vs GBS?",
+   "back": "CIDP chronic (months); responds to glucocorticoids"
+  },
+  {
+   "front": "Acute-onset CIDP clue?",
+   "back": "Deterioration >9 weeks after onset or ≥3 relapses"
+  },
+  {
+   "front": "MADSAM (Lewis-Sumner)?",
+   "back": "Asymmetric multifocal CIDP variant"
+  },
+  {
+   "front": "CISP?",
+   "back": "Sensory root CIDP variant with sensory ataxia"
+  },
+  {
+   "front": "CIDP CSF?",
+   "back": "Acellular, ↑protein"
+  },
+  {
+   "front": "Certain EDx sign of acquired demyelination?",
+   "back": "Conduction block"
+  },
+  {
+   "front": "Test in all CIDP for gammopathy?",
+   "back": "Serum protein electrophoresis with immunofixation"
+  },
+  {
+   "front": "CIDP biopsy finding?",
+   "back": "Onion bulbs, little inflammation"
+  },
+  {
+   "front": "CIDP first-line treatments?",
+   "back": "IVIg, SCIg, PLEX, glucocorticoids — all effective"
+  },
+  {
+   "front": "CIDP IVIg trial before declaring failure?",
+   "back": "Three monthly courses"
+  },
+  {
+   "front": "CIDP prednisone regimen?",
+   "back": "60–80 mg/day for 1–2 months, taper 10 mg/month"
+  },
+  {
+   "front": "CIDP-like neuropathy unresponsive to treatment?",
+   "back": "Evaluate for nodopathy/paranodopathy or POEMS"
+  },
+  {
+   "front": "Nodopathy antibodies?",
+   "back": "IgG4 to contactin-1 or neurofascin 155"
+  },
+  {
+   "front": "Nodopathy features?",
+   "back": "Distal weakness, sensory ataxia, tremor"
+  },
+  {
+   "front": "Contactin-1 neuropathy renal association?",
+   "back": "Membranous glomerulonephritis/nephrotic syndrome"
+  },
+  {
+   "front": "Nodopathy treatment?",
+   "back": "Poor IVIg response; rituximab"
+  },
+  {
+   "front": "Multifocal motor neuropathy?",
+   "back": "Asymmetric arm-predominant motor weakness, focal conduction block, males; mimics LMN ALS"
+  },
+  {
+   "front": "MMN antibody?",
+   "back": "IgM anti-GM1 (<50%)"
+  },
+  {
+   "front": "MMN treatment?",
+   "back": "IVIg/SCIg; glucocorticoids and PLEX ineffective"
+  },
+  {
+   "front": "Lytic myeloma neuropathy?",
+   "back": "~5%; axonal sensorimotor; doesn't reverse with myeloma control"
+  },
+  {
+   "front": "Osteosclerotic myeloma neuropathy?",
+   "back": "Half of cases; demyelinating, lambda chain, CIDP-refractory; responds to radiation/resection"
+  },
+  {
+   "front": "POEMS components?",
+   "back": "Polyneuropathy, organomegaly, endocrinopathy, M protein, skin changes; ↑VEGF"
+  },
+  {
+   "front": "Anti-MAG neuropathy?",
+   "back": "IgM-kappa; men >50; indolent sensory neuropathy, tremor, ataxia; refractory to immunotherapy"
+  },
+  {
+   "front": "MGUS malignant transformation?",
+   "back": "~30% at 10 years (myeloma, lymphoma)"
+  },
+  {
+   "front": "PAN neuropathy pattern?",
+   "back": "Mononeuropathy multiplex (axonal); clinical in half"
+  },
+  {
+   "front": "Mononeuropathy multiplex + constitutional symptoms?",
+   "back": "Consider systemic vasculitis"
+  },
+  {
+   "front": "Vasculitic neuropathy diagnosis?",
+   "back": "Combined nerve and muscle biopsy"
+  },
+  {
+   "front": "Nonsystemic vasculitic neuropathy?",
+   "back": "~1/3; nerves only, no constitutional symptoms, indolent"
+  },
+  {
+   "front": "Most frequent CTD causing vasculitic neuropathy?",
+   "back": "Rheumatoid arthritis"
+  },
+  {
+   "front": "Vasculitic neuropathy initial treatment?",
+   "back": "Glucocorticoids + rituximab (or cyclophosphamide); mepolizumab for EGPA"
+  },
+  {
+   "front": "Anti-Hu neuropathy?",
+   "back": "Sensory neuronopathy (DRG): severe ataxia, pseudoathetosis; SCLC"
+  },
+  {
+   "front": "Anti-Hu timing relative to tumor?",
+   "back": "Neurologic symptoms precede SCLC detection by ≤6 months"
+  },
+  {
+   "front": "Anti-Hu treatment response?",
+   "back": "Mostly unresponsive to immunotherapy"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 34-year-old man has 6 days of progressive symmetric leg weakness that is now affecting his arms, with tingling in his feet and low back pain. Two weeks ago he had bloody diarrhea. Reflexes are absent. He is afebrile. Which CSF profile is most expected?",
+   "options": [
+    "Elevated protein with a normal white cell count",
+    "Neutrophilic pleocytosis with low glucose",
+    "Lymphocytic pleocytosis of 200 cells/μL with normal protein",
+    "Oligoclonal bands with normal protein",
+    "Xanthochromia"
+   ],
+   "answer": 0,
+   "explain": "GBS CSF shows elevated protein (100–1000 mg/dL) without pleocytosis, usually by the end of the first week. *C. jejuni* (bloody diarrhea) is a common trigger. (B: Bacterial meningitis.) (C: A sustained pleocytosis suggests an alternative diagnosis.) (D: Suggests MS.) (E: Suggests SAH.) Source: Ch 0458, Laboratory Features"
+  },
+  {
+   "q": "A 45-year-old woman with Guillain-Barré syndrome was admitted 2 days ago. Which feature most strongly predicts that she will need mechanical ventilation?",
+   "options": [
+    "Distal paresthesias in the feet",
+    "Facial and bulbar weakness during the first week with rapid progression",
+    "Preserved ankle reflexes",
+    "Antecedent upper respiratory infection",
+    "Mild back pain"
+   ],
+   "answer": 1,
+   "explain": "Need for ventilation is associated with severe weakness on admission, rapid progression, and facial and/or bulbar weakness during the first week. (A: Not predictive.) (C: Reflexes are typically lost.) (D: Not predictive.) (E: Common early, not predictive.) Source: Ch 0458, Clinical Manifestations"
+  },
+  {
+   "q": "A 39-year-old man develops double vision, unsteady gait and absent reflexes 10 days after a diarrheal illness. Limb strength is normal. He has bilateral ophthalmoparesis and sluggish pupils. Which antibody is most likely present?",
+   "options": [
+    "Anti-GM2",
+    "Anti-MAG",
+    "Anti-GQ1b",
+    "Anti-Hu",
+    "Anti-contactin-1"
+   ],
+   "answer": 2,
+   "explain": "Miller Fisher syndrome (ophthalmoplegia, often with pupillary involvement, plus ataxia and areflexia without weakness) has anti-GQ1b in more than 90%. (A: Bulbar/facial GBS after CMV.) (B: IgM-kappa sensory neuropathy.) (D: Paraneoplastic sensory neuronopathy.) (E: Nodopathy.) Source: Ch 0458, Table 458-2"
+  },
+  {
+   "q": "A 52-year-old woman has 4 days of ascending weakness. She can no longer walk unaided and has absent reflexes. CSF protein is normal and nerve conduction studies are equivocal. What is the most appropriate management?",
+   "options": [
+    "Repeat the lumbar puncture in 1 week before treating",
+    "IV methylprednisolone 1 g daily for 5 days",
+    "Oral prednisone 60 mg daily",
+    "Start IVIg 2 g/kg over 5 days now",
+    "Observe until nerve conduction findings evolve"
+   ],
+   "answer": 3,
+   "explain": "If GBS is strongly suspected, treat without waiting for CSF and EDx changes, which lag early. IVIg 2 g/kg over 5 days (or PLEX) should start as soon as possible. (A: Delays treatment.) (B: Glucocorticoids aren't effective in GBS.) (C: Same.) (E: Delays treatment.) Source: Ch 0458, Diagnosis and Treatment"
+  },
+  {
+   "q": "A 60-year-old man with Guillain-Barré syndrome completed a 5-day course of IVIg 3 days ago. He has not improved, and his weakness is stable. What is the most appropriate next step?",
+   "options": [
+    "Begin plasmapheresis",
+    "Repeat IVIg immediately",
+    "Add high-dose glucocorticoids",
+    "Start cyclophosphamide",
+    "Continue supportive care; lack of improvement is not an indication for the alternate therapy"
+   ],
+   "answer": 4,
+   "explain": "Lack of noticeable improvement after IVIg or PLEX is not an indication for the alternate treatment. Brief retreatment is for patients who improve and then relapse within a month. (A: Not indicated.) (B: Retreatment is for improvement followed by relapse.) (C: Ineffective in GBS.) (D: Not indicated.) Source: Ch 0458, Treatment"
+  },
+  {
+   "q": "A 41-year-old woman has 3 days of leg weakness and numbness. On day 1 she had urinary retention requiring catheterization. Examination shows a sensory level at T8 and reduced leg reflexes. What is the most appropriate next step?",
+   "options": [
+    "MRI of the spinal cord",
+    "Start IVIg for Guillain-Barré syndrome",
+    "Plasmapheresis",
+    "Nerve conduction studies only",
+    "Anti-GQ1b antibody testing"
+   ],
+   "answer": 0,
+   "explain": "Prominent early bladder dysfunction or a sensory level should prompt consideration of spinal cord disease, so image the cord. (B: Premature before excluding myelopathy.) (C: Same.) (D: Doesn't evaluate the cord.) (E: Doesn't evaluate the cord.) Source: Ch 0458, Clinical Manifestations"
+  },
+  {
+   "q": "A 30-year-old man with suspected Guillain-Barré syndrome has a CSF white cell count of 45 cells/μL (lymphocytes) on two taps a week apart, with elevated protein. Which test is most important?",
+   "options": [
+    "Anti-GM1 antibodies",
+    "HIV serology",
+    "Serum creatine kinase",
+    "Anti-MAG antibodies",
+    "Brain MRI"
+   ],
+   "answer": 1,
+   "explain": "A sustained CSF pleocytosis suggests an alternative or concurrent diagnosis such as unrecognized HIV infection. GBS patients with HIV risk factors or pleocytosis should have HIV serology. (A: Doesn't address pleocytosis.) (C: Not relevant.) (D: Chronic IgM neuropathy.) (E: Not the priority.) Source: Ch 0458, Laboratory Features"
+  },
+  {
+   "q": "Which patient with Guillain-Barré syndrome has the poorest expected recovery?",
+   "options": [
+    "A 25-year-old with demyelinating conduction block treated on day 2",
+    "A 30-year-old with Miller Fisher syndrome",
+    "A 72-year-old with a fulminant course, severe axonal damage on nerve studies and delayed treatment",
+    "A 40-year-old with facial diparesis who received IVIg early",
+    "A 35-year-old with a pure sensory variant"
+   ],
+   "answer": 2,
+   "explain": "Poor outcome is predicted by severe proximal motor and sensory axonal damage, advanced age, a fulminant or severe attack, and delayed treatment. (A: Favorable.) (B: Favorable.) (D: Favorable.) (E: Favorable.) Source: Ch 0458, Prognosis and Recovery"
+  },
+  {
+   "q": "A 55-year-old man has 6 months of progressive symmetric proximal and distal weakness with numbness and areflexia. CSF protein is 180 mg/dL with no cells. Nerve conduction studies show conduction block and temporal dispersion. Which treatment is effective in this condition but not in Guillain-Barré syndrome?",
+   "options": [
+    "IVIg",
+    "Plasmapheresis",
+    "Supportive care alone",
+    "Prednisone",
+    "Riluzole"
+   ],
+   "answer": 3,
+   "explain": "CIDP (chronic course, acellular high-protein CSF, acquired demyelination) responds to glucocorticoids, whereas GBS does not. (A: Effective in both.) (B: Effective in both.) (C: Not effective treatment.) (E: For ALS; effective in neither.) Source: Ch 0458, CIDP Pathogenesis and Treatment"
+  },
+  {
+   "q": "A 44-year-old man has 3 years of slowly progressive, asymmetric weakness and atrophy of the left hand and right wrist extensors, with no sensory loss. Nerve conduction studies show persistent focal motor conduction block in the affected nerves. Serum IgM anti-GM1 antibodies are elevated. Which treatment is most appropriate?",
+   "options": [
+    "Prednisone",
+    "Plasmapheresis",
+    "Riluzole",
+    "Azathioprine monotherapy",
+    "IVIg"
+   ],
+   "answer": 4,
+   "explain": "Multifocal motor neuropathy (asymmetric motor weakness, persistent focal conduction block, anti-GM1 IgM) responds to IVIg or SCIg, usually with monthly retreatment. (A: Glucocorticoids aren't effective.) (B: PLEX isn't effective.) (C: For ALS, which MMN can mimic.) (D: Not standard.) Source: Ch 0458, Multifocal Motor Neuropathy"
+  },
+  {
+   "q": "A 68-year-old man has years of slowly progressive distal sensory loss, tremor and sensory ataxia with mild distal weakness. Serum immunofixation shows an IgM-kappa monoclonal protein that binds myelin-associated glycoprotein. What is the most accurate statement about this neuropathy?",
+   "options": [
+    "It is typically refractory to immunotherapy",
+    "It responds as well as typical CIDP to IVIg",
+    "It is usually an acute neuropathy resembling GBS",
+    "It is associated with osteosclerotic myeloma and elevated VEGF",
+    "It is caused by anti-Hu antibodies"
+   ],
+   "answer": 0,
+   "explain": "IgM-kappa anti-MAG neuropathy (men over 50, indolent sensory neuropathy, tremor, sensory ataxia) is typically refractory to immunotherapy. (B: Unlike IgG/IgA MGUS-CIDP.) (C: Chronic.) (D: POEMS.) (E: Paraneoplastic.) Source: Ch 0458, Monoclonal Gammopathy of Undetermined Significance"
+  },
+  {
+   "q": "A 50-year-old man has a demyelinating polyneuropathy resembling CIDP that has not responded to IVIg or prednisone. He has skin thickening, hyperpigmentation, hepatosplenomegaly and hypothyroidism. Serum shows a lambda monoclonal protein, and skeletal survey shows a sclerotic bone lesion. Serum VEGF is elevated. What is the best treatment for his neuropathy?",
+   "options": [
+    "Plasmapheresis",
+    "Radiation therapy or removal of the sclerotic lesion",
+    "Higher-dose IVIg",
+    "Rituximab",
+    "Increase prednisone"
+   ],
+   "answer": 1,
+   "explain": "POEMS with osteosclerotic myeloma (lambda chain, elevated VEGF) is refractory to standard CIDP treatment. It often responds to radiation therapy or removal of the primary lesion. (A: CIDP-type treatments fail.) (C: Same.) (D: For nodopathies.) (E: Same as A.) Source: Ch 0458, Multiple Myeloma (POEMS)"
+  },
+  {
+   "q": "A 62-year-old man has 2 months of fever, weight loss and malaise, with painful sequential foot drop on the right and wrist drop on the left. Nerve conduction studies show an axonal multifocal pattern. What is the best test to establish the diagnosis?",
+   "options": [
+    "Lumbar puncture",
+    "Anti-GQ1b antibody",
+    "Combined nerve and muscle biopsy",
+    "MRI of the brachial plexus",
+    "Serum protein electrophoresis"
+   ],
+   "answer": 2,
+   "explain": "Subacute mononeuropathy multiplex with constitutional symptoms suggests systemic vasculitis. Diagnosis is by combined nerve and muscle biopsy. (A: Nonspecific.) (B: Miller Fisher syndrome.) (D: Not diagnostic.) (E: For gammopathy, not vasculitis.) Source: Ch 0458, Vasculitic Neuropathy"
+  },
+  {
+   "q": "A 64-year-old woman who smokes has 2 months of numbness that began asymmetrically and now involves all limbs, her trunk and face, with severe sensory ataxia and pseudoathetosis. Strength is preserved. Serum anti-Hu antibodies are positive. What is the most appropriate next step?",
+   "options": [
+    "IVIg",
+    "Brain MRI only",
+    "Muscle biopsy",
+    "Search for small-cell lung cancer, including PET scanning",
+    "Reassure her; this is idiopathic"
+   ],
+   "answer": 3,
+   "explain": "Anti-Hu sensory neuronopathy is paraneoplastic in more than half of cases, mostly from SCLC. Neurologic symptoms precede tumor identification by up to 6 months, so search for the tumor, often with PET. (A: Most cases don't respond.) (B: Doesn't find the tumor.) (C: Not indicated.) (E: Misses cancer.) Source: Ch 0458, Anti-Hu Paraneoplastic Neuropathy"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0459-myasthenia-gravis-and-other-diseases-of-the-neuromuscular-junction",
+ "name": "Myasthenia Gravis and Other Diseases of the Neuromuscular Junction (Harrison Ch 459)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 459: Myasthenia Gravis and Other Diseases of the Neuromuscular Junction.",
+ "chapter": "Neurology",
+ "flashcards": [
+  {
+   "front": "Fundamental defect in MG?",
+   "back": "↓available AChRs with simplified postsynaptic folds; ACh release normal"
+  },
+  {
+   "front": "Three ways anti-AChR antibodies reduce receptors?",
+   "back": "Accelerated endocytosis, complement-mediated damage, blocking the ACh site"
+  },
+  {
+   "front": "Agrin-LRP4-MuSK role?",
+   "back": "Clusters AChRs at the postsynaptic membrane"
+  },
+  {
+   "front": "Why MG causes decrement on repetitive stimulation?",
+   "back": "Normal presynaptic rundown + reduced safety factor → fewer fibers activated"
+  },
+  {
+   "front": "MuSK antibody subclass and consequence?",
+   "back": "IgG4 — no complement activation; no response to complement inhibitors"
+  },
+  {
+   "front": "Anti-MuSK frequency?",
+   "back": "~10% overall; ~40% of AChR-negative generalized MG"
+  },
+  {
+   "front": "Thymic abnormalities in AChR+ MG?",
+   "back": "~75%: hyperplasia ~65%, thymoma ~10%"
+  },
+  {
+   "front": "MG peak ages?",
+   "back": "Women 20s–30s; men 50s–60s"
+  },
+  {
+   "front": "MG hallmark?",
+   "back": "Fatigable weakness, worse with use and late in day, better with rest"
+  },
+  {
+   "front": "Proportion of MG that generalizes?",
+   "back": "~85%"
+  },
+  {
+   "front": "Ocular MG definition?",
+   "back": "Weakness confined to ocular muscles for 3 years → generalization unlikely"
+  },
+  {
+   "front": "Most common initial MG symptoms?",
+   "back": "Ptosis and diplopia"
+  },
+  {
+   "front": "MG facial sign?",
+   "back": "Snarling smile"
+  },
+  {
+   "front": "MuSK MG weakness pattern?",
+   "back": "Prominent bulbar, neck and respiratory weakness"
+  },
+  {
+   "front": "Reflexes and sensation in MG?",
+   "back": "Reflexes preserved; no sensory loss or pain"
+  },
+  {
+   "front": "Myasthenic crisis definition?",
+   "back": "Respiratory weakness requiring intubation or NIV"
+  },
+  {
+   "front": "Ice-pack test?",
+   "back": "Ice on ptotic eye 2 min; lid rise ≥2 mm = positive"
+  },
+  {
+   "front": "Anti-AChR sensitivity?",
+   "back": "~85% generalized, ~50% ocular; titer doesn't predict severity"
+  },
+  {
+   "front": "When to test LRP4 antibodies?",
+   "back": "Clear MG phenotype and EDx but AChR and MuSK negative (low specificity)"
+  },
+  {
+   "front": "Anti-titin antibodies?",
+   "back": "Not pathogenic; don't confirm MG or thymoma"
+  },
+  {
+   "front": "Caspr2 antibodies with thymoma?",
+   "back": "Neuromyotonia, Morvan syndrome"
+  },
+  {
+   "front": "RNS finding in MG?",
+   "back": "Decrement >10% at 2–3 Hz"
+  },
+  {
+   "front": "Most sensitive MG EDx test?",
+   "back": "Single-fiber EMG (jitter, blocking)"
+  },
+  {
+   "front": "Hold pyridostigmine before RNS?",
+   "back": "12–24 hours"
+  },
+  {
+   "front": "Edrophonium test status?",
+   "back": "No longer used"
+  },
+  {
+   "front": "Imaging for ocular/cranial MG?",
+   "back": "Brain/orbit MRI or CT to exclude intracranial lesion"
+  },
+  {
+   "front": "MG mimics?",
+   "back": "CMS, LEMS, botulism, hyperthyroidism, intracranial mass, oculopharyngeal dystrophy, mitochondrial PEO"
+  },
+  {
+   "front": "Drug that can cause MG (rheumatology)?",
+   "back": "Penicillamine"
+  },
+  {
+   "front": "Most common CMS defect?",
+   "back": "AChR ε subunit (~50%)"
+  },
+  {
+   "front": "CMS with after-discharges?",
+   "back": "AChE deficiency (COLQ) and slow channel syndrome"
+  },
+  {
+   "front": "CMS that worsen with AChE inhibitors?",
+   "back": "Slow channel, AChE deficiency, DOK7, LRP4"
+  },
+  {
+   "front": "Slow channel syndrome treatment?",
+   "back": "Fluoxetine and quinidine"
+  },
+  {
+   "front": "Albuterol-responsive CMS?",
+   "back": "AChE deficiency, DOK7, rapsyn, agrin"
+  },
+  {
+   "front": "LEMS weakness pattern?",
+   "back": "Proximal legs; cranial/bulbar less prominent"
+  },
+  {
+   "front": "LEMS features distinguishing from MG?",
+   "back": "Depressed reflexes, autonomic symptoms (dry mouth, orthostasis, impotence)"
+  },
+  {
+   "front": "LEMS EDx?",
+   "back": "Low CMAP; decrement at 2–3 Hz; increment at 20–50 Hz or after exercise"
+  },
+  {
+   "front": "LEMS antibody?",
+   "back": "P/Q-type voltage-gated calcium channel (~85%)"
+  },
+  {
+   "front": "LEMS cancer association?",
+   "back": "Small-cell lung cancer in older adults"
+  },
+  {
+   "front": "LEMS symptomatic treatment?",
+   "back": "3,4-diaminopyridine + pyridostigmine; IVIg/PLEX if severe"
+  },
+  {
+   "front": "3,4-DAP mechanism?",
+   "back": "Blocks K⁺ channels → prolonged depolarization → ↑ACh release"
+  },
+  {
+   "front": "Botulism mechanism?",
+   "back": "Toxin cleaves proteins needed for ACh release"
+  },
+  {
+   "front": "Botulism autonomic signs?",
+   "back": "Dilated/poorly reactive pupils, ileus, constipation, urinary retention, dry mouth"
+  },
+  {
+   "front": "Botulism EDx?",
+   "back": "Low CMAP that increases with high-frequency stimulation"
+  },
+  {
+   "front": "Botulism treatment?",
+   "back": "Antitoxin as early as possible (CDC) + supportive/ventilatory care"
+  },
+  {
+   "front": "Thyroid tests in MG?",
+   "back": "In all suspected MG; hyper- or hypothyroidism worsens weakness"
+  },
+  {
+   "front": "Thymoma frequency in MG and workup?",
+   "back": "10–15%; chest CT or MRI at diagnosis"
+  },
+  {
+   "front": "Thymic enlargement after age 40?",
+   "back": "Highly suspicious for thymoma"
+  },
+  {
+   "front": "Pre-immunotherapy screening in MG?",
+   "back": "TB, hepatitis, hypertension, diabetes, renal disease, glaucoma, bone density"
+  },
+  {
+   "front": "Pyridostigmine dosing and action?",
+   "back": "30–60 mg 3–4×/day; onset 15–30 min, lasts 3–4 h"
+  },
+  {
+   "front": "Pyridostigmine in MuSK MG?",
+   "back": "Less benefit; may worsen"
+  },
+  {
+   "front": "Pyridostigmine muscarinic side effects and treatment?",
+   "back": "Diarrhea, cramps, salivation, nausea; loperamide or atropine/diphenoxylate"
+  },
+  {
+   "front": "Pyridostigmine overdose?",
+   "back": "Increased weakness (cholinergic)"
+  },
+  {
+   "front": "Thymoma management?",
+   "back": "Always resect (risk of local spread)"
+  },
+  {
+   "front": "MGTX trial result?",
+   "back": "Thymectomy in nonthymomatous AChR+ generalized MG: better strength, less prednisone"
+  },
+  {
+   "front": "Groups excluded from MGTX?",
+   "back": "Ocular, MuSK+, seronegative MG"
+  },
+  {
+   "front": "Thymectomy timing?",
+   "back": "Never emergent; optimize first (IVIg/PLEX if weak)"
+  },
+  {
+   "front": "Rapid rescue MG therapies?",
+   "back": "IVIg or plasmapheresis"
+  },
+  {
+   "front": "MG therapies working in 1–3 months?",
+   "back": "Glucocorticoids, cyclosporine/tacrolimus, rituximab, complement and FcRn inhibitors"
+  },
+  {
+   "front": "Slow-onset MG immunosuppressants?",
+   "back": "Azathioprine, mycophenolate (months to 1–1.5 years)"
+  },
+  {
+   "front": "Prednisone start in ocular/mild MG?",
+   "back": "15–25 mg/day single morning dose, increase gradually"
+  },
+  {
+   "front": "High-dose prednisone in severe MG?",
+   "back": "Pretreat with IVIg/PLEX to prevent early steroid-induced worsening"
+  },
+  {
+   "front": "Common glucocorticoid errors in MG?",
+   "back": "Insufficient dose/duration, tapering too fast, neglecting side effects"
+  },
+  {
+   "front": "Mycophenolate mechanism?",
+   "back": "Inhibits de novo purine synthesis (lymphocytes lack salvage pathway)"
+  },
+  {
+   "front": "Azathioprine idiosyncratic reaction?",
+   "back": "10–15%: flu-like symptoms, marrow suppression, LFT abnormalities"
+  },
+  {
+   "front": "Azathioprine dangerous interaction?",
+   "back": "Allopurinol → severe myelosuppression"
+  },
+  {
+   "front": "Calcineurin inhibitor toxicities?",
+   "back": "Hypertension, nephrotoxicity, drug interactions"
+  },
+  {
+   "front": "Rituximab role in MG?",
+   "back": "Highly effective in MuSK+ MG"
+  },
+  {
+   "front": "Complement inhibitors for MG?",
+   "back": "Eculizumab, ravulizumab (IV), zilucoplan (SC) — block C5; AChR+ only"
+  },
+  {
+   "front": "Complement inhibitor infection prevention?",
+   "back": "Quadrivalent + MenB vaccines ≥14 days before; penicillin if starting sooner"
+  },
+  {
+   "front": "Zilucoplan advantages?",
+   "back": "SC self-injection; can combine with PLEX, IVIg, FcRn inhibitors"
+  },
+  {
+   "front": "FcRn antagonist mechanism?",
+   "back": "Block IgG recycling → ↓pathogenic antibodies"
+  },
+  {
+   "front": "FcRn antagonist approved for MuSK MG?",
+   "back": "Rozanolixizumab"
+  },
+  {
+   "front": "FcRn antagonist side effects?",
+   "back": "Infections, headache/aseptic meningitis, hypoalbuminemia"
+  },
+  {
+   "front": "Plasmapheresis indications in MG?",
+   "back": "Severe weakness or before surgery (thymectomy)"
+  },
+  {
+   "front": "IVIg dose and response in MG?",
+   "back": "2 g/kg over 2–5 days; ~70% improve within a week"
+  },
+  {
+   "front": "Most common cause of myasthenic crisis?",
+   "back": "Intercurrent infection"
+  },
+  {
+   "front": "Myasthenic crisis treatment?",
+   "back": "ICU, ventilatory support, antibiotics, PLEX or IVIg"
+  },
+  {
+   "front": "Monitoring respiratory status in MG?",
+   "back": "FVC and inspiratory/expiratory pressures"
+  },
+  {
+   "front": "ICI-associated MG features?",
+   "back": "Early cycles; often seronegative; overlaps myositis and myocarditis"
+  },
+  {
+   "front": "ICI-associated MG mortality cause?",
+   "back": "Myocarditis (20–50% mortality)"
+  },
+  {
+   "front": "ICI-associated MG treatment?",
+   "back": "Stop ICI; glucocorticoids incl. IV methylprednisolone; PLEX/IVIg if severe"
+  },
+  {
+   "front": "Antibiotics to avoid in MG?",
+   "back": "Aminoglycosides, fluoroquinolones, macrolides"
+  },
+  {
+   "front": "Cardiovascular drugs that worsen MG?",
+   "back": "Beta-blockers, procainamide, quinidine"
+  },
+  {
+   "front": "Other drugs to avoid in MG?",
+   "back": "Nondepolarizing blockers, magnesium, botulinum toxin, quinine/chloroquine/mefloquine"
+  },
+  {
+   "front": "MG sustained remission rate?",
+   "back": "~20%"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 27-year-old woman has 3 months of intermittent double vision and drooping eyelids that are worse in the evening, and fatigue when chewing meat. Reflexes and sensation are normal. Which test is most appropriate to confirm the suspected diagnosis?",
+   "options": [
+    "Serum acetylcholine receptor antibodies",
+    "Anti-striational (titin) antibodies",
+    "Edrophonium test",
+    "Serum creatine kinase",
+    "Anti-P/Q calcium channel antibodies"
+   ],
+   "answer": 0,
+   "explain": "Anti-AChR antibodies are found in about 85% of generalized and 50% of ocular MG. A positive result is virtually diagnostic. (B: Not pathogenic and doesn't confirm MG.) (C: No longer used.) (D: Normal in MG.) (E: LEMS.) Source: Ch 0459, Autoantibodies Associated with MG"
+  },
+  {
+   "q": "A 58-year-old man in the emergency department has unilateral fluctuating ptosis. Which quick bedside test supports a neuromuscular junction cause?",
+   "options": [
+    "Tensilon test with 10 mg edrophonium",
+    "Lid rise of at least 2 mm after an ice pack over the eye for 2 minutes",
+    "Caloric testing",
+    "Swinging-flashlight test",
+    "Head impulse test"
+   ],
+   "answer": 1,
+   "explain": "The ice-pack test (2 minutes) improves ptosis from a neuromuscular junction defect. A lid rise of 2 mm is positive. (A: Edrophonium is no longer used.) (C: Vestibular test.) (D: Optic nerve test.) (E: Vestibular test.) Source: Ch 0459, Ice-Pack Test"
+  },
+  {
+   "q": "A 66-year-old man who smokes has 4 months of difficulty climbing stairs, dry mouth and erectile dysfunction. Reflexes are reduced but become brisker after 10 seconds of maximal contraction. Nerve studies show low-amplitude CMAPs that increase markedly after brief exercise. Which antibody is most likely?",
+   "options": [
+    "Anti-acetylcholine receptor",
+    "Anti-MuSK",
+    "Anti-Hu",
+    "Anti-P/Q-type voltage-gated calcium channel",
+    "Anti-LRP4"
+   ],
+   "answer": 3,
+   "explain": "LEMS (proximal leg weakness, autonomic symptoms, reduced reflexes, low CMAP with increment after exercise) is caused by P/Q-type calcium channel antibodies. In older smokers it is associated with SCLC. (A: MG; reflexes preserved, no increment.) (B: MG.) (C: Sensory neuronopathy.) (E: MG.) Source: Ch 0459, Lambert-Eaton Myasthenic Syndrome"
+  },
+  {
+   "q": "A 45-year-old woman is newly diagnosed with acetylcholine receptor antibody–positive generalized myasthenia gravis. Which study should be performed at diagnosis in all such patients?",
+   "options": [
+    "Muscle biopsy",
+    "Lumbar puncture",
+    "CT or MRI of the chest",
+    "Anti-titin antibodies",
+    "Echocardiography"
+   ],
+   "answer": 2,
+   "explain": "About 10–15% of MG patients have thymoma, so chest CT or MRI is performed at diagnosis. (A: Not routine.) (B: Not routine.) (D: Doesn't confirm MG or thymoma.) (E: Not routine.) Source: Ch 0459, Search for Associated Conditions"
+  },
+  {
+   "q": "A 32-year-old woman has acetylcholine receptor antibody–positive generalized myasthenia gravis. Chest CT shows no thymoma. Her symptoms are controlled on pyridostigmine and prednisone. What does the evidence support regarding thymectomy?",
+   "options": [
+    "Thymectomy is contraindicated without a thymoma",
+    "Thymectomy should be performed emergently",
+    "Thymectomy helps only patients with ocular MG",
+    "Thymectomy is effective only in MuSK-positive MG",
+    "Elective thymectomy improves strength and reduces prednisone requirement"
+   ],
+   "answer": 4,
+   "explain": "MGTX showed that in nonthymomatous AChR+ generalized MG, thymectomy improved strength and function and reduced prednisone and second-line agents. It should be elective, never emergent. (A: Benefit shown without thymoma.) (B: Never emergent.) (C: Ocular MG was excluded from MGTX.) (D: MuSK MG was excluded and may not benefit.) Source: Ch 0459, Thymectomy"
+  },
+  {
+   "q": "A 40-year-old woman has generalized myasthenia gravis with prominent bulbar, neck and respiratory weakness. Acetylcholine receptor antibodies are negative and MuSK antibodies are positive. Pyridostigmine worsened her symptoms. Which therapy is most effective for long-term control?",
+   "options": [
+    "Rituximab",
+    "Eculizumab",
+    "Increase pyridostigmine",
+    "Zilucoplan",
+    "Thymectomy"
+   ],
+   "answer": 0,
+   "explain": "Rituximab is highly effective and can induce prolonged remission in MuSK+ MG. (B: MuSK antibodies are IgG4 and don't activate complement.) (C: MuSK patients benefit less and may worsen.) (D: Complement inhibitor.) (E: No proven benefit in MuSK MG.) Source: Ch 0459, Immunotherapy (Rituximab)"
+  },
+  {
+   "q": "A 62-year-old man with myasthenia gravis on azathioprine 150 mg daily develops acute gout. Which medication must be avoided?",
+   "options": [
+    "Colchicine",
+    "Allopurinol",
+    "Prednisone",
+    "Intra-articular glucocorticoid",
+    "Ice and rest"
+   ],
+   "answer": 1,
+   "explain": "Allopurinol should never be combined with azathioprine. They share a degradation pathway, causing severe marrow suppression. (A: Not contraindicated.) (C: Not contraindicated.) (D: Not contraindicated.) (E: Not contraindicated.) Source: Ch 0459, Azathioprine"
+  },
+  {
+   "q": "A 50-year-old woman with refractory acetylcholine receptor antibody–positive generalized myasthenia gravis is to start eculizumab. What must be done before starting?",
+   "options": [
+    "Pneumococcal vaccination only",
+    "Tuberculosis skin test only",
+    "Quadrivalent meningococcal and MenB vaccination at least 2 weeks before",
+    "Check serum MuSK antibodies",
+    "Stop prednisone"
+   ],
+   "answer": 2,
+   "explain": "Complement inhibition raises meningococcal infection risk. Quadrivalent and MenB vaccines are given at least 14 days before starting, with penicillin prophylaxis if treatment must begin sooner. (A: Insufficient.) (B: Not the key requirement.) (D: Patient is AChR+.) (E: Not required.) Source: Ch 0459, Complement Inhibitors"
+  },
+  {
+   "q": "A 35-year-old woman with myasthenia gravis has a cough and fever. Over 2 days she has developed dysphagia and dyspnea. Her forced vital capacity has fallen from 2.8 L to 1.2 L. In addition to ICU admission, ventilatory support and antibiotics, what therapy should be started?",
+   "options": [
+    "Double the pyridostigmine dose",
+    "Emergency thymectomy",
+    "Start azathioprine",
+    "IVIg or plasma exchange",
+    "High-dose prednisone alone without other therapy"
+   ],
+   "answer": 3,
+   "explain": "Myasthenic crisis (often triggered by infection) is managed in the ICU with early antibiotics, ventilatory support, and plasmapheresis or IVIg to hasten recovery. (A: Overdose increases weakness.) (B: Never emergent.) (C: Takes many months.) (E: High-dose steroids alone risk early worsening.) Source: Ch 0459, Management of Myasthenic Crisis"
+  },
+  {
+   "q": "A 70-year-old man with myasthenia gravis is treated for community-acquired pneumonia and develops worsening ptosis, dysphagia and limb weakness. Which medication he received is most likely to have contributed?",
+   "options": [
+    "Acetaminophen",
+    "Ceftriaxone",
+    "Omeprazole",
+    "Subcutaneous heparin",
+    "Levofloxacin"
+   ],
+   "answer": 4,
+   "explain": "Fluoroquinolones (along with aminoglycosides and macrolides) exacerbate weakness in MG. (A: Not listed.) (B: Not listed.) (C: Not listed.) (D: Not listed.) Source: Ch 0459, Table 459-5"
+  },
+  {
+   "q": "A 55-year-old woman is hospitalized with severe generalized myasthenia gravis and impending respiratory compromise. High-dose prednisone is planned. What is the most appropriate approach?",
+   "options": [
+    "Pretreat with IVIg or plasma exchange to protect against early steroid-induced worsening",
+    "Start prednisone 100 mg in divided doses without other therapy",
+    "Avoid glucocorticoids entirely in MG",
+    "Start mycophenolate alone for rapid improvement",
+    "Start azathioprine for rapid improvement"
+   ],
+   "answer": 0,
+   "explain": "In severe or hospitalized patients, high-dose prednisone is started after pretreatment with IVIg or plasma exchange, to protect against early steroid-associated worsening. (B: Prednisone is given as a single morning dose, and unprotected high doses risk worsening.) (C: Glucocorticoids help most patients.) (D: Benefit takes months.) (E: Benefit takes a year or more.) Source: Ch 0459, Glucocorticoid Therapy"
+  },
+  {
+   "q": "A 38-year-old man presents 24 hours after eating home-canned vegetables with diplopia, dysarthria and dysphagia, followed by arm weakness. Pupils are dilated and poorly reactive. He has constipation and urinary retention. Sensation is normal. What is the most important treatment?",
+   "options": [
+    "Pyridostigmine",
+    "Antitoxin as early as possible",
+    "IVIg",
+    "Plasma exchange",
+    "3,4-Diaminopyridine"
+   ],
+   "answer": 1,
+   "explain": "Botulism (bulbar weakness, dilated poorly reactive pupils, ileus, urinary retention after improperly prepared food) requires antitoxin as early as possible, plus supportive care. (A: Not the key therapy.) (C: Not indicated.) (D: Not indicated.) (E: LEMS.) Source: Ch 0459, Botulism"
+  },
+  {
+   "q": "A 68-year-old man receiving pembrolizumab for melanoma develops ptosis, diplopia, neck weakness and dyspnea after his second cycle. Acetylcholine receptor antibodies are negative. Creatine kinase is elevated. Beyond stopping the checkpoint inhibitor, what is the most important additional evaluation?",
+   "options": [
+    "Thymectomy planning",
+    "Edrophonium test",
+    "Evaluate for myocarditis with troponin and ECG",
+    "Muscle biopsy before any treatment",
+    "Anti-titin antibody testing"
+   ],
+   "answer": 2,
+   "explain": "ICI-associated MG often overlaps with myositis and myocarditis. Mortality is 20–50%, mostly from myocarditis, so cardiac evaluation is essential. (A: Not relevant.) (B: No longer used.) (D: Delays treatment.) (E: Not useful.) Source: Ch 0459, Management of ICI-Associated MG"
+  },
+  {
+   "q": "A 47-year-old woman has 6 months of fluctuating ptosis and diplopia only. Acetylcholine receptor and MuSK antibodies are negative, and repetitive nerve stimulation is normal. Besides single-fiber EMG, which test is recommended?",
+   "options": [
+    "Lumbar puncture",
+    "Muscle biopsy",
+    "Thymectomy",
+    "MRI of the brain and orbits to exclude an intracranial lesion",
+    "Anti-LRP4 antibodies as the next step"
+   ],
+   "answer": 3,
+   "explain": "For ocular or cranial MG, intracranial lesions (such as a sphenoid ridge meningioma) should be excluded by CT or MRI. (A: Not indicated.) (B: Not indicated.) (C: Not indicated for ocular seronegative MG.) (E: Low specificity; reserved for clear MG phenotype with confirmatory EDx.) Source: Ch 0459, Table 459-1"
+  }
+ ]
+},
 ];
