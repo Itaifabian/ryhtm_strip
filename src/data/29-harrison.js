@@ -6187,6 +6187,834 @@ const HARRISON_TOPICS = [
  ]
 },
 {
+ "id": "harrison-ch0027-numbness-tingling-and-sensory-loss",
+ "name": "Numbness, Tingling, and Sensory Loss (Harrison Ch 27)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 27: Numbness, Tingling, and Sensory Loss.",
+ "chapter": "Neurology",
+ "flashcards": [
+  {
+   "front": "Positive vs negative sensory symptoms?",
+   "back": "Positive: tingling, burning (ectopic impulses). Negative: numbness (loss of function)"
+  },
+  {
+   "front": "Can positive symptoms occur with a normal exam?",
+   "back": "Yes"
+  },
+  {
+   "front": "Afferent loss needed before a detectable deficit?",
+   "back": "≥50% of axons to a site"
+  },
+  {
+   "front": "Sensory signs on exam always reflect?",
+   "back": "Negative phenomena"
+  },
+  {
+   "front": "Paresthesias vs dysesthesias?",
+   "back": "Paresthesias: nonpainful tingling. Dysesthesias: all abnormal sensations incl. painful"
+  },
+  {
+   "front": "Anesthesia vs hypesthesia?",
+   "back": "Anesthesia: absent incl. pinprick. Hypesthesia: reduced"
+  },
+  {
+   "front": "Allodynia?",
+   "back": "Nonpainful stimulus perceived as painful"
+  },
+  {
+   "front": "Hyperalgesia?",
+   "back": "Severe pain from a mildly noxious stimulus"
+  },
+  {
+   "front": "Hyperpathia?",
+   "back": "↑Threshold, delayed perception, then unduly painful"
+  },
+  {
+   "front": "Sensory ataxia features?",
+   "back": "Imbalance in dark/eyes closed, ↓position/vibration, absent DTRs, positive Romberg"
+  },
+  {
+   "front": "Pseudoathetosis?",
+   "back": "Involuntary movements of outstretched fingers with deafferentation"
+  },
+  {
+   "front": "First-order sensory neuron cell bodies?",
+   "back": "Dorsal root ganglia"
+  },
+  {
+   "front": "Spinothalamic tract carries?",
+   "back": "Pain, temperature, itch, crude touch — crosses, contralateral"
+  },
+  {
+   "front": "Posterior column pathway carries?",
+   "back": "Touch, position, vibration — ipsilateral until medulla"
+  },
+  {
+   "front": "Posterior column first synapse?",
+   "back": "Gracile/cuneate nuclei (lower medulla)"
+  },
+  {
+   "front": "Thalamic sensory relay?",
+   "back": "VPL nucleus"
+  },
+  {
+   "front": "Why may posterior column lesions cause little deficit?",
+   "back": "Diffuse bilateral anterolateral projections"
+  },
+  {
+   "front": "Vibration testing device?",
+   "back": "128-Hz tuning fork (pacinian corpuscles)"
+  },
+  {
+   "front": "Why test both warm and cold?",
+   "back": "Different receptors"
+  },
+  {
+   "front": "Where to begin sensory mapping?",
+   "back": "Center of abnormal area, moving outward"
+  },
+  {
+   "front": "Normal fingertip two-point discrimination?",
+   "back": "~3 mm"
+  },
+  {
+   "front": "Normal error bringing index fingers together (eyes closed)?",
+   "back": "≤1 cm"
+  },
+  {
+   "front": "Cortical sensory tests?",
+   "back": "Two-point discrimination, localization, extinction, graphesthesia, stereognosis"
+  },
+  {
+   "front": "Cortical sensory loss + intact primary sensation?",
+   "back": "Parietal cortex/thalamocortical lesion"
+  },
+  {
+   "front": "Graphesthesia?",
+   "back": "Recognizing numbers/letters traced on palm"
+  },
+  {
+   "front": "Astereognosis?",
+   "back": "Can't identify objects by touch in one hand"
+  },
+  {
+   "front": "Test for small fibers missed by NCS?",
+   "back": "Skin biopsy"
+  },
+  {
+   "front": "Acral tingling without deficits — causes?",
+   "back": "Hyperventilation, acetazolamide, early polyneuropathy, B12 myelopathy"
+  },
+  {
+   "front": "Tingling 5th + half 4th finger?",
+   "back": "Ulnar nerve, usually at elbow"
+  },
+  {
+   "front": "Root lesion hallmark?",
+   "back": "Deep aching radiating pain (e.g., L5/S1 sciatica)"
+  },
+  {
+   "front": "Why single-root sensory deficits are minimal?",
+   "back": "Overlapping dermatomes"
+  },
+  {
+   "front": "Polyneuropathy progression rule?",
+   "back": "When it reaches knees, fingertips are involved"
+  },
+  {
+   "front": "Hands + feet with truncal level/sphincter signs?",
+   "back": "Cervical cord/brainstem"
+  },
+  {
+   "front": "Small-fiber polyneuropathy?",
+   "back": "Burning; ↓pinprick/temp; spares proprioception, strength, reflexes"
+  },
+  {
+   "front": "Large-fiber polyneuropathy?",
+   "back": "↓Vibration/position, imbalance, absent reflexes; cutaneous spared"
+  },
+  {
+   "front": "Sensory neuronopathy?",
+   "back": "Asymmetric, non-length-dependent; sensory ataxia (DRG)"
+  },
+  {
+   "front": "Causes of sensory neuronopathy?",
+   "back": "Paraneoplastic, idiopathic, Sjögren"
+  },
+  {
+   "front": "Brown-Séquard sensory pattern?",
+   "back": "Ipsilateral proprioception loss; contralateral pain/temp loss"
+  },
+  {
+   "front": "Syringomyelia sensory pattern?",
+   "back": "Bilateral pain/temp loss; touch, position, vibration preserved"
+  },
+  {
+   "front": "Unilateral dissociated loss with truncal level?",
+   "back": "Spinothalamic tract lesion in cord"
+  },
+  {
+   "front": "Lhermitte sign causes?",
+   "back": "Cervical posterior column lesion: MS, spondylosis, radiation"
+  },
+  {
+   "front": "Crossed face/body sensory loss?",
+   "back": "Lateral medulla"
+  },
+  {
+   "front": "Pons/midbrain tegmentum lesion?",
+   "back": "Contralateral pansensory loss"
+  },
+  {
+   "front": "Abrupt head-to-foot hemisensory loss?",
+   "back": "Thalamic lacunar infarct"
+  },
+  {
+   "front": "Déjerine-Roussy syndrome?",
+   "back": "Thalamic (VPL) pain — severe unrelenting unilateral pain"
+  },
+  {
+   "front": "Parietal lobe sensory syndrome?",
+   "back": "Contralateral neglect, disuse; cortical sensory loss with intact primary"
+  },
+  {
+   "front": "Pseudothalamic syndrome?",
+   "back": "Anterior parietal infarct → head-to-toe primary sensory loss"
+  },
+  {
+   "front": "Jacksonian march?",
+   "back": "Focal sensory/motor seizure spreading along cortical map"
+  },
+  {
+   "front": "Psychogenic sensory signs?",
+   "back": "Midline splitting, inconsistency, normal eyes-closed finger-to-nose"
+  },
+  {
+   "front": "Is psychogenic sensory loss a diagnosis of exclusion?",
+   "back": "No — based on positive findings"
+  },
+  {
+   "front": "Drugs for severe persistent dysesthesias?",
+   "back": "Carbamazepine, gabapentin, pregabalin; TCAs, venlafaxine"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 42-year-old man has 3 months of tingling in his left little finger and the adjacent half of the ring finger. He often leans on his elbows at work. Which lesion is most likely?",
+   "options": [
+    "Median nerve at the wrist",
+    "Ulnar nerve at the elbow",
+    "Radial nerve at the spiral groove",
+    "C6 root",
+    "Lateral cord of the brachial plexus"
+   ],
+   "answer": 1,
+   "explain": "Dysesthesias limited to the fifth finger and the adjacent half of the fourth finger reliably point to the ulnar nerve, most commonly at the elbow. (A: Thumb, index and middle fingers.) (C: Dorsal hand.) (D: Thumb/index.) (E: Lateral distribution.) Source: Ch 0027, Localization of Sensory Abnormalities"
+  },
+  {
+   "q": "A 50-year-old man has burning pain in both feet. Pinprick and temperature sensation are reduced distally. Vibration, joint position sense, strength and ankle reflexes are normal. Which type of neuropathy is most likely?",
+   "options": [
+    "Large-fiber polyneuropathy",
+    "Sensory neuronopathy",
+    "Small-fiber polyneuropathy",
+    "Mononeuropathy multiplex",
+    "Cervical myelopathy"
+   ],
+   "answer": 2,
+   "explain": "Small-fiber polyneuropathy causes burning dysesthesias with reduced pinprick and thermal sensation, sparing proprioception, motor function and reflexes. (A: Vibration/position loss and absent reflexes.) (B: Asymmetric, ataxic.) (D: Discrete nerve territories.) (E: UMN signs, trunk level.) Source: Ch 0027, Nerve and Root"
+  },
+  {
+   "q": "A 63-year-old woman is unsteady, especially in the dark. She has reduced vibration and joint position sense in both feet, absent ankle reflexes and a positive Romberg sign, but pinprick sensation is largely preserved. Which type of disorder is most likely?",
+   "options": [
+    "Small-fiber polyneuropathy",
+    "Syringomyelia",
+    "Thalamic lacunar infarct",
+    "Parietal cortex lesion",
+    "Large-fiber polyneuropathy"
+   ],
+   "answer": 4,
+   "explain": "Large-fiber polyneuropathy causes vibration and position deficits, imbalance and absent reflexes, with most cutaneous sensation preserved. Romberg is positive with sensory ataxia. (A: Proprioception spared.) (B: Pain/temperature loss.) (C: Hemisensory.) (D: Primary sensation intact, unilateral.) Source: Ch 0027, Nerve and Root; Terminology"
+  },
+  {
+   "q": "A 30-year-old man burned his hands without noticing. He has loss of pinprick and temperature sensation over both shoulders and arms. Light touch, vibration and position sense are preserved. Where is the lesion?",
+   "options": [
+    "Central cervical spinal cord (as in syringomyelia)",
+    "Posterior columns",
+    "Bilateral median nerves",
+    "Right thalamus",
+    "Lateral medulla"
+   ],
+   "answer": 0,
+   "explain": "Central cord lesions such as syringomyelia involve the crossing spinothalamic fibers bilaterally. This causes dissociated loss of pinprick and temperature with preserved touch, position and vibration. (B: Position/vibration loss.) (C: Hand only, all modalities.) (D: Unilateral hemisensory.) (E: Crossed face/body pattern.) Source: Ch 0027, Spinal Cord"
+  },
+  {
+   "q": "A 58-year-old man has sudden vertigo. He has lost pain and temperature sensation on the left side of his face and on the right arm, leg and trunk. Where is the lesion?",
+   "options": [
+    "Left thalamus",
+    "Right parietal cortex",
+    "Right midbrain tegmentum",
+    "Left lateral medulla",
+    "Cervical spinal cord"
+   ],
+   "answer": 3,
+   "explain": "A crossed pattern (one side of the face, the opposite side of the body) localizes to the lateral medulla. The ipsilateral trigeminal tract/nucleus and the ascending contralateral spinothalamic fibers are both damaged. (A: Same-side face and body.) (B: Cortical signs.) (C: Contralateral pansensory loss, including the face.) (E: Spares the face.) Source: Ch 0027, Brainstem"
+  },
+  {
+   "q": "A 55-year-old woman with dry eyes and dry mouth has patchy, asymmetric numbness of her right arm and left leg that has progressed to sensory ataxia. It is not length-dependent. Where is the disorder most likely located?",
+   "options": [
+    "Distal sensory axons",
+    "Dorsal root ganglia",
+    "Spinothalamic tracts",
+    "Thalamus",
+    "Parietal cortex"
+   ],
+   "answer": 1,
+   "explain": "Sensory neuronopathy (ganglionopathy) causes widespread, asymmetric, non-length-dependent sensory loss progressing to sensory ataxia. It is usually paraneoplastic, idiopathic or due to Sjögren syndrome. (A: Length-dependent, symmetric.) (C: Pain/temperature only.) (D: Hemisensory.) (E: Unilateral cortical loss.) Source: Ch 0027, Nerve and Root"
+  },
+  {
+   "q": "Three months after a small stroke, a 68-year-old man has severe, persistent, burning pain over the entire left side of his body, which he describes in dramatic terms. Which structure was most likely affected by the stroke?",
+   "options": [
+    "Right parietal cortex",
+    "Left lateral medulla",
+    "Right thalamus (ventral posterolateral nucleus)",
+    "Cervical spinal cord",
+    "Left internal capsule"
+   ],
+   "answer": 2,
+   "explain": "Lesions of the thalamic ventral posterolateral nucleus or adjacent white matter can cause thalamic pain (Déjerine-Roussy syndrome): severe, persistent, unrelenting unilateral pain described in dramatic terms. (A: Neglect, cortical sensory loss.) (B: Crossed pattern.) (D: Not hemibody including the face.) (E: Motor.) Source: Ch 0027, Thalamus"
+  },
+  {
+   "q": "A 70-year-old woman cannot identify a key or a coin placed in her left hand, but she identifies them easily with her right hand. Pinprick, touch, vibration and position sense are normal in both hands. Where is the lesion?",
+   "options": [
+    "Right parietal cortex",
+    "Left parietal cortex",
+    "Right median nerve",
+    "Cervical cord posterior columns",
+    "Left thalamus"
+   ],
+   "answer": 0,
+   "explain": "Astereognosis with normal primary sensation signifies a lesion of the contralateral parietal cortex or its thalamocortical projections. (B: Would affect the right hand.) (C: Primary sensation would be abnormal.) (D: Primary sensation would be abnormal.) (E: Would affect the right side.) Source: Ch 0027, Cortical Sensation"
+  },
+  {
+   "q": "A 40-year-old man has episodes of tingling that start in his right hand, spread up the arm to the face over seconds, and last about a minute. His exam between episodes is normal. What is the most likely diagnosis?",
+   "options": [
+    "Transient ischemic attack of the thalamus",
+    "Carpal tunnel syndrome",
+    "Migraine aura",
+    "Psychogenic symptoms",
+    "Focal sensory seizure with a Jacksonian march"
+   ],
+   "answer": 4,
+   "explain": "Focal sensory seizures arise near the postcentral or precentral gyrus. They cause unilateral tingling that spreads according to cortical representation (Jacksonian march) and lasts seconds to an hour. (A: Doesn't march.) (B: No spread to the face.) (C: Not described in the chapter.) (D: Anatomic march argues against.) Source: Ch 0027, Focal Sensory Seizures"
+  },
+  {
+   "q": "A 35-year-old woman reports numbness of her entire left side. Vibration sense is lost exactly at the midline of her sternum and forehead. With her eyes closed, she performs finger-to-nose accurately with the \"numb\" arm. What is the most likely explanation?",
+   "options": [
+    "Right thalamic infarct",
+    "Psychogenic sensory loss",
+    "Left cervical cord hemisection",
+    "Right lateral medulla lesion",
+    "Sensory neuronopathy"
+   ],
+   "answer": 1,
+   "explain": "Midline splitting of impaired vibration, and normal finger-to-nose with the eyes closed despite apparent loss of position sense, suggest a psychogenic cause. (A: No exact midline vibration split.) (C: Spares the face; dissociated.) (D: Crossed pattern.) (E: Asymmetric, ataxic.) Source: Ch 0027, Psychogenic Symptoms"
+  },
+  {
+   "q": "A 29-year-old woman with multiple sclerosis feels an electric shock down her back and into her legs when she flexes her neck. Which structures are most likely involved?",
+   "options": [
+    "Lumbar nerve roots",
+    "Thalamus",
+    "Posterior columns of the cervical cord",
+    "Parietal cortex",
+    "Peripheral nerves of the legs"
+   ],
+   "answer": 2,
+   "explain": "Lhermitte sign (electric shock down the back on neck flexion) occurs with cervical lesions of the posterior columns: MS, cervical spondylosis or radiation. (A: Not the mechanism.) (B: Not the mechanism.) (D: Not the mechanism.) (E: Not the mechanism.) Source: Ch 0027, Spinal Cord"
+  },
+  {
+   "q": "A 25-year-old man has a stab wound to the right side of his thoracic spinal cord. Which sensory pattern is expected below the lesion?",
+   "options": [
+    "Bilateral loss of all sensation",
+    "Right-sided loss of pain and temperature; left-sided loss of proprioception",
+    "Bilateral loss of pain and temperature only",
+    "Right-sided loss of proprioception; left-sided loss of pain and temperature",
+    "Loss of sensation in a single dermatome only"
+   ],
+   "answer": 3,
+   "explain": "Hemisection (Brown-Séquard) causes ipsilateral loss of proprioception and power, with contralateral loss of pain and temperature below the lesion. (A: Transection.) (B: Reversed.) (C: Central cord.) (E: Root lesion.) Source: Ch 0027, Spinal Cord"
+  },
+  {
+   "q": "A 60-year-old man has numbness of both hands and both feet. Which finding points to a cervical cord lesion rather than a polyneuropathy?",
+   "options": [
+    "Symmetric distal involvement",
+    "Burning dysesthesias",
+    "Absent ankle reflexes",
+    "Symptoms that began in the toes",
+    "An upper sensory level on the trunk with urinary urgency"
+   ],
+   "answer": 4,
+   "explain": "Hands and feet can both be involved by upper cervical cord lesions, but then there may be an upper sensory level on the trunk, sphincter involvement or UMN signs. (A: Typical of polyneuropathy.) (B: Typical of polyneuropathy.) (C: Typical of polyneuropathy.) (D: Typical of polyneuropathy.) Source: Ch 0027, Nerve and Root; Spinal Cord"
+  },
+  {
+   "q": "A 24-year-old woman has episodes of tingling around her mouth and in both hands during panic attacks. Her neurologic exam is normal. What is the most likely cause?",
+   "options": [
+    "Hyperventilation",
+    "Bilateral carpal tunnel syndrome",
+    "Cervical myelopathy",
+    "Multiple sclerosis",
+    "Small-fiber polyneuropathy"
+   ],
+   "answer": 0,
+   "explain": "Tingling dysesthesias in an acral distribution without sensory findings can be systemic, for example from hyperventilation. (B: Median distribution, no perioral involvement.) (C: Exam findings expected.) (D: Episodic with panic is less likely.) (E: Persistent, feet first.) Source: Ch 0027, Localization of Sensory Abnormalities"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0028-gait-disorders-imbalance-and-falls",
+ "name": "Gait Disorders, Imbalance, and Falls (Harrison Ch 28)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 28: Gait Disorders, Imbalance, and Falls.",
+ "chapter": "Neurology",
+ "flashcards": [
+  {
+   "front": "Gait disorder prevalence >65 and ≥85?",
+   "back": "15%; ~40%"
+  },
+  {
+   "front": "Walking aid use by age 80?",
+   "back": "1 in 4"
+  },
+  {
+   "front": "Primate step-generation centers?",
+   "back": "Pontine tegmentum, midbrain, subthalamic region"
+  },
+  {
+   "front": "Sensory inputs for balance?",
+   "back": "Vision, vestibular, proprioception — losing 2 of 3 compromises balance"
+  },
+  {
+   "front": "Dual-task walking impairment linked to?",
+   "back": "Executive dysfunction; dementia risk with ↓gait speed"
+  },
+  {
+   "front": "Most common neurologic gait disorder type (cohort)?",
+   "back": "Sensory ataxic (peripheral neuropathy), then parkinsonian"
+  },
+  {
+   "front": "Common nonneurologic gait causes?",
+   "back": "Antalgic (OA), orthopedic asymmetry, impaired vision"
+  },
+  {
+   "front": "Cautious gait?",
+   "back": "Short stride, wide base, lowered center of mass, abducted arms; fear of falling"
+  },
+  {
+   "front": "Cautious gait management?",
+   "back": "Physical therapy"
+  },
+  {
+   "front": "Spastic gait features?",
+   "back": "Circumduction, scuffing, toe walking, scissoring; UMN signs"
+  },
+  {
+   "front": "Most common cause of spastic gait in elderly?",
+   "back": "Cervical spondylotic myelopathy"
+  },
+  {
+   "front": "Leading causes of myelopathy in younger patients?",
+   "back": "Demyelination, trauma"
+  },
+  {
+   "front": "Cerebral vs spinal spasticity?",
+   "back": "Cerebral: asymmetric, arms involved, dysarthria"
+  },
+  {
+   "front": "Asymmetric gait dystonia in young adult suggests?",
+   "back": "Parkinson's disease"
+  },
+  {
+   "front": "Stiff-person syndrome posture?",
+   "back": "Exaggerated lumbar lordosis, wooden posture"
+  },
+  {
+   "front": "Parkinsonian gait?",
+   "back": "Stooped, shuffling, ↓arm swing, festination, retropulsion, en bloc turns"
+  },
+  {
+   "front": "Drug that may reduce falls in PD without dementia?",
+   "back": "Cholinesterase inhibitors (donepezil, rivastigmine)"
+  },
+  {
+   "front": "Freezing of gait?",
+   "back": "Brief episodic absence of forward progression despite intent"
+  },
+  {
+   "front": "Freezing in PD within 5 years?",
+   "back": "~1/4"
+  },
+  {
+   "front": "On-state freezing treatment?",
+   "back": "Auditory/visual cueing"
+  },
+  {
+   "front": "End-of-dose freezing treatment?",
+   "back": "Optimize dopaminergics or MAO-B inhibitor"
+  },
+  {
+   "front": "PSP gait clues?",
+   "back": "Erect posture, freezing, falls in first year, no tremor"
+  },
+  {
+   "front": "Vascular parkinsonism gait?",
+   "back": "Broad-based shuffling, bilateral ↓arm swing, early gait predominance"
+  },
+  {
+   "front": "Huntington gait?",
+   "back": "Dancing quality from chorea"
+  },
+  {
+   "front": "Orthostatic tremor?",
+   "back": "High-frequency leg tremor on standing; better sitting/walking; palpate legs"
+  },
+  {
+   "front": "Frontal gait disorder?",
+   "back": "Wide base, short shuffle, hesitant starts/turns (gait ignition failure)"
+  },
+  {
+   "front": "Most common cause of frontal gait disorder?",
+   "back": "Subcortical small-vessel disease"
+  },
+  {
+   "front": "Can frontal gait patients step when lying down?",
+   "back": "Yes — strength preserved"
+  },
+  {
+   "front": "NPH MRI findings?",
+   "back": "Ventriculomegaly, aqueductal flow void, periventricular change, high-convexity tightness"
+  },
+  {
+   "front": "NPH confirmation?",
+   "back": "Lumbar puncture or dynamic test"
+  },
+  {
+   "front": "Cerebellar gait?",
+   "back": "Wide base, lateral trunk sway, erratic foot placement; can't tandem"
+  },
+  {
+   "front": "Early cerebellar gait feature?",
+   "back": "Imbalance when turning"
+  },
+  {
+   "front": "Gait ataxia in older men — genetic cause?",
+   "back": "Fragile X premutation"
+  },
+  {
+   "front": "Sensory ataxia gait clues?",
+   "back": "Looks at feet, worse in dark, positive Romberg"
+  },
+  {
+   "front": "Treatable cause of sensory ataxia?",
+   "back": "Vitamin B12 deficiency"
+  },
+  {
+   "front": "Classic historical sensory ataxia?",
+   "back": "Tabes dorsalis"
+  },
+  {
+   "front": "Steppage gait?",
+   "back": "Foot drop compensation with high step and foot slap"
+  },
+  {
+   "front": "Lumbar stenosis posture mimics?",
+   "back": "Early parkinsonism (stooped)"
+  },
+  {
+   "front": "Drugs most affecting postural control?",
+   "back": "Neuroleptics, long-acting benzodiazepines"
+  },
+  {
+   "front": "Functional gait features?",
+   "back": "Sudden onset, inconsistent, improves with distraction; falls rare"
+  },
+  {
+   "front": "Cerebellar vs sensory vs frontal: falls timing?",
+   "back": "Cerebellar late; sensory and frontal frequent"
+  },
+  {
+   "front": "Heel-shin abnormal in?",
+   "back": "Cerebellar ataxia"
+  },
+  {
+   "front": "Hesitant initiation in?",
+   "back": "Frontal gait"
+  },
+  {
+   "front": "Stepwise progression of gait disorder?",
+   "back": "Vascular"
+  },
+  {
+   "front": "Gait disorder + urinary urgency?",
+   "back": "Cervical spine disease or hydrocephalus"
+  },
+  {
+   "front": "Recurrent falls imaging risk?",
+   "back": "Subdural hematoma"
+  },
+  {
+   "front": "Ototoxic vestibular loss presentation?",
+   "back": "Imbalance, can't navigate in dark; no vertigo/nystagmus"
+  },
+  {
+   "front": "Cerebellar ataxia and dizziness?",
+   "back": "Usually no dizziness complaint"
+  },
+  {
+   "front": "Annual falls in community >65?",
+   "back": ">1/3"
+  },
+  {
+   "front": "Complication of long lie after fall?",
+   "back": "Dehydration, rhabdomyolysis"
+  },
+  {
+   "front": "Elderly restricting activity from fear of falling?",
+   "back": "~1 in 5"
+  },
+  {
+   "front": "Polypharmacy definition for fall risk?",
+   "back": "≥4 prescription drugs"
+  },
+  {
+   "front": "Fall risk factors?",
+   "back": "Prior falls, gait/balance disorder, vision, disability, orthostasis, depression, cognition, meds"
+  },
+  {
+   "front": "Fall screening frequency?",
+   "back": "Annually for all community adults (falls + fear)"
+  },
+  {
+   "front": "Timed Up and Go high-risk cutoff?",
+   "back": ">12 seconds"
+  },
+  {
+   "front": "Falls after rising or minor perturbation suggest?",
+   "back": "Weakness"
+  },
+  {
+   "front": "Falls in poor lighting/uneven ground suggest?",
+   "back": "Somatosensory, visual or vestibular deficit"
+  },
+  {
+   "front": "Orthostatic hypotension criteria?",
+   "back": "SBP drop >20 or DBP >10 (check immediately and at 3 min)"
+  },
+  {
+   "front": "Diabetic neuropathy screen in fall exam?",
+   "back": "Monofilament"
+  },
+  {
+   "front": "Drop attack with emotional trigger?",
+   "back": "Cataplexy"
+  },
+  {
+   "front": "Neurologic causes of drop attacks?",
+   "back": "Atonic seizures, myoclonus, colloid cyst of 3rd ventricle"
+  },
+  {
+   "front": "Toppling falls causes?",
+   "back": "Cerebellar, vestibular, early PSP, late PD, thalamic astasia"
+  },
+  {
+   "front": "Resistance training effective at what ages?",
+   "back": "Even 80s–90s"
+  },
+  {
+   "front": "Sensory balance training maintenance?",
+   "back": "10–20 min home program maintains gains 6 months"
+  },
+  {
+   "front": "CDC fall-prevention toolkit?",
+   "back": "STEADI"
+  },
+  {
+   "front": "Vision interventions for falls?",
+   "back": "Cataract treatment; avoid multifocal lenses"
+  },
+  {
+   "front": "Home safety modifications?",
+   "back": "Lighting, grab bars, nonslip surfaces, walkers (OT visit)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 72-year-old man has a slowly progressive stiff-legged gait, scuffing his feet. He has hyperreflexia in the legs, bilateral Babinski signs and neck stiffness. What is the most common cause of this gait disorder in older adults?",
+   "options": [
+    "Multiple sclerosis",
+    "Spinal cord trauma",
+    "Myelopathy from cervical spondylosis",
+    "Amyotrophic lateral sclerosis",
+    "Cerebral palsy"
+   ],
+   "answer": 2,
+   "explain": "Myelopathy from cervical spondylosis is a common cause of spastic or spastic-ataxic gait in the elderly. Demyelinating disease and trauma lead in younger patients. (A: Leading cause in younger patients.) (B: Leading cause in younger patients.) (D: Less common.) (E: Perinatal.) Source: Ch 0028, Stiff-Legged Gait"
+  },
+  {
+   "q": "A 68-year-old man has fallen repeatedly since his symptoms began 10 months ago. He walks with an upright, stiff posture and freezing, and he has no tremor. What is the most likely diagnosis?",
+   "options": [
+    "Parkinson's disease",
+    "Essential tremor",
+    "Cerebellar degeneration",
+    "Progressive supranuclear palsy",
+    "Orthostatic tremor"
+   ],
+   "answer": 3,
+   "explain": "Atypical parkinsonism (PSP) causes axial stiffness and freezing without pill-rolling tremor. The gait is more erect than in Parkinson's disease, and falls in the first year suggest PSP. (A: Stooped posture; falls come later.) (B: No freezing.) (C: Wide-based ataxia.) (E: Leg tremor on standing.) Source: Ch 0028, Parkinsonism, Freezing Gait, and Other Movement Disorders"
+  },
+  {
+   "q": "A 75-year-old woman has a slowly worsening wide-based, shuffling gait with difficulty starting to walk. She has mild forgetfulness. MRI shows ventricular enlargement with disproportionately wide sylvian fissures and tight high-convexity sulci. What is needed to confirm the diagnosis?",
+   "options": [
+    "Lumbar puncture or another dynamic test",
+    "EEG",
+    "Dopamine transporter scan",
+    "Nerve conduction studies",
+    "Muscle biopsy"
+   ],
+   "answer": 0,
+   "explain": "NPH causes a frontal-type gait. MRI shows ventriculomegaly and high-convexity tightness, but a lumbar puncture or dynamic test is necessary to confirm the diagnosis. (B: Not diagnostic.) (C: For parkinsonism.) (D: For neuropathy.) (E: For myopathy.) Source: Ch 0028, Frontal Gait Disorder"
+  },
+  {
+   "q": "A 70-year-old vegan woman is unsteady in the dark and watches her feet when she walks. Vibration and joint position sense are reduced in her legs, and she sways and nearly falls when she closes her eyes while standing with feet together. Which test is most important to order?",
+   "options": [
+    "Brain MRI",
+    "Serum creatine kinase",
+    "Dopamine transporter scan",
+    "Electroencephalogram",
+    "Serum vitamin B12"
+   ],
+   "answer": 4,
+   "explain": "Sensory ataxia from large-fiber loss is destabilized by eye closure, causes looking down at the feet and worsens in the dark. B12 deficiency is a treatable cause. (A: Not first for sensory ataxia.) (B: For myopathy.) (C: For parkinsonism.) (D: Not indicated.) Source: Ch 0028, Sensory Ataxia"
+  },
+  {
+   "q": "A community-dwelling 80-year-old woman is screened for fall risk with the Timed Up and Go test. Above what time is she considered at high risk?",
+   "options": [
+    "5 seconds",
+    "8 seconds",
+    "12 seconds",
+    "20 seconds",
+    "30 seconds"
+   ],
+   "answer": 2,
+   "explain": "Patients with prior falls, or those needing more than 12 seconds to stand, walk 10 feet, turn and sit, are at high risk and need further assessment. (A: Not the cutoff.) (B: Not the cutoff.) (D: Not the cutoff.) (E: Not the cutoff.) Source: Ch 0028, Assessment of the Patient with Falls"
+  },
+  {
+   "q": "A 66-year-old man with Parkinson's disease has motor fluctuations. He freezes when approaching doorways even when his medication is clearly working (\"on\" state). What is the most appropriate intervention for this on-state freezing?",
+   "options": [
+    "Auditory and visual cueing strategies",
+    "Doubling the levodopa dose",
+    "Adding an anticholinergic",
+    "Adding haloperidol",
+    "Stopping all dopaminergic drugs"
+   ],
+   "answer": 0,
+   "explain": "On-state freezing often fails to respond to levodopa changes; auditory and visual cueing can overcome it. End-of-dose freezing improves with dopaminergic optimization or MAO-B inhibitors. (B: Doesn't help on-state freezing.) (C: Not recommended.) (D: Worsens parkinsonism.) (E: Inappropriate.) Source: Ch 0028, Parkinsonism, Freezing Gait"
+  },
+  {
+   "q": "A 65-year-old woman feels shaky and unsteady whenever she stands still. It improves when she sits or walks. Her exam is normal, except that a fine, rapid tremor can be felt when her legs are palpated while she stands. What is the most likely diagnosis?",
+   "options": [
+    "Essential tremor",
+    "Orthostatic tremor",
+    "Parkinson's disease",
+    "Cerebellar ataxia",
+    "Functional gait disorder"
+   ],
+   "answer": 1,
+   "explain": "Orthostatic tremor is a high-frequency, low-amplitude leg tremor causing unsteadiness on standing that improves with sitting or walking. It is often felt only by palpating the legs. (A: Mainly the arms.) (C: Rest tremor, bradykinesia.) (D: Abnormal coordination exam.) (E: Inconsistent findings.) Source: Ch 0028, Parkinsonism, Freezing Gait, and Other Movement Disorders"
+  },
+  {
+   "q": "A 78-year-old woman has been walking with short steps, a wide base and arms held out since a fall 2 months ago. She says she is afraid of falling again. Her neurologic exam is otherwise normal. What is the most appropriate management?",
+   "options": [
+    "Brain MRI",
+    "Levodopa trial",
+    "Lumbar puncture",
+    "A wheelchair to prevent falls",
+    "Physical therapy"
+   ],
+   "answer": 4,
+   "explain": "Cautious gait (short stride, wide base, abducted arms) is an adaptation to perceived threat, often with fear of falling. Physical therapy often improves it and may reveal a more specific disorder. (A: Not first with a normal exam.) (B: No parkinsonism.) (C: No evidence of NPH.) (D: Promotes deconditioning.) Source: Ch 0028, Cautious Gait"
+  },
+  {
+   "q": "An 81-year-old man with hypertension and diabetes has a slowly worsening shuffling gait. He has great difficulty starting to walk (\"slipping clutch\"), yet he can make normal stepping movements while lying down. He also has dysarthria and emotional lability. What is the most common cause of this gait disorder?",
+   "options": [
+    "Parkinson's disease",
+    "Cerebellar stroke",
+    "Peripheral neuropathy",
+    "Subcortical small-vessel disease",
+    "Spinal stenosis"
+   ],
+   "answer": 3,
+   "explain": "Frontal (higher-level) gait disorder with gait ignition failure is most often caused by subcortical small-vessel disease. It comes with dysarthria, pseudobulbar affect and leg hyperreflexia. (A: Stooped, with rest tremor.) (B: Ataxic.) (C: Sensory ataxia.) (E: Neurogenic claudication.) Source: Ch 0028, Frontal Gait Disorder"
+  },
+  {
+   "q": "A 30-year-old man's legs suddenly give way and he falls whenever he laughs hard. He does not lose consciousness. What is the most likely cause?",
+   "options": [
+    "Cataplexy",
+    "Vertebrobasilar TIA",
+    "Atonic seizure",
+    "Orthostatic hypotension",
+    "Colloid cyst of the third ventricle"
+   ],
+   "answer": 0,
+   "explain": "Drop attacks with sudden loss of postural tone triggered by emotion suggest cataplexy. (B: Drop attacks shouldn't be confused with this.) (C: No emotional trigger.) (D: Postural trigger.) (E: Positional, with headache.) Source: Ch 0028, Drop Attacks and Collapsing Falls"
+  },
+  {
+   "q": "An 84-year-old woman falls when getting up from a chair and when lightly bumped. After her last fall she lay on the floor for hours because she could not get up. Her neurologic exam shows only symmetric proximal leg weakness from deconditioning. Which intervention is most appropriate?",
+   "options": [
+    "Levodopa",
+    "Bed rest",
+    "Hip protectors alone",
+    "Resistance strength training",
+    "A cholinesterase inhibitor"
+   ],
+   "answer": 3,
+   "explain": "Weakness of antigravity muscles causes falls on rising or after perturbation and an inability to get up. Resistance training increases muscle mass and strength even in people in their 80s and 90s. (A: No parkinsonism.) (B: Worsens deconditioning.) (C: Doesn't address the cause.) (E: For PD falls.) Source: Ch 0028, Falls Related to Weakness"
+  },
+  {
+   "q": "A 55-year-old man with diabetic peripheral neuropathy has bilateral foot drop. Which gait pattern would you expect?",
+   "options": [
+    "Scissoring gait",
+    "Steppage gait with foot slap",
+    "Festinating gait",
+    "Waddling with excess pelvic sway only",
+    "Magnetic, shuffling gait"
+   ],
+   "answer": 1,
+   "explain": "With distal weakness and foot drop, step height increases and the sole slaps the floor: steppage gait. (A: Spastic.) (C: Parkinsonian.) (D: Proximal myopathy.) (E: Frontal or NPH.) Source: Ch 0028, Neuromuscular Disease"
+  },
+  {
+   "q": "A 32-year-old woman developed an unusual gait suddenly after a stressful event. She walks in extreme slow motion with wild swaying of her trunk, yet she never falls. Her gait improves when she is distracted. What is the most likely diagnosis?",
+   "options": [
+    "Cerebellar ataxia",
+    "Frontal gait disorder",
+    "Functional gait disorder",
+    "Sensory ataxia",
+    "Dystonia due to Parkinson's disease"
+   ],
+   "answer": 2,
+   "explain": "Functional gait disorder: sudden onset, inconsistent deficits, improvement with distraction, extreme slow motion and postural gyrations. Falls are rare. (A: Consistent, not distractible.) (B: Older; shuffling.) (D: Worse in the dark.) (E: Not distractible.) Source: Ch 0028, Functional Gait Disorder"
+  },
+  {
+   "q": "A 72-year-old man with Parkinson's disease and no cognitive impairment falls frequently despite optimized dopaminergic therapy. Which drug class may reduce his fall frequency?",
+   "options": [
+    "Long-acting benzodiazepines",
+    "Neuroleptics",
+    "Anticholinergics",
+    "Diuretics",
+    "Cholinesterase inhibitors"
+   ],
+   "answer": 4,
+   "explain": "Cholinesterase inhibitors (donepezil, rivastigmine) may decrease fall frequency in Parkinson's disease even without cognitive impairment, perhaps by improving attention. (A: Increase falls.) (B: Increase falls.) (C: Increase falls.) (D: Increase falls.) Source: Ch 0028, Parkinsonism, Freezing Gait"
+  }
+ ]
+},
+{
  "id": "harrison-ch0029-confusion-and-delirium",
  "name": "Confusion and Delirium (Harrison Ch 29)",
  "blurb": "Step 2 CK review of Harrison's 22e Chapter 29: Confusion and Delirium.",
@@ -6493,6 +7321,508 @@ const HARRISON_TOPICS = [
    ],
    "answer": 3,
    "explain": "Asterixis and multifocal myoclonus are nonspecific but usually indicate a metabolic or toxic cause of delirium, such as hepatic encephalopathy here. (A: Focal strokes rarely cause delirium and produce focal deficits, not asterixis.) (B: Psychiatric disorders don't cause asterixis.) (C: EEG is needed to diagnose nonconvulsive status, and asterixis doesn't suggest it.) (E: Dementia with Lewy bodies features parkinsonism and visual hallucinations.) Source: Ch 0029, Physical Examination"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0030-coma",
+ "name": "Coma (Harrison Ch 30)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 30: Coma.",
+ "chapter": "Neurology",
+ "flashcards": [
+  {
+   "front": "Coma vs stupor vs drowsiness?",
+   "back": "Coma: unarousable. Stupor: transiently aroused by vigorous stimuli. Drowsy: easily aroused"
+  },
+  {
+   "front": "Vegetative state?",
+   "back": "Eyes open, autonomic function, no meaningful responses"
+  },
+  {
+   "front": "Prognosis of vegetative state after 1 year?",
+   "back": "Almost nil (persistent vegetative state)"
+  },
+  {
+   "front": "Commonest causes of vegetative/minimally conscious states?",
+   "back": "Cardiac arrest, head trauma"
+  },
+  {
+   "front": "Minimally conscious state?",
+   "back": "Rudimentary vocal/motor responses; better prognosis than PVS"
+  },
+  {
+   "front": "Akinetic mutism?",
+   "back": "Awake, immobile, mute but thinking; medial thalamus/frontal lobes/hydrocephalus"
+  },
+  {
+   "front": "Abulia?",
+   "back": "Milder akinetic mutism — slowness, ↓initiation (medial frontal)"
+  },
+  {
+   "front": "Catatonia signs?",
+   "back": "Resists eyelid opening, blinks to threat, waxy flexibility"
+  },
+  {
+   "front": "Drug that reverses catatonia?",
+   "back": "Lorazepam"
+  },
+  {
+   "front": "Locked-in syndrome?",
+   "back": "Awake, quadriplegic; vertical eye movements/blink preserved; ventral pons"
+  },
+  {
+   "front": "Usual cause of locked-in?",
+   "back": "Basilar artery thrombosis (bilateral ventral pons)"
+  },
+  {
+   "front": "Two anatomic bases of coma?",
+   "back": "Bilateral hemispheric dysfunction or RAS (upper brainstem/thalamus)"
+  },
+  {
+   "front": "Most common causes of coma?",
+   "back": "Metabolic, drug, toxic (not structural)"
+  },
+  {
+   "front": "Uncal herniation first sign?",
+   "back": "Ipsilateral dilated pupil (CN III)"
+  },
+  {
+   "front": "Why does the pupil dilate first in CN III compression?",
+   "back": "Parasympathetic fibers are peripheral in the nerve"
+  },
+  {
+   "front": "Kernohan-Woltman sign?",
+   "back": "Hemiparesis ipsilateral to mass (contralateral peduncle compression)"
+  },
+  {
+   "front": "Central herniation first signs?",
+   "back": "Miotic pupils and drowsiness"
+  },
+  {
+   "front": "Foraminal herniation consequence?",
+   "back": "Medullary compression → respiratory arrest"
+  },
+  {
+   "front": "Brain glucose and oxygen reserves after flow stops?",
+   "back": "Glucose ~2 min; oxygen 8–10 s"
+  },
+  {
+   "front": "Sodium causing confusion vs coma?",
+   "back": "<125 confusion; <119 acute → coma/seizures"
+  },
+  {
+   "front": "Hyperosmolar coma osmolality?",
+   "back": ">350 mOsm/L"
+  },
+  {
+   "front": "Does urea cause CNS depression?",
+   "back": "No"
+  },
+  {
+   "front": "Anticholinergic overdose signs?",
+   "back": "Dilated pupils, tachycardia, dry skin"
+  },
+  {
+   "front": "Opioid overdose pupils?",
+   "back": "Pinpoint (<1 mm)"
+  },
+  {
+   "front": "Drug that can mimic brain death?",
+   "back": "Barbiturates"
+  },
+  {
+   "front": "Unexplained coma — test for nonconvulsive status?",
+   "back": "EEG"
+  },
+  {
+   "front": "Diffuse small-vessel causes of coma?",
+   "back": "TTP, hyperviscosity, cerebral malaria"
+  },
+  {
+   "front": "Coma with head trauma — first precaution?",
+   "back": "Immobilize cervical spine"
+  },
+  {
+   "front": "Fever + coma causes?",
+   "back": "Infection, meningitis, encephalitis, heat stroke, NMS, malignant hyperthermia, anticholinergics"
+  },
+  {
+   "front": "Temperature at which hypothermia causes coma?",
+   "back": "<31°C"
+  },
+  {
+   "front": "Subhyaloid hemorrhages?",
+   "back": "Subarachnoid hemorrhage"
+  },
+  {
+   "front": "Petechiae + coma?",
+   "back": "TTP, meningococcemia, bleeding diathesis"
+  },
+  {
+   "front": "Multifocal myoclonus in coma?",
+   "back": "Metabolic (uremia, hypoxia, drugs) or prion"
+  },
+  {
+   "front": "Decorticate vs decerebrate?",
+   "back": "Flexion = rostral to midbrain; extension = caudal (imprecise)"
+  },
+  {
+   "front": "Abduction-avoidance withdrawal implies?",
+   "back": "Intact corticospinal system"
+  },
+  {
+   "front": "Preserved brainstem reflexes in coma suggest?",
+   "back": "Bihemispheric or toxic/metabolic cause"
+  },
+  {
+   "front": "Midsize reactive pupils exclude?",
+   "back": "Upper midbrain damage"
+  },
+  {
+   "front": "Unilateral dilated poorly reactive pupil?",
+   "back": "CN III compression from mass above"
+  },
+  {
+   "front": "Bilateral fixed dilated pupils?",
+   "back": "Severe midbrain damage (or anticholinergics, mydriatics)"
+  },
+  {
+   "front": "Small reactive pupils (1–2.5 mm)?",
+   "back": "Metabolic or deep bihemispheric lesion (hydrocephalus, thalamic bleed)"
+  },
+  {
+   "front": "Pinpoint pupils — differential?",
+   "back": "Opioids vs pontine hemorrhage"
+  },
+  {
+   "front": "Roving eye movements significance?",
+   "back": "Excludes extensive midbrain/pontine damage"
+  },
+  {
+   "front": "Gaze deviation maxim?",
+   "back": "Eyes look toward hemispheral lesion, away from brainstem lesion"
+  },
+  {
+   "front": "Eyes down and in?",
+   "back": "Thalamic/upper midbrain lesion (thalamic hemorrhage)"
+  },
+  {
+   "front": "Ocular bobbing?",
+   "back": "Fast down, slow up, no horizontal → bilateral pontine damage"
+  },
+  {
+   "front": "Ocular dipping?",
+   "back": "Slow down, fast up, horizontal intact → diffuse anoxic damage"
+  },
+  {
+   "front": "Present doll's eyes means?",
+   "back": "Reduced cortical control + intact brainstem"
+  },
+  {
+   "front": "Absent doll's eyes with normal pupils?",
+   "back": "Drug overdose likely"
+  },
+  {
+   "front": "Cold calorics in comatose with intact brainstem?",
+   "back": "Tonic deviation toward irrigated ear"
+  },
+  {
+   "front": "Corneal reflex pathway?",
+   "back": "CN V afferent → both CN VII efferent (pons)"
+  },
+  {
+   "front": "Drug effect order on brainstem reflexes?",
+   "back": "Eye movements lost, then corneals, pupils last"
+  },
+  {
+   "front": "Cheyne-Stokes respiration?",
+   "back": "Bihemispheric/metabolic, light coma"
+  },
+  {
+   "front": "Agonal gasps?",
+   "back": "Medullary damage — terminal"
+  },
+  {
+   "front": "Kussmaul breathing in coma?",
+   "back": "Metabolic acidosis (or pontomesencephalic lesion)"
+  },
+  {
+   "front": "Ethanol levels: impaired vs stupor?",
+   "back": "0.2 g/dL impaired; >0.3 stupor"
+  },
+  {
+   "front": "Lesions missed by normal CT in coma?",
+   "back": "Early infarcts, brainstem infarct, encephalitis, DAI, sinus thrombosis, isodense subdural"
+  },
+  {
+   "front": "EEG triphasic waves?",
+   "back": "Metabolic coma (hepatic)"
+  },
+  {
+   "front": "Diffuse β activity on EEG?",
+   "back": "Sedative overdose (benzodiazepines)"
+  },
+  {
+   "front": "Alpha coma?",
+   "back": "Nonreactive 8–12 Hz; pontine/diffuse damage; poor prognosis"
+  },
+  {
+   "front": "Extreme delta brush?",
+   "back": "Anti-NMDA receptor encephalitis"
+  },
+  {
+   "front": "Reactive normal α in apparent coma?",
+   "back": "Locked-in, functional, catatonia"
+  },
+  {
+   "front": "Meningitis suspected — order of steps?",
+   "back": "Blood cultures + antibiotics, then imaging, then LP"
+  },
+  {
+   "front": "Pontine hemorrhage features?",
+   "back": "Pinpoint pupils, no reflex eye movements/corneals, bobbing, posturing, hyperventilation"
+  },
+  {
+   "front": "Cerebellar hemorrhage features?",
+   "back": "Occipital headache, vomiting, gaze paresis, can't stand/walk"
+  },
+  {
+   "front": "Does unilateral MCA infarct cause coma?",
+   "back": "Not acutely; edema over days may"
+  },
+  {
+   "front": "Acute hydrocephalus in coma signs?",
+   "back": "Small unreactive pupils, impaired vertical doll's eyes, extensor posturing"
+  },
+  {
+   "front": "Delay brain death testing when?",
+   "back": "≥24 h after cardiac arrest or unknown cause"
+  },
+  {
+   "front": "Brain death criteria?",
+   "back": "Coma + absent pupil, corneal, oculovestibular reflexes + apnea"
+  },
+  {
+   "front": "Confounders to exclude before brain death?",
+   "back": "Hypothermia, drug intoxication"
+  },
+  {
+   "front": "DTRs and DI in brain death?",
+   "back": "DTRs may persist; DI not a criterion"
+  },
+  {
+   "front": "PaCO₂ rise during apnea?",
+   "back": "2–3 mmHg/min"
+  },
+  {
+   "front": "Brain death confirmatory tests?",
+   "back": "Isoelectric EEG; absent flow (radionuclide, angiography, TCD)"
+  },
+  {
+   "front": "Coma electrolytes to correct slowly?",
+   "back": "Hyponatremia"
+  },
+  {
+   "front": "Give with glucose in malnourished coma?",
+   "back": "Thiamine"
+  },
+  {
+   "front": "Physostigmine use?",
+   "back": "Anticholinergic overdose (monitored)"
+  },
+  {
+   "front": "Why not empiric flumazenil?",
+   "back": "Provokes seizures"
+  },
+  {
+   "front": "Fluids to avoid in acute brain illness?",
+   "back": "Hypotonic IV solutions"
+  },
+  {
+   "front": "Empiric bacterial meningitis regimen?",
+   "back": "Vancomycin + 3rd-gen cephalosporin + dexamethasone"
+  },
+  {
+   "front": "Better prognosis: metabolic or traumatic coma?",
+   "back": "Metabolic"
+  },
+  {
+   "front": "GCS prognostic value?",
+   "back": "Trauma, not most other coma"
+  },
+  {
+   "front": "Poor prognostic markers after anoxia?",
+   "back": "Absent cortical SSEPs; high neuron-specific enolase"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 70-year-old man on warfarin has a large left subdural hematoma and becomes increasingly drowsy. Which sign typically appears first in uncal transtentorial herniation?",
+   "options": [
+    "Enlargement of the left pupil",
+    "Bilateral pinpoint pupils",
+    "Ocular bobbing",
+    "Agonal respirations",
+    "Bilateral miotic pupils with drowsiness"
+   ],
+   "answer": 0,
+   "explain": "In uncal herniation, the uncus compresses the third nerve. Because parasympathetic pupillary fibers lie peripherally, enlargement of the ipsilateral pupil is the first sign. (B: Opioids or pontine hemorrhage.) (C: Bilateral pontine damage.) (D: Terminal medullary sign.) (E: Central herniation.) Source: Ch 0030, Coma Due to Cerebral Mass Lesions and Herniation Syndromes"
+  },
+  {
+   "q": "A 64-year-old woman has a large right hemispheric hematoma. As she becomes comatose, she develops a right-sided hemiparesis and a right Babinski sign. What explains this weakness on the same side as the mass?",
+   "options": [
+    "Brainstem infarction from the anterior cerebral artery",
+    "Foraminal herniation",
+    "Compression of the opposite cerebral peduncle against the tentorium (Kernohan-Woltman sign)",
+    "A second, unrecognized left hemispheric lesion",
+    "Spinal cord compression"
+   ],
+   "answer": 2,
+   "explain": "Lateral displacement can compress the opposite cerebral peduncle, causing a Babinski sign and hemiparesis ipsilateral to the supratentorial mass (Kernohan-Woltman sign). (A: Herniation compresses the ACA/PCA, causing hemispheric infarction.) (B: Respiratory arrest.) (D: Not required to explain.) (E: Not related.) Source: Ch 0030, Coma Due to Cerebral Mass Lesions and Herniation Syndromes"
+  },
+  {
+   "q": "A 58-year-old man with basilar artery thrombosis appears unresponsive with quadriplegia. When asked to look up, he does so, and he can blink to command. His pupils react normally. Where is the lesion?",
+   "options": [
+    "Bilateral cerebral hemispheres",
+    "Bilateral ventral pons",
+    "Medial thalamus",
+    "Medulla",
+    "Midbrain tegmentum"
+   ],
+   "answer": 1,
+   "explain": "Locked-in state: an awake, paralyzed patient who keeps vertical eye movements and lid elevation, with reactive pupils. It is usually from bilateral ventral pontine infarction (basilar thrombosis). (A: True coma.) (C: Akinetic mutism.) (D: Respiratory failure.) (E: Pupils would be affected.) Source: Ch 0030, Locked-in State"
+  },
+  {
+   "q": "A 30-year-old woman with schizophrenia is mute and immobile. She resists eyelid opening, blinks to visual threat, and her limbs stay in positions the examiner places them in. There is no hyperreflexia. Which intervention can both treat her and validate the diagnosis?",
+   "options": [
+    "Naloxone",
+    "Flumazenil",
+    "Physostigmine",
+    "Lorazepam",
+    "Dextrose"
+   ],
+   "answer": 3,
+   "explain": "Catatonia features include active resistance to eyelid opening, blinking to threat and waxy flexibility. Signs may reverse remarkably when lorazepam is given, validating the diagnosis. (A: Opioids.) (B: Not used empirically.) (C: Anticholinergic overdose.) (E: Hypoglycemia.) Source: Ch 0030, Catatonia"
+  },
+  {
+   "q": "A 62-year-old hypertensive man suddenly becomes comatose. He has pinpoint pupils, no horizontal eye movements, brisk downward eye jerks with slow return upward, decerebrate posturing and hyperventilation. Naloxone has no effect. What is the most likely diagnosis?",
+   "options": [
+    "Opioid overdose",
+    "Thalamic hemorrhage",
+    "Cerebellar hemorrhage",
+    "Uncal herniation",
+    "Pontine hemorrhage"
+   ],
+   "answer": 4,
+   "explain": "Pontine hemorrhage causes sudden coma, pinpoint pupils, loss of reflex eye movements and corneals, ocular bobbing, posturing and hyperventilation. Naloxone response and reflex eye movements distinguish it from opioid overdose. (A: Reflex eye movements intact; responds to naloxone.) (B: Eyes down and in.) (C: Gaze paresis; patients can't stand.) (D: Unilateral dilated pupil.) Source: Ch 0030, Pupillary Signs; Differential Diagnosis of Coma"
+  },
+  {
+   "q": "A comatose 74-year-old woman has a left hemiparesis. Her eyes are deviated conjugately to the right. Where is the lesion most likely located?",
+   "options": [
+    "Left frontal lobe",
+    "Right frontal lobe (hemisphere)",
+    "Right pons",
+    "Left thalamus",
+    "Medulla"
+   ],
+   "answer": 1,
+   "explain": "The eyes look toward a hemispheral lesion and away from a brainstem lesion. Rightward deviation with left hemiparesis indicates a right hemispheric (frontal) lesion. (A: Wrong side.) (C: Eyes would deviate away from a pontine lesion (to the left).) (D: Thalamic lesions turn the eyes down and in.) (E: Not localizing.) Source: Ch 0030, Ocular Movements"
+  },
+  {
+   "q": "A 25-year-old man is found comatose. Oculocephalic and caloric reflex eye movements are absent, but his pupils are midsize and briskly reactive to light. What is the most likely cause?",
+   "options": [
+    "Brainstem infarction",
+    "Uncal herniation",
+    "Drug overdose",
+    "Pontine hemorrhage",
+    "Midbrain compression"
+   ],
+   "answer": 2,
+   "explain": "Absent reflex eye movements usually mean brainstem damage but can result from certain drug overdoses. Normal pupil size and light reaction distinguish most drug-induced comas. (A: Pupils often abnormal.) (B: Dilated pupil.) (D: Pinpoint pupils.) (E: Pupils fixed.) Source: Ch 0030, Ocular Movements"
+  },
+  {
+   "q": "Cold water is irrigated into the right ear of a comatose patient whose brainstem is intact. What response is expected?",
+   "options": [
+    "Fast nystagmus to the right",
+    "No eye movement",
+    "Tonic deviation of both eyes to the left",
+    "Tonic deviation of both eyes toward the right (irrigated) ear",
+    "Vertical upward deviation"
+   ],
+   "answer": 3,
+   "explain": "Cold-water irrigation causes tonic deviation of both eyes toward the irrigated side. In coma the opposite-direction nystagmus often doesn't occur, so COWS is unreliable. (A: COWS doesn't apply in coma.) (B: Brainstem intact.) (C: Wrong direction.) (E: Not expected.) Source: Ch 0030, Ocular Movements"
+  },
+  {
+   "q": "A 55-year-old woman with epilepsy remains comatose 6 hours after a witnessed generalized seizure. She has subtle intermittent twitching of her right eyelid and fingers. Labs and CT are unremarkable. What is the most appropriate next test?",
+   "options": [
+    "EEG",
+    "Lumbar puncture",
+    "MRI of the cervical spine",
+    "Repeat CT in 24 hours",
+    "Carotid ultrasound"
+   ],
+   "answer": 0,
+   "explain": "Generalized seizures can cause coma without convulsions (nonconvulsive status). EEG is the essential test, and subtle twitching may be the only sign. (B: Not first here.) (C: Not indicated.) (D: Delays a treatable diagnosis.) (E: Not indicated.) Source: Ch 0030, Epileptic Coma; Laboratory Studies"
+  },
+  {
+   "q": "A comatose 68-year-old woman has a serum sodium of 112 mmol/L. What is the most important principle in managing her sodium?",
+   "options": [
+    "Correct to normal within 6 hours",
+    "Give hypotonic fluids",
+    "Fluid restriction alone, without monitoring",
+    "Hemodialysis immediately",
+    "Correct slowly to avoid osmotic demyelination"
+   ],
+   "answer": 4,
+   "explain": "Hypotension, hypoglycemia, hypoxia and hyperthermia are corrected rapidly, but hyponatremia must be corrected slowly to avoid osmotic demyelination. (A: Too fast.) (B: Hypotonic fluids worsen brain swelling.) (C: Not adequate management.) (D: Not indicated.) Source: Ch 0030, Treatment: Coma"
+  },
+  {
+   "q": "A 40-year-old man is brought in stuporous with fever and a stiff neck. Bacterial meningitis is suspected, and a head CT is planned before lumbar puncture. What should happen before the CT?",
+   "options": [
+    "Lumbar puncture",
+    "Blood cultures, then vancomycin plus a third-generation cephalosporin with dexamethasone",
+    "Wait for CT results before any treatment",
+    "MRI brain",
+    "EEG"
+   ],
+   "answer": 1,
+   "explain": "Blood cultures and antimicrobials should precede imaging if meningitis is suspected. Give at least vancomycin and a third-generation cephalosporin with dexamethasone. (A: Image first to exclude a mass.) (C: Delays treatment.) (D: Delays treatment.) (E: Delays treatment.) Source: Ch 0030, Laboratory Studies and Imaging; Treatment"
+  },
+  {
+   "q": "A 45-year-old man is being evaluated for brain death after a massive intracerebral hemorrhage. He is normothermic and has no drug intoxication. Which finding is consistent with a diagnosis of brain death?",
+   "options": [
+    "Spontaneous breathing during the apnea test",
+    "Reactive pupils",
+    "Present corneal reflexes",
+    "Preserved deep tendon reflexes",
+    "Positive oculovestibular responses"
+   ],
+   "answer": 3,
+   "explain": "Loss of deep tendon reflexes is not required, because the spinal cord stays functional. Spinal reflexes don't preclude brain death. (A: Apnea is required.) (B: Pupillary reflex must be absent.) (C: Corneals must be absent.) (E: Must be absent.) Source: Ch 0030, Brain Death"
+  },
+  {
+   "q": "A malnourished 50-year-old man with chronic alcohol use is found comatose. Fingerstick glucose is 35 mg/dL. Along with IV dextrose, what should be given?",
+   "options": [
+    "Flumazenil",
+    "Physostigmine",
+    "Fomepizole",
+    "Hypotonic saline",
+    "Thiamine"
+   ],
+   "answer": 4,
+   "explain": "Thiamine is given with glucose to avoid provoking Wernicke encephalopathy in malnourished patients. (A: Not empirical; provokes seizures.) (B: Anticholinergic overdose.) (C: Ethylene glycol.) (D: Hypotonic fluids worsen brain swelling.) Source: Ch 0030, Treatment: Coma"
+  },
+  {
+   "q": "A 60-year-old man remains comatose after cardiac arrest. Which finding is a strong indicator of poor outcome after hypoxic injury?",
+   "options": [
+    "A Glasgow Coma Scale score of 6 on day 1",
+    "Roving eye movements",
+    "Bilateral absence of cortical responses on somatosensory evoked potentials",
+    "Reactive pupils at 24 hours",
+    "Low serum neuron-specific enolase"
+   ],
+   "answer": 2,
+   "explain": "Absent cortical responses on somatosensory evoked potentials (and high neuron-specific enolase) strongly indicate poor outcome after hypoxic injury. (A: GCS is predictive mainly in trauma.) (B: Indicates an intact brainstem.) (D: Favorable.) (E: High levels predict poor outcome.) Source: Ch 0030, Prognosis"
   }
  ]
 },
@@ -6811,6 +8141,524 @@ const HARRISON_TOPICS = [
    ],
    "answer": 1,
    "explain": "Recent bereavement, insomnia and weight loss suggest depression-related cognitive impairment. Treat the psychiatric disorder vigorously, then confirm whether cognitive complaints persist. (A: A cholinesterase inhibitor doesn't treat depression.) (C: Antipsychotics aren't indicated.) (D: Benzodiazepines impair cognition.) (E: There's no evidence of AD.) Source: Ch 0031, History; Treatment: Dementia"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0032-aphasia-memory-loss-and-other-cognitive-disorders",
+ "name": "Aphasia, Memory Loss, and Other Cognitive Disorders (Harrison Ch 32)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 32: Aphasia, Memory Loss, and Other Cognitive Disorders.",
+ "chapter": "Neurology",
+ "flashcards": [
+  {
+   "front": "Five large-scale cognitive networks?",
+   "back": "Left perisylvian language; right parietofrontal spatial; occipitotemporal recognition; limbic memory; prefrontal executive"
+  },
+  {
+   "front": "Broca's area location/function?",
+   "back": "Inferior frontal gyrus — fluency, grammar"
+  },
+  {
+   "front": "Tract linking Broca and Wernicke?",
+   "back": "Arcuate fasciculus"
+  },
+  {
+   "front": "Region critical for single-word comprehension (from PPA)?",
+   "back": "Left anterior temporal lobe"
+  },
+  {
+   "front": "Is dysarthria alone aphasia?",
+   "back": "No"
+  },
+  {
+   "front": "Left language dominance by handedness?",
+   "back": "~90% right-handers; 60% left-handers"
+  },
+  {
+   "front": "Most common aphasic finding?",
+   "back": "Anomia"
+  },
+  {
+   "front": "Semantic vs phonemic paraphasia?",
+   "back": "Semantic: related wrong word. Phonemic: sound error"
+  },
+  {
+   "front": "One-way vs two-way naming deficit?",
+   "back": "One-way: can point when given name. Two-way: can't name or recognize word"
+  },
+  {
+   "front": "Nonfluent speech definition?",
+   "back": "Sparse, halting, <4 words per utterance"
+  },
+  {
+   "front": "Wernicke aphasia features?",
+   "back": "Fluent jargon, poor comprehension/repetition/naming, unaware"
+  },
+  {
+   "front": "Wernicke aphasia preserved ability?",
+   "back": "Following axial commands (close eyes, sit up)"
+  },
+  {
+   "front": "Wernicke aphasia vascular territory?",
+   "back": "Inferior division of left MCA"
+  },
+  {
+   "front": "Wernicke aphasia associated field defect?",
+   "back": "Right hemianopia or superior quadrantanopia"
+  },
+  {
+   "front": "Broca aphasia features?",
+   "back": "Nonfluent, telegraphic, agrammatic, insight preserved"
+  },
+  {
+   "front": "Broca aphasia vascular territory?",
+   "back": "Superior division of left MCA"
+  },
+  {
+   "front": "Broca aphasia associated signs?",
+   "back": "Right face/arm weakness, buccofacial apraxia"
+  },
+  {
+   "front": "Melodic intonation therapy?",
+   "back": "Uses preserved singing in Broca aphasia"
+  },
+  {
+   "front": "Broca aphasia recovery peak?",
+   "back": "2–6 months after stroke"
+  },
+  {
+   "front": "Conduction aphasia?",
+   "back": "Fluent, intact comprehension, severely impaired repetition (arcuate fasciculus)"
+  },
+  {
+   "front": "Transcortical aphasias hallmark?",
+   "back": "Repetition preserved"
+  },
+  {
+   "front": "Anterior transcortical aphasia lesion?",
+   "back": "ACA–MCA watershed or supplementary motor area"
+  },
+  {
+   "front": "Posterior transcortical aphasia?",
+   "back": "Like Wernicke but repetition intact; posterior watershed"
+  },
+  {
+   "front": "Global aphasia lesion?",
+   "back": "Entire left MCA territory"
+  },
+  {
+   "front": "Isolation aphasia?",
+   "back": "No purposeful speech, echolalia; anoxia, CO, watershed infarcts"
+  },
+  {
+   "front": "Most common language disturbance in TBI, metabolic encephalopathy, AD?",
+   "back": "Anomic aphasia"
+  },
+  {
+   "front": "Subcortical aphasia clue?",
+   "back": "Anomia + dysarthria, or fluent aphasia + hemiparesis"
+  },
+  {
+   "front": "Pure word deafness?",
+   "back": "Can't understand speech; reads, writes, names; superior temporal gyrus"
+  },
+  {
+   "front": "Pure alexia without agraphia lesion?",
+   "back": "Left occipital cortex + splenium (PCA)"
+  },
+  {
+   "front": "Pure alexia associated findings?",
+   "back": "Right hemianopia, color anomia"
+  },
+  {
+   "front": "Aphemia?",
+   "back": "Acute mutism → whisper → recovery; reading/writing intact"
+  },
+  {
+   "front": "Ideomotor apraxia?",
+   "back": "Can't pantomime tool use on command; uses real objects (left hemisphere)"
+  },
+  {
+   "front": "Sympathetic dyspraxia?",
+   "back": "Left-sided apraxia from anterior corpus callosum lesion"
+  },
+  {
+   "front": "Ideational apraxia?",
+   "back": "Can't sequence multistep actions — confusion, dementia"
+  },
+  {
+   "front": "Apraxias + alien hand in neurodegeneration?",
+   "back": "Corticobasal degeneration"
+  },
+  {
+   "front": "Gerstmann syndrome?",
+   "back": "Acalculia, dysgraphia, finger anomia, right-left confusion"
+  },
+  {
+   "front": "Gerstmann lesion?",
+   "back": "Left angular gyrus (inferior parietal lobule)"
+  },
+  {
+   "front": "Expressive aprosodia?",
+   "back": "Monotone speech from right Broca-homologue lesion; mimics depression"
+  },
+  {
+   "front": "PPA diagnostic requirement?",
+   "back": "Isolated aphasia as main deficit for 1–2 years"
+  },
+  {
+   "front": "Agrammatic PPA pathology?",
+   "back": "Usually FTLD-tau"
+  },
+  {
+   "front": "Semantic PPA features?",
+   "back": "Fluent; loss of noun meaning; two-way naming deficit; repetition intact"
+  },
+  {
+   "front": "Semantic PPA atrophy and pathology?",
+   "back": "Left anterior temporal; FTLD-TDP type C"
+  },
+  {
+   "front": "Logopenic PPA features?",
+   "back": "Word-finding pauses, impaired repetition, preserved grammar"
+  },
+  {
+   "front": "PPA subtype most associated with AD?",
+   "back": "Logopenic"
+  },
+  {
+   "front": "Spatial attention network components?",
+   "back": "Cingulate, posterior parietal cortex, frontal eye fields"
+  },
+  {
+   "front": "Why neglect is worse after right lesions?",
+   "back": "Right hemisphere attends both hemispaces; left only the right"
+  },
+  {
+   "front": "Extinction?",
+   "back": "Bilateral simultaneous stimuli perceived only on one side"
+  },
+  {
+   "front": "Target cancellation failure on left reflects?",
+   "back": "Neglect (attentional), not hemianopia"
+  },
+  {
+   "front": "Anosognosia?",
+   "back": "Denial of deficit (e.g., hemiparesis)"
+  },
+  {
+   "front": "Bálint syndrome triad?",
+   "back": "Oculomotor apraxia, optic ataxia, simultanagnosia"
+  },
+  {
+   "front": "Bálint lesion?",
+   "back": "Bilateral dorsal parietal"
+  },
+  {
+   "front": "Simultanagnosia cancellation clue?",
+   "back": "Misses large targets"
+  },
+  {
+   "front": "Construction apraxia worse with which side?",
+   "back": "Right hemisphere lesions"
+  },
+  {
+   "front": "Posterior cortical atrophy usual cause?",
+   "back": "Alzheimer disease variant"
+  },
+  {
+   "front": "Prosopagnosia?",
+   "back": "Can't recognize familiar faces; can by voice"
+  },
+  {
+   "front": "Prosopagnosia lesion?",
+   "back": "Fusiform gyrus (bilateral or right PCA)"
+  },
+  {
+   "front": "Prosopagnosia associated deficits?",
+   "back": "Superior quadrantanopia, achromatopsia"
+  },
+  {
+   "front": "Visual agnosia vs anomia?",
+   "back": "Agnosia: can't name or describe use; anomia: can describe use"
+  },
+  {
+   "front": "Semantic dementia?",
+   "back": "Bilateral anterior temporal — loss of face/object recognition + word meaning"
+  },
+  {
+   "front": "Acute-onset semantic dementia cause?",
+   "back": "HSV encephalitis"
+  },
+  {
+   "front": "Papez circuit function?",
+   "back": "Declarative (explicit) memory"
+  },
+  {
+   "front": "Persistent global amnesia requires?",
+   "back": "Bilateral limbic lesions (hippocampus/thalamus)"
+  },
+  {
+   "front": "Implicit memory in amnesia?",
+   "back": "Preserved — can learn new skills"
+  },
+  {
+   "front": "Retrograde amnesia gradient?",
+   "back": "Recent events more vulnerable than remote"
+  },
+  {
+   "front": "Lost identity but remembers yesterday?",
+   "back": "Not neurologic"
+  },
+  {
+   "front": "Confabulation associated with?",
+   "back": "Frontothalamic involvement — Wernicke-Korsakoff, TBI"
+  },
+  {
+   "front": "Bedside anterograde memory test?",
+   "back": "4–5 words, recall after 5–10 min"
+  },
+  {
+   "front": "Recognition intact but recall impaired?",
+   "back": "Retrieval deficit (milder)"
+  },
+  {
+   "front": "Autoimmune causes of amnesia?",
+   "back": "AMPAR, LGI1 limbic encephalitis; Ma paraneoplastic"
+  },
+  {
+   "front": "Most common cause of progressive amnesia in elderly?",
+   "back": "Alzheimer disease"
+  },
+  {
+   "front": "Where does AD pathology begin?",
+   "back": "Entorhinal cortex and hippocampus"
+  },
+  {
+   "front": "Transient global amnesia features?",
+   "back": "Repetitive questioning; resolves 24–48 h; ~20% recur"
+  },
+  {
+   "front": "TGA triggers?",
+   "back": "Migraine, cold bath, intercourse, seizures, PCA perfusion change"
+  },
+  {
+   "front": "Prefrontal abulic syndrome?",
+   "back": "Apathy, ↓initiative (dorsolateral/dorsomedial)"
+  },
+  {
+   "front": "Prefrontal disinhibition syndrome?",
+   "back": "Poor judgment, social disinhibition (orbitofrontal/ventromedial)"
+  },
+  {
+   "front": "Office exam in frontal disinhibition?",
+   "back": "May be normal — rely on history"
+  },
+  {
+   "front": "Frontal release signs seen with?",
+   "back": "Large premotor lesions, metabolic encephalopathy"
+  },
+  {
+   "front": "Normal digit span?",
+   "back": "~7 forward, 5 reverse"
+  },
+  {
+   "front": "Normal months backward time?",
+   "back": "<15 s"
+  },
+  {
+   "front": "Normal letter fluency?",
+   "back": "≥12 words per letter per minute"
+  },
+  {
+   "front": "Working vs explicit memory?",
+   "back": "Working: frontal online holding. Explicit: hippocampal storage/retrieval"
+  },
+  {
+   "front": "bvFTD behaviors?",
+   "back": "Apathy, shoplifting, gambling, disinhibition, rituals, sweet cravings"
+  },
+  {
+   "front": "Most common behavioral profile of bilateral multifocal disease?",
+   "back": "Abulic frontal network syndrome"
+  },
+  {
+   "front": "Recovery window for cognitive deficits after stroke/trauma?",
+   "back": "Up to 2 years"
+  },
+  {
+   "front": "Neuroleptic choice in dementia agitation?",
+   "back": "Atypical; caution in Lewy body dementia"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 70-year-old man with atrial fibrillation suddenly develops fluent but meaningless speech full of neologisms, and he seems unaware of his errors. He cannot answer \"What is your name?\" but promptly closes his eyes and sits up when asked. He has a right superior quadrantanopia and no hemiparesis. Which arterial territory is most likely involved?",
+   "options": [
+    "Superior division of the left MCA",
+    "Inferior division of the left MCA",
+    "Left anterior cerebral artery",
+    "Right posterior cerebral artery",
+    "Left anterior watershed zone"
+   ],
+   "answer": 1,
+   "explain": "Wernicke's aphasia (fluent jargon, impaired comprehension, unawareness, preserved axial commands) is most commonly from an embolus to the inferior division of the MCA. A right hemianopia or superior quadrantanopia is common. (A: Broca's aphasia with hemiparesis.) (C: Not the language network.) (D: Visual and memory deficits, not aphasia.) (E: Transcortical aphasia, with repetition preserved.) Source: Ch 0032, Wernicke's Aphasia"
+  },
+  {
+   "q": "A 62-year-old woman has nonfluent, telegraphic, agrammatic speech after a left hemispheric stroke. She understands conversation, is tearful about her deficit, and has right face and arm weakness. She can sing the words of familiar songs fairly clearly. Which therapy specifically exploits this ability?",
+   "options": [
+    "Melodic intonation therapy",
+    "Transcranial magnetic stimulation",
+    "Cueing with gestures alone",
+    "Lipreading training",
+    "Prism adaptation"
+   ],
+   "answer": 0,
+   "explain": "Patients with Broca's aphasia may articulate words relatively normally when singing. This dissociation is the basis of melodic intonation therapy. (B: Mixed success, used in PPA.) (C: Not the exploited ability.) (D: For pure word deafness.) (E: Not discussed.) Source: Ch 0032, Broca's Aphasia"
+  },
+  {
+   "q": "After a stroke, a 58-year-old man speaks fluently, with many sound-substitution errors (\"plentil\" for \"pencil\"). He follows complex commands well but cannot repeat even short phrases. Which structure is most likely damaged?",
+   "options": [
+    "Broca's area",
+    "Left anterior temporal lobe",
+    "Splenium of the corpus callosum",
+    "Arcuate fasciculus",
+    "Right inferior frontal gyrus"
+   ],
+   "answer": 3,
+   "explain": "Conduction aphasia (fluent speech, phonemic paraphasias, intact comprehension, severely impaired repetition) is thought to reflect disruption of the arcuate fasciculus linking Broca's and Wernicke's areas. (A: Nonfluent.) (B: Semantic deficit.) (C: Pure alexia.) (E: Aprosodia.) Source: Ch 0032, Conduction Aphasia"
+  },
+  {
+   "q": "A 66-year-old woman has sparse, halting speech after an ACA–MCA watershed infarct. Her comprehension is good, and she can repeat long sentences accurately. Which aphasia is this?",
+   "options": [
+    "Broca's aphasia",
+    "Conduction aphasia",
+    "Nonfluent (anterior) transcortical aphasia",
+    "Global aphasia",
+    "Wernicke's aphasia"
+   ],
+   "answer": 2,
+   "explain": "Nonfluent (anterior) transcortical aphasia resembles Broca's aphasia but with intact repetition. It usually involves the anterior watershed zone or supplementary motor cortex. (A: Repetition impaired.) (B: Fluent; repetition impaired.) (D: Comprehension impaired.) (E: Fluent; comprehension impaired.) Source: Ch 0032, Transcortical Aphasias; Table 32-1"
+  },
+  {
+   "q": "A 69-year-old man suddenly cannot read a newspaper, yet he can write a note. Minutes later he cannot read what he wrote. He speaks and understands normally and has a right homonymous hemianopia. He can match colors but cannot name them. Where is the lesion?",
+   "options": [
+    "Left inferior frontal gyrus",
+    "Right parietal lobe",
+    "Left superior temporal gyrus",
+    "Bilateral hippocampi",
+    "Left occipital cortex and splenium of the corpus callosum"
+   ],
+   "answer": 4,
+   "explain": "Pure alexia without agraphia comes from combined left occipital and splenial damage, usually in PCA territory. Right hemianopia and color anomia are common. (A: Broca's aphasia.) (B: Neglect.) (C: Pure word deafness.) (D: Amnesia.) Source: Ch 0032, Pure Alexia Without Agraphia"
+  },
+  {
+   "q": "A 55-year-old man cannot do simple arithmetic, has trouble writing, cannot name his fingers, and confuses right and left. He is otherwise not aphasic. Where is the lesion most likely located?",
+   "options": [
+    "Left angular gyrus (inferior parietal lobule)",
+    "Right frontal lobe",
+    "Left occipital pole",
+    "Bilateral medial temporal lobes",
+    "Right fusiform gyrus"
+   ],
+   "answer": 0,
+   "explain": "Gerstmann syndrome (acalculia, dysgraphia, finger anomia, right-left confusion), when acute and isolated, is associated with left inferior parietal lobule damage, especially the angular gyrus. (B: Behavioral change.) (C: Visual field loss.) (D: Amnesia.) (E: Prosopagnosia.) Source: Ch 0032, Gerstmann's Syndrome"
+  },
+  {
+   "q": "After a stroke, a 72-year-old woman leaves food on the left side of her tray and circles only the targets on the right side of a letter-cancellation sheet, even though she can turn her head freely. She denies that her left arm is weak. Where is the lesion most likely located?",
+   "options": [
+    "Left frontoparietal cortex",
+    "Right frontoparietal cortex",
+    "Left occipital lobe",
+    "Right occipital lobe only",
+    "Cerebellum"
+   ],
+   "answer": 1,
+   "explain": "Contralesional neglect is more common, severe and lasting after right hemisphere damage. Target cancellation failure on the left reflects distorted spatial attention, not hemianopia, and anosognosia may accompany it. (A: Rarely causes severe neglect.) (C: Field defect only.) (D: Field defect alone doesn't explain cancellation failure.) (E: Not spatial attention.) Source: Ch 0032, Hemispatial Neglect"
+  },
+  {
+   "q": "A 61-year-old woman has 2 years of progressive difficulty reaching for objects, getting lost and dressing herself. On a cancellation task she circles the small target letters but misses the large ones. Her visual acuity is normal. What is the most likely underlying disease?",
+   "options": [
+    "Behavioral variant frontotemporal dementia",
+    "Vascular dementia",
+    "Creutzfeldt-Jakob disease",
+    "Alzheimer's disease (posterior cortical atrophy variant)",
+    "Semantic variant primary progressive aphasia"
+   ],
+   "answer": 3,
+   "explain": "Simultanagnosia (missing large targets), optic ataxia and route-finding problems in a progressive course are posterior cortical atrophy, usually a variant of Alzheimer's disease. (A: Behavioral.) (B: Stepwise.) (C: Rapid course.) (E: Language.) Source: Ch 0032, Bálint's Syndrome; Causes of Spatial Disorientation"
+  },
+  {
+   "q": "After bilateral posterior cerebral artery infarcts, a 65-year-old man cannot recognize his wife's face, though he can tell that two photographs show the same face. He recognizes her immediately when she speaks. Which region is damaged?",
+   "options": [
+    "Left angular gyrus",
+    "Dorsolateral prefrontal cortex",
+    "Fusiform gyrus (ventral temporal lobe)",
+    "Hippocampus",
+    "Superior temporal gyrus"
+   ],
+   "answer": 2,
+   "explain": "Prosopagnosia (can't recognize familiar faces but can match faces and recognize the person by voice) comes from bilateral or right PCA infarcts involving the fusiform gyrus. (A: Gerstmann syndrome.) (B: Executive deficits.) (D: Amnesia.) (E: Pure word deafness.) Source: Ch 0032, The Occipitotemporal Network; Causes"
+  },
+  {
+   "q": "A 60-year-old woman has fluent, grammatical speech. Over 2 years she has lost the meaning of common nouns: she asks, \"What is a pumpkin?\" She cannot name objects or recognize their names, but she repeats sentences normally. Which pathology is most often responsible?",
+   "options": [
+    "Alzheimer's disease",
+    "FTLD with tauopathy",
+    "Creutzfeldt-Jakob disease",
+    "Lewy body disease",
+    "FTLD with TDP-43 type C"
+   ],
+   "answer": 4,
+   "explain": "Semantic PPA (fluent, poor single-word comprehension, two-way naming deficit, intact repetition) has left anterior temporal atrophy and is frequently FTLD-TDP type C. (A: Logopenic variant.) (B: Agrammatic variant.) (C: Rapid course.) (D: Not typical.) Source: Ch 0032, Semantic PPA"
+  },
+  {
+   "q": "A 68-year-old man has 18 months of frequent word-finding pauses and circumlocution. His grammar and comprehension are preserved, but he has trouble repeating sentences. MRI shows left temporoparietal atrophy. Which pathology is most commonly associated with this syndrome?",
+   "options": [
+    "Alzheimer's disease",
+    "FTLD-TDP type C",
+    "Pick's disease",
+    "Creutzfeldt-Jakob disease",
+    "Vascular disease"
+   ],
+   "answer": 0,
+   "explain": "Logopenic PPA (word-finding pauses, impaired repetition, preserved syntax and comprehension, temporoparietal atrophy) is the subtype most commonly caused by Alzheimer pathology. (B: Semantic variant.) (C: Behavioral/semantic.) (D: Rapid.) (E: Sudden onset.) Source: Ch 0032, Logopenic PPA"
+  },
+  {
+   "q": "A 60-year-old man becomes acutely disoriented after a cold swim. He repeatedly asks where he is and what he is doing. He knows his own identity, and his neurologic exam is otherwise normal. Twelve hours later he is back to baseline but cannot recall the episode. What is the most likely diagnosis?",
+   "options": [
+    "Psychogenic amnesia",
+    "Transient global amnesia",
+    "Wernicke-Korsakoff syndrome",
+    "Herpes simplex encephalitis",
+    "Bilateral hippocampal infarction"
+   ],
+   "answer": 1,
+   "explain": "Transient global amnesia: acute anterograde amnesia with repetitive questioning in late middle age, sometimes triggered by autonomic activation (cold bath). It resolves within 24–48 hours and leaves a gap for the episode. (A: Loss of identity is the psychogenic pattern.) (C: Persistent, with confabulation.) (D: Fever, persistent.) (E: Persistent.) Source: Ch 0032, Causes, Including Alzheimer's Disease"
+  },
+  {
+   "q": "A 57-year-old man has become socially inappropriate. He shoplifts, gambles compulsively and craves sweets, without remorse. In the office, his memory and judgment questions are answered appropriately. Which region is most likely affected?",
+   "options": [
+    "Left perisylvian cortex",
+    "Bilateral hippocampi",
+    "Occipital cortex",
+    "Orbitofrontal/ventromedial prefrontal cortex",
+    "Cerebellum"
+   ],
+   "answer": 3,
+   "explain": "The disinhibition syndrome (poor judgment, inappropriate behavior, sweet cravings in bvFTD) is linked to orbitofrontal/ventromedial damage. Office tests may be normal, so diagnosis relies on history. (A: Aphasia.) (B: Amnesia.) (C: Visual deficits.) (E: Ataxia.) Source: Ch 0032, The Prefrontal Network; Causes"
+  },
+  {
+   "q": "A 74-year-old woman with early amnestic dementia of the Alzheimer type is tested at the bedside. Which pattern is characteristic of her memory impairment?",
+   "options": [
+    "Reduced digit span with normal delayed recall",
+    "Loss of personal identity with intact memory of recent events",
+    "Normal digit span with failure to recall a word list after 5 minutes",
+    "Retrograde amnesia much worse than anterograde amnesia",
+    "Prominent grasp and suck reflexes"
+   ],
+   "answer": 2,
+   "explain": "Severely amnestic patients (as in AD) may have intact working memory (digit span) but fail delayed recall of a word list after 5–10 minutes. (A: Frontal pattern.) (B: Not neurologic.) (D: Anterograde is usually more prominent.) (E: Large premotor lesions or metabolic encephalopathy.) Source: Ch 0032, Clinical Examination (Limbic; Prefrontal)"
   }
  ]
 },
