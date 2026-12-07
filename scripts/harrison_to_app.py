@@ -23,7 +23,7 @@ REF_OUT = ROOT / "src/data/30-harrison-reference.js"
 CHAPTER_MAP = {
     15: "Cardiology",
     16: "Gastroenterology",
-    17: "Neurology", 23: "Neurology", 24: "Neurology", 29: "Neurology", 31: "Neurology",
+    14: "Neurology", 17: "Neurology", 19: "Neurology", 23: "Neurology", 25: "Neurology", 26: "Neurology", 27: "Neurology", 28: "Neurology", 30: "Neurology", 32: "Neurology", 24: "Neurology", 29: "Neurology", 31: "Neurology",
     39: "Pulmonology", 40: "Pulmonology", 41: "Pulmonology", 43: "Cardiology", 44: "Cardiology",
     47: "Gastroenterology", 49: "Gastroenterology", 51: "Gastroenterology",
     52: "Gastroenterology", 53: "Gastroenterology", 55: "Nephrology", 56: "Nephrology",
@@ -40,6 +40,14 @@ CHAPTER_MAP = {
     321: "Nephrology", 322: "Nephrology", 326: "Nephrology", 330: "Nephrology",
     334: "Gastroenterology", 335: "Gastroenterology", 337: "Gastroenterology", 338: "Gastroenterology", 339: "Gastroenterology", 341: "Gastroenterology", 342: "Gastroenterology",
     350: "Gastroenterology", 352: "Gastroenterology", 353: "Gastroenterology", 354: "Gastroenterology",
+    355: "Gastroenterology", 357: "Gastroenterology", 359: "Gastroenterology",
+    364: "Allergy & Immunology",
+    368: "Rheumatology", 370: "Rheumatology", 374: "Rheumatology", 375: "Rheumatology", 383: "Rheumatology", 384: "Rheumatology",
+    395: "Endocrinology", 396: "Endocrinology", 397: "Endocrinology", 398: "Endocrinology", 415: "Endocrinology", 416: "Endocrinology",
+    417: "Endocrinology", 419: "Endocrinology", 422: "Endocrinology", 423: "Endocrinology",
+    436: "Neurology", 438: "Neurology", 440: "Neurology",
+    441: "Neurology", 442: "Neurology", 446: "Neurology", 455: "Neurology", 458: "Neurology", 459: "Neurology",
+    463: "Psychiatry", 464: "Psychiatry", 467: "Psychiatry", 470: "Emergency Medicine", 489: "Geriatrics",
     20: "Infectious Diseases", 21: "Infectious Diseases", 22: "Infectious Diseases",
 }
 DEFAULT_CHAPTER = "General Medicine"
