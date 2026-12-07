@@ -3,6 +3,882 @@
 // fix the study files and re-run. Each topic's `chapter` field is kept by shell.html.
 const HARRISON_TOPICS = [
 {
+ "id": "harrison-ch0002-promoting-good-health",
+ "name": "Promoting Good Health (Harrison Ch 2)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 2: Promoting Good Health.",
+ "chapter": "General Medicine",
+ "flashcards": [
+  {
+   "front": "Primordial prevention?",
+   "back": "Preventing the development of risk factors (diet, activity, social determinants); public health and policy"
+  },
+  {
+   "front": "Primary prevention example?",
+   "back": "Treating hypertension in someone without CVD"
+  },
+  {
+   "front": "Secondary prevention example?",
+   "back": "Tamoxifen after surgically treated early ER+ breast cancer"
+  },
+  {
+   "front": "Tertiary prevention example?",
+   "back": "Thrombolysis/thrombectomy in acute ischemic stroke"
+  },
+  {
+   "front": "Risk in hypertensives treated to <120/<80 vs naturally optimal BP?",
+   "back": "Still ~2× CV event risk (irreversible target-organ damage)"
+  },
+  {
+   "front": "'Squaring the curve'?",
+   "back": "Compression of morbidity: longer healthy life with decline only shortly before death"
+  },
+  {
+   "front": "Screening vs prevention?",
+   "back": "Screening detects early disease; prevention avoids disease or its risk factors"
+  },
+  {
+   "front": "AHA Life's Essential 8?",
+   "back": "Diet, physical activity, sleep, nicotine, BMI, lipids, glycemia, blood pressure"
+  },
+  {
+   "front": "Life's Essential 8 scoring?",
+   "back": "Each metric 0–100; overall score = average"
+  },
+  {
+   "front": "Does risk information alone motivate behavior change?",
+   "back": "Rarely — add positive messaging, support and feedback"
+  },
+  {
+   "front": "Adherence to secondary prevention meds 1 year after MI?",
+   "back": "~50%"
+  },
+  {
+   "front": "Patient with high BP and dyslipidemia unsure where to start?",
+   "back": "Blood pressure first (fastest reduction in acute events)"
+  },
+  {
+   "front": "Periodic health evaluation effect on total mortality?",
+   "back": "No benefit (and no harm)"
+  },
+  {
+   "front": "What do periodic health evaluations increase?",
+   "back": "Diagnosis of HTN/dyslipidemia; delivery of preventive services"
+  },
+  {
+   "front": "Annual comprehensive physical in asymptomatic adults?",
+   "back": "Very low yield — prioritize screening, vaccines, counseling"
+  },
+  {
+   "front": "Share of premature preventable deaths from adverse behaviors?",
+   "back": ">75%"
+  },
+  {
+   "front": "Americans with optimal heart-healthy eating?",
+   "back": "<1%"
+  },
+  {
+   "front": "Infant feeding first 6 months?",
+   "back": "Exclusive human milk (or iron-fortified formula)"
+  },
+  {
+   "front": "Added sugar limit?",
+   "back": "<10% of calories/day from age 2; avoid under age 2"
+  },
+  {
+   "front": "Saturated fat limit?",
+   "back": "<10% of calories/day from age 2"
+  },
+  {
+   "front": "Sodium limit (adults)?",
+   "back": "<2300 mg/day"
+  },
+  {
+   "front": "Moderate drinking limits?",
+   "back": "≤2 drinks/day men; ≤1/day women"
+  },
+  {
+   "front": "Healthy plate composition?",
+   "back": "Half vegetables and whole fruit; rest whole grains and lean protein"
+  },
+  {
+   "front": "Healthy US-style pattern resembles?",
+   "back": "DASH"
+  },
+  {
+   "front": "Diet counseling focus?",
+   "back": "Whole foods, eating patterns, calorie balance — not micronutrients"
+  },
+  {
+   "front": "Adult aerobic activity recommendation?",
+   "back": "150–300 min moderate or 75–150 min vigorous per week"
+  },
+  {
+   "front": "Adult muscle-strengthening?",
+   "back": "≥2 days/week, all major muscle groups"
+  },
+  {
+   "front": "Activity for ages 6–17?",
+   "back": "≥60 min/day; vigorous, muscle- and bone-strengthening each ≥3 days/week"
+  },
+  {
+   "front": "Activity for ages 3–5?",
+   "back": "Active throughout the day with varied active play"
+  },
+  {
+   "front": "Extra activity emphasis ≥65?",
+   "back": "Multicomponent activity including balance training"
+  },
+  {
+   "front": "Largest marginal benefit of exercise?",
+   "back": "Going from no activity to some moderate activity"
+  },
+  {
+   "front": "Is sedentary time harmful independent of exercise?",
+   "back": "Yes"
+  },
+  {
+   "front": "Resistance training advice?",
+   "back": "Lighter weights, 3 sets of 15–20 reps; avoid breath-holding/straining against a closed glottis"
+  },
+  {
+   "front": "Reducing sudden death risk when starting exercise?",
+   "back": "Increase duration gradually (training effect); ideal ≥30 min 5×/week"
+  },
+  {
+   "front": "Troponin after endurance races?",
+   "back": "Routinely elevated; lower in well-trained athletes"
+  },
+  {
+   "front": "Moderate vs vigorous intensity scale?",
+   "back": "Moderate 5–6/10 (brisk walk); vigorous 7–8/10 (jogging)"
+  },
+  {
+   "front": "Optimal adult sleep duration?",
+   "back": "7–9 h/night"
+  },
+  {
+   "front": "Sleeping <7 h associated with?",
+   "back": "Obesity, diabetes, HTN, CVD, depression, mortality"
+  },
+  {
+   "front": "Regular sedatives for sleep?",
+   "back": "Discourage (dependence, worse sleep quality)"
+  },
+  {
+   "front": "OSA screening tools?",
+   "back": "Epworth, STOP, STOP-Bang"
+  },
+  {
+   "front": "STOP-Bang components?",
+   "back": "Snoring, tiredness, observed apnea, high BP + BMI, age, neck circumference, gender"
+  },
+  {
+   "front": "USPSTF on OSA screening in asymptomatic adults?",
+   "back": "Insufficient evidence"
+  },
+  {
+   "front": "Suspect an eating disorder when?",
+   "back": "Young woman with rapid weight shifts, electrolyte disturbances, underweight"
+  },
+  {
+   "front": "First goal in weight management?",
+   "back": "Weight stabilization"
+  },
+  {
+   "front": "Main determinant of weight loss?",
+   "back": "Caloric reduction (not macronutrient composition)"
+  },
+  {
+   "front": "GLP-1 RA weight loss?",
+   "back": "Up to 20% of baseline weight"
+  },
+  {
+   "front": "Maintaining weight loss usually requires?",
+   "back": "Increased physical activity"
+  },
+  {
+   "front": "Relapse in smoking cessation?",
+   "back": "The rule — expect it and retry"
+  },
+  {
+   "front": "E-cigarettes concerns?",
+   "back": "Perpetuate nicotine addiction; adolescent uptake; vaping lung/CV damage"
+  },
+  {
+   "front": "Rapid cognitive screening tools?",
+   "back": "GPCOG, Mini-Cog"
+  },
+  {
+   "front": "Most effective rapid alcohol screen?",
+   "back": "CAGE (high specificity)"
+  },
+  {
+   "front": "CAGE?",
+   "back": "Cut down, Annoyed, Guilty, Eye opener"
+  },
+  {
+   "front": "Safety questions in a wellness visit?",
+   "back": "Seat belts, domestic violence, gun safety"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A city starts a school program that promotes healthy eating and daily physical activity so that children never develop hypertension, obesity or dyslipidemia. Which level of prevention does this represent?",
+   "options": [
+    "Tertiary prevention",
+    "Secondary prevention",
+    "Primary prevention",
+    "Primordial prevention",
+    "Screening"
+   ],
+   "answer": 3,
+   "explain": "Primordial prevention prevents the development of risk factors themselves, emphasizing eating patterns, physical activity and social determinants, with reliance on public health and policy. (A: Acute illness (e.g., thrombolysis).) (B: Already affected individuals.) (C: Targets people who already have risk factors.) (E: Detects early disease.) Source: Ch 0002, Goals and Approaches to Prevention"
+  },
+  {
+   "q": "A 52-year-old woman has had a lumpectomy for early-stage, estrogen receptor–positive breast cancer. She starts tamoxifen to reduce the risk of recurrence and death. Which level of prevention does this represent?",
+   "options": [
+    "Primordial prevention",
+    "Secondary prevention",
+    "Primary prevention",
+    "Tertiary prevention",
+    "Screening"
+   ],
+   "answer": 1,
+   "explain": "Secondary prevention avoids recurrence and death in someone already affected; tamoxifen after surgically treated early ER+ breast cancer is the chapter's example. (A: Prevents risk factors.) (C: Prevents incident disease.) (D: Acute illness.) (E: Detection, not prevention.) Source: Ch 0002, Goals and Approaches to Prevention"
+  },
+  {
+   "q": "A 45-year-old man asks how his cardiovascular health will be scored using the American Heart Association's Life's Essential 8. Which of the following is one of the eight metrics?",
+   "options": [
+    "Alcohol intake",
+    "Family history of premature CAD",
+    "Waist circumference",
+    "Resting heart rate",
+    "Sleep"
+   ],
+   "answer": 4,
+   "explain": "Life's Essential 8: diet, physical activity, sleep, nicotine exposure, BMI, blood lipids, glycemia and blood pressure. (A: Not one of the 8.) (B: Not one of the 8.) (C: BMI is used, not waist circumference.) (D: Not one of the 8.) Source: Ch 0002, Health Promotion"
+  },
+  {
+   "q": "A 50-year-old man has a BP of 168/102 mmHg and an elevated LDL cholesterol. He is willing to work on one risk factor first but can't decide which. Which should be prioritized?",
+   "options": [
+    "Blood pressure control",
+    "LDL cholesterol lowering",
+    "Weight loss to a normal BMI",
+    "Increasing dietary fiber",
+    "Triglyceride lowering"
+   ],
+   "answer": 0,
+   "explain": "If uncertain, focus on the factor giving the most rapid reduction in acute events. BP is both a chronic risk factor and an acute trigger, so it comes before dyslipidemia. (B: Second priority per the chapter's example.) (C: Slower risk reduction.) (D: Not prioritized.) (E: Not prioritized.) Source: Ch 0002, Prioritizing Prevention Strategies"
+  },
+  {
+   "q": "A healthy 40-year-old woman asks how much exercise she needs. What is the recommended minimum?",
+   "options": [
+    "30 min of moderate activity once a week",
+    "60 min of vigorous activity daily, with no strength training",
+    "150 min of moderate or 75 min of vigorous aerobic activity per week, plus muscle-strengthening on ≥2 days",
+    "300 min of vigorous activity per week only",
+    "10,000 steps daily, with no other recommendation"
+   ],
+   "answer": 2,
+   "explain": "Adults 18–64: 150–300 min moderate or 75–150 min vigorous aerobic activity per week, plus muscle-strengthening on ≥2 days. (A: Too little.) (B: Omits strength training.) (D: Not the minimum.) (E: Not the guideline.) Source: Ch 0002, Table 2-2"
+  },
+  {
+   "q": "The parents of a 12-year-old boy ask about his physical activity needs. What is recommended?",
+   "options": [
+    "30 min of moderate activity 3 days a week",
+    "≥60 min of moderate-to-vigorous activity daily, with vigorous, muscle- and bone-strengthening activity each on ≥3 days a week",
+    "150 min of moderate activity per week, as for adults",
+    "Avoiding muscle-strengthening until after puberty",
+    "Active play throughout the day, with no minimum duration"
+   ],
+   "answer": 1,
+   "explain": "Ages 6–17: ≥60 min/day moderate-to-vigorous, including vigorous, muscle-strengthening and bone-strengthening activity each on ≥3 days a week. (A: Too little.) (C: Adult guideline.) (D: Muscle-strengthening is recommended.) (E: Ages 3–5.) Source: Ch 0002, Table 2-2"
+  },
+  {
+   "q": "A 72-year-old woman with mild knee osteoarthritis wants to start exercising. Beyond the general adult guideline, what is specifically emphasized for older adults?",
+   "options": [
+    "Multicomponent activity that includes balance training",
+    "Avoiding all resistance exercise",
+    "Vigorous activity only",
+    "Limiting activity to 30 min per week",
+    "Exercise only under cardiac monitoring"
+   ],
+   "answer": 0,
+   "explain": "Older adults follow adult guidelines plus multicomponent activity including balance training, aerobic and muscle-strengthening activity. (B: Resistance is recommended.) (C: Effort is relative to fitness.) (D: Too little.) (E: Not required.) Source: Ch 0002, Table 2-2"
+  },
+  {
+   "q": "A 38-year-old man with prehypertension asks about dietary sodium. What upper limit do the 2020–2025 Dietary Guidelines recommend for adults?",
+   "options": [
+    "<1000 mg/day",
+    "<1500 mg/day for all adults",
+    "<4000 mg/day",
+    "<2300 mg/day",
+    "No limit if BP is normal"
+   ],
+   "answer": 3,
+   "explain": "Sodium less than 2300 mg/day, and even less for children younger than 14. (A: Not the guideline.) (B: Not the guideline.) (C: Too high.) (E: Limit applies to all.) Source: Ch 0002, Table 2-1"
+  },
+  {
+   "q": "A 44-year-old woman asks how much alcohol counts as moderate drinking. What do the Dietary Guidelines advise for women who drink?",
+   "options": [
+    "≤3 drinks a day",
+    "≤2 drinks a day",
+    "≤1 drink a day",
+    "≤7 drinks on any single day",
+    "No limit if she drinks only on weekends"
+   ],
+   "answer": 2,
+   "explain": "Moderation is ≤2 drinks/day for men and ≤1 drink/day for women; drinking less is better than more. (A: Too much.) (B: Men's limit.) (D: Not moderation.) (E: Daily limit applies.) Source: Ch 0002, Table 2-1"
+  },
+  {
+   "q": "A 48-year-old woman with obesity has gained 4 kg each year for the past 3 years. She feels overwhelmed by the idea of losing weight. What is the most appropriate first therapeutic goal?",
+   "options": [
+    "20% weight loss within 6 months",
+    "A very-low-carbohydrate diet",
+    "Bariatric surgery referral",
+    "A strict low-fat diet",
+    "Weight stabilization"
+   ],
+   "answer": 4,
+   "explain": "The first therapeutic goal is weight stabilization, since many risks are driven more by continued weight gain than overweight status itself. (A: Unrealistic first goal.) (B: No standard diet; composition matters less.) (C: Not the first step.) (D: No standard diet.) Source: Ch 0002, Weight Management"
+  },
+  {
+   "q": "A 35-year-old man asks which diet composition best promotes weight loss. Based on controlled feeding studies, what most determines weight loss?",
+   "options": [
+    "Low carbohydrate content",
+    "Reduction of total caloric intake",
+    "High protein content",
+    "Low fat content",
+    "Meal timing"
+   ],
+   "answer": 1,
+   "explain": "Weight loss depends far more on reduced caloric intake than on the relative fat, protein and carbohydrate composition. (A: Composition matters less.) (C: Composition matters less.) (D: Composition matters less.) (E: Not the key factor.) Source: Ch 0002, Weight Management"
+  },
+  {
+   "q": "A primary care physician wants a rapid screening tool for alcohol abuse and dependence. In a systematic review, which tool was most effective, with high specificity?",
+   "options": [
+    "CAGE questionnaire",
+    "Mini-Cog",
+    "STOP-Bang",
+    "Epworth Sleepiness Scale",
+    "PHQ-9"
+   ],
+   "answer": 0,
+   "explain": "CAGE (cut down, annoyed, guilty, eye opener) was most effective, with reasonable sensitivity and high specificity. (B: Cognition.) (C: Sleep apnea.) (D: Sleepiness.) (E: Depression.) Source: Ch 0002, Mental Health and Addiction"
+  },
+  {
+   "q": "A health system debates continuing routine periodic health evaluations for average-risk asymptomatic adults. What have randomized trials shown?",
+   "options": [
+    "A major reduction in total mortality",
+    "Clear increase in harm",
+    "No total mortality benefit, but increased diagnosis of hypertension and dyslipidemia",
+    "Reduced cancer mortality",
+    "Reduced cardiovascular mortality"
+   ],
+   "answer": 2,
+   "explain": "Meta-analyses show no total mortality benefit (or harm), but more diagnosis of hypertension and dyslipidemia and better delivery of preventive services. (A: No mortality benefit.) (B: No convincing harm.) (D: No clear benefit.) (E: No clear benefit.) Source: Ch 0002, Periodic Health Evaluations"
+  },
+  {
+   "q": "A 54-year-old man with a BMI of 36 has daytime sleepiness, and his wife has seen him stop breathing during sleep. Which screening questionnaire combines snoring, tiredness, observed apnea and high BP with BMI, age, neck circumference and gender?",
+   "options": [
+    "CAGE",
+    "Epworth Sleepiness Scale",
+    "GPCOG",
+    "STOP-Bang",
+    "AUDIT-C"
+   ],
+   "answer": 3,
+   "explain": "STOP-Bang adds BMI, age, neck circumference and gender to STOP (snoring, tiredness, observed apnea, high BP). (A: Alcohol.) (B: Sleepiness only.) (C: Cognition.) (E: Alcohol.) Source: Ch 0002, Disorders of Sleep"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0004-decision-making-in-clinical-medicine",
+ "name": "Decision-Making in Clinical Medicine (Harrison Ch 4)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 4: Decision-Making in Clinical Medicine.",
+ "chapter": "General Medicine",
+ "flashcards": [
+  {
+   "front": "System 1 vs System 2 reasoning?",
+   "back": "System 1: fast intuition/pattern recognition/heuristics. System 2: slow, deliberate analysis"
+  },
+  {
+   "front": "Is clinical expertise generalizable across domains?",
+   "back": "No"
+  },
+  {
+   "front": "Premature closure?",
+   "back": "Concluding on a diagnosis before all relevant data are in"
+  },
+  {
+   "front": "Diagnostic verification checks?",
+   "back": "Adequacy (explains all findings) and coherency (fits pathophysiology)"
+  },
+  {
+   "front": "Representativeness heuristic error?",
+   "back": "Overestimates rare disease with classic features; ignores pretest probability"
+  },
+  {
+   "front": "Availability heuristic?",
+   "back": "Judging likelihood by ease of recall (rare, recent, memorable cases)"
+  },
+  {
+   "front": "Anchoring heuristic?",
+   "back": "Insufficient revision of probability after a test result"
+  },
+  {
+   "front": "Simplicity heuristic risk?",
+   "back": "Occam's razor — premature closure, ignoring unexplained findings"
+  },
+  {
+   "front": "Does teaching cognitive biases reduce diagnostic errors?",
+   "back": "No evidence that it does"
+  },
+  {
+   "front": "Diagnostic imperative example?",
+   "back": "Aortic dissection in acute severe chest pain"
+  },
+  {
+   "front": "Bedside checks for dissection?",
+   "back": "Dissection symptoms, BP in both arms, pulse deficits"
+  },
+  {
+   "front": "Reinstate dissection hypothesis if?",
+   "back": "Widened mediastinum on CXR → CTA or TEE"
+  },
+  {
+   "front": "Working memory capacity?",
+   "back": "7 ± 2 items"
+  },
+  {
+   "front": "Illness script?",
+   "back": "Mental model linking risk factors, pathophysiology, signs and symptoms"
+  },
+  {
+   "front": "Why not judge treatment efficacy from personal experience?",
+   "back": "Nonrandom selection, small samples, rare events; response is counterfactual"
+  },
+  {
+   "front": "Shared decision-making?",
+   "back": "Clinician shares options and trade-offs; patient shares goals and preferences"
+  },
+  {
+   "front": "'Oculostenotic reflex'?",
+   "back": "Liberal angiography/revascularization in stable ischemic symptoms"
+  },
+  {
+   "front": "Defensive medicine?",
+   "back": "Low-yield tests/therapies to avoid malpractice criticism"
+  },
+  {
+   "front": "Physician-induced demand?",
+   "back": "Available facilities/technology get used"
+  },
+  {
+   "front": "Fee-for-service incentive?",
+   "back": "Overuse; discounted fees → more services"
+  },
+  {
+   "front": "Capitation?",
+   "back": "Fixed payment per patient per year"
+  },
+  {
+   "front": "Sensitivity formula?",
+   "back": "TP/(TP + FN)"
+  },
+  {
+   "front": "Specificity formula?",
+   "back": "TN/(TN + FP)"
+  },
+  {
+   "front": "False-positive rate?",
+   "back": "1 − specificity"
+  },
+  {
+   "front": "False-negative rate?",
+   "back": "1 − sensitivity"
+  },
+  {
+   "front": "SnNout?",
+   "back": "Negative result on a highly Sensitive test rules OUT"
+  },
+  {
+   "front": "SpPin?",
+   "back": "Positive result on a highly Specific test rules IN"
+  },
+  {
+   "front": "Raising the cut point?",
+   "back": "↓Sensitivity, ↑specificity"
+  },
+  {
+   "front": "ROC curve axes?",
+   "back": "Sensitivity (y) vs 1 − specificity (x)"
+  },
+  {
+   "front": "ROC AUC 0.5 vs 1.0?",
+   "back": "0.5 = coin flip; 1.0 = perfect"
+  },
+  {
+   "front": "Choose high-sensitivity cut point when?",
+   "back": "Treatment safe and beneficial (e.g., newborn PKU)"
+  },
+  {
+   "front": "Choose high-specificity cut point when?",
+   "back": "Treatment harmful (e.g., chemotherapy)"
+  },
+  {
+   "front": "Treadmill sensitivity 1-vessel vs 3-vessel CAD?",
+   "back": "~30% vs ~80%"
+  },
+  {
+   "front": "Inpatient vs outpatient test performance?",
+   "back": "Sensitivity higher in hospitalized; specificity higher in outpatients"
+  },
+  {
+   "front": "Bayes posttest probability (positive test)?",
+   "back": "pretest×sens / [pretest×sens + (1−pretest)(1−spec)]"
+  },
+  {
+   "front": "Pretest 0.5, sens 0.9, spec 0.9, positive → posttest?",
+   "back": "0.90"
+  },
+  {
+   "front": "Why prefer 'posttest probability' over 'predictive value'?",
+   "back": "Predictive values depend on prevalence; not intrinsic test properties"
+  },
+  {
+   "front": "LR+ formula?",
+   "back": "Sensitivity / (1 − specificity)"
+  },
+  {
+   "front": "LR− formula?",
+   "back": "(1 − sensitivity) / specificity"
+  },
+  {
+   "front": "Sens 0.9, spec 0.9 → LR+ and LR−?",
+   "back": "9 and 0.11"
+  },
+  {
+   "front": "Sens 90%, spec 55% → LR+?",
+   "back": "2.0"
+  },
+  {
+   "front": "Typical LR+ range of medical tests?",
+   "back": "1.5–20"
+  },
+  {
+   "front": "LR+ >10 implies?",
+   "back": "High specificity — rules in"
+  },
+  {
+   "front": "LR− <0.10 implies?",
+   "back": "High sensitivity — rules out"
+  },
+  {
+   "front": "Pretest 50%: positive treadmill (LR 4) vs SPECT (LR 9)?",
+   "back": "80% vs 90%"
+  },
+  {
+   "front": "Pretest probability with largest test impact?",
+   "back": "30–70%"
+  },
+  {
+   "front": "Low pretest probability (screening) → which property matters most?",
+   "back": "Specificity"
+  },
+  {
+   "front": "HIV screening in low-risk donors (prevalence 0.01%, spec 99.995%) → PPV?",
+   "back": "~67%"
+  },
+  {
+   "front": "Sequential test interpretation assumes?",
+   "back": "Conditional independence (often false)"
+  },
+  {
+   "front": "Validated prediction rule example?",
+   "back": "Wells criteria for PE"
+  },
+  {
+   "front": "Wells PE: highest-point items?",
+   "back": "Clinical signs of DVT (3); alternative diagnosis less likely than PE (3)"
+  },
+  {
+   "front": "Wells PE: 1.5-point items?",
+   "back": "HR >100; immobilization ≥3 d or surgery in 4 wk; prior DVT/PE"
+  },
+  {
+   "front": "Wells PE: 1-point items?",
+   "back": "Hemoptysis; malignancy treated within 6 months or palliative"
+  },
+  {
+   "front": "Wells PE interpretation?",
+   "back": ">6 high; 2–6 intermediate; <2 low"
+  },
+  {
+   "front": "Key requirement before using a prediction model?",
+   "back": "Independent validation in a separate population"
+  },
+  {
+   "front": "Survival models vs clinicians?",
+   "back": "More consistent, not always more accurate"
+  },
+  {
+   "front": "AI risk noted?",
+   "back": "Clinicians rely on it even when clearly wrong; confabulation"
+  },
+  {
+   "front": "Most promising EHR decision support?",
+   "back": "Reminder systems (drug dosing, guideline adherence)"
+  },
+  {
+   "front": "CISNET most efficient mammography strategy (average risk)?",
+   "back": "Biennial"
+  },
+  {
+   "front": "Biennial 50–74 mammography deaths avoided per 1000?",
+   "back": "7"
+  },
+  {
+   "front": "Annual 40–74 vs biennial 50–74?",
+   "back": "3 more deaths avoided; 20,000 more mammograms; 1988 more false positives"
+  },
+  {
+   "front": "Diagnostic errors — individual or system?",
+   "back": "Mostly system-of-care deficiencies"
+  },
+  {
+   "front": "4 steps of EBM?",
+   "back": "Ask question, search, appraise, integrate with patient"
+  },
+  {
+   "front": "Prototype systematic review source?",
+   "back": "Cochrane Database"
+  },
+  {
+   "front": "Main weakness of observational data?",
+   "back": "Treatment selection bias"
+  },
+  {
+   "front": "Concurrent vs historical controls?",
+   "back": "Concurrent strongly preferred"
+  },
+  {
+   "front": "RCT main strength?",
+   "back": "Protection vs measured and unmeasured confounding (internal validity)"
+  },
+  {
+   "front": "RCT main weakness?",
+   "back": "Limited external validity (generalizability)"
+  },
+  {
+   "front": "Publication bias?",
+   "back": "Missing unpublished negative trials"
+  },
+  {
+   "front": "Best meta-analysis data?",
+   "back": "Individual patient-level data"
+  },
+  {
+   "front": "Meta-analysis showing benefit before ISIS-2?",
+   "back": "Streptokinase in acute MI (evident by early 1970s)"
+  },
+  {
+   "front": "NNT formula?",
+   "back": "1/ARR"
+  },
+  {
+   "front": "Mortality 12% → 8%: ARR and NNT?",
+   "back": "4%; NNT 25"
+  },
+  {
+   "front": "Same RRR, baseline risk 6% → NNT?",
+   "back": "50"
+  },
+  {
+   "front": "Comparing NNTs requires?",
+   "back": "Same follow-up duration"
+  },
+  {
+   "front": "CV guideline recommendations from highest-level evidence?",
+   "back": "<15%"
+  },
+  {
+   "front": "Guideline-based quality indicator examples?",
+   "back": "Aspirin on admission for MI; ACE inhibitor in HFrEF"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 40-year-old man with hypertension reports episodic headache, palpitations and sweating. His physician immediately judges pheochromocytoma to be the most likely cause, without considering how rare it is compared with other causes of hypertension. Which cognitive heuristic is being misapplied?",
+   "options": [
+    "Availability",
+    "Representativeness",
+    "Anchoring",
+    "Simplicity (Occam's razor)",
+    "Framing"
+   ],
+   "answer": 1,
+   "explain": "The representativeness heuristic judges likelihood by similarity to a disease prototype. It overestimates rare diseases when the classic features are present, because it ignores low prevalence (pretest probability). (A: Ease of recall.) (C: Failure to adjust after a test.) (D: Preference for a single explanation.) (E: Not discussed.) Source: Ch 0004, Intuitive Versus Analytic Reasoning"
+  },
+  {
+   "q": "A physician recently heard a memorable M&M case in which painless acute dyspnea in an elderly patient turned out to be MI. She now orders troponins on every older patient with dyspnea because that case comes easily to mind. Which heuristic is she using?",
+   "options": [
+    "Availability",
+    "Representativeness",
+    "Anchoring",
+    "Simplicity (Occam's razor)",
+    "Premature closure"
+   ],
+   "answer": 0,
+   "explain": "The availability heuristic judges likelihood by how easily similar cases come to mind. Memorable, recent or malpractice-associated cases are overweighted. (B: Similarity to a prototype.) (C: Failure to adjust after a test.) (D: Single explanation.) (E: Jumping to conclusions before data are in.) Source: Ch 0004, Intuitive Versus Analytic Reasoning"
+  },
+  {
+   "q": "A 55-year-old man has an estimated high probability of coronary artery disease. His exercise perfusion test is negative. His cardiologist still judges CAD to be highly likely and refers him for catheterization, without revising the estimate as Bayes' theorem would. Which heuristic does this illustrate?",
+   "options": [
+    "Availability",
+    "Representativeness",
+    "Simplicity (Occam's razor)",
+    "Anchoring",
+    "Diagnostic imperative"
+   ],
+   "answer": 3,
+   "explain": "Anchoring (conservatism, stickiness) is insufficient adjustment of probability after a positive or negative test compared with Bayes' theorem. The chapter's example is a negative perfusion test followed by catheterization anyway. (A: Ease of recall.) (B: Similarity to a prototype.) (C: Single explanation.) (E: Rare, catastrophic diagnoses that must be considered.) Source: Ch 0004, Intuitive Versus Analytic Reasoning"
+  },
+  {
+   "q": "A 45-year-old man has 3 weeks of \"flulike\" symptoms with dyspnea and cough. The ED physician completes a URI form, finds no fever and a clear chest, and prescribes a cough suppressant without asking whether the dyspnea is exertional. The patient dies that night of a posterior MI. Which reasoning error occurred?",
+   "options": [
+    "Availability",
+    "Anchoring",
+    "Representativeness",
+    "Overuse of System 2 reasoning",
+    "Premature closure"
+   ],
+   "answer": 4,
+   "explain": "Premature closure is concluding before all relevant data are in. Using the URI protocol before taking a history closed off the exertional dyspnea history that pointed to ischemia. (A: Not the mechanism.) (B: No test result was underweighted.) (C: Not the main error.) (D: The error was undisciplined System 1 reasoning.) Source: Ch 0004, Intuitive Versus Analytic Reasoning"
+  },
+  {
+   "q": "A 64-year-old woman with atypical chest pain has a pretest probability of CAD of 0.50. A test with sensitivity 0.90 and specificity 0.90 is positive. What is the posttest probability of CAD?",
+   "options": [
+    "0.45",
+    "0.50",
+    "0.82",
+    "0.90",
+    "0.99"
+   ],
+   "answer": 3,
+   "explain": "(0.50 × 0.90)/[(0.50 × 0.90) + (0.50 × 0.10)] = 0.45/0.50 = 0.90. (A: Numerator only.) (B: Pretest probability unchanged.) (C: Miscalculation.) (E: Overestimate.) Source: Ch 0004, Measures of Disease Probability and Bayes' Rule"
+  },
+  {
+   "q": "A screening test has a sensitivity of 90% and a specificity of 55%. What is its positive likelihood ratio?",
+   "options": [
+    "0.55",
+    "1.2",
+    "2.0",
+    "4.0",
+    "9.0"
+   ],
+   "answer": 2,
+   "explain": "LR+ = sensitivity/(1 − specificity) = 0.90/0.45 = 2.0. High sensitivity with poor specificity gives a modest LR+. (A: Specificity.) (B: Miscalculation.) (D: Treadmill example.) (E: Would need 90% specificity.) Source: Ch 0004, Measures of Disease Probability and Bayes' Rule"
+  },
+  {
+   "q": "A test has a sensitivity of 0.90 and a specificity of 0.90. What is its negative likelihood ratio?",
+   "options": [
+    "0.01",
+    "0.11",
+    "0.90",
+    "1.0",
+    "9.0"
+   ],
+   "answer": 1,
+   "explain": "LR− = (1 − sensitivity)/specificity = 0.10/0.90 = 0.11. (A: Miscalculation.) (C: Sensitivity.) (D: No information.) (E: LR+.) Source: Ch 0004, Measures of Disease Probability and Bayes' Rule"
+  },
+  {
+   "q": "A clinician wants a test that can reliably rule out a serious diagnosis when the result is negative. Which property matters most?",
+   "options": [
+    "High positive predictive value",
+    "High specificity",
+    "High prevalence in the tested population",
+    "Area under the ROC curve of 0.5",
+    "High sensitivity"
+   ],
+   "answer": 4,
+   "explain": "SnNout: a negative result on a highly sensitive test helps rule out disease. A very low LR− (<0.10) usually implies high sensitivity. (A: Prevalence-dependent, not intrinsic.) (B: SpPin, to rule in.) (C: High prevalence makes ruling out harder.) (D: No information.) Source: Ch 0004, Diagnostic Test Performance"
+  },
+  {
+   "q": "A laboratory raises the cut point that defines a \"positive\" result for a biomarker. How will sensitivity and specificity change?",
+   "options": [
+    "Sensitivity falls; specificity rises",
+    "Both rise",
+    "Both fall",
+    "Sensitivity rises; specificity falls",
+    "Neither changes"
+   ],
+   "answer": 0,
+   "explain": "A stricter (higher) cut point lowers sensitivity and improves specificity. A laxer cut point does the reverse. (B: Trade-off.) (C: Trade-off.) (D: Lower cut point.) (E: They change.) Source: Ch 0004, Diagnostic Test Performance; Fig. 4-1"
+  },
+  {
+   "q": "Which range of pretest probability gives the largest change in diagnostic likelihood after a test result?",
+   "options": [
+    "<5%",
+    "5–15%",
+    "30–70%",
+    "85–95%",
+    ">99%"
+   ],
+   "answer": 2,
+   "explain": "The largest change in diagnostic likelihood occurs when the clinician is most uncertain, with pretest probability between 30% and 70%. (A: Positive results don't reach rule-in range.) (B: Same.) (D: Negative results may not rule out.) (E: Testing adds little.) Source: Ch 0004, Measures of Disease Probability and Bayes' Rule"
+  },
+  {
+   "q": "First-time female blood donors without HIV risk factors are screened with an HIV test that has a specificity of 99.995%. Prevalence is 0.01%. Only about two-thirds of positive results are true positives. What best explains this?",
+   "options": [
+    "Poor test sensitivity",
+    "Anchoring bias in interpreting results",
+    "Lack of conditional independence",
+    "A low area under the ROC curve",
+    "Very low pretest probability of disease"
+   ],
+   "answer": 4,
+   "explain": "With a very low pretest probability (screening), even a highly specific test yields a modest posttest probability: only 67% here. Specificity becomes especially important. (A: Sensitivity doesn't explain false positives.) (B: Not the mechanism.) (C: Relevant to sequential testing.) (D: Test is highly accurate.) Source: Ch 0004, Measures of Disease Probability and Bayes' Rule"
+  },
+  {
+   "q": "In a trial, 5-year mortality falls from 12% in the control arm to 8% with treatment. What is the number needed to treat to prevent one death?",
+   "options": [
+    "4",
+    "12",
+    "25",
+    "33",
+    "50"
+   ],
+   "answer": 2,
+   "explain": "ARR = 12% − 8% = 4%; NNT = 1/0.04 = 25. (A: The ARR in percent.) (B: Miscalculation.) (D: Relative risk reduction (33%) confused with NNT.) (E: NNT if baseline risk were 6%.) Source: Ch 0004, Meta-Analysis"
+  },
+  {
+   "q": "A 50-year-old woman has dyspnea. She has unilateral leg swelling with calf tenderness and a pulse of 110, and she has had hemoptysis. Another diagnosis seems at least as likely as PE. She has no prior VTE, recent surgery, immobilization or cancer. What is her Wells pretest probability for PE?",
+   "options": [
+    "Low (score <2)",
+    "Intermediate (score 2–6)",
+    "High (score >6)",
+    "PE excluded clinically",
+    "Cannot be scored without a D-dimer"
+   ],
+   "answer": 1,
+   "explain": "Clinical signs of DVT (3) + HR >100 (1.5) + hemoptysis (1) = 5.5 points, which is intermediate (2.0–6.0). (A: Score is above 2.) (C: Score isn't above 6.) (D: Not excluded.) (E: Wells is clinical.) Source: Ch 0004, Table 4-2"
+  },
+  {
+   "q": "Investigators compare two treatments for heart failure. What is the main advantage of a randomized controlled trial over a well-done prospective observational registry?",
+   "options": [
+    "Protection against measured and unmeasured confounding from treatment selection",
+    "Better generalizability to real-world patients",
+    "Lower cost",
+    "Ability to study harmful exposures such as smoking",
+    "No need for statistical analysis"
+   ],
+   "answer": 0,
+   "explain": "Random allocation gives the best protection against measured and unmeasured confounding from treatment selection bias (internal validity). (B: Observational data are often more generalizable.) (C: Not the advantage.) (D: Randomizing to harm is unethical; observational data are used instead.) (E: Still needed.) Source: Ch 0004, Sources of Evidence: Clinical Trials and Registries"
+  }
+ ]
+},
+{
  "id": "harrison-ch0006-screening-and-prevention-of-disease",
  "name": "Screening and Prevention of Disease (Harrison Ch 6)",
  "blurb": "Step 2 CK review of Harrison's 22e Chapter 6: Screening and Prevention of Disease.",
@@ -881,6 +1757,560 @@ const HARRISON_TOPICS = [
    ],
    "answer": 2,
    "explain": "In P-SPIKES, the E step: acknowledge strong emotions as normal, empathize, and give time to respond before moving to summary and planning. (A: Rushing to options ignores the emotional response.) (B: Leaving signals abandonment.) (D: Unnecessary delegation.) (E: False reassurance undermines trust.) Source: Ch 0013, Table 13-2"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0014-pain-pathophysiology-and-management",
+ "name": "Pain: Pathophysiology and Management (Harrison Ch 14)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 14: Pain: Pathophysiology and Management.",
+ "chapter": "Neurology",
+ "flashcards": [
+  {
+   "front": "Physiologic stress response to acute pain?",
+   "back": "↑BP, HR, pupil diameter, cortisol; local muscle contraction"
+  },
+  {
+   "front": "Nociceptor fiber types?",
+   "back": "Aδ (small myelinated) and C (unmyelinated)"
+  },
+  {
+   "front": "Aβ fibers?",
+   "back": "Large myelinated; light touch; not painful normally"
+  },
+  {
+   "front": "Tissue innervated only by Aδ and C fibers?",
+   "back": "Cornea"
+  },
+  {
+   "front": "TRPV1 activators?",
+   "back": "Heat, acidic pH, capsaicin, endogenous mediators"
+  },
+  {
+   "front": "Mediators of sensitization?",
+   "back": "Bradykinin, NGF, prostaglandins, leukotrienes"
+  },
+  {
+   "front": "Allodynia?",
+   "back": "Pain from a normally innocuous stimulus"
+  },
+  {
+   "front": "Hyperalgesia?",
+   "back": "Increased pain from the same noxious stimulus"
+  },
+  {
+   "front": "Classic sensitization example?",
+   "back": "Sunburn — pain from a warm shower or gentle slap"
+  },
+  {
+   "front": "Silent nociceptors?",
+   "back": "Visceral afferents insensitive normally; mechanosensitive with inflammation"
+  },
+  {
+   "front": "Substance P peripheral actions?",
+   "back": "Vasodilation, mast cell degranulation, leukocyte chemotaxis, ↑inflammatory mediators"
+  },
+  {
+   "front": "Main dorsal horn neurotransmitter of nociceptors?",
+   "back": "Glutamate (fast); substance P/CGRP slow"
+  },
+  {
+   "front": "Mechanism of referred pain?",
+   "back": "Visceral and skin afferents converge on same dorsal horn neurons"
+  },
+  {
+   "front": "Central diaphragm irritation refers pain to?",
+   "back": "Shoulder/lower neck (C3–C4)"
+  },
+  {
+   "front": "Main ascending pain pathway?",
+   "back": "Contralateral spinothalamic tract (anterolateral cord)"
+  },
+  {
+   "front": "Cortex for sensory-discriminative pain?",
+   "back": "Somatosensory cortex"
+  },
+  {
+   "front": "Cortex for affective dimension of pain?",
+   "back": "Anterior cingulate and insula"
+  },
+  {
+   "front": "Descending pain modulation circuit?",
+   "back": "Hypothalamus → midbrain PAG → rostral ventral medulla → dorsal horn"
+  },
+  {
+   "front": "What blocks placebo analgesia?",
+   "back": "Naloxone (endogenous opioid mediated)"
+  },
+  {
+   "front": "Nocebo effect?",
+   "back": "Suggestion of worse pain increases perceived pain"
+  },
+  {
+   "front": "Neuropathic pain qualities?",
+   "back": "Burning, tingling, electric shock-like; spontaneous or light-touch triggered"
+  },
+  {
+   "front": "Neuropathic pain exam hallmark?",
+   "back": "Sensory deficit co-extensive with the painful area"
+  },
+  {
+   "front": "Hyperpathia?",
+   "back": "Greatly exaggerated pain to mild stimuli, especially repeated"
+  },
+  {
+   "front": "Neuropathic pain mechanisms?",
+   "back": "↑Na channel density, adrenergic sensitivity, spontaneous firing of deafferented neurons"
+  },
+  {
+   "front": "CRPS type I vs II?",
+   "back": "I: no obvious nerve injury (RSD). II: identifiable nerve injury (causalgia)"
+  },
+  {
+   "front": "CRPS features?",
+   "back": "Burning pain, swelling, periarticular bone loss, distal joint changes, color/temp change"
+  },
+  {
+   "front": "CRPS triggers?",
+   "back": "Fracture, soft-tissue trauma, MI, stroke"
+  },
+  {
+   "front": "Early CRPS rapid relief?",
+   "back": "Sympathetic block"
+  },
+  {
+   "front": "COX inhibitors best for?",
+   "back": "Mild–moderate headache and musculoskeletal pain"
+  },
+  {
+   "front": "Which COX inhibitor lacks anti-inflammatory action?",
+   "back": "Acetaminophen"
+  },
+  {
+   "front": "Dose-limiting NSAID side effect?",
+   "back": "Gastric irritation (worst with aspirin)"
+  },
+  {
+   "front": "Avoid NSAIDs in?",
+   "back": "Volume contraction (diuretics, hypovolemia), renal risk"
+  },
+  {
+   "front": "Acetaminophen and platelets?",
+   "back": "No effect"
+  },
+  {
+   "front": "Parenteral NSAIDs for acute severe pain?",
+   "back": "Ketorolac, diclofenac"
+  },
+  {
+   "front": "COX-2 selective vs nonselective?",
+   "back": "Less GI irritation; same nephrotoxicity; no coagulation effect"
+  },
+  {
+   "front": "Why COX-2 inhibitors useful postop?",
+   "back": "Don't impair platelet clotting"
+  },
+  {
+   "front": "NSAID class cardiovascular risk?",
+   "back": "↑CV death, MI, stroke, HF, thromboembolism (not aspirin)"
+  },
+  {
+   "front": "NSAIDs contraindicated when?",
+   "back": "Immediately after CABG"
+  },
+  {
+   "front": "NSAID with least CV risk?",
+   "back": "Naproxen (somewhat more GI bleeding)"
+  },
+  {
+   "front": "Most common opioid side effects?",
+   "back": "Nausea, vomiting, pruritus, sedation, constipation"
+  },
+  {
+   "front": "Main opioid receptor for analgesics?",
+   "back": "μ"
+  },
+  {
+   "front": "Meperidine toxic metabolite?",
+   "back": "Normeperidine — seizures not reversed by naloxone"
+  },
+  {
+   "front": "Normeperidine accumulation risk?",
+   "back": ">1 g/day meperidine; renal failure"
+  },
+  {
+   "front": "Opioid respiratory depression signs?",
+   "back": "↓Respiratory rate + sedation; ↓SpO₂ is critical"
+  },
+  {
+   "front": "Drug class to avoid with opioids?",
+   "back": "Benzodiazepines (synergistic respiratory depression)"
+  },
+  {
+   "front": "Most common error in opioid management of severe pain?",
+   "back": "Inadequate dose"
+  },
+  {
+   "front": "No sedation at peak and pain persists?",
+   "back": "Repeat the initial dose"
+  },
+  {
+   "front": "Before starting PCA in severe pain?",
+   "back": "Give a loading dose"
+  },
+  {
+   "front": "Typical PCA bolus doses?",
+   "back": "Morphine 1 mg; hydromorphone 0.2 mg; fentanyl 10 μg"
+  },
+  {
+   "front": "Typical PCA lockout?",
+   "back": "10 min"
+  },
+  {
+   "front": "PCA basal infusion?",
+   "back": "↑Respiratory depression, no ↑efficacy"
+  },
+  {
+   "front": "Intrathecal vs IV morphine dose?",
+   "back": "0.1–0.3 mg vs 5–10 mg"
+  },
+  {
+   "front": "Transdermal opioid patch durations?",
+   "back": "Fentanyl 72 h; buprenorphine 7 days"
+  },
+  {
+   "front": "Alvimopan use?",
+   "back": "Shortens postop ileus (oral, gut-restricted)"
+  },
+  {
+   "front": "Methylnaltrexone use?",
+   "back": "Opioid-induced constipation in chronic users (SC)"
+  },
+  {
+   "front": "Risk of fixed opioid–acetaminophen combinations?",
+   "back": "Hepatotoxicity with dose escalation"
+  },
+  {
+   "front": "Most common emotional disturbance in chronic pain?",
+   "back": "Depression"
+  },
+  {
+   "front": "Clues to emotional contribution to chronic pain?",
+   "back": "Multiple unrelated sites, childhood pain, onset with trauma, abuse, substance abuse"
+  },
+  {
+   "front": "Myofascial trigger point diagnosis?",
+   "back": "Firm bands; relief with local anesthetic injection"
+  },
+  {
+   "front": "Sympathetic involvement signs?",
+   "back": "Diffuse swelling, skin color/temperature change, hypersensitivity"
+  },
+  {
+   "front": "When to address emotional factors in chronic pain?",
+   "back": "Together with somatic factors, before therapy"
+  },
+  {
+   "front": "Chronic pain treatment goals?",
+   "back": "Specific, realistic functional goals (sleep, shopping, work)"
+  },
+  {
+   "front": "Before spinal cord stimulation or invasive procedures?",
+   "back": "Multidisciplinary pain clinic referral"
+  },
+  {
+   "front": "TCAs preferred for pain?",
+   "back": "Nortriptyline, desipramine"
+  },
+  {
+   "front": "TCA analgesia vs antidepressant effect?",
+   "back": "Lower dose, faster onset; works without depression"
+  },
+  {
+   "front": "Conditions responsive to TCAs (controlled analgesia)?",
+   "back": "PHN, diabetic neuropathy, fibromyalgia, tension and migraine headache"
+  },
+  {
+   "front": "SSRIs for pain?",
+   "back": "Much less effective than TCAs"
+  },
+  {
+   "front": "SNRIs for pain?",
+   "back": "Venlafaxine, duloxetine — TCA-like efficacy, better tolerated"
+  },
+  {
+   "front": "TCA with highest anticholinergic potency?",
+   "back": "Amitriptyline"
+  },
+  {
+   "front": "Trigeminal neuralgia drugs first shown effective?",
+   "back": "Carbamazepine, phenytoin"
+  },
+  {
+   "front": "α2δ ligands for neuropathic pain?",
+   "back": "Gabapentin, pregabalin"
+  },
+  {
+   "front": "Carbamazepine serious AEs?",
+   "back": "Rare aplastic anemia, hepatotoxicity"
+  },
+  {
+   "front": "Pregabalin AEs?",
+   "back": "Dry mouth, edema (dizziness)"
+  },
+  {
+   "front": "Methadone initiation limits?",
+   "back": "Don't start >40 mg/day; escalate no more than every 3 days"
+  },
+  {
+   "front": "Why is methadone risky?",
+   "back": "Respiratory depression/sedation outlast analgesia (long half-life)"
+  },
+  {
+   "front": "Cannabinoids for pain?",
+   "back": "Modest analgesia; ↓unpleasantness; ↓chemo nausea"
+  },
+  {
+   "front": "Opioid-induced hyperalgesia?",
+   "back": "Long-term opioids worsening pain"
+  },
+  {
+   "front": "Mixed agonist-antagonist opioids?",
+   "back": "Butorphanol, buprenorphine — precipitate withdrawal if dependent"
+  },
+  {
+   "front": "Extended-release opioids first-line?",
+   "back": "No — for patients already on opioids"
+  },
+  {
+   "front": "Episodic severe pain — long- or short-acting opioid?",
+   "back": "Short-acting"
+  },
+  {
+   "front": "Opioid side effect to treat expectantly?",
+   "back": "Constipation (virtually universal)"
+  },
+  {
+   "front": "PDMP purpose?",
+   "back": "Detect prescriptions from multiple providers"
+  },
+  {
+   "front": "Urine drug screens on chronic opioids?",
+   "back": "Required if high risk/aberrant behavior; consider for all"
+  },
+  {
+   "front": "CDC: reassess after starting opioids within?",
+   "back": "1–4 weeks"
+  },
+  {
+   "front": "CDC: initial opioid choice?",
+   "back": "Short-acting, lowest labeled dose"
+  },
+  {
+   "front": "CDC: continue opioids only if?",
+   "back": "Clinically meaningful improvement in pain and function"
+  },
+  {
+   "front": "CDC: action at ≥50 MME/day?",
+   "back": "More frequent follow-up; consider naloxone"
+  },
+  {
+   "front": "CDC: ≥90 MME/day?",
+   "back": "Avoid or carefully justify; consider specialist"
+  },
+  {
+   "front": "Oxycodone equivalents of 50 and 90 MME?",
+   "back": "≥33 mg and ≥60 mg/day"
+  },
+  {
+   "front": "Pain/function scale in CDC checklist?",
+   "back": "PEG (Pain, Enjoyment, General Activity)"
+  },
+  {
+   "front": "Neuropathic pain first-line drugs?",
+   "back": "Gabapentin/pregabalin or nortriptyline/desipramine/duloxetine/venlafaxine"
+  },
+  {
+   "front": "Neuropathic pain first-line in elderly/high mental demand?",
+   "back": "SNRIs (least sedating)"
+  },
+  {
+   "front": "Place of opioids in neuropathic pain?",
+   "back": "Second- or third-line"
+  },
+  {
+   "front": "Tramadol and tapentadol?",
+   "back": "Mixed opioid + NE reuptake inhibition"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 48-year-old man has a subphrenic abscess irritating the central diaphragm. He reports pain at the top of his right shoulder, and the shoulder exam is normal. What explains the location of his pain?",
+   "options": [
+    "Visceral and cutaneous afferents converge on the same C3–C4 dorsal horn neurons",
+    "Direct spread of inflammation to the shoulder joint",
+    "Activation of Aβ fibers in the shoulder skin",
+    "Peripheral sensitization of shoulder nociceptors",
+    "Ipsilateral spinothalamic tract activation"
+   ],
+   "answer": 0,
+   "explain": "Afferents from the central diaphragm come from the C3–C4 dorsal root ganglia, which also supply shoulder and lower neck skin. Convergence on the same spinal neurons causes the pain to be referred to the shoulder. (B: Shoulder is normal.) (C: Aβ fibers carry touch.) (D: No shoulder inflammation.) (E: Spinothalamic tract is contralateral.) Source: Ch 0014, The Spinal Cord and Referred Pain; Fig. 14-3"
+  },
+  {
+   "q": "A 25-year-old woman with a bad sunburn says a warm shower and a gentle pat on the back are very painful. What is this phenomenon called?",
+   "options": [
+    "Hyperpathia",
+    "Allodynia",
+    "Referred pain",
+    "Nocebo effect",
+    "Hypoalgesia"
+   ],
+   "answer": 1,
+   "explain": "After sensitization, normally innocuous stimuli produce pain; this is allodynia. Sunburn is the chapter's example. (A: Exaggerated pain to repeated mild stimuli, characteristic of neuropathic pain.) (C: Mislocalization.) (D: Expectation-induced pain.) (E: Opposite.) Source: Ch 0014, Sensitization"
+  },
+  {
+   "q": "A 50-year-old woman develops burning pain in her hand 2 weeks after a distal radius fracture. The hand is swollen, with color and temperature changes, and there is no identifiable nerve injury. Early in this condition, which intervention can rapidly relieve the pain?",
+   "options": [
+    "Oral morphine",
+    "Surgical nerve exploration",
+    "Physical therapy alone",
+    "Oral naproxen",
+    "Local anesthetic block of the sympathetic supply to the limb"
+   ],
+   "answer": 4,
+   "explain": "This is CRPS type I (no obvious nerve injury). When acute, its pain and inflammatory signs can be rapidly relieved by blocking the sympathetic nervous system. (A: Not the specific treatment.) (B: No nerve injury.) (C: Not rapid relief.) (D: Not the specific treatment.) Source: Ch 0014, Sympathetically Maintained Pain"
+  },
+  {
+   "q": "A 74-year-old man has had burning pain over a left thoracic dermatome since shingles 4 months ago. The lightest touch of his shirt causes exquisite pain. What treatment gives immediate relief without systemic side effects?",
+   "options": [
+    "Oral amitriptyline",
+    "Oral oxycodone",
+    "Intravenous lidocaine infusion",
+    "Topical 5% lidocaine patch",
+    "Oral mexiletine"
+   ],
+   "answer": 3,
+   "explain": "In postherpetic neuralgia with significant cutaneous hypersensitivity (allodynia), the 5% lidocaine patch provides immediate relief without side effects. (A: Systemic side effects; slower.) (B: Second/third line.) (C: Transient relief.) (E: Poorly tolerated.) Source: Ch 0014, Treatment of Neuropathic Pain"
+  },
+  {
+   "q": "A 60-year-old man with end-stage renal disease receives repeated doses of meperidine after surgery. He becomes tremulous and has a generalized seizure that does not respond to naloxone. What is the most likely cause?",
+   "options": [
+    "Opioid-induced respiratory depression",
+    "Serotonin syndrome",
+    "Accumulation of normeperidine",
+    "Opioid withdrawal",
+    "Hypoglycemia"
+   ],
+   "answer": 2,
+   "explain": "Normeperidine, a meperidine metabolite, accumulates at high doses and in renal failure. It causes hyperexcitability and seizures that naloxone does not reverse. (A: Would respond to naloxone.) (B: Not described.) (D: He is receiving opioids.) (E: Not suggested.) Source: Ch 0014, Opioid Analgesics"
+  },
+  {
+   "q": "A 55-year-old woman needs an anti-inflammatory analgesic after a hip replacement. Compared with nonselective COX inhibitors, what is the main advantage of a COX-2-selective drug in the postoperative setting?",
+   "options": [
+    "No effect on blood coagulation",
+    "Lower cardiovascular risk",
+    "Lower nephrotoxicity risk",
+    "Greater analgesic potency",
+    "No risk of hypertension"
+   ],
+   "answer": 0,
+   "explain": "COX-2-selective drugs don't affect coagulation. Nonselective COX inhibitors (especially aspirin) are usually contraindicated postoperatively because of bleeding at the operative site. (B: COX-2 inhibitors increase CV risk.) (C: Nephrotoxicity is not lower.) (D: Similar potency.) (E: NSAIDs can raise BP.) Source: Ch 0014, Aspirin, Acetaminophen, and NSAIDs"
+  },
+  {
+   "q": "A 40-year-old man is in severe pain in the recovery room after abdominal surgery. A morphine PCA is started with 1-mg demand doses and a 10-minute lockout. An hour later he still rates his pain 9/10 and is fully alert. What is the most appropriate next step?",
+   "options": [
+    "Add a continuous basal infusion",
+    "Give a loading dose to bring the pain under control",
+    "Shorten the lockout to 2 minutes",
+    "Add lorazepam for anxiety",
+    "Switch to oral oxycodone"
+   ],
+   "answer": 1,
+   "explain": "PCA delivers small repeated doses. Severe pain must first be controlled with a loading dose before relying on the PCA. (A: Basal infusion increases respiratory depression without improving efficacy.) (C: Not the principle.) (D: Benzodiazepines add respiratory depression.) (E: Oral relief is slower.) Source: Ch 0014, Opioid Analgesics"
+  },
+  {
+   "q": "A 66-year-old man on long-term opioids for metastatic cancer pain has severe constipation despite laxatives. Which agent relieves it without reversing analgesia?",
+   "options": [
+    "Naloxone IV",
+    "Naltrexone orally",
+    "Buprenorphine",
+    "Docusate alone",
+    "Subcutaneous methylnaltrexone"
+   ],
+   "answer": 4,
+   "explain": "Methylnaltrexone (SC) acts on peripheral μ-receptors with virtually no CNS penetration. It relieves opioid-induced constipation in chronic opioid users without reversing analgesia. (A: Reverses analgesia.) (B: Central antagonist.) (C: May precipitate withdrawal.) (D: Not specific.) Source: Ch 0014, Opioid Analgesics; Chronic Opioid Medication"
+  },
+  {
+   "q": "A 68-year-old accountant with painful diabetic neuropathy needs a first-line drug that won't impair her mental performance at work. Which is the best choice?",
+   "options": [
+    "Amitriptyline",
+    "Oxycodone",
+    "Gabapentin",
+    "Duloxetine",
+    "Mexiletine"
+   ],
+   "answer": 3,
+   "explain": "Anticonvulsants and TCAs are sedating. SNRIs such as duloxetine cause much less sedation, so they should be first-line in the elderly or in patients whose work requires high-level mental activity. (A: Sedating, highly anticholinergic.) (B: Second/third line.) (C: Sedation is common at analgesic doses.) (E: Poorly tolerated, less effective.) Source: Ch 0014, Treatment of Neuropathic Pain"
+  },
+  {
+   "q": "A 62-year-old woman has brief, electric shock-like stabs of pain in her right cheek, triggered by chewing. Which drug class was first shown to relieve this type of pain?",
+   "options": [
+    "Anticonvulsants such as carbamazepine",
+    "SSRIs",
+    "NSAIDs",
+    "Opioids",
+    "Cannabinoids"
+   ],
+   "answer": 0,
+   "explain": "Phenytoin and carbamazepine were first shown to relieve the brief, shooting, electric shock-like pain of trigeminal neuralgia. Anticonvulsants help especially with lancinating pain. (B: Much less effective for pain.) (C: Not for neuropathic pain.) (D: Not the drug class first shown.) (E: Modest analgesia.) Source: Ch 0014, Anticonvulsants and Antiarrhythmics"
+  },
+  {
+   "q": "A 45-year-old man on high-dose oxycodone for chronic back pain is given butorphanol in the ED for a kidney stone. Soon after, he has worse pain, yawning, sweating and piloerection. What explains this?",
+   "options": [
+    "Normeperidine toxicity",
+    "Serotonin syndrome",
+    "Precipitated opioid withdrawal from a mixed agonist-antagonist",
+    "Opioid-induced hyperalgesia",
+    "Allergic reaction"
+   ],
+   "answer": 2,
+   "explain": "Butorphanol and buprenorphine have mixed agonist-antagonist properties. They may worsen pain by inducing an abstinence syndrome in physically dependent patients. (A: Meperidine metabolite.) (B: Not consistent.) (D: Chronic process.) (E: Not consistent.) Source: Ch 0014, Chronic Opioid Medication"
+  },
+  {
+   "q": "A 52-year-old man with chronic noncancer back pain takes oxycodone 40 mg/day. Per the CDC checklist, what should his physician do?",
+   "options": [
+    "Stop opioids immediately",
+    "Increase to ≥90 MME/day for better control",
+    "Switch to an extended-release opioid as first-line",
+    "Continue with no change in monitoring",
+    "Increase the frequency of follow-up and consider offering naloxone"
+   ],
+   "answer": 4,
+   "explain": "Oxycodone ≥33 mg/day is ≥50 MME/day: increase follow-up frequency and consider offering naloxone. Avoid ≥90 MME/day (≥60 mg oxycodone). (A: Not indicated by dose alone.) (B: Avoid ≥90 MME.) (C: ER opioids are not first-line.) (D: Monitoring should increase.) Source: Ch 0014, Table 14-4"
+  },
+  {
+   "q": "A 58-year-old woman on long-term hydromorphone for chronic pain asks her physician to add alprazolam for anxiety. What is the main concern with this combination?",
+   "options": [
+    "Opioid-induced hyperalgesia",
+    "Synergistic respiratory depression",
+    "Serotonin syndrome",
+    "Precipitated withdrawal",
+    "Hepatotoxicity"
+   ],
+   "answer": 1,
+   "explain": "Synergistic respiratory depression is common with other CNS depressants. Benzodiazepine co-administration should be avoided, especially in outpatient pain management. (A: Separate phenomenon.) (C: Not this combination.) (D: Both aren't antagonists.) (E: Not this combination.) Source: Ch 0014, Opioid Analgesics"
+  },
+  {
+   "q": "A 50-year-old man takes hydrocodone–acetaminophen for chronic pain. As tolerance develops, he has been taking more and more tablets. What is the most important risk from his dose escalation?",
+   "options": [
+    "Peptic ulcer from acetaminophen",
+    "Nephrotoxicity from hydrocodone",
+    "Seizures from a toxic metabolite",
+    "Acetaminophen hepatotoxicity",
+    "Platelet dysfunction"
+   ],
+   "answer": 3,
+   "explain": "With fixed-ratio opioid–acetaminophen combinations, dose escalation for pain or tolerance can lead to hepatotoxic acetaminophen intake. Acetaminophen remains a significant cause of liver failure. (A: Acetaminophen rarely irritates the stomach.) (B: Not described.) (C: Meperidine.) (E: Acetaminophen doesn't affect platelets.) Source: Ch 0014, Opioid and COX Inhibitor Combinations"
   }
  ]
 },
@@ -2029,6 +3459,464 @@ const HARRISON_TOPICS = [
    ],
    "answer": 4,
    "explain": "Concomitant opioids and benzodiazepines should be avoided because of the increased risk of respiratory depression. Nonbenzodiazepine muscle relaxants are among the recommended agents. (A: Continuing the combination is unsafe.) (B: Evidence for gabapentinoids is insufficient.) (C: Opioids should be used at the lowest effective dose for the shortest time.) (D: Acetaminophen is no longer first line for back pain.) Source: Ch 0018, Pharmacotherapy"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0019-neck-pain",
+ "name": "Neck Pain (Harrison Ch 19)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 19: Neck Pain.",
+ "chapter": "Neurology",
+ "flashcards": [
+  {
+   "front": "Neck pain rank as cause of US disability?",
+   "back": "4th"
+  },
+  {
+   "front": "Lifetime prevalence of neck pain?",
+   "back": "~50%"
+  },
+  {
+   "front": "Occupational risk factors for neck pain?",
+   "back": "Low job satisfaction, poor work support"
+  },
+  {
+   "front": "Myelopathy history questions?",
+   "back": "Hand clumsiness, handwriting change, trouble with buttons, unsteady gait, incontinence"
+  },
+  {
+   "front": "Share of cervical rotation/flexion from C1–C2?",
+   "back": "~50%"
+  },
+  {
+   "front": "Spurling's maneuver?",
+   "back": "Lateral flexion + rotation + axial compression → reproduces radicular arm pain"
+  },
+  {
+   "front": "Lhermitte's sign?",
+   "back": "Neck flexion → electric pain down spine/limbs (cord pathology)"
+  },
+  {
+   "front": "Hoffmann's sign?",
+   "back": "Flick middle fingertip → thumb/index flex and adduct (UMN)"
+  },
+  {
+   "front": "Ankle clonus threshold for UMN sign?",
+   "back": ">3 beats"
+  },
+  {
+   "front": "Failed tandem gait in neck pain suggests?",
+   "back": "Spinal cord compression"
+  },
+  {
+   "front": "C5 radiculopathy?",
+   "back": "Deltoid/rhomboid/infraspinatus weakness; lateral deltoid numbness; biceps reflex"
+  },
+  {
+   "front": "C6 radiculopathy?",
+   "back": "Biceps weakness and reflex; thumb/index numbness; lateral forearm pain"
+  },
+  {
+   "front": "C7 radiculopathy?",
+   "back": "Triceps weakness and reflex; middle finger numbness"
+  },
+  {
+   "front": "C8 radiculopathy?",
+   "back": "Finger flexor reflex; little finger/medial hand numbness; intrinsic weakness"
+  },
+  {
+   "front": "T1 radiculopathy sensory area?",
+   "back": "Axilla, medial arm, anteromedial forearm"
+  },
+  {
+   "front": "Most commonly affected cervical root?",
+   "back": "C7, then C6"
+  },
+  {
+   "front": "Roots causing neck pain only?",
+   "back": "C4 or higher"
+  },
+  {
+   "front": "Neck pain exam red flags?",
+   "back": "Fever, neck stiffness, severe tenderness, torticollis, weakness, UMN signs, gait instability"
+  },
+  {
+   "front": "Neck pain history red flags?",
+   "back": "Cancer, substance abuse, inflammatory arthritis, trauma, weight loss, incontinence, saddle anesthesia"
+  },
+  {
+   "front": "C-spine x-ray views?",
+   "back": "AP, lateral, flexion-extension"
+  },
+  {
+   "front": "CT role in neck pain?",
+   "back": "Fractures, hardware; poor for cord/disks"
+  },
+  {
+   "front": "Gold-standard neck imaging for soft tissues?",
+   "back": "MRI"
+  },
+  {
+   "front": "MRI indications in neck pain?",
+   "back": "Radiculopathy, myelopathy, neuro deficits, suspected cancer/infection"
+  },
+  {
+   "front": "Caution with neck MRI?",
+   "back": "Frequent abnormalities in asymptomatic people"
+  },
+  {
+   "front": "Imaging if MRI contraindicated?",
+   "back": "CT myelography"
+  },
+  {
+   "front": "When are EMG/NCS useful in neck pain?",
+   "back": "Symptoms don't match MRI; distinguish root vs plexus vs nerve"
+  },
+  {
+   "front": "Causes of cervical radiculopathy?",
+   "back": "Foraminal narrowing ~70%; disk herniation ~25%"
+  },
+  {
+   "front": "Degenerative cervical myelopathy causes?",
+   "back": "Spondylosis, OPLL, disk disease, ossified ligamentum flavum"
+  },
+  {
+   "front": "Early signs of cervical myelopathy?",
+   "back": "Paresthesias, ↓hand dexterity, clumsiness"
+  },
+  {
+   "front": "Diagnostic delay in cervical myelopathy?",
+   "back": "Up to 2 years"
+  },
+  {
+   "front": "Why diagnose cervical myelopathy early?",
+   "back": "Early surgery → better outcomes"
+  },
+  {
+   "front": "Most common extradural spinal tumor?",
+   "back": "Metastases"
+  },
+  {
+   "front": "Metastatic neck pain features?",
+   "back": "Unrelieved by rest, worse at night"
+  },
+  {
+   "front": "Cervical osteomyelitis fever?",
+   "back": "Often absent → delayed diagnosis"
+  },
+  {
+   "front": "Cervical epidural abscess management?",
+   "back": "Often urgent surgery"
+  },
+  {
+   "front": "Sudden neck pain + headache — vascular cause?",
+   "back": "Vertebral or carotid dissection"
+  },
+  {
+   "front": "Epidural hematoma vs stroke clue?",
+   "back": "Neck pain worse with spinous process palpation"
+  },
+  {
+   "front": "Chiari I neck pain feature?",
+   "back": "Worse with cough"
+  },
+  {
+   "front": "RA cervical complication in ~50%?",
+   "back": "Atlantoaxial subluxation"
+  },
+  {
+   "front": "Crowned dens syndrome?",
+   "back": "CPPD deposition around dens → severe neck pain/stiffness"
+  },
+  {
+   "front": "Ankylosing spondylitis pain pattern?",
+   "back": "Worse with rest/inactivity"
+  },
+  {
+   "front": "Whiplash mechanism?",
+   "back": "Facet joint injury (MVC)"
+  },
+  {
+   "front": "Whiplash persistent pain at 1 year?",
+   "back": "~50%"
+  },
+  {
+   "front": "Myofascial pain hallmark?",
+   "back": "Trigger points — nodules in taut muscle bands"
+  },
+  {
+   "front": "Acute neck pain treatment?",
+   "back": "NSAIDs/acetaminophen, heat/cold, education; no imaging"
+  },
+  {
+   "front": "Nighttime muscle relaxant for neck spasm?",
+   "back": "Cyclobenzaprine 5–10 mg"
+  },
+  {
+   "front": "Chronic neck pain best evidence?",
+   "back": "Supervised exercise"
+  },
+  {
+   "front": "Spinal manipulation for neck pain?",
+   "back": "Not shown effective; risk of injury"
+  },
+  {
+   "front": "Facet-mediated chronic neck pain?",
+   "back": "Fluoroscopic radiofrequency ablation"
+  },
+  {
+   "front": "Cervical epidural steroid risks?",
+   "back": "Vertebral artery dissection, dural puncture, cord injury, embolism"
+  },
+  {
+   "front": "Collars in radiculopathy?",
+   "back": "Soft modestly helpful; hard poorly tolerated"
+  },
+  {
+   "front": "Cervical disk surgery indications?",
+   "back": "Progressive motor deficit, refractory limiting pain, cord compression"
+  },
+  {
+   "front": "Adjacent-segment disease after fusion?",
+   "back": "~3%/year; 26%/decade"
+  },
+  {
+   "front": "Thoracic outlet contents?",
+   "back": "First rib, subclavian artery/vein, brachial plexus, clavicle, lung apex"
+  },
+  {
+   "front": "True neurogenic TOS?",
+   "back": "Band from elongated C7 transverse process → C8/T1; hand wasting, ↓palmar 5th finger sensation"
+  },
+  {
+   "front": "Neurogenic TOS surgery result?",
+   "back": "Halts progression; wasting usually doesn't improve"
+  },
+  {
+   "front": "Arterial TOS?",
+   "back": "Cervical rib → subclavian stenosis/dilatation, emboli, ↓arm BP; no neuro signs"
+  },
+  {
+   "front": "Arterial TOS diagnosis?",
+   "back": "Ultrasound"
+  },
+  {
+   "front": "Venous TOS test of choice?",
+   "back": "Venography"
+  },
+  {
+   "front": "Most common TOS category?",
+   "back": "Disputed TOS (95%)"
+  },
+  {
+   "front": "Brachial plexus vs cervical pain clue?",
+   "back": "Plexus pain starts distally (shoulder girdle/upper arm)"
+  },
+  {
+   "front": "Neoplastic lower trunk plexopathy?",
+   "back": "Painful; 4th–5th finger numbness; intrinsic hand weakness"
+  },
+  {
+   "front": "Delayed radiation plexopathy?",
+   "back": "Upper trunk/lateral cord; less pain"
+  },
+  {
+   "front": "Shoulder pain + Horner syndrome?",
+   "back": "Pancoast tumor"
+  },
+  {
+   "front": "Acute brachial neuritis?",
+   "back": "Acute severe shoulder pain → days later proximal weakness; post infection/vaccine/surgery"
+  },
+  {
+   "front": "Brachial neuritis winged scapula nerve?",
+   "back": "Long thoracic"
+  },
+  {
+   "front": "Brachial neuritis prognosis?",
+   "back": "Recovery up to years; most full"
+  },
+  {
+   "front": "Nerve lesions mimicking C7 and C8?",
+   "back": "Radial (C7), ulnar (C8)"
+  },
+  {
+   "front": "Mechanical shoulder pain features?",
+   "back": "Worse at night, local tenderness, worse with passive abduction/IR/extension"
+  },
+  {
+   "front": "Excluding shoulder pathology on exam?",
+   "back": "Full passive ROM without pain"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 48-year-old man has neck pain radiating down the back of his arm to the dorsal forearm and hand. Exam shows triceps weakness, a reduced triceps reflex and numbness of the middle finger. Which nerve root is most likely affected?",
+   "options": [
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "T1"
+   ],
+   "answer": 2,
+   "explain": "C7: triceps reflex, middle finger sensation, triceps and wrist/finger extensor weakness, pain in the posterior arm and dorsal forearm/hand. C7 is the most frequently affected root. (A: Deltoid, lateral deltoid sensation.) (B: Biceps, thumb/index.) (D: Finger flexors, little finger.) (E: Axilla, medial arm.) Source: Ch 0019, Table 19-1"
+  },
+  {
+   "q": "A 52-year-old woman has neck pain radiating to the lateral forearm, thumb and index finger. Elbow flexion in supination is weak, and the biceps reflex is reduced. Which nerve root is most likely affected?",
+   "options": [
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "T1"
+   ],
+   "answer": 1,
+   "explain": "C6: biceps reflex, palmar thumb/index sensation, biceps weakness (elbow flexion in supination), lateral forearm and thumb/index pain. (A: Deltoid, rhomboids, lateral arm.) (C: Triceps, middle finger.) (D: Little finger.) (E: Axilla.) Source: Ch 0019, Table 19-1"
+  },
+  {
+   "q": "A 45-year-old man has neck pain with arm paresthesias. The examiner passively flexes and rotates his neck to the side, then presses down on the top of his head, which reproduces pain radiating down his arm. Which test was performed?",
+   "options": [
+    "Spurling's maneuver",
+    "Lhermitte's sign",
+    "Hoffmann's test",
+    "Tandem gait",
+    "Babinski sign"
+   ],
+   "answer": 0,
+   "explain": "Spurling's maneuver (passive lateral flexion and rotation with axial compression) is positive when it reproduces upper-limb radicular symptoms. (B: Neck flexion causing electric pain down the spine.) (C: Flicking the middle fingertip.) (D: Tests proprioception and gait.) (E: Plantar reflex.) Source: Ch 0019, Approach to the Patient"
+  },
+  {
+   "q": "A 67-year-old man has chronic neck pain. Over the past year he has had trouble fastening buttons and his handwriting has worsened. Flicking his middle fingertip makes his thumb and index finger flex, and he cannot walk heel-to-toe. What is the most appropriate next step?",
+   "options": [
+    "Physical therapy and NSAIDs only",
+    "EMG and nerve conduction studies only",
+    "Reassurance and follow-up in 6 months",
+    "MRI of the cervical spine",
+    "Spinal manipulation"
+   ],
+   "answer": 3,
+   "explain": "Hand clumsiness, a positive Hoffmann sign and failed tandem gait suggest degenerative cervical myelopathy. MRI is indicated for myelopathy, and early diagnosis and surgery improve outcomes. (A: Delays diagnosis.) (B: Doesn't image the cord.) (C: Diagnostic delay worsens outcomes.) (E: Not effective; risk of injury.) Source: Ch 0019, Degenerative; Testing"
+  },
+  {
+   "q": "A 34-year-old office worker has had neck pain and stiffness for 4 days after sleeping awkwardly. She has no trauma, fever, weight loss or neurologic symptoms, and her neurologic exam is normal. What is the most appropriate management?",
+   "options": [
+    "Cervical spine MRI",
+    "Cervical spine CT",
+    "Hard cervical collar for 6 weeks",
+    "Epidural steroid injection",
+    "NSAIDs or acetaminophen, heat or cold, and education about the favorable natural history"
+   ],
+   "answer": 4,
+   "explain": "Acute neck pain without red flags usually improves on its own. Treat with NSAIDs, acetaminophen and heat or cold, and explain the favorable natural history to avoid unnecessary imaging. (A: No indication.) (B: No indication.) (C: Hard collars are poorly tolerated.) (D: For radicular pain.) Source: Ch 0019, Neck Pain Without Radiculopathy"
+  },
+  {
+   "q": "A 50-year-old man with C6 radiculopathy from a disk herniation has been treated with NSAIDs and exercise for 6 weeks. Which finding is an indication for surgery?",
+   "options": [
+    "Progressive motor weakness in the C6 distribution",
+    "Persistent mild neck stiffness",
+    "MRI showing degenerative disks at several levels",
+    "Pain that has improved by 50%",
+    "Occipital headache"
+   ],
+   "answer": 0,
+   "explain": "Indications for cervical disk surgery: progressive motor deficit from root compression, functionally limiting pain refractory to conservative care, or spinal cord compression. (B: Not an indication.) (C: Common in asymptomatic people.) (D: Improving.) (E: Not an indication.) Source: Ch 0019, Neck Pain With Radiculopathy"
+  },
+  {
+   "q": "A 28-year-old woman has painless wasting of the intrinsic hand muscles and reduced sensation on the palmar aspect of her fifth finger. A cervical x-ray shows an elongated C7 transverse process. EMG and nerve conduction studies confirm the diagnosis. What can surgical resection of the anomalous band be expected to achieve?",
+   "options": [
+    "Complete recovery of the hand wasting",
+    "Relief of arm swelling",
+    "Halting progression of weakness, though existing wasting usually does not improve",
+    "Restoration of radial pulse",
+    "No benefit; surgery is contraindicated"
+   ],
+   "answer": 2,
+   "explain": "True neurogenic TOS (lower trunk/C8–T1 compressed by a band from an elongated C7 transverse process) is treated by resecting the band. This halts insidious progression, but intrinsic hand wasting typically does not improve. (A: Wasting usually persists.) (B: Venous TOS.) (D: Arterial TOS.) (E: Resection is the treatment.) Source: Ch 0019, Thoracic Outlet Syndromes"
+  },
+  {
+   "q": "A 30-year-old man has a cold, painful right hand with digital emboli. His BP is lower in the right arm, and his neurologic exam is normal. X-ray shows a cervical rib. Which test confirms the diagnosis noninvasively?",
+   "options": [
+    "EMG and nerve conduction studies",
+    "Venography",
+    "Cervical MRI",
+    "Ultrasound",
+    "CT myelography"
+   ],
+   "answer": 3,
+   "explain": "Arterial TOS (subclavian compression by a cervical rib, with reduced BP and emboli but no neurologic signs) is confirmed noninvasively by ultrasound. (A: Neurogenic TOS.) (B: Venous TOS.) (C: Not the test.) (E: Not the test.) Source: Ch 0019, Thoracic Outlet Syndromes"
+  },
+  {
+   "q": "A 62-year-old smoker has severe right shoulder and supraclavicular pain radiating down the arm, numbness of the fourth and fifth fingers, weak intrinsic hand muscles, ptosis and miosis on the right. What is the most likely diagnosis?",
+   "options": [
+    "C7 radiculopathy from disk herniation",
+    "Acute brachial neuritis",
+    "Rotator cuff tear",
+    "Disputed thoracic outlet syndrome",
+    "Pancoast tumor invading the brachial plexus"
+   ],
+   "answer": 4,
+   "explain": "Lower trunk brachial plexus infiltration causes shoulder/supraclavicular pain, 4th–5th finger numbness and intrinsic hand weakness. Concurrent Horner syndrome suggests a Pancoast tumor. (A: No Horner syndrome; different distribution.) (B: Upper plexus, proximal weakness.) (C: No neurologic signs.) (D: No specific findings.) Source: Ch 0019, Brachial Plexus and Nerves"
+  },
+  {
+   "q": "A 40-year-old man develops sudden severe right shoulder and scapular pain 1 week after a vaccination. Over the next few days the pain eases, but he develops weakness of shoulder girdle muscles and a winged scapula. What is the most likely diagnosis?",
+   "options": [
+    "C5 radiculopathy",
+    "Acute brachial neuritis",
+    "Neurogenic thoracic outlet syndrome",
+    "Delayed radiation plexopathy",
+    "Frozen shoulder"
+   ],
+   "answer": 1,
+   "explain": "Acute brachial neuritis: acute severe shoulder/scapular pain followed over days by proximal weakness. It may follow infection, vaccination or surgery, and long thoracic nerve involvement causes winging. (A: Pain and weakness don't follow this sequence.) (C: Painless distal wasting.) (D: Needs prior radiation.) (E: No weakness.) Source: Ch 0019, Brachial Plexus and Nerves"
+  },
+  {
+   "q": "A 58-year-old woman with long-standing rheumatoid arthritis has worsening neck pain. Which cervical spine complication affects about half of patients with RA?",
+   "options": [
+    "Atlantoaxial subluxation",
+    "Crowned dens syndrome",
+    "Ossification of the posterior longitudinal ligament",
+    "Epidural abscess",
+    "Chiari malformation"
+   ],
+   "answer": 0,
+   "explain": "RA commonly causes neck pain from cervical instability. About 50% have atlantoaxial subluxation, which may cause neurologic deterioration. (B: CPPD.) (C: Degenerative.) (D: Infection.) (E: Congenital.) Source: Ch 0019, Autoimmune/Inflammatory"
+  },
+  {
+   "q": "A 72-year-old man on anticoagulation develops sudden neck pain and left-sided weakness. Stroke is suspected, but palpating his cervical spinous processes markedly worsens his neck pain. What is the most likely diagnosis?",
+   "options": [
+    "Ischemic stroke",
+    "Vertebral artery dissection",
+    "Cervical epidural hematoma",
+    "Meningitis",
+    "Whiplash injury"
+   ],
+   "answer": 2,
+   "explain": "Cervical epidural hematoma causes sudden neck pain with neurologic deficits and can be misdiagnosed as stroke. Pain worsened by palpating the spinous processes is a distinguishing sign. (A: No spinous tenderness.) (B: Neck pain with headache.) (D: Fever and headache.) (E: Needs trauma.) Source: Ch 0019, Vascular"
+  },
+  {
+   "q": "A 35-year-old woman has neck pain after a rear-end collision. She asks about her prognosis. About what proportion of patients with whiplash injury still have neck pain at 1 year?",
+   "options": [
+    "5%",
+    "15%",
+    "30%",
+    "50%",
+    "90%"
+   ],
+   "answer": 3,
+   "explain": "About 50% of patients with whiplash have persistent neck pain at 1 year. Facet joint injury is thought to underlie the syndrome. (A: Too low.) (B: Too low.) (C: Too low.) (E: Too high.) Source: Ch 0019, Traumatic"
+  },
+  {
+   "q": "A 55-year-old man has chronic axial neck pain without neurologic findings. Diagnostic workup localizes the pain to the cervical facet joints, and exercise and medications have failed. Which treatment has been shown to be effective?",
+   "options": [
+    "Spinal manipulation",
+    "Cervical fusion",
+    "Hard cervical collar",
+    "Long-term opioid therapy",
+    "Fluoroscopically guided radiofrequency ablation"
+   ],
+   "answer": 4,
+   "explain": "Neck pain originating from the cervical facet joints can be effectively treated with fluoroscopically guided radiofrequency ablation in carefully selected patients. (A: Not shown effective; risk of injury.) (B: Very limited role without neurologic findings or instability.) (C: Poorly tolerated.) (D: Not the recommendation.) Source: Ch 0019, Neck Pain Without Radiculopathy"
   }
  ]
 },
@@ -3559,6 +5447,742 @@ const HARRISON_TOPICS = [
    ],
    "answer": 0,
    "explain": "Vestibular schwannomas cause slowly progressive unilateral hypofunction that is compensated centrally as it develops, so vertigo is typically absent. (B: The vestibular examination shows a deficient head impulse response toward the affected side.) (C: Vertigo comes from acute asymmetry; bilateral symmetric loss causes imbalance without vertigo.) (D: A unilateral tumor causes unilateral loss (bilateral tumors occur in NF2).) (E: Fixation suppresses peripheral nystagmus; it doesn't explain the lack of vertigo.) Source: Ch 0024, Vestibular Schwannoma"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0025-fatigue",
+ "name": "Fatigue (Harrison Ch 25)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 25: Fatigue.",
+ "chapter": "Neurology",
+ "flashcards": [
+  {
+   "front": "Clinical definition of fatigue?",
+   "back": "Difficulty initiating or maintaining voluntary mental or physical activity"
+  },
+  {
+   "front": "Fatigue vs weakness vs somnolence?",
+   "back": "Weakness: ↓neuromuscular power. Somnolence: sleepiness from disturbed sleep-wake physiology"
+  },
+  {
+   "front": "Prolonged vs chronic fatigue?",
+   "back": "Prolonged >1 month; chronic >6 months"
+  },
+  {
+   "front": "Fatigue point and lifetime prevalence (US)?",
+   "back": "6.7% and 25%"
+  },
+  {
+   "front": "Psychiatric symptoms in unexplained chronic fatigue?",
+   "back": ">3/4 of patients"
+  },
+  {
+   "front": "Fatigue in MS?",
+   "back": "~90%; persists between attacks; doesn't correlate with MRI"
+  },
+  {
+   "front": "Fatigable weakness?",
+   "back": "Objective decline in force with repeated contraction (e.g., MG)"
+  },
+  {
+   "front": "Fatigue + snoring + obesity → test?",
+   "back": "Overnight polysomnography"
+  },
+  {
+   "front": "Fatigue + hair loss, dry skin, cold intolerance, constipation, weight gain?",
+   "back": "Hypothyroidism"
+  },
+  {
+   "front": "Fatigue + hyponatremia, hyperkalemia, hyperpigmentation?",
+   "back": "Adrenal insufficiency"
+  },
+  {
+   "front": "Fatigue in hemodialysis patients?",
+   "back": ">80%"
+  },
+  {
+   "front": "Is obesity-related fatigue only from OSA?",
+   "back": "No — independent of OSA"
+  },
+  {
+   "front": "Infections to consider in chronic fatigue?",
+   "back": "TB, HIV, chronic hepatitis, endocarditis"
+  },
+  {
+   "front": "EBV as cause of unexplained chronic fatigue?",
+   "back": "Very rare (mono fatigue can last weeks–months)"
+  },
+  {
+   "front": "Fatigue ≥3 months after COVID-19?",
+   "back": "~1/3"
+  },
+  {
+   "front": "Drug classes causing fatigue?",
+   "back": "Antidepressants, antipsychotics, anxiolytics, opiates, antispasticity, antiseizure, β-blockers"
+  },
+  {
+   "front": "Fatigue and mortality (Norfolk cohort)?",
+   "back": "↑All-cause mortality, especially CV"
+  },
+  {
+   "front": "Cancer-related fatigue prevalence?",
+   "back": "40% at diagnosis; >80% at some time"
+  },
+  {
+   "front": "Occult cancer in unexplained chronic fatigue?",
+   "back": "Rare without other signs"
+  },
+  {
+   "front": "Low ferritin without anemia?",
+   "back": "Can cause fatigue; reversible with iron"
+  },
+  {
+   "front": "Idiopathic chronic fatigue?",
+   "back": "Unexplained chronic fatigue not meeting ME/CFS criteria"
+  },
+  {
+   "front": "Chronic multisymptom illness?",
+   "back": "Gulf War syndrome (1991 veterans)"
+  },
+  {
+   "front": "Fatigue history red flags?",
+   "back": "Fever, chills, night sweats, weight loss → infection/malignancy"
+  },
+  {
+   "front": "Social history item to screen in fatigue?",
+   "back": "Intimate partner violence"
+  },
+  {
+   "front": "Breakaway weakness?",
+   "back": "Full power briefly then sudden give-way — seen with fatigue"
+  },
+  {
+   "front": "Organic motor weakness on testing?",
+   "back": "Smoothly overcome; full power never generated"
+  },
+  {
+   "front": "Fatigable weakness localizes to?",
+   "back": "Neuromuscular junction (never breakaway)"
+  },
+  {
+   "front": "Weakness uncertain on exam → test?",
+   "back": "EMG/NCS"
+  },
+  {
+   "front": "Yield of physical exam in unexplained chronic fatigue?",
+   "back": "~2%"
+  },
+  {
+   "front": "Yield of neuropsychiatric evaluation?",
+   "back": "Up to 75–80%"
+  },
+  {
+   "front": "Yield of labs in chronic fatigue?",
+   "back": "~5%"
+  },
+  {
+   "front": "Fatigue screening labs?",
+   "back": "CBC/diff, Na/K/Ca, glucose, renal, liver, thyroid (± HIV, adrenal)"
+  },
+  {
+   "front": "ANA in fatigue screening?",
+   "back": "Uninformative alone; often low-titer positive in healthy adults"
+  },
+  {
+   "front": "Whole-body imaging for fatigue?",
+   "back": "Not indicated — incidental findings"
+  },
+  {
+   "front": "Instead of extensive testing?",
+   "back": "Frequent clinical follow-up"
+  },
+  {
+   "front": "Antidepressants in chronic fatigue?",
+   "back": "If depressive symptoms; stop if not clearly effective"
+  },
+  {
+   "front": "CBT and graded exercise in chronic fatigue?",
+   "back": "Modest improvement, sustained 2.5 years"
+  },
+  {
+   "front": "Psychostimulants for fatigue in MS, PD, TBI, cancer?",
+   "back": "Generally unhelpful in RCTs"
+  },
+  {
+   "front": "Low vitamin D and fatigue?",
+   "back": "Replacement may improve fatigue"
+  },
+  {
+   "front": "Cytokines implicated in fatigue?",
+   "back": "IL-1α, IL-1β, TNF-α"
+  },
+  {
+   "front": "Acute vs chronic fatigue — cause found?",
+   "back": "Acute more likely to have identifiable cause"
+  },
+  {
+   "front": "Usual outcome of unexplained chronic fatigue workup?",
+   "back": "Psychiatric diagnosis or remains unexplained"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 38-year-old woman has 8 months of fatigue and says her arms feel weak. On confrontational testing she generates full power for a moment and then suddenly gives way to the examiner. Reflexes, tone and bulk are normal. What is this finding called?",
+   "options": [
+    "Fatigable weakness",
+    "Breakaway weakness",
+    "Upper motor neuron weakness",
+    "Lower motor neuron weakness",
+    "Myopathic weakness"
+   ],
+   "answer": 1,
+   "explain": "Breakaway weakness is full power for a brief period followed by a sudden give-way. It is seen in patients with fatigue, unlike lesions of the motor tracts or lower motor unit. (A: Weakness on repeated testing without sudden give-way.) (C: Resistance is smoothly overcome; full power is never generated.) (D: Resistance is smoothly overcome; full power is never generated.) (E: Not breakaway.) Source: Ch 0025, Approach to the Patient"
+  },
+  {
+   "q": "A 30-year-old woman reports tiredness. Her neck flexor strength is full when first tested but becomes clearly weak on repeated testing without rest. It never gives way suddenly. Where is the problem most likely located?",
+   "options": [
+    "Muscle",
+    "Upper motor neuron",
+    "Peripheral nerve",
+    "Neuromuscular junction",
+    "No organic disorder"
+   ],
+   "answer": 3,
+   "explain": "Fatigable weakness (full power first, weak on repeat without rest) usually indicates a problem of neuromuscular transmission. It never has a breakaway quality. (A: Fixed weakness.) (B: Fixed weakness with UMN signs.) (C: Distal fixed weakness.) (E: Weakness is objective.) Source: Ch 0025, Approach to the Patient; Neurologic Disease"
+  },
+  {
+   "q": "A 45-year-old man has 7 months of unexplained fatigue. His history and exam are unrevealing. Which initial laboratory evaluation is most appropriate?",
+   "options": [
+    "Whole-body CT",
+    "EBV serologies and a viral panel",
+    "ANA, ESR and rheumatoid factor",
+    "Serum cortisol only",
+    "CBC with differential, electrolytes including calcium, glucose, renal, liver and thyroid function"
+   ],
+   "answer": 4,
+   "explain": "A reasonable screen is CBC with differential, electrolytes (Na, K, Ca), glucose and renal, liver and thyroid function. HIV and adrenal testing can also be considered. (A: Incidental findings; not indicated.) (B: EBV is very rarely the cause.) (C: Nonspecific in isolation.) (D: Only if suspected.) Source: Ch 0025, Approach to the Patient"
+  },
+  {
+   "q": "A 33-year-old woman with chronic fatigue has a normal exam. Her physician considers ordering several screening tests. Which test is unlikely to help on its own, because it is frequently positive at low titers in healthy adults?",
+   "options": [
+    "Antinuclear antibody",
+    "Thyroid-stimulating hormone",
+    "Complete blood count",
+    "Serum calcium",
+    "Serum glucose"
+   ],
+   "answer": 0,
+   "explain": "Routine ANA screening is unlikely to be informative in isolation and is frequently positive at low titers in healthy adults. (B: Part of the recommended screen.) (C: Part of the recommended screen.) (D: Part of the recommended screen.) (E: Part of the recommended screen.) Source: Ch 0025, Approach to the Patient"
+  },
+  {
+   "q": "A 42-year-old woman has 4 months of fatigue, anorexia, weight loss, nausea and myalgias. Her skin is darker than usual. Labs show sodium 128 meq/L and potassium 5.6 meq/L. What is the most likely cause of her fatigue?",
+   "options": [
+    "Hypothyroidism",
+    "Hyperthyroidism",
+    "Adrenal insufficiency",
+    "Hypercalcemia",
+    "Depression"
+   ],
+   "answer": 2,
+   "explain": "Adrenal insufficiency causes fatigue with anorexia, weight loss, nausea, myalgias and arthralgias. Hyponatremia, hyperkalemia and hyperpigmentation may be present at diagnosis. (A: Weight gain, cold intolerance.) (B: Heat intolerance, palpitations.) (D: No hyperkalemia or pigmentation.) (E: Doesn't explain the labs.) Source: Ch 0025, Endocrine Disorders"
+  },
+  {
+   "q": "A 26-year-old woman with heavy menses reports fatigue. Her hemoglobin is normal, but her serum ferritin is low. Her evaluation is otherwise unremarkable. What is the most appropriate treatment?",
+   "options": [
+    "Modafinil",
+    "An SSRI",
+    "Iron replacement",
+    "Graded exercise only",
+    "Reassurance only"
+   ],
+   "answer": 2,
+   "explain": "Low serum ferritin without anemia can cause fatigue that is reversible with iron replacement. (A: Not indicated.) (B: No depression.) (D: Doesn't address the cause.) (E: A treatable cause is present.) Source: Ch 0025, Hematologic Disorders"
+  },
+  {
+   "q": "In a patient with unexplained chronic fatigue, which part of the evaluation is most likely to reveal a potential explanation?",
+   "options": [
+    "General physical examination",
+    "Laboratory screening",
+    "Whole-body imaging",
+    "Detailed neuropsychiatric and mental status evaluation",
+    "Electromyography"
+   ],
+   "answer": 3,
+   "explain": "A detailed neuropsychiatric and mental status evaluation reveals a potential explanation in up to 75–80% of patients. The general exam has about 2% yield and labs about 5%. (A: ~2% yield.) (B: ~5% yield.) (C: Not indicated.) (E: Only if weakness is uncertain.) Source: Ch 0025, Approach to the Patient"
+  },
+  {
+   "q": "A 35-year-old woman with relapsing MS reports disabling fatigue between relapses. Her latest MRI shows no new or enhancing lesions. Which statement about her fatigue is correct?",
+   "options": [
+    "It indicates subclinical relapse and needs high-dose steroids",
+    "It is rare in MS and suggests another diagnosis",
+    "It resolves completely between attacks",
+    "It reliably predicts new MRI lesions",
+    "It affects about 90% of patients with MS and doesn't necessarily correlate with MRI activity"
+   ],
+   "answer": 4,
+   "explain": "Fatigue affects nearly 90% of MS patients. It can persist between attacks and doesn't necessarily correlate with MRI activity. (A: Not a relapse marker.) (B: Very common.) (C: It persists.) (D: Doesn't correlate.) Source: Ch 0025, Neurologic Disease"
+  },
+  {
+   "q": "A 29-year-old man meets criteria for ME/CFS. Which nonpharmacologic treatment has been shown to help?",
+   "options": [
+    "Strict bed rest",
+    "Cognitive-behavioral therapy",
+    "Daily psychostimulants",
+    "Long-term antiviral therapy",
+    "Whole-body imaging to reassure him"
+   ],
+   "answer": 1,
+   "explain": "CBT helps in ME/CFS (and cancer-associated fatigue). CBT and graded exercise modestly improved walking and fatigue, and the benefit lasted 2.5 years. (A: Graded activity is used instead.) (C: Not supported.) (D: Not supported.) (E: Unfocused imaging should be avoided.) Source: Ch 0025, Treatment"
+  },
+  {
+   "q": "A 50-year-old woman with MS asks whether modafinil will relieve her fatigue. What has been shown in randomized trials of psychostimulants for fatigue in MS?",
+   "options": [
+    "Complete resolution of fatigue",
+    "They have generally been unhelpful",
+    "Superiority to exercise",
+    "Reversal of MRI lesions",
+    "Benefit only at high doses"
+   ],
+   "answer": 1,
+   "explain": "Psychostimulants (amphetamines, modafinil, armodafinil) have generally been unhelpful in randomized trials for fatigue in TBI, PD, cancer and MS. (A: Not shown.) (C: Not shown.) (D: Not shown.) (E: Not shown.) Source: Ch 0025, Treatment"
+  },
+  {
+   "q": "A 44-year-old man had COVID-19 4 months ago and still has fatigue. About what proportion of patients report fatigue 3 or more months after a COVID-19 diagnosis?",
+   "options": [
+    "1%",
+    "5%",
+    "10%",
+    "About one-third",
+    "90%"
+   ],
+   "answer": 3,
+   "explain": "Almost one-third of patients report fatigue 3 or more months after a COVID-19 diagnosis. (A: Too low.) (B: Too low.) (C: Too low.) (E: Too high.) Source: Ch 0025, Infection"
+  },
+  {
+   "q": "A 19-year-old college student had infectious mononucleosis 2 months ago. He has improved but still tires easily. His exam and labs are otherwise normal. Which statement is correct?",
+   "options": [
+    "Fatigue after mononucleosis may persist for weeks to months",
+    "EBV is a common cause of unexplained chronic fatigue",
+    "He needs antiviral therapy",
+    "He needs whole-body imaging",
+    "Persistent fatigue indicates lymphoma"
+   ],
+   "answer": 0,
+   "explain": "Mononucleosis may cause prolonged fatigue for weeks to months after the acute illness. EBV is only very rarely the cause of unexplained chronic fatigue. (B: Very rarely.) (C: Not indicated.) (D: Not indicated.) (E: No other signs.) Source: Ch 0025, Infection"
+  },
+  {
+   "q": "A 52-year-old man with obesity has fatigue and daytime sleepiness. His wife says he snores loudly. What is the most appropriate test?",
+   "options": [
+    "EMG and nerve conduction studies",
+    "Brain MRI",
+    "Overnight polysomnography",
+    "Echocardiogram",
+    "ANA"
+   ],
+   "answer": 2,
+   "explain": "OSA is an important cause of daytime sleepiness with fatigue. It should be investigated with overnight polysomnography, especially with snoring and obesity. (A: For weakness.) (B: Not indicated.) (D: Not the first test.) (E: Not indicated.) Source: Ch 0025, Sleep Disorders"
+  },
+  {
+   "q": "A 61-year-old man started a new medication 6 weeks ago and now reports fatigue. His exam and screening labs are normal. Which medication is most likely responsible?",
+   "options": [
+    "Atorvastatin",
+    "Lisinopril",
+    "Omeprazole",
+    "Amlodipine",
+    "Metoprolol"
+   ],
+   "answer": 4,
+   "explain": "Medications likely to cause fatigue include antidepressants, antipsychotics, anxiolytics, opiates, antispasticity and antiseizure agents, and β-blockers. (A: Not listed.) (B: Not listed.) (C: Not listed.) (D: Not listed.) Source: Ch 0025, Drugs"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0026-neurologic-causes-of-weakness-and-paralysis",
+ "name": "Neurologic Causes of Weakness and Paralysis (Harrison Ch 26)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 26: Neurologic Causes of Weakness and Paralysis.",
+ "chapter": "Neurology",
+ "flashcards": [
+  {
+   "front": "Weakness vs bradykinesia vs apraxia?",
+   "back": "Bradykinesia: slow to reach full power. Apraxia: planning disorder without motor deficit"
+  },
+  {
+   "front": "Paresis vs -plegia?",
+   "back": "Paresis = partial; -plegia = no contraction"
+  },
+  {
+   "front": "UMN weakness distribution?",
+   "back": "Upper-limb extensors/abductors, lower-limb flexors; distal > proximal"
+  },
+  {
+   "front": "LMN signs?",
+   "back": "Severe atrophy, fasciculations, ↓tone, ↓/absent reflexes, no Babinski"
+  },
+  {
+   "front": "Myopathic signs?",
+   "back": "Proximal weakness, mild atrophy, normal/↓reflexes"
+  },
+  {
+   "front": "Psychogenic weakness signs?",
+   "back": "Inconsistent, non-anatomic; antagonist contraction; normal reflexes"
+  },
+  {
+   "front": "Spasticity?",
+   "back": "Velocity-dependent, clasp-knife, antigravity muscles (UMN)"
+  },
+  {
+   "front": "Rigidity?",
+   "back": "Lead-pipe throughout range, flexors = extensors; cogwheel (extrapyramidal)"
+  },
+  {
+   "front": "Paratonia (gegenhalten)?",
+   "back": "Irregular tone varying with relaxation — frontal lobe disease"
+  },
+  {
+   "front": "Motor unit?",
+   "back": "One LMN and all muscle fibers it innervates"
+  },
+  {
+   "front": "Reflexes immediately after acute UMN lesion?",
+   "back": "May be decreased/absent"
+  },
+  {
+   "front": "LEMS reflexes with exercise?",
+   "back": "Depressed reflexes become enhanced"
+  },
+  {
+   "front": "MG reflexes with exercise?",
+   "back": "Normal reflexes become depressed"
+  },
+  {
+   "front": "Neuropathic vs myopathic weakness clue?",
+   "back": "Distal/fasciculations/early atrophy = neuropathic; symmetric proximal = myopathic"
+  },
+  {
+   "front": "Unilateral corticobulbar lesion facial pattern?",
+   "back": "Lower face and tongue weak; upper face spared"
+  },
+  {
+   "front": "Pseudobulbar palsy?",
+   "back": "Bilateral corticobulbar: dysarthria, dysphagia, emotional lability, brisk jaw jerk"
+  },
+  {
+   "front": "γ motor neuron loss effect?",
+   "back": "↓Tone and reflexes, no weakness"
+  },
+  {
+   "front": "Fasciculations vs fibrillations?",
+   "back": "Fasciculations: visible motor unit discharges. Fibrillations: single fibers, EMG only"
+  },
+  {
+   "front": "Myopathy EMG?",
+   "back": "Small motor unit potentials, early rapid recruitment"
+  },
+  {
+   "front": "Corticospinal decussation?",
+   "back": "Cervicomedullary junction; 10–30% stay ipsilateral"
+  },
+  {
+   "front": "Corticospinal course?",
+   "back": "Posterior limb internal capsule → cerebral peduncle → basis pontis → pyramids"
+  },
+  {
+   "front": "Bulbospinal pathways function?",
+   "back": "Tecto/vestibulo/reticulospinal: axial/posture; rubrospinal: distal"
+  },
+  {
+   "front": "Hemiparesis lesion level?",
+   "back": "Above mid-cervical cord (usually above foramen magnum)"
+  },
+  {
+   "front": "Hemiparesis + aphasia?",
+   "back": "Cortical lesion"
+  },
+  {
+   "front": "Pure motor hemiparesis location?",
+   "back": "Posterior limb internal capsule, cerebral peduncle, upper pons"
+  },
+  {
+   "front": "Crossed paralysis?",
+   "back": "Ipsilateral CN signs + contralateral hemiparesis — brainstem"
+  },
+  {
+   "front": "Hemiparesis without facial weakness?",
+   "back": "High cervical cord (esp. Brown-Séquard)"
+  },
+  {
+   "front": "Brown-Séquard syndrome?",
+   "back": "Ipsilateral weakness + position/vibration loss; contralateral pain/temp loss"
+  },
+  {
+   "front": "Subacute hemiparesis in AIDS?",
+   "back": "Toxoplasmosis or primary CNS lymphoma"
+  },
+  {
+   "front": "Chronic hemiparesis causes?",
+   "back": "Tumor, AVM, chronic subdural, degenerative"
+  },
+  {
+   "front": "Acute hemiparesis first test?",
+   "back": "CT brain + labs"
+  },
+  {
+   "front": "Acute paraparesis clues to cord?",
+   "back": "Truncal sensory level, dissociated loss, leg hyperreflexia with normal arms"
+  },
+  {
+   "front": "Spinal cord infarction sensory pattern?",
+   "back": "Proprioception usually spared"
+  },
+  {
+   "front": "Hemispheric causes of acute paraparesis?",
+   "back": "ACA ischemia, superior sagittal sinus thrombosis, acute hydrocephalus"
+  },
+  {
+   "front": "ACA ischemia extra sign?",
+   "back": "Shoulder shrug weakness"
+  },
+  {
+   "front": "Cauda equina features?",
+   "back": "Sphincter dysfunction; hip flexion and anterolateral thigh sensation spared"
+  },
+  {
+   "front": "Chronic spastic paraparesis + hemispheric signs?",
+   "back": "Parasagittal meningioma or chronic hydrocephalus"
+  },
+  {
+   "front": "Long-standing paraparesis without spasticity?",
+   "back": "LMN or myopathic"
+  },
+  {
+   "front": "CNS vs neuromuscular generalized weakness?",
+   "back": "CNS: cognition change, spasticity, hyperreflexia. NM: normal mentation, hypotonia, hyporeflexia"
+  },
+  {
+   "front": "Acute quadriparesis over minutes — muscle causes?",
+   "back": "Electrolytes, metabolic myopathy, toxins, periodic paralysis"
+  },
+  {
+   "front": "Acute quadriparesis: obtunded → test?",
+   "back": "CT/MRI brain"
+  },
+  {
+   "front": "Acute quadriparesis: alert with UMN signs → test?",
+   "back": "MRI cervical cord"
+  },
+  {
+   "front": "Weakness LMN/myopathic/uncertain → tests?",
+   "back": "CK, electrolytes, EMG/NCS"
+  },
+  {
+   "front": "Episodic generalized weakness causes?",
+   "back": "Electrolytes (K, Ca, Na, PO4, Mg), periodic paralyses, metabolic myopathies"
+  },
+  {
+   "front": "Subacute monoparesis without sensory symptoms?",
+   "back": "Anterior horn cell disease"
+  },
+  {
+   "front": "Distal symmetric weakness + numbness?",
+   "back": "Peripheral neuropathy"
+  },
+  {
+   "front": "Distal asymmetric weakness without numbness?",
+   "back": "Anterior horn cell disease"
+  },
+  {
+   "front": "Proximal weakness + ptosis/diplopia, fluctuating?",
+   "back": "NMJ disorder (myasthenia gravis)"
+  },
+  {
+   "front": "Proximal weakness workup?",
+   "back": "CK + electrophysiology"
+  },
+  {
+   "front": "Bilateral facial palsy + areflexia?",
+   "back": "Guillain-Barré syndrome"
+  },
+  {
+   "front": "Asymmetric bulbar weakness?",
+   "back": "Motor neuron disease"
+  },
+  {
+   "front": "Isolated respiratory muscle weakness causes?",
+   "back": "MND, MG, polymyositis/dermatomyositis"
+  },
+  {
+   "front": "Symmetric extraocular/bulbar weakness?",
+   "back": "Myopathy or NMJ disorder"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 58-year-old man has a weak right hand with marked atrophy of the intrinsic muscles, visible fasciculations, reduced tone and absent reflexes in that limb. His plantar response is flexor. Where is the lesion most likely located?",
+   "options": [
+    "Upper motor neuron",
+    "Lower motor neuron",
+    "Muscle",
+    "Neuromuscular junction",
+    "Psychogenic"
+   ],
+   "answer": 1,
+   "explain": "Severe atrophy, fasciculations, decreased tone, hypoactive or absent reflexes, distal/segmental weakness and no Babinski sign indicate a lower motor neuron lesion. (A: Spastic, hyperreflexic, Babinski present.) (C: Proximal, mild atrophy, no fasciculations.) (D: Fatigable, no atrophy.) (E: Signs are objective.) Source: Ch 0026, Table 26-1"
+  },
+  {
+   "q": "An 80-year-old woman has frontal lobe degeneration. On passive movement of her limbs, resistance varies irregularly with how relaxed she is. It is present throughout the range of motion and affects flexors and extensors equally. What type of tone abnormality is this?",
+   "options": [
+    "Spasticity",
+    "Rigidity",
+    "Clasp-knife phenomenon",
+    "Flaccidity",
+    "Paratonia"
+   ],
+   "answer": 4,
+   "explain": "Paratonia (gegenhalten) varies irregularly with relaxation, is present throughout the range of motion, affects flexors and extensors equally, and usually results from frontal lobe disease. (A: Velocity-dependent, antigravity muscles.) (B: Lead-pipe or cogwheel, extrapyramidal.) (C: A feature of spasticity.) (D: Decreased tone.) Source: Ch 0026, Tone"
+  },
+  {
+   "q": "A 66-year-old man with hypertension has sudden weakness of the left face, arm and leg. He has no sensory loss, visual field defect, aphasia or cranial nerve palsy. Which lesion location is most likely?",
+   "options": [
+    "Right frontal cortex",
+    "Left cerebellum",
+    "Posterior limb of the right internal capsule",
+    "Right occipital lobe",
+    "Left lateral medulla"
+   ],
+   "answer": 2,
+   "explain": "A pure motor hemiparesis of face, arm and leg is often due to a small lesion in the posterior limb of the internal capsule, cerebral peduncle or upper pons. (A: Cortical lesions add language or other cortical signs.) (B: Ataxia, not hemiparesis.) (D: Visual field defect.) (E: Crossed signs; wrong side.) Source: Ch 0026, Hemiparesis"
+  },
+  {
+   "q": "A 30-year-old man is stabbed in the neck. He has right arm and leg weakness, loss of position and vibration sense on the right, and loss of pain and temperature sense on the left. His face is not affected. Where is the lesion?",
+   "options": [
+    "Left internal capsule",
+    "Left midbrain",
+    "Right pons",
+    "Right side of the high cervical spinal cord",
+    "Right parietal cortex"
+   ],
+   "answer": 3,
+   "explain": "Hemiparesis without facial weakness suggests a high cervical cord lesion. Brown-Séquard syndrome is ipsilateral weakness with position/vibration loss and contralateral pain/temperature loss. (A: Would affect the face, contralateral body.) (B: Would affect the face, contralateral body.) (C: Would affect the face, contralateral body.) (E: Would affect the face, contralateral body.) Source: Ch 0026, Hemiparesis"
+  },
+  {
+   "q": "A 70-year-old woman has a right third nerve palsy and left-sided hemiparesis. Where is the lesion most likely located?",
+   "options": [
+    "Brainstem",
+    "Left internal capsule",
+    "Right frontal cortex",
+    "Cervical spinal cord",
+    "Peripheral nerve"
+   ],
+   "answer": 0,
+   "explain": "Crossed paralyses (ipsilateral cranial nerve signs with contralateral hemiparesis) come from brainstem lesions. (B: No cranial nerve palsy.) (C: No cranial nerve palsy.) (D: No cranial nerve palsy.) (E: Not hemiparesis.) Source: Ch 0026, Hemiparesis"
+  },
+  {
+   "q": "A 45-year-old man lifted a heavy box and now has bilateral leg weakness and new urinary retention. Hip flexion is relatively preserved, as is sensation over the anterolateral thighs. What is the most likely diagnosis?",
+   "options": [
+    "Anterior cerebral artery infarction",
+    "Guillain-Barré syndrome",
+    "Spinal cord infarction",
+    "Cauda equina syndrome from a midline disk herniation",
+    "Parasagittal meningioma"
+   ],
+   "answer": 3,
+   "explain": "Cauda equina syndrome (trauma, midline disk, tumor) causes paraparesis with sphincter involvement, often sparing hip flexion and anterolateral thigh sensation. (A: Shoulder shrug weakness, hemispheric.) (B: Ascending, areflexic, no early retention.) (C: Proprioception spared; sensory level.) (E: Chronic, spastic.) Source: Ch 0026, Paraparesis"
+  },
+  {
+   "q": "A 72-year-old woman with atrial fibrillation has sudden weakness of both legs. Shoulder shrug is also weak. She has no back pain or sensory level, and spinal MRI is normal. Which cause should be considered?",
+   "options": [
+    "Cauda equina syndrome",
+    "Anterior cerebral artery ischemia",
+    "Transverse myelitis",
+    "Guillain-Barré syndrome",
+    "Myasthenia gravis"
+   ],
+   "answer": 1,
+   "explain": "Hemispheric causes of acute paraparesis include anterior cerebral artery ischemia, in which shoulder shrug is also affected. (A: Sphincters, no shoulder weakness.) (C: MRI would show it.) (D: Areflexic, ascending.) (E: Fatigable, ptosis/diplopia.) Source: Ch 0026, Paraparesis"
+  },
+  {
+   "q": "A 64-year-old smoker has proximal leg weakness. His knee reflexes are depressed at rest but become more brisk after he contracts his quadriceps for a few seconds. What is the most likely diagnosis?",
+   "options": [
+    "Myasthenia gravis",
+    "Polymyositis",
+    "Lambert-Eaton myasthenic syndrome",
+    "Amyotrophic lateral sclerosis",
+    "Cervical myelopathy"
+   ],
+   "answer": 2,
+   "explain": "In Lambert-Eaton syndrome, preceding voluntary activity enhances initially depressed reflexes. In myasthenia gravis, initially normal reflexes become depressed. (A: Opposite pattern.) (B: Reflexes preserved.) (D: Mixed UMN/LMN.) (E: Hyperreflexia.) Source: Ch 0026, Muscle Stretch Reflexes"
+  },
+  {
+   "q": "A 50-year-old man develops weakness of all four limbs over several hours. He is alert, with hyperreflexia and bilateral Babinski signs. What is the most appropriate initial test?",
+   "options": [
+    "MRI of the cervical spinal cord",
+    "CT of the head",
+    "EMG and nerve conduction studies",
+    "Serum creatine kinase",
+    "Lumbar puncture"
+   ],
+   "answer": 0,
+   "explain": "If upper motor neuron signs are present and the patient is alert, the initial test is usually MRI of the cervical cord. (B: For obtunded patients.) (C: For LMN or myopathic weakness.) (D: For LMN or myopathic weakness.) (E: Not initial.) Source: Ch 0026, Acute Quadriparesis"
+  },
+  {
+   "q": "A 35-year-old woman has generalized weakness that developed over a week. She is alert, hypotonic and has hypoactive reflexes, and it is unclear whether the cause is neuropathic or myopathic. How should the evaluation begin?",
+   "options": [
+    "MRI of the brain",
+    "CT of the head",
+    "MRI of the cervical spine",
+    "Muscle biopsy",
+    "Serum muscle enzymes and electrolytes, plus EMG and nerve conduction studies"
+   ],
+   "answer": 4,
+   "explain": "For lower motor neuron, myopathic or uncertain weakness, start with muscle enzymes, electrolytes and EMG/NCS. (A: For CNS signs.) (B: For obtunded patients.) (C: For UMN signs.) (D: Not initial.) Source: Ch 0026, Acute Quadriparesis"
+  },
+  {
+   "q": "A 40-year-old man develops weakness of both sides of his face over 5 days. He also has mild leg weakness, and his reflexes are absent. What is the most likely diagnosis?",
+   "options": [
+    "Bilateral Bell palsy",
+    "Guillain-Barré syndrome",
+    "Pseudobulbar palsy",
+    "Myasthenia gravis",
+    "Brainstem stroke"
+   ],
+   "answer": 1,
+   "explain": "Bilateral facial palsy with areflexia suggests Guillain-Barré syndrome. (A: Reflexes intact.) (C: Brisk jaw jerk, UMN.) (D: Fatigable, reflexes preserved.) (E: Crossed signs.) Source: Ch 0026, Weakness in a Restricted Distribution"
+  },
+  {
+   "q": "A 60-year-old man has slowly progressive weakness of his left hand and right foot over 8 months, with fasciculations and no numbness or sensory loss. Where is the disease most likely located?",
+   "options": [
+    "Peripheral nerves (polyneuropathy)",
+    "Cerebral cortex",
+    "Muscle",
+    "Anterior horn cells",
+    "Neuromuscular junction"
+   ],
+   "answer": 3,
+   "explain": "Anterior horn cell disease may begin distally but is typically asymmetric and without numbness. Fasciculations indicate a neuropathic process. (A: Symmetric with numbness.) (B: UMN signs.) (C: Proximal symmetric.) (E: Fatigable, often ocular/bulbar.) Source: Ch 0026, Distal Weakness"
+  },
+  {
+   "q": "A 28-year-old woman reports that her right leg is completely paralyzed, yet she was seen walking into the clinic. On formal testing of hip extension, her antagonist muscles contract. Reflexes, tone and bulk are normal, and her plantar response is flexor. What is the most likely cause?",
+   "options": [
+    "Upper motor neuron lesion",
+    "Lower motor neuron lesion",
+    "Psychogenic weakness",
+    "Myopathy",
+    "Neuromuscular junction disorder"
+   ],
+   "answer": 2,
+   "explain": "Psychogenic weakness is variable and inconsistent, with antagonists contracting during attempted agonist activation and severity out of keeping with daily activities. Reflexes, tone and Babinski are normal. (A: Spastic, hyperreflexic.) (B: Atrophy, hyporeflexia.) (D: Proximal, consistent.) (E: Fatigable.) Source: Ch 0026, Psychogenic Weakness; Table 26-1"
+  },
+  {
+   "q": "A 74-year-old man has had several strokes on both sides of the brain. He has dysarthria, dysphagia, bilateral facial weakness, uncontrollable laughing and crying, and a brisk jaw jerk. What is this syndrome?",
+   "options": [
+    "Pseudobulbar palsy",
+    "Bulbar palsy from motor neuron disease",
+    "Myasthenia gravis",
+    "Guillain-Barré syndrome",
+    "Bilateral facial nerve palsy"
+   ],
+   "answer": 0,
+   "explain": "Bilateral corticobulbar lesions cause pseudobulbar palsy: dysarthria, dysphagia, dysphonia and emotional lability with bilateral facial weakness and a brisk jaw jerk. (B: LMN; jaw jerk not brisk; asymmetric.) (C: No emotional lability.) (D: Areflexic.) (E: No dysarthria or lability.) Source: Ch 0026, Upper Motor Neuron Weakness"
   }
  ]
 },
