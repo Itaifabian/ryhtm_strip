@@ -5,7 +5,7 @@
 "Common acute respiratory infections that warrant antibiotics?","AOM, sinusitis, strep pharyngitis, pneumonia","harrison::ch0037 step2::id"
 "Proportion of ambulatory respiratory antibiotic prescriptions that are inappropriate?","At least half","harrison::ch0037 step2::id"
 "Share of antibiotic use that is ambulatory?","~85%","harrison::ch0037 step2::id"
-"CDC outpatient stewardship core elements?","Commitment, action/policy, tracking and reporting, education","harrison::ch0037 step2::id"
+"CDC outpatient stewardship core elements?","Commitment; at least one policy or practice (assessed); monitoring with feedback; education for clinicians and patients","harrison::ch0037 step2::id"
 "Stewardship tests found ineffective or not durable (Ch 37)?","Procalcitonin (ineffective); CRP (not durable)","harrison::ch0037 step2::id"
 "Delayed antibiotic prescription per Ch 37?","Conceptually flawed — avoid","harrison::ch0037 step2::id"
 "Most common cause of common cold?","Rhinovirus (>100 serotypes)","harrison::ch0037 step2::id"
