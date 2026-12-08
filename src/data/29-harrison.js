@@ -9951,6 +9951,1150 @@ const HARRISON_TOPICS = [
  ]
 },
 {
+ "id": "harrison-ch0036-disorders-of-hearing",
+ "name": "Disorders of Hearing (Harrison Ch 36)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 36: Disorders of Hearing.",
+ "chapter": "General Medicine",
+ "flashcards": [
+  {
+   "front": "Hearing loss prevalence in adults and >65?",
+   "back": "~10% of adults; one-third of those >65 need hearing aids"
+  },
+  {
+   "front": "Energy boost from eardrum and ossicles?",
+   "back": "~200-fold (without them 99.9% reflected)"
+  },
+  {
+   "front": "Outer vs inner hair cells?",
+   "back": "Outer ~20,000, efferent, cochlear amplifier; inner ~3500, afferent"
+  },
+  {
+   "front": "Where on the cochlea are high frequencies detected?",
+   "back": "Base (low frequencies at apex)"
+  },
+  {
+   "front": "Central auditory pathway order?",
+   "back": "Cochlear nuclei → trapezoid body → superior olive → lateral lemniscus → inferior colliculus → medial geniculate → cortex"
+  },
+  {
+   "front": "Conductive vs sensorineural loss — anatomy?",
+   "back": "Conductive: auricle, canal, middle ear; SNHL: cochlea, CN VIII, central"
+  },
+  {
+   "front": "Tympanoplasty success rate?",
+   "back": ">90%"
+  },
+  {
+   "front": "Cholesteatoma?",
+   "back": "Benign squamous epithelium in middle ear/mastoid that destroys bone"
+  },
+  {
+   "front": "Clues to cholesteatoma?",
+   "back": "Chronic drainage unresponsive to antibiotics, cheesy debris, aural polyp, bone erosion on CT"
+  },
+  {
+   "front": "Cholesteatoma treatment?",
+   "back": "Surgery"
+  },
+  {
+   "front": "Conductive loss with normal canal and TM?",
+   "back": "Ossicular pathology (otosclerosis) or third window"
+  },
+  {
+   "front": "Otosclerosis inheritance and onset?",
+   "back": "AD, incomplete penetrance; late teens to 40s"
+  },
+  {
+   "front": "Otosclerosis and pregnancy?",
+   "back": "Accelerated; loss often first noticed"
+  },
+  {
+   "front": "Otosclerosis hearing pattern?",
+   "back": "Low-frequency conductive loss"
+  },
+  {
+   "front": "Otosclerosis treatment?",
+   "back": "Hearing aid or stapedectomy (>95% success)"
+  },
+  {
+   "front": "Tullio phenomenon?",
+   "back": "Sound-induced vertigo (superior semicircular canal dehiscence)"
+  },
+  {
+   "front": "SSCD symptoms?",
+   "back": "Vertigo with sound/Valsalva/tragal pressure, aural fullness, pulsatile tinnitus, hearing own eye/neck movements, autophony"
+  },
+  {
+   "front": "SSCD diagnosis?",
+   "back": "Low VEMP threshold + bone erosion on CT (Pöschl reformat)"
+  },
+  {
+   "front": "Acoustic reflex: otosclerosis vs third window?",
+   "back": "Absent in otosclerosis; present in third window"
+  },
+  {
+   "front": "Ototoxic drugs?",
+   "back": "Salicylates, quinine, aminoglycosides, loop diuretics, cisplatin"
+  },
+  {
+   "front": "Noise-induced hearing loss audiogram?",
+   "back": "Notch at 3000–4000 Hz"
+  },
+  {
+   "front": "Hidden hearing loss?",
+   "back": "Cochlear synaptopathy after noise; normal audiogram, trouble in background noise"
+  },
+  {
+   "front": "Most common cause of adult SNHL?",
+   "back": "Presbycusis"
+  },
+  {
+   "front": "Presbycusis audiogram?",
+   "back": "Symmetric high-frequency SNHL"
+  },
+  {
+   "front": "Presbycusis associations?",
+   "back": "Cognitive decline, falls, ↑ morbidity/mortality"
+  },
+  {
+   "front": "Benefits of hearing aids in the elderly?",
+   "back": "Reduce cognitive decline and falls"
+  },
+  {
+   "front": "Word recognition below which hearing aids help little?",
+   "back": "<50%"
+  },
+  {
+   "front": "Ménière tetrad?",
+   "back": "Episodic vertigo, fluctuating SNHL, tinnitus, aural fullness"
+  },
+  {
+   "front": "Fluctuating SNHL + fullness without vertigo?",
+   "back": "Cochlear hydrops (not Ménière)"
+  },
+  {
+   "front": "Ménière pathology?",
+   "back": "Endolymphatic hydrops"
+  },
+  {
+   "front": "Ménière hearing pattern?",
+   "back": "Low-frequency unilateral SNHL"
+  },
+  {
+   "front": "Tumor mimicking Ménière?",
+   "back": "Endolymphatic sac tumor (von Hippel-Lindau)"
+  },
+  {
+   "front": "Imaging in Ménière?",
+   "back": "MRI to exclude retrocochlear disease"
+  },
+  {
+   "front": "Ménière first-line treatment?",
+   "back": "2 g/day low-salt diet"
+  },
+  {
+   "front": "Ménière refractory options?",
+   "back": "Diuretics, short oral steroids, intratympanic steroids or gentamicin; sac decompression, labyrinthectomy, nerve section"
+  },
+  {
+   "front": "Electrocochleography in Ménière?",
+   "back": "↑ Summating potential/action potential ratio"
+  },
+  {
+   "front": "Auditory neuropathy test pattern?",
+   "back": "Normal OAEs, abnormal ABR"
+  },
+  {
+   "front": "CPA tumor hearing pattern?",
+   "back": "Asymmetric SNHL with disproportionately poor speech discrimination"
+  },
+  {
+   "front": "Cranial nerves affected by large CPA tumors?",
+   "back": "Trigeminal and facial"
+  },
+  {
+   "front": "Hearing in MS?",
+   "back": "Acute loss; pure tones stable, speech understanding fluctuates"
+  },
+  {
+   "front": "Acute hearing loss + vertigo from stroke?",
+   "back": "Labyrinthine infarction (AICA); may herald basilar infarction"
+  },
+  {
+   "front": "Temporal bone fracture imaging?",
+   "back": "CT"
+  },
+  {
+   "front": "Temporal bone fracture with profound SNHL and vertigo?",
+   "back": "Fracture involves inner ear"
+  },
+  {
+   "front": "Pulsatile tinnitus workup?",
+   "back": "Vascular imaging (MRA/MRV or CTA)"
+  },
+  {
+   "front": "Most common cause of pulsatile tinnitus?",
+   "back": "Jugular bulb abnormality"
+  },
+  {
+   "front": "Tinnitus as first symptom of what tumor?",
+   "back": "Vestibular schwannoma"
+  },
+  {
+   "front": "Tinnitus management?",
+   "back": "Limit caffeine and high-dose NSAIDs, reduce stress; masking, hearing aids, antidepressants"
+  },
+  {
+   "front": "Nonsyndromic hereditary hearing loss inheritance?",
+   "back": "70–80% AR, 15–20% AD, <5% X-linked/mitochondrial"
+  },
+  {
+   "front": "Most important deafness gene?",
+   "back": "GJB2 (connexin 26) — ~20% of childhood deafness"
+  },
+  {
+   "front": "GJB2 testing?",
+   "back": "Sequence the whole gene (35delG/167delT screening insufficient)"
+  },
+  {
+   "front": "Maternally inherited aminoglycoside sensitivity?",
+   "back": "Mitochondrial mutation"
+  },
+  {
+   "front": "Usher syndrome?",
+   "back": "Hearing loss + retinitis pigmentosa"
+  },
+  {
+   "front": "Pendred syndrome?",
+   "back": "Hearing loss + thyroid organification defect"
+  },
+  {
+   "front": "Jervell and Lange-Nielsen?",
+   "back": "Hearing loss + long QT"
+  },
+  {
+   "front": "Alport syndrome?",
+   "back": "Hearing loss + renal disease"
+  },
+  {
+   "front": "Waardenburg syndrome?",
+   "back": "Hearing loss + pigmentary abnormality"
+  },
+  {
+   "front": "Bilateral vestibular schwannomas?",
+   "back": "NF2"
+  },
+  {
+   "front": "Sudden unilateral hearing loss differential?",
+   "back": "Viral inner ear infection, vestibular schwannoma, stroke"
+  },
+  {
+   "front": "Hearing loss + otorrhea?",
+   "back": "Chronic otitis media or cholesteatoma"
+  },
+  {
+   "front": "Cerumen removal in elderly?",
+   "back": "Suction or loop; avoid irrigation"
+  },
+  {
+   "front": "When to avoid ear irrigation?",
+   "back": "Perforation or TM integrity unknown"
+  },
+  {
+   "front": "Part of TM to inspect for retraction pockets?",
+   "back": "Pars flaccida"
+  },
+  {
+   "front": "Adult unilateral serous effusion?",
+   "back": "Fiberoptic nasopharynx/larynx exam to exclude neoplasm"
+  },
+  {
+   "front": "Rinne in conductive loss?",
+   "back": "Bone > air (with loss ≥30 dB)"
+  },
+  {
+   "front": "Weber in unilateral conductive loss?",
+   "back": "Lateralizes to affected ear"
+  },
+  {
+   "front": "Weber in unilateral SNHL?",
+   "back": "Lateralizes to unaffected ear"
+  },
+  {
+   "front": "Tuning fork frequency?",
+   "back": "512 Hz"
+  },
+  {
+   "front": "dB change that doubles sound pressure?",
+   "back": "6 dB (20 dB = tenfold)"
+  },
+  {
+   "front": "Ménière audiogram exception to SNHL pattern?",
+   "back": "Low-frequency loss"
+  },
+  {
+   "front": "Normal word recognition score?",
+   "back": "88–100% (normal or conductive loss)"
+  },
+  {
+   "front": "Rollover phenomenon?",
+   "back": "Discrimination worsens at higher intensity → CN VIII/central lesion"
+  },
+  {
+   "front": "Type B tympanogram?",
+   "back": "Flat — middle ear effusion"
+  },
+  {
+   "front": "Type C tympanogram?",
+   "back": "Negative pressure — Eustachian tube obstruction"
+  },
+  {
+   "front": "Type Ad vs As tympanogram?",
+   "back": "Ad: ossicular discontinuity; As: otosclerosis"
+  },
+  {
+   "front": "Acoustic reflex decay?",
+   "back": "Neural loss (vestibular schwannoma)"
+  },
+  {
+   "front": "Otoacoustic emissions indicate?",
+   "back": "Intact outer hair cells"
+  },
+  {
+   "front": "ABR uses?",
+   "back": "Retrocochlear lesions, unreliable patients, intraoperative monitoring, brain death"
+  },
+  {
+   "front": "cVEMP pathway?",
+   "back": "Saccule → inferior vestibular nerve → SCM"
+  },
+  {
+   "front": "Low VEMP threshold?",
+   "back": "SSCD, third window, perilymphatic fistula"
+  },
+  {
+   "front": "Imaging for cholesteatoma vs vestibular schwannoma?",
+   "back": "Temporal bone CT vs MRI"
+  },
+  {
+   "front": "Conductive vs sensorineural loss treatment?",
+   "back": "Conductive: surgical; SNHL: medical/devices"
+  },
+  {
+   "front": "Treatment of middle-ear effusion?",
+   "back": "Tympanostomy tubes"
+  },
+  {
+   "front": "CROS hearing aid?",
+   "back": "Microphone on deaf side routes sound to good ear"
+  },
+  {
+   "front": "Only device that restores hearing in a deaf ear?",
+   "back": "Cochlear implant"
+  },
+  {
+   "front": "Cochlear implant criteria?",
+   "back": "Severe–profound loss; open-set sentence recognition ≤40% best-aided"
+  },
+  {
+   "front": "Hybrid cochlear implant?",
+   "back": "High-frequency loss with preserved low-frequency hearing"
+  },
+  {
+   "front": "Brainstem auditory implant indication?",
+   "back": "No cochlea or bilateral CN VIII destruction (NF2)"
+  },
+  {
+   "front": "Gene therapy that restored hearing in deaf children?",
+   "back": "AAV-delivered otoferlin"
+  },
+  {
+   "front": "When to place tubes for effusion?",
+   "back": "Effusion ≥12 weeks"
+  },
+  {
+   "front": "Preventing aminoglycoside ototoxicity?",
+   "back": "Monitor peak and trough levels"
+  },
+  {
+   "front": "OSHA hearing program trigger?",
+   "back": "8-h average exposure of 85 dB"
+  },
+  {
+   "front": "OSHA exposure limits?",
+   "back": "90 dB 8 h; 95 dB 4 h; 100 dB 2 h"
+  },
+  {
+   "front": "Normal conversation loudness?",
+   "back": "55–65 dB"
+  },
+  {
+   "front": "Painful sound level?",
+   "back": "125 dB"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 35-year-old has reduced hearing in the left ear. With a 512-Hz tuning fork, bone conduction is louder than air conduction on the left, and the Weber test lateralizes to the left. What type of hearing loss is present?",
+   "options": [
+    "Left sensorineural",
+    "Right sensorineural",
+    "Left conductive",
+    "Right conductive",
+    "Bilateral sensorineural"
+   ],
+   "answer": 2,
+   "explain": "With conductive loss (≥30 dB), bone conduction is heard louder than air conduction on the Rinne test, and the Weber test lateralizes to the affected ear. (A: Sensorineural loss keeps AC > BC, and Weber goes to the unaffected ear.) (B: Weber would lateralize left, but Rinne would be normal on the left.) (D: Weber would lateralize right.) (E: Weber would be midline.) Source: Ch 0036, Approach to the Patient (Rinne and Weber)"
+  },
+  {
+   "q": "A 52-year-old woman has gradual hearing loss in the right ear, right-sided tinnitus and mild imbalance. Audiometry shows mild asymmetric right sensorineural loss with disproportionately poor word recognition. What is the most appropriate next step?",
+   "options": [
+    "MRI of the internal auditory canals and brain",
+    "CT of the temporal bone",
+    "Hearing aid trial only",
+    "Tympanostomy tube",
+    "Low-salt diet"
+   ],
+   "answer": 0,
+   "explain": "Asymmetric SNHL with greater-than-expected loss of discrimination suggests vestibular schwannoma. MRI is superior to CT for retrocochlear pathology. (B: CT is for bony anatomy.) (C: Misses a retrocochlear lesion.) (D: For middle-ear effusion.) (E: For Ménière's disease.) Source: Ch 0036, Speech audiometry; Imaging Studies"
+  },
+  {
+   "q": "A 28-year-old woman noticed progressive hearing loss in both ears during her pregnancy. The ear canals and tympanic membranes are normal. Audiometry shows low-frequency conductive hearing loss, and acoustic reflexes are absent. What is the most likely diagnosis?",
+   "options": [
+    "Superior semicircular canal dehiscence",
+    "Presbycusis",
+    "Ménière's disease",
+    "Otosclerosis",
+    "Serous otitis media"
+   ],
+   "answer": 3,
+   "explain": "Otosclerosis (stapes fixation) causes low-frequency conductive loss with a normal canal and TM. It often becomes noticeable during pregnancy, and the acoustic reflex is absent. (A: The acoustic reflex is present in third-window disorders.) (B: Sensorineural, high-frequency.) (C: Sensorineural.) (E: The TM would be abnormal.) Source: Ch 0036, Conductive Hearing Loss; Acoustic reflex"
+  },
+  {
+   "q": "A 48-year-old man has recurrent attacks of rotatory vertigo lasting hours, with fluctuating low-frequency hearing loss, tinnitus and fullness in the right ear. MRI is normal. What is the mainstay of treatment to control his vertigo?",
+   "options": [
+    "Labyrinthectomy",
+    "2-g/day low-salt diet",
+    "Intratympanic gentamicin",
+    "Cochlear implant",
+    "Long-term oral glucocorticoids"
+   ],
+   "answer": 1,
+   "explain": "A 2-g/day low-salt diet is the mainstay for controlling rotatory vertigo in Ménière's disease. Diuretics, short oral steroids, intratympanic steroids or gentamicin are adjuncts for recalcitrant cases. (A: Reserved for unresponsive cases.) (C: An adjunct for recalcitrant cases.) (D: Not for vertigo.) (E: Only a short course.) Source: Ch 0036, Ménière's Disease"
+  },
+  {
+   "q": "A 45-year-old construction worker who also hunts has gradual bilateral hearing loss. Which audiogram finding is characteristic of his most likely diagnosis?",
+   "options": [
+    "Low-frequency conductive loss",
+    "Flat conductive loss at all frequencies",
+    "Unilateral low-frequency sensorineural loss",
+    "Normal pure tones with abnormal tympanometry",
+    "A sensorineural notch at 3000–4000 Hz"
+   ],
+   "answer": 4,
+   "explain": "Permanent noise-induced hearing loss typically shows a \"noise notch,\" with elevated thresholds at 3000–4000 Hz. (A: Early otosclerosis.) (B: Mixed mass/stiffness conductive loss.) (C: Ménière's disease.) (D: Middle-ear disease.) Source: Ch 0036, Noise-Induced Hearing Loss"
+  },
+  {
+   "q": "A 40-year-old has had a foul-smelling draining left ear for months despite several courses of appropriate antibiotics. Otoscopy shows an aural polyp obscuring the eardrum, and audiometry shows conductive hearing loss. What is the most likely diagnosis?",
+   "options": [
+    "Cholesteatoma",
+    "Otosclerosis",
+    "Ménière's disease",
+    "Vestibular schwannoma",
+    "Eustachian tube dysfunction"
+   ],
+   "answer": 0,
+   "explain": "A chronically draining ear that fails appropriate antibiotics suggests cholesteatoma, and an aural polyp obscuring the TM is highly suggestive. Surgery is required. (B: Normal TM, no drainage.) (C: Sensorineural, no otorrhea.) (D: Sensorineural.) (E: Doesn't explain the polyp and refractory drainage.) Source: Ch 0036, Conductive Hearing Loss (Cholesteatoma)"
+  },
+  {
+   "q": "A 44-year-old reports vertigo triggered by loud sounds and by pressing on the tragus. She hears her own eye movements and footsteps loudly. Audiometry shows conductive hearing loss with intact acoustic reflexes. Which finding would support the diagnosis?",
+   "options": [
+    "Elevated VEMP threshold",
+    "Low VEMP activation threshold and bone erosion over the superior canal on CT",
+    "Absent otoacoustic emissions",
+    "Flat type B tympanogram",
+    "Elevated summating/action potential ratio on electrocochleography"
+   ],
+   "answer": 1,
+   "explain": "Superior semicircular canal dehiscence (Tullio phenomenon, tragal-pressure vertigo, hearing one's own eye movements) is diagnosed by a low VEMP threshold and inner-ear erosion on CT. The acoustic reflex is present, unlike in otosclerosis. (A: The threshold is lower.) (C: Not diagnostic.) (D: Effusion.) (E: Ménière's disease.) Source: Ch 0036, Third window; VEMP"
+  },
+  {
+   "q": "A 6-year-old has decreased hearing after a cold. Tympanometry shows compliance that does not change as ear canal pressure changes. What does this indicate?",
+   "options": [
+    "Normal middle ear",
+    "Ossicular discontinuity",
+    "Middle-ear effusion",
+    "Eustachian tube obstruction with negative pressure",
+    "Otosclerosis"
+   ],
+   "answer": 2,
+   "explain": "Compliance that doesn't change with pressure (type B) suggests middle-ear effusion. (A: Type A.) (B: Type Ad.) (D: Type C.) (E: Type As.) Source: Ch 0036, Tympanometry"
+  },
+  {
+   "q": "A 58-year-old man has a new unilateral serous middle-ear effusion and no history of ear disease. What additional evaluation is indicated?",
+   "options": [
+    "Allergy testing",
+    "Repeat otoscopy in 6 months",
+    "Brain MRI",
+    "Fiberoptic examination of the nasopharynx and larynx",
+    "Audiogram only"
+   ],
+   "answer": 3,
+   "explain": "A unilateral serous effusion or unexplained otalgia should prompt a fiberoptic exam of the nasopharynx and larynx to exclude neoplasm. (A: Not indicated.) (B: Delays the diagnosis of a possible tumor.) (C: Not the stated evaluation.) (E: Incomplete.) Source: Ch 0036, Approach to the Patient (Examination)"
+  },
+  {
+   "q": "A 50-year-old woman hears a whooshing sound in her right ear, synchronous with her heartbeat. Otoscopy is normal. What is the most appropriate evaluation?",
+   "options": [
+    "Reassurance and white noise masking",
+    "Hearing aid",
+    "Tympanostomy tube",
+    "Electrocochleography",
+    "Vascular imaging of the head (MRA/MRV or CT angiography)"
+   ],
+   "answer": 4,
+   "explain": "Pulsatile tinnitus requires vascular evaluation to exclude glomus jugulare tumors, aneurysms, dural AV fistulas and arterial stenoses. Jugular bulb abnormalities are most common. (A: Only after vascular causes are excluded.) (B: Doesn't evaluate the cause.) (C: Not indicated.) (D: Used for Ménière's disease.) Source: Ch 0036, Tinnitus"
+  },
+  {
+   "q": "A 78-year-old with bilateral presbycusis has used well-fitted hearing aids for 3 years. His open-set sentence recognition is 30% with the aids. What is the most appropriate next step?",
+   "options": [
+    "Cochlear implant evaluation",
+    "Stapedectomy",
+    "Stronger hearing aids alone",
+    "Tympanoplasty",
+    "Brainstem auditory implant"
+   ],
+   "answer": 0,
+   "explain": "Cochlear implant criteria are severe-to-profound loss with open-set sentence recognition ≤40% under best-aided conditions. Hearing aids can't restore clarity. (B: For otosclerosis.) (C: Can't restore clarity.) (D: For TM perforation.) (E: For absent cochleae or destroyed CN VIII.) Source: Ch 0036, Treatment (Cochlear implants)"
+  },
+  {
+   "q": "An 82-year-old woman has a cerumen impaction. Her ear canals are dry and fragile. How should the cerumen be removed?",
+   "options": [
+    "Ear canal irrigation",
+    "Wall-mounted suction or a cerumen loop",
+    "Cotton-tipped applicators at home",
+    "Leave it in place",
+    "Refer for tympanoplasty"
+   ],
+   "answer": 1,
+   "explain": "In the elderly, the ear canal is often dry and fragile. Clean cerumen with wall-mounted suction or loops and avoid irrigation. (A: Avoid in the elderly.) (C: Not recommended.) (D: Impaction causes conductive loss.) (E: Not indicated.) Source: Ch 0036, Approach to the Patient (Examination)"
+  },
+  {
+   "q": "A 66-year-old man with hypertension suddenly develops hearing loss and vertigo in the left ear. Which possibility makes urgent evaluation important?",
+   "options": [
+    "Ménière's disease",
+    "Otosclerosis",
+    "Labyrinthine infarction that may herald basilar artery infarction",
+    "Presbycusis",
+    "Cerumen impaction"
+   ],
+   "answer": 2,
+   "explain": "Isolated labyrinthine infarction (usually AICA) presents with acute hearing loss and vertigo and may herald catastrophic basilar artery infarction. (A: Not an emergency.) (B: Gradual.) (D: Gradual, bilateral.) (E: No vertigo.) Source: Ch 0036, Sensorineural Hearing Loss (central causes)"
+  },
+  {
+   "q": "Under OSHA rules, how long may a worker be exposed to 95 dB in the workplace?",
+   "options": [
+    "8 hours",
+    "16 hours",
+    "1 hour",
+    "4 hours",
+    "2 hours"
+   ],
+   "answer": 3,
+   "explain": "OSHA halves allowed exposure for each 5 dB increase: 90 dB for 8 h, 95 dB for 4 h, 100 dB for 2 h. (A: That is the limit for 90 dB.) (B: Too long.) (C: Too short for 95 dB.) (E: That is the limit for 100 dB.) Source: Ch 0036, Prevention"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0037-upper-respiratory-symptoms-earache-sinus-symptoms-sore-throat",
+ "name": "Upper Respiratory Symptoms: Earache, Sinus Symptoms, Sore Throat (Harrison Ch 37)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 37: Upper Respiratory Symptoms: Earache, Sinus Symptoms, Sore Throat.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "URI definition?",
+   "back": "Acute respiratory infection above the vocal cords"
+  },
+  {
+   "front": "URIs per year: adults vs children?",
+   "back": "Adults 2–4; children 6–10"
+  },
+  {
+   "front": "Symptom specific for COVID-19?",
+   "back": "New loss of taste or smell"
+  },
+  {
+   "front": "Common acute respiratory infections that warrant antibiotics?",
+   "back": "AOM, sinusitis, strep pharyngitis, pneumonia"
+  },
+  {
+   "front": "Proportion of ambulatory respiratory antibiotic prescriptions that are inappropriate?",
+   "back": "At least half"
+  },
+  {
+   "front": "Share of antibiotic use that is ambulatory?",
+   "back": "~85%"
+  },
+  {
+   "front": "CDC outpatient stewardship core elements?",
+   "back": "Commitment; at least one policy or practice (assessed); monitoring with feedback; education for clinicians and patients"
+  },
+  {
+   "front": "Stewardship tests found ineffective or not durable (Ch 37)?",
+   "back": "Procalcitonin (ineffective); CRP (not durable)"
+  },
+  {
+   "front": "Delayed antibiotic prescription per Ch 37?",
+   "back": "Conceptually flawed — avoid"
+  },
+  {
+   "front": "Most common cause of common cold?",
+   "back": "Rhinovirus (>100 serotypes)"
+  },
+  {
+   "front": "Common cold duration?",
+   "back": "5–10 days, often up to 14"
+  },
+  {
+   "front": "Treatment of rhinorrhea in URI?",
+   "back": "Ipratropium"
+  },
+  {
+   "front": "Topical decongestant limit?",
+   "back": "Oxymetazoline ≤5 days"
+  },
+  {
+   "front": "Cough and cold medicines in children?",
+   "back": "Not under age 6"
+  },
+  {
+   "front": "Honey for sore throat — minimum age?",
+   "back": ">1 year"
+  },
+  {
+   "front": "URI red flags?",
+   "back": "Fever >102°F, chest pain, dyspnea, dizziness, confusion, new ear/sinus pain, >14 days"
+  },
+  {
+   "front": "Ear pain >50 with headache, systemic symptoms, normal ear exam?",
+   "back": "Temporal arteritis"
+  },
+  {
+   "front": "Nerve carrying referred ear pain from MI?",
+   "back": "Vagus (CN X)"
+  },
+  {
+   "front": "Nerve carrying referred ear pain from tonsillitis/pharyngitis?",
+   "back": "Glossopharyngeal (CN IX)"
+  },
+  {
+   "front": "Relapsing polychondritis ear finding?",
+   "back": "Red/violaceous auricle sparing the earlobe"
+  },
+  {
+   "front": "Otitis externa organisms?",
+   "back": "Pseudomonas, S. aureus; fungi (Aspergillus, Candida)"
+  },
+  {
+   "front": "Fungal otitis externa features?",
+   "back": "Pruritus and discharge, little pain"
+  },
+  {
+   "front": "Exam sign of otitis externa?",
+   "back": "Pain on moving auricle or tragus"
+  },
+  {
+   "front": "Malignant otitis externa — who and cranial nerves?",
+   "back": "Older diabetics/immunosuppressed; CN VII, IX, XI, XII"
+  },
+  {
+   "front": "Otitis externa treatment?",
+   "back": "Topical antibiotic + steroid 7–10 days"
+  },
+  {
+   "front": "Ear drops to avoid with TM perforation?",
+   "back": "Polymyxin B–neomycin–hydrocortisone (ototoxic)"
+  },
+  {
+   "front": "Ineffective otitis externa treatments?",
+   "back": "Oral antibiotics, topical antifungals"
+  },
+  {
+   "front": "Preventing recurrent otitis externa?",
+   "back": "Acetic acid or aluminum acetate drops"
+  },
+  {
+   "front": "AOM peak age?",
+   "back": "6–24 months"
+  },
+  {
+   "front": "AOM bacteria?",
+   "back": "S. pneumoniae, nontypeable H. influenzae, M. catarrhalis"
+  },
+  {
+   "front": "AOM diagnosis?",
+   "back": "Moderate–severe TM bulging or new otorrhea (or mild bulging + <48 h symptoms or intense erythema)"
+  },
+  {
+   "front": "AOM without middle-ear effusion?",
+   "back": "Don't diagnose AOM"
+  },
+  {
+   "front": "Proportion of AOM resolving without antibiotics?",
+   "back": "Up to 80%"
+  },
+  {
+   "front": "AOM antibiotic indications?",
+   "back": "<6 mo; bilateral 6 mo–2 y; otorrhea ≥6 mo; severe otalgia, pain ≥2 d or T >102.2°F"
+  },
+  {
+   "front": "AOM NNT vs NNH?",
+   "back": "NNT 20 (pain day 2–3); NNH 14; NNT ~5000 to prevent mastoiditis"
+  },
+  {
+   "front": "AOM first-line antibiotic?",
+   "back": "High-dose amoxicillin 90 mg/kg/d (max 3 g)"
+  },
+  {
+   "front": "AOM after amoxicillin in prior 30 days?",
+   "back": "Amoxicillin-clavulanate"
+  },
+  {
+   "front": "AOM treatment duration?",
+   "back": "10 d if <2 y or severe; 5–7 d ages 2–5; 5 d ≥6 y"
+  },
+  {
+   "front": "AOM not better at 48–72 h?",
+   "back": "Amox-clav, oral cephalosporin, or IM ceftriaxone × 3 days"
+  },
+  {
+   "front": "Tubes for recurrent AOM?",
+   "back": "3 episodes in 6 months or 4 in 1 year"
+  },
+  {
+   "front": "Adult AOM treatment?",
+   "back": "Amoxicillin + decongestants, analgesics"
+  },
+  {
+   "front": "OME definition?",
+   "back": "Middle-ear fluid without acute infection"
+  },
+  {
+   "front": "OME natural history?",
+   "back": "Resolves in 4–6 weeks; chronic if >3 months"
+  },
+  {
+   "front": "OME treatment?",
+   "back": "Tympanostomy tubes; adenoidectomy if indicated; drugs don't help"
+  },
+  {
+   "front": "Mastoiditis in an older child — suspect?",
+   "back": "Cholesteatoma"
+  },
+  {
+   "front": "Mastoiditis signs?",
+   "back": "Postauricular erythema, tenderness, fluctuance, protruding auricle"
+  },
+  {
+   "front": "Bezold abscess?",
+   "back": "Abscess medial to SCM tracking into deep cervical fascia"
+  },
+  {
+   "front": "Mastoiditis treatment?",
+   "back": "Admit, IV antibiotics + myringotomy; mastoidectomy if no improvement in 48 h"
+  },
+  {
+   "front": "Mastoiditis antibiotics after recent antibiotics?",
+   "back": "Vancomycin + antipseudomonal penicillin"
+  },
+  {
+   "front": "Mastoiditis antibiotic duration?",
+   "back": "IV 7–10 days then complete 4 weeks oral"
+  },
+  {
+   "front": "Sinus symptom time categories?",
+   "back": "Acute <4 wk; subacute 4–12; chronic ≥12"
+  },
+  {
+   "front": "Rhinitis from topical decongestants?",
+   "back": "Rhinitis medicamentosa"
+  },
+  {
+   "front": "Proportion of acute sinusitis that is bacterial?",
+   "back": "<2%"
+  },
+  {
+   "front": "Is sinus transillumination useful?",
+   "back": "No — not accurate"
+  },
+  {
+   "front": "Recurrent acute sinusitis definition?",
+   "back": "≥4 episodes per year, symptom-free between"
+  },
+  {
+   "front": "Invasive fungal sinusitis organisms and hosts?",
+   "back": "Mucorales, Aspergillus; uncontrolled diabetes, transplant"
+  },
+  {
+   "front": "Invasive fungal sinusitis workup?",
+   "back": "Emergency nasal endoscopy with biopsy + gadolinium MRI"
+  },
+  {
+   "front": "Nosocomial sinusitis setting?",
+   "back": "Critically ill, nasotracheal intubation; unexplained fever"
+  },
+  {
+   "front": "Sinusitis antibiotic criteria?",
+   "back": "Persistent ≥10 d; severe (fever >102°F + purulence/pain 3–4 d); worsening after initial improvement"
+  },
+  {
+   "front": "Sinusitis first-line antibiotic?",
+   "back": "Amoxicillin-clavulanate 875/125 bid × 7 days"
+  },
+  {
+   "front": "Sinusitis with mild vs severe penicillin allergy?",
+   "back": "Mild: cefuroxime; severe: doxycycline"
+  },
+  {
+   "front": "Why avoid macrolides in sinusitis?",
+   "back": "Macrolide-resistant S. pneumoniae"
+  },
+  {
+   "front": "Imaging for refractory sinusitis?",
+   "back": "Noncontrast CT"
+  },
+  {
+   "front": "Chronic sinusitis cardinal symptoms?",
+   "back": "Facial pain/pressure, discharge/postnasal drip, congestion, hyposmia"
+  },
+  {
+   "front": "Why confirm chronic sinusitis objectively?",
+   "back": "Up to 40% with symptoms have no mucosal disease"
+  },
+  {
+   "front": "Chronic sinusitis with polyps profile?",
+   "back": "Men, adults, anosmia, asthma, aspirin sensitivity; TH2/eosinophilic"
+  },
+  {
+   "front": "Allergic fungal sinusitis mucus?",
+   "back": "Greenish-brown, peanut butter–like with hyphae"
+  },
+  {
+   "front": "Allergic fungal sinusitis treatment?",
+   "back": "Surgery + perioperative steroids (medical therapy ineffective)"
+  },
+  {
+   "front": "Unilateral polyps with bloody discharge?",
+   "back": "Consider tumor"
+  },
+  {
+   "front": "Mainstay for chronic sinusitis with polyps?",
+   "back": "Intranasal glucocorticoids"
+  },
+  {
+   "front": "Antibiotic with modest evidence in CRS without polyps?",
+   "back": "3 months of macrolide"
+  },
+  {
+   "front": "Only common sore throat cause needing antibiotics?",
+   "back": "Group A strep"
+  },
+  {
+   "front": "Do antibiotics prevent PSGN?",
+   "back": "No"
+  },
+  {
+   "front": "GAS prevalence in adult vs child sore throat?",
+   "back": "~10% adults; up to 35% children"
+  },
+  {
+   "front": "Centor criteria?",
+   "back": "Fever history, absent cough, tender anterior cervical nodes, tonsillar exudate/swelling"
+  },
+  {
+   "front": "Centor 0–1 management?",
+   "back": "No test, no antibiotic"
+  },
+  {
+   "front": "Centor 2–3 management?",
+   "back": "Rapid antigen test"
+  },
+  {
+   "front": "Centor 4 management?",
+   "back": "Empiric antibiotics or rapid test"
+  },
+  {
+   "front": "Strep testing in children?",
+   "back": "Confirm with testing; Centor less specific"
+  },
+  {
+   "front": "Rapid strep test accuracy?",
+   "back": "Sensitivity ~80%, specificity ~95%"
+  },
+  {
+   "front": "Gold standard for true GAS infection?",
+   "back": "Fourfold rise in antibodies"
+  },
+  {
+   "front": "GAS carriage rates?",
+   "back": "Up to 20% schoolchildren; ~5% adolescents/young adults"
+  },
+  {
+   "front": "Strep pharyngitis antibiotic of choice?",
+   "back": "Penicillin × 10 days"
+  },
+  {
+   "front": "Strep pharyngitis with severe penicillin allergy?",
+   "back": "Erythromycin, clarithromycin or clindamycin"
+  },
+  {
+   "front": "Steroids for strep throat?",
+   "back": "Not recommended"
+  },
+  {
+   "front": "Scarlatiniform rash with pharyngitis?",
+   "back": "GAS or Arcanobacterium haemolyticum"
+  },
+  {
+   "front": "Pharyngitis with pseudomembrane after travel?",
+   "back": "Diphtheria"
+  },
+  {
+   "front": "Mono exam clues?",
+   "back": "Posterior cervical/auricular nodes, splenomegaly, palatine petechiae, gelatinous uvula"
+  },
+  {
+   "front": "Mono hematologic criteria?",
+   "back": "Lymphocytes >4000/μL or >50% with >10% atypical"
+  },
+  {
+   "front": "Heterophile sensitivity over time?",
+   "back": "40% week 1; 80–90% by week 3"
+  },
+  {
+   "front": "When to treat group C/G strep?",
+   "back": "Persistent sore throat with positive culture"
+  },
+  {
+   "front": "Lemierre syndrome?",
+   "back": "Septic IJ thrombophlebitis + metastatic infection (lung); Fusobacterium necrophorum"
+  },
+  {
+   "front": "Ludwig angina?",
+   "back": "Submandibular (dental) infection → floor-of-mouth swelling displacing tongue"
+  },
+  {
+   "front": "Peritonsillar abscess signs?",
+   "back": "Trismus, hot potato voice, drooling, unilateral palatal bulge, uvular deviation"
+  },
+  {
+   "front": "Peritonsillar abscess treatment?",
+   "back": "Needle aspiration ± tonsillectomy + antibiotics"
+  },
+  {
+   "front": "Imaging for head and neck abscess?",
+   "back": "CT (except obvious peritonsillar)"
+  },
+  {
+   "front": "Empiric antibiotics for deep neck abscess?",
+   "back": "Ampicillin-sulbactam, clindamycin + ceftriaxone, or meropenem"
+  },
+  {
+   "front": "Epiglottitis exam precaution?",
+   "back": "Don't swab/examine pharynx except in controlled setting (laryngospasm)"
+  },
+  {
+   "front": "Epiglottitis x-ray sign?",
+   "back": "Thumb sign"
+  },
+  {
+   "front": "Adult epiglottitis organisms?",
+   "back": "S. pneumoniae, S. pyogenes, S. aureus (H. influenzae less common)"
+  },
+  {
+   "front": "Croup?",
+   "back": "Parainfluenza laryngotracheobronchitis with barking cough"
+  },
+  {
+   "front": "Laryngitis treatment?",
+   "back": "Voice rest, humidification, hydration; antibiotics ineffective"
+  },
+  {
+   "front": "Laryngitis duration prompting ENT referral?",
+   "back": ">3 weeks"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 32-year-old woman has had sore throat and fever for 2 days. She has no cough. Exam shows tonsillar exudate, but no tender anterior cervical nodes. According to the Centor approach, what is the most appropriate management?",
+   "options": [
+    "Empirical penicillin",
+    "Rapid streptococcal antigen test, with treatment guided by the result",
+    "No test and no antibiotic",
+    "Throat culture only",
+    "Monospot test"
+   ],
+   "answer": 1,
+   "explain": "She meets 3 Centor criteria (fever, absence of cough, tonsillar exudate). Adults with 2–3 criteria have an intermediate probability (8–19%) and should get a rapid antigen test to guide antibiotics. (A: Empirical treatment is an option only with 4 criteria.) (C: For 0–1 criteria.) (D: Not routine in adults (24–48 h delay).) (E: No mono features.) Source: Ch 0037, Streptococcal Pharyngitis; Table 37-4"
+  },
+  {
+   "q": "A 25-year-old man has a positive rapid streptococcal antigen test. He has no drug allergies. What is the antibiotic of choice?",
+   "options": [
+    "Penicillin for 10 days",
+    "Azithromycin for 5 days",
+    "Amoxicillin-clavulanate for 7 days",
+    "Cephalexin for 5 days",
+    "Levofloxacin for 7 days"
+   ],
+   "answer": 0,
+   "explain": "Penicillin (500 mg qid or 1000 mg bid for 10 days) is the antibiotic of choice. It is narrow-spectrum and inexpensive, and no GAS isolate has been resistant. (B: Macrolides are for severe penicillin allergy.) (C: Unnecessarily broad.) (D: For non-anaphylactic penicillin allergy, given for 10 days.) (E: Not indicated.) Source: Ch 0037, Treatment: Streptococcal Pharyngitis; Table 37-5"
+  },
+  {
+   "q": "A 40-year-old has had rhinorrhea, cough and a mild sore throat for 3 days. He has no fever and no tonsillar exudate or tender nodes. What is the best management?",
+   "options": [
+    "Rapid strep test",
+    "Throat culture",
+    "No strep test and no antibiotic; symptomatic treatment",
+    "Empirical amoxicillin",
+    "Single dose of dexamethasone"
+   ],
+   "answer": 2,
+   "explain": "Adults meeting 0–1 Centor criteria have a ~2–3% probability of GAS and should be neither tested nor treated. A positive test would likely reflect carriage. (A: Not indicated with 0–1 criteria.) (B: Not routine.) (D: Viral illness.) (E: Steroids are not recommended.) Source: Ch 0037, Table 37-4"
+  },
+  {
+   "q": "A 50-year-old woman has had purulent nasal discharge, facial pressure and congestion for 11 days without improvement despite decongestants and analgesics. She has no penicillin allergy. What is the first-line treatment?",
+   "options": [
+    "Azithromycin for 5 days",
+    "Levofloxacin for 7 days",
+    "Noncontrast sinus CT before treatment",
+    "Amoxicillin-clavulanate 875/125 mg twice daily for 7 days",
+    "Intranasal saline only"
+   ],
+   "answer": 3,
+   "explain": "Symptoms lasting ≥10 days meet the \"persistent\" criterion. Amoxicillin-clavulanate 875/125 mg bid for 7 days is the antibiotic of choice. (A: Macrolides are not recommended because of pneumococcal resistance.) (B: Second-line, with significant adverse effects.) (C: Imaging is for treatment failure or complications.) (E: Antibiotics are indicated.) Source: Ch 0037, Treatment: Acute Sinusitis; Table 37-2"
+  },
+  {
+   "q": "A 45-year-old man meets criteria for antibiotic treatment of acute bacterial sinusitis. He had anaphylaxis to penicillin. What is a reasonable antibiotic?",
+   "options": [
+    "Cefuroxime",
+    "Azithromycin",
+    "Amoxicillin",
+    "Clarithromycin",
+    "Doxycycline"
+   ],
+   "answer": 4,
+   "explain": "For severe penicillin allergy, doxycycline is a reasonable alternative. Macrolides are specifically not recommended for sinusitis. (A: For mild penicillin allergy.) (B: Macrolide resistance.) (C: Penicillin.) (D: Macrolide resistance.) Source: Ch 0037, Treatment: Acute Sinusitis"
+  },
+  {
+   "q": "An 18-month-old has a fever of 101°F and bulging, cloudy tympanic membranes in both ears. She hasn't had antibiotics recently. What is the most appropriate treatment?",
+   "options": [
+    "High-dose amoxicillin (90 mg/kg/day)",
+    "Observation only",
+    "Azithromycin",
+    "Topical antibiotic drops",
+    "Tympanostomy tubes"
+   ],
+   "answer": 0,
+   "explain": "Children 6 months to 2 years with bilateral AOM should get antibiotics. High-dose amoxicillin (90 mg/kg/day, max 3 g) for 10 days (<2 years) is the drug of choice. (B: Bilateral disease under age 2 is an indication for treatment.) (C: Not the recommended choice.) (D: Not the treatment for AOM.) (E: For recurrent AOM.) Source: Ch 0037, Treatment: Acute Otitis Media; Table 37-1"
+  },
+  {
+   "q": "A 3-year-old with acute otitis media that meets treatment criteria finished a course of amoxicillin 2 weeks ago. What should be prescribed?",
+   "options": [
+    "High-dose amoxicillin again",
+    "Amoxicillin-clavulanate",
+    "Azithromycin",
+    "Oral prednisone",
+    "Observation only"
+   ],
+   "answer": 1,
+   "explain": "If the patient received amoxicillin in the prior 30 days, prescribe amoxicillin-clavulanate (90/6.4 mg/kg per day in two divided doses). (A: Recent amoxicillin exposure.) (C: Not recommended.) (D: Not indicated.) (E: She meets treatment criteria.) Source: Ch 0037, Treatment: Acute Otitis Media"
+  },
+  {
+   "q": "A 74-year-old man with poorly controlled diabetes has severe right ear pain, otorrhea and fever for 2 weeks. He now has right facial weakness. What is the most likely diagnosis?",
+   "options": [
+    "Bell's palsy",
+    "Acute otitis media",
+    "Malignant otitis externa",
+    "Fungal otitis externa",
+    "Cholesteatoma"
+   ],
+   "answer": 2,
+   "explain": "Malignant otitis externa involves the temporal bone in older diabetic or immunosuppressed patients, may cause fever, and can affect CN VII, IX, XI or XII. (A: Doesn't explain severe otorrhea and fever.) (B: Doesn't explain the palsy in this setting.) (D: Pruritus with little pain.) (E: Chronic drainage, conductive loss.) Source: Ch 0037, Malignant Otitis Externa"
+  },
+  {
+   "q": "A 16-year-old swimmer has ear pain, worse with tugging on the auricle, and an edematous ear canal with exudate. You can't confirm that the tympanic membrane is intact. Which treatment is preferred?",
+   "options": [
+    "Oral amoxicillin",
+    "Topical antifungal drops",
+    "Polymyxin B–neomycin–hydrocortisone drops",
+    "Ciprofloxacin–hydrocortisone drops",
+    "Oral ciprofloxacin"
+   ],
+   "answer": 3,
+   "explain": "Topical antibacterial plus glucocorticoid is the mainstay. Polymyxin B–neomycin–hydrocortisone should be avoided if the TM may be perforated (ototoxicity); ciprofloxacin–hydrocortisone is the alternative. (A: Oral antibiotics are ineffective.) (B: Topical antifungals are ineffective.) (C: Ototoxic if the TM is perforated.) (E: Oral antibiotics are ineffective.) Source: Ch 0037, Treatment: Otitis Externa"
+  },
+  {
+   "q": "A 19-year-old man has had a sore throat for 10 days that isn't resolving, with rigors and painful swelling of the left side of the neck. Chest imaging shows multiple nodules. What is the most likely diagnosis?",
+   "options": [
+    "Infectious mononucleosis",
+    "Peritonsillar abscess",
+    "Gonococcal pharyngitis",
+    "Diphtheria",
+    "Lemierre syndrome"
+   ],
+   "answer": 4,
+   "explain": "Lemierre syndrome (septic IJ thrombophlebitis with metastatic infection, most often to the lung; Fusobacterium necrophorum) should be considered in a young adult with non-resolving pharyngitis plus rigors and neck pain or swelling. (A: Doesn't explain the septic lung nodules.) (B: Trismus, palatal bulging.) (C: Doesn't cause septic emboli.) (D: Pseudomembrane, travel.) Source: Ch 0037, Lemierre Syndrome"
+  },
+  {
+   "q": "A 19-year-old student has fever, exudative pharyngitis, posterior cervical lymphadenopathy, palatine petechiae and splenomegaly for 5 days. A heterophile antibody test is negative. Lymphocytes are 55%, with 15% atypical. What is the best interpretation?",
+   "options": [
+    "Mononucleosis remains likely; the heterophile test is positive in only ~40% during the first week",
+    "Mononucleosis is excluded",
+    "Streptococcal pharyngitis is confirmed",
+    "Acute HIV is confirmed",
+    "Start penicillin"
+   ],
+   "answer": 0,
+   "explain": "Posterior cervical nodes, splenomegaly, palatine petechiae and atypical lymphocytosis (>50% lymphocytes, >10% atypical) suggest mononucleosis. The heterophile test is positive in only 40% during the first week (80–90% by week 3). (B: A first-week negative doesn't exclude it.) (C: Not supported.) (D: Not confirmed by these findings.) (E: Not indicated.) Source: Ch 0037, Acute Infectious Mononucleosis"
+  },
+  {
+   "q": "A 58-year-old woman with diabetic ketoacidosis has facial pain, fever and headache. Over 2 days she develops left proptosis, chemosis and ophthalmoplegia. What is the most appropriate next step?",
+   "options": [
+    "Amoxicillin-clavulanate and follow-up in 1 week",
+    "Emergency nasal endoscopy with biopsy and gadolinium-enhanced MRI",
+    "Intranasal glucocorticoids",
+    "Sinus transillumination",
+    "Oral doxycycline"
+   ],
+   "answer": 1,
+   "explain": "Invasive fungal sinusitis (Mucorales, Aspergillus) in uncontrolled diabetes is an emergency. Evaluate with nasal endoscopy with biopsy and gadolinium-enhanced MRI, then IV antifungals and debridement. (A: Delays emergency care.) (C: Inadequate.) (D: Not accurate.) (E: Inadequate.) Source: Ch 0037, Invasive Fungal Sinusitis"
+  },
+  {
+   "q": "A 45-year-old man has severe sore throat, painful swallowing, a muffled voice and drooling. He is sitting forward. The oropharynx appears unremarkable. What is the most appropriate approach?",
+   "options": [
+    "Vigorous throat swab for culture in clinic",
+    "Discharge with oral penicillin",
+    "Hospital observation, with airway examination in a controlled setting such as the operating room",
+    "Rapid strep test and discharge if negative",
+    "Outpatient lateral neck x-ray and follow-up next week"
+   ],
+   "answer": 2,
+   "explain": "Suspected epiglottitis (odynophagia, muffled voice, drooling, leaning forward with an unremarkable oropharynx) requires hospital observation. Swabbing can provoke laryngospasm, so examine in a controlled setting, ideally the OR. (A: Can provoke laryngospasm.) (B: Risks airway obstruction.) (D: Misses a life-threatening diagnosis.) (E: Unsafe; the x-ray is not required.) Source: Ch 0037, Epiglottitis"
+  },
+  {
+   "q": "A 62-year-old smoker has had a hoarse voice for 5 weeks after a cold. He has no stridor or dysphagia. What is the most appropriate next step?",
+   "options": [
+    "Amoxicillin",
+    "Voice rest for another month",
+    "Oral glucocorticoids",
+    "Referral to an otolaryngologist",
+    "Proton pump inhibitor and reassurance"
+   ],
+   "answer": 3,
+   "explain": "Laryngitis lasting >3 weeks should prompt referral to an otolaryngologist, and a history of smoking raises suspicion of malignancy. (A: Antibiotics are ineffective for laryngitis.) (B: Delays evaluation.) (C: Not indicated.) (E: Misses possible malignancy.) Source: Ch 0037, Treatment: Laryngitis"
+  }
+ ]
+},
+{
  "id": "harrison-ch0039-dyspnea",
  "name": "Dyspnea (Harrison Ch 39)",
  "blurb": "Step 2 CK review of Harrison's 22e Chapter 39: Dyspnea.",
@@ -12271,6 +13415,524 @@ const HARRISON_TOPICS = [
  ]
 },
 {
+ "id": "harrison-ch0048-nausea-vomiting-and-indigestion",
+ "name": "Nausea, Vomiting, and Indigestion (Harrison Ch 48)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 48: Nausea, Vomiting, and Indigestion.",
+ "chapter": "Gastroenterology",
+ "flashcards": [
+  {
+   "front": "Vomiting vs regurgitation vs rumination?",
+   "back": "Vomiting: forceful expulsion; regurgitation: effortless; rumination: repeated regurgitation of food residue (volitional)"
+  },
+  {
+   "front": "Dyspepsia definition?",
+   "back": "Symptoms thought to originate in the gastroduodenal region"
+  },
+  {
+   "front": "Chemoreceptor trigger zone location and stimuli?",
+   "back": "Area postrema (medulla); drugs, toxins, uremia, ketoacidosis"
+  },
+  {
+   "front": "Area postrema receptors?",
+   "back": "5-HT3, M1, H1, D2"
+  },
+  {
+   "front": "Labyrinthine emesis receptors?",
+   "back": "Muscarinic M1, histamine H1"
+  },
+  {
+   "front": "Vagal afferent emesis receptor (e.g., cisplatin)?",
+   "back": "5-HT3"
+  },
+  {
+   "front": "CNS receptor mediating nausea and vomiting?",
+   "back": "NK1"
+  },
+  {
+   "front": "SMA syndrome setting?",
+   "back": "Weight loss or immobilization → duodenal compression"
+  },
+  {
+   "front": "Most prevalent type of gastroparesis?",
+   "back": "Idiopathic (post-viral in 15–20%)"
+  },
+  {
+   "front": "Systemic causes of gastroparesis?",
+   "back": "Diabetes, scleroderma, Parkinson's, amyloidosis, vagotomy, neoplasm, ischemia"
+  },
+  {
+   "front": "Intestinal pseudo-obstruction features?",
+   "back": "Dysmotility, retention, SIBO, malabsorption, nausea, bloating"
+  },
+  {
+   "front": "Chronic nausea vomiting syndrome definition?",
+   "back": "Bothersome nausea and/or ≥1 vomiting episode weekly"
+  },
+  {
+   "front": "Gastroparesis-like symptoms?",
+   "back": "Gastroparesis symptoms with normal emptying"
+  },
+  {
+   "front": "Cyclic vomiting syndrome prevalence and associations?",
+   "back": "1.4%; migraine, autonomic dysfunction, menses"
+  },
+  {
+   "front": "Cannabinoid hyperemesis criteria?",
+   "back": ">1 year heavy use ≥4 days/week; resolves after stopping ≥6 months"
+  },
+  {
+   "front": "Postoperative emesis frequency?",
+   "back": "25% of surgeries"
+  },
+  {
+   "front": "Chemo emesis: acute vs delayed mediators?",
+   "back": "Acute: 5-HT3; delayed: NK1"
+  },
+  {
+   "front": "Anticipatory chemo nausea treatment?",
+   "back": "Anxiolytics (lorazepam) or behavioral therapy"
+  },
+  {
+   "front": "Nausea in first trimester?",
+   "back": "70% of women"
+  },
+  {
+   "front": "Protein linked to hyperemesis gravidarum?",
+   "back": "GDF15"
+  },
+  {
+   "front": "Vomiting within an hour of eating?",
+   "back": "Gastroparesis or pyloric obstruction"
+  },
+  {
+   "front": "Vomiting minutes after eating?",
+   "back": "Rumination syndrome"
+  },
+  {
+   "front": "Feculent vomiting?",
+   "back": "Distal intestinal or colonic obstruction"
+  },
+  {
+   "front": "Bilious vomiting excludes?",
+   "back": "Gastric obstruction"
+  },
+  {
+   "front": "Vomiting undigested food?",
+   "back": "Zenker diverticulum or achalasia"
+  },
+  {
+   "front": "Hot showers relieving vomiting?",
+   "back": "CHS (also CVS)"
+  },
+  {
+   "front": "Succussion splash?",
+   "back": "Gastroparesis or pyloric obstruction"
+  },
+  {
+   "front": "X-ray: SBO vs ileus?",
+   "back": "SBO: air-fluid levels, ↓ colonic air; ileus: diffusely dilated loops"
+  },
+  {
+   "front": "Gastroparesis diagnostic test?",
+   "back": "Gastric emptying scintigraphy (or 13C breath test)"
+  },
+  {
+   "front": "Test confirming pseudo-obstruction?",
+   "back": "Small-intestinal manometry"
+  },
+  {
+   "front": "Test for rumination syndrome?",
+   "back": "pH/impedance + high-resolution manometry"
+  },
+  {
+   "front": "Gastroparesis diet?",
+   "back": "Low-fat liquids initially; low-residue small-particle diet"
+  },
+  {
+   "front": "Motion sickness drugs?",
+   "back": "Meclizine, dimenhydrinate, scopolamine"
+  },
+  {
+   "front": "Postoperative and chemo emesis drug class?",
+   "back": "5-HT3 antagonists (ondansetron)"
+  },
+  {
+   "front": "NK1 antagonists?",
+   "back": "Aprepitant, fosaprepitant, netupitant, rolapitant"
+  },
+  {
+   "front": "Metoclopramide mechanism?",
+   "back": "5-HT4 agonist + D2 antagonist"
+  },
+  {
+   "front": "Erythromycin as prokinetic?",
+   "back": "Motilin agonist; tolerance limits long-term use"
+  },
+  {
+   "front": "Domperidone?",
+   "back": "Peripheral D2 antagonist (not in US); hyperprolactinemia"
+  },
+  {
+   "front": "Drug for intestinal pseudo-obstruction?",
+   "back": "Octreotide"
+  },
+  {
+   "front": "Metoclopramide key risk?",
+   "back": "Irreversible tardive dyskinesia (older patients) — document"
+  },
+  {
+   "front": "Antiemetics/prokinetics prolonging QTc?",
+   "back": "Domperidone, erythromycin, TCAs, 5-HT3 antagonists"
+  },
+  {
+   "front": "Highly emetogenic chemo regimen?",
+   "back": "5-HT3 antagonist + NK1 antagonist + glucocorticoid"
+  },
+  {
+   "front": "Refractory gastroparesis options?",
+   "back": "G-POEM/pyloroplasty, jejunostomy feeding, gastric electrical stimulation"
+  },
+  {
+   "front": "Pyloric botox for gastroparesis?",
+   "back": "No better than sham in controlled trials"
+  },
+  {
+   "front": "CVS acute treatment?",
+   "back": "IV 5-HT3 or NK1 antagonist + lorazepam; sumatriptan"
+  },
+  {
+   "front": "CVS prophylaxis?",
+   "back": "TCAs or topiramate/zonisamide/levetiracetam"
+  },
+  {
+   "front": "CHS acute treatment?",
+   "back": "Haloperidol, topical capsaicin, benzodiazepines"
+  },
+  {
+   "front": "Pregnancy nausea alternatives?",
+   "back": "Pyridoxine, acupressure, ginger"
+  },
+  {
+   "front": "Mechanisms of reflux?",
+   "back": "↓ LES tone, transient LES relaxations, poor clearance, obesity, hiatal hernia"
+  },
+  {
+   "front": "Delayed emptying in functional dyspepsia?",
+   "back": "~30%"
+  },
+  {
+   "front": "Impaired accommodation in dyspepsia?",
+   "back": "~40%"
+  },
+  {
+   "front": "Esophageal hypersensitivity?",
+   "back": "Heartburn with normal acid exposure"
+  },
+  {
+   "front": "H. pylori role in functional dyspepsia?",
+   "back": "Minor"
+  },
+  {
+   "front": "Drugs promoting reflux?",
+   "back": "Nitrates, CCBs, theophylline, progesterone; ethanol, tobacco, caffeine"
+  },
+  {
+   "front": "Weekly heartburn/regurgitation prevalence?",
+   "back": "18–28%"
+  },
+  {
+   "front": "Proportion of dyspepsia that is functional?",
+   "back": "70–80%"
+  },
+  {
+   "front": "Functional dyspepsia definition?",
+   "back": "Postprandial fullness, early satiety, or epigastric pain/burning; onset ≥6 months; no organic cause"
+  },
+  {
+   "front": "Functional dyspepsia subtypes?",
+   "back": "Postprandial distress syndrome; epigastric pain syndrome"
+  },
+  {
+   "front": "Most common causes of peptic ulcer?",
+   "back": "H. pylori and NSAIDs"
+  },
+  {
+   "front": "Barrett's frequency in GERD?",
+   "back": "8–20%"
+  },
+  {
+   "front": "Esophageal SCC risk factors?",
+   "back": "Tobacco, ethanol, caustic ingestion, achalasia, tylosis"
+  },
+  {
+   "front": "Water brash?",
+   "back": "Reflex release of salty saliva"
+  },
+  {
+   "front": "Atypical GERD symptoms?",
+   "back": "Pharyngitis, asthma, cough, hoarseness, chest pain"
+  },
+  {
+   "front": "GERD alarm symptoms?",
+   "back": "Dysphagia/odynophagia, weight loss, recurrent vomiting, bleeding, jaundice, mass, family history"
+  },
+  {
+   "front": "Carnett's sign?",
+   "back": "↑ Tenderness with abdominal tensing → abdominal wall pain"
+  },
+  {
+   "front": "Typical GERD without alarms?",
+   "back": "Empiric PPI 4–8 weeks"
+  },
+  {
+   "front": "When to scope for Barrett's?",
+   "back": "Heartburn >5 years, especially >50"
+  },
+  {
+   "front": "PPI nonresponse rate in presumed GERD?",
+   "back": "Up to one-third"
+  },
+  {
+   "front": "Test for PPI-refractory GERD?",
+   "back": "Wireless pH 48–96 h off PPI; pH-impedance on PPI"
+  },
+  {
+   "front": "Test before fundoplication?",
+   "back": "High-resolution esophageal manometry"
+  },
+  {
+   "front": "Dyspepsia <60 without alarms?",
+   "back": "H. pylori test-and-treat (stool antigen or breath test)"
+  },
+  {
+   "front": "When to confirm H. pylori eradication?",
+   "back": "4–6 weeks after therapy"
+  },
+  {
+   "front": "Dyspepsia needing endoscopy?",
+   "back": "Age >60, alarm symptoms, or failed therapy"
+  },
+  {
+   "front": "GERD lifestyle measures?",
+   "back": "Limit alcohol, caffeine, chocolate, tobacco; small low-fat meals; no bedtime snacks; elevate head of bed"
+  },
+  {
+   "front": "H2RA vs PPI in GERD?",
+   "back": "H2RA mild–moderate; PPI severe or erosive"
+  },
+  {
+   "front": "Long-term PPI risks?",
+   "back": "C. difficile, SIBO, B12/iron/Ca deficiency, hypomagnesemia, bone loss, interstitial nephritis, ↓ clopidogrel"
+  },
+  {
+   "front": "Potassium-competitive acid blocker?",
+   "back": "Vonoprazan (erosive esophagitis)"
+  },
+  {
+   "front": "PPI trial length in functional dyspepsia?",
+   "back": "4–8 weeks; stop if no benefit"
+  },
+  {
+   "front": "Antacid side effects?",
+   "back": "Mg: diarrhea; Al: constipation"
+  },
+  {
+   "front": "Does H. pylori eradication worsen GERD?",
+   "back": "No"
+  },
+  {
+   "front": "Drug reducing TLESRs?",
+   "back": "Baclofen (GABA-B agonist)"
+  },
+  {
+   "front": "Antidepressants effective in functional dyspepsia?",
+   "back": "TCAs (amitriptyline, imipramine), mirtazapine; not SSRIs/SNRIs"
+  },
+  {
+   "front": "Best fundoplication candidate?",
+   "back": "Young, lifelong therapy, typical heartburn, PPI-responsive, acid reflux on pH"
+  },
+  {
+   "front": "Predictors of poor fundoplication response?",
+   "back": "Atypical symptoms, normal pH, esophageal dysmotility, delayed emptying"
+  },
+  {
+   "front": "Recurrent GERD after fundoplication?",
+   "back": "~60% over time"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 55-year-old man has recurrent vomiting. The vomitus is consistently green and bilious. Which diagnosis does this finding exclude?",
+   "options": [
+    "Gastric outlet obstruction",
+    "Small-bowel obstruction",
+    "Cyclic vomiting syndrome",
+    "Cannabinoid hyperemesis syndrome",
+    "Uremia"
+   ],
+   "answer": 0,
+   "explain": "Bilious vomiting excludes gastric obstruction because bile enters distal to the pylorus. (B: Bilious vomiting is compatible with it.) (C: Compatible.) (D: Compatible.) (E: Compatible.) Source: Ch 0048, Approach to the Patient: Nausea and Vomiting"
+  },
+  {
+   "q": "A 24-year-old man has had three ER visits in 6 months for days of relentless vomiting, with well intervals in between. He has used cannabis daily for 3 years and finds relief in long hot showers. Which intervention is most likely to provide lasting resolution?",
+   "options": [
+    "Daily metoclopramide",
+    "Stopping cannabis use (for at least 6 months)",
+    "Cholecystectomy",
+    "Daily ondansetron",
+    "Pyloric botulinum toxin injection"
+   ],
+   "answer": 1,
+   "explain": "Cannabinoid hyperemesis syndrome (cyclic vomiting with >1 year of heavy cannabis use, relief with hot showers) resolves when cannabis is discontinued for ≥6 months. (A: Not definitive.) (C: Not indicated.) (D: Less effective for CHS.) (E: For gastroparesis, unproven.) Source: Ch 0048, Differential Diagnosis; Other Clinical Settings"
+  },
+  {
+   "q": "A 48-year-old woman with type 1 diabetes has postprandial nausea, early satiety and vomiting of food eaten the previous day. Upper endoscopy shows retained food without obstruction. Which test confirms the suspected diagnosis?",
+   "options": [
+    "Small-bowel manometry",
+    "Esophageal pH monitoring",
+    "Gastric emptying scintigraphy",
+    "CT enterography",
+    "Mesenteric angiography"
+   ],
+   "answer": 2,
+   "explain": "Gastroparesis is commonly diagnosed by gastric scintigraphy measuring emptying of a radiolabeled meal; a 13C breath test is an alternative. (A: For pseudo-obstruction.) (B: For atypical GERD.) (D: For Crohn's disease.) (E: For ischemia.) Source: Ch 0048, Diagnostic Testing"
+  },
+  {
+   "q": "A 76-year-old woman with diabetic gastroparesis is starting metoclopramide. Which risk should be explained and documented?",
+   "options": [
+    "Hypomagnesemia",
+    "Hepatotoxicity",
+    "Pancreatitis",
+    "Irreversible tardive dyskinesia",
+    "Hypoglycemia"
+   ],
+   "answer": 3,
+   "explain": "Metoclopramide causes irreversible movement disorders such as tardive dyskinesia, particularly in older patients. Explain the risk and document it in the medical record. (A: A PPI risk.) (B: Not the stated risk.) (C: Not the stated risk.) (E: Not the stated risk.) Source: Ch 0048, Safety Considerations"
+  },
+  {
+   "q": "A 30-year-old is planning a sea cruise and has a history of severe motion sickness. Which agent acts on the relevant pathway?",
+   "options": [
+    "Ondansetron",
+    "Aprepitant",
+    "Metoclopramide",
+    "Erythromycin",
+    "Scopolamine"
+   ],
+   "answer": 4,
+   "explain": "Labyrinthine stimuli act via vestibular M1 and H1 receptors. Anticholinergics (scopolamine) and antihistamines (meclizine, dimenhydrinate) treat motion sickness. (A: Vagal and area postrema 5-HT3.) (B: NK1, for chemotherapy.) (C: Prokinetic, D2.) (D: Motilin agonist.) Source: Ch 0048, Antiemetic Medications; Table 48-2"
+  },
+  {
+   "q": "A 60-year-old woman is starting cisplatin-based chemotherapy. Which regimen is recommended to control both acute and delayed vomiting?",
+   "options": [
+    "5-HT3 antagonist plus NK1 antagonist plus a glucocorticoid",
+    "Metoclopramide alone",
+    "Meclizine plus scopolamine",
+    "Lorazepam alone",
+    "Ondansetron alone"
+   ],
+   "answer": 0,
+   "explain": "A 5-HT3 antagonist (acute emesis), an NK1 antagonist (delayed emesis) and a glucocorticoid together control vomiting after highly emetogenic chemotherapy. (B: Inadequate.) (C: For motion sickness.) (D: For anticipatory nausea.) (E: Doesn't cover NK1-mediated delayed emesis.) Source: Ch 0048, Other Clinical Settings"
+  },
+  {
+   "q": "A 52-year-old man undergoing chemotherapy begins vomiting in the car on the way to his infusions, before any drug is given. What is the most appropriate treatment?",
+   "options": [
+    "Increase the ondansetron dose",
+    "Lorazepam or behavioral therapy",
+    "Scopolamine patch",
+    "Erythromycin",
+    "Octreotide"
+   ],
+   "answer": 1,
+   "explain": "Anticipatory nausea and vomiting responds better to anxiolytics than antiemetics and is managed with benzodiazepines such as lorazepam or behavioral therapy. (A: Antiemetics work less well.) (C: For motion sickness.) (D: Prokinetic.) (E: For pseudo-obstruction.) Source: Ch 0048, Medications and Metabolic Disorders; Other Clinical Settings"
+  },
+  {
+   "q": "A 35-year-old woman has had epigastric burning and early satiety for 8 months. She has no weight loss, bleeding, dysphagia, vomiting or family history of GI cancer. What is the most appropriate initial step?",
+   "options": [
+    "Upper endoscopy",
+    "Abdominal CT",
+    "Test for H. pylori with stool antigen or urea breath test, and treat if positive",
+    "Gastric emptying study",
+    "Lifelong PPI without testing"
+   ],
+   "answer": 2,
+   "explain": "For uninvestigated dyspepsia without alarm features in patients <60, H. pylori testing (stool antigen or breath test) with eradication if positive is the initial step. (A: For age >60, alarm features or treatment failure.) (B: Not indicated.) (D: For refractory PDS-like symptoms.) (E: PPI is for H. pylori–negative patients, as a 4–8-week trial.) Source: Ch 0048, Diagnostic Testing (Indigestion)"
+  },
+  {
+   "q": "A 66-year-old man has new dyspepsia for 2 months. He has no other symptoms. What is the most appropriate next step?",
+   "options": [
+    "H. pylori serology",
+    "Empiric PPI for 8 weeks",
+    "Reassurance",
+    "Upper endoscopy",
+    "Prokinetic trial"
+   ],
+   "answer": 3,
+   "explain": "Upper endoscopy is advocated to exclude malignancy in patients >60 with unexplained dyspepsia. (A: Test-and-treat is for age <60.) (B: Endoscopy first at this age.) (C: Misses possible malignancy.) (E: Not the first step.) Source: Ch 0048, Diagnostic Testing (Indigestion)"
+  },
+  {
+   "q": "A 34-year-old man has heartburn after meals and regurgitation several times a week. He has no dysphagia, weight loss, bleeding or vomiting. What is the most appropriate management?",
+   "options": [
+    "Empiric PPI for 4–8 weeks",
+    "Upper endoscopy",
+    "Esophageal manometry",
+    "96-hour wireless pH monitoring",
+    "Fundoplication referral"
+   ],
+   "answer": 0,
+   "explain": "Patients with typical GERD and no alarm features need no further evaluation and are treated empirically for 4–8 weeks with a PPI. (B: For alarm features, atypical or persistent symptoms.) (C: Before fundoplication.) (D: For PPI-refractory symptoms.) (E: Premature.) Source: Ch 0048, Diagnostic Testing (Indigestion)"
+  },
+  {
+   "q": "A 58-year-old man has had heartburn controlled with antacids for 7 years. He has no alarm symptoms. Why is upper endoscopy advocated?",
+   "options": [
+    "To diagnose functional dyspepsia",
+    "To measure gastric emptying",
+    "To test for lactase deficiency",
+    "To exclude Zenker's diverticulum",
+    "To screen for Barrett's metaplasia"
+   ],
+   "answer": 4,
+   "explain": "For heartburn of >5 years' duration, especially in patients >50, endoscopy is advocated to screen for Barrett's metaplasia. (A: Not the purpose.) (B: Done with scintigraphy.) (C: Done with breath testing.) (D: Presents with regurgitation of undigested food.) Source: Ch 0048, Diagnostic Testing (Indigestion)"
+  },
+  {
+   "q": "A patient with gastroparesis improved on erythromycin but lost the benefit over several weeks. What explains this?",
+   "options": [
+    "QT prolongation",
+    "Tolerance to its motilin-receptor action",
+    "Antibiotic resistance",
+    "Hyperprolactinemia",
+    "Drug interaction with PPIs"
+   ],
+   "answer": 1,
+   "explain": "Erythromycin stimulates motilin receptors. It may be useful short-term, but tolerance limits long-term benefit. (A: A safety risk, not a cause of lost efficacy.) (C: Not relevant to its prokinetic effect.) (D: Domperidone.) (E: Not the explanation.) Source: Ch 0048, Gastrointestinal Motor Stimulants"
+  },
+  {
+   "q": "A 40-year-old woman has chronic localized upper abdominal pain. Tenderness increases when she lifts her head off the table to tense her abdominal muscles. What does this suggest?",
+   "options": [
+    "Peptic ulcer disease",
+    "Biliary colic",
+    "Abdominal wall source of pain",
+    "Gastroparesis",
+    "Pancreatic cancer"
+   ],
+   "answer": 2,
+   "explain": "A positive Carnett's sign (more tenderness when tensing the abdominal muscles by lifting the head) suggests an abdominal wall source of pain. (A: Visceral pain doesn't increase with wall tension.) (B: Visceral.) (D: Visceral.) (E: Visceral.) Source: Ch 0048, Approach to the Patient: Indigestion"
+  },
+  {
+   "q": "Which patient is the best candidate for antireflux surgery (fundoplication)?",
+   "options": [
+    "A 70-year-old with chronic cough, no acid reflux on pH testing, and no response to PPIs",
+    "A 50-year-old with heartburn, poor esophageal body peristalsis on manometry, and delayed gastric emptying",
+    "A 45-year-old with functional heartburn and normal acid exposure",
+    "A 32-year-old with typical heartburn who responds to PPIs, has acid reflux on pH monitoring, and faces lifelong therapy",
+    "A 60-year-old with gastroparesis-predominant symptoms"
+   ],
+   "answer": 3,
+   "explain": "Fundoplication may be offered to young GERD patients who need lifelong therapy, have typical heartburn, respond to PPIs and show acid reflux on pH monitoring. (A: Atypical symptoms and normal pH predict poor response.) (B: Esophageal dysmotility and delayed emptying predict poor response.) (C: No pathologic acid reflux.) (E: Delayed emptying predicts poor response.) Source: Ch 0048, Treatment: Indigestion (antireflux surgery)"
+  }
+ ]
+},
+{
  "id": "harrison-ch0049-diarrhea-and-constipation",
  "name": "Diarrhea and Constipation (Harrison Ch 49)",
  "blurb": "Step 2 CK review of Harrison's 22e Chapter 49: Diarrhea and Constipation.",
@@ -12617,6 +14279,288 @@ const HARRISON_TOPICS = [
    ],
    "answer": 1,
    "explain": "Antibiotics are indicated, whether or not an organism is found, in patients who are immunocompromised, have mechanical heart valves or recent vascular grafts, or are elderly. (A: Waiting is inappropriate in this high-risk host.) (C: Symptomatic therapy alone is insufficient.) (D: Symptomatic therapy alone is insufficient.) (E: Endoscopy isn't indicated.) Source: Ch 0049, Treatment: Acute Diarrhea"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0050-unintentional-weight-loss",
+ "name": "Unintentional Weight Loss (Harrison Ch 50)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 50: Unintentional Weight Loss.",
+ "chapter": "General Medicine",
+ "flashcards": [
+  {
+   "front": "Clinically important unintentional weight loss?",
+   "back": ">5% of body weight over 6–12 months"
+  },
+  {
+   "front": "Proportion of UWL with no cause found?",
+   "back": "Up to one-quarter"
+  },
+  {
+   "front": "Prognosis of unexplained vs explained UWL?",
+   "back": "Unexplained generally better (esp. vs cancer)"
+  },
+  {
+   "front": "Consequences of weight loss in older adults?",
+   "back": "Falls, fractures, pressure ulcers, ↓ immunity, ↓ function; ↑ mortality in 1–2 years"
+  },
+  {
+   "front": "When does total body weight peak?",
+   "back": "Sixth decade"
+  },
+  {
+   "front": "Lean body mass decline with age?",
+   "back": "0.3 kg/yr from the third decade; faster after 60 (men)/65 (women)"
+  },
+  {
+   "front": "Hormonal cause of age-related lean mass loss?",
+   "back": "↓ GH and IGF-I; ↓ sex steroids"
+  },
+  {
+   "front": "Energy intake decline from age 20 to 80?",
+   "back": "Up to 1200 kcal/d men, 800 kcal/d women"
+  },
+  {
+   "front": "Anorexia of aging contributors?",
+   "back": "↓ Smell/taste, poor chewing, slowed gastric emptying, leptin/CCK/NPY changes"
+  },
+  {
+   "front": "Four major categories of UWL causes?",
+   "back": "Malignancy, chronic inflammatory/infectious, metabolic, psychiatric"
+  },
+  {
+   "front": "UWL due to malignancy vs organic disease?",
+   "back": "~1/4 malignancy; ~1/3 organic disease"
+  },
+  {
+   "front": "Risk factors for undiagnosed cancer in UWL?",
+   "back": "Smoking (esp. men), localizing symptoms, abnormal labs"
+  },
+  {
+   "front": "Cancers most commonly causing UWL?",
+   "back": "GI, hepatobiliary, hematologic, lung, breast, GU, ovarian, prostate"
+  },
+  {
+   "front": "Cancer deaths caused by cachexia?",
+   "back": "Up to 20%"
+  },
+  {
+   "front": "Prognosis of cancer presenting as weight loss?",
+   "back": "Very poor"
+  },
+  {
+   "front": "Infections causing UWL?",
+   "back": "TB, fungal, parasites, SBE, HIV"
+  },
+  {
+   "front": "Hyperthyroidism presentation in elderly?",
+   "back": "Apathetic hyperthyroidism or T3 toxicosis"
+  },
+  {
+   "front": "Diabetes mechanism of weight loss?",
+   "back": "Glucosuria"
+  },
+  {
+   "front": "Neurodegenerative disease where weight loss may be an early sign?",
+   "back": "Alzheimer's dementia"
+  },
+  {
+   "front": "Bereavement-related weight loss — which sex more?",
+   "back": "Men"
+  },
+  {
+   "front": "Nursing home residents with inadequate intake?",
+   "back": "30–50%"
+  },
+  {
+   "front": "Medications causing UWL?",
+   "back": "Sedatives, antibiotics, NSAIDs, SSRIs, metformin, levodopa, ACE inhibitors"
+  },
+  {
+   "front": "Oral causes of UWL?",
+   "back": "Caries, abscess, edentulousness, xerostomia, dysgeusia, TMJ"
+  },
+  {
+   "front": "Four manifestations of UWL?",
+   "back": "Anorexia, sarcopenia, cachexia, dehydration"
+  },
+  {
+   "front": "Cachexia definition?",
+   "back": "Weight loss + muscle and fat loss + anorexia + weakness"
+  },
+  {
+   "front": "Evidence of weight loss without a scale?",
+   "back": "Clothing size change, corroboration by relative, patient estimate"
+  },
+  {
+   "front": "Indications for UWL assessment (Table 50-2)?",
+   "back": "5% loss in 6 mo, BMI <21, 25% food uneaten after 7 d, clothes fit, appetite/taste change, GI symptoms"
+  },
+  {
+   "front": "Initial labs for UWL?",
+   "back": "CBC, CMP, TFTs, ESR, CRP, ferritin; HIV if indicated"
+  },
+  {
+   "front": "Initial imaging for UWL?",
+   "back": "Chest x-ray and abdominal ultrasound"
+  },
+  {
+   "front": "Screens for all elderly with weight loss?",
+   "back": "Dementia (MMSE) and depression (GDS)"
+  },
+  {
+   "front": "Nutrition screening tools?",
+   "back": "Mini Nutritional Assessment, Nutrition Screening Initiative, SNAQ"
+  },
+  {
+   "front": "Labs in malignancy-related UWL?",
+   "back": "Almost all have ≥1 abnormality (>90% in other organic disease)"
+  },
+  {
+   "front": "Normal baseline UWL workup?",
+   "back": "Careful follow-up, not undirected testing"
+  },
+  {
+   "front": "First priority in UWL treatment?",
+   "back": "Identify and treat the underlying cause"
+  },
+  {
+   "front": "Timing of oral supplements?",
+   "back": "Between meals"
+  },
+  {
+   "front": "Orexigenic/anabolic agents for UWL?",
+   "back": "Not generally recommended"
+  },
+  {
+   "front": "Antidepressant that increases weight in UWL?",
+   "back": "Mirtazapine (↑ weight, fat, leptin; side effects ~10%)"
+  },
+  {
+   "front": "Exercise in wasting conditions?",
+   "back": "↑ Muscle protein, strength, endurance, ADLs"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 70-year-old man's weight fell from 80 kg to 75 kg over 9 months without trying. Which statement is correct?",
+   "options": [
+    "This loss is not clinically important",
+    "Clinically important weight loss is >5% of body weight over 6–12 months, which this meets",
+    "Clinically important weight loss requires >10% in 1 month",
+    "Weight loss in the elderly is a normal part of aging and needs no evaluation",
+    "Only weight loss with abdominal symptoms needs evaluation"
+   ],
+   "answer": 1,
+   "explain": "Clinically important weight loss is >5% of body weight over 6–12 months. 5 of 80 kg is 6.25% over 9 months. (A: It meets the definition.) (C: Not the definition.) (D: UWL is often a harbinger of serious disease.) (E: Evaluation is indicated regardless.) Source: Ch 0050, Introduction"
+  },
+  {
+   "q": "A 74-year-old woman has lost 7% of her body weight over 6 months. History, physical exam (including dental), CBC, metabolic panel, liver and renal tests, TSH, ESR, CRP, chest x-ray and abdominal ultrasound are all normal, and her cancer screening is up to date. Depression and dementia screens are negative. What is the most appropriate next step?",
+   "options": [
+    "Whole-body PET-CT",
+    "Exploratory laparoscopy",
+    "Bone marrow biopsy",
+    "Careful follow-up rather than additional undirected testing",
+    "Start megestrol acetate"
+   ],
+   "answer": 3,
+   "explain": "When a baseline evaluation is completely normal, major organic and malignant disease is unlikely. Careful follow-up is advised over undirected testing, because the prognosis of unexplained weight loss is generally favorable. (A: Undirected testing.) (B: Undirected.) (C: Undirected.) (E: Orexigenic agents are not generally recommended.) Source: Ch 0050, Assessment"
+  },
+  {
+   "q": "An 80-year-old man has lost weight and become withdrawn. His pulse is 92 and he has atrial fibrillation, but no tremor or heat intolerance. Which diagnosis should be considered?",
+   "options": [
+    "Apathetic hyperthyroidism",
+    "Pheochromocytoma",
+    "Addison's disease",
+    "Celiac disease",
+    "Hypothyroidism"
+   ],
+   "answer": 0,
+   "explain": "Hyperthyroidism in the elderly may have less prominent sympathomimetic features and present as \"apathetic hyperthyroidism\" or T3 toxicosis with weight loss. (B: Not suggested.) (C: Not suggested.) (D: Not suggested.) (E: Doesn't typically cause weight loss with AF.) Source: Ch 0050, Causes"
+  },
+  {
+   "q": "What proportion of patients with unintentional weight loss have no identifiable cause despite extensive investigation?",
+   "options": [
+    "<5%",
+    "Up to one-half",
+    "Up to one-quarter",
+    "Over two-thirds",
+    "Nearly all"
+   ],
+   "answer": 2,
+   "explain": "No identifiable cause is found in up to one-quarter of patients despite extensive investigation. (A: Too low.) (B: Too high.) (D: Too high.) (E: Too high.) Source: Ch 0050, Introduction"
+  },
+  {
+   "q": "Which test should be part of the initial evaluation of unintentional weight loss in a 68-year-old?",
+   "options": [
+    "Brain MRI",
+    "Upper endoscopy and colonoscopy for all",
+    "Serum tumor markers panel",
+    "Bone scan",
+    "Chest radiograph and abdominal ultrasound"
+   ],
+   "answer": 4,
+   "explain": "Initial assessment includes a history and exam, CBC, liver tests, CRP, ESR, renal function, thyroid tests, chest radiography and abdominal ultrasound, plus recommended cancer screening. (A: Not routine.) (B: Only as age- and risk-appropriate screening.) (C: Not part of Table 50-2.) (D: Not routine.) Source: Ch 0050, Assessment; Table 50-2"
+  },
+  {
+   "q": "A 76-year-old widower has lost weight since his wife died 4 months ago. All elderly patients with weight loss should be screened for which conditions?",
+   "options": [
+    "Dementia and depression",
+    "Celiac disease and HIV",
+    "Pheochromocytoma and adrenal insufficiency",
+    "Lymphoma and myeloma",
+    "Tuberculosis and endocarditis"
+   ],
+   "answer": 0,
+   "explain": "All elderly patients with weight loss should be screened for dementia (MMSE) and depression (Geriatric Depression Scale). Bereavement is a cause of UWL, often more pronounced in men. (B: HIV testing only if at risk.) (C: Not routine screens.) (D: Not routine screens.) (E: Not routine screens.) Source: Ch 0050, Assessment"
+  },
+  {
+   "q": "An 84-year-old nursing home resident has lost weight with no organic cause. Which management is recommended?",
+   "options": [
+    "Megestrol acetate",
+    "Anticytokine therapy",
+    "Supplements given with meals",
+    "Anabolic steroids",
+    "Oral nutritional supplements given between meals"
+   ],
+   "answer": 4,
+   "explain": "For unexplained UWL, oral nutritional supplements (high-energy drinks) given between meals rather than with them help minimize appetite suppression. (A: Orexigenic agents are not generally recommended.) (B: Not generally recommended.) (C: May suppress meal intake.) (D: Anabolic agents are not generally recommended.) Source: Ch 0050, Treatment"
+  },
+  {
+   "q": "A 72-year-old with unexplained weight loss and depressive symptoms is started on a drug that significantly increases body weight, fat mass and leptin. Which drug is it?",
+   "options": [
+    "Fluoxetine",
+    "Bupropion",
+    "Mirtazapine",
+    "Metformin",
+    "Levodopa"
+   ],
+   "answer": 2,
+   "explain": "In selected patients, mirtazapine significantly increases body weight, fat mass and leptin. About 10% have dizziness, fatigue or somnolence. (A: SSRIs are listed as a cause of weight loss.) (B: Not stated.) (D: A cause of weight loss.) (E: A cause of weight loss.) Source: Ch 0050, Treatment"
+  },
+  {
+   "q": "Which statement about laboratory findings in unintentional weight loss is correct?",
+   "options": [
+    "Normal labs make malignancy more likely",
+    "Labs are rarely abnormal in organic disease",
+    "Only tumor markers are useful",
+    "Almost all patients with malignancy and >90% with other organic diseases have at least one abnormal lab",
+    "Laboratory testing is not recommended"
+   ],
+   "answer": 3,
+   "explain": "Almost all patients with malignancy and >90% with other organic diseases have at least one lab abnormality, so a normal workup makes major disease unlikely. (A: The opposite.) (B: The opposite.) (C: Not stated.) (E: Labs are part of the initial assessment.) Source: Ch 0050, Assessment"
+  },
+  {
+   "q": "A 78-year-old's weight loss is being evaluated. Which change in body composition is part of normal aging?",
+   "options": [
+    "Lean body mass increases after age 60",
+    "Lean body mass begins declining in the third decade, with a faster decline after 60–65, partly from falling GH/IGF-I",
+    "Total body weight peaks in the third decade",
+    "Fat mass declines steadily from age 30",
+    "Energy intake increases with age"
+   ],
+   "answer": 1,
+   "explain": "Lean body mass declines ~0.3 kg/yr from the third decade, faster after 60 in men and 65 in women, reflecting falling GH/IGF-I and sex steroids. Total weight peaks in the sixth decade. (A: It declines.) (C: Peaks in the sixth decade.) (D: Fat rises to balance lean loss until very old age.) (E: Intake falls by up to 1200 kcal/d (men).) Source: Ch 0050, Physiology of Weight Regulation with Aging"
   }
  ]
 },
