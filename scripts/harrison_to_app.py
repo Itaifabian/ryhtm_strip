@@ -23,8 +23,8 @@ REF_OUT = ROOT / "src/data/30-harrison-reference.js"
 CHAPTER_MAP = {
     15: "Cardiology",
     16: "Gastroenterology",
-    14: "Neurology", 17: "Neurology", 19: "Neurology", 23: "Neurology", 25: "Neurology", 26: "Neurology", 27: "Neurology", 28: "Neurology", 30: "Neurology", 32: "Neurology", 24: "Neurology", 29: "Neurology", 31: "Neurology",
-    39: "Pulmonology", 40: "Pulmonology", 41: "Pulmonology", 43: "Cardiology", 44: "Cardiology",
+    14: "Neurology", 17: "Neurology", 19: "Neurology", 23: "Neurology", 25: "Neurology", 26: "Neurology", 27: "Neurology", 28: "Neurology", 30: "Neurology", 32: "Neurology", 33: "Neurology", 34: "Neurology", 24: "Neurology", 29: "Neurology", 31: "Neurology",
+    39: "Pulmonology", 40: "Pulmonology", 41: "Pulmonology", 42: "Pulmonology", 43: "Cardiology", 44: "Cardiology", 45: "Cardiology",
     47: "Gastroenterology", 49: "Gastroenterology", 51: "Gastroenterology",
     52: "Gastroenterology", 53: "Gastroenterology", 55: "Nephrology", 56: "Nephrology",
     57: "Endocrinology", 58: "Nephrology", 66: "Hematology", 69: "Hematology", 75: "Oncology", 80: "Oncology",

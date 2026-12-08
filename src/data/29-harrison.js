@@ -8663,6 +8663,1294 @@ const HARRISON_TOPICS = [
  ]
 },
 {
+ "id": "harrison-ch0033-sleep-disorders",
+ "name": "Sleep Disorders (Harrison Ch 33)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 33: Sleep Disorders.",
+ "chapter": "Neurology",
+ "flashcards": [
+  {
+   "front": "Sleep need for adults?",
+   "back": "7–9 h per night"
+  },
+  {
+   "front": "Which sleep stage predominates in the first third of the night?",
+   "back": "N3 (slow-wave) sleep; 15–25% of total sleep in young adults"
+  },
+  {
+   "front": "When does the first REM period usually occur?",
+   "back": "In the second hour of sleep"
+  },
+  {
+   "front": "REM proportion of total sleep in young adults?",
+   "back": "20–25%"
+  },
+  {
+   "front": "Ultradian NREM–REM cycle length?",
+   "back": "60–160 min"
+  },
+  {
+   "front": "Effect of sleep truncation by an alarm clock?",
+   "back": "Selective REM deprivation (REM is most prominent in the second half of the night)"
+  },
+  {
+   "front": "Characteristic sleep changes with aging?",
+   "back": "Reduced or absent N3, fragmented NREM, frequent awakenings; ~1 h less sleep after age 70"
+  },
+  {
+   "front": "Hormone secreted with N3 sleep?",
+   "back": "Growth hormone (in men)"
+  },
+  {
+   "front": "Neurons lost in narcolepsy?",
+   "back": "Orexin (hypocretin) neurons of the lateral hypothalamus"
+  },
+  {
+   "front": "Sleep-promoting nucleus lost with aging and in Alzheimer's disease?",
+   "back": "Ventrolateral preoptic nucleus (VLPO) → sleep fragmentation"
+  },
+  {
+   "front": "Why do SSRIs/SNRIs reduce REM sleep?",
+   "back": "Monoamines (NE, 5-HT) inhibit the REM switch"
+  },
+  {
+   "front": "Mechanism of REM atonia?",
+   "back": "REM-On neurons activate medullary/spinal GABA and glycine interneurons that hyperpolarize motor neurons"
+  },
+  {
+   "front": "Molecule that builds up with wakefulness and drives sleep homeostasis?",
+   "back": "Adenosine (A1, A2a receptors)"
+  },
+  {
+   "front": "How does caffeine promote wakefulness?",
+   "back": "Blocks adenosine A2a receptors"
+  },
+  {
+   "front": "Master circadian pacemaker?",
+   "back": "Suprachiasmatic nucleus (SCN) of the hypothalamus"
+  },
+  {
+   "front": "Intrinsic human circadian period?",
+   "back": "~24.15 h"
+  },
+  {
+   "front": "Wavelength of light most potent for resetting the clock?",
+   "back": "Blue light (~460–500 nm)"
+  },
+  {
+   "front": "Melatonin source and regulation?",
+   "back": "Pineal gland, at night under SCN control; inhibited by light"
+  },
+  {
+   "front": "When does circadian wake propensity peak?",
+   "back": "Just before habitual bedtime"
+  },
+  {
+   "front": "MSLT protocol?",
+   "back": "Five 20-min nap opportunities across the day"
+  },
+  {
+   "front": "MSLT findings supporting narcolepsy?",
+   "back": "Mean sleep latency <8 min plus REM in ≥2 naps"
+  },
+  {
+   "front": "24 h of wakefulness impairs reaction time like what BAC?",
+   "back": "0.10 g/dL"
+  },
+  {
+   "front": "Most common cause of excessive daytime sleepiness?",
+   "back": "Insufficient sleep"
+  },
+  {
+   "front": "Insufficient sleep — evaluation?",
+   "back": "Sleep log (Table 33-1)"
+  },
+  {
+   "front": "Daytime sleepiness with obesity, snoring, HTN — evaluation?",
+   "back": "Polysomnogram or home sleep test (OSA)"
+  },
+  {
+   "front": "OSA treatments (Table 33-1)?",
+   "back": "CPAP; upper airway surgery (UPPP); dental appliance; weight loss"
+  },
+  {
+   "front": "Sleep apnea prevalence in middle age?",
+   "back": "≥24% of men, 9% of women"
+  },
+  {
+   "front": "Physician duty for a sleepy driver?",
+   "back": "Warn of accident risk, advise no driving until treated, document (esp. commercial drivers)"
+  },
+  {
+   "front": "Narcolepsy prevalence and onset?",
+   "back": "~1 in 2000; onset age 10–20; lifelong"
+  },
+  {
+   "front": "Cataplexy?",
+   "back": "Sudden emotion-triggered muscle weakness (e.g., laughter) without loss of consciousness"
+  },
+  {
+   "front": "Narcolepsy type 1 vs type 2?",
+   "back": "Type 1: cataplexy, low/undetectable CSF orexin; type 2: no cataplexy, usually normal orexin"
+  },
+  {
+   "front": "Why are hypnagogic hallucinations and sleep paralysis less specific for narcolepsy?",
+   "back": "They occur occasionally in ~20% of the general population"
+  },
+  {
+   "front": "HLA association of narcolepsy?",
+   "back": "DQB1*06:02 in >90% of type 1 (12–25% of general population)"
+  },
+  {
+   "front": "Vaccine linked to narcolepsy?",
+   "back": "Pandemrix H1N1 influenza vaccine"
+  },
+  {
+   "front": "Paraneoplastic antibody causing narcolepsy?",
+   "back": "Anti-Ma2"
+  },
+  {
+   "front": "Narcolepsy diagnostic sequence?",
+   "back": "Polysomnogram, then MSLT the next day"
+  },
+  {
+   "front": "Stop stimulants and antidepressants how long before MSLT?",
+   "back": "Stimulants 1 week; antidepressants 3 weeks"
+  },
+  {
+   "front": "Nighttime REM latency suggesting narcolepsy?",
+   "back": "REM within 15 min of sleep onset"
+  },
+  {
+   "front": "Narcolepsy nap advice?",
+   "back": "15–20 min afternoon nap"
+  },
+  {
+   "front": "Modafinil dose for narcolepsy?",
+   "back": "200–400 mg each morning"
+  },
+  {
+   "front": "Cataplexy treatment?",
+   "back": "Venlafaxine 37.5–150 mg or fluoxetine 10–40 mg qAM; TCAs (protriptyline, clomipramine)"
+  },
+  {
+   "front": "Sodium oxybate dosing in narcolepsy?",
+   "back": "At bedtime and again 3–4 h later"
+  },
+  {
+   "front": "Sodium oxybate benefits and side effects?",
+   "back": "Consolidates night sleep, ↑ alertness, ↓ cataplexy; excess → sedation, nausea, confusion"
+  },
+  {
+   "front": "Chronic insomnia definition and prevalence?",
+   "back": ">3 months; ~10% of adults"
+  },
+  {
+   "front": "Proportion of chronic insomnia due to psychiatric disorders?",
+   "back": "About half"
+  },
+  {
+   "front": "Caffeine half-life and duration of sleep disruption?",
+   "back": "6–9 h; disrupts sleep up to 8–14 h"
+  },
+  {
+   "front": "Alcohol effect on sleep?",
+   "back": "Shortens latency, then rebound awakening 2–3 h later"
+  },
+  {
+   "front": "Prion disease causing insomnia?",
+   "back": "Fatal familial insomnia"
+  },
+  {
+   "front": "First-line treatment for chronic insomnia?",
+   "back": "Cognitive behavioral therapy (behavioral approaches)"
+  },
+  {
+   "front": "Stimulus control rule?",
+   "back": "Out of bed if not asleep within 20 min"
+  },
+  {
+   "front": "Nap and caffeine rules in sleep hygiene?",
+   "back": "No naps after 3 PM; no caffeine after lunch"
+  },
+  {
+   "front": "Avoid in the 2–3 h before bed?",
+   "back": "Heavy eating, smoking or alcohol, vigorous exercise"
+  },
+  {
+   "front": "Zaleplon half-life?",
+   "back": "1–2 h (shortest BzRA)"
+  },
+  {
+   "front": "Zolpidem and triazolam half-life?",
+   "back": "2–4 h"
+  },
+  {
+   "front": "Eszopiclone half-life?",
+   "back": "5–8 h"
+  },
+  {
+   "front": "Temazepam half-life?",
+   "back": "8–20 h"
+  },
+  {
+   "front": "Trazodone dose and half-life for insomnia?",
+   "back": "25–100 mg; 5–9 h (not FDA-approved for insomnia)"
+  },
+  {
+   "front": "Orexin antagonists for insomnia?",
+   "back": "Suvorexant, lemborexant, daridorexant"
+  },
+  {
+   "front": "Orexin antagonist side effects?",
+   "back": "Morning sedation; rarely hypnagogic hallucinations and sleep paralysis"
+  },
+  {
+   "front": "Hazards of sedatives (insomnia)?",
+   "back": "Falls/confusion in elderly, morning sedation, abuse, worsen depression and sleep apnea, complex sleep behaviors"
+  },
+  {
+   "front": "RLS key features?",
+   "back": "Urge to move legs, worse in evening and at rest, relieved by movement"
+  },
+  {
+   "front": "RLS prevalence?",
+   "back": "5–10% of adults; more in women and older adults"
+  },
+  {
+   "front": "Most common treatable cause of RLS?",
+   "back": "Iron deficiency — replace if ferritin <75 ng/mL"
+  },
+  {
+   "front": "Drugs worsening RLS?",
+   "back": "Antidepressants, lithium, neuroleptics, antihistamines (also caffeine, alcohol)"
+  },
+  {
+   "front": "RLS α2δ ligand options?",
+   "back": "Gabapentin, gabapentin enacarbil, pregabalin"
+  },
+  {
+   "front": "RLS dopamine agonists?",
+   "back": "Pramipexole, ropinirole"
+  },
+  {
+   "front": "Augmentation in RLS?",
+   "back": "Symptoms start earlier and spread; ~25% on dopamine agonists"
+  },
+  {
+   "front": "Dopamine agonist behavioral side effect?",
+   "back": "Increased rewarding behaviors (sex, gambling)"
+  },
+  {
+   "front": "PLMD movement pattern?",
+   "back": "Triple flexion with toe extension, 0.5–5 s, every 20–40 s in NREM"
+  },
+  {
+   "front": "PLMD diagnosis?",
+   "back": "Polysomnogram with anterior tibialis EMG"
+  },
+  {
+   "front": "RLS vs PLMD overlap?",
+   "back": "Most RLS patients have PLMD, not vice versa"
+  },
+  {
+   "front": "Sleep stage of sleepwalking and night terrors?",
+   "back": "N3, in the first hours of the night"
+  },
+  {
+   "front": "Sleepwalking prevalence?",
+   "back": "~15% of children; ~1% of adults"
+  },
+  {
+   "front": "Managing a sleepwalker during an episode?",
+   "back": "Gently lead back to bed; improve home safety"
+  },
+  {
+   "front": "Sleep terror treatment?",
+   "back": "Reassure — benign, self-limited; avoid insufficient sleep"
+  },
+  {
+   "front": "Age before which enuresis is normal?",
+   "back": "5–6 years"
+  },
+  {
+   "front": "Adult enuresis drugs?",
+   "back": "Desmopressin 0.2 mg, oxybutynin 5 mg, imipramine 10–25 mg qhs"
+  },
+  {
+   "front": "Secondary enuresis causes?",
+   "back": "UTI/malformation, cauda equina lesion, emotional stress, epilepsy, sleep apnea, medications"
+  },
+  {
+   "front": "Bruxism prevalence and course?",
+   "back": "10–20%; onset 17–20, remits by 40"
+  },
+  {
+   "front": "RBD prevalence?",
+   "back": "~2% of adults >70; more in men"
+  },
+  {
+   "front": "RBD conversion to synucleinopathy?",
+   "back": "Half within 12 years; >90% by 25 years"
+  },
+  {
+   "front": "Test for latent synucleinopathy in RBD?",
+   "back": "α-Synuclein aggregates in CSF or skin biopsy"
+  },
+  {
+   "front": "RBD treatment?",
+   "back": "Melatonin up to 10 mg; clonazepam 0.5–2 mg (falls, confusion)"
+  },
+  {
+   "front": "RBD in narcolepsy?",
+   "back": "~30%; no increased neurodegeneration risk"
+  },
+  {
+   "front": "Normal dim-light melatonin onset?",
+   "back": "8–9 PM (1–2 h before bedtime)"
+  },
+  {
+   "front": "Delayed sleep-wake phase disorder treatment?",
+   "back": "Morning blue-enriched light and/or evening melatonin"
+  },
+  {
+   "front": "Advanced sleep-wake phase disorder treatment?",
+   "back": "Evening bright/blue light"
+  },
+  {
+   "front": "Familial ASWPD genes?",
+   "back": "PER2 or casein kinase Iδ (shortened period)"
+  },
+  {
+   "front": "Non-24-h sleep-wake disorder — who and treatment?",
+   "back": "Blind people without light perception; melatonin 0.5 mg nightly"
+  },
+  {
+   "front": "Shift-work disorder prevalence?",
+   "back": "5–15% of night/early-morning workers"
+  },
+  {
+   "front": "Shift-work disorder drug?",
+   "back": "Modafinil 200 mg or armodafinil 150 mg 30–60 min before shift"
+  },
+  {
+   "front": "Unfit to drive threshold?",
+   "back": "<2 h sleep in prior 24 h"
+  },
+  {
+   "front": "Night-shift work WHO classification?",
+   "back": "Probable carcinogen"
+  },
+  {
+   "front": "NAM on resident shifts?",
+   "back": ">16 consecutive hours without sleep is hazardous"
+  },
+  {
+   "front": "When do melatonin doses help jet lag?",
+   "back": "Only during the biological day (low endogenous melatonin)"
+  },
+  {
+   "front": "Why do MI and stroke peak in early morning?",
+   "back": "↑ platelet aggregability"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 17-year-old has had severe daytime sleepiness for a year. He feels refreshed after short naps. Twice his knees buckled when he laughed at a joke, without loss of consciousness. What is the best diagnostic evaluation?",
+   "options": [
+    "Home sleep apnea test",
+    "Sleep log alone",
+    "Serum ferritin",
+    "Overnight polysomnogram followed the next day by a multiple sleep latency test",
+    "Brain MRI"
+   ],
+   "answer": 3,
+   "explain": "Sleepiness with cataplexy suggests narcolepsy. The diagnosis is established with a polysomnogram (which excludes other causes and confirms adequate sleep) followed the next day by an MSLT (mean latency <8 min and REM in ≥2 naps). (A: Used for suspected OSA.) (B: Used for insufficient sleep.) (C: Used for RLS.) (E: Not the diagnostic test for narcolepsy.) Source: Ch 0033, Narcolepsy: Diagnosis; Table 33-1"
+  },
+  {
+   "q": "A 58-year-old woman has an urge to move her legs with a deep ache in the calves each evening when she sits to watch TV. It is relieved by walking. Her ferritin is 40 ng/mL. What is the most appropriate next step?",
+   "options": [
+    "Iron replacement",
+    "Start clonazepam",
+    "Start amitriptyline",
+    "Polysomnography",
+    "Start haloperidol"
+   ],
+   "answer": 0,
+   "explain": "Iron deficiency is the most common treatable cause of RLS. Iron replacement should be considered if ferritin is <75 ng/mL. (B: Benzodiazepines are reserved for refractory cases.) (C: Antidepressants can worsen RLS.) (D: RLS is a clinical diagnosis; PSG is not needed first.) (E: Neuroleptics worsen RLS.) Source: Ch 0033, Restless Legs Syndrome"
+  },
+  {
+   "q": "A 66-year-old man's wife reports that he punches and shouts during sleep. When woken, he describes a dream of fighting an attacker. Neurologic exam is normal. Which outcome is he at greatest risk of developing?",
+   "options": [
+    "Narcolepsy",
+    "Obstructive sleep apnea",
+    "A synucleinopathy such as Parkinson's disease or dementia with Lewy bodies",
+    "Restless legs syndrome",
+    "Temporal lobe epilepsy"
+   ],
+   "answer": 2,
+   "explain": "Within 12 years of RBD onset, half of patients develop a synucleinopathy (PD, DLB, occasionally MSA), and >90% do so by 25 years. (A: RBD occurs in ~30% of narcolepsy patients, but RBD does not lead to narcolepsy.) (B: Not the associated outcome.) (D: Not the associated outcome.) (E: Not the associated outcome.) Source: Ch 0033, REM Sleep Behavior Disorder"
+  },
+  {
+   "q": "A 4-year-old boy sits up screaming about an hour after falling asleep several nights a month. He is sweaty and tachycardic with dilated pupils, is hard to arouse, and remembers nothing in the morning. What is the most appropriate management?",
+   "options": [
+    "Clonazepam at bedtime",
+    "Reassure the parents that it is benign and self-limited, and avoid insufficient sleep",
+    "EEG",
+    "Polysomnography",
+    "Melatonin 10 mg"
+   ],
+   "answer": 1,
+   "explain": "Sleep terrors arise from N3 sleep in young children early in the night, with autonomic arousal and no recall. Treatment is reassurance that the condition is self-limited and benign; avoiding insufficient sleep may help. (A: Not indicated in a benign childhood parasomnia.) (C: Not needed for a typical presentation.) (D: Not needed.) (E: Melatonin is used for RBD.) Source: Ch 0033, Sleep Terrors"
+  },
+  {
+   "q": "A 62-year-old woman with restless legs syndrome improved on pramipexole for 2 years. Now her symptoms start in the early afternoon and have spread to her arms. What is the most likely explanation?",
+   "options": [
+    "Iron overload",
+    "Peripheral neuropathy",
+    "Periodic limb movement disorder",
+    "Development of narcolepsy",
+    "Augmentation from the dopamine agonist"
+   ],
+   "answer": 4,
+   "explain": "About 25% of patients on dopamine agonists develop augmentation: RLS symptoms begin earlier in the day and spread to other body regions. (A: Iron deficiency, not overload, causes RLS.) (B: Neuropathy can cause RLS but doesn't explain this pattern on a dopamine agonist.) (C: PLMD is periodic leg movements in sleep.) (D: Not related.) Source: Ch 0033, Restless Legs Syndrome"
+  },
+  {
+   "q": "A 21-year-old college student cannot fall asleep before 3 AM and struggles to wake for morning classes. On weekends he sleeps 3 AM to 11 AM and feels well. Dim-light melatonin onset is later than normal. What is the most appropriate treatment?",
+   "options": [
+    "Morning bright (blue-enriched) light and evening melatonin",
+    "Evening bright light",
+    "Zolpidem at 10 PM",
+    "Modafinil in the morning",
+    "Sleep restriction to 5 hours"
+   ],
+   "answer": 0,
+   "explain": "Delayed sleep-wake phase disorder: late but stable sleep timing, normal sleep at habitual time and late dim-light melatonin onset. Treatment is blue-enriched morning light and/or evening melatonin; relapse is common. (B: Evening light delays the clock further (used for advanced phase).) (C: Doesn't correct the circadian phase.) (D: Doesn't correct the circadian phase.) (E: Not the treatment.) Source: Ch 0033, Delayed Sleep-Wake Phase Disorder"
+  },
+  {
+   "q": "A 74-year-old woman falls asleep at 7:30 PM during family dinners and wakes at 4 AM unable to return to sleep. Dim-light melatonin onset is early. What treatment is most appropriate?",
+   "options": [
+    "Morning bright light",
+    "Melatonin in the evening",
+    "Bright light exposure in the evening",
+    "Trazodone at 4 AM",
+    "Diphenhydramine at bedtime"
+   ],
+   "answer": 2,
+   "explain": "Advanced sleep-wake phase disorder (early DLMO, evening sleepiness, early waking) may benefit from bright or blue-enriched light in the evening to reset the pacemaker later. (A: Morning light treats delayed phase.) (B: Evening melatonin treats delayed phase.) (D: Not the treatment.) (E: Anticholinergic; not the treatment.) Source: Ch 0033, Advanced Sleep-Wake Phase Disorder"
+  },
+  {
+   "q": "A 45-year-old man has had trouble falling and staying asleep for 6 months. He has no snoring, leg symptoms or psychiatric illness. What is the first-line treatment?",
+   "options": [
+    "Zolpidem nightly",
+    "Cognitive behavioral therapy for insomnia",
+    "Temazepam nightly",
+    "Diphenhydramine nightly",
+    "Polysomnography"
+   ],
+   "answer": 1,
+   "explain": "Behavioral therapy (CBT for insomnia, sleep hygiene, stimulus control, relaxation) is the first-line treatment for chronic insomnia. (A: Pharmacotherapy if insomnia persists.) (C: Same; benzodiazepines carry abuse risk.) (D: Tolerance and anticholinergic effects.) (E: PSG is rarely needed for insomnia.) Source: Ch 0033, Insomnia: Treatment"
+  },
+  {
+   "q": "A 40-year-old woman has trouble falling asleep but no trouble staying asleep. She drives early in the morning and wants a hypnotic with the least risk of morning sedation. Which agent has the shortest half-life?",
+   "options": [
+    "Temazepam",
+    "Eszopiclone",
+    "Suvorexant",
+    "Zaleplon",
+    "Trazodone"
+   ],
+   "answer": 3,
+   "explain": "Zaleplon has a half-life of 1–2 h (zolpidem and triazolam 2–4 h, eszopiclone 5–8 h, temazepam 8–20 h). (A: 8–20 h.) (B: 5–8 h.) (C: Medium to long half-life; morning sedation.) (E: 5–9 h.) Source: Ch 0033, Medications for Insomnia"
+  },
+  {
+   "q": "A 30-year-old resident is very sleepy during the day. She has trouble waking in the morning and sleeps 11 hours on weekends, after which she feels better. She does not snore and has no cataplexy. What is the best initial evaluation?",
+   "options": [
+    "Sleep log",
+    "Polysomnography",
+    "Multiple sleep latency test",
+    "Serum ferritin",
+    "CSF orexin"
+   ],
+   "answer": 0,
+   "explain": "Difficulty waking with rebound sleep on weekends suggests insufficient sleep, the most common cause of daytime sleepiness. A sleep log is the evaluation (Table 33-1). (B: For OSA or narcolepsy.) (C: For narcolepsy.) (D: For RLS.) (E: Not a first-line test.) Source: Ch 0033, Table 33-1"
+  },
+  {
+   "q": "A 50-year-old man who has been totally blind since childhood has recurrent bouts of night insomnia and daytime sleepiness lasting several weeks, alternating with symptom-free periods, despite a fixed work schedule. What is the most appropriate treatment?",
+   "options": [
+    "Morning bright light therapy",
+    "Zolpidem nightly",
+    "Modafinil each morning",
+    "Polysomnography",
+    "Low-dose melatonin (0.5 mg) nightly"
+   ],
+   "answer": 4,
+   "explain": "Non-24-h sleep-wake rhythm disorder occurs in blind people with no light perception. Nightly low-dose (0.5 mg) melatonin may improve sleep and entrain the pacemaker. (A: He has no light perception.) (B: Doesn't entrain the rhythm.) (C: Doesn't entrain the rhythm.) (D: Not needed.) Source: Ch 0033, Non-24-h Sleep-Wake Rhythm Disorder"
+  },
+  {
+   "q": "A 35-year-old nurse works permanent 8-hour night shifts. Despite good daytime sleep hygiene and naps, she is profoundly sleepy at work and has nodded off while charting. What medication is effective for her sleepiness during night work?",
+   "options": [
+    "Zolpidem before the shift",
+    "Sodium oxybate before the shift",
+    "Melatonin before the shift",
+    "Modafinil 200 mg 30–60 minutes before the shift",
+    "Venlafaxine each evening"
+   ],
+   "answer": 3,
+   "explain": "Modafinil 200 mg or armodafinil 150 mg 30–60 min before an 8-h night shift is effective for sleepiness in shift-work disorder, though patients remain sleepy. (A: Sedative.) (B: Sedative, used at night in narcolepsy.) (C: Not effective for alertness at work.) (E: Used for cataplexy.) Source: Ch 0033, Treatment: Shift-Work Disorder"
+  },
+  {
+   "q": "A 22-year-old with suspected narcolepsy is scheduled for polysomnography and an MSLT. He takes fluoxetine for depression. How long before the MSLT should the antidepressant be stopped?",
+   "options": [
+    "1 day",
+    "3 weeks",
+    "1 week",
+    "3 months",
+    "It need not be stopped"
+   ],
+   "answer": 1,
+   "explain": "Antidepressants should be stopped 3 weeks before the MSLT (stimulants 1 week), because they suppress REM sleep. (A: Too short.) (C: That is the interval for stimulants.) (D: Not required.) (E: Antidepressants suppress REM and confound the test.) Source: Ch 0033, Narcolepsy: Diagnosis"
+  },
+  {
+   "q": "A 25-year-old with narcolepsy type 1 has frequent episodes of falling when she laughs. Her daytime sleepiness is controlled with modafinil. Which medication is best for her cataplexy?",
+   "options": [
+    "Zolpidem",
+    "Pramipexole",
+    "Venlafaxine",
+    "Gabapentin",
+    "Suvorexant"
+   ],
+   "answer": 2,
+   "explain": "Antidepressants that increase noradrenergic or serotonergic tone suppress REM sleep and cataplexy. Venlafaxine (37.5–150 mg qAM) or fluoxetine is often quite effective. (A: Hypnotic.) (B: Used for RLS.) (D: Used for RLS.) (E: Orexin antagonist; reduces orexin signaling.) Source: Ch 0033, Narcolepsy: Treatment"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0034-disorders-of-the-eye",
+ "name": "Disorders of the Eye (Harrison Ch 34)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 34: Disorders of the Eye.",
+ "chapter": "Neurology",
+ "flashcards": [
+  {
+   "front": "Rods vs cones count?",
+   "back": "100 million rods; 5 million cones"
+  },
+  {
+   "front": "Region with best acuity?",
+   "back": "Fovea (cones only), in the macula (central 10°)"
+  },
+  {
+   "front": "Ganglion cells mediating pupil reflex and circadian timing?",
+   "back": "Melanopsin-containing intrinsically photosensitive ganglion cells"
+  },
+  {
+   "front": "Myopia vs hyperopia — globe and lens?",
+   "back": "Myopia: long globe, diverging lens; hyperopia: short globe, converging lens"
+  },
+  {
+   "front": "Astigmatism correction?",
+   "back": "Cylindrical lens (nonspherical cornea)"
+  },
+  {
+   "front": "Presbyopia?",
+   "back": "Middle-age loss of lens accommodation for near"
+  },
+  {
+   "front": "Sudden myopia in a diabetic?",
+   "back": "Hyperglycemia-induced lens edema"
+  },
+  {
+   "front": "Pinhole improves acuity?",
+   "back": "Refractive error → refraction needed"
+  },
+  {
+   "front": "Legal blindness definition?",
+   "back": "Best corrected ≤20/200 in the better eye or binocular field ≤20°"
+  },
+  {
+   "front": "Acuity required for unrestricted driving (most states)?",
+   "back": "20/40 in at least one eye"
+  },
+  {
+   "front": "Driving with homonymous hemianopia?",
+   "back": "Should not drive"
+  },
+  {
+   "front": "Causes of light-near dissociation?",
+   "back": "Argyll Robertson (neurosyphilis), Parinaud (dorsal midbrain), aberrant regeneration (CN III, Adie)"
+  },
+  {
+   "front": "Test for relative afferent pupillary defect?",
+   "back": "Swinging flashlight test (Marcus Gunn pupil)"
+  },
+  {
+   "front": "RAPD in bilateral symmetric optic neuropathy?",
+   "back": "Absent"
+  },
+  {
+   "front": "Physiologic anisocoria?",
+   "back": "≤0.5 mm, constant across lighting"
+  },
+  {
+   "front": "Anisocoria greater in dim light?",
+   "back": "Sympathetic paresis (Horner)"
+  },
+  {
+   "front": "Horner triad?",
+   "back": "Miosis, ptosis, anhidrosis (inconstant)"
+  },
+  {
+   "front": "Apraclonidine 1% in Horner?",
+   "back": "Dilates the Horner pupil (denervation hypersensitivity); no effect on normal"
+  },
+  {
+   "front": "Notable causes of Horner?",
+   "back": "Brainstem stroke, carotid dissection, neoplasm on sympathetic chain; most idiopathic"
+  },
+  {
+   "front": "Anisocoria greater in bright light — first concern?",
+   "back": "CN III palsy"
+  },
+  {
+   "front": "Tonic pupil features?",
+   "back": "Poor light response, better near response, slow redilation"
+  },
+  {
+   "front": "Adie syndrome?",
+   "back": "Tonic pupil + absent leg reflexes; healthy young women"
+  },
+  {
+   "front": "Dilute pilocarpine 0.125% constricts which pupil?",
+   "back": "Tonic (Adie) pupil"
+  },
+  {
+   "front": "1% pilocarpine fails to constrict?",
+   "back": "Pharmacologic (anticholinergic) mydriasis"
+  },
+  {
+   "front": "Gardener's pupil?",
+   "back": "Mydriasis from tropane alkaloids (jimsonweed, deadly nightshade, angel's trumpet)"
+  },
+  {
+   "front": "Normal stereoacuity?",
+   "back": "40 s of arc"
+  },
+  {
+   "front": "Prevalence and inheritance of red-green color blindness?",
+   "back": "8% of males; X-linked"
+  },
+  {
+   "front": "Color blindness screening test?",
+   "back": "Ishihara plates"
+  },
+  {
+   "front": "Color complaint after optic neuritis?",
+   "back": "Persistent color desaturation"
+  },
+  {
+   "front": "Cerebral achromatopsia?",
+   "back": "Bilateral ventral occipital strokes; gray vision ± prosopagnosia"
+  },
+  {
+   "front": "Scotoma in one eye only localizes to?",
+   "back": "Prechiasmal: retina or optic nerve"
+  },
+  {
+   "front": "Field defect typical of glaucoma?",
+   "back": "Arcuate (nerve fiber bundle) scotoma; nasal step"
+  },
+  {
+   "front": "Field defect typical of ischemic optic neuropathy?",
+   "back": "Altitudinal"
+  },
+  {
+   "front": "Cecocentral scotoma causes?",
+   "back": "Optic neuritis, nutritional/toxic, Leber's, Kjer's, compression"
+  },
+  {
+   "front": "Papilledema field defect?",
+   "back": "Enlarged blind spot + peripheral constriction"
+  },
+  {
+   "front": "Junctional scotoma?",
+   "back": "Optic neuropathy in one eye + superior-temporal cut in the other (lesion anterior to chiasm)"
+  },
+  {
+   "front": "Meyer's loop lesion?",
+   "back": "Superior quadrantic homonymous hemianopia (temporal lobe)"
+  },
+  {
+   "front": "Parietal optic radiation lesion?",
+   "back": "Inferior quadrantic homonymous hemianopia"
+  },
+  {
+   "front": "Macular sparing in occipital stroke?",
+   "back": "PCA occlusion; occipital tip supplied by MCA collaterals"
+  },
+  {
+   "front": "Cortical blindness vs bilateral prechiasmal loss?",
+   "back": "Cortical blindness: normal pupils and fundi"
+  },
+  {
+   "front": "Corneal abrasion diagnosis?",
+   "back": "Fluorescein with cobalt-blue light"
+  },
+  {
+   "front": "Cycloplegic for abrasion pain?",
+   "back": "Cyclopentolate 1%"
+  },
+  {
+   "front": "Pterygium vs pinguecula?",
+   "back": "Pterygium crosses limbus onto cornea"
+  },
+  {
+   "front": "External vs internal hordeolum?",
+   "back": "External: glands of Zeis/Moll; internal: meibomian gland"
+  },
+  {
+   "front": "Chalazion?",
+   "back": "Painless granulomatous meibomian nodule; incise or inject steroid"
+  },
+  {
+   "front": "Nonhealing ulcerative eyelid lesion?",
+   "back": "Suspect BCC, SCC, meibomian gland carcinoma"
+  },
+  {
+   "front": "Most common cause of red eye?",
+   "back": "Conjunctivitis"
+  },
+  {
+   "front": "Most common viral conjunctivitis?",
+   "back": "Adenovirus (watery discharge)"
+  },
+  {
+   "front": "Empiric drops for bacterial conjunctivitis?",
+   "back": "Sulfacetamide, polymyxin-bacitracin, trimethoprim-polymyxin"
+  },
+  {
+   "front": "Allergic conjunctivitis hallmark?",
+   "back": "Itching; cobblestone papillae"
+  },
+  {
+   "front": "Preferred over long-term topical steroids in allergic conjunctivitis?",
+   "back": "Topical NSAID (ketorolac)"
+  },
+  {
+   "front": "Dry eye test?",
+   "back": "Schirmer strip"
+  },
+  {
+   "front": "Leading worldwide causes of blindness from keratitis?",
+   "back": "Trachoma and vitamin A deficiency"
+  },
+  {
+   "front": "Keratitis after plant material trauma?",
+   "back": "Fungal"
+  },
+  {
+   "front": "Acanthamoeba keratitis risk?",
+   "back": "Improper contact lens disinfection"
+  },
+  {
+   "front": "Pathognomonic HSV keratitis sign?",
+   "back": "Dendritic ulcer on fluorescein"
+  },
+  {
+   "front": "HSV keratitis treatment?",
+   "back": "Cycloplegia + topical trifluridine/ganciclovir or oral acyclovir/valacyclovir"
+  },
+  {
+   "front": "Hutchinson's sign?",
+   "back": "Zoster vesicles on the nose → nasociliary V1 → ocular involvement"
+  },
+  {
+   "front": "Episcleritis vs scleritis?",
+   "back": "Scleritis: deeper, violet hue, severe pain; associated with RA, SLE, PAN, GPA, relapsing polychondritis"
+  },
+  {
+   "front": "First-line therapy for episcleritis/scleritis?",
+   "back": "NSAIDs"
+  },
+  {
+   "front": "Keratic precipitates indicate?",
+   "back": "Anterior uveitis"
+  },
+  {
+   "front": "Anterior uveitis treatment?",
+   "back": "Topical steroids + pupil dilation"
+  },
+  {
+   "front": "Uveitis in MS?",
+   "back": "Pars planitis (intermediate uveitis)"
+  },
+  {
+   "front": "Biologic for chronic noninfectious uveitis?",
+   "back": "Adalimumab"
+  },
+  {
+   "front": "Angle-closure risk factors?",
+   "back": "Asian ancestry, hyperopia, cataract (shallow chamber)"
+  },
+  {
+   "front": "Definitive therapy for angle closure?",
+   "back": "Laser peripheral iridotomy"
+  },
+  {
+   "front": "Roth spots?",
+   "back": "White-centered retinal hemorrhages; SBE, also leukemia, diabetes"
+  },
+  {
+   "front": "Hollenhorst plaque?",
+   "back": "Cholesterol embolus in retinal arteriole (carotid/aortic source)"
+  },
+  {
+   "front": "CRAO fundus?",
+   "back": "Milky retina with cherry-red fovea"
+  },
+  {
+   "front": "BP lowering in hypertensive retinopathy?",
+   "back": "Not precipitously (risk of optic disc infarction)"
+  },
+  {
+   "front": "Retinal vein occlusion appearance?",
+   "back": "'Blood and thunder' hemorrhages"
+  },
+  {
+   "front": "Nonarteritic AION predisposition?",
+   "back": "Crowded disc with small cup ('disc at risk')"
+  },
+  {
+   "front": "Nonarteritic AION treatment?",
+   "back": "None; no glucocorticoids"
+  },
+  {
+   "front": "Arteritic AION management?",
+   "back": "Immediate high-dose steroids, then temporal artery biopsy soon"
+  },
+  {
+   "front": "Steroid-sparing agent for GCA?",
+   "back": "Tocilizumab (IL-6 receptor antibody)"
+  },
+  {
+   "front": "Posterior ischemic optic neuropathy setting?",
+   "back": "Severe anemia + hypotension (spine/cardiac surgery, shock)"
+  },
+  {
+   "front": "ONTT demographics?",
+   "back": "Mean age 32, 77% female, 92% pain"
+  },
+  {
+   "front": "Optic neuritis IV steroid effect?",
+   "back": "Faster recovery; same 6-month acuity"
+  },
+  {
+   "front": "15-year MS risk after optic neuritis?",
+   "back": "50%"
+  },
+  {
+   "front": "NMO antibodies?",
+   "back": "Aquaporin-4 or MOG"
+  },
+  {
+   "front": "Leber's hereditary optic neuropathy mutation?",
+   "back": "mtDNA 11778, NADH dehydrogenase subunit 4"
+  },
+  {
+   "front": "Ethambutol optic neuropathy rate?",
+   "back": "~2%, dose-dependent"
+  },
+  {
+   "front": "Labs for bilateral central scotomas + pallor?",
+   "back": "Thiamine, B12, folate"
+  },
+  {
+   "front": "Papilledema classic symptom?",
+   "back": "Transient visual obscurations"
+  },
+  {
+   "front": "Ominous sign in chronic papilledema?",
+   "back": "Shrinking disc swelling with worsening fields (dying nerve)"
+  },
+  {
+   "front": "LP position for opening pressure?",
+   "back": "Lateral decubitus"
+  },
+  {
+   "front": "IIH treatment?",
+   "back": "Acetazolamide + weight loss (GLP-1 RA); shunt if severe/progressive loss"
+  },
+  {
+   "front": "Most sensitive test for buried optic disc drusen?",
+   "back": "B-scan ultrasound"
+  },
+  {
+   "front": "Retinal detachment risk factors?",
+   "back": "Myopia, trauma, prior cataract surgery; lattice degeneration"
+  },
+  {
+   "front": "Retinal photopsia vs migraine aura?",
+   "back": "Retinal: brief, one eye; migraine: ~20 min, both eyes, fortification spectra"
+  },
+  {
+   "front": "Cataract from steroids or radiation — location?",
+   "back": "Posterior subcapsular"
+  },
+  {
+   "front": "Cloudy capsule after cataract surgery?",
+   "back": "Laser posterior capsulotomy"
+  },
+  {
+   "front": "Fraction of open-angle glaucoma with normal IOP?",
+   "back": "One-third"
+  },
+  {
+   "front": "Systemic effects of beta-blocker eyedrops?",
+   "back": "Bradycardia, heart block, hypotension, bronchospasm, depression"
+  },
+  {
+   "front": "Gene linked to macular degeneration?",
+   "back": "Complement factor H"
+  },
+  {
+   "front": "Dry AMD supplement?",
+   "back": "Vitamins C, E, beta-carotene, zinc"
+  },
+  {
+   "front": "Wet AMD treatment?",
+   "back": "Intravitreal anti-VEGF"
+  },
+  {
+   "front": "Central serous chorioretinopathy patient?",
+   "back": "Men 20–50"
+  },
+  {
+   "front": "Proliferative diabetic retinopathy treatment?",
+   "back": "Panretinal photocoagulation or anti-VEGF"
+  },
+  {
+   "front": "Retinitis pigmentosa features?",
+   "back": "Night blindness, ring scotoma, abnormal ERG, bone spicules"
+  },
+  {
+   "front": "Hydroxychloroquine eye toxicity?",
+   "back": "Bull's-eye maculopathy; regular OCT screening"
+  },
+  {
+   "front": "Most common primary intraocular tumor?",
+   "back": "Uveal melanoma (metastasizes to liver; GNAQ/GNA11)"
+  },
+  {
+   "front": "Optic nerve sheath meningioma triad?",
+   "back": "Optociliary shunt vessels, optic atrophy, progressive visual loss"
+  },
+  {
+   "front": "Optic glioma in children?",
+   "back": "Pilocytic astrocytoma, good prognosis (NF1)"
+  },
+  {
+   "front": "Leading cause of proptosis in adults?",
+   "back": "Graves' ophthalmopathy"
+  },
+  {
+   "front": "Muscles enlarged in Graves'?",
+   "back": "Medial and inferior rectus; tendons spared"
+  },
+  {
+   "front": "IGF-1R inhibitor for Graves' eye disease?",
+   "back": "Teprotumumab"
+  },
+  {
+   "front": "Orbital pseudotumor vs Graves'?",
+   "back": "Pseudotumor: painful, tendons enlarged; dramatic steroid response"
+  },
+  {
+   "front": "Orbital cellulitis source?",
+   "back": "Ethmoid sinus via lamina papyracea"
+  },
+  {
+   "front": "Orbital cellulitis management?",
+   "back": "Immediate orbital imaging + IV antibiotics with MRSA coverage"
+  },
+  {
+   "front": "Carotid-cavernous fistula signs?",
+   "back": "Corkscrew arterialized conjunctival vessels, proptosis, bruit; enlarged superior ophthalmic vein"
+  },
+  {
+   "front": "Ptosis worse late in the day?",
+   "back": "Myasthenia gravis"
+  },
+  {
+   "front": "Kearns-Sayre?",
+   "back": "CPEO + retinal pigment changes + cardiac conduction defects; ragged-red fibers"
+  },
+  {
+   "front": "Ptosis + small pupil vs large pupil?",
+   "back": "Small: Horner; large/normal: CN III"
+  },
+  {
+   "front": "Monocular diplopia cause?",
+   "back": "Ocular (cornea, refractive error, cataract)"
+  },
+  {
+   "front": "Pupils in myasthenia gravis?",
+   "back": "Always normal"
+  },
+  {
+   "front": "CN III palsy eye position?",
+   "back": "Down and out, ptosis, dilated pupil"
+  },
+  {
+   "front": "Painful pupil-involving CN III palsy?",
+   "back": "Compressive (aneurysm) → urgent CTA/MRA"
+  },
+  {
+   "front": "Pupil-sparing isolated CN III palsy?",
+   "back": "Microvascular (diabetes, HTN); recovers over months"
+  },
+  {
+   "front": "Aberrant regeneration of CN III excludes?",
+   "back": "Microvascular cause"
+  },
+  {
+   "front": "Weber syndrome?",
+   "back": "Ipsilateral CN III + contralateral hemiparesis (cerebral peduncle)"
+  },
+  {
+   "front": "Benedikt syndrome?",
+   "back": "Ipsilateral CN III + contralateral tremor/chorea (red nucleus)"
+  },
+  {
+   "front": "Trochlear palsy head tilt test?",
+   "back": "Worse tilting toward the palsied side"
+  },
+  {
+   "front": "Most common cause of trochlear nerve injury?",
+   "back": "Closed head trauma"
+  },
+  {
+   "front": "Abducens nucleus lesion?",
+   "back": "Complete ipsilateral horizontal gaze palsy"
+  },
+  {
+   "front": "Gradenigo syndrome?",
+   "back": "Petrous apex mastoiditis: deafness, pain, CN VI palsy"
+  },
+  {
+   "front": "False localizing CN VI palsy?",
+   "back": "Raised intracranial pressure"
+  },
+  {
+   "front": "Multiple ocular motor palsies in a diabetic?",
+   "back": "Fungal infection (Mucorales, Aspergillus); image cavernous sinus/orbital apex"
+  },
+  {
+   "front": "Miller Fisher syndrome antibody?",
+   "back": "Anti-GQ1b (~50%)"
+  },
+  {
+   "front": "Early eye sign of PSP?",
+   "back": "Loss of downward saccades"
+  },
+  {
+   "front": "Eye deviation after hemispheric stroke vs seizure?",
+   "back": "Stroke: toward lesion; seizure: away from focus"
+  },
+  {
+   "front": "PPRF vs abducens nucleus lesion distinction?",
+   "back": "Calorics/oculocephalic overcome PPRF lesion only"
+  },
+  {
+   "front": "INO most common cause?",
+   "back": "Multiple sclerosis"
+  },
+  {
+   "front": "One-and-a-half syndrome?",
+   "back": "MLF + ipsilateral PPRF/abducens nucleus; only contralateral abduction remains"
+  },
+  {
+   "front": "Parinaud syndrome features?",
+   "back": "Upgaze palsy, convergence-retraction nystagmus, lid retraction, light-near dissociation"
+  },
+  {
+   "front": "Downbeat nystagmus localization?",
+   "back": "Craniocervical junction (Chiari)"
+  },
+  {
+   "front": "Opsoclonus paraneoplastic association?",
+   "back": "Neuroblastoma, breast cancer"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 42-year-old man has had left neck pain for 3 days. His left pupil is smaller than the right, the difference is greater in dim light, and he has mild left ptosis. Eye movements are full. Which pharmacologic test result confirms the suspected diagnosis?",
+   "options": [
+    "1% apraclonidine dilates the smaller pupil",
+    "0.125% pilocarpine constricts the larger pupil",
+    "1% pilocarpine fails to constrict the larger pupil",
+    "1% apraclonidine constricts both pupils",
+    "Cyclopentolate fails to dilate the smaller pupil"
+   ],
+   "answer": 0,
+   "explain": "Anisocoria greater in dim light with ptosis is Horner syndrome (here suggesting carotid dissection). 1% apraclonidine has no effect on a normal pupil but dilates the Horner pupil through denervation hypersensitivity. (B: Confirms a tonic pupil.) (C: Indicates pharmacologic mydriasis.) (D: Not the expected result.) (E: Not the test.) Source: Ch 0034, Pupils"
+  },
+  {
+   "q": "A 72-year-old woman has sudden painless loss of vision in the right eye. She has had jaw pain when chewing, scalp tenderness and shoulder stiffness. The right optic disc is swollen with splinter hemorrhages. ESR is 85 mm/h. What is the most appropriate immediate step?",
+   "options": [
+    "Schedule temporal artery biopsy and start glucocorticoids only if positive",
+    "Start aspirin and observe",
+    "Start high-dose glucocorticoids immediately, then obtain temporal artery biopsy",
+    "Order carotid Doppler",
+    "Start IV heparin"
+   ],
+   "answer": 2,
+   "explain": "Arteritic AION from giant cell arteritis needs high-dose glucocorticoids immediately to prevent blindness in the second eye. Don't wait for the biopsy, but obtain it as soon as practical. (A: Delaying steroids risks the other eye.) (B: Inadequate.) (D: Not the cause.) (E: Not indicated.) Source: Ch 0034, Anterior Ischemic Optic Neuropathy"
+  },
+  {
+   "q": "A 28-year-old woman has 4 days of blurred vision in the left eye with pain on eye movement. Acuity is 20/40, with a left relative afferent pupillary defect and a normal fundus. Which test is advisable for every patient with a first attack of this condition?",
+   "options": [
+    "Lumbar puncture",
+    "Brain MRI",
+    "Fluorescein angiography",
+    "Serum aquaporin-4 antibodies",
+    "Visual evoked potentials"
+   ],
+   "answer": 1,
+   "explain": "A brain MRI is advisable in every patient with a first attack of optic neuritis. The 15-year MS risk is 50%, and ≥2 plaques should prompt consideration of treatment. (A: Not stated as routine.) (C: Not indicated.) (D: For suspected NMO (severe, bilateral, myelitis).) (E: Not stated as routine.) Source: Ch 0034, Optic Neuritis"
+  },
+  {
+   "q": "A 55-year-old woman has a severe headache, a droopy right eyelid and double vision. The right eye is down and out, and the right pupil is dilated and poorly reactive. What is the most appropriate next step?",
+   "options": [
+    "Check HbA1c and reassess in 3 months",
+    "Edrophonium test",
+    "Thyroid function tests",
+    "Urgent neuroimaging with CT or MR angiography",
+    "Prism glasses"
+   ],
+   "answer": 3,
+   "explain": "An oculomotor palsy with pupil involvement, especially with pain, suggests a compressive lesion such as an aneurysm. Urgent neuroimaging with CT or MR angiography is required. (A: Appropriate only for a pupil-sparing microvascular palsy.) (B: MG never affects the pupil; edrophonium is discontinued in the US.) (C: Thyroid eye disease doesn't dilate the pupil.) (E: Delays the diagnosis.) Source: Ch 0034, Oculomotor Nerve"
+  },
+  {
+   "q": "A 67-year-old hyperopic woman of Asian descent develops a painful red right eye, blurred vision, halos, nausea and vomiting after entering a dark movie theater. The cornea is cloudy and the pupil mid-dilated. Which treatment is appropriate initially?",
+   "options": [
+    "Topical atropine",
+    "Topical glucocorticoids alone",
+    "Oral antibiotics",
+    "Cyclopentolate drops",
+    "Acetazolamide, topical beta blocker and pilocarpine"
+   ],
+   "answer": 4,
+   "explain": "Acute angle closure is treated with acetazolamide, topical beta blockers, prostaglandin analogues, α2 agonists and pilocarpine to induce miosis, followed by laser iridotomy if needed. (A: Dilation worsens angle closure.) (B: Doesn't lower pressure.) (C: Not infectious.) (D: Cycloplegic dilation worsens the block.) Source: Ch 0034, Acute Angle-Closure Glaucoma"
+  },
+  {
+   "q": "A 48-year-old man has bumped into door frames on both sides. Confrontation testing of each eye separately shows loss of the temporal field in both eyes. Where is the lesion?",
+   "options": [
+    "Optic chiasm",
+    "Right optic tract",
+    "Left occipital cortex",
+    "Right optic nerve",
+    "Bilateral retinas"
+   ],
+   "answer": 0,
+   "explain": "Crossed nasal fibers at the chiasm are most vulnerable to compression, so sellar masses cause bitemporal hemianopia. It often escapes detection unless each eye is tested separately. (B: Causes a homonymous hemianopia.) (C: Causes a homonymous hemianopia.) (D: Affects one eye.) (E: Retinal lesions map to their fundus location.) Source: Ch 0034, Visual Fields"
+  },
+  {
+   "q": "After a stroke, a 61-year-old has a homonymous visual field defect affecting only the upper quadrants on the left. Where is the lesion most likely located?",
+   "options": [
+    "Right parietal optic radiations",
+    "Right temporal lobe optic radiations (Meyer's loop)",
+    "Optic chiasm",
+    "Left occipital cortex",
+    "Left optic nerve"
+   ],
+   "answer": 1,
+   "explain": "Damage to the optic radiations in the temporal lobe (Meyer's loop) produces a contralateral superior quadrantic homonymous hemianopia. (A: Causes an inferior quadrantanopia.) (C: Bitemporal.) (D: Causes a right-sided defect.) (E: Monocular.) Source: Ch 0034, Visual Fields"
+  },
+  {
+   "q": "A 24-year-old contact lens wearer has a painful red eye, photophobia and reduced vision. Slit lamp shows a stromal infiltrate and a hypopyon. What is the most appropriate management?",
+   "options": [
+    "Topical glucocorticoids",
+    "Artificial tears and patching",
+    "Corneal scrapings for stains and cultures, then immediate fortified topical antibiotics",
+    "Oral acyclovir",
+    "Continue contact lenses with daily replacement"
+   ],
+   "answer": 2,
+   "explain": "An ulcerative keratitis with hypopyon threatens vision. Start immediate empirical antibiotics (fortified topical are most effective) after corneal scrapings for Gram, Giemsa and KOH stains and cultures. (A: Doesn't treat infection.) (B: Inadequate.) (D: Not the leading concern in a contact lens ulcer.) (E: Lenses shouldn't be worn with an active infection.) Source: Ch 0034, Keratitis"
+  },
+  {
+   "q": "A 70-year-old has a painful vesicular rash on the forehead and the tip of the nose. Which statement about the nose lesions is correct?",
+   "options": [
+    "They indicate maxillary (V2) involvement",
+    "They exclude ocular involvement",
+    "They indicate herpes simplex type 2",
+    "They reflect nasociliary (V1) involvement and predict ocular disease",
+    "They require no antiviral therapy"
+   ],
+   "answer": 3,
+   "explain": "Vesicles on the nose reflect nasociliary (V1) involvement (Hutchinson's sign). Ocular symptoms are particularly common, and HZO is treated with antivirals and cycloplegics. (A: Nasociliary is V1.) (B: Predicts ocular involvement.) (C: Zoster is varicella reactivation.) (E: Antivirals are indicated.) Source: Ch 0034, Herpes Zoster"
+  },
+  {
+   "q": "A 27-year-old obese woman has daily headaches and transient visual obscurations when she stands. She has bilateral disc swelling. MRI and MR venography are normal. Lumbar puncture shows an elevated opening pressure with normal CSF. Visual fields show enlarged blind spots only. What is the most appropriate initial treatment?",
+   "options": [
+    "Repeat MRI in 1 year",
+    "Emergency lumboperitoneal shunt",
+    "High-dose IV methylprednisolone",
+    "Optic nerve sheath fenestration",
+    "Acetazolamide and weight reduction"
+   ],
+   "answer": 4,
+   "explain": "Idiopathic intracranial hypertension is treated with acetazolamide, which lowers CSF production and improves fields. Weight reduction is vital (GLP-1 RA if diet fails). A shunt is for severe or progressive visual loss. (A: Vision is at risk without treatment.) (B: Reserved for severe, progressive or fulminant loss.) (C: Not the treatment.) (D: Less effective and doesn't address headache.) Source: Ch 0034, Papilledema"
+  },
+  {
+   "q": "A 30-year-old woman cannot adduct her right eye on attempted left gaze, with nystagmus of the abducting left eye. Convergence is normal. What is the most common cause of this finding?",
+   "options": [
+    "Multiple sclerosis",
+    "Diabetic microvascular ischemia",
+    "Myasthenia gravis",
+    "Thyroid eye disease",
+    "Pituitary adenoma"
+   ],
+   "answer": 0,
+   "explain": "Internuclear ophthalmoplegia from MLF damage causes failure of adduction on lateral gaze. Multiple sclerosis is the most common cause. (B: Not the most common cause of INO.) (C: Variable; not the most common cause.) (D: Restrictive.) (E: Causes chiasmal field loss.) Source: Ch 0034, Internuclear Ophthalmoplegia"
+  },
+  {
+   "q": "After a bicycle crash with a closed head injury, a 19-year-old has vertical diplopia, worse when reading. The right eye is higher. Diplopia worsens with the head tilted to the right and improves with the head tilted left. Which nerve is affected?",
+   "options": [
+    "Right oculomotor nerve",
+    "Right trochlear nerve",
+    "Left trochlear nerve",
+    "Right abducens nerve",
+    "Left oculomotor nerve"
+   ],
+   "answer": 1,
+   "explain": "Trochlear palsy causes hypertropia, with vertical diplopia worse on reading or looking down. It is exacerbated by tilting the head toward the palsied side and relieved by tilting away. Closed head trauma commonly injures the trochlear nerve. (A: Would cause ptosis and the eye down and out.) (C: The right eye is higher, and diplopia worsens tilting right.) (D: Horizontal diplopia.) (E: Not consistent.) Source: Ch 0034, Trochlear Nerve"
+  },
+  {
+   "q": "A 9-year-old with sinusitis has a painful swollen eyelid, proptosis, restricted eye movements, reduced acuity and fever. What is the most appropriate management?",
+   "options": [
+    "Oral amoxicillin and follow-up in 1 week",
+    "Warm compresses",
+    "Immediate orbital imaging and IV broad-spectrum antibiotics including MRSA coverage",
+    "Topical antibiotic ointment",
+    "Oral prednisone"
+   ],
+   "answer": 2,
+   "explain": "Orbital cellulitis (often from ethmoid sinusitis) should be managed aggressively with immediate orbital imaging and antibiotics covering MRSA. Drain an abscess if optic nerve function deteriorates. (A: Inadequate; risk of cavernous sinus thrombosis, meningitis, blindness.) (B: Inadequate.) (D: Inadequate.) (E: Not the treatment for infection.) Source: Ch 0034, Orbital Cellulitis"
+  },
+  {
+   "q": "A 62-year-old man with diabetes and hypertension wakes with painless inferior visual field loss in the left eye. The disc is swollen with splinter hemorrhages and the cup-to-disc ratio of the other eye is very small. ESR and CRP are normal, and he has no symptoms of giant cell arteritis. What is the appropriate management?",
+   "options": [
+    "High-dose IV glucocorticoids",
+    "Oral prednisone taper",
+    "Intravitreal anti-VEGF injection",
+    "No specific treatment; glucocorticoids should not be given",
+    "Emergency optic nerve decompression"
+   ],
+   "answer": 3,
+   "explain": "Nonarteritic AION (diabetes, hypertension, crowded \"disc at risk\") has no available treatment, and glucocorticoids should not be prescribed. (A: Steroids are for arteritic AION only.) (B: Same.) (C: For wet macular degeneration and diabetic retinopathy.) (E: Not indicated.) Source: Ch 0034, Anterior Ischemic Optic Neuropathy"
+  }
+ ]
+},
+{
  "id": "harrison-ch0039-dyspnea",
  "name": "Dyspnea (Harrison Ch 39)",
  "blurb": "Step 2 CK review of Harrison's 22e Chapter 39: Dyspnea.",
@@ -9457,6 +10745,428 @@ const HARRISON_TOPICS = [
  ]
 },
 {
+ "id": "harrison-ch0042-hypoxia-and-cyanosis",
+ "name": "Hypoxia and Cyanosis (Harrison Ch 42)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 42: Hypoxia and Cyanosis.",
+ "chapter": "Pulmonology",
+ "flashcards": [
+  {
+   "front": "Pasteur effect?",
+   "back": "Shift from aerobic to anaerobic glycolysis in hypoxia → less ATP per glucose"
+  },
+  {
+   "front": "Transcription factor governing hypoxia-induced gene expression?",
+   "back": "HIF-1 (hypoxia-inducible factor-1)"
+  },
+  {
+   "front": "Hypoxia-induced growth factors?",
+   "back": "VEGF and erythropoietin"
+  },
+  {
+   "front": "Systemic arteriolar response to hypoxia and mechanism?",
+   "back": "Dilation — KATP channels open as ATP falls"
+  },
+  {
+   "front": "Pulmonary arterial response to hypoxia?",
+   "back": "Constriction (K+ channel inhibition → Ca2+ entry); improves V/Q but ↑ PVR and RV afterload"
+  },
+  {
+   "front": "Acute hypoxia CNS picture?",
+   "back": "Impaired judgment, incoordination — resembles alcohol intoxication"
+  },
+  {
+   "front": "High-altitude illness symptoms?",
+   "back": "Headache (cerebral vasodilation), GI upset, dizziness, insomnia, fatigue or somnolence"
+  },
+  {
+   "front": "HACE features?",
+   "back": "Severe headache, papilledema, can cause coma"
+  },
+  {
+   "front": "HAPE mechanism?",
+   "back": "Pulmonary arterial (± venous) constriction → capillary leak"
+  },
+  {
+   "front": "Acute cardiovascular response to hypoxia?",
+   "back": "Venoconstriction + systemic arterial vasodilation; contractility ↑ then ↓ if prolonged"
+  },
+  {
+   "front": "Most common cause of respiratory hypoxia?",
+   "back": "V/Q mismatch (perfusion of poorly ventilated alveoli)"
+  },
+  {
+   "front": "Hypoxemia with elevated Paco2?",
+   "back": "Hypoventilation"
+  },
+  {
+   "front": "Hypoxemia causes corrected by 100% O2?",
+   "back": "V/Q mismatch and hypoventilation"
+  },
+  {
+   "front": "Intrapulmonary shunt response to 100% O2?",
+   "back": "Only partially corrected"
+  },
+  {
+   "front": "Extrapulmonary R→L shunt response to 100% O2?",
+   "back": "Pao2 cannot be restored to normal"
+  },
+  {
+   "front": "Extrapulmonary R→L shunt causes?",
+   "back": "TOF, TGA, ASD/VSD, PDA, Eisenmenger syndrome"
+  },
+  {
+   "front": "Alveolar Po2 at rapid ascent to 3000 m?",
+   "back": "~60 mmHg"
+  },
+  {
+   "front": "Altitude at which unacclimated people can't function normally?",
+   "back": "5000 m"
+  },
+  {
+   "front": "Hb-O2 curve shift with persistent respiratory failure?",
+   "back": "Right (more O2 released)"
+  },
+  {
+   "front": "Hb-O2 curve shift at altitude (low Fio2)?",
+   "back": "Left — hypocapnia from hyperventilation"
+  },
+  {
+   "front": "Anemic hypoxia — Pao2 and venous findings?",
+   "back": "Normal Pao2; venous Po2 and saturation fall more than normal"
+  },
+  {
+   "front": "Two ways CO causes tissue hypoxia?",
+   "back": "COHb can't carry O2; left shift of Hb-O2 curve"
+  },
+  {
+   "front": "Circulatory hypoxia hallmark?",
+   "back": "Normal Pao2 with ↑ arterial–mixed venous O2 difference"
+  },
+  {
+   "front": "Hypoxia from fever/thyrotoxicosis appearance?",
+   "back": "Warm, flushed skin; cyanosis usually absent"
+  },
+  {
+   "front": "Histotoxic hypoxia cause and venous finding?",
+   "back": "Cyanide (impaired electron transport); high venous Po2"
+  },
+  {
+   "front": "Four ways exercise meets O2 demand?",
+   "back": "↑ CO and ventilation; flow to muscle; ↑ extraction; ↓ pH right-shifting the curve"
+  },
+  {
+   "front": "Acid-base effect of hypoxic hyperventilation?",
+   "back": "Respiratory alkalosis; with lactic acidosis, bicarbonate falls"
+  },
+  {
+   "front": "Effect of hypocapnia on cerebral flow in hypoxia?",
+   "back": "↑ Cerebrovascular resistance → ↓ cerebral blood flow"
+  },
+  {
+   "front": "Hypoxia in patients with heart disease?",
+   "back": "↑ Cardiac output demand → may precipitate HF; worsens ischemia"
+  },
+  {
+   "front": "Compensation for chronic hypoxia?",
+   "back": "EPO-driven polycythemia"
+  },
+  {
+   "front": "Chronic mountain sickness features?",
+   "back": "Residence >4200 m: blunted drive, erythrocytosis, cyanosis, weakness, RV enlargement (pulmonary HTN), stupor"
+  },
+  {
+   "front": "Cyanosis definition?",
+   "back": "Bluish skin/mucosa from ↑ reduced Hb or Hb derivatives in small vessels"
+  },
+  {
+   "front": "Sites where cyanosis is most marked?",
+   "back": "Lips, nail beds, ears, malar eminences"
+  },
+  {
+   "front": "CO poisoning skin color?",
+   "back": "Cherry-colored flush, not cyanosis"
+  },
+  {
+   "front": "Sao2 at which central cyanosis is detected?",
+   "back": "~85%; may be 75% in dark-skinned persons"
+  },
+  {
+   "front": "Where to look for cyanosis in dark-skinned patients?",
+   "back": "Oral mucous membranes and conjunctivae"
+  },
+  {
+   "front": "Reduced Hb threshold for cyanosis?",
+   "back": ">4 g/dL (40 g/L) in capillary blood"
+  },
+  {
+   "front": "Why may severe anemia mask cyanosis?",
+   "back": "Absolute reduced Hb stays low"
+  },
+  {
+   "front": "Cyanosis in polycythemia?",
+   "back": "Appears at higher Sao2"
+  },
+  {
+   "front": "Central cyanosis definition?",
+   "back": "↓ Sao2 or abnormal Hb; mucous membranes and skin both affected"
+  },
+  {
+   "front": "Peripheral cyanosis definition?",
+   "back": "Slow flow with ↑ O2 extraction from normally saturated blood"
+  },
+  {
+   "front": "Mucosa in peripheral cyanosis?",
+   "back": "Oral/sublingual mucosa may be spared"
+  },
+  {
+   "front": "Bedside test separating peripheral from central cyanosis?",
+   "back": "Warming/massage abolishes peripheral only"
+  },
+  {
+   "front": "Altitude at which cyanosis usually appears?",
+   "back": "~4000 m (13,000 ft)"
+  },
+  {
+   "front": "Disease with pulmonary AV fistulae?",
+   "back": "Hereditary hemorrhagic telangiectasia (also cirrhosis)"
+  },
+  {
+   "front": "Effect of exercise on R→L shunt cyanosis?",
+   "back": "Intensifies it (more desaturated venous return)"
+  },
+  {
+   "front": "Abnormal hemoglobins causing cyanosis?",
+   "back": "Methemoglobin; sulfhemoglobin (even smaller amounts)"
+  },
+  {
+   "front": "Test for unexplained cyanosis?",
+   "back": "Spectroscopy for abnormal Hb"
+  },
+  {
+   "front": "Clubbing in methemoglobinemia?",
+   "back": "Generally absent"
+  },
+  {
+   "front": "Most common cause of peripheral cyanosis?",
+   "back": "Cold exposure (normal vasoconstriction)"
+  },
+  {
+   "front": "Venous obstruction effect on cyanosis?",
+   "back": "Dilates subpapillary venous plexuses → intensifies cyanosis"
+  },
+  {
+   "front": "Cyanosis since birth or infancy?",
+   "back": "Usually congenital heart disease"
+  },
+  {
+   "front": "Cyanosis + clubbing?",
+   "back": "Congenital heart disease with R→L shunt; occasionally lung abscess, pulmonary AV fistula"
+  },
+  {
+   "front": "Cyanosis types without clubbing?",
+   "back": "Peripheral and acute central cyanosis"
+  },
+  {
+   "front": "Clubbing definition?",
+   "back": "Bulbous enlargement of distal digits from connective tissue proliferation; spongy nail base"
+  },
+  {
+   "front": "Pulmonary causes of clubbing?",
+   "back": "Lung cancer (primary/metastatic), bronchiectasis, asbestosis, sarcoidosis, lung abscess, CF, TB, mesothelioma"
+  },
+  {
+   "front": "Nonpulmonary causes of clubbing?",
+   "back": "Cyanotic CHD, infective endocarditis, IBD, cirrhosis; jackhammer use"
+  },
+  {
+   "front": "Hypertrophic osteoarthropathy?",
+   "back": "Subperiosteal new bone in distal long bones → painful symmetric arthritis-like changes"
+  },
+  {
+   "front": "Conditions with hypertrophic osteoarthropathy?",
+   "back": "Lung cancer, mesothelioma, bronchiectasis, cirrhosis"
+  },
+  {
+   "front": "Confirming hypertrophic osteoarthropathy?",
+   "back": "Bone radiograph or MRI"
+  },
+  {
+   "front": "Is clubbing reversible?",
+   "back": "Sometimes — e.g., after lung transplant for CF"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 30-year-old woman with recurrent epistaxis and telangiectasias of the lips has cyanosis and clubbing. Her Pao2 rises only partially on 100% O2. What is the most likely mechanism of her hypoxemia?",
+   "options": [
+    "Alveolar hypoventilation",
+    "Ventilation-perfusion mismatch",
+    "Methemoglobinemia",
+    "Right-to-left shunting through pulmonary arteriovenous fistulae",
+    "Reduced cardiac output"
+   ],
+   "answer": 3,
+   "explain": "Pulmonary AV fistulae occur with some frequency in hereditary hemorrhagic telangiectasia. Shunting through them causes hypoxemia that is only partially corrected by 100% O2. (A: Corrected by 100% O2; would raise Paco2.) (B: Corrected by 100% O2.) (C: Pao2 would be normal.) (E: Causes peripheral, not central, cyanosis.) Source: Ch 0042, Respiratory Hypoxia; Central Cyanosis"
+  },
+  {
+   "q": "A 25-year-old is found confused in a garage with a running car. His lips and cheeks are cherry-red. His Pao2 is normal. What explains his tissue hypoxia?",
+   "options": [
+    "Carboxyhemoglobin cannot carry O2 and shifts the Hb-O2 curve to the left",
+    "Carboxyhemoglobin shifts the Hb-O2 curve to the right",
+    "Impaired mitochondrial electron transport with high venous Po2",
+    "Intrapulmonary shunting",
+    "Reduced inspired O2 fraction"
+   ],
+   "answer": 0,
+   "explain": "COHb is unavailable for O2 transport and shifts the dissociation curve to the left, so O2 is unloaded only at lower tensions. CO causes a cherry-colored flush rather than cyanosis. (B: The shift is to the left.) (C: Describes cyanide (histotoxic hypoxia).) (D: Pao2 would be low.) (E: Pao2 would be low.) Source: Ch 0042, Carbon Monoxide Intoxication; Cyanosis"
+  },
+  {
+   "q": "A 60-year-old man has cyanosis of the fingers after shoveling snow. His tongue and sublingual mucosa are pink, and the cyanosis disappears after his hands are warmed. What is the most likely type of cyanosis?",
+   "options": [
+    "Central cyanosis from hypoventilation",
+    "Central cyanosis from a right-to-left shunt",
+    "Peripheral cyanosis from cold-induced vasoconstriction",
+    "Methemoglobinemia",
+    "Sulfhemoglobinemia"
+   ],
+   "answer": 2,
+   "explain": "The most common cause of peripheral cyanosis is normal vasoconstriction from cold exposure. Oral mucosa may be spared, and warming abolishes peripheral (not central) cyanosis. (A: Central cyanosis affects mucous membranes and isn't abolished by warming.) (B: Same.) (D: Central; mucosa affected.) (E: Central; mucosa affected.) Source: Ch 0042, Peripheral Cyanosis; Approach to the Patient"
+  },
+  {
+   "q": "A 45-year-old woman has a hemoglobin of 5 g/dL and an Sao2 of 82% from pneumonia. She is not visibly cyanotic. What is the best explanation?",
+   "options": [
+    "Cyanosis depends on the relative proportion of reduced Hb",
+    "Anemia shifts the Hb-O2 curve to the left",
+    "Cyanosis requires abnormal hemoglobin",
+    "Her skin pigment prevents detection",
+    "The absolute concentration of reduced Hb is too low to produce cyanosis"
+   ],
+   "answer": 4,
+   "explain": "Cyanosis needs >4 g/dL of reduced Hb in capillary blood. It is the absolute amount that matters, so severely anemic patients may not be cyanotic even with marked desaturation. (A: Absolute, not relative, amount matters.) (B: Not the mechanism given.) (C: Reduced Hb causes cyanosis too.) (D: No information suggests this; the anemia explains it.) Source: Ch 0042, Cyanosis"
+  },
+  {
+   "q": "A 50-year-old man has cyanosis that is not explained by his normal cardiopulmonary exam and chest imaging. He has no clubbing. What test is critical in the evaluation?",
+   "options": [
+    "Spectroscopic examination of the blood for abnormal hemoglobins",
+    "Echocardiogram with bubble study only",
+    "Pulmonary function tests",
+    "Bone marrow biopsy",
+    "Venous blood gas"
+   ],
+   "answer": 0,
+   "explain": "When the mechanism of cyanosis is obscure, spectroscopy for abnormal hemoglobins (methemoglobin, sulfhemoglobin) is critical. These conditions usually don't cause clubbing. (B: Not the key test here.) (C: Not the key test.) (D: Not indicated.) (E: Not the key test.) Source: Ch 0042, Approach to the Patient: Cyanosis"
+  },
+  {
+   "q": "A climber ascends rapidly to 3000 m. Which is the approximate alveolar Po2 at that altitude?",
+   "options": [
+    "100 mmHg",
+    "60 mmHg",
+    "80 mmHg",
+    "40 mmHg",
+    "25 mmHg"
+   ],
+   "answer": 1,
+   "explain": "At rapid ascent to 3000 m (~10,000 ft), the fall in inspired O2 reduces alveolar Po2 to ~60 mmHg, and high-altitude illness develops. (A: Near sea level.) (C: Too high.) (D: Too low for 3000 m.) (E: Too low.) Source: Ch 0042, Hypoxia Secondary to High Altitude"
+  },
+  {
+   "q": "A 40-year-old man is exposed to cyanide in an industrial fire. Which blood gas finding is most characteristic?",
+   "options": [
+    "Low arterial Po2",
+    "Elevated arterial Pco2",
+    "Widened a-v O2 difference",
+    "Low venous Po2",
+    "High venous Po2"
+   ],
+   "answer": 4,
+   "explain": "Cyanide impairs mitochondrial electron transport. Tissues can't use O2, so venous blood has a high O2 tension (histotoxic hypoxia). (A: Arterial Po2 is normal.) (B: Not characteristic.) (C: Extraction is reduced, not increased.) (D: Venous Po2 is high.) Source: Ch 0042, Improper Oxygen Utilization"
+  },
+  {
+   "q": "A 68-year-old man with lung adenocarcinoma has clubbing and painful, symmetric swelling of the wrists, knees and ankles. What is the most likely diagnosis?",
+   "options": [
+    "Rheumatoid arthritis",
+    "Hypertrophic osteoarthropathy",
+    "Gout",
+    "Septic arthritis",
+    "Bone metastases"
+   ],
+   "answer": 1,
+   "explain": "Clubbing with lung cancer may be associated with hypertrophic osteoarthropathy: subperiosteal new bone in distal long bones causing painful symmetric arthritis-like changes. Confirm by x-ray or MRI. (A: Doesn't explain clubbing with lung cancer.) (C: Not symmetric polyarticular with clubbing.) (D: Not symmetric polyarticular.) (E: Not the described syndrome.) Source: Ch 0042, Clubbing"
+  },
+  {
+   "q": "A 2-year-old has had cyanosis since infancy and has clubbing. Which is the most likely underlying cause?",
+   "options": [
+    "Congenital heart disease with right-to-left shunting",
+    "Methemoglobinemia",
+    "Cold exposure",
+    "Anemia",
+    "Asthma"
+   ],
+   "answer": 0,
+   "explain": "Cyanosis since birth or infancy is usually due to congenital heart disease, and cyanosis with clubbing is frequent with right-to-left shunting. (B: Usually no clubbing.) (C: Peripheral; no clubbing.) (D: Reduces cyanosis.) (E: Not associated with clubbing.) Source: Ch 0042, Approach to the Patient: Cyanosis"
+  },
+  {
+   "q": "Which finding best distinguishes peripheral from central cyanosis at the bedside?",
+   "options": [
+    "Cyanosis of the nail beds",
+    "Presence of tachycardia",
+    "Disappearance of cyanosis with gentle warming or massage of the extremity",
+    "Cyanosis of the ears",
+    "Low pulse oximetry"
+   ],
+   "answer": 2,
+   "explain": "Massage or gentle warming increases peripheral flow and abolishes peripheral, but not central, cyanosis. (A: Seen in both.) (B: Nonspecific.) (D: Seen in both.) (E: Low Sao2 indicates central cyanosis, but warming is the bedside maneuver given.) Source: Ch 0042, Approach to the Patient: Cyanosis"
+  },
+  {
+   "q": "A 55-year-old with severe heart failure has a normal Pao2 but evidence of tissue hypoxia. Which finding is expected?",
+   "options": [
+    "Low arterial O2 saturation",
+    "High venous Po2",
+    "Elevated Paco2",
+    "Increased arterial–mixed venous O2 difference",
+    "Left-shifted Hb-O2 curve from CO"
+   ],
+   "answer": 3,
+   "explain": "In circulatory hypoxia, Pao2 is usually normal, but reduced perfusion and greater extraction lower venous and tissue Po2, increasing the a-v O2 difference. (A: Arterial saturation is normal.) (B: Venous Po2 is reduced.) (C: Not characteristic.) (E: Not related.) Source: Ch 0042, Circulatory Hypoxia"
+  },
+  {
+   "q": "A 52-year-old has lived for decades at 4500 m. He has cyanosis, weakness, erythrocytosis and right ventricular enlargement. What is the diagnosis?",
+   "options": [
+    "High-altitude cerebral edema",
+    "High-altitude pulmonary edema",
+    "Acute mountain sickness",
+    "Chronic mountain sickness",
+    "Polycythemia vera"
+   ],
+   "answer": 3,
+   "explain": "Chronic mountain sickness develops with prolonged residence above 4200 m: blunted respiratory drive, erythrocytosis, cyanosis, weakness, RV enlargement from pulmonary hypertension and even stupor. (A: Acute; severe headache, papilledema.) (B: Acute capillary leak.) (C: Acute high-altitude illness.) (E: Erythrocytosis here is hypoxia-driven.) Source: Ch 0042, Adaptation to Hypoxia"
+  },
+  {
+   "q": "A 26-year-old has fever and thyrotoxicosis with high tissue O2 consumption. How does his appearance typically differ from other forms of hypoxia?",
+   "options": [
+    "Prominent central cyanosis",
+    "Warm, flushed skin with cyanosis usually absent",
+    "Cold, mottled extremities",
+    "Cherry-red flush",
+    "Clubbing"
+   ],
+   "answer": 1,
+   "explain": "With hypoxia from an elevated metabolic rate (fever, thyrotoxicosis), the skin is warm and flushed from increased cutaneous blood flow, and cyanosis is usually absent. (A: Usually absent.) (C: Seen in low-output states.) (D: CO poisoning.) (E: Not a feature.) Source: Ch 0042, Increased O2 Requirements"
+  },
+  {
+   "q": "A patient with tetralogy of Fallot breathes 100% O2. What happens to the Pao2?",
+   "options": [
+    "It normalizes within minutes",
+    "It rises above normal",
+    "It cannot be restored to normal",
+    "It falls",
+    "It normalizes only after 1 hour"
+   ],
+   "answer": 2,
+   "explain": "With extrapulmonary right-to-left shunts from congenital heart disease, Pao2 cannot be restored to normal with 100% O2. (A: That describes V/Q mismatch and hypoventilation.) (B: Not with a fixed shunt.) (D: Not expected.) (E: Not with a fixed shunt.) Source: Ch 0042, Hypoxia Secondary to Right-to-Left Extrapulmonary Shunting"
+  }
+ ]
+},
+{
  "id": "harrison-ch0043-edema",
  "name": "Edema (Harrison Ch 43)",
  "blurb": "Step 2 CK review of Harrison's 22e Chapter 43: Edema.",
@@ -10041,6 +11751,244 @@ const HARRISON_TOPICS = [
    ],
    "answer": 4,
    "explain": "When AR comes from aortic root disease (Marfan syndrome with aneurysm, annuloaortic ectasia, ankylosing spondylitis, dissection), the diastolic murmur may radiate along the right sternal border. (A: Primary valve disease radiates along the left sternal border.) (B: Endocarditis is also primary valve disease.) (C: Prolapse is also primary valve disease.) (D: A bicuspid valve is also primary valve disease.) Source: Ch 0044, Early Diastolic Murmurs"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0045-palpitations",
+ "name": "Palpitations (Harrison Ch 45)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 45: Palpitations.",
+ "chapter": "Cardiology",
+ "flashcards": [
+  {
+   "front": "Palpitations definition?",
+   "back": "'Thumping,' 'pounding' or 'fluttering' sensation in the chest"
+  },
+  {
+   "front": "Positional palpitations suggest?",
+   "back": "Structural process in or next to the heart (atrial myxoma, mediastinal mass)"
+  },
+  {
+   "front": "Causes of palpitations (large series)?",
+   "back": "Cardiac 43%, psychiatric 31%, miscellaneous 10%, unknown 16%"
+  },
+  {
+   "front": "Cardiac causes of palpitations?",
+   "back": "PACs/PVCs, SVT/VT, MVP, aortic insufficiency, atrial myxoma, myocarditis, PE"
+  },
+  {
+   "front": "Most common cause of intermittent palpitations?",
+   "back": "PACs or PVCs"
+  },
+  {
+   "front": "Why is the post-extrasystolic beat felt?",
+   "back": "↑ End-diastolic dimension after the pause + post-extrasystolic potentiation"
+  },
+  {
+   "front": "Regular sustained palpitations?",
+   "back": "SVT or VT"
+  },
+  {
+   "front": "Irregular sustained palpitations?",
+   "back": "Atrial fibrillation"
+  },
+  {
+   "front": "Do most arrhythmias cause palpitations?",
+   "back": "No"
+  },
+  {
+   "front": "Bedside tricks to characterize palpitations?",
+   "back": "Have the patient tap out the rhythm or take their pulse during an episode"
+  },
+  {
+   "front": "Valve lesion that often causes palpitations?",
+   "back": "Aortic regurgitation (enlarged LV, hyperdynamic precordium)"
+  },
+  {
+   "front": "Athletes and palpitations?",
+   "back": "Common, especially older endurance athletes"
+  },
+  {
+   "front": "Substances causing palpitations?",
+   "back": "Tobacco, caffeine, aminophylline, atropine, thyroxine, cocaine, amphetamines, cannabis"
+  },
+  {
+   "front": "Psychiatric causes of palpitations?",
+   "back": "Panic, anxiety, somatization"
+  },
+  {
+   "front": "Feature suggesting psychiatric palpitations?",
+   "back": "Longer duration (>15 min) and accompanying symptoms"
+  },
+  {
+   "front": "Miscellaneous causes of palpitations?",
+   "back": "Thyrotoxicosis, drugs/ethanol, chest wall muscle contractions, pheochromocytoma, systemic mastocytosis, post-COVID"
+  },
+  {
+   "front": "Main goal in evaluating palpitations?",
+   "back": "Exclude a life-threatening arrhythmia"
+  },
+  {
+   "front": "Who is at greatest risk of ventricular arrhythmia with palpitations?",
+   "back": "Patients with CAD or CAD risk factors"
+  },
+  {
+   "front": "Palpitation red-flag symptoms?",
+   "back": "Syncope, lightheadedness (also angina, dyspnea)"
+  },
+  {
+   "front": "Key exam elements for palpitations?",
+   "back": "Vital signs, JVP and pulse, chest/precordial auscultation"
+  },
+  {
+   "front": "Test for exertion-induced palpitations?",
+   "back": "Exercise ECG"
+  },
+  {
+   "front": "Utility of Holter for infrequent palpitations?",
+   "back": "Limited"
+  },
+  {
+   "front": "Best monitoring for infrequent unexplained palpitations?",
+   "back": "Implantable loop recorder or mobile cardiac outpatient telemetry"
+  },
+  {
+   "front": "Essential adjunct to ambulatory monitoring?",
+   "back": "Diary or electronic marker of symptom timing"
+  },
+  {
+   "front": "Treatment of troubling benign PACs/PVCs?",
+   "back": "Beta-blocker"
+  },
+  {
+   "front": "Palpitations from alcohol, tobacco or drugs?",
+   "back": "Abstention"
+  },
+  {
+   "front": "Counseling after serious causes excluded?",
+   "back": "Reassure — no effect on overall prognosis"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 35-year-old woman has occasional \"skipped beats\" followed by a strong thump. ECG during an episode shows isolated premature ventricular contractions. Why does she feel the beat after the pause?",
+   "options": [
+    "The premature beat itself has increased stroke volume",
+    "Atrial contraction against a closed tricuspid valve",
+    "Increased end-diastolic filling during the pause and post-extrasystolic potentiation",
+    "Reduced coronary perfusion",
+    "Vagal stimulation"
+   ],
+   "answer": 2,
+   "explain": "With PACs or PVCs, the post-extrasystolic beat is sensed because ventricular end-diastolic dimension increases after the pause and contraction strengthens (post-extrasystolic potentiation). (A: It is the post-pause beat that is felt.) (B: Not the mechanism given.) (D: Not the mechanism given.) (E: Not the mechanism given.) Source: Ch 0045, Palpitations"
+  },
+  {
+   "q": "A 66-year-old man with prior MI and diabetes reports palpitations with lightheadedness. Which cause is the greatest concern?",
+   "options": [
+    "Panic disorder",
+    "Premature atrial contractions",
+    "Caffeine excess",
+    "Ventricular arrhythmia",
+    "Chest wall muscle contractions"
+   ],
+   "answer": 3,
+   "explain": "Patients with CAD or CAD risk factors are at greatest risk for ventricular arrhythmias. Lightheadedness or syncope suggests hemodynamic compromise. (A: Benign; not the main concern here.) (B: Usually benign.) (C: Benign trigger.) (E: Benign.) Source: Ch 0045, Approach to the Patient"
+  },
+  {
+   "q": "A 50-year-old woman notes sustained, irregularly irregular palpitations. Which arrhythmia is most likely?",
+   "options": [
+    "Atrial fibrillation",
+    "AV nodal reentrant tachycardia",
+    "Ventricular tachycardia",
+    "Sinus tachycardia",
+    "Isolated PVCs"
+   ],
+   "answer": 0,
+   "explain": "Irregular, sustained palpitations can be caused by atrial fibrillation. (B: Regular.) (C: Regular sustained.) (D: Regular.) (E: Intermittent, not sustained.) Source: Ch 0045, Palpitations"
+  },
+  {
+   "q": "A 45-year-old woman's palpitations occur only when she leans forward or lies on her left side. What should be suspected?",
+   "options": [
+    "Panic disorder",
+    "Hyperthyroidism",
+    "Caffeine use",
+    "Premature atrial contractions",
+    "A structural process such as atrial myxoma or a mediastinal mass"
+   ],
+   "answer": 4,
+   "explain": "Positional palpitations generally reflect a structural process within (atrial myxoma) or adjacent to (mediastinal mass) the heart. (A: Not positional.) (B: Not positional.) (C: Not positional.) (D: Not positional.) Source: Ch 0045, Palpitations"
+  },
+  {
+   "q": "A 40-year-old has palpitations once every 1–2 months, each lasting a few minutes. Resting ECG and echocardiogram are normal. Which monitoring strategy is likely most useful?",
+   "options": [
+    "24-hour Holter monitoring",
+    "Implantable loop recorder or mobile cardiac outpatient telemetry",
+    "Repeat resting ECG",
+    "Exercise ECG",
+    "Cardiac catheterization"
+   ],
+   "answer": 1,
+   "explain": "For infrequent recurrent unexplained palpitations, implantable loop recorders and mobile cardiac outpatient telemetry are safe and possibly more cost-effective. Holter monitoring is of limited utility. (A: Limited utility; episodes are too infrequent.) (C: Unlikely to capture an episode.) (D: For exertion-induced arrhythmia.) (E: Not indicated.) Source: Ch 0045, Approach to the Patient"
+  },
+  {
+   "q": "In a large series, which category was the most common cause of palpitations?",
+   "options": [
+    "Psychiatric",
+    "Miscellaneous",
+    "Unknown",
+    "Cardiac",
+    "Drug-induced"
+   ],
+   "answer": 3,
+   "explain": "In one large series: cardiac 43%, psychiatric 31%, miscellaneous 10%, unknown 16%. (A: 31%.) (B: 10%.) (C: 16%.) (E: Part of the miscellaneous category.) Source: Ch 0045, Palpitations"
+  },
+  {
+   "q": "A 28-year-old reports episodes of palpitations lasting 30–40 minutes with chest tightness, tingling and fear of dying. Cardiac workup is normal. What feature of her history suggests a psychiatric cause?",
+   "options": [
+    "Duration longer than 15 minutes with accompanying symptoms",
+    "Regular rhythm",
+    "Onset at rest",
+    "Female sex",
+    "Relief with Valsalva"
+   ],
+   "answer": 0,
+   "explain": "Patients with psychiatric causes more commonly report longer duration (>15 min) and other accompanying symptoms. (B: Not discriminating.) (C: Palpitations are often noticed at rest regardless of cause.) (D: Not a stated feature.) (E: Not a stated feature.) Source: Ch 0045, Palpitations"
+  },
+  {
+   "q": "A 38-year-old has bothersome but benign PACs. Structural heart disease has been excluded. Symptoms persist despite stopping caffeine. What is the most appropriate treatment?",
+   "options": [
+    "Amiodarone",
+    "Catheter ablation",
+    "Implantable defibrillator",
+    "Digoxin",
+    "Beta-blocker"
+   ],
+   "answer": 4,
+   "explain": "Troubling occasional benign atrial or ventricular premature contractions can often be managed with beta-blocker therapy. (A: Not indicated for benign ectopy.) (B: Not the stated approach.) (C: Not indicated.) (D: Not the stated approach.) Source: Ch 0045, Approach to the Patient"
+  },
+  {
+   "q": "A 55-year-old man with a hyperdynamic precordium and a wide pulse pressure has frequent palpitations. Which valve lesion is most likely?",
+   "options": [
+    "Mitral stenosis",
+    "Aortic regurgitation",
+    "Pulmonic stenosis",
+    "Tricuspid stenosis",
+    "Aortic sclerosis"
+   ],
+   "answer": 1,
+   "explain": "The enlarged ventricle of aortic regurgitation and the hyperdynamic precordium frequently cause palpitations. (A: Not the lesion described.) (C: Not described.) (D: Not described.) (E: Not described.) Source: Ch 0045, Palpitations"
+  },
+  {
+   "q": "A 30-year-old's palpitations have been fully evaluated; no arrhythmia or structural disease is found. What is the most appropriate counseling?",
+   "options": [
+    "Avoid all exercise",
+    "Start lifelong antiarrhythmics",
+    "Reassure that the palpitations will not affect overall prognosis",
+    "Implant a loop recorder for life",
+    "Restrict fluid intake"
+   ],
+   "answer": 2,
+   "explain": "Once serious causes are excluded, the patient should be reassured that the palpitations will not adversely affect overall prognosis. (A: Not indicated.) (B: Not indicated.) (D: Not indicated.) (E: Not indicated.) Source: Ch 0045, Approach to the Patient"
   }
  ]
 },
