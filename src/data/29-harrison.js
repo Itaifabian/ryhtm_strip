@@ -19859,6 +19859,348 @@ const HARRISON_TOPICS = [
  ]
 },
 {
+ "id": "harrison-ch0074-symptom-control-in-patients-with-cancer",
+ "name": "Symptom Control in Patients with Cancer (Harrison Ch 74)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 74: Symptom Control in Patients with Cancer.",
+ "chapter": "Oncology",
+ "flashcards": [
+  {
+   "front": "Effect of weekly patient-reported symptom monitoring in metastatic cancer?",
+   "back": "Better quality of life and longer overall survival (31.2 vs 26 months)"
+  },
+  {
+   "front": "Free symptom scale recommended for cancer patients?",
+   "back": "Edmonton Symptom Assessment System–Revised (includes financial and spiritual distress)"
+  },
+  {
+   "front": "Most commonly reported cancer symptom?",
+   "back": "Fatigue (70–80%)"
+  },
+  {
+   "front": "Most feared cancer symptom?",
+   "back": "Pain (≥80% at some point)"
+  },
+  {
+   "front": "Correctable causes of fatigue in cancer?",
+   "back": "Anemia, hypothyroidism, hypercalcemia/electrolyte disorders, renal failure; screen for depression"
+  },
+  {
+   "front": "Checkpoint inhibitor endocrinopathies causing fatigue?",
+   "back": "Hypothyroidism 5–22% (usually 6–8 weeks, can occur months after stopping); hypophysitis 1–2%"
+  },
+  {
+   "front": "Nondrug intervention that prevents and treats cancer fatigue?",
+   "back": "Structured exercise (e.g., walking 45 min daily)"
+  },
+  {
+   "front": "Drugs for cancer fatigue?",
+   "back": "Methylphenidate (48-h trial), modafinil, bupropion; dexamethasone near end of life"
+  },
+  {
+   "front": "Nociceptive cancer pain character and example?",
+   "back": "Deep, dull, aching, constant; pancreatic cancer pain"
+  },
+  {
+   "front": "Visceral cancer pain character and example?",
+   "back": "Cramping, bloating, intermittent; bowel obstruction"
+  },
+  {
+   "front": "Neuropathic pain character?",
+   "back": "Sharp, shooting, burning; allodynia, hyperalgesia"
+  },
+  {
+   "front": "Incident (movement) pain?",
+   "back": "Bone metastases/fracture: minimal at rest, excruciating with movement; very hard to control"
+  },
+  {
+   "front": "Ask about before prescribing NSAIDs for cancer pain?",
+   "back": "Anticoagulant (NOAC) use"
+  },
+  {
+   "front": "Analgesic ladder for nociceptive cancer pain?",
+   "back": "Acetaminophen → NSAIDs → opioids (always with constipation prevention)"
+  },
+  {
+   "front": "Acetaminophen added to high-dose opioids?",
+   "back": "No additional benefit"
+  },
+  {
+   "front": "Agent added to opioids for refractory visceral pain / malignant bowel obstruction?",
+   "back": "Octreotide"
+  },
+  {
+   "front": "Do opioids help neuropathic pain?",
+   "back": "Yes — as much as gabapentin or nortriptyline; combination better"
+  },
+  {
+   "front": "Neuropathic pain drugs?",
+   "back": "Gabapentin, pregabalin, duloxetine, nortriptyline, amitriptyline, carbamazepine, lamotrigine"
+  },
+  {
+   "front": "Chemotherapy drugs most likely to cause CIPN?",
+   "back": "Taxanes, platinums, epothilones, eribulin, vinca alkaloids, bortezomib, lenalidomide"
+  },
+  {
+   "front": "CIPN pattern?",
+   "back": "Stocking-glove numbness, tingling, pain (longest nerves first); dose-limiting"
+  },
+  {
+   "front": "Established prevention of CIPN?",
+   "back": "None besides dose reduction or stopping the drug (ASCO)"
+  },
+  {
+   "front": "Only proven drug for established CIPN?",
+   "back": "Duloxetine (small benefit)"
+  },
+  {
+   "front": "Most common oral mucositis cause among common chemotherapy drugs?",
+   "back": "Doxorubicin (5-FU worst but less used)"
+  },
+  {
+   "front": "Targeted agents causing oral mucositis?",
+   "back": "Regorafenib, sorafenib, erdafitinib, palbociclib, everolimus (30–40%)"
+  },
+  {
+   "front": "Typical onset of chemotherapy mucositis?",
+   "back": "7–10 days after treatment"
+  },
+  {
+   "front": "Oral mucositis differential?",
+   "back": "Thrush, aphthous stomatitis, herpes"
+  },
+  {
+   "front": "Preventing oral mucositis with bolus 5-FU?",
+   "back": "Oral cryotherapy (ice chips) — ~50% reduction"
+  },
+  {
+   "front": "Oral mucositis pain and ulcer treatment?",
+   "back": "Viscous lidocaine 2%; topical high-potency steroids for ulcers"
+  },
+  {
+   "front": "Chemotherapy-induced diarrhea: first-line and refractory drugs?",
+   "back": "Loperamide (up to 24 mg/day); octreotide if refractory"
+  },
+  {
+   "front": "Highly emetogenic chemotherapy drugs?",
+   "back": "Cisplatin, doxorubicin"
+  },
+  {
+   "front": "Four-drug regimen for highly emetogenic chemotherapy?",
+   "back": "5-HT3 antagonist + NK1 antagonist + dexamethasone + olanzapine"
+  },
+  {
+   "front": "5-HT3 vs NK1 antagonists — timing of benefit?",
+   "back": "5-HT3: first 24 h; NK1: following days (added, not substituted)"
+  },
+  {
+   "front": "Most effective antiemetic for chemotherapy nausea?",
+   "back": "Olanzapine"
+  },
+  {
+   "front": "Causes of non-chemotherapy nausea in cancer?",
+   "back": "Radiation, bowel obstruction, opioids/drugs, electrolyte disorders, brain metastases"
+  },
+  {
+   "front": "Drug for nausea in advanced cancer not on chemotherapy?",
+   "back": "Low-dose olanzapine (2.5–5 mg/day)"
+  },
+  {
+   "front": "Can calories alone reverse cancer cachexia?",
+   "back": "No"
+  },
+  {
+   "front": "Cachexia definition?",
+   "back": "5–10% loss of precancer weight (± fatigue, anorexia, ↑CRP, BMI <20, sarcopenia)"
+  },
+  {
+   "front": "First-line drug for cancer anorexia?",
+   "back": "Olanzapine 2.5 mg at bedtime"
+  },
+  {
+   "front": "Mirtazapine for cancer anorexia?",
+   "back": "Ineffective — don't use"
+  },
+  {
+   "front": "Megestrol/steroids for cancer anorexia?",
+   "back": "Increase appetite/weight but have side effects; no survival benefit"
+  },
+  {
+   "front": "Feeding tubes/IV nutrition in cancer cachexia?",
+   "back": "Not recommended routinely"
+  },
+  {
+   "front": "Cancer-related causes of constipation?",
+   "back": "Opioids, ondansetron, thalidomide/lenalidomide, hypercalcemia, hypothyroidism (checkpoint inhibitors), immobility"
+  },
+  {
+   "front": "Constipation stepwise therapy on opioids?",
+   "back": "Senna → add polyethylene glycol → peripherally acting opioid antagonist if refractory"
+  },
+  {
+   "front": "Rule for every opioid prescription?",
+   "back": "Include a constipation prevention plan"
+  },
+  {
+   "front": "Prognostic meaning of dyspnea in advanced cancer?",
+   "back": "Poor (days–months) — prompts serious illness conversation and advance directive"
+  },
+  {
+   "front": "Checkpoint inhibitor pneumonitis timing?",
+   "back": "Mean onset ~52 days; may appear months after stopping"
+  },
+  {
+   "front": "Reversible causes to seek in cancer dyspnea?",
+   "back": "Hypoxia, pneumonia, PE, effusion, COPD/asthma, bronchial obstruction"
+  },
+  {
+   "front": "Symptomatic treatment of dyspnea in advanced cancer?",
+   "back": "Low-dose opioids, benzodiazepines for anxiety, fan on face; steroids for lymphangitic spread"
+  },
+  {
+   "front": "Oxygen indication in cancer dyspnea?",
+   "back": "Hypoxemia (SpO2 ≤90% on room air)"
+  },
+  {
+   "front": "Hot flash drugs in women with breast cancer?",
+   "back": "Citalopram 20 mg (SSRIs/SNRIs), gabapentin, oxybutynin, fezolinetant; megestrol or medroxyprogesterone if refractory"
+  },
+  {
+   "front": "Fezolinetant mechanism?",
+   "back": "NK3 receptor antagonist (nonhormonal)"
+  },
+  {
+   "front": "Hot flash drugs in men on androgen deprivation?",
+   "back": "Gabapentin 900 mg/day, oxybutynin, progesterone analogues (venlafaxine failed RCT)"
+  },
+  {
+   "front": "Nasal vestibulitis in cancer patients — drugs and treatment?",
+   "back": "Taxanes, bevacizumab (>75%); saline or rose geranium in sesame oil"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A patient with metastatic pancreatic cancer has bothersome anorexia. According to the ASCO-guideline evidence in this chapter, which is the first-line agent?",
+   "options": [
+    "Mirtazapine",
+    "Olanzapine",
+    "Megestrol acetate",
+    "Dexamethasone",
+    "Enteral tube feeding"
+   ],
+   "answer": 1,
+   "explain": "Olanzapine is recommended as first line for anorexia. In the largest RCT, 60% gained at least 5% of body weight, compared with 9% on placebo. (A: Mirtazapine was ineffective in a large randomized trial.) (C: Megestrol increases appetite but has side effects and doesn't improve survival.) (D: Corticosteroids have the same drawbacks as megestrol.) (E: Feeding tubes and IV nutrition are not recommended routinely.) Source: Ch 0074, Anorexia/Cachexia"
+  },
+  {
+   "q": "A woman who has finished paclitaxel and carboplatin has persistent painful stocking-glove neuropathy. Which drug is the only proven treatment for established chemotherapy-induced peripheral neuropathy?",
+   "options": [
+    "Gabapentin",
+    "Pregabalin",
+    "Nortriptyline",
+    "Duloxetine",
+    "Amitriptyline"
+   ],
+   "answer": 3,
+   "explain": "Duloxetine is the only proven treatment for established CIPN, and its benefit is small (0.6–1.0 points on a 0–10 scale). (A: Gabapentin is a neuropathic pain drug but is not proven for CIPN.) (B: Pregabalin is not proven for CIPN.) (C: Nortriptyline is not proven for CIPN.) (E: Amitriptyline is not proven for CIPN.) Source: Ch 0074, Table 74-2 and CIPN"
+  },
+  {
+   "q": "A patient receiving a tyrosine kinase inhibitor develops profuse diarrhea 8 days after treatment. Infection has been excluded. What is the first-choice drug?",
+   "options": [
+    "Loperamide",
+    "Octreotide",
+    "Senna",
+    "Metoclopramide",
+    "Viscous lidocaine"
+   ],
+   "answer": 0,
+   "explain": "Loperamide is the first choice for diarrhea from GI mucositis. (B: Octreotide is reserved for refractory cases.) (C: Senna is a laxative.) (D: Metoclopramide is a prokinetic antiemetic.) (E: Viscous lidocaine is used for oral mucositis pain.) Source: Ch 0074, GI Mucositis"
+  },
+  {
+   "q": "Which measure reduces the incidence and severity of oral mucositis by about 50% in patients receiving bolus fluorouracil?",
+   "options": [
+    "Viscous lidocaine 2% rinses",
+    "Dexamethasone mouth rinse",
+    "Topical high-potency steroids",
+    "Loperamide",
+    "Sucking on ice chips during the infusion"
+   ],
+   "answer": 4,
+   "explain": "Oral cryotherapy with ice chips during bolus fluorouracil reduces mucositis by about 50%. (A: Viscous lidocaine treats pain. It doesn't prevent mucositis.) (B: The evidence for steroid rinses is conflicting, and they were studied for everolimus and palbociclib.) (C: Topical high-potency steroids treat established ulcers.) (D: Loperamide treats diarrhea.) Source: Ch 0074, Oral Mucositis"
+  },
+  {
+   "q": "A patient with advanced cancer has had severe nausea for 2 weeks. They have not received chemotherapy or radiation for a month. Which drug markedly reduced nausea in this setting in placebo-controlled trials?",
+   "options": [
+    "Metoclopramide",
+    "Prochlorperazine",
+    "Olanzapine",
+    "Ondansetron",
+    "Dronabinol"
+   ],
+   "answer": 2,
+   "explain": "Low-dose olanzapine (5 mg/day, or 2.5 mg) markedly reduced nausea not related to chemotherapy in advanced cancer. (A: Metoclopramide is not very effective in this setting.) (B: Prochlorperazine is not very effective in this setting.) (D: Ondansetron is not very effective in this setting.) (E: Dronabinol is not very effective in this setting.) Source: Ch 0074, Nausea Unrelated to Chemotherapy"
+  },
+  {
+   "q": "A patient is starting long-acting morphine for bone pain. Which laxative is the recommended first choice for preventing constipation?",
+   "options": [
+    "Senna",
+    "Lactulose",
+    "A peripherally acting opioid antagonist",
+    "Magnesium oxide",
+    "Sorbitol"
+   ],
+   "answer": 0,
+   "explain": "Senna is the first choice, starting at 1–2 tablets daily and increasing up to 8, with adequate hydration. (B: Lactulose is less palatable and less often used.) (C: Peripheral opioid antagonists are for constipation that doesn't respond to standard measures.) (D: Magnesium oxide can help but is not first line.) (E: Sorbitol is less palatable and less often used.) Source: Ch 0074, Constipation"
+  },
+  {
+   "q": "A patient started nivolumab 3 months ago and now reports new, progressive fatigue. Which test is most important to check?",
+   "options": [
+    "Serum ferritin",
+    "Serum vitamin B12",
+    "TSH",
+    "Creatine kinase",
+    "Serum lipase"
+   ],
+   "answer": 2,
+   "explain": "Checkpoint inhibitors cause hypothyroidism in 5–22% of patients, usually at 6–8 weeks. It is a correctable cause of fatigue. (A: The chapter does not list iron studies in the fatigue workup.) (B: B12 is not part of the stated workup.) (D: CK is not part of the stated workup.) (E: Lipase is not part of the stated workup.) Source: Ch 0074, Fatigue"
+  },
+  {
+   "q": "A man on androgen deprivation therapy for prostate cancer has disabling hot flashes. Which drug showed benefit in a placebo-controlled randomized trial in men?",
+   "options": [
+    "Venlafaxine",
+    "Mirtazapine",
+    "Fezolinetant",
+    "Citalopram",
+    "Gabapentin 900 mg/day"
+   ],
+   "answer": 4,
+   "explain": "A placebo-controlled trial showed that gabapentin 900 mg/day works for hot flashes in men. (A: Venlafaxine failed to show benefit in a randomized trial in men.) (B: Mirtazapine is not a hot flash treatment in this chapter.) (C: Fezolinetant was studied in women.) (D: Citalopram is the authors' choice for women.) Source: Ch 0074, Hot Flashes"
+  },
+  {
+   "q": "A patient with malignant bowel obstruction has cramping visceral pain that persists despite NSAIDs and opioids. Which agent, combined with opioids, reduces visceral hyperalgesia?",
+   "options": [
+    "Acetaminophen",
+    "Octreotide",
+    "Duloxetine",
+    "Methylphenidate",
+    "Bupropion"
+   ],
+   "answer": 1,
+   "explain": "Octreotide combined with opioids reduces visceral hyperalgesia and may help malignant bowel obstruction when nothing else works. (A: Adding acetaminophen to high-dose opioids gives no additional benefit.) (C: Duloxetine is for CIPN.) (D: Methylphenidate is for fatigue.) (E: Bupropion is for fatigue.) Source: Ch 0074, Visceral Pain"
+  },
+  {
+   "q": "A patient with advanced lung cancer and an SpO2 of 95% on room air reports air hunger. Reversible causes have been treated. Which measure relieves air hunger?",
+   "options": [
+    "Supplemental oxygen",
+    "Mirtazapine",
+    "Megestrol acetate",
+    "Low-dose opioids",
+    "Enteral feeding"
+   ],
+   "answer": 3,
+   "explain": "Low-dose opioids are generally safe and relieve air hunger. (A: Supplemental oxygen is indicated for hypoxemia (SpO2 ≤90%).) (B: Mirtazapine is not used for dyspnea.) (C: Megestrol is an appetite stimulant.) (E: Enteral feeding is not used for dyspnea.) Source: Ch 0074, Dyspnea"
+  }
+ ]
+},
+{
  "id": "harrison-ch0075-prevention-and-early-detection-of-cancer",
  "name": "Prevention and Early Detection of Cancer (Harrison Ch 75)",
  "blurb": "Step 2 CK review of Harrison's 22e Chapter 75: Prevention and Early Detection of Cancer.",
@@ -20185,6 +20527,424 @@ const HARRISON_TOPICS = [
    ],
    "answer": 1,
    "explain": "An RCT with cause-specific mortality as the endpoint gives the strongest support. Survival, stage shift and detection rates are subject to lead-time, length and overdiagnosis biases. (A: Survival is distorted by these biases.) (C: Stage shift is distorted by these biases.) (D: Detection rates are distorted by these biases.) (E: Detection rates are distorted by these biases.) Source: Ch 0075, Assessment of Screening Tests"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0079-infections-in-patients-with-cancer",
+ "name": "Infections in Patients with Cancer (Harrison Ch 79)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 79: Infections in Patients with Cancer.",
+ "chapter": "Oncology",
+ "flashcards": [
+  {
+   "front": "Bacteremia organisms associated with colon cancer?",
+   "back": "Streptococcus gallolyticus, Clostridium septicum"
+  },
+  {
+   "front": "Infection risk in myeloma and CLL?",
+   "back": "Hypogammaglobulinemia → recurrent sinopulmonary infections, poor vaccine response"
+  },
+  {
+   "front": "Infection associated with hairy cell leukemia?",
+   "back": "Nontuberculous mycobacteria"
+  },
+  {
+   "front": "HTLV-1 T-cell leukemia/lymphoma opportunistic infections?",
+   "back": "PJP, Cryptococcus, TB, disseminated Strongyloides"
+  },
+  {
+   "front": "ANC at which infection risk begins rising?",
+   "back": "<1000/μL (proportional to degree)"
+  },
+  {
+   "front": "Neutropenia duration predisposing to Aspergillus/molds?",
+   "back": "ANC <500 for ≥2 weeks (profound <100 for ≥10 days)"
+  },
+  {
+   "front": "AML induction infection pattern?",
+   "back": "Mucositis + prolonged neutropenia: viridans strep, enterococci, Enterobacterales, typhlitis, HSV, candidemia"
+  },
+  {
+   "front": "Pathogens with T-cell immunodeficiency?",
+   "back": "Listeria, Salmonella, Nocardia, TB/NTM, herpesviruses, PJP, Cryptococcus, dimorphic fungi, Toxoplasma, Strongyloides"
+  },
+  {
+   "front": "Cancer therapies causing T-cell defects?",
+   "back": "Corticosteroids, TNF blockers, JAK inhibitors, purine analogues, alemtuzumab, GVHD"
+  },
+  {
+   "front": "Pathogens with B-cell immunodeficiency?",
+   "back": "Encapsulated bacteria, respiratory viruses, HSV/VZV, HBV reactivation, PML (JC virus)"
+  },
+  {
+   "front": "Causes of B-cell immunodeficiency in cancer?",
+   "back": "CLL, myeloma, rituximab, BTK inhibitors, CD19 CAR-T, bispecifics"
+  },
+  {
+   "front": "Quinolone prophylaxis indication?",
+   "back": "ANC <500/μL expected ≥7 days"
+  },
+  {
+   "front": "Antifungal prophylaxis for AML induction?",
+   "back": "Posaconazole (less IFD, survival benefit)"
+  },
+  {
+   "front": "PJP prophylaxis steroid threshold?",
+   "back": "Prednisone ≥20 mg/day for ≥4 weeks → TMP-SMX"
+  },
+  {
+   "front": "Steroid effect on infection signs?",
+   "back": "Mask fever and abdominal tenderness"
+  },
+  {
+   "front": "Asplenic patient vaccination timing?",
+   "back": "Before planned splenectomy (pneumococcus, Hib, meningococcus)"
+  },
+  {
+   "front": "Antibiotic prophylaxis after splenectomy?",
+   "back": "Consider penicillin for first 2 years (esp. active cancer/immunosuppression)"
+  },
+  {
+   "front": "Empiric antibiotic for febrile asplenic patient?",
+   "back": "Ceftriaxone or levofloxacin/moxifloxacin (+ vancomycin if resistance common)"
+  },
+  {
+   "front": "Asplenia-associated infections besides encapsulated bacteria?",
+   "back": "Babesiosis, malaria, Capnocytophaga canimorsus (dog bites), Salmonella"
+  },
+  {
+   "front": "Required screening before rituximab or other B-cell–depleting agents?",
+   "back": "Hepatitis B; treat active/prior infection with entecavir or tenofovir alafenamide"
+  },
+  {
+   "front": "Infections associated with rituximab?",
+   "back": "PML, PJP, encapsulated bacteria, severe COVID-19"
+  },
+  {
+   "front": "BTK inhibitor (ibrutinib) fungal risk?",
+   "back": "Invasive aspergillosis (especially with steroids)"
+  },
+  {
+   "front": "CRS treatment and infection consequence?",
+   "back": "High-dose steroids + IL-6 blockade → further infection risk"
+  },
+  {
+   "front": "CD19 CAR-T immune consequence?",
+   "back": "B-cell aplasia for years; prolonged cytopenias"
+  },
+  {
+   "front": "Prophylaxis after CAR-T?",
+   "back": "Levofloxacin during neutropenia, TMP-SMX (steroids or CD4 <200), acyclovir, ± posaconazole"
+  },
+  {
+   "front": "Testing before starting chemotherapy (viral)?",
+   "back": "HIV, hepatitis B, hepatitis C"
+  },
+  {
+   "front": "Neutropenic fever definition?",
+   "back": "Oral temp ≥38.3°C once or ≥38.0°C for 1 h, with ANC <500 (or expected <500 within 48 h)"
+  },
+  {
+   "front": "Share of neutropenic fever episodes with documented infection?",
+   "back": "~40% (standard methods)"
+  },
+  {
+   "front": "Source of most infections during neutropenia?",
+   "back": "Patient's own skin and gut flora"
+  },
+  {
+   "front": "Timing of antibiotics in neutropenic fever?",
+   "back": "Within 1 hour, after blood cultures"
+  },
+  {
+   "front": "Monotherapy options for neutropenic fever?",
+   "back": "Cefepime, ceftazidime, piperacillin-tazobactam, imipenem, meropenem (antipseudomonal)"
+  },
+  {
+   "front": "Regimen for neutropenic fever with septic shock?",
+   "back": "Vancomycin + meropenem ± aminoglycoside (± echinocandin)"
+  },
+  {
+   "front": "IDSA indications to add vancomycin in neutropenic fever?",
+   "back": "Sepsis, skin/soft tissue or catheter-site infection, pneumonia, MRSA carriage, severe mucositis on ceftazidime"
+  },
+  {
+   "front": "Why not routine vancomycin in neutropenic fever?",
+   "back": "No outcome benefit; more nephrotoxicity"
+  },
+  {
+   "front": "Usual time to defervescence in neutropenic fever?",
+   "back": "24–72 h"
+  },
+  {
+   "front": "Persistent neutropenic fever, stable, no new data?",
+   "back": "Continue same antibiotics — don't modify for fever alone"
+  },
+  {
+   "front": "Empirical vs preemptive antifungal strategy?",
+   "back": "Empirical: start after 5 days of fever; preemptive: test (galactomannan, CT) first — similar outcomes"
+  },
+  {
+   "front": "Recrudescent neutropenic fever management?",
+   "back": "Infection usually found → broaden to resistant bacteria and fungi + CT imaging"
+  },
+  {
+   "front": "Fever at neutrophil recovery management?",
+   "back": "Thorough diagnostic evaluation (may be engraftment or unmasked infection)"
+  },
+  {
+   "front": "Outpatient neutropenic fever criteria?",
+   "back": "Solid tumor, neutropenia ≤7 days, stable, no localizing signs, eating, no major comorbidity, normal renal/liver function, access to care"
+  },
+  {
+   "front": "Oral outpatient neutropenic fever regimen?",
+   "back": "Quinolone + amoxicillin-clavulanate (if no quinolone prophylaxis)"
+  },
+  {
+   "front": "Most common source of bacteremia in neutropenia?",
+   "back": "Mucosal barrier injury (gut translocation)"
+  },
+  {
+   "front": "Single positive bottle of skin flora after >24 h?",
+   "back": "Presume contamination or colonization"
+  },
+  {
+   "front": "Differential time to positivity for catheter infection?",
+   "back": "Central culture positive ≥2 h before peripheral"
+  },
+  {
+   "front": "Catheters that must be removed regardless?",
+   "back": "S. aureus, mycobacteria, Candida"
+  },
+  {
+   "front": "Echocardiogram in neutropenic bacteremia?",
+   "back": "Required for S. aureus bacteremia; not routine otherwise"
+  },
+  {
+   "front": "Invasive fungal sinusitis findings and treatment?",
+   "back": "Asymmetric CT, bone erosion, pale/necrotic turbinate; surgical resection + lipid amphotericin B + posaconazole"
+  },
+  {
+   "front": "Empiric regimen for pneumonia in neutropenia?",
+   "back": "Antipseudomonal β-lactam + vancomycin + Legionella coverage (azithromycin/FQ/doxycycline)"
+  },
+  {
+   "front": "When to cover PJP empirically?",
+   "back": "Impaired cellular immunity (steroids etc.), not neutropenia alone"
+  },
+  {
+   "front": "Gold-standard PJP diagnostic test?",
+   "back": "PCR of respiratory secretions (BAL)"
+  },
+  {
+   "front": "CT signs of invasive fungal disease?",
+   "back": "Nodules >2 cm, halo sign, reverse halo (mucormycosis), wedge infiltrates"
+  },
+  {
+   "front": "Suspected mold infection on fluconazole vs on mold-active azole?",
+   "back": "Fluconazole → mold-active azole; breakthrough on mold-active azole → liposomal amphotericin B"
+  },
+  {
+   "front": "Neutropenic enterocolitis CT and treatment?",
+   "back": "RLQ thickened bowel/fat stranding; bowel rest, decompression, carbapenem or pip-tazo (add metronidazole to cefepime)"
+  },
+  {
+   "front": "C. difficile treatment in cancer patients?",
+   "back": "Fidaxomicin first line; oral vancomycin alternative; add IV metronidazole if ileus/fulminant"
+  },
+  {
+   "front": "Listeria CNS infection treatment?",
+   "back": "Ampicillin + gentamicin (TMP-SMX if penicillin allergy)"
+  },
+  {
+   "front": "CNS aspergillosis vs mucormycosis drug?",
+   "back": "Voriconazole vs liposomal amphotericin B (echinocandins don't penetrate CNS)"
+  },
+  {
+   "front": "Ecthyma gangrenosum?",
+   "back": "Papule → necrotic ulcer; P. aeruginosa (also GNRs, Fusarium)"
+  },
+  {
+   "front": "Febrile neutropenic patient with tender plaques at catheter site, culture-negative, no antibiotic response?",
+   "back": "Sweet syndrome (pathergy) — biopsy; responds to prednisone"
+  },
+  {
+   "front": "Low-microbial (neutropenic) diet?",
+   "back": "No proven benefit — use CDC food safety guidance"
+  },
+  {
+   "front": "Live vaccines and cancer patients?",
+   "back": "None for immunocompromised patient; household contacts may receive MMR/varicella"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Which patient meets the standard definition of neutropenic fever?",
+   "options": [
+    "A single oral temperature of 38.1°C, ANC 400/μL",
+    "An oral temperature of 38.5°C, ANC stable at 1500/μL",
+    "A single oral temperature of 38.4°C, ANC 800/μL and expected to fall below 500/μL within 48 h",
+    "An oral temperature of 37.9°C for 2 h, ANC 200/μL",
+    "An oral temperature of 38.0°C for 20 min, ANC 300/μL"
+   ],
+   "answer": 2,
+   "explain": "Neutropenic fever is a single oral temperature ≥38.3°C, or ≥38.0°C sustained for 1 h, with ANC <500/μL or expected to fall below 500/μL within 48 h. (A: A single reading of 38.1°C doesn't meet the fever threshold.) (B: An ANC stable at 1500 is not neutropenia by this definition.) (D: 37.9°C is below the threshold.) (E: 38.0°C must be sustained for 1 h.) Source: Ch 0079, Neutropenic Fever"
+  },
+  {
+   "q": "A hemodynamically stable inpatient receiving AML induction develops neutropenic fever. There are no localizing signs, no catheter-site findings, and no history of resistant organisms. After blood cultures, which is the appropriate initial antibiotic regimen?",
+   "options": [
+    "Cefepime monotherapy",
+    "Cefepime plus vancomycin",
+    "Ceftriaxone monotherapy",
+    "Oral levofloxacin plus amoxicillin-clavulanate",
+    "Vancomycin, meropenem, and an aminoglycoside"
+   ],
+   "answer": 0,
+   "explain": "A stable patient with neutropenic fever gets antipseudomonal β-lactam monotherapy, such as cefepime. (B: Vancomycin is not part of the routine initial regimen without specific indications.) (C: Ceftriaxone doesn't cover P. aeruginosa.) (D: The oral outpatient regimen is for low-risk solid-tumor patients.) (E: Broader regimens are for unstable or septic patients.) Source: Ch 0079, Management of Neutropenic Fever"
+  },
+  {
+   "q": "A neutropenic patient on cefepime remains febrile on day 4. They are hemodynamically stable, have no new symptoms or signs, and all cultures are negative. What is the recommended antibacterial management?",
+   "options": [
+    "Add vancomycin",
+    "Switch to meropenem",
+    "Add an aminoglycoside",
+    "Stop antibiotics",
+    "Continue cefepime unchanged"
+   ],
+   "answer": 4,
+   "explain": "Persistent fever alone does not warrant a change. Modify the regimen only for new clinical features or new microbiology. (A: Adding vancomycin for persistent fever alone is not recommended.) (B: Switching for persistent fever alone is not recommended.) (C: Adding an aminoglycoside for persistent fever alone is not recommended.) (D: Antibiotics continue while the patient is neutropenic and febrile.) Source: Ch 0079, Persistent Fever"
+  },
+  {
+   "q": "A patient with breast cancer, who has not received quinolone prophylaxis, develops neutropenic fever. Expected neutropenia is 5 days. They are stable, eating and drinking, have normal renal and liver function, and live near the hospital with a caregiver. Which regimen is appropriate?",
+   "options": [
+    "Oral amoxicillin alone",
+    "Oral ciprofloxacin plus amoxicillin-clavulanate as an outpatient",
+    "Inpatient vancomycin plus meropenem",
+    "Oral fluconazole",
+    "No antibiotics; repeat ANC in 48 h"
+   ],
+   "answer": 1,
+   "explain": "A low-risk solid-tumor patient with short neutropenia can be treated as an outpatient with an oral quinolone plus amoxicillin-clavulanate, provided they had no quinolone prophylaxis. (A: Amoxicillin alone is not the recommended regimen.) (C: Broad IV therapy is for unstable patients.) (D: Antifungal therapy is not first-line for neutropenic fever.) (E: Neutropenic fever requires prompt empiric antibiotics.) Source: Ch 0079, Outpatient Therapy"
+  },
+  {
+   "q": "Which corticosteroid exposure is the threshold for recommending Pneumocystis prophylaxis with TMP-SMX?",
+   "options": [
+    "Dexamethasone 4 mg once before chemotherapy",
+    "Prednisone 10 mg daily for 2 weeks",
+    "Prednisone 60 mg daily for 5 days",
+    "Prednisone equivalent ≥20 mg daily for at least 4 weeks",
+    "Any inhaled corticosteroid"
+   ],
+   "answer": 3,
+   "explain": "TMP-SMX PJP prophylaxis is recommended for the adult equivalent of prednisone ≥20 mg/day for at least 4 weeks. (A: A single dose doesn't meet the threshold.) (B: Both the dose and the duration are too low.) (C: The duration is too short.) (E: Inhaled corticosteroids are not part of the criterion.) Source: Ch 0079, Corticosteroids"
+  },
+  {
+   "q": "A patient with follicular lymphoma will start rituximab-based therapy. Which screening test is required for all such patients before treatment?",
+   "options": [
+    "Hepatitis B testing",
+    "Serum IgG level",
+    "CMV PCR",
+    "Serum galactomannan",
+    "JC virus antibody"
+   ],
+   "answer": 0,
+   "explain": "All patients receiving B cell–depleting agents should be screened for hepatitis B and treated if they have active or prior infection. (B: The chapter doesn't require IgG measurement before rituximab.) (C: CMV PCR is not the stated requirement.) (D: Galactomannan tests for invasive fungal disease.) (E: Rituximab is associated with PML, but the chapter doesn't call for JC virus screening.) Source: Ch 0079, B Cell–Depleting Agents"
+  },
+  {
+   "q": "Which antifungal prophylaxis is associated with less invasive fungal disease and a survival benefit in patients receiving AML induction chemotherapy?",
+   "options": [
+    "Fluconazole",
+    "Micafungin",
+    "Posaconazole",
+    "Liposomal amphotericin B",
+    "Isavuconazole"
+   ],
+   "answer": 2,
+   "explain": "Posaconazole prophylaxis during AML induction reduced invasive fungal disease and improved survival. (A: Fluconazole doesn't cover molds. Patients on it who are suspected of mold infection need a mold-active azole.) (B: Micafungin was not the agent studied.) (D: Liposomal amphotericin B is used for breakthrough infection on a mold-active azole.) (E: Isavuconazole's efficacy in this setting has not been demonstrated.) Source: Ch 0079, Chemotherapy-Induced Neutropenia"
+  },
+  {
+   "q": "On day 12 of AML induction, a neutropenic patient develops fever, right lower quadrant pain, and bloody diarrhea. CT shows a thickened cecal wall with fat stranding and no perforation. What is the preferred management?",
+   "options": [
+    "Emergency right hemicolectomy",
+    "Piperacillin-tazobactam with bowel rest and decompression",
+    "Cefepime alone",
+    "Oral vancomycin alone",
+    "Colonoscopy with biopsy"
+   ],
+   "answer": 1,
+   "explain": "Neutropenic enterocolitis is managed conservatively with broad-spectrum antibiotics (a carbapenem or piperacillin-tazobactam), bowel rest, decompression, and nutrition. (A: Surgery is reserved for perforation, peritonitis, or instability.) (C: Cefepime requires added anaerobic coverage, such as metronidazole.) (D: Oral vancomycin treats C. difficile.) (E: The chapter does not recommend colonoscopy for typhlitis.) Source: Ch 0079, Neutropenic Enterocolitis"
+  },
+  {
+   "q": "A febrile neutropenic patient has four blood culture bottles drawn. Only one grows coagulase-negative Staphylococcus, after 36 h of incubation. What is the most likely interpretation?",
+   "options": [
+    "CLABSI requiring catheter removal",
+    "Infective endocarditis",
+    "Bacteremia from mucosal barrier injury",
+    "Contamination or catheter colonization",
+    "Disseminated infection requiring echocardiography"
+   ],
+   "answer": 3,
+   "explain": "When only one of several bottles grows skin flora, especially after more than 24 h, contamination or colonization should be presumed. (A: CLABSI requires the same organism in more than one culture.) (B: Endocarditis is suspected with persistently positive cultures.) (C: Mucosal barrier injury bacteremia involves intestinal organisms.) (E: Echocardiography is required for S. aureus.) Source: Ch 0079, Bacteremia"
+  },
+  {
+   "q": "In a neutropenic patient with bacteremia, which organism makes an echocardiogram mandatory?",
+   "options": [
+    "Viridans group streptococci",
+    "Escherichia coli",
+    "Coagulase-negative Staphylococcus",
+    "Enterococcus faecalis",
+    "Staphylococcus aureus"
+   ],
+   "answer": 4,
+   "explain": "Echocardiography is not routine for every bacteremia in neutropenic patients, but S. aureus bacteremia requires one. (A: Echocardiography is not routine for viridans streptococci.) (B: Echocardiography is not routine for E. coli.) (C: Echocardiography is not routine for coagulase-negative Staphylococcus.) (D: Echocardiography is not routine for enterococci.) Source: Ch 0079, Bacteremia"
+  },
+  {
+   "q": "A patient who had a splenectomy for lymphoma presents with fever and rigors. What empiric antibiotic should be started promptly?",
+   "options": [
+    "Ceftriaxone",
+    "Oral amoxicillin",
+    "Azithromycin",
+    "TMP-SMX",
+    "Metronidazole"
+   ],
+   "answer": 0,
+   "explain": "Febrile asplenic patients should promptly receive antibiotics active against S. pneumoniae, such as ceftriaxone. Add vancomycin where resistance is common. (B: Oral amoxicillin is not the recommended empiric treatment for a febrile asplenic patient.) (C: Azithromycin is not the recommended agent.) (D: TMP-SMX is used for PJP prophylaxis.) (E: Metronidazole covers anaerobes.) Source: Ch 0079, Splenectomy"
+  },
+  {
+   "q": "A patient on prolonged high-dose corticosteroids for CNS lymphoma develops meningitis. CSF grows gram-positive rods identified as Listeria monocytogenes. What is the recommended treatment?",
+   "options": [
+    "Ceftriaxone plus vancomycin",
+    "Ceftriaxone alone",
+    "Ampicillin plus gentamicin",
+    "Vancomycin alone",
+    "Cefepime plus metronidazole"
+   ],
+   "answer": 2,
+   "explain": "Ampicillin plus gentamicin is recommended for Listeria. TMP-SMX is the alternative in penicillin allergy. (A: Cephalosporins are not part of the recommended Listeria regimen.) (B: Ceftriaxone alone is not recommended.) (D: Vancomycin alone is not recommended.) (E: This combination is not recommended for Listeria.) Source: Ch 0079, Central Nervous System Infections"
+  },
+  {
+   "q": "A patient with AML on posaconazole prophylaxis develops a new 3-cm pulmonary nodule with a halo sign while neutropenic. What empiric antifungal change do many experts recommend while a diagnosis is pursued?",
+   "options": [
+    "Switch to voriconazole",
+    "Switch to isavuconazole",
+    "Add caspofungin",
+    "Switch to liposomal amphotericin B",
+    "Switch to fluconazole"
+   ],
+   "answer": 3,
+   "explain": "For a suspected fungal infection that breaks through a mold-active azole, many experts switch to liposomal amphotericin B. (A: Voriconazole is a mold-active azole for patients previously on fluconazole or no prophylaxis.) (B: Isavuconazole is also a mold-active azole for that same group.) (C: Echinocandins are not the recommended switch here.) (E: Fluconazole lacks mold activity.) Source: Ch 0079, Pneumonia"
+  },
+  {
+   "q": "During prolonged neutropenia, a patient's first fever resolved on cefepime without a diagnosis. After 72 h afebrile, still neutropenic and still on cefepime, the fever returns. What is the recommended approach?",
+   "options": [
+    "Continue cefepime unchanged",
+    "Broaden coverage to resistant bacteria and fungi and obtain CT imaging",
+    "Stop all antibiotics",
+    "Give G-CSF alone",
+    "Observe for 48 h"
+   ],
+   "answer": 1,
+   "explain": "With recrudescent fever, an infection is usually found. Empirically broaden coverage to resistant bacteria and fungi and pursue intensive diagnostics, including CT. (A: Leaving the regimen unchanged applies to persistent fever, not recrudescent fever.) (C: Stopping antibiotics is unsafe while the patient is neutropenic and febrile.) (D: G-CSF alone is not the stated approach.) (E: Observation is not appropriate.) Source: Ch 0079, Recrudescent Fever"
   }
  ]
 },
@@ -20551,6 +21311,734 @@ const HARRISON_TOPICS = [
    ],
    "answer": 2,
    "explain": "Radiation pneumonitis usually develops 2–6 months after radiotherapy with dyspnea, cough, low-grade fever and an infiltrate confined to the field. Prednisone is given to symptomatic patients. Asymptomatic infiltrates don't need treatment. (A: He's symptomatic, so treatment is indicated.) (B: Infection has been excluded.) (D: Biopsy is needed only if the diagnosis is unclear.) (E: High oxygen can potentiate radiation and drug lung injury; use the lowest adequate FiO₂.) Source: Ch 0080, Pulmonary Infiltrates"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0081-cancer-of-the-skin",
+ "name": "Cancer of the Skin (Harrison Ch 81)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 81: Cancer of the Skin.",
+ "chapter": "Oncology",
+ "flashcards": [
+  {
+   "front": "Melanoma subtypes predominating in Black, Hispanic and Asian patients?",
+   "back": "Acral and mucosal (non–sun-exposed); worse prognosis, not UV-related"
+  },
+  {
+   "front": "Highest-relative-risk melanoma factors?",
+   "back": "CDKN2A carrier (14–28), personal history of melanoma (8–13), many nevi/atypical nevi, indoor tanning <30 y"
+  },
+  {
+   "front": "CDKN2A: proteins and pathways?",
+   "back": "p16 (RB pathway) and ARF (p53 pathway), chromosome 9p21"
+  },
+  {
+   "front": "Other cancer in CDKN2A melanoma families?",
+   "back": "Pancreatic cancer"
+  },
+  {
+   "front": "MC1R variants and melanoma?",
+   "back": "Red hair phenotype; pheomelanin instead of eumelanin → ↑ risk"
+  },
+  {
+   "front": "Melanoma genetic testing indications?",
+   "back": "≥3 primary melanomas or family with melanoma + pancreatic cancer/ocular melanoma/mesothelioma/RCC"
+  },
+  {
+   "front": "ABCDEs of melanoma?",
+   "back": "Asymmetry, Border irregularity, Color variegation, Diameter >6 mm, Evolving"
+  },
+  {
+   "front": "'Ugly duckling' sign?",
+   "back": "Nevus that looks different from patient's other nevi — suspicious"
+  },
+  {
+   "front": "Preferred biopsy for suspected melanoma?",
+   "back": "Excisional biopsy with 1–3 mm margins (full depth)"
+  },
+  {
+   "front": "Hutchinson sign?",
+   "back": "Pigment extending onto proximal nail fold — acral/subungual melanoma"
+  },
+  {
+   "front": "Lentigo maligna melanoma site and patient?",
+   "back": "Chronically sun-exposed face (malar/temple) of older patients"
+  },
+  {
+   "front": "Superficial spreading melanoma sites?",
+   "back": "Upper back (men), lower legs (women); BRAF ~57%"
+  },
+  {
+   "front": "Acral lentiginous melanoma mutations?",
+   "back": "NRAS 25%, c-KIT 5–10%, BRAF 10%"
+  },
+  {
+   "front": "Uveal melanoma genes and metastatic site?",
+   "back": "GNAQ/GNA11, BAP1; liver; poor checkpoint response"
+  },
+  {
+   "front": "BRAF mutation frequency and typical melanoma?",
+   "back": "40–50%; V600E; younger patients, intermittent sun exposure"
+  },
+  {
+   "front": "Other common melanoma driver mutations?",
+   "back": "NRAS 15–20%, NF1 10–15%, c-KIT (acral/mucosal)"
+  },
+  {
+   "front": "Best predictor of melanoma recurrence?",
+   "back": "Breslow thickness (then ulceration) — T stage"
+  },
+  {
+   "front": "Unfavorable vs favorable melanoma sites?",
+   "back": "Unfavorable: scalp, hands, feet, mucosa; favorable: forearm, leg"
+  },
+  {
+   "front": "Effect of elevated LDH on melanoma stage?",
+   "back": "M1c regardless of metastatic sites"
+  },
+  {
+   "front": "Stage IV melanoma M categories?",
+   "back": "M1a skin/soft tissue/distant nodes; M1b lung; M1c non-CNS viscera; M1d CNS"
+  },
+  {
+   "front": "Satellite vs in-transit metastasis?",
+   "back": "Satellite <2 cm from primary; in-transit >2 cm"
+  },
+  {
+   "front": "Imaging for melanoma confined to skin with normal exam?",
+   "back": "Not indicated (>80% of patients)"
+  },
+  {
+   "front": "Wide excision margins for melanoma?",
+   "back": "In situ 0.5–1 cm; ≤1 mm 1 cm; 1–2 mm 1–2 cm; >2 mm 2 cm"
+  },
+  {
+   "front": "Topical option for lentigo maligna in cosmetic sites?",
+   "back": "Imiquimod (TLR agonist)"
+  },
+  {
+   "front": "SLNB indications?",
+   "back": "Recommended: >1 mm (T2+) or T1b ulcerated (≥10% risk); consider 0.75–1 mm or LVI/transected (5–10%)"
+  },
+  {
+   "front": "When is SLNB not recommended?",
+   "back": "Melanoma ≤0.75 mm without high-risk features (≤5% risk)"
+  },
+  {
+   "front": "Adjuvant therapy for stage IIB/IIC melanoma?",
+   "back": "Anti-PD-1 (pembrolizumab or nivolumab) for 1 year"
+  },
+  {
+   "front": "Positive SLNB — completion lymphadenectomy?",
+   "back": "Not routine (improves RFS, not OS); nodal ultrasound surveillance instead"
+  },
+  {
+   "front": "Adjuvant options for stage III melanoma?",
+   "back": "Anti-PD-1 or BRAF/MEK inhibitors (if BRAF V600)"
+  },
+  {
+   "front": "Radiation after melanoma lymphadenectomy?",
+   "back": "↓ Local recurrence, no OS benefit; for nodes >3–4 cm, ≥4 nodes, extranodal spread"
+  },
+  {
+   "front": "Talimogene laherparepvec?",
+   "back": "Oncolytic HSV-1 injected into unresectable melanoma lesions"
+  },
+  {
+   "front": "Bulky stage IIIC/IIID melanoma approach?",
+   "back": "Neoadjuvant + adjuvant immunotherapy (better EFS/OS)"
+  },
+  {
+   "front": "Proportion of melanoma deaths in patients initially stage I–II?",
+   "back": "60%"
+  },
+  {
+   "front": "First step in stage IV melanoma?",
+   "back": "Molecular testing for BRAF and c-KIT"
+  },
+  {
+   "front": "Metastatic BRAF wild-type melanoma treatment?",
+   "back": "Immunotherapy"
+  },
+  {
+   "front": "Sequence for BRAF-mutant metastatic melanoma?",
+   "back": "Combination immunotherapy first, BRAF/MEK at progression (better OS)"
+  },
+  {
+   "front": "Ipilimumab + nivolumab regimen response rate?",
+   "back": "~56% (4 induction doses q3wk then nivolumab maintenance)"
+  },
+  {
+   "front": "Checkpoint toxicity severity ranking?",
+   "back": "CTLA-4 + PD-1 > CTLA-4 > LAG-3 + PD-1 > PD-1 alone"
+  },
+  {
+   "front": "Does immunosuppression for irAEs reduce antitumor effect?",
+   "back": "No"
+  },
+  {
+   "front": "BRAF and MEK inhibitors?",
+   "back": "BRAF: vemurafenib, dabrafenib, encorafenib; MEK: trametinib, cobimetinib, binimetinib"
+  },
+  {
+   "front": "Why combine BRAF with MEK inhibitors?",
+   "back": "Better PFS/OS; prevents paradoxical MAPK activation (cutaneous SCC/KA)"
+  },
+  {
+   "front": "BRAF inhibitor skin cancer management?",
+   "back": "Excise SCC/KA and continue therapy"
+  },
+  {
+   "front": "c-KIT mutant melanoma treatment?",
+   "back": "Imatinib (acral/mucosal)"
+  },
+  {
+   "front": "Tebentafusp?",
+   "back": "gp100×CD3 bispecific for metastatic uveal melanoma in HLA-A*02:01"
+  },
+  {
+   "front": "Chemotherapy in metastatic melanoma?",
+   "back": "Dacarbazine/taxanes — no survival benefit"
+  },
+  {
+   "front": "Most common cancers in the US?",
+   "back": "Nonmelanoma skin cancers"
+  },
+  {
+   "front": "NMSC risk in solid organ transplant recipients?",
+   "back": "SCC 65-fold, BCC 10-fold; aggressive SCCs"
+  },
+  {
+   "front": "BCC molecular pathway?",
+   "back": "Hedgehog (PTCH1 loss → SMO activation)"
+  },
+  {
+   "front": "Nodular BCC appearance?",
+   "back": "Pearly papule, telangiectasias, rolled border, central crust"
+  },
+  {
+   "front": "BCC metastatic risk and recurrence/new NMSC?",
+   "back": "0.1%; ~40% recurrence or new NMSC in 5 years"
+  },
+  {
+   "front": "Mohs indications in BCC/SCC?",
+   "back": "Recurrent tumors, high-risk/cosmetic sites (eyelid, lip, ear, nose, digits); cure >98%"
+  },
+  {
+   "front": "Advanced BCC systemic therapy?",
+   "back": "Hedgehog inhibitors (vismodegib, sonidegib); cemiplimab after progression"
+  },
+  {
+   "front": "Keratoacanthoma management?",
+   "back": "Treat as SCC (excise)"
+  },
+  {
+   "front": "SCC sites with high metastatic rates?",
+   "back": "Lower lip 13%, ear 11%; scars, chronic ulcers, genital/mucosal; recurrent SCC 30%"
+  },
+  {
+   "front": "Advanced cutaneous SCC systemic therapy?",
+   "back": "Cemiplimab (anti-PD-1)"
+  },
+  {
+   "front": "Merkel cell carcinoma AEIOU?",
+   "back": "Asymptomatic, Expands rapidly, Immunosuppression, Older >50, UV-exposed"
+  },
+  {
+   "front": "Merkel cell carcinoma markers and virus?",
+   "back": "Synaptophysin, chromogranin; Merkel cell polyomavirus (80%)"
+  },
+  {
+   "front": "Metastatic Merkel cell carcinoma treatment?",
+   "back": "Immunotherapy (avelumab, pembrolizumab) over chemotherapy"
+  },
+  {
+   "front": "Chemoprevention for many AKs/SCCs?",
+   "back": "Nicotinamide 500 mg bid; retinoids; field therapy (5-FU, imiquimod)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What is the best predictor of recurrence for a newly diagnosed primary cutaneous melanoma?",
+   "options": [
+    "Ulceration",
+    "Mitotic rate",
+    "Anatomic site",
+    "Breslow thickness",
+    "Serum LDH"
+   ],
+   "answer": 3,
+   "explain": "Breslow thickness is the best predictor of recurrence. Ulceration comes next, and together they make up the T stage. (A: Ulceration is the second strongest predictor.) (B: A high mitotic rate is adverse but is not the strongest predictor.) (C: Site influences prognosis but is not the strongest predictor.) (E: LDH matters in stage IV disease.) Source: Ch 0081, Prognostic Factors"
+  },
+  {
+   "q": "A 45-year-old has a 7-mm asymmetric, multicolored mole on the back that has recently enlarged. What is the preferred biopsy?",
+   "options": [
+    "Excisional biopsy with 1- to 3-mm margins",
+    "Wide excision with 2-cm margins",
+    "Superficial shave of the raised portion only",
+    "Fine-needle aspiration",
+    "Laser ablation"
+   ],
+   "answer": 0,
+   "explain": "An excisional biopsy with narrow 1–3 mm margins allows thickness to be measured accurately and treats the lesion definitively if it is benign. (B: Wide excision follows the diagnosis and is sized by Breslow thickness.) (C: The biopsy must include the deepest part of the lesion.) (D: FNA is not used to diagnose a primary pigmented lesion.) (E: Ablation destroys the tissue needed for histology.) Source: Ch 0081, Biopsy"
+  },
+  {
+   "q": "Excisional biopsy shows a nonulcerated invasive melanoma with a Breslow thickness of 3.0 mm. Which radial margin does the NCCN recommend for wide excision?",
+   "options": [
+    "0.5 cm",
+    "1 cm",
+    "2 cm",
+    "3 cm",
+    "5 cm"
+   ],
+   "answer": 2,
+   "explain": "The NCCN recommends a 2-cm margin for melanoma thicker than 2 mm. (A: 0.5–1.0 cm is for melanoma in situ.) (B: 1 cm is for melanoma up to 1 mm thick.) (D: Margins wider than 2 cm are not recommended.) (E: Margins wider than 2 cm are not recommended.) Source: Ch 0081, Management of Clinically Localized Melanoma"
+  },
+  {
+   "q": "Which patient should be offered sentinel lymph node biopsy under NCCN guidelines?",
+   "options": [
+    "Melanoma in situ on the forearm",
+    "A 0.4-mm nonulcerated melanoma with no high-risk features",
+    "A 0.6-mm nonulcerated melanoma with no high-risk features",
+    "A completely excised atypical nevus",
+    "A 1.4-mm nonulcerated melanoma"
+   ],
+   "answer": 4,
+   "explain": "SLNB is recommended when the risk of nodal disease is at least 10%, which includes tumors thicker than 1 mm (T2) and ulcerated T1 tumors. (A: In situ melanoma does not need SLNB.) (B: Melanomas ≤0.75 mm without high-risk features have a node risk of 5% or less.) (C: This tumor is also ≤0.75 mm without high-risk features.) (D: A benign nevus needs no nodal staging.) Source: Ch 0081, SLNB"
+  },
+  {
+   "q": "A patient's sentinel lymph node shows melanoma metastasis. PET/CT shows no distant disease. What is the preferred next step?",
+   "options": [
+    "Completion lymph node dissection, followed by observation",
+    "Adjuvant anti-PD-1 therapy with nodal bed ultrasound surveillance",
+    "Adjuvant dacarbazine",
+    "Regional radiation therapy alone",
+    "Observation without further therapy"
+   ],
+   "answer": 1,
+   "explain": "Patients with stage III disease are offered adjuvant therapy (anti-PD-1, or BRAF/MEK inhibitors if BRAF-mutant). The nodal bed is followed with imaging. (A: Completion dissection improves relapse-free but not overall survival, so it is no longer routine.) (C: Chemotherapy gives no survival benefit.) (D: Radiation does not improve overall survival. It is reserved for high-risk nodal features.) (E: Adjuvant therapy should be offered.) Source: Ch 0081, Management of Stage III"
+  },
+  {
+   "q": "A patient with metastatic melanoma involving skin and subcutaneous tissue only has an elevated serum LDH. Which M category applies?",
+   "options": [
+    "M1c",
+    "M1a",
+    "M1b",
+    "M1d",
+    "Stage IIIC"
+   ],
+   "answer": 0,
+   "explain": "An elevated serum LDH places the patient in M1c regardless of the metastatic sites. (B: M1a would apply to skin and soft tissue disease if LDH were normal.) (C: M1b requires lung metastases.) (D: M1d requires CNS metastases.) (E: Stage III disease has no distant metastases.) Source: Ch 0081, Treatment: Metastatic Disease"
+  },
+  {
+   "q": "Which melanoma is most likely to carry a BRAF V600E mutation?",
+   "options": [
+    "Lentigo maligna melanoma on the cheek of an 82-year-old",
+    "Acral lentiginous melanoma on the sole",
+    "Choroidal (uveal) melanoma",
+    "Superficial spreading melanoma on the upper back of a 32-year-old",
+    "Vulvar mucosal melanoma"
+   ],
+   "answer": 3,
+   "explain": "BRAF V600E mutations are more common in younger patients and in skin with intermittent sun exposure. Superficial spreading melanoma carries BRAF in 57%. (A: Melanomas on chronically sun-damaged skin in older patients are less often BRAF-mutant.) (B: Acral melanoma more often has NRAS or c-KIT mutations.) (C: Uveal melanoma carries GNAQ, GNA11, or BAP1 mutations.) (E: Mucosal melanoma carries KIT and NRAS mutations.) Source: Ch 0081, Genomic; Table 81-2"
+  },
+  {
+   "q": "A patient treated with a BRAF inhibitor alone develops several rapidly growing, crater-topped papules. What do these lesions most likely represent?",
+   "options": [
+    "Drug-induced lichen planus",
+    "New primary melanomas",
+    "Keratoacanthomas and well-differentiated cutaneous SCCs",
+    "Cutaneous melanoma metastases",
+    "Basal cell carcinomas from hedgehog activation"
+   ],
+   "answer": 2,
+   "explain": "BRAF inhibitor monotherapy causes well-differentiated SCCs and keratoacanthomas in up to 25% of patients, through paradoxical MAPK activation. They are excised and therapy continues. (A: Lichenoid eruptions are not the stated class effect.) (B: The class effect is SCC, not new melanoma.) (D: Metastases are not the explanation.) (E: Hedgehog activation is the mechanism of BCC, not of BRAF-inhibitor lesions.) Source: Ch 0081, Targeted Therapy"
+  },
+  {
+   "q": "A patient with metastatic uveal melanoma to the liver is HLA-A*02:01 positive. Which agent improves overall survival in this setting?",
+   "options": [
+    "Imatinib",
+    "Tebentafusp",
+    "Vemurafenib",
+    "Talimogene laherparepvec",
+    "Dacarbazine"
+   ],
+   "answer": 1,
+   "explain": "Tebentafusp, a gp100 × CD3 bispecific, is approved for metastatic uveal melanoma in HLA-A*02:01 patients. It improves OS despite a response rate below 10%. (A: Imatinib is for c-KIT–mutant melanoma.) (C: Vemurafenib is for BRAF-mutant cutaneous melanoma.) (D: T-VEC is injected into cutaneous, subcutaneous, or nodal lesions.) (E: Dacarbazine gives no survival benefit.) Source: Ch 0081, Targeted Therapy"
+  },
+  {
+   "q": "A metastatic acral lentiginous melanoma is BRAF wild-type and carries an activating c-KIT mutation. Which targeted agent can produce meaningful responses?",
+   "options": [
+    "Dabrafenib plus trametinib",
+    "Tebentafusp",
+    "Vismodegib",
+    "Sonidegib",
+    "Imatinib"
+   ],
+   "answer": 4,
+   "explain": "Imatinib can produce meaningful, though usually transient, responses (29%) in melanomas with activating c-KIT mutations, which are most common in acral and mucosal subtypes. (A: BRAF/MEK inhibitors require a BRAF V600 mutation.) (B: Tebentafusp is for uveal melanoma.) (C: Vismodegib is a hedgehog inhibitor for BCC.) (D: Sonidegib is a hedgehog inhibitor for BCC.) Source: Ch 0081, Targeted Therapy"
+  },
+  {
+   "q": "What is the systemic therapy of choice for advanced cutaneous squamous cell carcinoma?",
+   "options": [
+    "Cemiplimab",
+    "Vismodegib",
+    "Imatinib",
+    "Dabrafenib",
+    "Dacarbazine"
+   ],
+   "answer": 0,
+   "explain": "Cemiplimab, an anti-PD-1 antibody, is the systemic therapy of choice for advanced SCC, with tumor regression in 47%. (B: Vismodegib is for BCC.) (C: Imatinib is for c-KIT–mutant melanoma.) (D: Dabrafenib is for BRAF-mutant melanoma.) (E: Dacarbazine is a melanoma chemotherapy with no survival benefit.) Source: Ch 0081, Squamous Cell Carcinoma treatment"
+  },
+  {
+   "q": "A patient has metastatic basal cell carcinoma that has recurred after local therapy and is not a candidate for surgery or radiation. What is the indicated systemic therapy?",
+   "options": [
+    "Cemiplimab",
+    "Imatinib",
+    "Vismodegib",
+    "Dabrafenib plus trametinib",
+    "Avelumab"
+   ],
+   "answer": 2,
+   "explain": "Hedgehog pathway inhibitors (vismodegib, sonidegib) are indicated for advanced or metastatic BCC that is not amenable to surgery or radiation. (A: Cemiplimab is offered after progression on a hedgehog inhibitor.) (B: Imatinib targets c-KIT.) (D: BRAF/MEK inhibitors are for melanoma.) (E: Avelumab is used in Merkel cell carcinoma.) Source: Ch 0081, Basal Cell Carcinoma treatment"
+  },
+  {
+   "q": "A 78-year-old kidney transplant recipient has a rapidly enlarging, painless, flesh-colored nodule on the face. Biopsy shows small cells that stain for synaptophysin and chromogranin A. Which virus is present in most of these tumors?",
+   "options": [
+    "Human papillomavirus",
+    "Human herpesvirus 8",
+    "Epstein-Barr virus",
+    "Merkel cell polyomavirus",
+    "HTLV-1"
+   ],
+   "answer": 3,
+   "explain": "This is Merkel cell carcinoma (AEIOU features, neuroendocrine markers). Merkel cell polyomavirus is present in about 80% of tumors. (A: HPV is a co-carcinogen in SCC.) (B: HHV-8 causes Kaposi sarcoma.) (C: EBV is not the cause of this tumor.) (E: HTLV-1 is linked to T-cell leukemia/lymphoma.) Source: Ch 0081, Pathophysiology and Etiology"
+  },
+  {
+   "q": "A patient has a rapidly growing dome-shaped papule with a central keratotic crater on the forearm. How should it be managed?",
+   "options": [
+    "Observe for spontaneous regression",
+    "Treat it as cutaneous SCC",
+    "Apply a topical glucocorticoid",
+    "Start oral isotretinoin",
+    "Biopsy only if it grows beyond 2 cm"
+   ],
+   "answer": 1,
+   "explain": "Keratoacanthoma is a rapidly growing, low-grade form of SCC. Progression to metastatic SCC has been documented, so it should be treated like other cutaneous SCCs. (A: Some regress, but observation is not recommended.) (C: Topical steroids do not treat SCC.) (D: Retinoids are used for chemoprevention, not as treatment.) (E: Delaying treatment risks progression.) Source: Ch 0081, Squamous Cell Carcinoma"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0082-head-and-neck-cancer",
+ "name": "Head and Neck Cancer (Harrison Ch 82)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 82: Head and Neck Cancer.",
+ "chapter": "Oncology",
+ "flashcards": [
+  {
+   "front": "Predominant histology of head and neck cancer?",
+   "back": "Squamous cell carcinoma of mucosal surfaces"
+  },
+  {
+   "front": "Head and neck cancer whose incidence is rising in the West?",
+   "back": "HPV-related oropharyngeal cancer"
+  },
+  {
+   "front": "Major risk factors for head and neck SCC?",
+   "back": "Alcohol + tobacco (synergistic); smokeless tobacco for oral cancer"
+  },
+  {
+   "front": "Virus and region associated with nasopharyngeal cancer?",
+   "back": "EBV; endemic in East Asia (also salted fish, indoor pollution)"
+  },
+  {
+   "front": "HPV-related head and neck cancer site and type?",
+   "back": "Oropharynx (tonsil, base of tongue); HPV-16"
+  },
+  {
+   "front": "Proportion of US oropharyngeal cancers caused by HPV?",
+   "back": "Over 50%"
+  },
+  {
+   "front": "HPV-positive oropharyngeal cancer patient profile and prognosis?",
+   "back": "Younger (40s–50s), more sexual/oral sex partners; better prognosis, esp. nonsmokers"
+  },
+  {
+   "front": "Retinoid supplements for HNC prevention?",
+   "back": "No benefit; may increase risk in smokers"
+  },
+  {
+   "front": "Undifferentiated nasopharyngeal carcinoma?",
+   "back": "Lymphoepithelioma — infiltrating lymphocytes, EBV-associated"
+  },
+  {
+   "front": "Proportion of salivary gland tumors malignant by gland?",
+   "back": "Most parotid benign; half of submandibular/sublingual and most minor gland tumors malignant"
+  },
+  {
+   "front": "Leukoplakia vs erythroplakia?",
+   "back": "White vs red mucosal patch; may be dysplasia/CIS/carcinoma — biopsy"
+  },
+  {
+   "front": "Main cause of death after early-stage tobacco-related HNC?",
+   "back": "Second primary malignancy (head and neck, lung, esophagus)"
+  },
+  {
+   "front": "Screening after head and neck cancer in heavy smokers?",
+   "back": "CT lung cancer screening"
+  },
+  {
+   "front": "EGFR in head and neck cancer?",
+   "back": "Overexpressed, poor prognosis; EGFR inhibitors only 10–15% single-agent activity"
+  },
+  {
+   "front": "How HPV oncogenes cause cancer?",
+   "back": "Inhibit p53 and RB"
+  },
+  {
+   "front": "Targetable mutation in recurrent HNC?",
+   "back": "HRAS (4–8%) — tipifarnib"
+  },
+  {
+   "front": "When to refer head/neck symptoms for full ENT exam?",
+   "back": "Symptoms persisting >2–4 weeks"
+  },
+  {
+   "front": "Nasopharyngeal cancer presentation?",
+   "back": "Unilateral serous otitis media, nasal obstruction, epistaxis; cranial neuropathies if advanced"
+  },
+  {
+   "front": "Oral cavity cancer presentation?",
+   "back": "Nonhealing ulcer, change in denture fit, painful mass"
+  },
+  {
+   "front": "Oropharyngeal/hypopharyngeal cancer symptoms?",
+   "back": "Few early; sore throat, otalgia; HPV tumors often present with neck mass"
+  },
+  {
+   "front": "Persistent hoarseness?",
+   "back": "Possible laryngeal cancer — laryngoscopy"
+  },
+  {
+   "front": "Head/neck lesion not resolving with antibiotics?",
+   "back": "Further workup — don't keep repeating antibiotics"
+  },
+  {
+   "front": "Cervical node SCC without visible primary — workup?",
+   "back": "FNA/excision → panendoscopy with directed biopsies (nasopharynx, tonsil, tongue base, pyriform sinus); tonsillectomy"
+  },
+  {
+   "front": "Supraclavicular node SCC may arise from?",
+   "back": "Chest or abdominal primary"
+  },
+  {
+   "front": "Staging workup for head and neck cancer?",
+   "back": "CT/MRI head and neck; CT chest/abdomen if node-positive; PET; endoscopy under anesthesia"
+  },
+  {
+   "front": "N stage cutoffs (AJCC 8)?",
+   "back": "N1 single ipsilateral ≤3 cm; N2 3–6 cm/multiple/bilateral; N3 >6 cm or extranodal extension"
+  },
+  {
+   "front": "Distant metastases at HNC diagnosis?",
+   "back": "<10% (more with advanced nodal disease)"
+  },
+  {
+   "front": "HPV oropharyngeal staging?",
+   "back": "Separate system — advanced nodal disease can still be early stage"
+  },
+  {
+   "front": "Localized HNC (stage I–II) treatment?",
+   "back": "Surgery or radiation alone (curative); 5-yr survival 60–90%"
+  },
+  {
+   "front": "Early laryngeal cancer preferred modality?",
+   "back": "Radiation (voice preservation)"
+  },
+  {
+   "front": "Small oral cavity cancer preferred modality?",
+   "back": "Surgery (avoid xerostomia, osteoradionecrosis)"
+  },
+  {
+   "front": "Neck dissection in localized HNC surgery?",
+   "back": "Prophylactic staging neck dissection"
+  },
+  {
+   "front": "Locally advanced HNC treatment?",
+   "back": "Concomitant chemoradiotherapy (cisplatin with daily RT) — +8% 5-yr survival"
+  },
+  {
+   "front": "Induction chemotherapy regimen for HNC?",
+   "back": "Docetaxel + cisplatin + 5-FU (TPF) — organ preservation in larynx/hypopharynx"
+  },
+  {
+   "front": "Indications for postoperative chemoradiotherapy?",
+   "back": "Extracapsular spread, multiple nodes, positive margins"
+  },
+  {
+   "front": "Cetuximab with radiation?",
+   "back": "Better than RT alone; for cisplatin-ineligible; no benefit added to chemoradiation"
+  },
+  {
+   "front": "Cetuximab instead of cisplatin in HPV-positive disease?",
+   "back": "Inferior survival"
+  },
+  {
+   "front": "HPV de-escalation status?",
+   "back": "Investigational; guidelines same as HPV-negative"
+  },
+  {
+   "front": "Test to send on new oropharyngeal cancers?",
+   "back": "HPV testing"
+  },
+  {
+   "front": "Recurrent/metastatic HNC with PD-L1 >20%?",
+   "back": "Pembrolizumab alone"
+  },
+  {
+   "front": "Recurrent/metastatic HNC with low PD-L1?",
+   "back": "Pembrolizumab + platinum/5-FU chemotherapy"
+  },
+  {
+   "front": "EXTREME regimen?",
+   "back": "Cisplatin + 5-FU + cetuximab (option if PD-L1 negative)"
+  },
+  {
+   "front": "Second-line checkpoint inhibitor in HNC?",
+   "back": "Nivolumab — improved 1-yr survival vs chemotherapy"
+  },
+  {
+   "front": "Late complications of head and neck radiation?",
+   "back": "Xerostomia, taste loss, dysphagia, neck fibrosis, osteoradionecrosis, second cancers"
+  },
+  {
+   "front": "Endocrine complication after HNC treatment?",
+   "back": "Hypothyroidism (~50%) — monitor TSH"
+  },
+  {
+   "front": "Salivary tumor that recurs along nerves?",
+   "back": "Adenoid cystic carcinoma (late metastases 10–20 yrs)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 46-year-old nonsmoker with several lifetime sexual partners has a painless upper neck mass. FNA shows squamous cell carcinoma. Where is the primary tumor most likely to be?",
+   "options": [
+    "Larynx",
+    "Tonsil or base of tongue",
+    "Nasopharynx",
+    "Oral tongue",
+    "Hypopharynx"
+   ],
+   "answer": 1,
+   "explain": "HPV-related oropharyngeal cancer arises in the tonsillar bed and base of tongue. It affects younger patients with more sexual partners and often presents as a neck mass. (A: Laryngeal cancer is linked to tobacco and alcohol and presents with hoarseness.) (C: Nasopharyngeal cancer is linked to EBV and is endemic in East Asia.) (D: Oral cavity cancers present as nonhealing ulcers and are tobacco-related.) (E: Hypopharyngeal cancer is tobacco- and alcohol-related.) Source: Ch 0082, Etiology and Genetics; Clinical Presentation"
+  },
+  {
+   "q": "A 38-year-old from southern China has new unilateral serous otitis media and intermittent epistaxis. Which virus is most associated with the likely diagnosis?",
+   "options": [
+    "HPV-16",
+    "HHV-8",
+    "Cytomegalovirus",
+    "Epstein-Barr virus",
+    "HTLV-1"
+   ],
+   "answer": 3,
+   "explain": "Nasopharyngeal carcinoma, which is endemic in East Asia, is associated with EBV. It can present with unilateral serous otitis media from eustachian tube obstruction, or with epistaxis. (A: HPV-16 causes oropharyngeal cancer.) (B: HHV-8 causes Kaposi sarcoma.) (C: CMV is not linked to this cancer.) (E: HTLV-1 is not linked to this cancer.) Source: Ch 0082, Etiology; Clinical Presentation"
+  },
+  {
+   "q": "Biopsy of an enlarged upper cervical lymph node shows squamous cell carcinoma. Office examination shows no visible primary lesion. What is the next step?",
+   "options": [
+    "Panendoscopy with directed biopsies, including the tonsils and base of tongue",
+    "Empiric antibiotics and reexamination in 4 weeks",
+    "Neck irradiation without further search for a primary",
+    "Repeat FNA in 3 months",
+    "Palliative systemic chemotherapy"
+   ],
+   "answer": 0,
+   "explain": "For SCC in a neck node with no visible primary, the next step is panendoscopy with directed biopsies of common primary sites (nasopharynx, tonsil, base of tongue, pyriform sinus). Tonsillectomy often finds a small HPV-related primary. (B: Repeated antibiotics delay the diagnosis.) (C: The search for a primary comes before treatment.) (D: Waiting delays the diagnosis.) (E: This is potentially curable disease.) Source: Ch 0082, Figure 82-1"
+  },
+  {
+   "q": "A heavy smoker was successfully treated for early-stage laryngeal cancer. Which surveillance measure is recommended, given the main threat to their survival?",
+   "options": [
+    "Annual colonoscopy",
+    "PET scans every 3 months",
+    "Serial EBV antibody titers",
+    "HPV serology",
+    "CT screening for lung cancer"
+   ],
+   "answer": 4,
+   "explain": "Patients with early-stage tobacco-related HNC are more likely to die of a second primary (head and neck, lung, esophagus) than of recurrence. CT lung cancer screening is recommended. (A: Colorectal cancer is not the field-cancerization risk here.) (B: Frequent PET is not recommended surveillance.) (C: EBV titers apply to nasopharyngeal cancer.) (D: HPV serology does not detect second primaries.) Source: Ch 0082, Histopathology, Carcinogenesis"
+  },
+  {
+   "q": "A patient has a T1N0 squamous cell carcinoma of the glottic larynx. Which treatment is often preferred?",
+   "options": [
+    "Total laryngectomy",
+    "Chemotherapy alone",
+    "Radiation therapy",
+    "Cetuximab alone",
+    "Observation"
+   ],
+   "answer": 2,
+   "explain": "Localized disease is treated with surgery or radiation. Radiation is often preferred for laryngeal cancer to preserve the voice. (A: Laryngectomy sacrifices the voice in curable early disease.) (B: Chemotherapy alone is not curative treatment for localized disease.) (D: Cetuximab alone is not curative treatment for localized disease.) (E: Localized disease should be treated with curative intent.) Source: Ch 0082, Localized Disease"
+  },
+  {
+   "q": "A patient has unresectable stage IVA oropharyngeal squamous cell carcinoma and good performance status. Which treatment has the best supporting evidence?",
+   "options": [
+    "Cisplatin given concurrently with daily radiation therapy",
+    "Radiation therapy alone",
+    "Cisplatin-based chemoradiotherapy plus cetuximab",
+    "Nivolumab alone",
+    "Surgery alone"
+   ],
+   "answer": 0,
+   "explain": "Concurrent chemoradiotherapy, preferably weekly cisplatin with daily radiation, has the best evidence. It improves 5-year survival by 8%. (B: Radiation alone is inferior.) (C: Adding cetuximab to chemoradiotherapy does not improve survival.) (D: Checkpoint inhibitors have not improved outcomes in this setting.) (E: The disease is unresectable.) Source: Ch 0082, Concomitant Chemoradiotherapy"
+  },
+  {
+   "q": "After resection of an oral cavity carcinoma with neck dissection, which pathologic finding favors postoperative chemoradiotherapy over radiation alone?",
+   "options": [
+    "Well-differentiated histology",
+    "A primary tumor under 2 cm",
+    "Extracapsular spread beyond an involved lymph node",
+    "A single 1-cm node without extranodal extension",
+    "Negative margins"
+   ],
+   "answer": 2,
+   "explain": "Postoperative chemoradiotherapy improves outcomes over radiation alone when there is extracapsular spread, multiple involved nodes, or positive margins. (A: Well-differentiated histology is a favorable feature.) (B: A small primary is a favorable feature.) (D: A single small node is not one of the stated high-risk features.) (E: Positive margins, not negative margins, are the high-risk feature.) Source: Ch 0082, Concomitant Chemoradiotherapy"
+  },
+  {
+   "q": "A patient has recurrent, metastatic head and neck squamous cell carcinoma with a PD-L1 expression score above 20% and limited tumor burden. Which first-line regimen is appropriate?",
+   "options": [
+    "Cisplatin, 5-FU, and cetuximab (EXTREME)",
+    "Cetuximab alone",
+    "Erlotinib",
+    "Docetaxel alone",
+    "Pembrolizumab alone"
+   ],
+   "answer": 4,
+   "explain": "Tumors with high PD-L1 expression (>20%) had a marked survival benefit from pembrolizumab alone, especially with limited tumor burden. (A: The EXTREME regimen remains an option for PD-L1–negative tumors.) (B: Single-agent EGFR therapy has a response rate of about 10%.) (C: Erlotinib likewise has about 10% activity.) (D: Single-agent chemotherapy is used after progression.) Source: Ch 0082, Recurrent and/or Metastatic Disease"
+  },
+  {
+   "q": "About half of patients develop which complication after treatment for head and neck cancer, so that it should be monitored routinely?",
+   "options": [
+    "Medullary thyroid carcinoma",
+    "Hypothyroidism",
+    "Hyperparathyroidism",
+    "Adrenal insufficiency",
+    "Hyperprolactinemia"
+   ],
+   "answer": 1,
+   "explain": "About 50% of patients develop hypothyroidism after treatment, so thyroid function should be monitored. (A: Treatment doesn't cause medullary thyroid carcinoma.) (C: Hyperparathyroidism is not a stated complication.) (D: Adrenal insufficiency is not a stated complication.) (E: Hyperprolactinemia is not a stated complication.) Source: Ch 0082, Complications"
+  },
+  {
+   "q": "Which salivary gland malignancy characteristically recurs along nerve tracts?",
+   "options": [
+    "Mucoepidermoid carcinoma",
+    "Adenocarcinoma",
+    "Undifferentiated nasopharyngeal carcinoma",
+    "Adenoid cystic carcinoma",
+    "Laryngeal squamous cell carcinoma"
+   ],
+   "answer": 3,
+   "explain": "Adenoid cystic carcinoma tends to recur along nerve tracks. (A: Mucoepidermoid carcinoma is a salivary malignancy without this stated pattern.) (B: Adenocarcinoma is a salivary malignancy without this stated pattern.) (C: Undifferentiated carcinoma arises in the nasopharynx.) (E: Laryngeal SCC is not a salivary gland tumor.) Source: Ch 0082, Salivary Gland Tumors"
   }
  ]
 },

@@ -27,7 +27,7 @@ CHAPTER_MAP = {
     39: "Pulmonology", 40: "Pulmonology", 41: "Pulmonology", 42: "Pulmonology", 43: "Cardiology", 44: "Cardiology", 45: "Cardiology",
     47: "Gastroenterology", 49: "Gastroenterology", 51: "Gastroenterology",
     52: "Gastroenterology", 53: "Gastroenterology", 55: "Nephrology", 56: "Nephrology",
-    57: "Endocrinology", 58: "Nephrology", 59: "Dermatology", 60: "Dermatology", 61: "Dermatology", 62: "Dermatology", 63: "Dermatology", 65: "Hematology", 66: "Hematology", 67: "Hematology", 69: "Hematology", 70: "Hematology", 75: "Oncology", 80: "Oncology",
+    57: "Endocrinology", 58: "Nephrology", 59: "Dermatology", 60: "Dermatology", 61: "Dermatology", 62: "Dermatology", 63: "Dermatology", 65: "Hematology", 66: "Hematology", 67: "Hematology", 69: "Hematology", 70: "Hematology", 74: "Oncology", 75: "Oncology", 79: "Oncology", 80: "Oncology", 81: "Oncology", 82: "Oncology",
     83: "Oncology", 84: "Oncology", 86: "Oncology", 92: "Oncology", 102: "Hematology", 103: "Hematology",
     104: "Hematology", 105: "Hematology", 109: "Hematology", 110: "Hematology", 111: "Hematology", 112: "Hematology",
     113: "Hematology", 114: "Hematology", 116: "Hematology", 120: "Hematology", 121: "Hematology", 122: "Hematology",
