@@ -24705,6 +24705,332 @@ const HARRISON_TOPICS = [
  ]
 },
 {
+ "id": "harrison-ch0091-cancer-of-the-bladder-and-urinary-tract",
+ "name": "Cancer of the Bladder and Urinary Tract (Harrison Ch 91)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 91: Cancer of the Bladder and Urinary Tract.",
+ "chapter": "Oncology",
+ "flashcards": [
+  {
+   "front": "Bladder cancer median age and sex ratio?",
+   "back": "73 years; male:female 4:1"
+  },
+  {
+   "front": "Leading bladder cancer risk factor?",
+   "back": "Tobacco smoking (90% of cases are current/former smokers)"
+  },
+  {
+   "front": "Occupational bladder carcinogens?",
+   "back": "Aromatic amines (benzidine, β-naphthylamine) in dyes; rubber, leather, paint, textile, printing"
+  },
+  {
+   "front": "Bladder cancer risk factors in developing countries?",
+   "back": "Arsenic in water, schistosomiasis"
+  },
+  {
+   "front": "Diabetes drug with bladder cancer warning?",
+   "back": "Pioglitazone (long-term use)"
+  },
+  {
+   "front": "Causes of squamous cell bladder cancer?",
+   "back": "Chronic inflammation: schistosomiasis, chronic indwelling catheters"
+  },
+  {
+   "front": "Hereditary syndrome causing upper tract (renal pelvis/ureter) urothelial cancer?",
+   "back": "Lynch syndrome (10–20% of UTUC)"
+  },
+  {
+   "front": "Lynch testing criteria in upper tract urothelial cancer?",
+   "back": "Age <60, first-degree relative with Lynch cancer <50, or two first-degree relatives any age"
+  },
+  {
+   "front": "Most common urinary tract cancer histology?",
+   "back": "Urothelial (transitional cell) carcinoma ~90%"
+  },
+  {
+   "front": "Urothelial variants with worse surgical outcome?",
+   "back": "Micropapillary, plasmacytoid"
+  },
+  {
+   "front": "Low-grade papillary urothelial cancer driver?",
+   "back": "FGFR3 mutation/fusion (60–80%); recurs, rarely invades"
+  },
+  {
+   "front": "High-grade invasive urothelial cancer drivers?",
+   "back": "TP53, RB1 loss (also CDH1)"
+  },
+  {
+   "front": "Genomic testing in metastatic urothelial cancer?",
+   "back": "All patients: tumor and/or ctDNA sequencing"
+  },
+  {
+   "front": "Most common presentation of urinary tract cancer?",
+   "back": "Painless hematuria (gross or microscopic)"
+  },
+  {
+   "front": "Initial workup of painless hematuria?",
+   "back": "Cystoscopy + urine cytology + CT urogram"
+  },
+  {
+   "front": "Urine cytology sensitivity for high-grade bladder cancer?",
+   "back": "~50%"
+  },
+  {
+   "front": "Upper tract imaging if poor renal function?",
+   "back": "MR urogram"
+  },
+  {
+   "front": "Cystoscopy techniques to detect flat CIS?",
+   "back": "Blue light or narrow-band imaging"
+  },
+  {
+   "front": "Suspected upper tract tumor, normal bladder — next step?",
+   "back": "Ureteroscopy or retrograde pyelography"
+  },
+  {
+   "front": "Diagnostic and staging procedure for bladder tumor?",
+   "back": "Transurethral resection of bladder tumor (TURBT)"
+  },
+  {
+   "front": "NMIBC stages?",
+   "back": "CIS, Ta (urothelium), T1 (lamina propria) — not muscularis propria"
+  },
+  {
+   "front": "MIBC T stages?",
+   "back": "T2 muscularis propria; T3 perivesical; T4 adjacent organs"
+  },
+  {
+   "front": "Bladder cancer presentation by stage?",
+   "back": "~75% NMIBC, ~18% MIBC, ~3% metastatic"
+  },
+  {
+   "front": "Bladder cancer N3 and M1?",
+   "back": "N3 common iliac nodes; beyond common iliac = M1"
+  },
+  {
+   "front": "Low-risk NMIBC definition?",
+   "back": "First, solitary, low-grade, <3 cm, no CIS"
+  },
+  {
+   "front": "High-risk NMIBC features?",
+   "back": "T1, high grade, CIS, or multiple large (>3 cm) low-grade Ta in age >70"
+  },
+  {
+   "front": "Low-risk NMIBC adjuvant?",
+   "back": "Single intravesical chemo (mitomycin C, epirubicin, gemcitabine) within 24 h of TURBT"
+  },
+  {
+   "front": "Intermediate/high-risk NMIBC adjuvant?",
+   "back": "Intravesical BCG weekly × 6 + maintenance"
+  },
+  {
+   "front": "BCG benefit in NMIBC?",
+   "back": "Recurrence 50% → 29%; progression ↓27%"
+  },
+  {
+   "front": "Rare serious BCG complication?",
+   "back": "Systemic inflammatory reaction mimicking disseminated BCG (<5%)"
+  },
+  {
+   "front": "NMIBC recurring <6 months after BCG?",
+   "back": "Radical cystectomy"
+  },
+  {
+   "front": "BCG-unresponsive NMIBC unfit for cystectomy?",
+   "back": "Pembrolizumab, nadofaragene firadenovec, intravesical chemo"
+  },
+  {
+   "front": "Criteria for bladder-sparing chemoradiation?",
+   "back": "No CIS, no hydronephrosis, maximal TURBT"
+  },
+  {
+   "front": "Ideal candidate for partial cystectomy?",
+   "back": "Solitary T2 tumor in the bladder dome"
+  },
+  {
+   "front": "Radical cystectomy in men vs women?",
+   "back": "Cystoprostatectomy vs anterior exenteration (+ pelvic nodes)"
+  },
+  {
+   "front": "Urinary diversion options after cystectomy?",
+   "back": "Ileal conduit, continent reservoir (Indiana pouch), orthotopic neobladder"
+  },
+  {
+   "front": "Long-term nutritional deficiency after urinary diversion?",
+   "back": "Vitamin B12"
+  },
+  {
+   "front": "Neoadjuvant therapy for MIBC?",
+   "back": "Cisplatin-based combination chemotherapy (5–10% OS gain)"
+  },
+  {
+   "front": "Cisplatin-ineligible MIBC?",
+   "back": "Proceed directly to cystectomy (non-cisplatin regimens inferior)"
+  },
+  {
+   "front": "Adjuvant immunotherapy after surgery for high-risk MIBC/UTUC?",
+   "back": "Nivolumab (~30% DFS improvement)"
+  },
+  {
+   "front": "Surgery for high-risk upper tract urothelial cancer?",
+   "back": "Nephroureterectomy with bladder cuff"
+  },
+  {
+   "front": "Adjuvant therapy after nephroureterectomy?",
+   "back": "Platinum chemotherapy (recurrence ↓55%) or nivolumab"
+  },
+  {
+   "front": "First-line metastatic urothelial carcinoma?",
+   "back": "Enfortumab vedotin + pembrolizumab (OS 31.5 vs 16.2 mo)"
+  },
+  {
+   "front": "Enfortumab vedotin target and payload?",
+   "back": "Nectin-4; MMAE"
+  },
+  {
+   "front": "Enfortumab vedotin toxicities?",
+   "back": "Dose-limiting neuropathy, serious skin reactions, hyperglycemia/new diabetes"
+  },
+  {
+   "front": "FGFR-altered metastatic urothelial cancer drug?",
+   "back": "Erdafitinib"
+  },
+  {
+   "front": "Erdafitinib toxicities?",
+   "back": "Hyperphosphatemia, nail dystrophy, central serous retinopathy (eye exams)"
+  },
+  {
+   "front": "Sacituzumab govitecan target and toxicity?",
+   "back": "Trop-2 (SN-38 payload); myelosuppression, severe diarrhea"
+  },
+  {
+   "front": "Avelumab role in urothelial cancer?",
+   "back": "Maintenance after response/stable disease on first-line platinum"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What is the leading risk factor for bladder cancer in the United States?",
+   "options": [
+    "Tobacco smoking",
+    "Arsenic in drinking water",
+    "Schistosomiasis",
+    "Pioglitazone use",
+    "Hair dye exposure"
+   ],
+   "answer": 0,
+   "explain": "Smoking is the overwhelming leading risk factor. 90% of new bladder cancers occur in current or former smokers. (B: Arsenic is a major contributor in developing countries.) (C: Schistosomiasis is linked to squamous bladder cancer in endemic regions.) (D: Long-term pioglitazone carries only a small risk.) (E: Hair dye exposure is only a suggested association.) Source: Ch 0091, Clinical epidemiology and risk factors"
+  },
+  {
+   "q": "A 67-year-old man who smoked for 40 years has two episodes of painless gross hematuria. Urinalysis shows no infection. What is the appropriate initial evaluation?",
+   "options": [
+    "Repeat urinalysis in 6 months",
+    "Cystoscopy, urine cytology, and CT urogram",
+    "Urine cytology alone",
+    "Empiric antibiotics and observation",
+    "PSA measurement and prostate biopsy"
+   ],
+   "answer": 1,
+   "explain": "Painless hematuria in men is almost always abnormal. Initial workup is cystoscopy plus urine cytology, with CT urogram to image the upper tracts. (A: Delay is inappropriate for painless hematuria.) (C: Cytology detects only ~50% of high-grade cancers.) (D: Antibiotics are only for a documented UTI, and persistent hematuria still needs workup.) (E: Does not evaluate the urothelium.) Source: Ch 0091, Clinical presentation and diagnostic workup"
+  },
+  {
+   "q": "A 45-year-old man who grew up in a region where schistosomiasis is endemic is diagnosed with bladder cancer. Which histology is most associated with this exposure?",
+   "options": [
+    "Small-cell carcinoma",
+    "Low-grade papillary urothelial carcinoma",
+    "Squamous cell carcinoma",
+    "Plasmacytoid urothelial carcinoma",
+    "Carcinosarcoma"
+   ],
+   "answer": 2,
+   "explain": "Chronic inflammation from schistosomiasis (or chronic indwelling catheters) is associated with squamous bladder cancer. (A: Small-cell carcinoma is not linked to schistosomiasis.) (B: Low-grade papillary tumors are FGFR3-driven urothelial cancers.) (D: Plasmacytoid is a urothelial variant with worse surgical outcomes, not linked to schistosomiasis.) (E: Not the histology associated with chronic inflammation.) Source: Ch 0091, Clinical epidemiology and risk factors"
+  },
+  {
+   "q": "A 52-year-old woman is diagnosed with urothelial carcinoma of the renal pelvis. Her father had colon cancer at age 46. Which hereditary syndrome should be tested for?",
+   "options": [
+    "BRCA1/2 hereditary breast-ovarian cancer",
+    "von Hippel-Lindau syndrome",
+    "Li-Fraumeni syndrome",
+    "Lynch syndrome",
+    "Familial adenomatous polyposis"
+   ],
+   "answer": 3,
+   "explain": "10–20% of renal pelvis and ureter urothelial cancers are Lynch-associated. Germline testing is recommended in UTUC diagnosed before age 60 or with a first-degree relative who had a Lynch cancer before age 50. (A: BRCA is not the syndrome linked to upper tract urothelial carcinoma.) (B: VHL causes clear cell RCC.) (C: Li-Fraumeni is not described in this setting.) (E: FAP is not the upper tract urothelial syndrome.) Source: Ch 0091, Molecular biology"
+  },
+  {
+   "q": "A 60-year-old man undergoes complete TURBT of a single 1.5-cm low-grade Ta bladder tumor with no carcinoma in situ. It is his first tumor. Which adjuvant measure reduces early recurrence?",
+   "options": [
+    "Radical cystectomy",
+    "Six weekly instillations of BCG with maintenance",
+    "Neoadjuvant cisplatin-based chemotherapy",
+    "Systemic pembrolizumab",
+    "A single intravesical chemotherapy instillation (e.g., mitomycin C) within 24 hours of TURBT"
+   ],
+   "answer": 4,
+   "explain": "In low-risk NMIBC, a single intravesical chemotherapy instillation within 24 hours of TURBT reduces early relapse by 12%. (A: Cystectomy is for BCG-unresponsive or muscle-invasive disease.) (B: BCG is for intermediate- and high-risk tumors.) (C: Neoadjuvant cisplatin is for MIBC.) (D: Pembrolizumab is for BCG-unresponsive patients who cannot have cystectomy.) Source: Ch 0091, Early-stage disease; Table 91-1"
+  },
+  {
+   "q": "TURBT in a 71-year-old woman shows a high-grade T1 urothelial carcinoma with no muscle invasion. Which management after TURBT is recommended?",
+   "options": [
+    "Induction intravesical BCG weekly for 6 weeks, followed by maintenance BCG",
+    "Observation with cystoscopy at 1 year",
+    "A single postoperative mitomycin C instillation only",
+    "Systemic enfortumab vedotin plus pembrolizumab",
+    "Pelvic external-beam radiation alone"
+   ],
+   "answer": 0,
+   "explain": "T1 and high grade are high-risk features. Six weekly BCG instillations, then maintenance, reduce recurrence (50% → 29%) and progression. (B: High-risk disease requires adjuvant therapy.) (C: A single chemotherapy instillation is for low-risk tumors.) (D: EV+P is for metastatic disease.) (E: Radiation alone is not the NMIBC standard.) Source: Ch 0091, Early-stage disease"
+  },
+  {
+   "q": "A 64-year-old man with high-grade NMIBC completed induction BCG. He has a recurrence of high-grade disease 4 months later and is otherwise fit. What is the recommended treatment?",
+   "options": [
+    "Repeat TURBT and observation",
+    "Radical cystectomy",
+    "Single-dose intravesical gemcitabine",
+    "Erdafitinib",
+    "Systemic platinum-based chemotherapy alone"
+   ],
+   "answer": 1,
+   "explain": "Relapse within 6 months of BCG carries a high risk of progression. Radical cystectomy is recommended. (A: Observation is inadequate given the risk of progression.) (C: Non-BCG intravesical agents are for patients unfit for or refusing cystectomy.) (D: Erdafitinib is for metastatic FGFR-altered disease.) (E: Systemic chemotherapy alone is not the standard for BCG-unresponsive NMIBC.) Source: Ch 0091, Early-stage disease"
+  },
+  {
+   "q": "A 66-year-old man with normal renal function and good performance status has a cT2N0M0 urothelial carcinoma of the bladder. Which approach offers a proven survival benefit over cystectomy alone?",
+   "options": [
+    "Adjuvant intravesical BCG",
+    "Neoadjuvant carboplatin-based chemotherapy",
+    "Neoadjuvant cisplatin-based combination chemotherapy, then radical cystectomy",
+    "Postoperative radiation therapy",
+    "Avelumab before surgery"
+   ],
+   "answer": 2,
+   "explain": "Neoadjuvant cisplatin-based combination chemotherapy gives a 5–10% absolute OS advantage over cystectomy alone. (A: BCG is for NMIBC.) (B: Non-cisplatin regimens are inferior; cisplatin-ineligible patients go straight to surgery.) (D: Not described as a survival-improving standard.) (E: Avelumab was studied as maintenance in metastatic disease.) Source: Ch 0091, Table 91-2"
+  },
+  {
+   "q": "A 70-year-old woman has newly diagnosed metastatic urothelial carcinoma with liver and bone metastases. Which first-line regimen is preferred?",
+   "options": [
+    "Gemcitabine plus carboplatin",
+    "Avelumab monotherapy",
+    "Sacituzumab govitecan",
+    "Enfortumab vedotin plus pembrolizumab",
+    "Erdafitinib"
+   ],
+   "answer": 3,
+   "explain": "Enfortumab vedotin plus pembrolizumab replaced platinum chemotherapy as preferred first-line therapy (median OS 31.5 vs 16.2 months). (A: Platinum chemotherapy is now second line after EV+P.) (B: Avelumab was used as maintenance after response to platinum.) (C: Sacituzumab is a third-line option.) (E: Erdafitinib is second line for FGFR-altered tumors.) Source: Ch 0091, Metastatic disease"
+  },
+  {
+   "q": "A patient with metastatic urothelial carcinoma and an activating FGFR3 alteration is starting erdafitinib. Which monitoring is specifically recommended because of this drug?",
+   "options": [
+    "Serial echocardiography",
+    "Pulmonary function testing",
+    "Audiometry",
+    "Bone densitometry",
+    "Ophthalmologic evaluation for central serous retinopathy"
+   ],
+   "answer": 4,
+   "explain": "Erdafitinib causes hyperphosphatemia, nail dystrophy and rare central serous retinopathy, so ophthalmologic evaluation is recommended. (A: Not specified for erdafitinib.) (B: Not specified for erdafitinib.) (C: Not specified for erdafitinib.) (D: Not specified for erdafitinib.) Source: Ch 0091, Metastatic disease — toxicities"
+  }
+ ]
+},
+{
  "id": "harrison-ch0092-benign-and-malignant-diseases-of-the-prostate",
  "name": "Benign and Malignant Diseases of the Prostate (Harrison Ch 92)",
  "blurb": "Step 2 CK review of Harrison's 22e Chapter 92: Benign and Malignant Diseases of the Prostate.",
@@ -25079,6 +25405,1188 @@ const HARRISON_TOPICS = [
    ],
    "answer": 1,
    "explain": "α-blockers relieve the dynamic component quickly. 5ARIs shrink the gland and prevent progression, retention and BPH surgery. The combination gives relief and prevention. (A: Surgery is second line after a trial of medical therapy.) (C: Treatment depends on symptoms, not gland size.) (D: Anticholinergics target overactive bladder symptoms.) (E: Cystoscopy and imaging are for hematuria, stones or prior urinary problems.) Source: Ch 0092, Benign Prostatic Hyperplasia; Table 92-2"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0093-testicular-cancer",
+ "name": "Testicular Cancer (Harrison Ch 93)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 93: Testicular Cancer.",
+ "chapter": "Oncology",
+ "flashcards": [
+  {
+   "front": "Most common malignancy in males aged 15–39?",
+   "back": "Testicular germ cell tumor"
+  },
+  {
+   "front": "Cure rate of testicular GCT?",
+   "back": "~95%"
+  },
+  {
+   "front": "Strongest testicular GCT risk factors?",
+   "back": "Prior testicular GCT, cryptorchidism, germ cell neoplasia in situ"
+  },
+  {
+   "front": "Contralateral GCT risk after testicular GCT?",
+   "back": "1–2% (usually metachronous)"
+  },
+  {
+   "front": "Cryptorchidism and testicular cancer risk?",
+   "back": "4–6-fold; orchidopexy before puberty lowers but doesn't eliminate; contralateral testis also at risk"
+  },
+  {
+   "front": "Characteristic cytogenetic marker of GCT?",
+   "back": "Isochromosome 12p, i(12p)"
+  },
+  {
+   "front": "Definition of seminoma for treatment purposes?",
+   "back": "100% seminoma; any mixed tumor treated as NSGCT"
+  },
+  {
+   "front": "Seminoma tumor markers?",
+   "back": "May secrete hCG; never AFP"
+  },
+  {
+   "front": "Seminoma with elevated AFP?",
+   "back": "Manage as nonseminomatous GCT"
+  },
+  {
+   "front": "Seminoma sensitivity?",
+   "back": "Exquisitely sensitive to chemotherapy and radiation"
+  },
+  {
+   "front": "Peak age seminoma vs NSGCT?",
+   "back": "Seminoma 4th decade; NSGCT 3rd decade"
+  },
+  {
+   "front": "Yolk sac tumor marker?",
+   "back": "AFP"
+  },
+  {
+   "front": "Choriocarcinoma marker?",
+   "back": "Very high hCG (aggressive)"
+  },
+  {
+   "front": "Embryonal carcinoma markers?",
+   "back": "AFP, hCG, both, or neither (most undifferentiated)"
+  },
+  {
+   "front": "GCT subtype resistant to chemotherapy?",
+   "back": "Teratoma — treated surgically"
+  },
+  {
+   "front": "Gynecomastia in testicular cancer?",
+   "back": "Elevated hCG"
+  },
+  {
+   "front": "Testicular mass imaging?",
+   "back": "Scrotal ultrasound of both testes (hypoechoic mass)"
+  },
+  {
+   "front": "Why never biopsy testis transscrotally?",
+   "back": "Scrotal violation seeds scrotum/inguinal nodes"
+  },
+  {
+   "front": "Testicular GCT serum markers?",
+   "back": "AFP, hCG, LDH (before and after orchiectomy)"
+  },
+  {
+   "front": "AFP vs hCG half-life?",
+   "back": "AFP 5–7 days; hCG 24–36 h"
+  },
+  {
+   "front": "False-positive AFP causes?",
+   "back": "Liver disease, hereditary persistence of AFP"
+  },
+  {
+   "front": "False-positive hCG causes?",
+   "back": "Hypogonadism, marijuana, assay interference"
+  },
+  {
+   "front": "Role of LDH in GCT?",
+   "back": "Nonspecific; risk classification in metastatic disease"
+  },
+  {
+   "front": "Initial treatment of suspected testicular GCT?",
+   "back": "Radical inguinal orchiectomy (testis + cord to internal ring)"
+  },
+  {
+   "front": "When can orchiectomy be deferred?",
+   "back": "Metastatic disease with certain diagnosis — chemo first"
+  },
+  {
+   "front": "Lymphatic landing zone of left vs right testis?",
+   "back": "Left: para-aortic below left renal vein; right: aortocaval below right renal vessels"
+  },
+  {
+   "front": "When are inguinal nodes involved in testicular cancer?",
+   "back": "After scrotal violation"
+  },
+  {
+   "front": "Most common hematogenous metastasis site in GCT?",
+   "back": "Lung"
+  },
+  {
+   "front": "Testicular GCT staging imaging?",
+   "back": "CT abdomen/pelvis + CXR; chest CT if RP nodes or lung nodules"
+  },
+  {
+   "front": "Testicular cancer stage I/II/III?",
+   "back": "I testis; II retroperitoneal nodes; III beyond retroperitoneum/distant"
+  },
+  {
+   "front": "Stage I seminoma management?",
+   "back": "Active surveillance (most common); alt carboplatin ×1–2 or para-aortic RT"
+  },
+  {
+   "front": "Why is adjuvant RT for stage I seminoma rarely used?",
+   "back": "Late radiation-induced secondary malignancies"
+  },
+  {
+   "front": "Stage IS GCT?",
+   "back": "Persistently elevated/rising markers after orchiectomy → cisplatin chemo"
+  },
+  {
+   "front": "High-risk feature in stage I NSGCT?",
+   "back": "Lymphovascular invasion (or cord/scrotal invasion): relapse ≥50% vs ~20%"
+  },
+  {
+   "front": "Stage I NSGCT options?",
+   "back": "Surveillance; BEP ×1; nerve-sparing RPLND"
+  },
+  {
+   "front": "RPLND complication?",
+   "back": "Retrograde ejaculation (nerve injury)"
+  },
+  {
+   "front": "Stage IIA seminoma treatment?",
+   "back": "Dogleg RT (para-aortic + ipsilateral iliac) or chemo"
+  },
+  {
+   "front": "Stage IIC seminoma or IIB/IIC NSGCT treatment?",
+   "back": "Cisplatin-based chemotherapy"
+  },
+  {
+   "front": "IGCCC good-risk NSGCT?",
+   "back": "Gonadal/RP primary, no NPVM, AFP <1000, hCG <5000, LDH <1.5× ULN"
+  },
+  {
+   "front": "IGCCC poor-risk NSGCT?",
+   "back": "Mediastinal primary, NPVM, AFP >10,000, hCG >50,000, or LDH >10× ULN"
+  },
+  {
+   "front": "Intermediate-risk seminoma criterion?",
+   "back": "Nonpulmonary visceral metastases (no poor-risk seminoma)"
+  },
+  {
+   "front": "Good-risk metastatic GCT chemotherapy?",
+   "back": "BEP ×3 or EP ×4"
+  },
+  {
+   "front": "Intermediate/poor-risk GCT chemotherapy?",
+   "back": "BEP ×4 or VIP ×4"
+  },
+  {
+   "front": "Bleomycin lung toxicity risk factors?",
+   "back": "Age >40, renal failure, smoking, cumulative dose"
+  },
+  {
+   "front": "Cisplatin toxicities?",
+   "back": "Nephrotoxicity, ototoxicity, neuropathy"
+  },
+  {
+   "front": "Fertility measure before GCT chemotherapy?",
+   "back": "Sperm banking"
+  },
+  {
+   "front": "Residual NSGCT mass after chemo with normal markers?",
+   "back": "Resect (50% necrosis, 40% teratoma, 10% viable)"
+  },
+  {
+   "front": "Residual seminoma mass after chemo?",
+   "back": "≤3 cm observe; >3 cm FDG-PET"
+  },
+  {
+   "front": "Growing teratoma syndrome?",
+   "back": "Enlarging (cystic) masses despite normalized markers → surgery"
+  },
+  {
+   "front": "Late relapse GCT?",
+   "back": "After 2 years; usually NSGCT with AFP, chemoresistant → salvage surgery"
+  },
+  {
+   "front": "Salvage regimens in relapsed GCT?",
+   "back": "TIP or high-dose carboplatin/etoposide with stem cell rescue"
+  },
+  {
+   "front": "Mediastinal NSGCT associations?",
+   "back": "Poor risk; Klinefelter syndrome; hematologic disorders incl. AML"
+  },
+  {
+   "front": "Most common testicular tumor in men >50?",
+   "back": "Non-Hodgkin lymphoma"
+  },
+  {
+   "front": "Late effects of cisplatin in GCT survivors?",
+   "back": "Hypertension, hyperlipidemia, metabolic syndrome, cardiovascular events"
+  },
+  {
+   "front": "High cumulative etoposide late effect?",
+   "back": "AML (1–2%), 2–3 years, 11q23 translocation"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 27-year-old man has a firm, painless mass in his right testis. What is the next diagnostic step?",
+   "options": [
+    "Scrotal ultrasound of both testes",
+    "Transscrotal fine-needle aspiration of the mass",
+    "Transscrotal core biopsy",
+    "PET-CT",
+    "Two weeks of antibiotics, then reassess, regardless of symptoms"
+   ],
+   "answer": 0,
+   "explain": "A firm testicular mass needs a scrotal ultrasound that includes both testes. A solid mass is malignant until proven otherwise. (B: Transscrotal aspiration must never be done (risk of scrotal and inguinal seeding).) (C: Transscrotal biopsy is contraindicated for the same reason.) (D: PET has little role in the initial evaluation.) (E: An antibiotic trial applies to suspected epididymitis or orchitis, not to a painless firm mass.) Source: Ch 0093, Diagnostic testing"
+  },
+  {
+   "q": "A 33-year-old man's orchiectomy specimen is reported as pure seminoma, but his serum AFP is clearly elevated (no liver disease). How should he be managed?",
+   "options": [
+    "As pure seminoma, with standard seminoma surveillance",
+    "As a nonseminomatous germ cell tumor",
+    "As hereditary persistence of AFP, requiring no change",
+    "With repeat orchiectomy of the contralateral testis",
+    "With radiation therapy as for seminoma"
+   ],
+   "answer": 1,
+   "explain": "Seminomas never secrete AFP. A seminoma with raised AFP is approached as a nonseminomatous GCT. (A: Raised AFP excludes management as pure seminoma.) (C: Hereditary persistence gives only mildly raised baseline AFP; it is not the default explanation.) (D: Not indicated.) (E: Radiation is a seminoma-specific option.) Source: Ch 0093, Serum tumor markers"
+  },
+  {
+   "q": "A 24-year-old man has a solid hypoechoic testicular mass on ultrasound and elevated hCG. There is no evidence of metastatic disease. What is the initial treatment?",
+   "options": [
+    "Testis-sparing enucleation through a scrotal incision",
+    "Transscrotal biopsy followed by chemotherapy",
+    "Radical inguinal orchiectomy",
+    "Primary cisplatin-based chemotherapy",
+    "Retroperitoneal lymph node dissection first"
+   ],
+   "answer": 2,
+   "explain": "Radical inguinal orchiectomy (testis plus spermatic cord to the internal ring) is the initial treatment and gives the diagnosis. (A: The gold standard is radical inguinal orchiectomy; scrotal approaches risk seeding.) (B: Transscrotal biopsy must never be done.) (D: Chemotherapy before orchiectomy is reserved for metastatic disease when the diagnosis is certain.) (E: RPLND is not the initial step.) Source: Ch 0093, Inguinal orchiectomy"
+  },
+  {
+   "q": "A left-sided testicular germ cell tumor first spreads to which lymph node region?",
+   "options": [
+    "Left inguinal nodes",
+    "Left supraclavicular nodes",
+    "Aortocaval nodes below the right renal vessels",
+    "Left para-aortic nodes below the left renal vein",
+    "Mediastinal nodes"
+   ],
+   "answer": 3,
+   "explain": "Left-sided tumors spread first to the left para-aortic nodes below the left renal vessels. (A: Inguinal nodes are involved only after scrotal violation.) (B: Supraclavicular nodes are a later site.) (C: Aortocaval nodes are the landing zone for right-sided tumors.) (E: Mediastinal nodes are involved later.) Source: Ch 0093, Staging"
+  },
+  {
+   "q": "A 36-year-old man has had an orchiectomy for a pure seminoma confined to the testis. Markers are normal and CT of the chest, abdomen and pelvis is negative. Which postoperative approach is most commonly chosen?",
+   "options": [
+    "Para-aortic radiation therapy",
+    "BEP ×3 cycles",
+    "Retroperitoneal lymph node dissection",
+    "EP ×4 cycles",
+    "Active surveillance with interval examination and CT of the abdomen"
+   ],
+   "answer": 4,
+   "explain": "Active surveillance is the most common approach in stage I seminoma. The ~15% who relapse are nearly all cured. (A: Radiation is rarely used now because of late secondary cancers.) (B: BEP ×3 is for metastatic or stage IS disease.) (C: RPLND is not standard in stage I seminoma.) (D: EP ×4 is for metastatic disease.) Source: Ch 0093, Stage I seminoma"
+  },
+  {
+   "q": "A 22-year-old man has an orchiectomy for a nonseminomatous germ cell tumor. CT shows no metastases, but his AFP continues to rise on serial measurements after surgery. What is the stage, and what is the treatment?",
+   "options": [
+    "Stage IS; cisplatin-based chemotherapy",
+    "Stage IA; active surveillance",
+    "Stage IB; single-cycle carboplatin",
+    "Stage IIA; dogleg radiation",
+    "Stage IA; nerve-sparing RPLND only"
+   ],
+   "answer": 0,
+   "explain": "Persistently raised or rising markers after orchiectomy define stage IS, which is treated with cisplatin-based chemotherapy. (B: Stage I requires markers to normalize after orchiectomy.) (C: Carboplatin is an option in stage I seminoma.) (D: Dogleg radiation is for stage IIA seminoma.) (E: Rising markers indicate systemic disease that needs chemotherapy.) Source: Ch 0093, Stage I nonseminomatous GCTs"
+  },
+  {
+   "q": "A 45-year-old man who smokes has metastatic nonseminomatous GCT with lung metastases only, AFP 600 ng/mL, hCG 2000 mIU/mL and LDH 1.2× ULN. Which chemotherapy regimen is most appropriate?",
+   "options": [
+    "BEP ×4 cycles",
+    "EP ×4 cycles",
+    "VIP ×4 cycles",
+    "TIP followed by high-dose chemotherapy",
+    "Carboplatin monotherapy ×2 cycles"
+   ],
+   "answer": 1,
+   "explain": "This is good-risk disease (AFP <1000, hCG <5000, LDH <1.5× ULN, no nonpulmonary visceral metastases). Options are BEP ×3 or EP ×4. Age >40 and smoking raise the risk of bleomycin lung toxicity, so EP ×4 is preferred. (A: BEP ×4 is for intermediate- or poor-risk disease and includes bleomycin.) (C: VIP ×4 is for intermediate- or poor-risk disease.) (D: TIP and high-dose chemotherapy are salvage regimens.) (E: Carboplatin is for stage I seminoma.) Source: Ch 0093, Chemotherapy; Table 93-1"
+  },
+  {
+   "q": "After BEP chemotherapy for metastatic nonseminomatous GCT, a patient's markers normalize, but a 4-cm retroperitoneal mass remains. What is the appropriate next step?",
+   "options": [
+    "Observation, since markers are normal",
+    "FDG-PET to decide on surgery",
+    "Postchemotherapy retroperitoneal lymph node dissection",
+    "Two more cycles of BEP",
+    "Radiation to the residual mass"
+   ],
+   "answer": 2,
+   "explain": "NSGCT residual masses contain teratoma in ~40% and viable tumor in ~10%, and imaging cannot tell these apart. All residual disease is resected. (A: A significant residual NSGCT mass needs resection; observation applies only to nodes ≤1 cm.) (B: The PET strategy is for residual seminoma masses >3 cm.) (D: Extra chemotherapy is considered only if viable GCT is found at surgery.) (E: Teratoma is chemotherapy-resistant and is treated surgically.) Source: Ch 0093, Postchemotherapy surgery"
+  },
+  {
+   "q": "A 21-year-old man has a large anterior mediastinal mass and a markedly elevated AFP. A normal scrotal ultrasound excludes a testicular primary, and biopsy confirms a nonseminomatous GCT. Which genetic condition is associated with an increased risk of this tumor?",
+   "options": [
+    "Down syndrome",
+    "Turner syndrome",
+    "Lynch syndrome",
+    "Klinefelter syndrome",
+    "Neurofibromatosis type 1"
+   ],
+   "answer": 3,
+   "explain": "Klinefelter syndrome is associated with mediastinal nonseminomatous GCTs. (A: Not the association described.) (B: Turner syndrome occurs in females.) (C: Lynch syndrome is linked to upper urinary tract and GI cancers.) (E: Not the association described.) Source: Ch 0093, Extragonadal germ cell tumors"
+  },
+  {
+   "q": "A survivor of testicular cancer received standard BEP, relapsed, and then received high-dose carboplatin/etoposide with stem cell rescue. Two years later he develops pancytopenia. Which treatment-related complication is most likely?",
+   "options": [
+    "Bleomycin-induced pulmonary fibrosis",
+    "Cisplatin nephrotoxicity",
+    "Radiation-induced sarcoma",
+    "Growing teratoma syndrome",
+    "Etoposide-related acute myeloid leukemia with 11q23 translocation"
+   ],
+   "answer": 4,
+   "explain": "High cumulative etoposide doses (standard plus salvage high-dose therapy) carry a 1–2% risk of AML, typically 2–3 years later, with an 11q23 translocation. (A: Bleomycin causes pneumonitis, not pancytopenia.) (B: Nephrotoxicity does not explain pancytopenia.) (C: He did not receive radiation.) (D: Growing teratoma syndrome presents as enlarging masses.) Source: Ch 0093, Survivorship and late effects"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0094-gynecologic-malignancies",
+ "name": "Gynecologic Malignancies (Harrison Ch 94)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 94: Gynecologic Malignancies.",
+ "chapter": "Oncology",
+ "flashcards": [
+  {
+   "front": "Most common malignant epithelial ovarian subtype?",
+   "back": "High-grade serous (60–70%)"
+  },
+  {
+   "front": "Likely origin of most high-grade serous ovarian cancers?",
+   "back": "Fallopian tube epithelium"
+  },
+  {
+   "front": "Krukenberg tumor?",
+   "back": "Bilateral ovarian metastases from mucin-secreting GI cancer (e.g., stomach)"
+  },
+  {
+   "front": "Ovarian cancer risk factors?",
+   "back": "Nulliparity, obesity, infertility treatment, (talc, HRT)"
+  },
+  {
+   "front": "Ovarian cancer protective factors?",
+   "back": "Oral contraceptives, multiparity, tubal ligation, breast-feeding, aspirin"
+  },
+  {
+   "front": "Type 2 ovarian cancer genetics?",
+   "back": "TP53 loss (95%) + BRCA1/2 dysfunction"
+  },
+  {
+   "front": "BRCA1 vs BRCA2 lifetime ovarian cancer risk?",
+   "back": "BRCA1 39–63% (40s–50s); BRCA2 16.5–27% (50s–60s)"
+  },
+  {
+   "front": "Non-ovarian cancers with BRCA2?",
+   "back": "Male breast, pancreatic, prostate"
+  },
+  {
+   "front": "Who gets germline BRCA testing in ovarian cancer?",
+   "back": "All women with epithelial ovarian cancer"
+  },
+  {
+   "front": "Risk-reducing surgery for BRCA carriers?",
+   "back": "Salpingo-oophorectomy after childbearing, ideally before 40 (also ↓breast cancer ~50%)"
+  },
+  {
+   "front": "Ovarian cancer screening recommendation?",
+   "back": "Not recommended outside trials (even BRCA carriers)"
+  },
+  {
+   "front": "Typical ovarian cancer symptoms?",
+   "back": "Bloating, early satiety, pelvic discomfort; increasing girth from ascites"
+  },
+  {
+   "front": "Tumor marker for ovarian cancer?",
+   "back": "CA-125 (MUC16) — elevated but not specific"
+  },
+  {
+   "front": "Most common stage at ovarian cancer presentation?",
+   "back": "Stage III (~70%), especially IIIC"
+  },
+  {
+   "front": "Why no needle biopsy of adnexal mass?",
+   "back": "Risk of peritoneal seeding"
+  },
+  {
+   "front": "Initial management of suspected ovarian cancer?",
+   "back": "Surgery by gynecologic oncologist (diagnosis + staging/debulking)"
+  },
+  {
+   "front": "Target of ovarian cytoreductive surgery?",
+   "back": "R0 — no visible residual disease (optimal ≤1 cm)"
+  },
+  {
+   "front": "When to use neoadjuvant chemo + interval debulking in ovarian cancer?",
+   "back": "When large unresectable residual disease is anticipated"
+  },
+  {
+   "front": "Primary chemotherapy for epithelial ovarian cancer?",
+   "back": "Carboplatin + paclitaxel"
+  },
+  {
+   "front": "Maintenance for HRD/BRCA ovarian cancer after chemo response?",
+   "back": "PARP inhibitor (olaparib, niraparib, rucaparib)"
+  },
+  {
+   "front": "First sign of ovarian cancer relapse?",
+   "back": "Rising CA-125"
+  },
+  {
+   "front": "Platinum-sensitive recurrent ovarian cancer?",
+   "back": "Repeat platinum doublet"
+  },
+  {
+   "front": "Platinum-resistant ovarian cancer definition and therapy?",
+   "back": "Recurrence <6 mo after platinum; single agent ± bevacizumab, mirvetuximab"
+  },
+  {
+   "front": "Borderline ovarian tumors?",
+   "back": "Age 30–50, BRAF/KRAS, indolent (~98% 10-yr survival); surgery"
+  },
+  {
+   "front": "Granulosa cell tumor presentation?",
+   "back": "Estrogen: precocious puberty, postmenopausal bleeding; synchronous endometrial/breast cancer"
+  },
+  {
+   "front": "Sertoli-Leydig tumor presentation?",
+   "back": "Hirsutism, virilization (androgens)"
+  },
+  {
+   "front": "Meigs syndrome?",
+   "back": "Ovarian fibroma + ascites + hydrothorax"
+  },
+  {
+   "front": "Stromal tumor treatment?",
+   "back": "Complete resection; no adjuvant chemotherapy"
+  },
+  {
+   "front": "Most common ovarian germ cell tumor?",
+   "back": "Mature teratoma (dermoid cyst); can transform to SCC in older women"
+  },
+  {
+   "front": "Ovarian germ cell tumor surgery?",
+   "back": "Fertility-sparing unilateral salpingo-oophorectomy + node sampling"
+  },
+  {
+   "front": "Ovarian germ cell tumor often bilateral?",
+   "back": "Dysgerminoma (10–15%)"
+  },
+  {
+   "front": "Advanced malignant ovarian germ cell tumor chemo?",
+   "back": "BEP"
+  },
+  {
+   "front": "Dysgerminoma counterpart and preferred treatment?",
+   "back": "Seminoma; BEP (radiation causes infertility)"
+  },
+  {
+   "front": "High-risk HPV types?",
+   "back": "16, 18 (most common); 31, 33, 35, 52, 58"
+  },
+  {
+   "front": "Cervical cancer risk factors?",
+   "back": "Many partners, early intercourse, STIs, smoking, HIV with low CD4"
+  },
+  {
+   "front": "Most common cervical cancer histology?",
+   "back": "Squamous cell (~80%); adenocarcinoma can be missed on Pap"
+  },
+  {
+   "front": "HPV testing vs cytology tradeoff?",
+   "back": "More sensitive but detects transient infections"
+  },
+  {
+   "front": "Gardasil-9 recommended ages and schedule?",
+   "back": "9–45 years; 0, 2, 6 months"
+  },
+  {
+   "front": "Screening after HPV vaccination?",
+   "back": "Continue standard screening"
+  },
+  {
+   "front": "Cervical cancer symptoms?",
+   "back": "Postcoital/intermenstrual bleeding, foul discharge; advanced: pelvic pain, hydronephrosis, leg DVT"
+  },
+  {
+   "front": "How is cervical cancer staged?",
+   "back": "Clinical exam (imaging guides treatment; MRI for parametrial extension)"
+  },
+  {
+   "front": "Cervical cancer stage III?",
+   "back": "Lower third of vagina, pelvic sidewall, or hydronephrosis"
+  },
+  {
+   "front": "Small stage I cervical cancer surgery?",
+   "back": "Open radical hysterectomy (minimally invasive inferior); trachelectomy for fertility"
+  },
+  {
+   "front": "Large stage I (≥4 cm) or stage II–IV cervical cancer?",
+   "back": "Radiation + concurrent cisplatin-based chemo with PD-1 blockade"
+  },
+  {
+   "front": "Most common gynecologic malignancy in US?",
+   "back": "Endometrioid endometrial cancer"
+  },
+  {
+   "front": "Main risk factor for endometrial cancer?",
+   "back": "Unopposed estrogen (obesity, estrogen-only HRT, granulosa tumor, tamoxifen)"
+  },
+  {
+   "front": "Lynch syndrome endometrial cancer risk?",
+   "back": "~4%/year in middle age (~200-fold)"
+  },
+  {
+   "front": "Endometrial cancer presentation and diagnosis?",
+   "back": "Postmenopausal bleeding; endometrial biopsy"
+  },
+  {
+   "front": "Endometrial cancer surgery?",
+   "back": "Hysterectomy + BSO with sentinel node biopsy"
+  },
+  {
+   "front": "Adjuvant for high-grade or deeply invasive stage I endometrial cancer?",
+   "back": "Vaginal brachytherapy"
+  },
+  {
+   "front": "Molecular test for every endometrial cancer?",
+   "back": "MSI/mismatch repair (dMMR → PD-1 inhibitor)"
+  },
+  {
+   "front": "Hormonal therapy for low-grade metastatic endometrial cancer?",
+   "back": "Progestins or tamoxifen"
+  },
+  {
+   "front": "Stage III–IV endometrial cancer treatment?",
+   "back": "Carboplatin + paclitaxel + immune checkpoint inhibitor"
+  },
+  {
+   "front": "Second-line endometrial cancer (even MSS)?",
+   "back": "Lenvatinib + pembrolizumab"
+  },
+  {
+   "front": "Complete vs partial mole genetics?",
+   "back": "Complete: diploid, all paternal, no fetus; partial: triploid, 2/3 paternal, fetal parts"
+  },
+  {
+   "front": "Molar pregnancy risk factor?",
+   "back": "Extremes of maternal age (<16 or >50)"
+  },
+  {
+   "front": "Complications of very high β-hCG in molar pregnancy?",
+   "back": "Hyperthyroidism, preeclampsia/eclampsia"
+  },
+  {
+   "front": "Post-molar evacuation follow-up?",
+   "back": "Serial β-hCG; plateau/rise (15–25%) = persistent GTD → treat"
+  },
+  {
+   "front": "Low-risk GTN treatment?",
+   "back": "Single-agent methotrexate or dactinomycin (~90% cure)"
+  },
+  {
+   "front": "High-risk GTN features and treatment?",
+   "back": "Very high hCG, ≥4 mo after pregnancy, brain/liver mets, failed MTX → EMA-CO"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Which factor is protective against epithelial ovarian cancer?",
+   "options": [
+    "Oral contraceptive use",
+    "Nulliparity",
+    "Obesity",
+    "Infertility treatment",
+    "Hormone replacement therapy"
+   ],
+   "answer": 0,
+   "explain": "Oral contraceptives, multiparity, tubal ligation, aspirin and breast-feeding are protective. (B: Nulliparity increases risk.) (C: Obesity increases risk.) (D: Infertility treatment increases risk.) (E: HRT possibly increases risk.) Source: Ch 0094, Ovarian cancer — Epidemiology"
+  },
+  {
+   "q": "A 35-year-old woman with a germline BRCA1 mutation has completed childbearing. Which intervention most effectively lowers her ovarian cancer risk?",
+   "options": [
+    "Annual CA-125 and transvaginal ultrasound screening",
+    "Risk-reducing salpingo-oophorectomy, ideally before age 40",
+    "Tamoxifen chemoprevention",
+    "Hysterectomy alone",
+    "Delaying surgery until menopause"
+   ],
+   "answer": 1,
+   "explain": "Prophylactic salpingo-oophorectomy after childbearing, ideally before 40, is highly protective. It also lowers breast cancer risk by ~50%. (A: Screening has not reduced mortality, even in BRCA families.) (C: Tamoxifen is not described as ovarian cancer prevention.) (D: Hysterectomy alone leaves the tubes and ovaries in place.) (E: BRCA1 cancers occur in the 40s–50s, so delay risks cancer.) Source: Ch 0094, Genetics and pathogenesis"
+  },
+  {
+   "q": "In which patients is germline BRCA1/2 testing recommended?",
+   "options": [
+    "Only women with ovarian cancer diagnosed before age 40",
+    "Only women with a family history of breast cancer",
+    "All women with epithelial ovarian cancer",
+    "Only women of Ashkenazi Jewish ancestry",
+    "Only women with mucinous ovarian tumors"
+   ],
+   "answer": 2,
+   "explain": "Germline BRCA1/2 testing is recommended for all incident epithelial ovarian cancers, to identify at-risk relatives. (A: Testing is not limited by age.) (B: Testing is not limited to women with a family history.) (D: Testing is not limited by ancestry.) (E: Testing applies to all epithelial ovarian cancers.) Source: Ch 0094, Genetics and pathogenesis"
+  },
+  {
+   "q": "A 62-year-old woman has bloating, early satiety, a complex 8-cm adnexal mass, ascites, and an elevated CA-125. What is the preferred next step?",
+   "options": [
+    "CT-guided needle biopsy of the adnexal mass",
+    "Paracentesis followed by observation",
+    "PET scan to confirm malignancy",
+    "Surgical evaluation by a gynecologic oncologist",
+    "Serial CA-125 in 3 months"
+   ],
+   "answer": 3,
+   "explain": "Surgery by a skilled gynecologic oncologist is the preferred initial diagnostic and therapeutic step. (A: Needle biopsy of an adnexal mass is contraindicated (peritoneal contamination).) (B: Paracentesis followed by observation delays definitive management.) (C: PET is generally not required.) (E: Delay is inappropriate.) Source: Ch 0094, Treatment: ovarian cancer"
+  },
+  {
+   "q": "What is the target outcome of primary cytoreductive surgery for advanced ovarian cancer?",
+   "options": [
+    "Removal of the involved ovary only",
+    "Residual disease <2 cm",
+    "Full pelvic and para-aortic lymphadenectomy",
+    "Biopsy only, followed by chemotherapy",
+    "No visible residual cancer (R0 resection)"
+   ],
+   "answer": 4,
+   "explain": "The target is always R0 (no visible residual disease). Median survival exceeds 60 months, versus 28–42 months with macroscopic residual disease. (A: Full staging includes hysterectomy, removal of both adnexa, omentectomy and biopsies.) (B: \"Optimal\" means ≤1 cm residual, which is still inferior to R0.) (C: Full lymphadenectomy adds little over sampling.) (D: Surgery is the preferred initial step unless debulking is not feasible.) Source: Ch 0094, Treatment: ovarian cancer"
+  },
+  {
+   "q": "After optimal debulking of a stage IIIC high-grade serous ovarian cancer, what is the standard primary chemotherapy?",
+   "options": [
+    "Carboplatin plus paclitaxel",
+    "BEP (bleomycin, etoposide, cisplatin)",
+    "Single-agent topotecan",
+    "Pembrolizumab monotherapy",
+    "Docetaxel plus gemcitabine"
+   ],
+   "answer": 0,
+   "explain": "Primary chemotherapy is carboplatin plus paclitaxel. (B: BEP is for ovarian germ cell tumors.) (C: Topotecan is used in recurrent, platinum-resistant disease.) (D: Immunotherapy has not improved primary chemotherapy.) (E: Docetaxel-gemcitabine is used for leiomyosarcoma.) Source: Ch 0094, Treatment: ovarian cancer"
+  },
+  {
+   "q": "A 54-year-old woman with a germline BRCA2 mutation has a complete response after surgery and carboplatin-paclitaxel for stage III ovarian cancer. Which maintenance therapy improves outcomes?",
+   "options": [
+    "Tamoxifen",
+    "A PARP inhibitor such as olaparib or niraparib",
+    "Single-agent liposomal doxorubicin",
+    "Whole-abdominal radiation",
+    "Secondary cytoreductive surgery"
+   ],
+   "answer": 1,
+   "explain": "In homologous recombination–deficient (e.g., BRCA) cancers, PARP inhibitor consolidation after chemotherapy delays recurrence and improves survival. (A: Not the described maintenance.) (C: Liposomal doxorubicin is a recurrence option.) (D: Not described.) (E: Secondary surgery does not extend survival.) Source: Ch 0094, Treatment: ovarian cancer"
+  },
+  {
+   "q": "A 58-year-old woman has a solid unilateral ovarian mass, ascites, and a right pleural effusion. All resolve after resection of what proves to be a benign ovarian fibroma. What is this syndrome called?",
+   "options": [
+    "Krukenberg syndrome",
+    "Peutz-Jeghers syndrome",
+    "Meigs syndrome",
+    "Lynch syndrome",
+    "Ollier disease"
+   ],
+   "answer": 2,
+   "explain": "Fibroma with ascites and hydrothorax is Meigs syndrome. (A: Krukenberg tumors are bilateral GI metastases to the ovary.) (B: Peutz-Jeghers predisposes to sex cord tumors.) (D: Lynch causes endometrial and ovarian carcinoma.) (E: Ollier disease is associated with juvenile granulosa cell tumors.) Source: Ch 0094, Stromal tumors"
+  },
+  {
+   "q": "A 19-year-old woman has a unilateral ovarian dysgerminoma with para-aortic node involvement. She wishes to preserve fertility. What is the recommended treatment after fertility-sparing surgery?",
+   "options": [
+    "Pelvic and para-aortic radiation",
+    "Carboplatin plus paclitaxel",
+    "Observation only",
+    "BEP chemotherapy",
+    "Total hysterectomy and bilateral salpingo-oophorectomy"
+   ],
+   "answer": 3,
+   "explain": "Dysgerminoma (the ovarian counterpart of seminoma) is radiosensitive, but radiation causes infertility. BEP is as effective and preserves fertility. (A: Radiation causes infertility.) (B: Carboplatin-paclitaxel is for epithelial or recurrent stromal tumors.) (C: Node-positive disease needs treatment.) (E: Not fertility-sparing; unilateral surgery is standard.) Source: Ch 0094, Germ cell tumors of the ovary"
+  },
+  {
+   "q": "A 24-year-old woman completed the Gardasil-9 series at age 12. She asks whether she still needs cervical cancer screening. What is the correct advice?",
+   "options": [
+    "No further screening is needed after vaccination",
+    "Screening only if she develops postcoital bleeding",
+    "Screening only after age 45",
+    "HPV testing once, and stop screening if negative",
+    "Continue standard cervical screening, as vaccinated women remain at risk"
+   ],
+   "answer": 4,
+   "explain": "Vaccinated women are still at risk for HPV infection and still benefit from standard Pap smear screening. (A: Vaccination does not replace screening.) (B: Early cervical cancer is asymptomatic, so screening cannot wait for symptoms.) (C: Not a recommended schedule.) (D: Not a recommended strategy.) Source: Ch 0094, HPV infection and prevention"
+  },
+  {
+   "q": "A 44-year-old woman has a 5-cm cervical squamous cell carcinoma that extends into the parametrium but not to the pelvic sidewall (stage II). What is the recommended treatment?",
+   "options": [
+    "Radiation with concurrent cisplatin-based chemotherapy (with PD-1 blockade)",
+    "Minimally invasive radical hysterectomy",
+    "Radical trachelectomy",
+    "Palliative tisotumab vedotin",
+    "Observation with repeat Pap smears"
+   ],
+   "answer": 0,
+   "explain": "Large stage I (≥4 cm) and stage II–IV cervical cancers are treated with radiation plus concurrent cisplatin-based chemotherapy with PD-1 blockade (cure 40–80%). (B: Minimally invasive surgery has inferior outcomes, and surgery is for small stage I tumors.) (C: Trachelectomy is for small stage I tumors in women wishing to preserve fertility.) (D: Tisotumab vedotin is palliative for metastatic disease.) (E: Invasive cancer requires treatment.) Source: Ch 0094, Diagnosis of cervical cancer"
+  },
+  {
+   "q": "A 63-year-old obese woman has 2 weeks of postmenopausal vaginal bleeding. What is the diagnostic test of choice?",
+   "options": [
+    "Pap smear",
+    "Endometrial biopsy",
+    "Serum CA-125",
+    "PET-CT",
+    "Colposcopy with cervical biopsy"
+   ],
+   "answer": 1,
+   "explain": "Uterine cancer usually presents with postmenopausal bleeding, and diagnosis is by endometrial biopsy. (A: A Pap smear samples the cervix.) (C: CA-125 is used for ovarian cancer.) (D: Not the diagnostic test.) (E: Evaluates the cervix, not the endometrium.) Source: Ch 0094, Uterine cancer — Clinical presentation"
+  },
+  {
+   "q": "Uterine evacuation is performed for a molar pregnancy with no fetal tissue and marked hydropic villi. What is the expected karyotype?",
+   "options": [
+    "69,XXY, with two-thirds paternal genetic material",
+    "47,XXY, mixed parental origin",
+    "46,XX, entirely paternal in origin",
+    "46,XX, entirely maternal in origin",
+    "45,X"
+   ],
+   "answer": 2,
+   "explain": "Complete moles are diploid with all genetic material from the father: a single sperm fertilizes an enucleate egg and duplicates. There is no fetal development. (A: Triploid with 2/3 paternal material describes a partial mole.) (B: Not the karyotype of a mole.) (D: Moles have paternal, not maternal, genetic material.) (E: Not the karyotype of a mole.) Source: Ch 0094, Gestational trophoblastic tumors — Risk factors"
+  },
+  {
+   "q": "Eight weeks after evacuation of a complete mole, a 28-year-old woman's β-hCG is rising. Imaging shows no metastases, and she has no high-risk features. What is the appropriate treatment?",
+   "options": [
+    "Observation until β-hCG plateaus",
+    "Immediate hysterectomy",
+    "EMA-CO multiagent chemotherapy",
+    "Single-agent methotrexate or dactinomycin",
+    "Cisplatin plus etoposide alternating with EMA"
+   ],
+   "answer": 3,
+   "explain": "A rising β-hCG after evacuation means persistent GTD. Low-risk disease is cured in ~90% with single-agent methotrexate or dactinomycin. (A: A rising β-hCG requires therapy.) (B: Surgery is for chemotherapy-resistant uterine disease or hemorrhage.) (C: EMA-CO is for high-risk disease.) (E: Reserved for the highest-risk patients.) Source: Ch 0094, Treatment: invasive trophoblastic disease"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0095-primary-and-metastatic-tumors-of-the-nervous-system",
+ "name": "Primary and Metastatic Tumors of the Nervous System (Harrison Ch 95)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 95: Primary and Metastatic Tumors of the Nervous System.",
+ "chapter": "Oncology",
+ "flashcards": [
+  {
+   "front": "Most common primary brain tumor?",
+   "back": "Meningioma"
+  },
+  {
+   "front": "Brain metastases vs primary brain tumors frequency?",
+   "back": "Metastases 3× more common than all primaries combined"
+  },
+  {
+   "front": "Presenting symptom in up to 90% of low-grade gliomas?",
+   "back": "Seizures"
+  },
+  {
+   "front": "Preferred imaging for suspected brain tumor?",
+   "back": "Gadolinium-enhanced MRI"
+  },
+  {
+   "front": "Imaging features of malignant brain tumor?",
+   "back": "Enhancement, central necrosis, surrounding edema"
+  },
+  {
+   "front": "Steroid for brain tumor edema and why?",
+   "back": "Dexamethasone — low mineralocorticoid activity; works within hours"
+  },
+  {
+   "front": "Antiepileptic prophylaxis in brain tumor without seizure?",
+   "back": "Not indicated long-term"
+  },
+  {
+   "front": "Preferred antiepileptics in brain tumor patients?",
+   "back": "Non-enzyme-inducing: levetiracetam, lamotrigine, valproate, lacosamide, topiramate"
+  },
+  {
+   "front": "Why avoid phenytoin/carbamazepine in brain tumors?",
+   "back": "Enzyme induction alters glucocorticoid and chemotherapy metabolism"
+  },
+  {
+   "front": "Anticoagulation for VTE in brain tumor patients?",
+   "back": "Therapeutic anticoagulation is safe (no ↑ hemorrhage)"
+  },
+  {
+   "front": "Only established risk factors for primary brain tumors?",
+   "back": "Ionizing radiation; immunosuppression (PCNSL)"
+  },
+  {
+   "front": "Adult diffuse glioma molecular classes?",
+   "back": "IDH-mut astrocytoma (1p/19q intact); IDH-mut oligodendroglioma (1p/19q codeleted); IDH-wt glioblastoma"
+  },
+  {
+   "front": "CDKN2A/B homozygous deletion in IDH-mutant astrocytoma?",
+   "back": "Upgrades to grade 4 (poor prognosis)"
+  },
+  {
+   "front": "Molecular features defining glioblastoma without necrosis?",
+   "back": "IDH-wt with EGFR amplification, +7/−10, or TERT promoter mutation"
+  },
+  {
+   "front": "Oligodendroglioma histology and imaging?",
+   "back": "'Fried egg' cells, chicken-wire vessels; nonenhancing, calcified"
+  },
+  {
+   "front": "Low-grade glioma high-risk features prompting RT + chemo?",
+   "back": "Subtotal resection or age >40"
+  },
+  {
+   "front": "Chemotherapy regimen for low-grade/anaplastic glioma?",
+   "back": "PCV (procarbazine, lomustine, vincristine) or temozolomide"
+  },
+  {
+   "front": "IDH inhibitor for low-grade glioma?",
+   "back": "Vorasidenib"
+  },
+  {
+   "front": "Glioblastoma MRI?",
+   "back": "Ring-enhancing mass with central necrosis and edema"
+  },
+  {
+   "front": "Glioblastoma standard therapy (Stupp)?",
+   "back": "Max resection → RT 60 Gy + concurrent temozolomide → 6 mo adjuvant temozolomide"
+  },
+  {
+   "front": "Glioblastoma median survival with standard therapy?",
+   "back": "15–18 months (5-yr ~10%)"
+  },
+  {
+   "front": "MGMT promoter methylation significance?",
+   "back": "Better temozolomide response and prognosis"
+  },
+  {
+   "front": "Glioblastoma adverse prognostic factors?",
+   "back": "Older age, unmethylated MGMT, poor KPS, unresectable"
+  },
+  {
+   "front": "Bevacizumab effect in recurrent glioblastoma?",
+   "back": "↑PFS, ↓edema and steroids; no OS benefit"
+  },
+  {
+   "front": "Diffuse midline glioma?",
+   "back": "H3 K27-altered; pons/thalamus/cord; RT; median OS ~1 yr"
+  },
+  {
+   "front": "Most common tumor of childhood (brain)?",
+   "back": "Pilocytic astrocytoma (cerebellar cyst + enhancing mural nodule; BRAF)"
+  },
+  {
+   "front": "Ependymoma location in children vs adults?",
+   "back": "Children: posterior fossa; adults: spine (myxopapillary at filum terminale)"
+  },
+  {
+   "front": "PCNSL histology?",
+   "back": "Diffuse large B-cell lymphoma"
+  },
+  {
+   "front": "PCNSL in HIV?",
+   "back": "EBV-driven, CD4 <50; multiple ring-enhancing lesions (DDx toxoplasmosis)"
+  },
+  {
+   "front": "PCNSL MRI?",
+   "back": "Diffusely enhancing periventricular/corpus callosum/basal ganglia mass"
+  },
+  {
+   "front": "Why withhold steroids before PCNSL biopsy?",
+   "back": "Cytolytic to lymphoma → nondiagnostic biopsy"
+  },
+  {
+   "front": "PCNSL staging workup?",
+   "back": "HIV, body PET/CT, spine MRI, CSF, slit-lamp eye exam"
+  },
+  {
+   "front": "PCNSL treatment backbone?",
+   "back": "High-dose methotrexate-based chemotherapy (WBRT neurotoxic, esp. >60)"
+  },
+  {
+   "front": "Most common malignant brain tumor of childhood?",
+   "back": "Medulloblastoma (posterior fossa)"
+  },
+  {
+   "front": "Medulloblastoma best and worst subgroups?",
+   "back": "WNT best; group 3 worst"
+  },
+  {
+   "front": "Medulloblastoma treatment?",
+   "back": "Resection + craniospinal irradiation + chemotherapy"
+  },
+  {
+   "front": "Parinaud syndrome?",
+   "back": "Impaired upgaze and accommodation (pineal tumor)"
+  },
+  {
+   "front": "Meningioma risk factors?",
+   "back": "Female, NF2, prior cranial irradiation"
+  },
+  {
+   "front": "Small asymptomatic meningioma?",
+   "back": "Observe with serial MRI"
+  },
+  {
+   "front": "Vestibular schwannoma presentation and MRI?",
+   "back": "Unilateral hearing loss, tinnitus; enhancing mass in internal auditory canal/CP angle"
+  },
+  {
+   "front": "Craniopharyngioma?",
+   "back": "Suprasellar calcified cystic tumor from Rathke pouch; visual loss, hypopituitarism"
+  },
+  {
+   "front": "NF1 features?",
+   "back": "Café-au-lait, axillary freckling, neurofibromas, Lisch nodules, optic gliomas"
+  },
+  {
+   "front": "NF1 plexiform neurofibroma drug?",
+   "back": "Selumetinib (MEK inhibitor)"
+  },
+  {
+   "front": "NF2 features?",
+   "back": "Bilateral vestibular schwannomas, meningiomas, ependymomas, posterior subcapsular cataracts"
+  },
+  {
+   "front": "Tuberous sclerosis features?",
+   "back": "Seizures, angiofibromas, shagreen patch, ash-leaf macules, AML, cardiac rhabdomyoma, SEGA"
+  },
+  {
+   "front": "SEGA treatment?",
+   "back": "mTOR inhibitor (everolimus/sirolimus)"
+  },
+  {
+   "front": "Most common sources of brain metastases?",
+   "back": "Lung, then breast"
+  },
+  {
+   "front": "Metastases with highest hemorrhage propensity?",
+   "back": "Melanoma, thyroid, renal (lung most common overall)"
+  },
+  {
+   "front": "Preferred radiation for limited brain metastases?",
+   "back": "Stereotactic radiosurgery (≤3 cm)"
+  },
+  {
+   "front": "Single brain metastasis — surgery role?",
+   "back": "Resection + RT superior to RT alone (esp. radioresistant like RCC)"
+  },
+  {
+   "front": "Leptomeningeal metastasis diagnosis?",
+   "back": "MRI enhancement; CSF cytology gold standard (50% first LP)"
+  },
+  {
+   "front": "Epidural metastasis presenting symptom?",
+   "back": "Back pain (worse lying down) in nearly all"
+  },
+  {
+   "front": "Suspected epidural cord compression imaging?",
+   "back": "MRI of entire spine"
+  },
+  {
+   "front": "Epidural metastasis treatment if surgical candidate?",
+   "back": "Surgical decompression + RT (superior to RT alone)"
+  },
+  {
+   "front": "Pseudoprogression?",
+   "back": "Early delayed post-RT enhancement mimicking glioma recurrence (esp. with temozolomide)"
+  },
+  {
+   "front": "Radiation necrosis vs tumor on PET/perfusion?",
+   "back": "Necrosis hypometabolic, low blood volume"
+  },
+  {
+   "front": "Radiation vs tumor plexopathy?",
+   "back": "RT: painless, myokymia, lymphedema; tumor: painful"
+  },
+  {
+   "front": "Cisplatin neuropathy?",
+   "back": "Large-fiber sensory ataxia, no weakness; ototoxicity"
+  },
+  {
+   "front": "Vincristine neuropathy?",
+   "back": "Paresthesias, motor weakness, autonomic (ileus)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Which primary cancer has the greatest propensity to metastasize to the brain, being found in about 80% of patients at autopsy?",
+   "options": [
+    "Lung cancer",
+    "Breast cancer",
+    "Melanoma",
+    "Prostate cancer",
+    "Ovarian cancer"
+   ],
+   "answer": 2,
+   "explain": "Melanoma has the greatest propensity to metastasize to the brain (80% at autopsy). Lung and breast are the most common sources by volume. (A: Lung is the most common source, but not the highest propensity.) (B: Breast is the second most common source.) (D: Prostate rarely metastasizes to the brain parenchyma; it prefers the dura and spine.) (E: Ovarian cancer rarely metastasizes to the brain.) Source: Ch 0095, Tumors metastatic to the brain; Table 95-4"
+  },
+  {
+   "q": "A 58-year-old man with a newly diagnosed brain metastasis had a focal seizure. He will receive dexamethasone and chemotherapy. Which antiepileptic drug is preferred?",
+   "options": [
+    "Levetiracetam",
+    "Phenytoin",
+    "Carbamazepine",
+    "Phenobarbital",
+    "No antiepileptic, since tumor seizures are self-limited"
+   ],
+   "answer": 0,
+   "explain": "Non-enzyme-inducing antiepileptics (levetiracetam, topiramate, lamotrigine, valproate, lacosamide) are preferred. (B: Phenytoin induces hepatic enzymes and interferes with glucocorticoids and chemotherapy.) (C: Carbamazepine induces hepatic enzymes.) (D: Phenobarbital is not among the preferred non-inducing agents.) (E: Patients with tumor-related seizures require antiepileptic therapy.) Source: Ch 0095, Treatment: brain tumors"
+  },
+  {
+   "q": "A 61-year-old woman has a large right frontal mass with marked surrounding edema and left hemiparesis. Which treatment most rapidly improves her neurologic function?",
+   "options": [
+    "Mannitol infusion every 6 hours for 2 weeks",
+    "Dexamethasone",
+    "Prophylactic levetiracetam",
+    "Fludrocortisone",
+    "Emergency whole-brain radiation"
+   ],
+   "answer": 1,
+   "explain": "Glucocorticoids (dexamethasone, 4–12 mg/day) reduce perilesional edema and improve neurologic function, often within hours. (A: Not the described approach to tumor edema.) (C: Prophylactic antiepileptics without a seizure are not indicated and do not treat the deficit.) (D: Fludrocortisone has mineralocorticoid activity; dexamethasone is chosen for its low mineralocorticoid effect.) (E: Radiation is definitive treatment and does not act within hours.) Source: Ch 0095, Treatment: brain tumors"
+  },
+  {
+   "q": "A 64-year-old man being treated for glioblastoma develops a pulmonary embolism 2 months after surgery. What is the appropriate management?",
+   "options": [
+    "IVC filter only, since anticoagulation causes tumor hemorrhage",
+    "Observation",
+    "Aspirin only",
+    "Therapeutic anticoagulation",
+    "Thrombolysis followed by an IVC filter"
+   ],
+   "answer": 3,
+   "explain": "Patients with brain tumors who have DVT or PE can receive therapeutic anticoagulation safely, without increasing the risk of tumor hemorrhage. (A: IVC filters are reserved for absolute contraindications such as recent craniotomy. At 2 months he can be anticoagulated.) (B: PE requires treatment.) (C: Inadequate for PE.) (E: Not indicated.) Source: Ch 0095, Treatment: brain tumors"
+  },
+  {
+   "q": "A 62-year-old man has a ring-enhancing left temporal mass with central necrosis. After maximal safe resection, pathology shows IDH–wild-type glioblastoma. What is the standard postoperative treatment?",
+   "options": [
+    "Observation with MRI every 3 months",
+    "Whole-brain radiation alone",
+    "Stereotactic radiosurgery boost alone",
+    "Bevacizumab monotherapy",
+    "Involved-field radiation (60 Gy) with concurrent temozolomide, followed by 6 months of adjuvant temozolomide"
+   ],
+   "answer": 4,
+   "explain": "Standard glioblastoma treatment is maximal resection, then 60 Gy RT with concurrent temozolomide and 6 months of adjuvant temozolomide (median survival 15–18 months). (A: Glioblastoma requires adjuvant treatment.) (B: Involved-field RT with temozolomide is standard; RT alone gives ~12 months.) (C: SRS or brachytherapy boosts do not improve outcome.) (D: Bevacizumab is for recurrence and improves PFS, not OS.) Source: Ch 0095, Glioblastoma"
+  },
+  {
+   "q": "In glioblastoma, which molecular finding predicts a better response to temozolomide and a better prognosis?",
+   "options": [
+    "MGMT promoter methylation",
+    "Unmethylated MGMT promoter",
+    "EGFR amplification",
+    "TERT promoter mutation",
+    "Chromosome 7 gain with 10 loss"
+   ],
+   "answer": 0,
+   "explain": "MGMT promoter methylation silences the repair enzyme, giving better temozolomide response and prognosis. (B: Unmethylated MGMT means resistance and a worse prognosis.) (C: A molecular glioblastoma marker, not a favorable predictor.) (D: A molecular glioblastoma marker, not a favorable predictor.) (E: Defines molecular glioblastoma; not a favorable predictor.) Source: Ch 0095, Glioblastoma"
+  },
+  {
+   "q": "A 34-year-old man with new seizures has a partially calcified, nonenhancing frontal mass. Pathology shows \"fried egg\" cells. Which molecular profile defines this tumor?",
+   "options": [
+    "IDH wild-type with EGFR amplification",
+    "IDH-mutant with 1p/19q co-deletion",
+    "H3 K27M mutation",
+    "BRAF fusion",
+    "IDH-mutant with intact 1p/19q"
+   ],
+   "answer": 1,
+   "explain": "Oligodendroglioma is defined by IDH mutation plus 1p/19q co-deletion. It shows \"fried egg\" cells and calcification. (A: Defines glioblastoma.) (C: Defines diffuse midline glioma.) (D: Typical of pilocytic astrocytoma and pediatric low-grade glioma.) (E: Defines IDH-mutant astrocytoma.) Source: Ch 0095, Oligodendroglioma"
+  },
+  {
+   "q": "A 66-year-old immunocompetent woman has a diffusely enhancing periventricular mass involving the corpus callosum. Primary CNS lymphoma is suspected. Which step is most important before stereotactic biopsy?",
+   "options": [
+    "Start high-dose dexamethasone",
+    "Begin empiric whole-brain radiation",
+    "Withhold glucocorticoids until the biopsy is obtained",
+    "Start high-dose methotrexate",
+    "Perform lumbar puncture only, with no biopsy"
+   ],
+   "answer": 2,
+   "explain": "Glucocorticoids are cytolytic to lymphoma cells and can make the biopsy nondiagnostic, so they should be withheld until tissue is obtained. (A: Steroids before biopsy risk a nondiagnostic sample.) (B: Tissue diagnosis precedes treatment.) (D: Tissue diagnosis precedes treatment.) (E: Stereotactic biopsy is required for histologic diagnosis of a mass lesion.) Source: Ch 0095, Primary central nervous system lymphoma"
+  },
+  {
+   "q": "A child has a medulloblastoma. Which molecular subgroup has the best prognosis?",
+   "options": [
+    "SHH-activated in an adult",
+    "Group 3",
+    "Group 4 with dissemination",
+    "WNT-activated",
+    "SHH-activated in an older adult with TP53 mutation"
+   ],
+   "answer": 3,
+   "explain": "WNT-activated medulloblastoma primarily affects children and has the best outcome. (A: Adults with SHH tumors do poorly.) (B: Group 3 has the worst outcome.) (C: Group 4 is often disseminated and does not have the best prognosis.) (E: Adults with SHH tumors do poorly.) Source: Ch 0095, Medulloblastoma"
+  },
+  {
+   "q": "A 70-year-old woman has a 1.5-cm dural-based enhancing lesion with a dural tail, found incidentally on MRI done for dizziness. She has no related symptoms. What is the appropriate management?",
+   "options": [
+    "Immediate craniotomy",
+    "Stereotactic radiosurgery",
+    "Hormonal therapy",
+    "Systemic chemotherapy",
+    "Observation with serial MRI"
+   ],
+   "answer": 4,
+   "explain": "A small, asymptomatic meningioma needs no intervention and can be followed with serial MRI. (A: Resection is for larger, symptomatic lesions.) (B: RT or SRS is for unresectable, residual or recurrent tumors.) (C: Hormonal therapy is unproven.) (D: Chemotherapy is unproven.) Source: Ch 0095, Meningioma"
+  },
+  {
+   "q": "A 25-year-old man has bilateral vestibular schwannomas. Which condition is most likely?",
+   "options": [
+    "Neurofibromatosis type 2",
+    "Neurofibromatosis type 1",
+    "Tuberous sclerosis",
+    "von Hippel-Lindau disease",
+    "Gorlin syndrome"
+   ],
+   "answer": 0,
+   "explain": "NF2 (merlin, 22q) causes bilateral vestibular schwannomas in >90% of patients. (B: NF1 is associated with spinal root schwannomas, neurofibromas and optic gliomas.) (C: Tuberous sclerosis causes SEGA and tubers.) (D: VHL causes hemangioblastomas.) (E: Gorlin syndrome predisposes to medulloblastoma.) Source: Ch 0095, Neurofibromatosis type 2"
+  },
+  {
+   "q": "A child with tuberous sclerosis has a growing subependymal giant cell astrocytoma and frequent seizures. Which drug class is the most effective medical therapy?",
+   "options": [
+    "BRAF inhibitor",
+    "mTOR inhibitor (everolimus or sirolimus)",
+    "MEK inhibitor",
+    "IDH inhibitor",
+    "Temozolomide"
+   ],
+   "answer": 1,
+   "explain": "Hamartin and tuberin normally inhibit mTOR. mTOR inhibitors (everolimus, sirolimus) are the most effective therapy for SEGA and often reduce seizures too. (A: BRAF inhibitors are for BRAF-mutant tumors.) (C: MEK inhibitors (selumetinib) are for NF1 plexiform neurofibromas.) (D: IDH inhibitors are for IDH-mutant gliomas.) (E: Not the described therapy.) Source: Ch 0095, Tuberous sclerosis"
+  },
+  {
+   "q": "A 59-year-old woman with controlled metastatic non-small-cell lung cancer has three brain metastases, each <2 cm. Which radiation approach is preferred?",
+   "options": [
+    "Whole-brain radiation (30 Gy in 10 fractions) alone",
+    "Whole-brain radiation plus SRS to improve survival",
+    "Stereotactic radiosurgery to each lesion",
+    "Craniospinal irradiation",
+    "Observation"
+   ],
+   "answer": 2,
+   "explain": "When feasible, SRS is the primary radiation approach for brain metastases. It gives local control in 80–90% for lesions ≤3 cm and spares cognition. (A: WBRT is palliative, has neurocognitive toxicity, and is used less often now.) (B: Adding WBRT to SRS improves CNS control but not survival.) (D: Craniospinal RT is for leptomeningeal disease.) (E: Treatment is indicated.) Source: Ch 0095, Radiation therapy"
+  },
+  {
+   "q": "A 68-year-old man with metastatic prostate cancer has 3 weeks of mid-back pain that is worse when lying down. Neurologic examination is normal. What is the next step?",
+   "options": [
+    "Plain radiographs of the thoracic spine",
+    "Bone scan",
+    "NSAIDs and reassessment in 4 weeks",
+    "MRI of the entire spine",
+    "Lumbar puncture"
+   ],
+   "answer": 3,
+   "explain": "Any cancer patient with severe back pain should have an MRI. Pain worse lying down suggests epidural metastasis, and only MRI of the entire spine reliably shows epidural tumor. (A: Plain films may show bone metastases but not epidural tumor.) (B: A bone scan may show bone metastases but not epidural tumor.) (C: Delay risks neurologic deficit, and outcome depends on function at treatment.) (E: Not the diagnostic test for epidural metastasis.) Source: Ch 0095, Epidural metastasis"
   }
  ]
 },
