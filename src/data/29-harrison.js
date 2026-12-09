@@ -20227,6 +20227,1242 @@ const HARRISON_TOPICS = [
  ]
 },
 {
+ "id": "harrison-ch0063-cutaneous-drug-reactions",
+ "name": "Cutaneous Drug Reactions (Harrison Ch 63)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 63: Cutaneous Drug Reactions.",
+ "chapter": "Dermatology",
+ "flashcards": [
+  {
+   "front": "Share of reported ADRs that are cutaneous?",
+   "back": "10–15% (most frequent ADR type)"
+  },
+  {
+   "front": "Incidence of acute drug eruptions in inpatients?",
+   "back": "2.2–10 per 1000"
+  },
+  {
+   "front": "Usual timing of drug eruptions?",
+   "back": "A few days to 4 weeks after starting"
+  },
+  {
+   "front": "Most frequent drug eruptions in large inpatient series?",
+   "back": "Morbilliform (91%), urticaria (6%)"
+  },
+  {
+   "front": "Most common drug classes causing skin reactions (inpatients)?",
+   "back": "Antimicrobials, radiocontrast, NSAIDs"
+  },
+  {
+   "front": "Groups at increased risk of drug reactions?",
+   "back": "Elderly, autoimmune disease, HSCT recipients, acute EBV, HIV"
+  },
+  {
+   "front": "Sulfamethoxazole reaction risk in unsuppressed HIV (CD4 <200)?",
+   "back": "40–50-fold increased"
+  },
+  {
+   "front": "Non-IgE mast cell activation drugs?",
+   "back": "Aspirin, NSAIDs, radiocontrast, opiates, fluoroquinolones, vancomycin"
+  },
+  {
+   "front": "Features of non-IgE mast cell activation?",
+   "back": "Can occur on first exposure; dose-related; variable"
+  },
+  {
+   "front": "Mast cell receptor for THIQ-containing drugs?",
+   "back": "MRGPRX2 (fluoroquinolones, vancomycin, contrast, opiates)"
+  },
+  {
+   "front": "Most frequent causes of IgE-mediated drug reactions?",
+   "back": "Penicillins and cephalosporins (e.g., cefazolin)"
+  },
+  {
+   "front": "Excipient causing IgE reaction to injectable methylprednisolone acetate?",
+   "back": "Polyethylene glycol 3350"
+  },
+  {
+   "front": "Serum sickness triad?",
+   "back": "Fever, arthritis, rash (urticarial/papular/purpuric) + hypocomplementemia, nephritis"
+  },
+  {
+   "front": "Serum sickness timing?",
+   "back": "≥6 days after exposure (6–12 days)"
+  },
+  {
+   "front": "Modern cause of classic serum sickness?",
+   "back": "Monoclonal antibodies and similar"
+  },
+  {
+   "front": "SSLR drugs?",
+   "back": "Penicillin, cefaclor, amoxicillin, TMP-SMX, infliximab, rituximab, omalizumab"
+  },
+  {
+   "front": "SSLR mechanism vs serum sickness?",
+   "back": "No immune complexes or complement activation; systemic involvement rare"
+  },
+  {
+   "front": "SSLR typical patient?",
+   "back": "Children with concurrent viral illness"
+  },
+  {
+   "front": "Rechallenge after β-lactam SSLR in children?",
+   "back": "Most do not react again"
+  },
+  {
+   "front": "Main mediator of keratinocyte death in SJS/TEN?",
+   "back": "Granulysin from CD8+ T cells"
+  },
+  {
+   "front": "SJS/TEN HLA class?",
+   "back": "Class I risk alleles"
+  },
+  {
+   "front": "Altered peptide repertoire model example?",
+   "back": "Abacavir in HLA-B*57:01 cleft"
+  },
+  {
+   "front": "p-i model?",
+   "back": "Drug binds noncovalently to HLA or TCR without processing"
+  },
+  {
+   "front": "Hapten model?",
+   "back": "Drug/metabolite covalently binds proteins, classic processing"
+  },
+  {
+   "front": "Heterologous immunity model?",
+   "back": "Memory T cells to early pathogen cross-react with drug-altered peptide on same HLA"
+  },
+  {
+   "front": "Type IVa drug reactions?",
+   "back": "SJS/TEN, EM, ACD, fixed drug eruption, DILI"
+  },
+  {
+   "front": "Type IVb drug reactions?",
+   "back": "DIHS/DRESS, morbilliform eruption (eosinophilic)"
+  },
+  {
+   "front": "Type IVc drug reaction?",
+   "back": "AGEP (neutrophilic, Th17/IL-8)"
+  },
+  {
+   "front": "Type II drug reaction example?",
+   "back": "Drug-induced cytopenia (penicillin hemolysis, thrombocytopenia)"
+  },
+  {
+   "front": "Type III drug reactions?",
+   "back": "Serum sickness, Arthus, drug vasculitis, drug lupus"
+  },
+  {
+   "front": "Abacavir hypersensitivity HLA and NPV?",
+   "back": "HLA-B*57:01; 100% NPV"
+  },
+  {
+   "front": "Trial establishing HLA-B*57:01 screening?",
+   "back": "PREDICT-1"
+  },
+  {
+   "front": "Carbamazepine SJS/TEN HLA?",
+   "back": "HLA-B*15:02 (Han Chinese); not DRESS"
+  },
+  {
+   "front": "Allopurinol DRESS and SJS/TEN HLA?",
+   "back": "HLA-B*58:01"
+  },
+  {
+   "front": "ACR recommendation for allopurinol?",
+   "back": "HLA-B*58:01 screening in Han Chinese"
+  },
+  {
+   "front": "Dapsone/sulfonamide DRESS/SJS HLA?",
+   "back": "HLA-B*13:01"
+  },
+  {
+   "front": "Vancomycin DRESS HLA?",
+   "back": "HLA-A*32:01"
+  },
+  {
+   "front": "Phenytoin reactions and metabolism gene?",
+   "back": "CYP2C9*3 slow metabolizers"
+  },
+  {
+   "front": "Is a risk HLA allele sufficient for reaction?",
+   "back": "No — most carriers tolerate the drug"
+  },
+  {
+   "front": "Argument against race-based HLA screening?",
+   "back": "Allele meaning same across populations; race is social construct; cheap single assays"
+  },
+  {
+   "front": "Why counsel relatives after severe drug reaction?",
+   "back": "HLA alleles inherited co-dominantly"
+  },
+  {
+   "front": "Drugs exacerbating plaque psoriasis?",
+   "back": "NSAIDs, lithium, beta blockers, TNF antagonists, IFN-α, ACE inhibitors"
+  },
+  {
+   "front": "Drugs worsening pustular psoriasis?",
+   "back": "Antimalarials, systemic steroid withdrawal"
+  },
+  {
+   "front": "TNF inhibitor paradoxical psoriasis?",
+   "back": "Especially palmoplantar"
+  },
+  {
+   "front": "EGFR inhibitor acneiform rash significance?",
+   "back": "Severity correlates with better anticancer effect"
+  },
+  {
+   "front": "Treatment/prevention of EGFR inhibitor rash?",
+   "back": "Tetracyclines"
+  },
+  {
+   "front": "Drug-induced lupus antibodies?",
+   "back": "ANA, antihistone; anti-dsDNA (penicillamine, anti-TNF); p-ANCA (minocycline)"
+  },
+  {
+   "front": "Drugs inducing SCLE?",
+   "back": "Thiazides, PPIs, TNF inhibitors, terbinafine, minocycline"
+  },
+  {
+   "front": "Drug-induced dermatomyositis?",
+   "back": "TNF inhibitors, capecitabine; hydroxyurea DM-like skin; spirulina flares"
+  },
+  {
+   "front": "Drugs causing granulomas/sarcoidosis?",
+   "back": "IFN, TNF inhibitors, BRAF inhibitors, checkpoint inhibitors"
+  },
+  {
+   "front": "Drug causing linear IgA bullous dermatosis?",
+   "back": "Vancomycin"
+  },
+  {
+   "front": "Drugs causing bullous pemphigoid?",
+   "back": "Furosemide, DPP-4 inhibitors, PD-1 inhibitors"
+  },
+  {
+   "front": "Nephrogenic systemic fibrosis cause?",
+   "back": "Gadolinium with renal compromise"
+  },
+  {
+   "front": "Drugs inducing neutrophilic dermatoses?",
+   "back": "G-CSF, azacitidine, ATRA, FLT3 inhibitors, levamisole cocaine"
+  },
+  {
+   "front": "Main mechanism of drug photosensitivity?",
+   "back": "Phototoxicity (sunburn-like, can occur on first exposure)"
+  },
+  {
+   "front": "Common oral photosensitizers?",
+   "back": "Fluoroquinolones, tetracyclines, TMP-SMX"
+  },
+  {
+   "front": "Voriconazole skin effects?",
+   "back": "Severe photosensitivity, photoaging, skin cancer"
+  },
+  {
+   "front": "HCTZ skin cancer association?",
+   "back": "Increased nonmelanoma skin cancer in some populations"
+  },
+  {
+   "front": "Why photosensitivity is hard to prevent?",
+   "back": "UV-A and visible light pass through glass and non-opaque sunscreens"
+  },
+  {
+   "front": "UV recall drug example?",
+   "back": "Methotrexate"
+  },
+  {
+   "front": "Drug-induced pseudoporphyria most common cause?",
+   "back": "NSAIDs"
+  },
+  {
+   "front": "Blue-gray drug pigmentation?",
+   "back": "Minocycline, amiodarone"
+  },
+  {
+   "front": "Gray-brown sun-exposed pigmentation drugs?",
+   "back": "Phenothiazines, gold, bismuth"
+  },
+  {
+   "front": "Quinacrine pigmentation?",
+   "back": "Generalized yellow"
+  },
+  {
+   "front": "Clofazimine pigmentation?",
+   "back": "Red-brown (lipofuscinosis)"
+  },
+  {
+   "front": "Antimalarial pigmentation sites?",
+   "back": "Face, mucosa, pretibial, subungual"
+  },
+  {
+   "front": "Warfarin necrosis incidence, timing, sites?",
+   "back": "0.01–0.1%; days 3–10; women; breasts, thighs, buttocks"
+  },
+  {
+   "front": "Warfarin necrosis mechanism?",
+   "back": "Protein C/S deficiency → further drop → transient hypercoagulability"
+  },
+  {
+   "front": "Heparin necrosis mechanism?",
+   "back": "Heparin-induced platelet aggregation occluding vessels"
+  },
+  {
+   "front": "Levamisole cocaine necrosis?",
+   "back": "Ears and cheeks, retiform/stellate purpura, abnormal WBC, dual P- and C-ANCA"
+  },
+  {
+   "front": "Anagen vs telogen effluvium timing?",
+   "back": "Anagen: days (chemo); telogen: 2–4 months after drug"
+  },
+  {
+   "front": "Drugs causing hair loss?",
+   "back": "Chemo, carbamazepine, valproate, beta blockers, antidepressants, antithyroid, IFNs, OCPs, statins"
+  },
+  {
+   "front": "Hirsutism vs hypertrichosis?",
+   "back": "Hirsutism: androgenic masculine pattern; hypertrichosis: non-masculine, forehead/temples"
+  },
+  {
+   "front": "Drugs causing hypertrichosis?",
+   "back": "Glucocorticoids, diazoxide, minoxidil, acetazolamide, phenytoin, cyclosporine, psoralens, zidovudine"
+  },
+  {
+   "front": "Drug-induced nail disorders typical features?",
+   "back": "All 20 nails; months to resolve; toxic mechanism"
+  },
+  {
+   "front": "Beau lines?",
+   "back": "Transverse depressions of nail plate"
+  },
+  {
+   "front": "Onycholysis vs onychomadesis?",
+   "back": "Onycholysis: distal detachment; onychomadesis: proximal (matrix arrest)"
+  },
+  {
+   "front": "Drugs causing onycholysis?",
+   "back": "Tetracyclines, fluoroquinolones, retinoids, NSAIDs, chemo (sun-triggered)"
+  },
+  {
+   "front": "Drugs causing onychomadesis?",
+   "back": "Carbamazepine, lithium, retinoids, taxanes"
+  },
+  {
+   "front": "Drugs causing paronychia/pyogenic granulomas?",
+   "back": "Retinoids, lamivudine, indinavir, EGFR inhibitors"
+  },
+  {
+   "front": "Acral erythema drugs?",
+   "back": "Cytarabine, doxorubicin, MTX, hydroxyurea, 5-FU, capecitabine"
+  },
+  {
+   "front": "Toxic erythema of chemotherapy?",
+   "back": "Umbrella term: neutrophilic eccrine hidradenitis, flexural erythema, acral erythema, etc."
+  },
+  {
+   "front": "EGFR inhibitor skin timing?",
+   "back": "Follicular eruptions ~10 days (mean)"
+  },
+  {
+   "front": "BRAF inhibitor skin effects?",
+   "back": "Photosensitivity, palmoplantar hyperkeratosis, hair curling, Grover-like rash, KA-like SCC"
+  },
+  {
+   "front": "Checkpoint inhibitor mucocutaneous irAE rate?",
+   "back": "30–60% (most common irAE)"
+  },
+  {
+   "front": "Severe skin irAEs mono vs combo?",
+   "back": "2–3% vs up to 15%"
+  },
+  {
+   "front": "Highest irAE risk regimen?",
+   "back": "Combination anti-CTLA-4 + anti-PD-1"
+  },
+  {
+   "front": "Skin irAEs and prognosis?",
+   "back": "May be associated with improved survival"
+  },
+  {
+   "front": "Most common drug reaction overall?",
+   "back": "Morbilliform (maculopapular) eruption"
+  },
+  {
+   "front": "Morbilliform eruption red flags?",
+   "back": "Nonblanching, dusky or bright-red lesions; mucosal involvement; facial edema"
+  },
+  {
+   "front": "Extensive facial involvement + edema suggests?",
+   "back": "DIHS/DRESS"
+  },
+  {
+   "front": "Drug vs viral morbilliform clues?",
+   "back": "Drug: no enanthem, no ENT/URI symptoms, polymorphous lesions"
+  },
+  {
+   "front": "Morbilliform: viral vs drug by age?",
+   "back": "Usually viral in children, drug in adults"
+  },
+  {
+   "front": "Common morbilliform culprits?",
+   "back": "Aminopenicillins, cephalosporins, sulfonamides, allopurinol, antiepileptics"
+  },
+  {
+   "front": "Drugs with very high morbilliform rates?",
+   "back": "Nevirapine, lamotrigine"
+  },
+  {
+   "front": "Lamotrigine rash risk factors?",
+   "back": "High start dose, rapid escalation, valproate, children"
+  },
+  {
+   "front": "Morbilliform eruption course?",
+   "back": "Within 1 week; lasts <2 weeks; may progress up to 1 week after stopping"
+  },
+  {
+   "front": "Morbilliform eruption treatment?",
+   "back": "Stop drug if not essential; antihistamines, emollients, potent topical steroids"
+  },
+  {
+   "front": "Second most frequent drug skin reaction?",
+   "back": "Urticaria"
+  },
+  {
+   "front": "Share of acute urticaria due to drugs?",
+   "back": "10–20%"
+  },
+  {
+   "front": "IgE urticaria timing?",
+   "back": "Within 36 h (can be minutes)"
+  },
+  {
+   "front": "Serum sickness urticaria timing and look?",
+   "back": "6–12 days; polycyclic plaques over distal joints"
+  },
+  {
+   "front": "High- vs low-osmolality contrast reaction?",
+   "back": "High-osmolality ~5× more likely (urticaria ~1%)"
+  },
+  {
+   "front": "Recurrence after prior mild contrast reaction?",
+   "back": "About one-third"
+  },
+  {
+   "front": "Contrast premedication?",
+   "back": "Prednisone + diphenhydramine"
+  },
+  {
+   "front": "Anaphylaxis treatment mainstay?",
+   "back": "Epinephrine + IV glucocorticoids"
+  },
+  {
+   "front": "Vancomycin flushing syndrome prevention?",
+   "back": "Slow infusion, antihistamine premedication"
+  },
+  {
+   "front": "Vancomycin flushing mechanism?",
+   "back": "MRGPRX2, rate/dose-dependent histamine release"
+  },
+  {
+   "front": "Common topical medication contact allergens?",
+   "back": "Neomycin, bacitracin, polymyxin B, benzalkonium"
+  },
+  {
+   "front": "Systemic contact dermatitis drugs?",
+   "back": "Corticosteroids, aminoglycosides, aminophylline"
+  },
+  {
+   "front": "SDRIFE?",
+   "back": "Symmetric intertriginous/flexural erythema without prior sensitization; aminopenicillins, β-lactams, chemo"
+  },
+  {
+   "front": "Fixed drug eruption hallmark?",
+   "back": "Recurs at same sites; heals with hyperpigmentation"
+  },
+  {
+   "front": "Fixed drug eruption culprits?",
+   "back": "Pseudoephedrine (nonpigmenting), phenolphthalein, sulfonamides, tetracyclines, fluconazole, NSAIDs, barbiturates"
+  },
+  {
+   "front": "Generalized bullous FDE?",
+   "back": "≥10% BSA; SCAR; mortality can exceed 20%"
+  },
+  {
+   "front": "DRESS prodrome?",
+   "back": "Fever, flu-like symptoms for several days"
+  },
+  {
+   "front": "DRESS organ involvement order?",
+   "back": "Hepatitis > nephritis > pneumonitis > myositis > gastroenteritis"
+  },
+  {
+   "front": "Allopurinol DRESS organ?",
+   "back": "Kidney"
+  },
+  {
+   "front": "Minocycline DRESS organs?",
+   "back": "Heart and lung"
+  },
+  {
+   "front": "DRESS drugs often without eosinophilia?",
+   "back": "Dapsone, lamotrigine"
+  },
+  {
+   "front": "DRESS onset?",
+   "back": "2–8 weeks after starting drug"
+  },
+  {
+   "front": "DRESS relapse timing?",
+   "back": "During steroid taper"
+  },
+  {
+   "front": "Aromatic anticonvulsant cross-reactivity?",
+   "back": "Common (up to 50%) — phenytoin, carbamazepine, phenobarbital"
+  },
+  {
+   "front": "Viruses reactivated in DRESS?",
+   "back": "HHV-6, HHV-7, EBV, CMV (CMV → worse prognosis)"
+  },
+  {
+   "front": "DRESS mortality and cause?",
+   "back": "Up to 10% reported (likely ~2%); liver failure"
+  },
+  {
+   "front": "DRESS steroid regimen?",
+   "back": "Prednisone 1.5–2 mg/kg/d, taper over 8–12 weeks"
+  },
+  {
+   "front": "DRESS steroid-sparing agents?",
+   "back": "MMF, IVIg, cyclosporine"
+  },
+  {
+   "front": "DRESS cardiac concern?",
+   "back": "Delayed myocarditis — evaluate if severe or hypotension/arrhythmia"
+  },
+  {
+   "front": "DRESS late autoimmune sequelae?",
+   "back": "Thyroiditis, lupus, diabetes"
+  },
+  {
+   "front": "SJS/TEN pathology?",
+   "back": "Full-thickness epidermal necrosis"
+  },
+  {
+   "front": "SJS vs overlap vs TEN?",
+   "back": "<10%; 10–30%; >30% BSA"
+  },
+  {
+   "front": "RIME?",
+   "back": "Mycoplasma/respiratory infection in children: prominent mucositis, limited skin"
+  },
+  {
+   "front": "SJS/TEN presentation?",
+   "back": "Fever >39°C, sore throat, conjunctivitis, painful dusky atypical targets"
+  },
+  {
+   "front": "SJS/TEN poor prognostic factors?",
+   "back": "Cancer, renal insufficiency, older age, more detachment"
+  },
+  {
+   "front": "SJS vs TEN mortality?",
+   "back": "≥10% vs ≥30%"
+  },
+  {
+   "front": "SJS/TEN culprit drugs?",
+   "back": "Sulfonamide antibiotics, allopurinol, lamotrigine/phenytoin/carbamazepine, oxicam NSAIDs, β-lactams, nevirapine"
+  },
+  {
+   "front": "SJS/TEN rapid diagnosis?",
+   "back": "Frozen-section skin biopsy"
+  },
+  {
+   "front": "SJS/TEN management?",
+   "back": "Stop drug early; ICU/burn unit supportive care; no consensus on systemic therapy"
+  },
+  {
+   "front": "Possible SJS/TEN systemic therapies?",
+   "back": "Steroids, IVIg, cyclosporine, etanercept (no RCTs)"
+  },
+  {
+   "front": "AGEP incidence and drug share?",
+   "back": "3–5/million/year; drugs >90%"
+  },
+  {
+   "front": "AGEP clinical?",
+   "back": "Erythema, fever, neutrophilia; pinpoint pustules 1–2 days later in folds"
+  },
+  {
+   "front": "AGEP vs SJS?",
+   "back": "AGEP: superficial erosions, no prominent mucositis, no full-thickness necrosis"
+  },
+  {
+   "front": "AGEP main differential?",
+   "back": "Acute pustular psoriasis (identical)"
+  },
+  {
+   "front": "AGEP timing?",
+   "back": "24–48 h; up to 1–3 weeks with hydroxychloroquine or terbinafine"
+  },
+  {
+   "front": "AGEP drugs?",
+   "back": "β-lactams, macrolides, calcium channel blockers, radiocontrast, dialysates"
+  },
+  {
+   "front": "AGEP lab abnormality besides neutrophilia?",
+   "back": "Hypocalcemia"
+  },
+  {
+   "front": "AGEP patch test?",
+   "back": "Often reproduces localized pustules"
+  },
+  {
+   "front": "Overlap severe drug reactions frequency?",
+   "back": "Up to 20% of severe eruptions"
+  },
+  {
+   "front": "Share of CSVV due to drugs?",
+   "back": "About 15% (β-lactams common)"
+  },
+  {
+   "front": "Drug-induced ANCA vasculitis culprits?",
+   "back": "PTU, methimazole, hydralazine"
+  },
+  {
+   "front": "Minocycline vasculitis?",
+   "back": "Polyarteritis nodosa with long-term use"
+  },
+  {
+   "front": "Biopsy clue to drug vasculitis?",
+   "back": "Perivascular eosinophils"
+  },
+  {
+   "front": "Four questions for suspected drug eruption?",
+   "back": "Drug-caused? Severe/systemic? Which drug to stop? Future use?"
+  },
+  {
+   "front": "Lab red flags for severe drug reaction?",
+   "back": "Eosinophils >1000/μL, atypical lymphocytes, abnormal LFTs/renal tests"
+  },
+  {
+   "front": "Immediate vs delayed reaction latency?",
+   "back": "Immediate <6 h; delayed days"
+  },
+  {
+   "front": "Drug share of anaphylaxis/vasculitis vs SCARs?",
+   "back": "10–20% vs 70–90% (AGEP, DRESS, SJS/TEN)"
+  },
+  {
+   "front": "Does skin biopsy determine the culprit drug?",
+   "back": "No"
+  },
+  {
+   "front": "Typical latency: morbilliform, AGEP, SJS/TEN, DIHS?",
+   "back": "4–14 d; 2–4 d; 5–28 d; 14–48 d"
+  },
+  {
+   "front": "Abacavir hypersensitivity latency?",
+   "back": "1.5 days–3 weeks"
+  },
+  {
+   "front": "Key tool to find culprit drug?",
+   "back": "Drug timeline (new drugs in time window)"
+  },
+  {
+   "front": "Which drugs generally not to stop quickly?",
+   "back": "Low-probability essential drugs or those tolerated >12 weeks"
+  },
+  {
+   "front": "After definite/probable drug causality?",
+   "back": "Contraindicate, warning card/alert tag, chart as serious allergy"
+  },
+  {
+   "front": "Causality algorithm for SJS/TEN?",
+   "back": "ALDEN"
+  },
+  {
+   "front": "Pharmacologic cross-sensitivity example?",
+   "back": "Angioedema with aspirin/NSAIDs (COX-1) and ACE inhibitors"
+  },
+  {
+   "front": "Do sulfonamide diuretics cross-react with sulfamethoxazole?",
+   "back": "No (lack N4 arylamine/N1 ring)"
+  },
+  {
+   "front": "Penicillin–cephalosporin cross-reactivity driver?",
+   "back": "Shared R1 side chains"
+  },
+  {
+   "front": "Penicillin labels that are not true allergy?",
+   "back": ">95%"
+  },
+  {
+   "front": "Penicillin vs unrelated cephalosporin cross-reactivity?",
+   "back": "<2%"
+  },
+  {
+   "front": "Anaphylaxis risk after negative penicillin skin test?",
+   "back": "About 1%"
+  },
+  {
+   "front": "Reaction rate after positive penicillin skin test?",
+   "back": "Two-thirds on rechallenge"
+  },
+  {
+   "front": "Direct oral penicillin challenge candidates?",
+   "back": "Low-risk: remote or cutaneous-only (urticaria) reactions resolved untreated"
+  },
+  {
+   "front": "Skin test sensitivity in delayed reactions?",
+   "back": "50–70%; 17% react despite negative tests"
+  },
+  {
+   "front": "Desensitization indications?",
+   "back": "Penicillin IgE with positive tests, platinum anaphylaxis, sulfonamide in AIDS"
+  },
+  {
+   "front": "Sulfonamide desensitization contraindication in HIV?",
+   "back": "Prior erythroderma or bullous reaction"
+  },
+  {
+   "front": "Safer desensitization route?",
+   "back": "Oral (lower anaphylaxis risk)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 38-year-old with newly diagnosed HIV is to start an abacavir-containing regimen. What should be done before prescribing abacavir to prevent abacavir hypersensitivity?",
+   "options": [
+    "HLA-B*15:02 testing",
+    "HLA-B*58:01 testing",
+    "Penicillin skin testing",
+    "Patch testing with abacavir",
+    "HLA-B*57:01 testing"
+   ],
+   "answer": 4,
+   "explain": "HLA-B*57:01 has 100% negative predictive value for abacavir hypersensitivity. Routine preprescription screening, supported by the PREDICT-1 trial, has eliminated AHS as a clinical entity. (A: HLA-B*15:02 predicts carbamazepine SJS/TEN.) (B: HLA-B*58:01 predicts allopurinol DRESS and SJS/TEN.) (C: Penicillin skin testing is unrelated to abacavir.) (D: Patch testing is not the screening strategy.) Source: Ch 0063, Genetic Factors; Global Considerations"
+  },
+  {
+   "q": "Two days after starting amoxicillin, a 50-year-old develops fever and diffuse erythema, followed by innumerable pinpoint pustules concentrated in the axillae and groin. Neutrophil count is raised, and there is no prominent mucosal involvement. Biopsy shows subcorneal neutrophil collections without full-thickness necrosis. What is the diagnosis?",
+   "options": [
+    "Stevens-Johnson syndrome",
+    "DIHS/DRESS",
+    "Acute generalized exanthematous pustulosis",
+    "Generalized bullous fixed drug eruption",
+    "Morbilliform drug eruption"
+   ],
+   "answer": 2,
+   "explain": "AGEP begins within 24–48 h of the drug (β-lactams are common culprits). It causes fever, erythema, neutrophilia and pinpoint sterile pustules most marked in folds, with superficial neutrophilic collections and no full-thickness necrosis. (A: SJS shows full-thickness necrosis and prominent mucosal erosions.) (B: DRESS appears 2–8 weeks after the drug and involves organs.) (D: Bullous FDE is recurrent dusky lesions with bullae.) (E: A morbilliform eruption gives blanching macules and papules, not pustules.) Source: Ch 0063, Pustular Eruptions"
+  },
+  {
+   "q": "Four weeks after starting phenytoin, a 45-year-old develops fever, facial edema, a widespread morbilliform eruption, lymphadenopathy, atypical lymphocytes and elevated transaminases. Phenytoin is stopped. What is the recommended treatment?",
+   "options": [
+    "Prednisone 1.5–2 mg/kg/d tapered slowly over 8–12 weeks",
+    "Prednisone 40 mg/d for 5 days without a taper",
+    "Switch phenytoin to carbamazepine",
+    "Oral antihistamines only",
+    "Etanercept as first-line monotherapy"
+   ],
+   "answer": 0,
+   "explain": "DIHS/DRESS is treated by withdrawing all culprit drugs and giving systemic glucocorticoids at 1.5–2 mg/kg/d prednisone equivalent, tapered slowly over 8–12 weeks with laboratory monitoring. (B: Relapse is common during steroid weaning, so a short burst without a taper is inappropriate.) (C: Aromatic anticonvulsants commonly cross-react.) (D: Antihistamines alone do not treat systemic organ involvement.) (E: Etanercept is discussed for SJS/TEN, not as DRESS first-line therapy.) Source: Ch 0063, DIHS/DRESS"
+  },
+  {
+   "q": "During a rapid IV vancomycin infusion, a patient develops flushing of the face and upper body, a diffuse urticarial eruption, tachycardia and mild hypotension. How can recurrence be prevented with future doses?",
+   "options": [
+    "Permanent avoidance of all glycopeptides",
+    "Penicillin skin testing",
+    "Desensitization in the ICU",
+    "Slower infusion and antihistamine premedication",
+    "Switching to oral vancomycin for systemic infection"
+   ],
+   "answer": 3,
+   "explain": "Vancomycin flushing syndrome is a rate- and dose-dependent, MRGPRX2-mediated, non-IgE mast cell reaction. It is prevented by slowing the infusion and premedicating with antihistamines. (A: This is not IgE allergy, and permanent avoidance is unnecessary.) (B: Penicillin skin testing is irrelevant.) (C: Desensitization is for IgE-type reactions to essential drugs.) (E: Oral vancomycin does not treat systemic infection.) Source: Ch 0063, Urticaria/Angioedema/Anaphylaxis"
+  },
+  {
+   "q": "A 60-year-old had urticaria after a high-osmolality contrast CT years ago and now needs contrast-enhanced imaging. Which measure reduces the rate of reaction?",
+   "options": [
+    "Penicillin skin testing first",
+    "Pretreatment with prednisone and diphenhydramine",
+    "Patch testing with the contrast agent",
+    "HLA-B*58:01 testing",
+    "No precautions, since prior mild reactions do not recur"
+   ],
+   "answer": 1,
+   "explain": "About one-third of patients with mild reactions to prior contrast react on re-exposure. Pretreatment with prednisone and diphenhydramine reduces reaction rates (low-osmolality agents also cause fewer reactions). (A: Penicillin skin testing is irrelevant.) (C: Contrast urticaria is non-IgE mast cell activation, so patch testing does not help.) (D: HLA-B*58:01 relates to allopurinol.) (E: About one-third of these patients react again.) Source: Ch 0063, Urticaria/Angioedema/Anaphylaxis"
+  },
+  {
+   "q": "A 30-year-old has a sharply demarcated, dusky red-brown, burning plaque on the glans penis. It recurs at exactly the same site each time he takes an NSAID for headaches and leaves hyperpigmentation as it heals. What is the diagnosis?",
+   "options": [
+    "Erythema multiforme",
+    "Allergic contact dermatitis",
+    "Fixed drug eruption",
+    "Stevens-Johnson syndrome",
+    "Herpes simplex infection"
+   ],
+   "answer": 2,
+   "explain": "A fixed drug eruption gives sharply demarcated, dusky red-brown, burning lesions that recur at the same sites on rechallenge and heal with hyperpigmentation. The genitalia are a typical site, and NSAIDs are common causes. (A: EM gives acral target lesions, often after HSV.) (B: ACD needs topical contact with the agent.) (D: SJS gives widespread dusky macules with mucosal erosions at ≥2 sites.) (E: HSV gives grouped vesicles, not drug-triggered recurrence with pigmentation.) Source: Ch 0063, Fixed Drug Eruption"
+  },
+  {
+   "q": "Ten days after starting trimethoprim-sulfamethoxazole, a 55-year-old develops fever >39°C, conjunctivitis, oral and genital erosions, and painful dusky atypical targets that become confluent. Epidermal detachment involves 40% of body surface area. What is the diagnosis?",
+   "options": [
+    "Toxic epidermal necrolysis",
+    "Stevens-Johnson syndrome",
+    "SJS/TEN overlap",
+    "Acute generalized exanthematous pustulosis",
+    "Serum sickness–like reaction"
+   ],
+   "answer": 0,
+   "explain": "Detachment of >30% BSA defines TEN. Sulfonamide antibiotics are among the most common causes. (B: SJS is <10% BSA.) (C: Overlap is 10–30% BSA.) (D: AGEP gives pustules with superficial erosions and lacks prominent mucosal involvement.) (E: SSLR gives urticarial lesions without epidermal necrosis.) Source: Ch 0063, Stevens-Johnson Syndrome and Toxic Epidermal Necrolysis; Table 63-3"
+  },
+  {
+   "q": "A 34-year-old's chart lists \"penicillin allergy\" from a childhood rash: hives only, which resolved without treatment. She now needs amoxicillin. What is the evidence-supported approach?",
+   "options": [
+    "Permanent avoidance of all β-lactams",
+    "Desensitization in the ICU",
+    "Avoid penicillins but use any cephalosporin freely",
+    "Skin testing to every β-lactam before any challenge",
+    "Direct oral challenge with amoxicillin without preceding skin testing"
+   ],
+   "answer": 4,
+   "explain": "For low-risk adults and children with remote histories or cutaneous-only symptoms (e.g. urticaria) that resolved untreated, evidence supports direct oral challenge without preceding skin testing. More than 95% of penicillin-labeled patients are not truly allergic. (A: Permanent avoidance compromises future care unnecessarily.) (B: Desensitization is for confirmed reactions to essential drugs.) (C: Cross-reactivity follows shared R1 side chains, so not every cephalosporin is automatically safe, and avoidance is not indicated here anyway.) (D: Skin testing is not required first in low-risk histories.) Source: Ch 0063, Role of Testing for Causality and Drug Rechallenge"
+  },
+  {
+   "q": "A 16-year-old taking valproate starts lamotrigine at a high initial dose with rapid escalation and develops a widespread morbilliform rash. Which statement about this rash risk is correct?",
+   "options": [
+    "Lamotrigine morbilliform rash is rare and unrelated to dosing",
+    "Valproate lowers lamotrigine levels and therefore reduces risk",
+    "Adults are at higher risk than children",
+    "Concomitant valproate, high starting dose, rapid escalation and young age all increase risk",
+    "The rash always indicates DIHS/DRESS"
+   ],
+   "answer": 3,
+   "explain": "Lamotrigine has a very high rate of morbilliform rash. Risk rises with higher starting doses, rapid escalation, concomitant valproate (which increases lamotrigine levels and half-life) and use in children. (A: The rate is very high and dose-related.) (B: Valproate raises lamotrigine levels.) (C: Children are at higher risk.) (E: The rash can occur even without DIHS/DRESS.) Source: Ch 0063, Morbilliform Drug Eruption"
+  },
+  {
+   "q": "A 62-year-old taking hydralazine for years presents with purpuric papules on the legs, hematuria with red cell casts, and hemoptysis. ANCA is positive. What is the most likely diagnosis?",
+   "options": [
+    "Serum sickness–like reaction",
+    "Drug-induced ANCA vasculitis",
+    "Henoch-Schönlein purpura",
+    "Warfarin necrosis",
+    "Levamisole-induced vasculopathy"
+   ],
+   "answer": 1,
+   "explain": "Drug-induced ANCA vasculitis (common culprits: PTU, methimazole, hydralazine) can cause the full range of ANCA vasculitis, including crescentic GN and alveolar hemorrhage. (A: SSLR rarely involves organs and has no immune complexes.) (C: HSP typically follows URI in children, with IgA deposits.) (D: Warfarin necrosis occurs on days 3–10 in fatty areas.) (E: Levamisole vasculopathy is linked to cocaine use, with ear and cheek necrosis.) Source: Ch 0063, Vasculitis"
+  },
+  {
+   "q": "A patient had TEN attributed to trimethoprim-sulfamethoxazole. Sulfamethoxazole-specific T cells are most likely to cross-react with which drug?",
+   "options": [
+    "Furosemide",
+    "A sulfonylurea antidiabetic agent",
+    "Another antibacterial sulfonamide",
+    "Celecoxib",
+    "Hydrochlorothiazide"
+   ],
+   "answer": 2,
+   "explain": "Sulfamethoxazole-specific lymphocytes may be activated by other antibacterial sulfonamides. (A: Diuretics lack the N4 arylamine and N1 aromatic ring.) (B: Antidiabetic sulfonamides lack the same structures.) (D: COX-2 inhibitors lack the same structures.) (E: Hydrochlorothiazide is a diuretic and lacks the same structures.) Source: Ch 0063, Cross-Sensitivity"
+  },
+  {
+   "q": "A 32-year-old who uses cocaine develops painful retiform and stellate purpura with necrosis concentrated on the ears and cheeks. Neutropenia is present, and both P-ANCA and C-ANCA are positive. What is the most likely cause?",
+   "options": [
+    "Levamisole-adulterated cocaine",
+    "Warfarin necrosis",
+    "Heparin-induced necrosis",
+    "Meningococcemia",
+    "Fixed drug eruption"
+   ],
+   "answer": 0,
+   "explain": "Levamisole-tainted cocaine causes skin necrosis mainly on the ears and cheeks, with stellate or retiform purpura, abnormal WBC counts and dual P-/C-ANCA positivity. (B: Warfarin necrosis affects fatty areas on days 3–10 of therapy.) (C: Heparin necrosis occurs at or away from injection sites during heparin therapy.) (D: Meningococcemia gives truncal and leg purpura with fever and meningitis.) (E: FDE gives recurrent fixed dusky plaques, not ANCA-positive necrosis.) Source: Ch 0063, Warfarin Necrosis of Skin"
+  },
+  {
+   "q": "A patient with a history suggesting an immediate IgE-mediated reaction to penicillin undergoes skin testing with the culprit penicillin and the major and minor determinants, and all tests are negative. What is the approximate risk of anaphylaxis if penicillin is given?",
+   "options": [
+    "0%",
+    "10%",
+    "33%",
+    "About 1%",
+    "About two-thirds"
+   ],
+   "answer": 3,
+   "explain": "Negative penicillin skin tests do not entirely exclude IgE reactivity, but the risk of anaphylaxis to penicillin after negative tests is about 1%. (A: The risk is not zero.) (B: The risk is not 10%.) (C: About one-third is the re-reaction rate for prior mild contrast reactions.) (E: About two-thirds of patients with a positive skin test react on rechallenge.) Source: Ch 0063, Role of Testing for Causality and Drug Rechallenge"
+  },
+  {
+   "q": "A 6-year-old with a viral upper respiratory illness, treated with cefaclor, develops fever, arthralgias and an urticarial, polycyclic rash 8 days later. Complement levels are normal, and there is no nephritis. What is the most likely diagnosis?",
+   "options": [
+    "Classic serum sickness",
+    "Serum sickness–like reaction",
+    "DIHS/DRESS",
+    "Acute generalized exanthematous pustulosis",
+    "Urticarial vasculitis"
+   ],
+   "answer": 1,
+   "explain": "SSLR is linked to cefaclor, penicillin, amoxicillin and others. It is more frequent in children with a concurrent viral illness and is not mediated by immune complexes or complement, so systemic involvement is rare. Most children do not react again on rechallenge. (A: Classic serum sickness involves hypocomplementemia and nephritis from immune complexes.) (C: DRESS involves the face and organs with a 2–8-week latency.) (D: AGEP gives pustules within days.) (E: Urticarial vasculitis has lesions >24 h with residual purpura.) Source: Ch 0063, Immune Complex–Dependent Reactions"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0065-interpreting-peripheral-blood-smears",
+ "name": "Interpreting Peripheral Blood Smears (Harrison Ch 65)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 65: Interpreting Peripheral Blood Smears.",
+ "chapter": "Hematology",
+ "flashcards": [
+  {
+   "front": "Stain requested for peripheral smear?",
+   "back": "Wright stain"
+  },
+  {
+   "front": "Best area of smear to examine?",
+   "back": "Feathered edge (single layer, barely touching)"
+  },
+  {
+   "front": "Order of smear examination (author)?",
+   "back": "Platelets → red cells → white cells"
+  },
+  {
+   "front": "Platelet estimate from smear?",
+   "back": "Average platelets per 100× field × 20,000"
+  },
+  {
+   "front": "Normal platelet size and ratio to RBCs?",
+   "back": "1–2 μm; ~1 per 20 red cells"
+  },
+  {
+   "front": "Large platelets suggest?",
+   "back": "Rapid turnover (young platelets) or rare inherited syndromes"
+  },
+  {
+   "front": "Thrombocytopenia without large platelets suggests?",
+   "back": "Marrow production problem"
+  },
+  {
+   "front": "Cause of falsely low automated platelet count?",
+   "back": "Platelet clumping (often from anticoagulant)"
+  },
+  {
+   "front": "Cause of falsely high automated platelet count?",
+   "back": "Neutrophil fragmentation"
+  },
+  {
+   "front": "Absent platelet granules?",
+   "back": "Handling artifact, marrow disease, or gray platelet syndrome"
+  },
+  {
+   "front": "Elevated platelet count usual causes?",
+   "back": "Myeloproliferative disorder or reaction to systemic inflammation"
+  },
+  {
+   "front": "Giant platelets + high count?",
+   "back": "Myeloproliferative disorders, especially primary thrombocythemia"
+  },
+  {
+   "front": "Red cell size reference on smear?",
+   "back": "Small lymphocyte nucleus (~8 μm)"
+  },
+  {
+   "front": "Macro-ovalocytes?",
+   "back": "Large oval red cells (MCV >100)"
+  },
+  {
+   "front": "Normal MCV but wide size variation — consider?",
+   "back": "Combined iron and B12 deficiency"
+  },
+  {
+   "front": "Anisocytosis vs poikilocytosis?",
+   "back": "Variation in size vs variation in shape"
+  },
+  {
+   "front": "RDW formula?",
+   "back": "(SD of MCV ÷ mean MCV) × 100"
+  },
+  {
+   "front": "Normal RDW and with anisocytosis?",
+   "back": "11–14%; 15–18%"
+  },
+  {
+   "front": "RDW in thalassemia vs iron deficiency?",
+   "back": "Thalassemia normal (uniform cells); iron deficiency high"
+  },
+  {
+   "front": "High RDW in atrophic gastritis suggests?",
+   "back": "Dimorphic anemia (B12 malabsorption + iron-deficiency blood loss)"
+  },
+  {
+   "front": "RDW and mortality?",
+   "back": "Elevated RDW is a risk factor for all-cause mortality (unexplained)"
+  },
+  {
+   "front": "Can red cells be hyperchromic?",
+   "back": "No — extra hemoglobin makes cells larger, not darker"
+  },
+  {
+   "front": "Basophilic stippling?",
+   "back": "Blue dots of RNA residue; especially lead poisoning"
+  },
+  {
+   "front": "Howell-Jolly bodies?",
+   "back": "Nuclear remnants; defective splenic function (or dysplasia)"
+  },
+  {
+   "front": "Nucleated red cells on smear suggest?",
+   "back": "Myelophthisis or vigorous marrow response (usually hemolysis)"
+  },
+  {
+   "front": "Red cell parasites?",
+   "back": "Malaria, Babesia"
+  },
+  {
+   "front": "Polychromatophilia?",
+   "back": "Bluish young red cells with ribosomes making hemoglobin"
+  },
+  {
+   "front": "Heinz bodies require?",
+   "back": "Vital stain (e.g., crystal violet) — precipitated hemoglobin"
+  },
+  {
+   "front": "Reticulocyte stain?",
+   "back": "New methylene blue"
+  },
+  {
+   "front": "Spherocytes seen in?",
+   "back": "Hereditary spherocytosis, other hemolytic anemias, clostridial sepsis"
+  },
+  {
+   "front": "Dacrocytes seen in?",
+   "back": "Hemolysis, severe iron deficiency, thalassemia, myelofibrosis, MDS"
+  },
+  {
+   "front": "Teardrop cells + nucleated RBCs?",
+   "back": "Myelofibrosis / extramedullary hematopoiesis"
+  },
+  {
+   "front": "Schistocytes?",
+   "back": "Helmet cells: MAHA or artificial heart valve"
+  },
+  {
+   "front": "Echinocytes?",
+   "back": "Evenly spaced spikes; drying artifact, stored blood, renal failure, malnutrition; reversible"
+  },
+  {
+   "front": "Acanthocytes?",
+   "back": "Irregular spikes; renal disease, abetalipoproteinemia, splenectomy, severe liver disease, McLeod"
+  },
+  {
+   "front": "Elliptocytes?",
+   "back": "Membrane defect (spectrin), iron deficiency, MDS, megaloblastic anemia, thalassemia"
+  },
+  {
+   "front": "Stomatocytes?",
+   "back": "Slit-like pallor; inherited membrane defect, alcoholism, dehydration artifact"
+  },
+  {
+   "front": "Target cells?",
+   "back": "Thalassemia, iron deficiency, cholestatic liver disease, hemoglobinopathies; many in HbC"
+  },
+  {
+   "front": "Red cell agglutination?",
+   "back": "Irregular clumps: paraproteinemias, autoimmune hemolytic anemia"
+  },
+  {
+   "front": "Rouleaux?",
+   "back": "Stacked coins: abnormal (raised) serum proteins"
+  },
+  {
+   "front": "Granulocyte frequency order?",
+   "back": "Neutrophils > eosinophils > basophils"
+  },
+  {
+   "front": "Neutrophil size and lobes?",
+   "back": "10–14 μm; 2–5 lobes"
+  },
+  {
+   "front": "Bands indicate?",
+   "back": "Left shift (immature neutrophils, U-shaped nucleus)"
+  },
+  {
+   "front": "Vacuolated neutrophils suggest?",
+   "back": "Bacterial sepsis"
+  },
+  {
+   "front": "Döhle bodies?",
+   "back": "1–2 μm blue peripheral inclusions (rough ER); infection, burns, inflammation"
+  },
+  {
+   "front": "Toxic granulation?",
+   "back": "Larger darker neutrophil granules; systemic inflammation"
+  },
+  {
+   "front": "Neutrophils with >5 lobes?",
+   "back": "Megaloblastic anemia (B12/folate deficiency)"
+  },
+  {
+   "front": "Giant misshapen neutrophil granules?",
+   "back": "Chédiak-Higashi syndrome"
+  },
+  {
+   "front": "Pelger-Hüet anomaly?",
+   "back": "Benign; bilobed 'pince-nez' granulocytes"
+  },
+  {
+   "front": "Eosinophil normal proportion?",
+   "back": "<1/30 of neutrophil count"
+  },
+  {
+   "front": "Eosinophil diseases manifest as?",
+   "back": "Too many cells, not morphologic change"
+  },
+  {
+   "front": "Basophils increased in?",
+   "back": "Chronic myeloid leukemia"
+  },
+  {
+   "front": "Reactive lymphocytes?",
+   "back": "Neutrophil-sized, abundant cytoplasm; viral infection"
+  },
+  {
+   "front": "Large granular lymphocytes proportion?",
+   "back": "About 1%"
+  },
+  {
+   "front": "Smudge cells?",
+   "back": "Ruptured lymphocytes; CLL (rare otherwise)"
+  },
+  {
+   "front": "Largest white blood cell?",
+   "back": "Monocyte (15–22 μm), folded nucleus, gray cytoplasm"
+  },
+  {
+   "front": "How to increase yield for abnormal circulating cells?",
+   "back": "Buffy coat smear"
+  },
+  {
+   "front": "Finger-stick smear artifact cells?",
+   "back": "Endothelial cells"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Using the oil immersion lens at the feathered edge of a smear, you count an average of 10 platelets per field over six fields. What is the rough estimated platelet count?",
+   "options": [
+    "About 200,000/μL",
+    "About 100,000/μL",
+    "About 20,000/μL",
+    "About 400,000/μL",
+    "About 2,000/μL"
+   ],
+   "answer": 0,
+   "explain": "Count platelets in 5–6 oil-immersion fields, average, and multiply by 20,000: 10 × 20,000 = about 200,000/μL. (B: 100,000/μL would be an average of 5 per field.) (C: 20,000/μL would be an average of 1 per field.) (D: 400,000/μL would be an average of 20 per field.) (E: The calculation does not give 2,000/μL.) Source: Ch 0065, Platelets"
+  },
+  {
+   "q": "A 24-year-old has a microcytic anemia. The smear shows small red cells of very uniform size, and the RDW is 12%. Which diagnosis do these findings favor?",
+   "options": [
+    "Iron deficiency",
+    "Combined iron and vitamin B12 deficiency",
+    "Thalassemia",
+    "Vitamin B12 deficiency",
+    "Myelofibrosis"
+   ],
+   "answer": 2,
+   "explain": "In thalassemia the small red cells are generally uniform in size, with a normal small RDW (normally 11–14%). (A: Iron deficiency gives large size variability and a high RDW.) (B: Combined deficiency gives a normal MCV with a wide RDW.) (D: B12 deficiency is macrocytic.) (E: Myelofibrosis shows teardrops and nucleated red cells.) Source: Ch 0065, Red Cells"
+  },
+  {
+   "q": "A 40-year-old who had a splenectomy after trauma has a smear showing dense, blue, round inclusions within many red cells. What do these inclusions represent?",
+   "options": [
+    "Precipitated hemoglobin requiring a vital stain",
+    "Residual RNA, typical of lead poisoning",
+    "Intraerythrocytic parasites",
+    "Ribosomes in young red cells",
+    "Nuclear remnants, reflecting defective splenic function"
+   ],
+   "answer": 4,
+   "explain": "Howell-Jolly bodies are dense blue nuclear remnants that the spleen normally removes. Their presence implies defective splenic function, as after splenectomy. (A: Heinz bodies need a vital stain.) (B: Basophilic stippling (RNA residue) is common in lead poisoning.) (C: Parasites such as malaria and *Babesia* look different.) (D: Polychromatophilia is a diffuse bluish hue from ribosomes.) Source: Ch 0065, Red Cell Inclusions"
+  },
+  {
+   "q": "A 3-year-old living in an old house has a mild hypochromic anemia. The smear shows red cells with coarse, diffuse blue dots. What is the most likely cause?",
+   "options": [
+    "Splenic dysfunction",
+    "Lead poisoning",
+    "Malaria",
+    "Hereditary spherocytosis",
+    "Abetalipoproteinemia"
+   ],
+   "answer": 1,
+   "explain": "Basophilic stippling (fine or coarse blue dots of RNA residue) is especially common in lead poisoning, with mild hypochromia. (A: Splenic dysfunction gives Howell-Jolly bodies.) (C: Malaria gives intraerythrocytic parasites.) (D: Hereditary spherocytosis gives spherocytes.) (E: Abetalipoproteinemia gives acanthocytes.) Source: Ch 0065, Red Cell Inclusions"
+  },
+  {
+   "q": "A healthy 35-year-old's routine automated platelet count is 45,000/μL. There is no bleeding, and the smear shows large clumps of platelets. What is the most likely explanation?",
+   "options": [
+    "Marrow production failure",
+    "Gray platelet syndrome",
+    "Myeloproliferative disorder",
+    "A falsely low automated count from platelet clumping, often caused by the anticoagulant",
+    "Neutrophil fragments miscounted as platelets"
+   ],
+   "answer": 3,
+   "explain": "Platelet clumping on the smear can cause falsely low automated counts, and the anticoagulant may cause the clumping. Large disparities between automated and manual counts should be assessed. (A: Production failure would not show abundant clumped platelets.) (B: Gray platelet syndrome shows agranular platelets.) (C: Myeloproliferative disorders usually raise the count.) (E: Neutrophil fragments falsely raise the count.) Source: Ch 0065, Platelets"
+  },
+  {
+   "q": "A 65-year-old with a mechanical aortic valve has anemia with a high LDH. Which red cell finding on the smear is most expected?",
+   "options": [
+    "Target cells",
+    "Stomatocytes",
+    "Schistocytes (helmet cells)",
+    "Elliptocytes",
+    "Acanthocytes"
+   ],
+   "answer": 2,
+   "explain": "Schistocytes are helmet-shaped cells that reflect microangiopathic hemolysis or fragmentation on an artificial heart valve. (A: Target cells are seen in thalassemia, liver disease and HbC disease.) (B: Stomatocytes are seen with membrane defects and alcoholism.) (D: Elliptocytes are seen with membrane (spectrin) defects and others.) (E: Acanthocytes are seen with renal or liver disease, abetalipoproteinemia and splenectomy.) Source: Ch 0065, Red Cell Shapes"
+  },
+  {
+   "q": "A 72-year-old has lymphocytosis. The smear shows many small, mature-appearing lymphocytes and numerous smudges of nuclear material without cytoplasm. Which diagnosis is most likely?",
+   "options": [
+    "Chronic lymphoid leukemia",
+    "Viral infection with reactive lymphocytes",
+    "Large granular lymphocytosis",
+    "Chronic myeloid leukemia",
+    "Bacterial sepsis"
+   ],
+   "answer": 0,
+   "explain": "In CLL, increased small lymphocytes rupture during smear preparation, leaving smudge cells, which are rare in the absence of CLL. (B: Reactive lymphocytes are larger, with abundant cytoplasm.) (C: Large granular lymphocytes are about 1% of lymphocytes and have blue granules.) (D: CML increases basophils and granulocytes.) (E: Sepsis gives vacuolated neutrophils, Döhle bodies and toxic granulation.) Source: Ch 0065, White Blood Cells"
+  },
+  {
+   "q": "A 68-year-old with atrophic gastritis has an MCV of 112 fL. The smear shows large oval red cells and neutrophils with six nuclear lobes. What do these findings indicate?",
+   "options": [
+    "Pelger-Hüet anomaly",
+    "Bacterial sepsis",
+    "Chédiak-Higashi syndrome",
+    "Chronic myeloid leukemia",
+    "Megaloblastic anemia (vitamin B12 or folate deficiency)"
+   ],
+   "answer": 4,
+   "explain": "Macro-ovalocytes with neutrophils of more than five lobes suggest megaloblastic anemia (folate or B12 deficiency). Atrophic gastritis can cause B12 malabsorption. (A: Pelger-Hüet gives bilobed \"pince-nez\" nuclei.) (B: Sepsis gives vacuoles, Döhle bodies and toxic granulation.) (C: Chédiak-Higashi gives giant granules.) (D: CML increases basophils.) Source: Ch 0065, White Blood Cells"
+  },
+  {
+   "q": "A 64-year-old with massive splenomegaly has anemia. The smear shows teardrop-shaped red cells and nucleated red cells. Which diagnosis is most suggested?",
+   "options": [
+    "Hereditary elliptocytosis",
+    "Autoimmune hemolytic anemia",
+    "Lead poisoning",
+    "Myelofibrosis",
+    "Clostridial sepsis"
+   ],
+   "answer": 3,
+   "explain": "Teardrop cells with nucleated red cells are characteristic of myelofibrosis and extramedullary hematopoiesis. (A: Elliptocytosis gives elliptical cells from spectrin defects.) (B: AIHA shows spherocytes and agglutination.) (C: Lead poisoning gives basophilic stippling.) (E: Clostridial sepsis gives spherocytes.) Source: Ch 0065, Red Cell Shapes; Fig. 65-18"
+  },
+  {
+   "q": "A 70-year-old with bone pain and a high total serum protein has a smear in which red cells lie in rows stacked like coins. What does this finding reflect?",
+   "options": [
+    "Autoimmune hemolytic anemia",
+    "Abnormally increased serum protein levels",
+    "A drying artifact of the smear",
+    "Hereditary spherocytosis",
+    "Renal failure"
+   ],
+   "answer": 1,
+   "explain": "Rouleaux formation, with red cells stacked like coins, reflects abnormal (increased) serum protein levels. (A: AIHA causes agglutination, meaning irregular clumps.) (C: Drying artifacts produce echinocytes, not stacks.) (D: Hereditary spherocytosis gives spherocytes.) (E: Renal failure gives echinocytes and acanthocytes.) Source: Ch 0065, Red Cell Distribution"
+  }
+ ]
+},
+{
  "id": "harrison-ch0066-anemia-and-polycythemia",
  "name": "Anemia and Polycythemia (Harrison Ch 66)",
  "blurb": "Step 2 CK review of Harrison's 22e Chapter 66: Anemia and Polycythemia.",
@@ -20541,6 +21777,776 @@ const HARRISON_TOPICS = [
  ]
 },
 {
+ "id": "harrison-ch0067-disorders-of-granulocytes-and-monocytes",
+ "name": "Disorders of Granulocytes and Monocytes (Harrison Ch 67)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 67: Disorders of Granulocytes and Monocytes.",
+ "chapter": "Hematology",
+ "flashcards": [
+  {
+   "front": "Normal WBC count?",
+   "back": "4.3–10.8 × 10⁹/L"
+  },
+  {
+   "front": "Normal neutrophil and band %?",
+   "back": "Neutrophils 45–74%; bands 0–4%"
+  },
+  {
+   "front": "Normal lymphocyte, monocyte, eosinophil, basophil %?",
+   "back": "16–45%; 4–10%; 0–7%; 0–2%"
+  },
+  {
+   "front": "Benign ethnic neutropenia?",
+   "back": "Granulocytes ~1500–2000/μL in some African-American groups, no sequelae"
+  },
+  {
+   "front": "Gene associated with benign ethnic neutropenia?",
+   "back": "Null DARC (Duffy antigen receptor) — also P. vivax resistance"
+  },
+  {
+   "front": "Neutrophil production per day?",
+   "back": "~1.3 × 10¹¹ per 80-kg person"
+  },
+  {
+   "front": "Duration of neutrophil proliferation and maturation phases?",
+   "back": "~1 week each"
+  },
+  {
+   "front": "First recognizable neutrophil precursor?",
+   "back": "Myeloblast"
+  },
+  {
+   "front": "Stage producing primary (azurophil) granules?",
+   "back": "Promyelocyte"
+  },
+  {
+   "front": "Primary granule contents?",
+   "back": "Hydrolases, elastase, MPO, cathepsin G, cationic proteins, BPI, defensins"
+  },
+  {
+   "front": "BPI function?",
+   "back": "Killing gram-negative bacteria"
+  },
+  {
+   "front": "Stage producing secondary (specific) granules?",
+   "back": "Myelocyte"
+  },
+  {
+   "front": "Secondary granule contents?",
+   "back": "Lactoferrin, B12-binding protein, NOX2 components, histaminase, CR3, laminin receptors"
+  },
+  {
+   "front": "Why secondary granules aren't true lysosomes?",
+   "back": "No acid hydrolases"
+  },
+  {
+   "front": "Transcription factor packaging secondary granules?",
+   "back": "C/EBPε (CEBPE)"
+  },
+  {
+   "front": "Causes of neutrophil hypersegmentation (>5 lobes)?",
+   "back": "Folate/B12 deficiency, WHIM syndrome"
+  },
+  {
+   "front": "Pelger-Hüet anomaly gene?",
+   "back": "Lamin B receptor (heterozygous, dominant, benign)"
+  },
+  {
+   "front": "Pseudo-Pelger-Hüet causes?",
+   "back": "Acute infection, myelodysplastic syndromes"
+  },
+  {
+   "front": "Toxic granulations are?",
+   "back": "Immature/abnormally staining azurophil granules"
+  },
+  {
+   "front": "Döhle bodies are?",
+   "back": "Ribosome-rich ER fragments"
+  },
+  {
+   "front": "Neutrophil vacuoles seen in?",
+   "back": "Acute bacterial infection, some viral (COVID-19)"
+  },
+  {
+   "front": "Neutrophil distribution among compartments?",
+   "back": "~90% marrow, 2–3% circulating, rest tissues"
+  },
+  {
+   "front": "Fraction of circulating neutrophils marginated?",
+   "back": "About half"
+  },
+  {
+   "front": "Lung margination mechanism?",
+   "back": "Capillaries ≈ neutrophil size; deformability required"
+  },
+  {
+   "front": "Rolling is mediated by?",
+   "back": "Selectins (L-, E-, P-selectin)"
+  },
+  {
+   "front": "Neutrophil ligand for E-/P-selectin?",
+   "back": "Sialyl-Lewis x (CD15s)"
+  },
+  {
+   "front": "Tight adhesion mediated by?",
+   "back": "CD18 integrins (LFA-1, Mac-1/CR3, p150,95) binding ICAM-1/2"
+  },
+  {
+   "front": "Diapedesis molecule?",
+   "back": "PECAM-1 (CD31)"
+  },
+  {
+   "front": "Neutrophil circulating half-life?",
+   "back": "6–7 h"
+  },
+  {
+   "front": "Main route of neutrophil exit from body?",
+   "back": "Oral and GI mucosa"
+  },
+  {
+   "front": "Neutrophil tissue lifespan?",
+   "back": "1–4 days"
+  },
+  {
+   "front": "Hypochlorous acid generation?",
+   "back": "H₂O₂ + Cl⁻ + myeloperoxidase"
+  },
+  {
+   "front": "Enzyme converting superoxide to H₂O₂?",
+   "back": "Superoxide dismutase"
+  },
+  {
+   "front": "Lactoferrin function?",
+   "back": "Chelates iron (especially inhibits fungi)"
+  },
+  {
+   "front": "What gives pus its green color?",
+   "back": "Myeloperoxidase"
+  },
+  {
+   "front": "Cytokines prolonging neutrophil life?",
+   "back": "G-CSF, IFN-γ"
+  },
+  {
+   "front": "NETs?",
+   "back": "DNA scaffold with granule proteins that immobilizes microbes"
+  },
+  {
+   "front": "CXC chemokine attracting neutrophils?",
+   "back": "IL-8"
+  },
+  {
+   "front": "Clues to phagocytic cell disorder?",
+   "back": "Recurrent bacterial/fungal infections, aphthous ulcers without pus, gingivitis, periodontitis"
+  },
+  {
+   "front": "Infections uncommon in phagocyte defects?",
+   "back": "Sepsis and meningitis"
+  },
+  {
+   "front": "ANC thresholds?",
+   "back": "<1000 rising risk; <500 flora uncontrolled; <200 no local inflammation"
+  },
+  {
+   "front": "Most common cause of neutropenia?",
+   "back": "Iatrogenic (cytotoxic/immunosuppressive drugs)"
+  },
+  {
+   "front": "Antibiotics inhibiting myeloid precursors?",
+   "back": "Chloramphenicol, TMP-SMX, flucytosine, vidarabine; also zidovudine"
+  },
+  {
+   "front": "Infections causing neutropenia?",
+   "back": "TB, typhoid, brucellosis, tularemia, measles, mono, malaria, viral hepatitis, leishmaniasis, AIDS"
+  },
+  {
+   "front": "Hapten drug neutropenia onset?",
+   "back": "Within 7 days (hours if pre-sensitized)"
+  },
+  {
+   "front": "Common hapten neutropenia drugs?",
+   "back": "Sulfa compounds, penicillins, cephalosporins"
+  },
+  {
+   "front": "Recovery from drug immune neutropenia?",
+   "back": "Starts 5–7 days, complete by 10 days"
+  },
+  {
+   "front": "Rechallenge after drug neutropenia?",
+   "back": "Avoid — abrupt recurrence"
+  },
+  {
+   "front": "LGL syndrome features?",
+   "back": "Neutropenia, polyclonal hypergammaglobulinemia, splenomegaly, RA, no lymphadenopathy"
+  },
+  {
+   "front": "LGL neutropenia treatments?",
+   "back": "Glucocorticoids, cyclosporine, methotrexate, monoclonals"
+  },
+  {
+   "front": "Felty syndrome triad?",
+   "back": "Rheumatoid arthritis, splenomegaly, neutropenia"
+  },
+  {
+   "front": "Felty syndrome mechanisms?",
+   "back": "Antineutrophil antibodies, LGLs, anti-G-CSF antibodies; splenectomy may help"
+  },
+  {
+   "front": "Kostmann syndrome?",
+   "back": "ANC <100/μL, often fatal; HAX1"
+  },
+  {
+   "front": "Severe chronic and cyclic neutropenia gene?",
+   "back": "ELANE (neutrophil elastase)"
+  },
+  {
+   "front": "Cartilage-hair hypoplasia gene?",
+   "back": "RMRP"
+  },
+  {
+   "front": "Shwachman-Diamond syndrome?",
+   "back": "Neutropenia + pancreatic insufficiency; SBDS"
+  },
+  {
+   "front": "WHIM syndrome?",
+   "back": "Warts, hypogammaglobulinemia, infections, myelokathexis; CXCR4"
+  },
+  {
+   "front": "Reticular dysgenesis?",
+   "back": "No myeloid or lymphoid cells; AK2"
+  },
+  {
+   "front": "G-CSF receptor mutations in congenital neutropenia?",
+   "back": "Linked to leukemia"
+  },
+  {
+   "front": "Neonatal neutropenia maternal causes?",
+   "back": "Transplacental antineutrophil IgG; maternal thiazides"
+  },
+  {
+   "front": "Most important acute cause of neutrophilia?",
+   "back": "Infection"
+  },
+  {
+   "front": "Glucocorticoid effect on neutrophils?",
+   "back": "Increased marrow release + demargination"
+  },
+  {
+   "front": "Epinephrine effect on neutrophils?",
+   "back": "Demargination from spleen/lungs; doubles count in minutes"
+  },
+  {
+   "front": "Smoking and neutrophils?",
+   "back": "Can raise count above normal"
+  },
+  {
+   "front": "Leukemoid reaction definition?",
+   "back": "Persistent ≥30,000–50,000/μL, mature, nonclonal"
+  },
+  {
+   "front": "Drugs impairing neutrophil adherence?",
+   "back": "Aspirin, colchicine, alcohol, glucocorticoids, ibuprofen, piroxicam"
+  },
+  {
+   "front": "LAD inheritance?",
+   "back": "All autosomal recessive"
+  },
+  {
+   "front": "LAD 1 defect and gene?",
+   "back": "CD18 (ITGB2), chromosome 21q"
+  },
+  {
+   "front": "LAD 1 clinical features?",
+   "back": "Delayed cord separation, neutrophilia 15–20k, necrotic skin/mucosal infections, periodontitis"
+  },
+  {
+   "front": "LAD 1 common organisms?",
+   "back": "S. aureus, enteric gram-negatives"
+  },
+  {
+   "front": "LAD 1 inflammation mechanism?",
+   "back": "Macrophages lacking neutrophils make IL-23 → IL-17"
+  },
+  {
+   "front": "LAD 2 defect?",
+   "back": "Fucosylation of sialyl-Lewis x (SLC35C1, CDG IIc) — rolling defect"
+  },
+  {
+   "front": "LAD 2 features?",
+   "back": "Bombay (hh) blood type, cognitive impairment, short stature, milder infections"
+  },
+  {
+   "front": "LAD 3?",
+   "back": "FERMT3; impaired integrin activation; infections, leukocytosis, petechiae"
+  },
+  {
+   "front": "Most common neutrophil defect?",
+   "back": "Myeloperoxidase deficiency (~1 in 2000)"
+  },
+  {
+   "front": "MPO deficiency clinical?",
+   "back": "Usually silent; Candida with diabetes"
+  },
+  {
+   "front": "Acquired MPO deficiency?",
+   "back": "AML, myelomonocytic leukemia"
+  },
+  {
+   "front": "Test abnormal in MPO deficiency that mimics CGD?",
+   "back": "DHR assay"
+  },
+  {
+   "front": "Chédiak-Higashi gene?",
+   "back": "LYST (CHS1, 1q42), autosomal recessive"
+  },
+  {
+   "front": "Chédiak-Higashi features?",
+   "back": "Giant granules, partial albinism, nystagmus, pyogenic infections, neuropathy"
+  },
+  {
+   "front": "CHS accelerated phase?",
+   "back": "Hemophagocytic syndrome + aggressive lymphoma; needs BMT"
+  },
+  {
+   "front": "CHS neutrophil defect?",
+   "back": "Impaired chemotaxis and slow phagolysosome fusion; NK impaired"
+  },
+  {
+   "front": "Specific granule deficiency?",
+   "back": "No secondary granules/lactoferrin, no defensins; CEBPE or SMARCD2"
+  },
+  {
+   "front": "Specific granule deficiency bleeding cause?",
+   "back": "Platelet α granule abnormality"
+  },
+  {
+   "front": "CGD enzyme?",
+   "back": "NADPH oxidase (NOX2)"
+  },
+  {
+   "front": "CGD inheritance?",
+   "back": "~2/3 X-linked (gp91/CYBB); rest autosomal recessive"
+  },
+  {
+   "front": "CGD incidence?",
+   "back": "~1 in 100,000–200,000"
+  },
+  {
+   "front": "CGD organisms (North America)?",
+   "back": "S. aureus, Serratia, Burkholderia cepacia, Nocardia, Aspergillus"
+  },
+  {
+   "front": "CGD organisms outside North America?",
+   "back": "Salmonella, TB, BCG"
+  },
+  {
+   "front": "CGD inflammatory complications?",
+   "back": "Granulomas obstructing GI/GU tracts, suppuration, aphthous ulcers"
+  },
+  {
+   "front": "CGD autoimmune associations?",
+   "back": "ITP, JIA; discoid lupus in X-linked carriers"
+  },
+  {
+   "front": "CGD late liver complications?",
+   "back": "Nodular regenerative hyperplasia, portal hypertension"
+  },
+  {
+   "front": "CGD and atherosclerosis?",
+   "back": "Apparently protected"
+  },
+  {
+   "front": "CGD diagnostic tests?",
+   "back": "DHR (flow) or NBT"
+  },
+  {
+   "front": "False-abnormal DHR causes?",
+   "back": "MPO deficiency, acetaminophen"
+  },
+  {
+   "front": "CGD prophylaxis?",
+   "back": "TMP-SMX + itraconazole"
+  },
+  {
+   "front": "IFN-γ in CGD?",
+   "back": "50 μg/m² SC 3×/week; cuts infections by 70%"
+  },
+  {
+   "front": "TNF blockers in CGD colitis?",
+   "back": "Extreme caution — profound infection risk"
+  },
+  {
+   "front": "CGD granulomatous obstruction treatment?",
+   "back": "Glucocorticoids"
+  },
+  {
+   "front": "NEMO deficiency?",
+   "back": "X-linked; ectodermal dysplasia; broad bacterial/fungal/mycobacterial/viral susceptibility"
+  },
+  {
+   "front": "IRAK4/MyD88 deficiency?",
+   "back": "Pyogenic infections with blunted fever early; Candida-resistant; improves with age"
+  },
+  {
+   "front": "Mendelian mycobacterial susceptibility defects?",
+   "back": "IFN-γ/IL-12 axis (IFNGR, IL12R, STAT1, NEMO, ISG15)"
+  },
+  {
+   "front": "GATA2 deficiency features?",
+   "back": "Warts, disseminated mycobacteria, monocytopenia, low NK/B, MDS/leukemia, PAP"
+  },
+  {
+   "front": "Monocyte half-life?",
+   "back": "12–24 h"
+  },
+  {
+   "front": "Origin of many tissue macrophages?",
+   "back": "Embryonic yolk sac"
+  },
+  {
+   "front": "TNF-α effects?",
+   "back": "Pyrogen, gram-negative shock, cachexia, oxidant production"
+  },
+  {
+   "front": "Granuloma formation controlled by?",
+   "back": "IFN-γ"
+  },
+  {
+   "front": "Macrophage enzyme in smoking emphysema?",
+   "back": "Macrophage elastase"
+  },
+  {
+   "front": "Infections causing monocytosis?",
+   "back": "TB, brucellosis, SBE, RMSF, malaria, visceral leishmaniasis"
+  },
+  {
+   "front": "Autoantibodies blocking macrophage killing?",
+   "back": "Anti-IFN-γ, anti-IL-23, anti-GM-CSF (mycobacteria, fungi, Nocardia)"
+  },
+  {
+   "front": "HIV co-receptor on monocytes?",
+   "back": "CCR5"
+  },
+  {
+   "front": "TRAPS cause?",
+   "back": "Gain-of-function TNF-α receptor mutation"
+  },
+  {
+   "front": "FMF gene?",
+   "back": "PYRIN"
+  },
+  {
+   "front": "CIAS1 syndromes?",
+   "back": "NOMID, familial cold urticaria, Muckle-Wells"
+  },
+  {
+   "front": "PAPA syndrome?",
+   "back": "Pyoderma gangrenosum, acne, sterile pyogenic arthritis; PSTPIP1"
+  },
+  {
+   "front": "Monocytopenia causes?",
+   "back": "Acute infection, stress, glucocorticoids, GATA2, aplastic anemia, hairy cell leukemia, AML"
+  },
+  {
+   "front": "Eosinophil vs neutrophil lifespan and recirculation?",
+   "back": "Eosinophils longer-lived; can recirculate"
+  },
+  {
+   "front": "Eosinophil chemokine?",
+   "back": "Eotaxin"
+  },
+  {
+   "front": "Helminths where eosinophils are central?",
+   "back": "Hookworm, schistosomiasis, Strongyloides, toxocariasis, trichinosis, filariasis, echinococcosis, cysticercosis"
+  },
+  {
+   "front": "Eosinophil granule core protein?",
+   "back": "Major basic protein (arginine-rich, histaminase activity)"
+  },
+  {
+   "front": "Charcot-Leyden crystals?",
+   "back": "Lysophospholipase (eosinophil protein; asthma sputum)"
+  },
+  {
+   "front": "Eosinophil ribonucleases?",
+   "back": "EDN and ECP (kill RSV)"
+  },
+  {
+   "front": "Dominant eosinophil growth factor?",
+   "back": "IL-5"
+  },
+  {
+   "front": "Eosinophilia definition?",
+   "back": ">500/μL"
+  },
+  {
+   "front": "Drugs causing eosinophilia?",
+   "back": "Iodides, aspirin, sulfonamides, nitrofurantoin, penicillins, cephalosporins"
+  },
+  {
+   "front": "Malignancies with eosinophilia?",
+   "back": "Hodgkin, mycosis fungoides, CML, lung/stomach/pancreas/ovary/uterus cancers"
+  },
+  {
+   "front": "Cytokine therapies causing eosinophilia?",
+   "back": "IL-2, GM-CSF"
+  },
+  {
+   "front": "Idiopathic HES counts?",
+   "back": "Up to 50,000–100,000/μL"
+  },
+  {
+   "front": "HES most severe organs?",
+   "back": "Heart and CNS"
+  },
+  {
+   "front": "HES cardiac pathology?",
+   "back": "Thrombosis, endocardial fibrosis, restrictive endomyocardiopathy"
+  },
+  {
+   "front": "HES subset responsive to imatinib?",
+   "back": "PDGFR mutations"
+  },
+  {
+   "front": "Other HES treatments?",
+   "back": "Glucocorticoids, hydroxyurea, IFN-α, anti-IL-5/IL-5R"
+  },
+  {
+   "front": "Eosinophilia-myalgia syndrome?",
+   "back": "Eosinophils >1000/μL + disabling myalgias; L-tryptophan contaminants"
+  },
+  {
+   "front": "EMS treatment and mortality?",
+   "back": "Stop L-tryptophan, glucocorticoids; fatal up to 5%"
+  },
+  {
+   "front": "Eosinopenia causes?",
+   "back": "Stress (acute bacterial infection), glucocorticoids"
+  },
+  {
+   "front": "Job syndrome gene?",
+   "back": "Dominant-negative STAT3"
+  },
+  {
+   "front": "Job syndrome features?",
+   "back": "Broad nose, kyphoscoliosis, eczema, retained primary teeth, cold abscesses, pneumatoceles"
+  },
+  {
+   "front": "Job syndrome vascular/CNS findings?",
+   "back": "Coronary aneurysms, cerebral demyelinated plaques"
+  },
+  {
+   "front": "Job syndrome IgE?",
+   "back": ">2000 IU/mL with only mild allergy"
+  },
+  {
+   "front": "Job syndrome T cell defect?",
+   "back": "Reduced IL-17-producing T cells"
+  },
+  {
+   "front": "DOCK8 deficiency?",
+   "back": "AR; high IgE, severe allergy, HSV/HPV/molluscum, cancer"
+  },
+  {
+   "front": "STAT3 gain of function?",
+   "back": "Childhood lymphadenopathy, autoimmune cytopenias, multiorgan autoimmunity, ILD"
+  },
+  {
+   "front": "Steroid / epinephrine / endotoxin challenge tests assess?",
+   "back": "Marrow reserve / marginated pool / marginating ability"
+  },
+  {
+   "front": "In vivo inflammation test?",
+   "back": "Rebuck skin window or skin blister assay"
+  },
+  {
+   "front": "Chronic neutropenia with good marrow reserve — prophylaxis?",
+   "back": "Not needed"
+  },
+  {
+   "front": "ANC <500 chronic/cyclic prophylaxis?",
+   "back": "TMP-SMX 160/800 bid (or quinolone) + G-CSF"
+  },
+  {
+   "front": "Exposures for phagocyte-defect patients to avoid?",
+   "back": "Mulch, manure, soil, dust (Nocardia, Aspergillus)"
+  },
+  {
+   "front": "Cure for most congenital phagocyte defects?",
+   "back": "Bone marrow transplantation"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 6-year-old boy has had a *Staphylococcus aureus* liver abscess, *Serratia marcescens* osteomyelitis and *Aspergillus* pneumonia, along with suppurative lymphadenitis and aphthous ulcers. Which test is most appropriate to confirm the suspected diagnosis?",
+   "options": [
+    "CH50 complement assay",
+    "Dihydrorhodamine (DHR) oxidation test",
+    "Wright stain looking for giant neutrophil granules",
+    "Flow cytometry for CD18 expression",
+    "Serum IgE level"
+   ],
+   "answer": 1,
+   "explain": "CGD (NADPH oxidase defect) causes infections with *S. aureus*, *Serratia*, *Burkholderia cepacia*, *Nocardia* and *Aspergillus*, with suppuration and aphthous ulcers. It is detected by the NBT or DHR test. (A: Complement assays do not test the oxidative burst.) (C: Giant granules point to Chédiak-Higashi syndrome.) (D: CD18 flow cytometry diagnoses LAD 1.) (E: IgE is raised in Job syndrome.) Source: Ch 0067, Chronic Granulomatous Disease; Laboratory Diagnosis"
+  },
+  {
+   "q": "An infant whose umbilical cord separated at 5 weeks has recurrent necrotic skin infections that heal slowly without pus formation, severe gingivitis, and a persistent neutrophil count of 20,000/μL between infections. Which molecule is most likely defective?",
+   "options": [
+    "NADPH oxidase (gp91phox)",
+    "Myeloperoxidase",
+    "Sialyl-Lewis x fucosylation",
+    "CD18, the common β chain of the leukocyte integrins",
+    "Lysosomal trafficking regulator (LYST)"
+   ],
+   "answer": 3,
+   "explain": "LAD 1 (CD18 defect) causes delayed umbilical cord separation and persistent neutrophilia of 15,000–20,000/μL, because the cells cannot marginate. It also causes necrotic, slow-healing skin and mucosal infections and periodontitis. (A: CGD has normal adhesion and causes granulomas and suppuration.) (B: MPO deficiency is usually clinically silent.) (C: The sialyl-Lewis x defect is LAD 2, with Bombay blood type and milder infections.) (E: A LYST defect causes Chédiak-Higashi syndrome.) Source: Ch 0067, Disorders of Adhesion; Table 67-4"
+  },
+  {
+   "q": "A 4-year-old with silvery hair, partial oculocutaneous albinism and nystagmus has recurrent *S. aureus* infections. The smear shows giant cytoplasmic granules in the neutrophils. Which gene is affected?",
+   "options": [
+    "LYST (CHS1)",
+    "CEBPE",
+    "CYBB",
+    "ELANE",
+    "CXCR4"
+   ],
+   "answer": 0,
+   "explain": "Chédiak-Higashi syndrome (autosomal recessive LYST/CHS1 defect) causes giant granules, partial albinism, nystagmus and pyogenic infections. (B: CEBPE causes specific granule deficiency.) (C: CYBB causes X-linked CGD.) (D: ELANE causes severe chronic and cyclic neutropenia.) (E: CXCR4 causes WHIM syndrome.) Source: Ch 0067, Disorders of Neutrophil Granules"
+  },
+  {
+   "q": "A 50-year-old with poorly controlled diabetes has recurrent candidiasis but no history of serious bacterial infections. The DHR assay is abnormal, and peroxidase staining shows no peroxidase in the neutrophils. What is the most likely diagnosis?",
+   "options": [
+    "X-linked chronic granulomatous disease",
+    "Specific granule deficiency",
+    "Myeloperoxidase deficiency",
+    "Leukocyte adhesion deficiency type 1",
+    "Chédiak-Higashi syndrome"
+   ],
+   "answer": 2,
+   "explain": "MPO deficiency is the most common neutrophil defect. It is usually clinically silent but causes *Candida* infections when diabetes is present. It gives an abnormal DHR assay, which can mimic CGD. (A: CGD causes severe bacterial and fungal infections from childhood.) (B: Specific granule deficiency causes recurrent bacterial infections and lacks secondary granules.) (D: LAD 1 causes neutrophilia and necrotic infections.) (E: CHS shows giant granules.) Source: Ch 0067, Disorders of Neutrophil Granules"
+  },
+  {
+   "q": "Five days after starting a cephalosporin, a 40-year-old develops an ANC of 200/μL. The marrow shows no malignancy, and the drug is stopped. Which statement about the expected course is correct?",
+   "options": [
+    "A diagnostic rechallenge should be done to confirm causation",
+    "Lifelong G-CSF will be required",
+    "Bone marrow transplantation is the treatment of choice",
+    "Recovery typically takes several months",
+    "Recovery usually begins in 5–7 days, is complete by 10 days, and the drug should not be given again"
+   ],
+   "answer": 4,
+   "explain": "In hapten-mediated drug neutropenia, recovery after stopping the drug usually begins in 5–7 days and is complete by 10 days. Readministration should be avoided because abrupt neutropenia often results. (A: Diagnostic challenge should be avoided.) (B: Stopping the drug is sufficient for recovery.) (C: BMT is not indicated for drug-induced immune neutropenia.) (D: Recovery takes days, not months.) Source: Ch 0067, Neutropenia"
+  },
+  {
+   "q": "A healthy 25-year-old's WBC is 6,000/μL at rest and 12,000/μL a few minutes after an all-out sprint, with no immature forms. What best explains the rise?",
+   "options": [
+    "Epinephrine-induced demargination of neutrophils from the spleen and lungs",
+    "Release of new neutrophils from marrow reserves over several days",
+    "A leukemoid reaction",
+    "Leukocyte adhesion deficiency",
+    "A myeloproliferative disorder"
+   ],
+   "answer": 0,
+   "explain": "Epinephrine release, as with vigorous exercise, demarginates neutrophils in the spleen and lungs and doubles the neutrophil count within minutes. (B: Marrow release produces a slower rise, often with bands.) (C: A leukemoid reaction is ≥30,000–50,000/μL.) (D: LAD causes persistent neutrophilia, not an exercise-related rise.) (E: The rise is transient and physiologic.) Source: Ch 0067, Neutrophilia"
+  },
+  {
+   "q": "A 70-year-old with severe pneumonia has a persistent WBC of 45,000/μL composed of mature, nonclonal neutrophils. What is the best term for this finding?",
+   "options": [
+    "Benign ethnic neutrophilia",
+    "Shift to the left only",
+    "Leukemoid reaction",
+    "Chronic myeloid leukemia",
+    "Pseudo-Pelger-Hüet anomaly"
+   ],
+   "answer": 2,
+   "explain": "Persistent neutrophilia of ≥30,000–50,000/μL is called a leukemoid reaction. The circulating neutrophils are usually mature and not clonally derived. (A: Benign ethnic neutropenia involves low counts.) (B: A left shift describes immature forms, not this degree of neutrophilia.) (D: CML is clonal.) (E: Pseudo-Pelger-Hüet describes bilobed nuclei in infection or MDS.) Source: Ch 0067, Neutrophilia"
+  },
+  {
+   "q": "A 62-year-old with long-standing seropositive rheumatoid arthritis has recurrent bacterial infections, splenomegaly and an ANC of 400/μL. What is the most likely diagnosis?",
+   "options": [
+    "Cyclic neutropenia",
+    "Felty syndrome",
+    "Kostmann syndrome",
+    "Benign ethnic neutropenia",
+    "Shwachman-Diamond syndrome"
+   ],
+   "answer": 1,
+   "explain": "Felty syndrome is the triad of rheumatoid arthritis, splenomegaly and neutropenia, mediated by antibodies and LGLs. Splenectomy may raise the count. (A: Cyclic neutropenia recurs at intervals and is linked to ELANE.) (C: Kostmann syndrome is congenital, with ANC <100/μL.) (D: Benign ethnic neutropenia causes no infections.) (E: Shwachman-Diamond includes pancreatic insufficiency in childhood.) Source: Ch 0067, Neutropenia"
+  },
+  {
+   "q": "A 10-year-old boy has confirmed X-linked chronic granulomatous disease. Which regimen most reduces his risk of serious infections?",
+   "options": [
+    "Lifelong G-CSF alone",
+    "Prophylactic penicillin alone",
+    "Long-term systemic glucocorticoids",
+    "A TNF-α blocker",
+    "Prophylactic trimethoprim-sulfamethoxazole and itraconazole, plus subcutaneous IFN-γ"
+   ],
+   "answer": 4,
+   "explain": "In CGD, prophylactic TMP-SMX and itraconazole markedly reduce life-threatening infections. IFN-γ (50 μg/m² SC three times weekly) reduces infections by 70%, additive to antibiotics. (A: G-CSF does not fix the oxidase defect.) (B: Penicillin alone does not cover the CGD organisms.) (C: Steroids are used only for granulomatous obstruction.) (D: TNF blockers profoundly increase infection risk in CGD.) Source: Ch 0067, Laboratory Diagnosis and Management"
+  },
+  {
+   "q": "A 15-year-old with eczema, a broad nose and scoliosis has primary teeth that did not fall out. He has recurrent staphylococcal skin abscesses that are strikingly non-inflamed, pneumonias that left pneumatoceles, and a serum IgE of 5,000 IU/mL. Which defect is most likely?",
+   "options": [
+    "Autosomal recessive DOCK8 deficiency",
+    "NEMO deficiency",
+    "IRAK4 deficiency",
+    "Dominant-negative STAT3 mutation",
+    "GATA2 deficiency"
+   ],
+   "answer": 3,
+   "explain": "Job syndrome (dominant-negative STAT3) causes characteristic facies, kyphoscoliosis, eczema, retained primary teeth, cold abscesses, pneumatoceles and IgE >2000 IU/mL. (A: DOCK8 deficiency causes severe allergy and viral infections.) (B: NEMO deficiency causes ectodermal dysplasia and broad infection susceptibility.) (C: IRAK4 deficiency causes pyogenic infections with blunted fever but no high IgE.) (E: GATA2 deficiency causes monocytopenia, warts and mycobacteria.) Source: Ch 0067, Hyperimmunoglobulin E–Recurrent Infection Syndrome"
+  },
+  {
+   "q": "A 45-year-old with an eosinophil count of 18,000/μL for 8 months has restrictive cardiomyopathy and endocardial fibrosis, with no parasitic, allergic or drug cause. Molecular testing finds a PDGFR-involving rearrangement. Which therapy is most effective?",
+   "options": [
+    "Imatinib",
+    "Albendazole",
+    "Splenectomy",
+    "Discontinuation of L-tryptophan",
+    "Observation"
+   ],
+   "answer": 0,
+   "explain": "Some idiopathic HES cases involve PDGF receptor mutations and are extremely sensitive to the tyrosine kinase inhibitor imatinib. (B: Albendazole is not indicated once parasites are excluded.) (C: Splenectomy is not an HES treatment.) (D: L-tryptophan relates to eosinophilia-myalgia syndrome.) (E: Cardiac involvement requires aggressive treatment.) Source: Ch 0067, Eosinophilia"
+  },
+  {
+   "q": "A 35-year-old has disseminated *Mycobacterium avium* complex infection, extensive warts and pulmonary alveolar proteinosis. Blood counts show profound monocytopenia with low NK and B cells, and HIV testing is negative. What is the most likely diagnosis?",
+   "options": [
+    "Hairy cell leukemia",
+    "GATA2 deficiency",
+    "Chronic granulomatous disease",
+    "Leukocyte adhesion deficiency type 2",
+    "Myeloperoxidase deficiency"
+   ],
+   "answer": 1,
+   "explain": "GATA2 deficiency (autosomal dominant) causes disseminated warts and mycobacteria, profound monocytopenia with low NK and B cells, myelodysplasia and pulmonary alveolar proteinosis. (A: Hairy cell leukemia causes monocytopenia but not this inherited infection pattern with PAP.) (C: CGD causes infections with *S. aureus*, *Serratia*, *Burkholderia*, *Nocardia* and *Aspergillus*; profound monocytopenia is not a feature.) (D: LAD 2 causes neutrophilia, Bombay phenotype and cognitive impairment.) (E: MPO deficiency is usually silent.) Source: Ch 0067, Table 67-4; Disorders of the Mononuclear Phagocyte System"
+  },
+  {
+   "q": "A healthy 30-year-old African-American woman with no infection history has an ANC of 1,600/μL on several occasions. The rest of the CBC is normal. Which finding is associated with this condition?",
+   "options": [
+    "ELANE mutation",
+    "Antineutrophil antibodies",
+    "Splenic sequestration",
+    "Null expression of the Duffy antigen receptor for chemokines (DARC)",
+    "Vitamin B12 deficiency"
+   ],
+   "answer": 3,
+   "explain": "Benign ethnic neutropenia (granulocytes often 1500–2000/μL without sequelae) is associated with null expression of DARC, the Duffy antigen receptor, which also confers resistance to *P. vivax*. (A: ELANE causes severe chronic or cyclic neutropenia with infections.) (B: Antineutrophil antibodies cause autoimmune neutropenia.) (C: Splenic sequestration requires splenomegaly.) (E: B12 deficiency causes macrocytosis and hypersegmentation.) Source: Ch 0067, introduction"
+  },
+  {
+   "q": "A 2-year-old has chronic neutropenia, steatorrhea from exocrine pancreatic insufficiency, and poor growth. Mutation in which gene is most likely?",
+   "options": [
+    "HAX1",
+    "RMRP",
+    "SBDS",
+    "AK2",
+    "CXCR4"
+   ],
+   "answer": 2,
+   "explain": "Shwachman-Diamond syndrome causes neutropenia with pancreatic insufficiency, from SBDS mutations. (A: HAX1 causes Kostmann syndrome.) (B: RMRP causes cartilage-hair hypoplasia.) (D: AK2 causes reticular dysgenesis.) (E: CXCR4 causes WHIM syndrome.) Source: Ch 0067, Hereditary Neutropenias"
+  }
+ ]
+},
+{
  "id": "harrison-ch0069-bleeding-and-thrombosis",
  "name": "Bleeding and Thrombosis (Harrison Ch 69)",
  "blurb": "Step 2 CK review of Harrison's 22e Chapter 69: Bleeding and Thrombosis.",
@@ -20843,6 +22849,808 @@ const HARRISON_TOPICS = [
    ],
    "answer": 4,
    "explain": "Glanzmann thrombasthenia (absent or dysfunctional GpIIb/IIIa) is a platelet aggregation defect. Aggregation is absent to all agonists except ristocetin, which depends on GpIb and VWF. (A: Bernard-Soulier is an adhesion defect (GpIb-IX-V).) (B: VWD is also an adhesion defect.) (C: Factor VIII affects secondary hemostasis.) (D: Aspirin doesn't abolish aggregation to all agonists.) Source: Ch 0069, Table 69-1; Platelet Plug Formation"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0070-enlargement-of-lymph-nodes-and-spleen",
+ "name": "Enlargement of Lymph Nodes and Spleen (Harrison Ch 70)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 70: Enlargement of Lymph Nodes and Spleen.",
+ "chapter": "Hematology",
+ "flashcards": [
+  {
+   "front": "Normal palpable submandibular nodes in children/young adults?",
+   "back": "Soft, flat, <1 cm"
+  },
+  {
+   "front": "Upper size of normal palpable inguinal nodes in adults?",
+   "back": "Up to 2 cm"
+  },
+  {
+   "front": "Malignancy rate of lymphadenopathy in primary care?",
+   "back": "<1%"
+  },
+  {
+   "front": "Share of primary care lymphadenopathy that is nonspecific or URI-related?",
+   "back": "More than two-thirds"
+  },
+  {
+   "front": "Referral series: benign vs malignant lymphadenopathy?",
+   "back": "84% benign; 16% malignant (lymphoma or metastatic adenocarcinoma)"
+  },
+  {
+   "front": "Most common specific benign causes of lymphadenopathy in referral series?",
+   "back": "Infectious mononucleosis, toxoplasmosis, tuberculosis"
+  },
+  {
+   "front": "Drug classically noted in lymphadenopathy history?",
+   "back": "Diphenylhydantoin"
+  },
+  {
+   "front": "Age after which malignant causes of lymphadenopathy increase?",
+   "back": "After age 50"
+  },
+  {
+   "front": "Adult with cervical adenopathy and tobacco use — exam needed?",
+   "back": "Thorough ENT examination"
+  },
+  {
+   "front": "Definition of generalized lymphadenopathy?",
+   "back": "≥3 noncontiguous lymph node areas"
+  },
+  {
+   "front": "Nonmalignant causes of generalized adenopathy?",
+   "back": "EBV/CMV mononucleosis, toxoplasmosis, AIDS, other viruses, SLE, mixed connective tissue disease"
+  },
+  {
+   "front": "Malignant causes of generalized adenopathy in adults?",
+   "back": "Acute and chronic lymphocytic leukemias, lymphomas"
+  },
+  {
+   "front": "Occipital adenopathy suggests?",
+   "back": "Scalp infection"
+  },
+  {
+   "front": "Preauricular adenopathy suggests?",
+   "back": "Conjunctival infection, cat-scratch disease"
+  },
+  {
+   "front": "Most frequent site of regional adenopathy?",
+   "back": "Neck"
+  },
+  {
+   "front": "Malignant causes of cervical adenopathy?",
+   "back": "Metastases from head and neck, breast, lung, thyroid"
+  },
+  {
+   "front": "Supraclavicular/scalene node enlargement is?",
+   "back": "Always abnormal"
+  },
+  {
+   "front": "Virchow's node?",
+   "back": "Left supraclavicular node with metastatic GI cancer"
+  },
+  {
+   "front": "Other primaries metastasizing to supraclavicular nodes?",
+   "back": "Lung, breast, testis, ovary"
+  },
+  {
+   "front": "Nonneoplastic causes of supraclavicular adenopathy?",
+   "back": "Tuberculosis, sarcoidosis, toxoplasmosis"
+  },
+  {
+   "front": "Usual cause of axillary adenopathy?",
+   "back": "Injury or local infection of the ipsilateral arm"
+  },
+  {
+   "front": "Malignant causes of axillary adenopathy?",
+   "back": "Melanoma, lymphoma, breast cancer (women)"
+  },
+  {
+   "front": "STDs causing inguinal adenopathy?",
+   "back": "LGV, primary syphilis, genital herpes, chancroid"
+  },
+  {
+   "front": "Malignant sources of inguinal node metastases?",
+   "back": "Rectum, genitalia, lower extremity (melanoma)"
+  },
+  {
+   "front": "Node size almost always benign/reactive?",
+   "back": "<1.0 cm² (1 × 1 cm or less)"
+  },
+  {
+   "front": "Best size cutoff for malignant/granulomatous nodes (one study)?",
+   "back": "2.25 cm² (1.5 × 1.5 cm)"
+  },
+  {
+   "front": "Diameter predicting malignant/granulomatous biopsy in ages 9–25?",
+   "back": ">2 cm"
+  },
+  {
+   "front": "Nodes ≤1 cm² without systemic signs — management?",
+   "back": "Observe after excluding mononucleosis and/or toxoplasmosis"
+  },
+  {
+   "front": "Mechanism of node tenderness?",
+   "back": "Capsular stretching from rapid (usually inflammatory) enlargement"
+  },
+  {
+   "front": "Malignancy that can cause rapid painful node enlargement?",
+   "back": "Acute leukemia"
+  },
+  {
+   "front": "Lymphoma node characteristics?",
+   "back": "Large, discrete, symmetric, rubbery, firm, mobile, nontender"
+  },
+  {
+   "front": "Metastatic cancer node characteristics?",
+   "back": "Hard, nontender, nonmovable (fixed)"
+  },
+  {
+   "front": "Lymphadenopathy + splenomegaly implies?",
+   "back": "Systemic illness (mono, lymphoma, leukemia, SLE, sarcoidosis, toxoplasmosis, cat-scratch)"
+  },
+  {
+   "front": "Symptoms of thoracic adenopathy?",
+   "back": "Cough/wheeze, hoarseness (recurrent laryngeal), dysphagia, SVC/subclavian swelling"
+  },
+  {
+   "front": "Mediastinal adenopathy in the young?",
+   "back": "Infectious mononucleosis, sarcoidosis"
+  },
+  {
+   "front": "Unilateral paratracheal adenopathy mimicking lymphoma in endemic areas?",
+   "back": "Histoplasmosis"
+  },
+  {
+   "front": "Mediastinal/hilar adenopathy differential in older patients?",
+   "back": "Lung cancer, lymphoma, metastatic carcinoma, TB, fungal infection, sarcoidosis"
+  },
+  {
+   "front": "Intraabdominal/retroperitoneal enlarged nodes are usually?",
+   "back": "Malignant (lymphoma; germ cell tumors in young men)"
+  },
+  {
+   "front": "Kikuchi's disease?",
+   "back": "Histiocytic necrotizing lymphadenitis"
+  },
+  {
+   "front": "Rosai-Dorfman disease?",
+   "back": "Sinus histiocytosis with massive lymphadenopathy"
+  },
+  {
+   "front": "Castleman's disease?",
+   "back": "Giant lymph node hyperplasia"
+  },
+  {
+   "front": "Mucocutaneous lymph node syndrome?",
+   "back": "Kawasaki's disease"
+  },
+  {
+   "front": "Lipid storage diseases causing lymphadenopathy?",
+   "back": "Gaucher, Niemann-Pick, Fabry, Tangier"
+  },
+  {
+   "front": "Endocrine cause of lymphadenopathy?",
+   "back": "Hyperthyroidism"
+  },
+  {
+   "front": "Drugs causing hypersensitivity lymphadenopathy?",
+   "back": "Diphenylhydantoin, hydralazine, allopurinol"
+  },
+  {
+   "front": "Fungal causes of lymphadenopathy?",
+   "back": "Histoplasmosis, coccidioidomycosis, paracoccidioidomycosis"
+  },
+  {
+   "front": "Chlamydial causes of lymphadenopathy?",
+   "back": "Lymphogranuloma venereum, trachoma"
+  },
+  {
+   "front": "Family practice study: share of lymphadenopathy patients with no labs?",
+   "back": "51%"
+  },
+  {
+   "front": "Most common tests ordered for lymphadenopathy in family practice?",
+   "back": "CBC 33%, throat culture 16%, CXR 12%, monospot 10%"
+  },
+  {
+   "front": "Labs if SLE suspected in lymphadenopathy?",
+   "back": "Antinuclear and anti-DNA antibodies"
+  },
+  {
+   "front": "CXR showing infiltrate or mediastinal nodes suggests?",
+   "back": "TB, histoplasmosis, sarcoidosis, lymphoma, lung cancer, metastases"
+  },
+  {
+   "front": "Accuracy of CT/MRI for cervical node metastases?",
+   "back": "65–90%, comparable"
+  },
+  {
+   "front": "Ultrasound L/S axis ratio cutoff in head and neck cancer?",
+   "back": "<2.0, 95% sensitivity and specificity"
+  },
+  {
+   "front": "How long may lymph node biopsy be delayed?",
+   "back": "Up to two weeks"
+  },
+  {
+   "front": "Indications for prompt node biopsy?",
+   "back": "Solitary hard nontender cervical node in older smoker; supraclavicular nodes; firm movable nodes suggesting lymphoma"
+  },
+  {
+   "front": "Suspected head and neck primary, no mucosal lesion — biopsy?",
+   "back": "Excisional biopsy of the largest node"
+  },
+  {
+   "front": "Suspicious mucosal lesion with hard cervical node — biopsy first?",
+   "back": "The mucosal lesion"
+  },
+  {
+   "front": "Should FNA be the first procedure for lymphadenopathy?",
+   "back": "No — too little tissue, delays diagnosis"
+  },
+  {
+   "front": "Appropriate uses of FNA?",
+   "back": "Thyroid nodules; confirming relapse of known diagnosis"
+  },
+  {
+   "front": "Share of primary care lymphadenopathy needing biopsy?",
+   "back": "<5%"
+  },
+  {
+   "front": "Positive predictors for biopsy (hematology unit model)?",
+   "back": "Age >40, supraclavicular, >2.25 cm², hard, nontender"
+  },
+  {
+   "front": "Negative predictors for biopsy (hematology unit model)?",
+   "back": "Age <40, <1.0 cm², nonhard, tender/painful"
+  },
+  {
+   "front": "Ages 9–25 biopsy predictors?",
+   "back": "Node >2 cm and abnormal CXR positive; recent ENT symptoms negative"
+  },
+  {
+   "front": "Follow-up interval for presumed benign lymphadenopathy?",
+   "back": "2–4 weeks"
+  },
+  {
+   "front": "Antibiotics for lymphadenopathy?",
+   "back": "Only with strong evidence of bacterial infection"
+  },
+  {
+   "front": "Why avoid glucocorticoids for lymphadenopathy?",
+   "back": "Lympholytic effect obscures lymphoma, leukemia, Castleman; delays healing, activates infection"
+  },
+  {
+   "front": "Exception allowing glucocorticoids for lymphadenopathy?",
+   "back": "Life-threatening pharyngeal obstruction from Waldeyer's ring in mononucleosis"
+  },
+  {
+   "front": "Embryologic origin of spleen?",
+   "back": "Dorsal mesogastrium, ~5 weeks' gestation"
+  },
+  {
+   "front": "Splenic ligaments?",
+   "back": "Gastrolienal (stomach), lienorenal (kidney)"
+  },
+  {
+   "front": "Frequency of accessory spleens?",
+   "back": "~20%"
+  },
+  {
+   "front": "Three normal physiologic roles of the spleen?",
+   "back": "RBC quality control (red pulp); antibody synthesis (white pulp); removal of antibody-coated bacteria/cells"
+  },
+  {
+   "front": "Red pulp vs white pulp?",
+   "back": "Red: blood-filled sinuses and RE-lined cords; white: lymphoid follicles"
+  },
+  {
+   "front": "Splenic blood flow?",
+   "back": "~150 mL/min via splenic artery"
+  },
+  {
+   "front": "Splenic culling?",
+   "back": "Retention and destruction of old, less deformable RBCs in the cords"
+  },
+  {
+   "front": "Splenic pitting?",
+   "back": "Removing inclusions (parasites, Howell-Jolly, Heinz bodies) as RBCs pass slits"
+  },
+  {
+   "front": "Howell-Jolly bodies are?",
+   "back": "Nuclear remnants"
+  },
+  {
+   "front": "Heinz bodies are?",
+   "back": "Denatured hemoglobin"
+  },
+  {
+   "front": "White pulp compartments?",
+   "back": "B-cell follicles, marginal zone, periarteriolar T-cell areas"
+  },
+  {
+   "front": "Three adaptive splenic functions?",
+   "back": "Clearance of bacteria/particulates; immune responses; extramedullary hematopoiesis"
+  },
+  {
+   "front": "Does the human spleen store RBCs or contract?",
+   "back": "No"
+  },
+  {
+   "front": "Fraction of total body platelets in the spleen?",
+   "back": "About one-third"
+  },
+  {
+   "front": "Symptoms of splenic disease?",
+   "back": "LUQ pain and heaviness; early satiety if massive"
+  },
+  {
+   "front": "Causes of splenic pain?",
+   "back": "Acute capsular stretching, infarction, capsular inflammation"
+  },
+  {
+   "front": "Splenic emboli in SBE (Soma Weiss)?",
+   "back": "Severe LUQ and pleuritic chest pain"
+  },
+  {
+   "front": "Splenic infarction common in?",
+   "back": "Children with sickle cell crises"
+  },
+  {
+   "front": "Splenic rupture consequences?",
+   "back": "Intraperitoneal bleeding, shock, death; may be painless"
+  },
+  {
+   "front": "Normal spleen weight?",
+   "back": "<250 g"
+  },
+  {
+   "front": "Normal spleen size by ultrasound?",
+   "back": "Max cephalocaudad diameter 13 cm"
+  },
+  {
+   "front": "Normal spleen size by radionuclide scan?",
+   "back": "Length 12 cm and/or width 7 cm"
+  },
+  {
+   "front": "Palpable spleen in healthy male college freshmen?",
+   "back": "3%, no lymphoid malignancy at 10 years"
+  },
+  {
+   "front": "Proportion of palpable spleens involved in Hodgkin?",
+   "back": "Two-thirds"
+  },
+  {
+   "front": "Inspection sign of massive splenomegaly?",
+   "back": "LUQ fullness descending on inspiration"
+  },
+  {
+   "front": "Auscultation findings over spleen?",
+   "back": "Venous hum or friction rub"
+  },
+  {
+   "front": "Palpation from above maneuver?",
+   "back": "Middleton maneuver"
+  },
+  {
+   "front": "Bimanual splenic palpation position?",
+   "back": "Supine with flexed knees"
+  },
+  {
+   "front": "Where to begin splenic palpation?",
+   "back": "Left lower quadrant, moving toward left costal margin"
+  },
+  {
+   "front": "Value of right lateral decubitus palpation?",
+   "back": "Adds nothing to supine exam"
+  },
+  {
+   "front": "Nixon's method?",
+   "back": "Right side down; dullness >8 cm above costal margin = enlarged"
+  },
+  {
+   "front": "Castell's method?",
+   "back": "Supine; lowest ICS anterior axillary line dull on full inspiration = enlarged"
+  },
+  {
+   "front": "Borders of Traube's space?",
+   "back": "6th rib, left midaxillary line, left costal margin"
+  },
+  {
+   "front": "Sensitivity of splenic palpation vs percussion?",
+   "back": "Palpation 56–71%; percussion 59–82%"
+  },
+  {
+   "front": "Which spleen exam is more reproducible?",
+   "back": "Palpation"
+  },
+  {
+   "front": "Suggested sequence for spleen exam?",
+   "back": "Percuss first; if positive, palpate"
+  },
+  {
+   "front": "LUQ masses mimicking splenomegaly?",
+   "back": "Gastric/colon tumors, pancreatic or renal cysts/tumors"
+  },
+  {
+   "front": "Imaging of choice for spleen size?",
+   "back": "Ultrasonography"
+  },
+  {
+   "front": "Advantage of radionuclide spleen scan?",
+   "back": "Shows accessory splenic tissue"
+  },
+  {
+   "front": "MRI vs CT for spleen?",
+   "back": "MRI offers no advantage"
+  },
+  {
+   "front": "Splenic lesion no imaging detects reliably?",
+   "back": "Patchy infiltration (e.g., Hodgkin)"
+  },
+  {
+   "front": "Three mechanisms of splenomegaly?",
+   "back": "Hyperplasia/hypertrophy; passive congestion; infiltration"
+  },
+  {
+   "front": "Work hypertrophy examples?",
+   "back": "Hereditary spherocytosis, thalassemia"
+  },
+  {
+   "front": "Immune hyperplasia examples?",
+   "back": "Mononucleosis, SBE, ITP, SLE, Felty's"
+  },
+  {
+   "front": "Congestive splenomegaly causes?",
+   "back": "Cirrhosis, Budd-Chiari, CHF (portal hypertension)"
+  },
+  {
+   "front": "Infiltrative splenomegaly causes?",
+   "back": "Lymphoma, metastases, amyloidosis, Gaucher, MPN with extramedullary hematopoiesis"
+  },
+  {
+   "front": "Banti's disease?",
+   "back": "Portal hypertension (any cause) with splenomegaly"
+  },
+  {
+   "front": "Most common metastatic tumor to spleen?",
+   "back": "Melanoma"
+  },
+  {
+   "front": "Splenomegaly of unknown etiology examples?",
+   "back": "Idiopathic, berylliosis, iron-deficiency anemia"
+  },
+  {
+   "front": "Splenomegaly from immunotherapy listed?",
+   "back": "Interleukin 2 therapy"
+  },
+  {
+   "front": "Thyrotoxicosis splenomegaly mechanism?",
+   "back": "Benign lymphoid hypertrophy"
+  },
+  {
+   "front": "Massive splenomegaly definition?",
+   "back": ">8 cm below left costal margin and/or ≥1000 g"
+  },
+  {
+   "front": "Causes of massive splenomegaly (Table 70-3)?",
+   "back": "CML, lymphomas, hairy cell, myelofibrosis, PV, Gaucher, CLL, sarcoidosis, AIHA, diffuse splenic hemangiomatosis"
+  },
+  {
+   "front": "Splenomegaly with increased RBCs?",
+   "back": "Polycythemia vera"
+  },
+  {
+   "front": "Splenomegaly with low granulocytes?",
+   "back": "Felty's, congestive splenomegaly, leukemias"
+  },
+  {
+   "front": "Splenomegaly with low platelets?",
+   "back": "Congestive splenomegaly, Gaucher, ITP"
+  },
+  {
+   "front": "Hypersplenism definition?",
+   "back": "Splenomegaly, cytopenia(s), normal/hyperplastic marrow, response to splenectomy"
+  },
+  {
+   "front": "Least reliable feature of hypersplenism?",
+   "back": "Response to splenectomy (granulocytopenia may recur)"
+  },
+  {
+   "front": "RBC morphology in hypersplenism?",
+   "back": "Usually normal; may be spherocytic"
+  },
+  {
+   "front": "Reticulocyte index in hypersplenism?",
+   "back": "Increased, but less than expected (splenic sequestration)"
+  },
+  {
+   "front": "When is splenectomy needed for Hodgkin staging?",
+   "back": "Only clinical stage I–II if radiation alone planned"
+  },
+  {
+   "front": "Why noninvasive splenic staging in Hodgkin is unreliable?",
+   "back": "1/3 of normal-sized spleens involved; 1/3 enlarged spleens tumor-free"
+  },
+  {
+   "front": "Splenectomy effect in CML?",
+   "back": "No change in natural history; comfort and fewer transfusions"
+  },
+  {
+   "front": "Chronic B-cell leukemias responsive to splenectomy?",
+   "back": "Hairy cell leukemia, prolymphocytic leukemia"
+  },
+  {
+   "front": "Abscopal effect?",
+   "back": "Systemic tumor regression after splenic irradiation (esp. CLL, prolymphocytic leukemia)"
+  },
+  {
+   "front": "Splenosis?",
+   "back": "Peritoneal seeding of splenic tissue after rupture, not connected to portal circulation"
+  },
+  {
+   "front": "Splenectomy indications in tertiary series?",
+   "back": "Diagnostic 10%, therapeutic 44%, Hodgkin staging 20%, incidental 26%"
+  },
+  {
+   "front": "Perhaps the only contraindication to splenectomy?",
+   "back": "Marrow failure with spleen as sole hematopoietic tissue"
+  },
+  {
+   "front": "Concern with laparoscopic splenectomy?",
+   "back": "Higher risk of portal venous thrombosis and Budd-Chiari"
+  },
+  {
+   "front": "Immediate post-splenectomy counts?",
+   "back": "Leukocytosis to 25,000/μL; thrombocytosis to 1 × 10⁶/μL; normal in 2–3 weeks"
+  },
+  {
+   "front": "Chronic post-splenectomy smear?",
+   "back": "Aniso/poikilocytosis, Howell-Jolly, Heinz bodies, basophilic stippling, occasional nucleated RBC"
+  },
+  {
+   "front": "Postsplenectomy RBC changes with spleen present suggest?",
+   "back": "Splenic infiltration by tumor"
+  },
+  {
+   "front": "Bacteria threatening splenectomized patients?",
+   "back": "S. pneumoniae, H. influenzae, some gram-negative enterics"
+  },
+  {
+   "front": "Age group most prone to post-splenectomy pneumococcal sepsis?",
+   "back": "<20 years"
+  },
+  {
+   "front": "Actuarial sepsis risk after splenectomy?",
+   "back": "~7% in 10 years"
+  },
+  {
+   "front": "Case fatality of pneumococcal sepsis after splenectomy?",
+   "back": "50–80%"
+  },
+  {
+   "front": "Lifetime serious infection risk without spleen?",
+   "back": "~25%"
+  },
+  {
+   "front": "When is post-splenectomy infection risk highest?",
+   "back": "First 3 years"
+  },
+  {
+   "front": "Viral infection risk after splenectomy?",
+   "back": "Not increased"
+  },
+  {
+   "front": "Immune defects after splenectomy?",
+   "back": "Cannot clear opsonized bacteria; poor antibody to T cell–independent (polysaccharide) antigens"
+  },
+  {
+   "front": "Pneumococcal vaccine timing before elective splenectomy?",
+   "back": "2 weeks before"
+  },
+  {
+   "front": "ACIP pneumococcal revaccination after splenectomy?",
+   "back": "5 years"
+  },
+  {
+   "front": "Other vaccines for splenectomy?",
+   "back": "N. meningitidis; H. influenzae type b may be given"
+  },
+  {
+   "front": "Fever in splenectomized patient?",
+   "back": "Medical emergency"
+  },
+  {
+   "front": "Routine penicillin prophylaxis after splenectomy?",
+   "back": "Not recommended (resistance)"
+  },
+  {
+   "front": "Parasite with increased risk after splenectomy?",
+   "back": "Babesia (avoid Cape Cod)"
+  },
+  {
+   "front": "Causes of hyposplenism?",
+   "back": "Splenectomy, sickle cell autosplenectomy, splenic irradiation"
+  },
+  {
+   "front": "Palpable spleen in sickle cell disease after age 5 suggests?",
+   "back": "Coexisting hemoglobinopathy (thalassemia, Hb C)"
+  },
+  {
+   "front": "Congenital asplenia?",
+   "back": "Failed left coelomic development: liver on left, two right lungs, two right atria/ventricles"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Virchow's node is an enlarged left supraclavicular node infiltrated by metastatic cancer from which primary site?",
+   "options": [
+    "Thyroid",
+    "Head and neck",
+    "Gastrointestinal tract",
+    "Melanoma of the lower extremity",
+    "Prostate"
+   ],
+   "answer": 2,
+   "explain": "Virchow's node is a left supraclavicular node with metastatic cancer from a gastrointestinal primary. (A: Thyroid cancer is a cause of malignant neck adenopathy. It doesn't define Virchow's node.) (B: Head and neck primaries cause cervical metastases.) (D: Melanoma of the leg spreads to inguinal nodes.) (E: The chapter does not list prostate cancer as a cause of Virchow's node.) Source: Ch 0070, Clinical Assessment"
+  },
+  {
+   "q": "Generalized lymphadenopathy is defined as involvement of:",
+   "options": [
+    "Three or more noncontiguous lymph node areas",
+    "Two or more contiguous lymph node areas",
+    "Any single node larger than 2 cm",
+    "Bilateral cervical node chains",
+    "Two noncontiguous lymph node areas"
+   ],
+   "answer": 0,
+   "explain": "Generalized adenopathy means involvement of three or more noncontiguous lymph node areas. (B: Contiguous areas count as regional involvement.) (C: Size has nothing to do with the definition.) (D: Bilateral cervical nodes are a single anatomic region.) (E: The definition requires three areas, not two.) Source: Ch 0070, Clinical Assessment"
+  },
+  {
+   "q": "A 66-year-old chronic tobacco user has a solitary, hard, nontender cervical node. A careful ENT examination shows no mucosal lesion. What is the next step?",
+   "options": [
+    "Fine-needle aspiration of the node",
+    "Empiric antibiotics and reexamination in 2 weeks",
+    "A short course of glucocorticoids",
+    "Observation with follow-up in 2–4 weeks",
+    "Excisional biopsy of the largest node"
+   ],
+   "answer": 4,
+   "explain": "When no suspicious mucosal lesion is found, the largest node should be excised for biopsy. Prompt biopsy is indicated in this high-risk setting. (A: FNA should not be the first diagnostic procedure. It gives too little tissue and delays the diagnosis.) (B: Antibiotics are not indicated without strong evidence of bacterial infection.) (C: Glucocorticoids obscure diagnoses such as lymphoma.) (D: Observation is for presumed benign causes, not suspected malignancy.) Source: Ch 0070, Laboratory Investigation"
+  },
+  {
+   "q": "Which description best fits lymph nodes involved by lymphoma?",
+   "options": [
+    "Hard, nontender, and fixed to surrounding tissue",
+    "Large, discrete, symmetric, rubbery, firm, mobile, and nontender",
+    "Soft, flat, and under 1 cm",
+    "Painful, with rapid enlargement and capsular stretching",
+    "Tender, with erythema over the node"
+   ],
+   "answer": 1,
+   "explain": "Lymphoma nodes tend to be large, discrete, symmetric, rubbery, firm, mobile and nontender. (A: Hard, fixed, nontender nodes suggest metastatic cancer.) (C: Soft, flat nodes under 1 cm are normal, for example submandibular nodes in young people.) (D: Painful, rapidly enlarging nodes suggest inflammation, or sometimes acute leukemia.) (E: Tenderness with erythema suggests an inflammatory process.) Source: Ch 0070, Clinical Assessment"
+  },
+  {
+   "q": "In which situation is glucocorticoid treatment of lymphadenopathy appropriate?",
+   "options": [
+    "Persistent cervical adenopathy of unclear cause",
+    "Suspected lymphoma while awaiting biopsy",
+    "Generalized adenopathy suspected to be Castleman's disease",
+    "Life-threatening pharyngeal obstruction from Waldeyer's ring enlargement in infectious mononucleosis",
+    "Tender reactive inguinal nodes after a leg injury"
+   ],
+   "answer": 3,
+   "explain": "Pharyngeal obstruction from Waldeyer's ring in infectious mononucleosis is the stated exception to avoiding glucocorticoids. (A: Glucocorticoids should not be used to treat lymphadenopathy in general.) (B: Their lympholytic effect obscures lymphoma.) (C: They also obscure Castleman's disease.) (E: Reactive nodes need no glucocorticoids.) Source: Ch 0070, Laboratory Investigation"
+  },
+  {
+   "q": "Up to what size are palpable inguinal nodes considered normal in a healthy adult?",
+   "options": [
+    "2 cm",
+    "0.5 cm",
+    "1 cm",
+    "3 cm",
+    "4 cm"
+   ],
+   "answer": 0,
+   "explain": "Healthy adults may have palpable inguinal nodes of up to 2 cm, which are considered normal. (B: 0.5 cm is well under the stated limit.) (C: The 1 cm figure applies to submandibular nodes in children and young adults.) (D: 3 cm is above the normal limit.) (E: 4 cm is above the normal limit.) Source: Ch 0070, Lymphadenopathy"
+  },
+  {
+   "q": "Which disorder is associated with massive splenomegaly (palpable >8 cm below the left costal margin)?",
+   "options": [
+    "Infectious mononucleosis",
+    "Hereditary spherocytosis",
+    "Hairy cell leukemia",
+    "Systemic lupus erythematosus",
+    "Subacute bacterial endocarditis"
+   ],
+   "answer": 2,
+   "explain": "Hairy cell leukemia is listed in Table 70-3 as a cause of massive splenomegaly. (A: Mononucleosis causes immune hyperplasia. It is not in Table 70-3.) (B: Spherocytosis causes work hypertrophy. It is not in Table 70-3.) (D: SLE is a disorder of immunoregulation. It is not in Table 70-3.) (E: SBE causes immune hyperplasia. It is not in Table 70-3.) Source: Ch 0070, Table 70-3"
+  },
+  {
+   "q": "Which feature is part of the definition of hypersplenism?",
+   "options": [
+    "Hypocellular bone marrow",
+    "Normal or hyperplastic bone marrow",
+    "Absent reticulocytes",
+    "Normal blood counts",
+    "A normal-sized spleen"
+   ],
+   "answer": 1,
+   "explain": "Hypersplenism is splenomegaly with cytopenia(s), a normal or hyperplastic marrow, and a response to splenectomy. (A: A hypocellular marrow points to marrow failure, not hypersplenism.) (C: The reticulocyte production index rises, though less than expected.) (D: Cytopenia is a defining feature.) (E: Splenomegaly is a defining feature.) Source: Ch 0070, Laboratory Assessment"
+  },
+  {
+   "q": "A patient who has not had a splenectomy has Howell-Jolly bodies, Heinz bodies, and marked anisocytosis and poikilocytosis on the peripheral smear. What should be suspected?",
+   "options": [
+    "Accessory spleen",
+    "Iron-deficiency anemia",
+    "Portal hypertension",
+    "Splenic infiltration by tumor",
+    "Hereditary spherocytosis"
+   ],
+   "answer": 3,
+   "explain": "Postsplenectomy-type red cell changes in a patient who still has a spleen suggest tumor infiltration that has disrupted culling and pitting. (A: An accessory spleen preserves splenic function.) (B: Iron deficiency doesn't explain Howell-Jolly and Heinz bodies.) (C: Portal hypertension causes congestive splenomegaly, not loss of pitting.) (E: Spherocytosis causes spherocytes and work hypertrophy, not loss of pitting.) Source: Ch 0070, Splenectomy"
+  },
+  {
+   "q": "Which of the following is perhaps the only contraindication to splenectomy?",
+   "options": [
+    "Immune thrombocytopenia",
+    "Traumatic splenic rupture",
+    "Hairy cell leukemia",
+    "Chronic myeloid leukemia with massive splenomegaly",
+    "Marrow failure with the enlarged spleen as the only source of hematopoietic tissue"
+   ],
+   "answer": 4,
+   "explain": "Marrow failure, in which the enlarged spleen is the only hematopoietic tissue, is perhaps the only contraindication. (A: Immune cytopenias are an indication, not a contraindication.) (B: Traumatic rupture is a common indication.) (C: Splenectomy is effective secondary or tertiary therapy for hairy cell leukemia.) (D: In CML, splenectomy relieves symptoms and reduces transfusion needs.) Source: Ch 0070, Splenectomy"
+  },
+  {
+   "q": "When should pneumococcal vaccine be given to a patient scheduled for elective splenectomy?",
+   "options": [
+    "2 weeks before surgery",
+    "On the day of surgery",
+    "2 weeks after surgery",
+    "3 months after surgery",
+    "Only if fever develops after surgery"
+   ],
+   "answer": 0,
+   "explain": "Pneumococcal vaccine should be given to all patients 2 weeks before elective splenectomy. (B: This is later than the recommended timing.) (C: This is later than the recommended timing.) (D: This is later than the recommended timing.) (E: Vaccination is preventive. Unexplained fever is a medical emergency.) Source: Ch 0070, Splenectomy"
+  },
+  {
+   "q": "A 12-year-old with sickle cell disease has a palpable spleen. What does this suggest?",
+   "options": [
+    "Iron-deficiency anemia",
+    "Hereditary spherocytosis",
+    "A coexisting hemoglobinopathy, such as hemoglobin C",
+    "Splenic lymphoma",
+    "An accessory spleen"
+   ],
+   "answer": 2,
+   "explain": "Autosplenectomy is usual in sickle cell disease. A palpable spleen after age 5 suggests a coexisting hemoglobinopathy such as thalassemia or hemoglobin C. (A: Iron deficiency is not the stated explanation.) (B: Hereditary spherocytosis is not the stated explanation.) (D: Splenic lymphoma is not the stated explanation.) (E: An accessory spleen is not the stated explanation.) Source: Ch 0070, Splenectomy"
+  },
+  {
+   "q": "Which finding is a positive Castell's sign?",
+   "options": [
+    "Dullness more than 8 cm above the costal margin, with the patient lying on the right side",
+    "Resonance in the lowest left intercostal space on full inspiration",
+    "Dullness when percussing Traube's semilunar space",
+    "Dullness on full inspiration in the lowest intercostal space in the anterior axillary line, with the patient supine",
+    "A venous hum over the left upper quadrant"
+   ],
+   "answer": 3,
+   "explain": "Castell's method percusses the lowest intercostal space in the anterior axillary line with the patient supine. Dullness on full inspiration suggests splenomegaly. (A: This is Nixon's method.) (B: Resonance on full inspiration is normal.) (C: This is percussion of Traube's space, a separate technique.) (E: A venous hum is an auscultation finding.) Source: Ch 0070, Clinical Assessment"
+  },
+  {
+   "q": "What advantage does a liver-spleen radionuclide scan have over other methods of assessing the spleen?",
+   "options": [
+    "Reliable detection of patchy infiltration by Hodgkin's lymphoma",
+    "It shows accessory splenic tissue",
+    "It can be done at the bedside",
+    "Lowest cost",
+    "Best assessment of splenic cysts and infarcts"
+   ],
+   "answer": 1,
+   "explain": "Nuclear medicine scans have the advantage of showing accessory splenic tissue. (A: No imaging technique reliably detects patchy infiltration.) (C: Ultrasound is portable. The equipment for nuclear scans is not.) (D: Nuclear scans are costly. Ultrasound is the cheaper option.) (E: CT, MRI and ultrasound assess structural lesions more readily.) Source: Ch 0070, Clinical Assessment"
   }
  ]
 },
