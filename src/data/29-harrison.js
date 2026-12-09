@@ -16931,6 +16931,3302 @@ const HARRISON_TOPICS = [
  ]
 },
 {
+ "id": "harrison-ch0059-approach-to-the-patient-with-a-skin-disorder",
+ "name": "Approach to the Patient with a Skin Disorder (Harrison Ch 59)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 59: Approach to the Patient with a Skin Disorder.",
+ "chapter": "Dermatology",
+ "flashcards": [
+  {
+   "front": "Macule vs patch?",
+   "back": "Flat; macule <2 cm, patch >2 cm"
+  },
+  {
+   "front": "Papule vs nodule size?",
+   "back": "Papule <0.5 cm; nodule 0.5–5 cm"
+  },
+  {
+   "front": "Plaque?",
+   "back": "Flat-topped raised lesion >1 cm"
+  },
+  {
+   "front": "Vesicle vs bulla?",
+   "back": "Fluid-filled; vesicle <0.5 cm, bulla >0.5 cm"
+  },
+  {
+   "front": "Does a pustule mean infection?",
+   "back": "No — not necessarily"
+  },
+  {
+   "front": "Wheal?",
+   "back": "Raised erythematous edematous papule/plaque from transient vasodilation/permeability"
+  },
+  {
+   "front": "Lichenification?",
+   "back": "Skin thickening with accentuated skin markings"
+  },
+  {
+   "front": "Scale?",
+   "back": "Excess stratum corneum"
+  },
+  {
+   "front": "Erosion vs ulcer?",
+   "back": "Erosion: epidermis only; ulcer: epidermis + part of dermis"
+  },
+  {
+   "front": "Excoriation?",
+   "back": "Linear/angular erosions from scratching"
+  },
+  {
+   "front": "Poikiloderma?",
+   "back": "Variegated pigmentation + atrophy + telangiectasias"
+  },
+  {
+   "front": "Lichenoid eruption?",
+   "back": "Violaceous polygonal lesions like lichen planus"
+  },
+  {
+   "front": "Herpetiform?",
+   "back": "Grouped configuration"
+  },
+  {
+   "front": "Systemic causes of pruritus?",
+   "back": "CKD, cholestasis, pregnancy, malignancy, thyroid disease, polycythemia vera"
+  },
+  {
+   "front": "Melanoma warning features?",
+   "back": "Asymmetry, irregular border, color variegation, diameter >6 mm, change"
+  },
+  {
+   "front": "Most common melanoma type?",
+   "back": "Superficial spreading"
+  },
+  {
+   "front": "Rosacea distribution and morphology?",
+   "back": "Cheeks, nose, forehead, chin; erythema, telangiectasias, papules, pustules"
+  },
+  {
+   "front": "Seborrheic dermatitis?",
+   "back": "Scalp, eyebrows, perinasal; greasy yellow-brown scale"
+  },
+  {
+   "front": "Atopic dermatitis distribution?",
+   "back": "Antecubital and popliteal fossae"
+  },
+  {
+   "front": "Dyshidrotic eczema?",
+   "back": "Deep vesicles on palms, soles, sides of digits"
+  },
+  {
+   "front": "Nickel allergy sites?",
+   "back": "Earlobes, fingers (also metal snaps)"
+  },
+  {
+   "front": "Psoriasis distribution and features?",
+   "back": "Elbows, knees, scalp, lower back; silvery scale; nail pits"
+  },
+  {
+   "front": "Lichen planus distribution and morphology?",
+   "back": "Wrists, ankles, mouth; violaceous flat-topped papules"
+  },
+  {
+   "front": "Keratosis pilaris?",
+   "back": "Keratotic follicular papules on extensor arms/thighs, buttocks"
+  },
+  {
+   "front": "Vitiligo appearance?",
+   "back": "Chalk-white macules"
+  },
+  {
+   "front": "Seborrheic keratosis?",
+   "back": "Brown greasy 'stuck-on' plaques"
+  },
+  {
+   "front": "Impetigo hallmark?",
+   "back": "Honey-colored crusts"
+  },
+  {
+   "front": "Varicella pattern?",
+   "back": "Crops on face/trunk progressing macule → vesicle → crust"
+  },
+  {
+   "front": "Pityriasis rosea?",
+   "back": "Herald patch then Christmas-tree papules with collarette scale"
+  },
+  {
+   "front": "Tinea versicolor?",
+   "back": "Scaly hyper/hypopigmented macules on trunk"
+  },
+  {
+   "front": "Candidiasis skin hallmark?",
+   "back": "Macerated erythema with satellite pustules"
+  },
+  {
+   "front": "Scabies distribution?",
+   "back": "Finger webs, groin, axillae, under breasts; burrows"
+  },
+  {
+   "front": "Dermatofibroma sign?",
+   "back": "Dimpling with lateral compression"
+  },
+  {
+   "front": "Basal cell carcinoma?",
+   "back": "Pearly papule with telangiectatic border on sun-damaged face"
+  },
+  {
+   "front": "SCC typical sites?",
+   "back": "Face, lower lip, ears"
+  },
+  {
+   "front": "Actinic keratosis?",
+   "back": "Rough adherent scale on sun-exposed skin"
+  },
+  {
+   "front": "Transient acantholytic dermatosis site?",
+   "back": "Anterior chest"
+  },
+  {
+   "front": "Four features to note on skin exam?",
+   "back": "Distribution, lesion type, shape, arrangement"
+  },
+  {
+   "front": "Examine or take history first in derm?",
+   "back": "Examine first, fully disrobed"
+  },
+  {
+   "front": "Generalized exanthem in a hospitalized patient?",
+   "back": "Drug eruption likely"
+  },
+  {
+   "front": "Lesions on elbows, knees, scalp?",
+   "back": "Psoriasis or dermatitis herpetiformis"
+  },
+  {
+   "front": "Nonblanching palpable purpura?",
+   "back": "Necrotizing vasculitis"
+  },
+  {
+   "front": "Target lesions?",
+   "back": "Erythema multiforme (sulfonamides, HSV)"
+  },
+  {
+   "front": "Linear vesicles?",
+   "back": "External cause — allergic contact or irritant dermatitis"
+  },
+  {
+   "front": "Family history most relevant in derm?",
+   "back": "Melanoma, atopy, psoriasis, acne"
+  },
+  {
+   "front": "Punch biopsy depth?",
+   "back": "To subcutaneous tissue"
+  },
+  {
+   "front": "Where to scrape for KOH?",
+   "back": "Edge of scaling lesion"
+  },
+  {
+   "front": "KOH findings: dermatophyte vs Candida?",
+   "back": "Hyphae vs pseudohyphae with budding yeast"
+  },
+  {
+   "front": "KOH 'spaghetti and meatballs'?",
+   "back": "Tinea versicolor"
+  },
+  {
+   "front": "Tzanck smear technique?",
+   "back": "Unroof early vesicle, scrape base, Giemsa/Wright"
+  },
+  {
+   "front": "Tzanck multinucleated giant cells?",
+   "back": "HSV or VZV — confirm virus with culture, IF or PCR"
+  },
+  {
+   "front": "Diascopy: urticaria vs vasculitis?",
+   "back": "Urticaria blanches; vasculitic purpura doesn't"
+  },
+  {
+   "front": "Apple jelly on diascopy?",
+   "back": "Granuloma"
+  },
+  {
+   "front": "Dermoscopy main use?",
+   "back": "Pigmented lesions"
+  },
+  {
+   "front": "Wood's lamp wavelength?",
+   "back": "360 nm UV"
+  },
+  {
+   "front": "Wood's lamp coral pink?",
+   "back": "Erythrasma (Corynebacterium minutissimum)"
+  },
+  {
+   "front": "Wood's lamp pale blue?",
+   "back": "Pseudomonas"
+  },
+  {
+   "front": "Wood's lamp yellow?",
+   "back": "Tinea capitis (Microsporum canis/audouinii)"
+  },
+  {
+   "front": "Wood's lamp in vitiligo?",
+   "back": "Totally white; reveals unsuspected areas"
+  },
+  {
+   "front": "Wood's lamp: epidermal vs dermal pigment?",
+   "back": "Epidermal accentuated; dermal fades"
+  },
+  {
+   "front": "Wood's lamp finding in tuberous sclerosis?",
+   "back": "Ash leaf spots"
+  },
+  {
+   "front": "Patch testing?",
+   "back": "Allergens under occlusion on back 48 h → delayed hypersensitivity"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 3-cm flat, uniformly tan area of skin on the back is not raised or palpable. Which term best describes it?",
+   "options": [
+    "Macule",
+    "Patch",
+    "Plaque",
+    "Nodule",
+    "Papule"
+   ],
+   "answer": 1,
+   "explain": "A patch is a flat lesion >2 cm with a color different from the surrounding skin. It differs from a macule only in size. (A: Macules are <2 cm.) (C: Plaques are raised.) (D: Nodules are raised.) (E: Papules are raised.) Source: Ch 0059, Table 59-1"
+  },
+  {
+   "q": "A 60-year-old woman has red papules on her lower legs that are slightly raised and do not blanch when a glass slide is pressed on them. What does this finding most likely indicate?",
+   "options": [
+    "Urticaria",
+    "Cherry angiomas",
+    "Necrotizing (small-vessel) vasculitis",
+    "Psoriasis",
+    "Stasis dermatitis"
+   ],
+   "answer": 2,
+   "explain": "Hemorrhagic red papules that don't blanch with pressure indicate palpable purpura, characteristic of necrotizing vasculitis. (A: Blanches on diascopy.) (B: Blood-filled; not the described purpura.) (D: Scaly plaques.) (E: Scaly patches over hyperpigmentation.) Source: Ch 0059, Approach to the Patient; Diascopy"
+  },
+  {
+   "q": "A 22-year-old has a recent cold sore and now has multiple erythematous plaques with a target or iris appearance on the hands. What is the diagnosis?",
+   "options": [
+    "Erythema multiforme",
+    "Urticaria",
+    "Pityriasis rosea",
+    "Tinea corporis",
+    "Psoriasis"
+   ],
+   "answer": 0,
+   "explain": "Target-shaped lesions are specific for erythema multiforme, usually a hypersensitivity reaction to drugs (sulfonamides) or infections (HSV). (B: Wheals.) (C: Herald patch, collarette of scale.) (D: Scaly annular plaque.) (E: Silvery-scaled plaques.) Source: Ch 0059, Approach to the Patient; Fig. 59-9"
+  },
+  {
+   "q": "A 34-year-old hiker has itchy red papules and vesicles arranged in straight lines on the forearms. What does this arrangement most strongly suggest?",
+   "options": [
+    "A systemic drug eruption",
+    "Herpes zoster",
+    "Dermatitis herpetiformis",
+    "An external cause such as allergic contact dermatitis",
+    "Varicella"
+   ],
+   "answer": 3,
+   "explain": "A linear arrangement of erythematous papules and vesicles suggests an external cause such as allergic contact (e.g., poison ivy) or irritant dermatitis. (A: Generalized arrangement.) (B: Dermatomal.) (C: Grouped on extensor surfaces.) (E: Crops, generalized.) Source: Ch 0059, Approach to the Patient"
+  },
+  {
+   "q": "A 25-year-old has scaly hypopigmented macules on the upper back and chest. A KOH preparation of the scale shows short hyphae and round yeast forms (\"spaghetti and meatballs\"). What is the diagnosis?",
+   "options": [
+    "Vitiligo",
+    "Candidiasis",
+    "Tinea corporis",
+    "Pityriasis rosea",
+    "Tinea versicolor"
+   ],
+   "answer": 4,
+   "explain": "On KOH prep, tinea versicolor shows \"spaghetti and meatballs\" yeast forms. It presents with scaly hyper- or hypopigmented macules on the trunk. (A: No scale or fungal elements.) (B: Pseudohyphae and budding yeast.) (C: Hyphae.) (D: No fungal elements.) Source: Ch 0059, KOH Preparation; Table 59-4"
+  },
+  {
+   "q": "A Tzanck smear from an early vesicle shows multinucleated epithelial giant cells. Which statement is correct?",
+   "options": [
+    "It suggests HSV or VZV; culture, immunofluorescence or genetic testing is needed to identify the specific virus",
+    "It confirms herpes simplex type 1",
+    "It confirms varicella-zoster virus",
+    "It indicates a dermatophyte infection",
+    "It is best obtained from a crusted lesion"
+   ],
+   "answer": 0,
+   "explain": "Multinucleated giant cells suggest HSV or VZV. Culture, immunofluorescence or genetic testing is required to identify the specific virus. Sample an early vesicle, not a pustule or crust. (B: The smear can't distinguish the viruses.) (C: Same.) (D: Fungi are seen on KOH.) (E: Use an early vesicle.) Source: Ch 0059, Tzanck Smear"
+  },
+  {
+   "q": "An obese man with diabetes has well-demarcated reddish-brown patches in both groins. Under a Wood's lamp they fluoresce coral pink. What is the cause?",
+   "options": [
+    "Candida albicans",
+    "Corynebacterium minutissimum (erythrasma)",
+    "Pseudomonas aeruginosa",
+    "Microsporum canis",
+    "Trichophyton rubrum"
+   ],
+   "answer": 1,
+   "explain": "Erythrasma, a superficial intertriginous infection with Corynebacterium minutissimum, shows a characteristic coral pink color under a Wood's lamp. (A: Satellite pustules; not coral pink.) (C: Pale blue.) (D: Yellow (tinea capitis).) (E: Not described as fluorescent.) Source: Ch 0059, Wood's Light"
+  },
+  {
+   "q": "On diascopy, a brownish-pink facial papule shows an opaque \"apple jelly\" color. What type of process does this suggest?",
+   "options": [
+    "Vasculitis",
+    "Urticaria",
+    "Granuloma",
+    "Cherry angioma",
+    "Melanoma"
+   ],
+   "answer": 2,
+   "explain": "Granulomas often have an opaque to transparent brown-pink \"apple jelly\" appearance on diascopy. (A: Nonblanching purpura.) (B: Blanches.) (D: Blood-filled.) (E: Not described.) Source: Ch 0059, Diascopy"
+  },
+  {
+   "q": "A 40-year-old hairdresser has chronic hand dermatitis despite treatment. Which test best documents sensitivity to a specific allergen?",
+   "options": [
+    "KOH preparation",
+    "Tzanck smear",
+    "Diascopy",
+    "Patch testing with allergens under occlusion on the back for 48 hours",
+    "Wood's lamp examination"
+   ],
+   "answer": 3,
+   "explain": "Patch testing applies suspected allergens under occlusion on the back for 48 h to detect delayed hypersensitivity. It helps in chronic dermatitis. (A: Detects fungi.) (B: Detects herpesviruses.) (C: Tests blanching.) (E: Detects fluorescence and pigment.) Source: Ch 0059, Patch Tests"
+  },
+  {
+   "q": "A 30-year-old with celiac disease has intensely itchy grouped papulovesicles on the elbows, knees, buttocks and posterior scalp, many of them excoriated. What is the most likely diagnosis?",
+   "options": [
+    "Psoriasis",
+    "Scabies",
+    "Atopic dermatitis",
+    "Lichen planus",
+    "Dermatitis herpetiformis"
+   ],
+   "answer": 4,
+   "explain": "Dermatitis herpetiformis shows pruritic grouped papulovesicles on the elbows, knees, buttocks and posterior scalp, often excoriated. (A: Same distribution, but scaly plaques, not vesicles.) (B: Burrows in webs, groin, axillae.) (C: Flexural fossae.) (D: Wrists, ankles, mouth.) Source: Ch 0059, Approach to the Patient; Fig. 59-8"
+  },
+  {
+   "q": "A 19-year-old developed one oval scaly patch on the trunk, followed 1 week later by many smaller oval papules with a collarette of scale, aligned along skin lines in a \"Christmas tree\" pattern. What is the diagnosis?",
+   "options": [
+    "Pityriasis rosea",
+    "Tinea versicolor",
+    "Psoriasis",
+    "Secondary syphilis",
+    "Guttate eczema"
+   ],
+   "answer": 0,
+   "explain": "Pityriasis rosea begins with a herald patch, followed by symmetric papules and plaques with a collarette of scale in a \"Christmas tree\" pattern on the trunk. (B: Scaly hyper/hypopigmented macules.) (C: Silvery-scaled plaques on extensors.) (D: Not in this table.) (E: Not described.) Source: Ch 0059, Table 59-4"
+  },
+  {
+   "q": "An obese woman has macerated erythema beneath her breasts, with small separate pustules at the periphery. What is the most likely diagnosis?",
+   "options": [
+    "Psoriasis",
+    "Candidiasis",
+    "Erythrasma",
+    "Seborrheic dermatitis",
+    "Allergic contact dermatitis"
+   ],
+   "answer": 1,
+   "explain": "Candidiasis causes macerated erythema with satellite pustules in the groin and beneath the breasts. (A: Silvery scale.) (C: Reddish-brown patches without pustules.) (D: Greasy scale on scalp and face.) (E: Distribution follows the exposure.) Source: Ch 0059, Table 59-4"
+  },
+  {
+   "q": "A firm, red-brown nodule on the leg dimples inward when the surrounding skin is pinched from the sides. What is the diagnosis?",
+   "options": [
+    "Melanoma",
+    "Keloid",
+    "Dermatofibroma",
+    "Seborrheic keratosis",
+    "Cherry angioma"
+   ],
+   "answer": 2,
+   "explain": "A dermatofibroma is a firm red-to-brown nodule that dimples with lateral compression. (A: Variegated, irregular.) (B: At a prior injury site, no dimpling.) (D: Stuck-on, greasy.) (E: Red blood-filled papule.) Source: Ch 0059, Table 59-4"
+  },
+  {
+   "q": "A 68-year-old farmer has a papule on the nose with a pearly, telangiectatic border, on sun-damaged skin. What is the most likely diagnosis?",
+   "options": [
+    "Actinic keratosis",
+    "Seborrheic keratosis",
+    "Squamous cell carcinoma",
+    "Basal cell carcinoma",
+    "Rosacea"
+   ],
+   "answer": 3,
+   "explain": "Basal cell carcinoma presents on the face as a papule with a pearly, telangiectatic border on sun-damaged skin. (A: Rough adherent scale.) (B: Stuck-on, greasy.) (C: Indurated, hyperkeratotic, ulcerated.) (E: Diffuse central facial erythema.) Source: Ch 0059, Table 59-4"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0060-eczema-psoriasis-cutaneous-infections-acne-and-other-common-skin-disorders",
+ "name": "Eczema, Psoriasis, Cutaneous Infections, Acne, and Other Common Skin Disorders (Harrison Ch 60)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 60: Eczema, Psoriasis, Cutaneous Infections, Acne, and Other Common Skin Disorders.",
+ "chapter": "Dermatology",
+ "flashcards": [
+  {
+   "front": "Common histologic finding in eczema?",
+   "back": "Spongiosis (intercellular epidermal edema)"
+  },
+  {
+   "front": "Lichenification?",
+   "back": "Cutaneous hypertrophy with accentuated skin markings (chronic eczema)"
+  },
+  {
+   "front": "AD risk in children if both parents affected? One parent?",
+   "back": "Both: >80%; one: slightly >50%"
+  },
+  {
+   "front": "Structural protein mutated in many AD patients?",
+   "back": "Filaggrin (stratum corneum) — impaired barrier"
+  },
+  {
+   "front": "Immune abnormalities in AD?",
+   "back": "Increased IgE synthesis/serum IgE; impaired delayed-type hypersensitivity"
+  },
+  {
+   "front": "AD age of onset?",
+   "back": "50% within first year; 80% by age 5"
+  },
+  {
+   "front": "Proportion of AD patients who coexpress allergic rhinitis or asthma?",
+   "back": "About 80%"
+  },
+  {
+   "front": "Infantile AD distribution?",
+   "back": "Face, neck, extensor surfaces (weeping/crusted)"
+  },
+  {
+   "front": "Childhood/adolescent AD distribution?",
+   "back": "Flexures — antecubital and popliteal fossae"
+  },
+  {
+   "front": "Proportion of childhood AD persisting into adulthood?",
+   "back": "About 40%"
+  },
+  {
+   "front": "Dennie-Morgan folds?",
+   "back": "Extra skin fold beneath lower eyelid — AD stigma"
+  },
+  {
+   "front": "Cutaneous stigmata of AD?",
+   "back": "Perioral pallor, Dennie-Morgan folds, increased palmar markings, more S. aureus infections"
+  },
+  {
+   "front": "AD: 'an itch that ___'?",
+   "back": "Rashes"
+  },
+  {
+   "front": "Table 60-1 features of AD?",
+   "back": "Pruritus; exacerbations/remissions; eczematous lesions; atopy history; course >6 wk; lichenification; dry skin"
+  },
+  {
+   "front": "Amount of topical agent to cover an adult's whole body?",
+   "back": "About 30 g"
+  },
+  {
+   "front": "When to apply topicals in AD?",
+   "back": "Immediately after bathing while skin is moist"
+  },
+  {
+   "front": "Steroid potency for face/intertriginous AD?",
+   "back": "Low potency (or nonsteroidal agents) — avoid atrophy"
+  },
+  {
+   "front": "Topical calcineurin inhibitors for AD?",
+   "back": "Tacrolimus ointment, pimecrolimus cream"
+  },
+  {
+   "front": "Crisaborole mechanism?",
+   "back": "Topical PDE-4 inhibitor"
+  },
+  {
+   "front": "Ruxolitinib cream mechanism?",
+   "back": "Topical JAK inhibitor"
+  },
+  {
+   "front": "Advantages of nonsteroidal topicals in AD?",
+   "back": "No skin atrophy, no HPA-axis suppression"
+  },
+  {
+   "front": "TCIs and lymphoma?",
+   "back": "Concern largely unfounded"
+  },
+  {
+   "front": "First-line antibiotic for secondary S. aureus infection of AD (adults)?",
+   "back": "Dicloxacillin or cephalexin 250 mg qid × 7–10 days (culture-guided)"
+  },
+  {
+   "front": "CA-MRSA oral options (adult)?",
+   "back": "TMP-SMX DS bid, minocycline 100 bid, doxycycline 100 bid, clindamycin 300–450 qid; 7–10 days"
+  },
+  {
+   "front": "When to order the double-disk diffusion test?",
+   "back": "Erythromycin-resistant, clindamycin-sensitive S. aureus — detects inducible clindamycin resistance"
+  },
+  {
+   "front": "Adjuncts for recurrent S. aureus in AD?",
+   "back": "Antibacterial washes, dilute bleach baths (0.005%), intermittent nasal mupirocin"
+  },
+  {
+   "front": "Antihistamines useful for AD itch?",
+   "back": "Sedating: diphenhydramine, hydroxyzine, doxepin (bedtime)"
+  },
+  {
+   "front": "Nonsedating antihistamines/H2 blockers in AD?",
+   "back": "Of little use (though effective in urticaria)"
+  },
+  {
+   "front": "Role of systemic steroids in AD?",
+   "back": "Only severe flares unresponsive to topicals; disease returns/worsens on stopping"
+  },
+  {
+   "front": "Dupilumab mechanism and AD age?",
+   "back": "IL-4 receptor blocker; approved ≥6 months of age"
+  },
+  {
+   "front": "Tralokinumab?",
+   "back": "IL-13 inhibitor; adults with AD"
+  },
+  {
+   "front": "Oral JAK inhibitors for moderate–severe AD?",
+   "back": "Abrocitinib, upadacitinib"
+  },
+  {
+   "front": "AD not responding to conventional therapy — test?",
+   "back": "Patch testing to rule out allergic contact dermatitis"
+  },
+  {
+   "front": "Lichen simplex chronicus common sites?",
+   "back": "Posterior nuchal region, dorsal feet, ankles"
+  },
+  {
+   "front": "Lichen simplex chronicus treatment?",
+   "back": "Break itch–scratch cycle; high-potency topical steroids, occlusion or intralesional if recalcitrant"
+  },
+  {
+   "front": "ICD vs ACD: prior exposure needed?",
+   "back": "ICD no; ACD yes"
+  },
+  {
+   "front": "ICD onset vs ACD onset?",
+   "back": "ICD minutes–hours; ACD 12–72 h"
+  },
+  {
+   "front": "Most common type and site of ICD?",
+   "back": "Chronic low-grade irritant dermatitis of the hands"
+  },
+  {
+   "front": "Most common irritants?",
+   "back": "Chronic wet work, soaps, detergents"
+  },
+  {
+   "front": "Most common cause of ACD?",
+   "back": "Plants — Toxicodendron (poison ivy, oak, sumac)"
+  },
+  {
+   "front": "Sensitizing antigen in poison ivy?",
+   "back": "Urushiol (active ingredient pentadecylcatechol)"
+  },
+  {
+   "front": "Can poison ivy blister fluid spread the rash?",
+   "back": "No — contains no urushiol"
+  },
+  {
+   "front": "Urushiol persistence?",
+   "back": "Adheres to clothing, tools, pets; active after prolonged storage"
+  },
+  {
+   "front": "Common contact sensitizers?",
+   "back": "Preservatives, nickel sulfate, potassium dichromate, thimerosal, neomycin, fragrances, formaldehyde, rubber-curing agents"
+  },
+  {
+   "front": "When not to patch test?",
+   "back": "Widespread active dermatitis or on systemic glucocorticoids"
+  },
+  {
+   "front": "Prednisone regimen for severe contact dermatitis?",
+   "back": "1 mg/kg (usually ≤60 mg/d), taper over 2–3 weeks, morning with food"
+  },
+  {
+   "front": "Where does hand eczema often begin?",
+   "back": "Under rings"
+  },
+  {
+   "front": "Dyshidrotic eczema?",
+   "back": "Pruritic small vesicles on thenar/hypothenar eminences and sides of fingers, in crops"
+  },
+  {
+   "front": "Preferred gloves for hand eczema?",
+   "back": "Vinyl"
+  },
+  {
+   "front": "Latex glove reactions?",
+   "back": "Type I to latex (hives/anaphylaxis, min–h); type IV to rubber accelerators (eczema days later)"
+  },
+  {
+   "front": "Hand eczema: test to exclude?",
+   "back": "Dermatophyte infection — KOH and culture"
+  },
+  {
+   "front": "Nummular eczema?",
+   "back": "Coin-like crusted scaly lesions; trunk/extensors; men, middle age; treat like AD"
+  },
+  {
+   "front": "Asteatotic eczema?",
+   "back": "'Winter itch' — fine cracks/scale on dry anterior legs of elderly; moisturizers, avoid overbathing"
+  },
+  {
+   "front": "Initial site of stasis dermatitis?",
+   "back": "Medial ankle, often over a distended vein"
+  },
+  {
+   "front": "Stasis dermatitis vs cellulitis?",
+   "back": "Bilateral/symmetric → stasis; unilateral → possible cellulitis"
+  },
+  {
+   "front": "Cause of pigmentation in chronic stasis?",
+   "back": "Hemosiderin from erythrocyte extravasation"
+  },
+  {
+   "front": "Brawny edema?",
+   "back": "Dermal fibrosis in chronic stasis dermatitis"
+  },
+  {
+   "front": "Compression for stasis dermatitis?",
+   "back": "Stockings with gradient ≥30–40 mmHg; antiembolism hose poor substitute"
+  },
+  {
+   "front": "Steroids on stasis ulcers?",
+   "back": "Not on the ulcer (retard healing); may use on surrounding skin"
+  },
+  {
+   "front": "Superficial culture of chronic stasis ulcers?",
+   "back": "Little utility — polymicrobial colonizers"
+  },
+  {
+   "front": "Exclude before chronic stasis ulcer management?",
+   "back": "Hypercoagulation, vasculitis, arterial insufficiency"
+  },
+  {
+   "front": "Seborrheic dermatitis facial sites?",
+   "back": "Eyebrows, eyelids, glabella, nasolabial folds"
+  },
+  {
+   "front": "Conditions with more seborrheic dermatitis?",
+   "back": "Parkinson disease, post-stroke, HIV"
+  },
+  {
+   "front": "Seborrheic dermatitis in infancy?",
+   "back": "'Cradle cap' — scalp, face, groin"
+  },
+  {
+   "front": "Seborrheic dermatitis treatment?",
+   "back": "Low-potency steroid + topical antifungal (ketoconazole/ciclopirox); shampoo on 3–5 min"
+  },
+  {
+   "front": "Why no high-potency steroids on face?",
+   "back": "Steroid-induced rosacea or atrophy"
+  },
+  {
+   "front": "Psoriasis prevalence?",
+   "back": "Up to 2% of world population"
+  },
+  {
+   "front": "Koebner phenomenon?",
+   "back": "Psoriatic lesions at sites of trauma (isomorphic)"
+  },
+  {
+   "front": "Drugs that exacerbate psoriasis?",
+   "back": "Lithium, beta blockers, antimalarials"
+  },
+  {
+   "front": "Plaque psoriasis sites?",
+   "back": "Elbows, knees, gluteal cleft, scalp; symmetric"
+  },
+  {
+   "front": "Inverse psoriasis?",
+   "back": "Intertriginous (axilla, groin, submammary, navel); moist, may lack scale"
+  },
+  {
+   "front": "Guttate psoriasis trigger?",
+   "back": "URI with β-hemolytic streptococci"
+  },
+  {
+   "front": "Guttate psoriasis differential?",
+   "back": "Pityriasis rosea, secondary syphilis"
+  },
+  {
+   "front": "Generalized pustular psoriasis features?",
+   "back": "Fever 39–40°C, sterile pustules on intense erythema, recurrent"
+  },
+  {
+   "front": "Pustular psoriasis triggers?",
+   "back": "Irritants, pregnancy, drugs, infection, systemic steroid withdrawal"
+  },
+  {
+   "front": "Treatment of choice for pustular psoriasis (nonpregnant)?",
+   "back": "Oral retinoids"
+  },
+  {
+   "front": "Psoriatic nail findings?",
+   "back": "Pitting, onycholysis, thickening, subungual hyperkeratosis"
+  },
+  {
+   "front": "Proportion of psoriasis with PsA?",
+   "back": "Up to 30%; onset usually 30–50 y"
+  },
+  {
+   "front": "Most common PsA subtype?",
+   "back": "Symmetric (~50%) — resembles RA"
+  },
+  {
+   "front": "Asymmetric PsA?",
+   "back": "~35%; 'sausage digits'"
+  },
+  {
+   "front": "Classic but uncommon PsA form?",
+   "back": "Distal (~5%), with nail dystrophy"
+  },
+  {
+   "front": "Arthritis mutilans?",
+   "back": "<5%; severe deforming, small joints of hands/feet"
+  },
+  {
+   "front": "Systemic comorbidity to screen in psoriasis?",
+   "back": "Metabolic syndrome / cardiovascular risk"
+  },
+  {
+   "front": "Topical agents for limited psoriasis?",
+   "back": "Mid-potency steroids, calcipotriene (vit D), tazarotene (retinoid)"
+  },
+  {
+   "front": "UV therapy contraindication in psoriasis?",
+   "back": "Patients on cyclosporine"
+  },
+  {
+   "front": "Why no oral steroids for psoriasis?",
+   "back": "Withdrawal can cause life-threatening pustular psoriasis"
+  },
+  {
+   "front": "Systemic psoriasis agent especially good for PsA?",
+   "back": "Methotrexate (weekly)"
+  },
+  {
+   "front": "Acitretin use and limit?",
+   "back": "When immunosuppression must be avoided; teratogenic"
+  },
+  {
+   "front": "Cyclosporine adverse effects?",
+   "back": "Renal dysfunction, HTN, hyperK, hyperuricemia, hypoMg, hyperlipidemia, malignancy"
+  },
+  {
+   "front": "Apremilast?",
+   "back": "Oral PDE-4 inhibitor for psoriasis and PsA; caution in renal failure or depression"
+  },
+  {
+   "front": "Deucravacitinib?",
+   "back": "Oral TYK2 inhibitor (blocks IL-23, IL-12, type 1 IFN) for plaque psoriasis"
+  },
+  {
+   "front": "Biologic class that may worsen CHF?",
+   "back": "TNF-α inhibitors"
+  },
+  {
+   "front": "IL-17 inhibitor warning?",
+   "back": "Inflammatory bowel disease (plus infection, hypersensitivity)"
+  },
+  {
+   "front": "IL-23 inhibitors?",
+   "back": "Risankizumab, tildrakizumab, guselkumab"
+  },
+  {
+   "front": "IL-17 inhibitors?",
+   "back": "Secukinumab, ixekizumab, brodalumab"
+  },
+  {
+   "front": "IL-12/23 inhibitor and interval?",
+   "back": "Ustekinumab, every 12 weeks"
+  },
+  {
+   "front": "Screening before psoriasis immunosuppressants?",
+   "back": "Tuberculosis (don't start with severe infection: TB, HIV, HBV, HCV)"
+  },
+  {
+   "front": "TNF inhibitor rare reported complications?",
+   "back": "PML, lupus"
+  },
+  {
+   "front": "Wickham's striae?",
+   "back": "Network of gray lines on lichen planus papules"
+  },
+  {
+   "front": "Lichen planus primary lesion?",
+   "back": "Pruritic, polygonal, flat-topped, violaceous papules"
+  },
+  {
+   "front": "Lichen planus favored sites?",
+   "back": "Wrists, shins, lower back, genitalia"
+  },
+  {
+   "front": "Lichen planopilaris?",
+   "back": "Scalp LP → scarring alopecia"
+  },
+  {
+   "front": "Malignancy risk in oral LP?",
+   "back": "Erosive stomatitis may raise oral SCC risk"
+  },
+  {
+   "front": "Drugs causing LP-like eruptions?",
+   "back": "Thiazides, gold, antimalarials, penicillamine, phenothiazines"
+  },
+  {
+   "front": "Infection associated with LP?",
+   "back": "Hepatitis C"
+  },
+  {
+   "front": "LP histology?",
+   "back": "Interface dermatitis"
+  },
+  {
+   "front": "LP course and therapy?",
+   "back": "Most remit in 6 mo–2 y; topical steroids"
+  },
+  {
+   "front": "Pityriasis rosea first lesion?",
+   "back": "Herald patch (2–6 cm annular)"
+  },
+  {
+   "front": "Pityriasis rosea distribution?",
+   "back": "Trunk; oval lesions with long axis along skinfolds ('fir tree'); trailing scale"
+  },
+  {
+   "front": "PR vs secondary syphilis?",
+   "back": "Palm/sole lesions extremely rare in PR, common in syphilis"
+  },
+  {
+   "front": "PR duration (text)?",
+   "back": "3–8 weeks"
+  },
+  {
+   "front": "PR treatment?",
+   "back": "Oral antihistamines, mid-potency topical steroids, sometimes UV-B"
+  },
+  {
+   "front": "Most common cause of impetigo?",
+   "back": "S. aureus (sometimes group A strep)"
+  },
+  {
+   "front": "Bullous impetigo toxin?",
+   "back": "Exfoliative toxin of S. aureus phage type II (same as SSSS)"
+  },
+  {
+   "front": "Ecthyma?",
+   "back": "Deep nonbullous impetigo, punched-out ulcers, usually S. pyogenes; scars"
+  },
+  {
+   "front": "Furuncle?",
+   "back": "Painful erythematous nodule from S. aureus (often CA-MRSA); patients think spider bite"
+  },
+  {
+   "front": "Small solitary furuncle without cellulitis — treatment?",
+   "back": "Incision and drainage may suffice"
+  },
+  {
+   "front": "Dermatophyte genera?",
+   "back": "Trichophyton, Microsporum, Epidermophyton"
+  },
+  {
+   "front": "Tinea cruris vs candida: scrotum?",
+   "back": "Tinea spares scrotum; candida may involve it"
+  },
+  {
+   "front": "Most common dermatophyte infection?",
+   "back": "Tinea pedis (4th–5th toe web)"
+  },
+  {
+   "front": "Most common onychomycosis variant?",
+   "back": "Distal-lateral subungual"
+  },
+  {
+   "front": "Proximal subungual onychomycosis suggests?",
+   "back": "HIV or other immunocompromise"
+  },
+  {
+   "front": "Predominant tinea capitis organism?",
+   "back": "Trichophyton tonsurans"
+  },
+  {
+   "front": "Kerion?",
+   "back": "Markedly inflammatory tinea capitis with edema and nodules"
+  },
+  {
+   "front": "Nail clipping stain for onychomycosis?",
+   "back": "PAS"
+  },
+  {
+   "front": "Is nystatin active against dermatophytes?",
+   "back": "No"
+  },
+  {
+   "front": "Topical therapy fails as monotherapy for?",
+   "back": "Tinea capitis and onychomycosis"
+  },
+  {
+   "front": "Duration of topical antifungal therapy?",
+   "back": "Twice daily, until 1 week beyond clinical resolution"
+  },
+  {
+   "front": "Prerequisite before oral antifungals?",
+   "back": "Confirm fungus by microscopy or culture"
+  },
+  {
+   "front": "Oral antifungals in pregnancy?",
+   "back": "Avoid (pregnancy and breast-feeding); all can cause hepatotoxicity"
+  },
+  {
+   "front": "Griseofulvin side effects?",
+   "back": "GI distress, headache, urticaria"
+  },
+  {
+   "front": "Itraconazole contraindication?",
+   "back": "Ventricular dysfunction/CHF; P450 interactions"
+  },
+  {
+   "front": "Terbinafine approvals?",
+   "back": "Onychomycosis; granules for tinea capitis"
+  },
+  {
+   "front": "Oral ketoconazole FDA stance?",
+   "back": "Not first-line for any fungal infection (hepatotoxicity)"
+  },
+  {
+   "front": "Tinea versicolor organism?",
+   "back": "Malassezia furfur (dimorphic, nondermatophyte)"
+  },
+  {
+   "front": "Tinea versicolor KOH?",
+   "back": "'Spaghetti and meatballs' — short hyphae + round spores"
+  },
+  {
+   "front": "Tinea versicolor appearance on dark skin?",
+   "back": "Hypopigmented"
+  },
+  {
+   "front": "Tinea versicolor treatment?",
+   "back": "Selenium sulfide/sulfur/salicylic acid lotion daily 1–2 wk then weekly; wash off within 10 min"
+  },
+  {
+   "front": "Candida predisposing factors?",
+   "back": "Broad-spectrum antibiotics, diabetes, immunosuppression, HIV"
+  },
+  {
+   "front": "Perlèche?",
+   "back": "Fissured angular cheilitis, poorly fitting dentures; may be candidal"
+  },
+  {
+   "front": "Candida vs dermatophyte symptoms?",
+   "back": "Candida painful, marked inflammation, satellite pustules"
+  },
+  {
+   "front": "Systemic drug for cutaneous candidiasis?",
+   "back": "Oral fluconazole"
+  },
+  {
+   "front": "Oral nystatin works for?",
+   "back": "Only GI candidiasis"
+  },
+  {
+   "front": "Plantar wart on paring?",
+   "back": "Central keratin core with punctate bleeding points"
+  },
+  {
+   "front": "Flat warts spread by?",
+   "back": "Shaving"
+  },
+  {
+   "front": "HPV types major for anogenital SCC?",
+   "back": "16 and 18"
+  },
+  {
+   "front": "Natural history of nongenital warts?",
+   "back": "Most resolve spontaneously in 1–2 years"
+  },
+  {
+   "front": "Most useful wart treatment almost anywhere?",
+   "back": "Cryotherapy with liquid nitrogen"
+  },
+  {
+   "front": "Topical treatments for genital warts?",
+   "back": "Podophyllin, imiquimod, sinecatechins"
+  },
+  {
+   "front": "Bacterium in acne?",
+   "back": "Cutibacterium acnes"
+  },
+  {
+   "front": "Closed comedone?",
+   "back": "Whitehead; 1–2 mm; precursor of inflammatory acne"
+  },
+  {
+   "front": "Open comedone?",
+   "back": "Blackhead; rarely becomes inflammatory"
+  },
+  {
+   "front": "Drugs that cause/aggravate acne?",
+   "back": "Glucocorticoids, progestin-only contraception, lithium, isoniazid, androgens, halogens, phenytoin, phenobarbital"
+  },
+  {
+   "front": "Why combine topical antibiotics with benzoyl peroxide?",
+   "back": "Prevent bacterial resistance"
+  },
+  {
+   "front": "Clascoterone?",
+   "back": "Topical androgen receptor antagonist for acne"
+  },
+  {
+   "front": "Oral antibiotics for inflammatory acne and response time?",
+   "back": "Minocycline or doxycycline 100 mg bid; expect response at 3 months"
+  },
+  {
+   "front": "Hormonal acne therapy in women?",
+   "back": "FDA-approved OCPs; spironolactone"
+  },
+  {
+   "front": "Isotretinoin pregnancy testing?",
+   "back": "2 negative tests before starting + negative test before each refill"
+  },
+  {
+   "front": "Common isotretinoin side effects?",
+   "back": "Dry skin, cheilitis"
+  },
+  {
+   "front": "Rosacea vs acne key feature?",
+   "back": "Rosacea has no comedones"
+  },
+  {
+   "front": "Rosacea age/sex?",
+   "back": "Adults, rare <30; more common in women, most severe in men"
+  },
+  {
+   "front": "Rosacea flushing triggers?",
+   "back": "Heat, emotion, alcohol, hot drinks, spicy food"
+  },
+  {
+   "front": "Rhinophyma?",
+   "back": "Nasal connective tissue overgrowth in long-standing rosacea"
+  },
+  {
+   "front": "Ocular rosacea?",
+   "back": "Keratitis, blepharitis, iritis, chalazion — needs ophthalmology"
+  },
+  {
+   "front": "Topical rosacea therapies?",
+   "back": "Metronidazole, sulfacetamide, azelaic acid, ivermectin, brimonidine, oxymetazoline"
+  },
+  {
+   "front": "Severe rosacea therapy?",
+   "back": "Subantimicrobial modified-release oral tetracyclines or low-dose isotretinoin"
+  },
+  {
+   "front": "Topical steroids in rosacea?",
+   "back": "Avoid — chronic use can elicit rosacea"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 19-year-old developed many small, erythematous, scaling papules over the trunk and limbs 2 weeks after streptococcal pharyngitis. What is the most likely diagnosis?",
+   "options": [
+    "Nummular eczema",
+    "Guttate psoriasis",
+    "Lichen planus",
+    "Tinea corporis",
+    "Asteatotic eczema"
+   ],
+   "answer": 1,
+   "explain": "Guttate (eruptive) psoriasis is most common in children and young adults. It presents acutely as many small, erythematous, scaling papules, frequently after an upper respiratory infection with β-hemolytic streptococci. (A: Nummular eczema gives coin-like crusted plaques, is most common in middle-aged men, and has no streptococcal trigger.) (C: Lichen planus gives violaceous polygonal papules.) (D: Tinea corporis gives annular scaly plaques and has no link to streptococcal infection.) (E: Asteatotic eczema is fine cracking on very dry skin of the lower legs in the elderly.) Source: Ch 0060, Psoriasis"
+  },
+  {
+   "q": "A man with long-standing plaque psoriasis was started on oral prednisone by an urgent care clinic, and the prednisone was stopped a week later. He now has fever of 39.5°C and widespread sterile pustules on intensely erythematous skin. What is the most likely diagnosis?",
+   "options": [
+    "Staphylococcal scalded-skin syndrome",
+    "Guttate psoriasis",
+    "Inverse psoriasis",
+    "Generalized pustular psoriasis",
+    "Dyshidrotic eczema"
+   ],
+   "answer": 3,
+   "explain": "Generalized pustular psoriasis causes fever of 39–40°C, sterile pustules and intense erythema. Systemic glucocorticoid withdrawal is a recognized trigger, which is why oral glucocorticoids should not be used for psoriasis. (A: SSSS is caused by staphylococcal exfoliative toxin, is more common in children, and blisters rather than forming sterile pustules.) (B: Guttate psoriasis gives small scaling papules, not febrile pustular episodes.) (C: Inverse psoriasis affects intertriginous areas.) (E: Dyshidrotic eczema is vesicles on the hands without fever.) Source: Ch 0060, Psoriasis; Treatment: Psoriasis"
+  },
+  {
+   "q": "A man with atopic dermatitis has crusted, weeping lesions. Culture grows *S. aureus* that is erythromycin resistant and clindamycin sensitive. Which test should be ordered before relying on clindamycin?",
+   "options": [
+    "Double-disk diffusion test",
+    "Patch testing",
+    "Potassium hydroxide preparation",
+    "Periodic acid–Schiff stain",
+    "Repeat superficial culture"
+   ],
+   "answer": 0,
+   "explain": "Inducible resistance may limit clindamycin's usefulness. It is detected by the double-disk diffusion test, which should be ordered when an isolate is erythromycin resistant and clindamycin sensitive. (B: Patch testing evaluates allergic contact dermatitis.) (C: A KOH prep looks for fungi.) (D: A PAS stain is used on nail clippings for onychomycosis.) (E: A repeat culture does not detect inducible resistance.) Source: Ch 0060, Treatment: Atopic Dermatitis"
+  },
+  {
+   "q": "A 25-year-old man with dark skin returns from a humid summer with oval, finely scaling hypopigmented macules on his upper back and chest. KOH shows short hyphae and round spores. What is the preferred treatment?",
+   "options": [
+    "Oral ketoconazole",
+    "Topical nystatin",
+    "Oral griseofulvin",
+    "High-potency topical glucocorticoid",
+    "Selenium sulfide lotion"
+   ],
+   "answer": 4,
+   "explain": "Tinea versicolor (*M. furfur*) appears hypopigmented on dark skin and shows \"spaghetti and meatballs\" on KOH. Lotions or shampoos containing sulfur, salicylic acid or selenium sulfide are the treatments of choice. (A: The FDA states that oral ketoconazole should not be first-line for any fungal infection.) (B: Nystatin is not among the listed treatments for tinea versicolor.) (C: Griseofulvin is used for dermatophytes; *M. furfur* is a nondermatophyte.) (D: High-potency glucocorticoids do not treat the fungus.) Source: Ch 0060, Tinea (Pityriasis) Versicolor; Table 60-5"
+  },
+  {
+   "q": "A 68-year-old woman with prior DVT has bilateral, symmetric, pruritic, scaly, red-brown patches over both medial ankles and brawny edema of the lower legs. She has no fever. What is the most appropriate management?",
+   "options": [
+    "IV cefazolin",
+    "Antiembolism hose",
+    "Leg elevation and compression stockings with a 30–40 mmHg gradient",
+    "Superficial bacterial culture of the skin",
+    "Oral prednisone with a 3-week taper"
+   ],
+   "answer": 2,
+   "explain": "Symmetric, bilateral involvement suggests stasis dermatitis rather than cellulitis. Leg elevation and compression stockings with a gradient of at least 30–40 mmHg are the mainstays. (A: Bilateral, afebrile disease does not suggest cellulitis.) (B: Antiembolism hose are poor substitutes.) (D: Superficial cultures yield polymicrobial colonizers and are of little use.) (E: Systemic glucocorticoids are not the treatment for stasis dermatitis.) Source: Ch 0060, Stasis Dermatitis and Stasis Ulceration"
+  },
+  {
+   "q": "A man with diabetes recently finished a course of broad-spectrum antibiotics. He now has a painful, edematous, red, scaly eruption in the groin that involves the scrotum, with scattered satellite pustules. What is the most likely cause?",
+   "options": [
+    "*Candida albicans*",
+    "*Trichophyton* species",
+    "*Malassezia furfur*",
+    "Inverse psoriasis",
+    "Irritant contact dermatitis"
+   ],
+   "answer": 0,
+   "explain": "Candidal intertrigo follows antibiotics or diabetes. It is painful and inflamed, has satellite pustules, and may involve the scrotum. (B: Tinea cruris spares the scrotum and is less inflammatory and painful.) (C: *M. furfur* causes tinea versicolor on the trunk.) (D: Inverse psoriasis gives sharply demarcated plaques without satellite pustules.) (E: Irritant contact dermatitis has no satellite pustules or antibiotic trigger.) Source: Ch 0060, Candidiasis; Table 60-5"
+  },
+  {
+   "q": "A 58-year-old with severe plaque psoriasis also has heart failure with reduced ejection fraction. Which class of biologic should be used with particular caution because it may worsen his heart failure?",
+   "options": [
+    "IL-17 inhibitors",
+    "IL-23 inhibitors",
+    "IL-12/IL-23 inhibitors",
+    "TNF-α inhibitors",
+    "TYK2 inhibitors"
+   ],
+   "answer": 3,
+   "explain": "TNF-α inhibitors may worsen congestive heart failure. They should be used with caution in patients at risk for, or known to have, CHF (Table 60-4 warnings). (A: The selected warnings for IL-17 inhibitors are infection, hypersensitivity and inflammatory bowel disease.) (B: The warnings for IL-23 inhibitors are infection and headache.) (C: The warnings for ustekinumab are infection, neurologic events and malignancy.) (E: The adverse effects of deucravacitinib are URIs, raised CPK, HSV reactivation and folliculitis.) Source: Ch 0060, Treatment: Psoriasis; Table 60-4"
+  },
+  {
+   "q": "A man with known heart failure has KOH-confirmed distal-lateral onychomycosis of several toenails and wants systemic treatment. Which agent is most appropriate?",
+   "options": [
+    "Itraconazole",
+    "Terbinafine",
+    "Oral ketoconazole",
+    "Topical nystatin",
+    "Topical clotrimazole as monotherapy"
+   ],
+   "answer": 1,
+   "explain": "Terbinafine is approved for onychomycosis and has fewer drug interactions than itraconazole. (A: Itraconazole should not be given to patients with ventricular dysfunction or CHF.) (C: Oral ketoconazole should not be first-line for any fungal infection.) (D: Nystatin is not active against dermatophytes.) (E: Topicals are not effective as monotherapy for onychomycosis.) Source: Ch 0060, Treatment: Dermatophytosis"
+  },
+  {
+   "q": "A 17-year-old girl with severe nodulocystic acne has not responded to oral doxycycline plus topical therapy, and isotretinoin is planned. What pregnancy testing is required?",
+   "options": [
+    "None, if she reports abstinence",
+    "One test before starting therapy only",
+    "One test at the end of therapy",
+    "Monthly tests only after the first month of therapy",
+    "Two negative tests before starting and a negative test before each refill"
+   ],
+   "answer": 4,
+   "explain": "All female patients must have two negative pregnancy tests before starting isotretinoin and a negative test before each refill. (A: Testing is required regardless of what she reports.) (B: A single test before starting is insufficient.) (C: Testing at the end of therapy does not prevent exposure.) (D: Monthly testing only after the first month misses the two required pretreatment tests.) Source: Ch 0060, Treatment: Acne Vulgaris"
+  },
+  {
+   "q": "A gardener gets a recurrent itchy, linear, vesicular eruption on the hands every few weeks during winter, even though the poison ivy in his yard died months ago. What is the most likely source?",
+   "options": [
+    "Blister fluid from his earlier eruption",
+    "Hematogenous spread of the antigen",
+    "Urushiol remaining on stored gloves and tools",
+    "A new irritant reaction needing no prior sensitization",
+    "Secondary *S. aureus* infection"
+   ],
+   "answer": 2,
+   "explain": "The oleoresin (urushiol) adheres to skin, clothing, tools and pets, and contaminated articles can cause dermatitis even after prolonged storage. (A: Blister fluid does not contain urushiol and cannot induce the eruption.) (B: The pattern is linear contact; there is no hematogenous antigen spread.) (D: A linear vesicular eruption from *Toxicodendron* is allergic, needing prior sensitization, not irritant.) (E: Infection does not explain recurrent new linear vesicles.) Source: Ch 0060, Allergic Contact Dermatitis"
+  },
+  {
+   "q": "A 45-year-old woman has persistent central facial erythema with telangiectasias and small papules and pustules. She has no comedones, and her flushing is triggered by hot drinks and alcohol. Which initial treatment is most appropriate?",
+   "options": [
+    "A high-potency topical glucocorticoid",
+    "Topical metronidazole",
+    "Oral cephalexin",
+    "Oral prednisone",
+    "Topical nystatin"
+   ],
+   "answer": 1,
+   "explain": "This is rosacea: an adult with flushing, erythema, telangiectasias and pustules but no comedones. Mild disease responds to topical metronidazole (or sulfacetamide, azelaic acid, ivermectin, brimonidine, oxymetazoline). (A: Topical glucocorticoids, especially potent ones, should be avoided because chronic use may elicit rosacea.) (C: Cephalexin is not a listed rosacea treatment; severe disease uses oral tetracyclines.) (D: Systemic glucocorticoids are not a rosacea treatment.) (E: Nystatin treats *Candida*.) Source: Ch 0060, Acne Rosacea"
+  },
+  {
+   "q": "A 50-year-old has intensely pruritic, flat-topped, violaceous polygonal papules on the wrists and shins, with a fine network of gray lines on their surface, and a white reticulate eruption on the buccal mucosa. Which infection is associated with this disorder?",
+   "options": [
+    "Hepatitis C",
+    "Group A streptococcus",
+    "*Malassezia furfur*",
+    "Human papillomavirus type 16",
+    "*Cutibacterium acnes*"
+   ],
+   "answer": 0,
+   "explain": "This is lichen planus, with Wickham's striae and reticulate buccal lesions. LP may be associated with hepatitis C infection. (B: Group A streptococcus triggers guttate psoriasis.) (C: *M. furfur* causes tinea versicolor.) (D: HPV 16 is linked to anogenital neoplasia.) (E: *C. acnes* drives acne vulgaris.) Source: Ch 0060, Lichen Planus"
+  },
+  {
+   "q": "A 24-year-old has an oval, scaly eruption on the trunk. Which feature most strongly favors secondary syphilis over pityriasis rosea?",
+   "options": [
+    "A preceding 4-cm annular herald patch",
+    "Lesions with a trailing scale",
+    "Lesions aligned along skinfold lines",
+    "Lesions on the palms and soles",
+    "Moderate pruritus"
+   ],
+   "answer": 3,
+   "explain": "Pityriasis rosea shares many features with secondary syphilis, but palm and sole lesions are extremely rare in PR and common in secondary syphilis. (A: A herald patch is the first manifestation of PR.) (B: A trailing scale is typical of PR.) (C: Alignment along skinfold lines (the \"fir tree\" pattern) is typical of PR.) (E: PR is moderately pruritic, so itch does not discriminate.) Source: Ch 0060, Pityriasis Rosea"
+  },
+  {
+   "q": "A 22-year-old with atopic dermatitis is kept awake at night by itch despite emollients and a topical glucocorticoid. Which agent is most likely to help?",
+   "options": [
+    "Loratadine",
+    "Famotidine",
+    "Hydroxyzine at bedtime",
+    "Fexofenadine",
+    "Long-term daily oral prednisone"
+   ],
+   "answer": 2,
+   "explain": "Diphenhydramine, hydroxyzine and doxepin help AD pruritus, mainly through sedation. Taken at bedtime, they may improve sleep. (A: Loratadine is a nonsedating antihistamine, of little use for AD itch.) (B: Selective H2 blockers are of little use for AD pruritus.) (D: Fexofenadine is a nonsedating antihistamine, of little use for AD itch.) (E: Systemic glucocorticoids are limited to severe exacerbations; in chronic AD the dermatitis returns or worsens when they are stopped.) Source: Ch 0060, Treatment: Atopic Dermatitis"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0061-skin-manifestations-of-internal-disease",
+ "name": "Skin Manifestations of Internal Disease (Harrison Ch 61)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 61: Skin Manifestations of Internal Disease.",
+ "chapter": "Dermatology",
+ "flashcards": [
+  {
+   "front": "Papulosquamous lesion definition?",
+   "back": "Papules (<1 cm) or plaques (>1 cm) with scale"
+  },
+  {
+   "front": "Widespread tinea may signal?",
+   "back": "Immunosuppression"
+  },
+  {
+   "front": "Widespread or resistant psoriasis may signal?",
+   "back": "HIV infection"
+  },
+  {
+   "front": "Psoriasiform lesions + oral ulcers, conjunctivitis/uveitis, urethritis?",
+   "back": "Reactive arthritis"
+  },
+  {
+   "front": "Psoriasis exacerbants (Ch 61)?",
+   "back": "Lithium, beta blockers, anti-PD-1/PD-L1, HIV, strep infection, rapid systemic steroid taper"
+  },
+  {
+   "front": "Biologic class that can paradoxically induce psoriasis?",
+   "back": "TNF inhibitors"
+  },
+  {
+   "front": "Drugs causing pityriasis rosea–like eruption?",
+   "back": "ACE inhibitors, beta blockers, metronidazole"
+  },
+  {
+   "front": "Drugs causing lichenoid eruption?",
+   "back": "Thiazides, antimalarials, quinidine, beta blockers, TNF inhibitors, anti-PD-1/PD-L1, ACE inhibitors"
+  },
+  {
+   "front": "Virus associated with oral lichen planus (e.g., Europeans)?",
+   "back": "Hepatitis C"
+  },
+  {
+   "front": "Early mycosis fungoides clue?",
+   "back": "Eczema/psoriasis-like lesions that fail appropriate therapy"
+  },
+  {
+   "front": "MF can arise within?",
+   "back": "Large-plaque parapsoriasis (suggested by thickening)"
+  },
+  {
+   "front": "MF diagnosis?",
+   "back": "Skin biopsy (atypical T cells in epidermis/dermis) + TCR gene rearrangement"
+  },
+  {
+   "front": "Secondary syphilis associated findings?",
+   "back": "Moth-eaten alopecia, annular facial plaques, mucous patches, condyloma lata, lymphadenopathy, malaise/fever"
+  },
+  {
+   "front": "Interval from chancre to secondary syphilis?",
+   "back": "4–8 weeks"
+  },
+  {
+   "front": "Condyloma lata?",
+   "back": "Broad-based, moist lesions of secondary syphilis"
+  },
+  {
+   "front": "Erythroderma definition?",
+   "back": "Erythema of the majority of the skin surface"
+  },
+  {
+   "front": "Systemic complications of erythroderma?",
+   "back": "Fever, chills, hypothermia, lymphadenopathy, edema, hypoalbuminemia, high-output heart failure"
+  },
+  {
+   "front": "Four major causes of erythroderma?",
+   "back": "Skin disease (psoriasis, dermatitis), drugs, systemic disease (CTCL), idiopathic"
+  },
+  {
+   "front": "Idiopathic erythroderma typical patient?",
+   "back": "Older men"
+  },
+  {
+   "front": "Migratory erythema waves studded with superficial pustules?",
+   "back": "Pustular psoriasis"
+  },
+  {
+   "front": "Drugs causing erythroderma?",
+   "back": "Penicillins, sulfonamides, aromatic anticonvulsants, allopurinol"
+  },
+  {
+   "front": "DRESS features?",
+   "back": "Fever, eosinophilia, facial swelling, hepatitis, interstitial nephritis, myocarditis, delayed thyroiditis"
+  },
+  {
+   "front": "Pseudolymphoma syndrome drug class?",
+   "back": "Aromatic anticonvulsants (adenopathy, atypical lymphocytes)"
+  },
+  {
+   "front": "Allopurinol hypersensitivity may include?",
+   "back": "GI bleeding"
+  },
+  {
+   "front": "Most common malignancy with erythroderma?",
+   "back": "CTCL (up to 25% of cases in some series)"
+  },
+  {
+   "front": "Sézary syndrome triad-ish?",
+   "back": "Erythroderma, circulating clonal atypical T cells, pruritus, lymphadenopathy"
+  },
+  {
+   "front": "Idiopathic erythroderma follow-up?",
+   "back": "Longitudinal evaluation for CTCL"
+  },
+  {
+   "front": "Pityriasis rubra pilaris?",
+   "back": "Salmon-colored perifollicular papules, skip areas, waxy palmoplantar keratoderma; exclude CTCL"
+  },
+  {
+   "front": "Systemic contact dermatitis example?",
+   "back": "Topical formaldehyde sensitization → oral aspartame"
+  },
+  {
+   "front": "Scarring vs nonscarring alopecia?",
+   "back": "Scarring: follicles lost (fibrosis); nonscarring: follicles preserved, reversible"
+  },
+  {
+   "front": "Most common nonscarring alopecias?",
+   "back": "Androgenetic, telogen effluvium, alopecia areata, tinea capitis, early traumatic"
+  },
+  {
+   "front": "Woman with androgenetic alopecia + virilization?",
+   "back": "Consider ovarian or adrenal tumor"
+  },
+  {
+   "front": "Drug alopecia mechanism usually?",
+   "back": "Telogen effluvium (exception: chemo anagen effluvium)"
+  },
+  {
+   "front": "Drugs causing alopecia?",
+   "back": "Warfarin, heparin, PTU, carbimazole, isotretinoin, acitretin, lithium, beta blockers, interferons, colchicine, amphetamines"
+  },
+  {
+   "front": "'Lupus hairs'?",
+   "back": "Short regrowing frontal hairs in nonscarring alopecia of SLE flares"
+  },
+  {
+   "front": "'Moth-eaten' alopecia?",
+   "back": "Secondary syphilis"
+  },
+  {
+   "front": "Telogen effluvium triggers?",
+   "back": "High fever, severe infection, postpartum, drugs"
+  },
+  {
+   "front": "Telogen effluvium mechanism?",
+   "back": "Growth cycles synchronize; many anagen hairs enter telogen together"
+  },
+  {
+   "front": "Alopecia areata appearance?",
+   "back": "Well-circumscribed 2–5 cm round patches; nail pitting"
+  },
+  {
+   "front": "Alopecia areata associations?",
+   "back": "Thyroid disease, vitiligo, Down syndrome"
+  },
+  {
+   "front": "Tinea capitis treatment?",
+   "back": "Oral griseofulvin or terbinafine + selenium sulfide/ketoconazole shampoo; examine family"
+  },
+  {
+   "front": "Fringe sign?",
+   "back": "Traction alopecia"
+  },
+  {
+   "front": "Scarring alopecia causes (primary)?",
+   "back": "Lichen planus, discoid lupus, CCCA, folliculitis decalvans, linear morphea"
+  },
+  {
+   "front": "Discoid lupus alopecia appearance?",
+   "back": "Active red scaly edge; old areas hypopigmented with hyperpigmented rim"
+  },
+  {
+   "front": "LP alopecia periphery?",
+   "back": "Violet perifollicular macules"
+  },
+  {
+   "front": "Folliculitis decalvans periphery and association?",
+   "back": "Follicular pustules; reactive arthritis"
+  },
+  {
+   "front": "Erythema gyratum repens?",
+   "back": "Mobile concentric wood-grain arcs — mandatory malignancy search"
+  },
+  {
+   "front": "Erythema migrans timing and size?",
+   "back": "3–30 days after tick bite; CDC ≥5 cm, can be ≥10 cm"
+  },
+  {
+   "front": "Erythema marginatum?",
+   "back": "Rheumatic fever; transient pink flat lesions on trunk"
+  },
+  {
+   "front": "Necrolytic migratory erythema?",
+   "back": "Glucagonoma; erosive migratory erythema of lower extremities/girdle"
+  },
+  {
+   "front": "Drugs causing acneiform eruptions?",
+   "back": "Anabolic steroids, glucocorticoids, lithium, EGFR/HER2 (and MEK) inhibitors"
+  },
+  {
+   "front": "Carcinoid skin finding mimicking rosacea?",
+   "back": "Facial telangiectasias from flushing"
+  },
+  {
+   "front": "Hot tub folliculitis organism?",
+   "back": "Pseudomonas aeruginosa"
+  },
+  {
+   "front": "Majocchi granuloma?",
+   "back": "Dermatophyte folliculitis"
+  },
+  {
+   "front": "Eosinophilic folliculitis setting?",
+   "back": "HIV or immunosuppression"
+  },
+  {
+   "front": "High-dose steroid folliculitis feature?",
+   "back": "Truncal follicular pustules all at same stage"
+  },
+  {
+   "front": "AGEP?",
+   "back": "Mainly drugs (e.g., cephalosporins): erythema studded with sterile pustules + neutrophilia"
+  },
+  {
+   "front": "Poikiloderma components?",
+   "back": "Reticulated hypo/hyperpigmentation, atrophy (wrinkling), telangiectasias"
+  },
+  {
+   "front": "Poikiloderma causes?",
+   "back": "Radiation, dermatomyositis (lupus), patch-stage MF, Kindler syndrome"
+  },
+  {
+   "front": "Mat telangiectasias?",
+   "back": "Systemic sclerosis: 2–7 mm polygonal macules on face, oral mucosa, hands"
+  },
+  {
+   "front": "CREST components and antibody?",
+   "back": "Calcinosis, Raynaud, esophageal dysmotility, sclerodactyly, telangiectasia; anticentromere"
+  },
+  {
+   "front": "Proximal nailfold telangiectasias are pathognomonic for?",
+   "back": "Lupus, systemic sclerosis, dermatomyositis"
+  },
+  {
+   "front": "Ragged cuticles + fingertip tenderness?",
+   "back": "Dermatomyositis"
+  },
+  {
+   "front": "Nailfold capillaroscopy in lupus vs SSc/DM?",
+   "back": "Lupus: tortuous 'glomeruli'; SSc/DM: loop dropout + dilated loops"
+  },
+  {
+   "front": "HHT genetics?",
+   "back": "Autosomal dominant; endoglin or ALK1"
+  },
+  {
+   "front": "HHT lesion appearance?",
+   "back": "Dark red slightly raised AVMs; eccentric punctum with radiating legs"
+  },
+  {
+   "front": "HHT major symptoms?",
+   "back": "Recurrent epistaxis, GI bleeding"
+  },
+  {
+   "front": "OCA types I and II genes?",
+   "back": "Type I tyrosinase (IA: no activity); type II OCA2 (P)"
+  },
+  {
+   "front": "Ocular findings in albinism?",
+   "back": "Decreased acuity, nystagmus, photophobia, strabismus, no binocular vision"
+  },
+  {
+   "front": "Vitiligo distribution?",
+   "back": "Periorificial (mouth, eyes, nipples, umbilicus, anus), flexor wrists, extensor distal limbs"
+  },
+  {
+   "front": "Vitiligo Wood's lamp?",
+   "back": "Chalk-white, accentuated"
+  },
+  {
+   "front": "Most frequent disease associated with vitiligo?",
+   "back": "Thyroid disease (up to 30%)"
+  },
+  {
+   "front": "Other vitiligo associations?",
+   "back": "Pernicious anemia, Addison disease, uveitis, alopecia areata, CMC, APS I/II"
+  },
+  {
+   "front": "Vitiligo-like leukoderma of systemic sclerosis?",
+   "back": "Perifollicular normal pigment within depigmentation (like repigmenting vitiligo)"
+  },
+  {
+   "front": "Melanoma-associated leukoderma location and action?",
+   "back": "Upper trunk/extensor forearms; if spontaneous search for metastases"
+  },
+  {
+   "front": "Leukoderma during checkpoint inhibitor therapy for melanoma means?",
+   "back": "Greater likelihood of clinical response"
+  },
+  {
+   "front": "Vogt-Koyanagi-Harada clues?",
+   "back": "Aseptic meningitis, uveitis, tinnitus, hearing loss; face/scalp depigmentation"
+  },
+  {
+   "front": "Tinea versicolor Wood's lamp?",
+   "back": "Golden fluorescence"
+  },
+  {
+   "front": "Tinea versicolor hypopigmentation mechanism?",
+   "back": "Malassezia C9/C11 dicarboxylic acids inhibit tyrosinase"
+  },
+  {
+   "front": "Idiopathic guttate hypomelanosis?",
+   "back": "2–4 mm white macules on shins/extensor forearms; no treatment"
+  },
+  {
+   "front": "Chemical leukoderma agents?",
+   "back": "Phenols, catechols (germicides, rubber); imatinib"
+  },
+  {
+   "front": "Piebaldism hallmark and gene?",
+   "back": "White forelock; KIT; congenital, stable, autosomal dominant"
+  },
+  {
+   "front": "Waardenburg syndrome features?",
+   "back": "Piebaldism, congenital SNHL, dystopia canthorum, heterochromia, broad nasal root"
+  },
+  {
+   "front": "Waardenburg genes?",
+   "back": "PAX3, MITF (among four)"
+  },
+  {
+   "front": "Shah-Waardenburg?",
+   "back": "Piebaldism + Hirschsprung disease (EDN3, EDNRB, SOX10)"
+  },
+  {
+   "front": "Earliest skin sign of tuberous sclerosis?",
+   "back": "Ash leaf spot"
+  },
+  {
+   "front": "Ash leaf spot features?",
+   "back": "Often at birth, multiple, 1–3 cm, polygonal/lance-ovate; reduced (not absent) pigment; Wood's lamp"
+  },
+  {
+   "front": "Tuberous sclerosis skin signs?",
+   "back": "Ash leaf spots, facial angiofibromas, ungual/oral fibromas, fibrous cephalic plaques, shagreen patches"
+  },
+  {
+   "front": "Tuberous sclerosis internal findings?",
+   "back": "Seizures, ID, CNS/retinal hamartomas, LAM, renal angiomyolipomas, cardiac rhabdomyomas"
+  },
+  {
+   "front": "Cardiac rhabdomyomas in TSC children?",
+   "back": "Up to 60% by echo"
+  },
+  {
+   "front": "Multiple nevus depigmentosus — consider?",
+   "back": "Tuberous sclerosis"
+  },
+  {
+   "front": "Blaschko-linear hypopigmentation formerly called?",
+   "back": "Hypomelanosis of Ito"
+  },
+  {
+   "front": "Tuberculoid leprosy skin?",
+   "back": "Few asymmetric hypopigmented patches with anesthesia, anhidrosis, alopecia"
+  },
+  {
+   "front": "Acanthosis nigricans most common association?",
+   "back": "Obesity and insulin resistance"
+  },
+  {
+   "front": "Malignancy associated with acanthosis nigricans?",
+   "back": "GI tract most commonly"
+  },
+  {
+   "front": "Sign of Leser-Trélat?",
+   "back": "Sudden multiple seborrheic keratoses → search for internal malignancy"
+  },
+  {
+   "front": "Peutz-Jeghers lentigines location?",
+   "back": "Around nose and mouth, hands/feet, oral mucosa (oral persist)"
+  },
+  {
+   "front": "Peutz-Jeghers cancers?",
+   "back": "GI (colon), pancreatic; testicular/ovarian tumors; benign GI polyps"
+  },
+  {
+   "front": "Oral pigmentation differential to PJS?",
+   "back": "Addison disease, Laugier-Hunziker, normal in dark skin"
+  },
+  {
+   "front": "LEOPARD acronym?",
+   "back": "Lentigines, ECG defects, ocular hypertelorism, pulmonary stenosis, abnormal genitalia, growth retardation, deafness"
+  },
+  {
+   "front": "Carney complex (LAMB/NAME)?",
+   "back": "Lentigines + atrial myxomas, mucocutaneous myxomas, blue nevi; Cushing (PPNAD), acromegaly"
+  },
+  {
+   "front": "Single CALM prevalence?",
+   "back": "Up to 10% of normal population"
+  },
+  {
+   "front": "NF1 CALM criterion?",
+   "back": ">90% of adults have ≥6 CALMs ≥1.5 cm"
+  },
+  {
+   "front": "McCune-Albright CALMs?",
+   "back": "Larger, more irregular, respect the midline; Gsα mosaicism"
+  },
+  {
+   "front": "Dyskeratosis congenita triad?",
+   "back": "Reticulated pigmentation, nail dystrophy, oral leukoplakia (+ pancytopenia)"
+  },
+  {
+   "front": "Bleomycin pigmentation?",
+   "back": "Flagellate streaks on trunk; over elbows, knees, hand joints"
+  },
+  {
+   "front": "Fixed drug eruption drugs and sites?",
+   "back": "NSAIDs, sulfonamides, tetracyclines; genitalia, distal extremities, perioral"
+  },
+  {
+   "front": "Antimalarial pigmentation?",
+   "back": "Gray-brown to blue-black shins, hard palate, face"
+  },
+  {
+   "front": "Minocycline pigmentation?",
+   "back": "Blue macules on legs/inflamed sites; diffuse muddy gray in sun-exposed areas; teeth, nails, bone, thyroid"
+  },
+  {
+   "front": "Melasma causes?",
+   "back": "Estrogen (OCPs), pregnancy, phenytoin"
+  },
+  {
+   "front": "Addison pigmentation accentuated where?",
+   "back": "Sun-exposed areas, palmar creases, friction sites, scars"
+  },
+  {
+   "front": "Why ACTH darkens skin?",
+   "back": "Shares 13 amino acids with α-MSH (POMC products)"
+  },
+  {
+   "front": "Hemochromatosis skin color?",
+   "back": "Bronze (iron stimulates melanin)"
+  },
+  {
+   "front": "Pellagra skin?",
+   "back": "Brown sun-exposed skin with varnish-like scale (niacin deficiency)"
+  },
+  {
+   "front": "Pellagra-like changes also with?",
+   "back": "B6 deficiency, carcinoid, isoniazid"
+  },
+  {
+   "front": "Whipple disease skin?",
+   "back": "Generalized hyperpigmentation in ~50%"
+  },
+  {
+   "front": "PBC skin findings?",
+   "back": "Hyperpigmentation, pruritus, jaundice, xanthomas"
+  },
+  {
+   "front": "POEMS skin changes?",
+   "back": "Hyperpigmentation, induration, hypertrichosis, angiomas, clubbing, facial lipoatrophy"
+  },
+  {
+   "front": "Drugs inducing diffuse pigment production?",
+   "back": "Busulfan, cyclophosphamide, 5-FU, inorganic arsenic"
+  },
+  {
+   "front": "Amiodarone skin?",
+   "back": "Phototoxicity; slate-gray to violaceous sun-exposed skin"
+  },
+  {
+   "front": "Argyria color?",
+   "back": "Blue-gray (silver)"
+  },
+  {
+   "front": "Chrysiasis?",
+   "back": "Gold: brown to blue-gray skin, scleral discoloration"
+  },
+  {
+   "front": "Clofazimine skin?",
+   "back": "Reddish brown, conjunctival discoloration"
+  },
+  {
+   "front": "Vesicle vs bulla size (Ch 61)?",
+   "back": "Vesicle <1 cm; bulla >1 cm"
+  },
+  {
+   "front": "Linear vesicles suggest?",
+   "back": "Exogenous cause or herpes zoster"
+  },
+  {
+   "front": "Phototoxic drugs?",
+   "back": "Doxycycline, quinolones, voriconazole, thiazides, NSAIDs, vemurafenib, psoralens"
+  },
+  {
+   "front": "TEN drugs?",
+   "back": "Aromatic anticonvulsants, sulfonamides, aminopenicillins, allopurinol, NSAIDs"
+  },
+  {
+   "front": "TEN mimics?",
+   "back": "Generalized bullous FDE, grade 4 GVHD, vancomycin LABD, cutaneous lupus flare"
+  },
+  {
+   "front": "EM diagnostic clue?",
+   "back": "Dusky violet center (target lesions not required)"
+  },
+  {
+   "front": "EM minor vs major causes?",
+   "back": "Minor: HSV; major: HSV, Mycoplasma, other viruses, Chlamydia, drugs"
+  },
+  {
+   "front": "MIRM/RIME?",
+   "back": "Mycoplasma-induced mucositis with minimal skin involvement"
+  },
+  {
+   "front": "Timing of EM after HSV?",
+   "back": "7–12 days"
+  },
+  {
+   "front": "SJS drugs?",
+   "back": "Sulfonamides, aromatic anticonvulsants, lamotrigine, aminopenicillins, NNRTIs (nevirapine)"
+  },
+  {
+   "front": "SJS vs overlap vs TEN detachment?",
+   "back": "<10%; 10–30%; >30% BSA"
+  },
+  {
+   "front": "SSSS vs TEN?",
+   "back": "SSSS: infants, superficial split, no oral lesions, shorter, toxin not drug"
+  },
+  {
+   "front": "Rapid SSSS vs TEN test?",
+   "back": "Frozen section of blister roof or exfoliative cytology"
+  },
+  {
+   "front": "Are SSSS skin lesions infected?",
+   "back": "No — sterile; infection extracutaneous"
+  },
+  {
+   "front": "SSSS crusting pattern?",
+   "back": "Radial around the mouth"
+  },
+  {
+   "front": "Coma bullae mechanism?",
+   "back": "Local hypoxemia over pressure points"
+  },
+  {
+   "front": "Diabetic bullae?",
+   "back": "Tense, clear, sterile bullae up to 6 cm on distal extremities"
+  },
+  {
+   "front": "PCT skin findings?",
+   "back": "Fragile sun-exposed hands, erosions/vesicles, scarring, milia, hypertrichosis, sclerosis"
+  },
+  {
+   "front": "PCT diagnosis and enzyme?",
+   "back": "Elevated urinary uroporphyrins; low uroporphyrinogen decarboxylase"
+  },
+  {
+   "front": "PCT exacerbants?",
+   "back": "Alcohol, iron overload/hemochromatosis, chlorinated hydrocarbons, HCV, HIV, hepatomas"
+  },
+  {
+   "front": "Porphyria variegata?",
+   "back": "PCT skin + AIP systemic findings; plasma fluorescence 626 nm"
+  },
+  {
+   "front": "Pseudoporphyria drugs?",
+   "back": "Naproxen/NSAIDs, furosemide, tetracycline, voriconazole (normal porphyrins)"
+  },
+  {
+   "front": "Rate of morbilliform rash with penicillins, sulfonamides, phenytoin, nevirapine?",
+   "back": "Up to 5%"
+  },
+  {
+   "front": "Measles rash spread?",
+   "back": "Behind ears/hairline/forehead → down body, confluent; Koplik spots"
+  },
+  {
+   "front": "Atypical measles?",
+   "back": "After killed vaccine; starts palms/soles/wrists/ankles, may be purpuric, pulmonary"
+  },
+  {
+   "front": "Rubella nodes?",
+   "back": "Retroauricular and suboccipital"
+  },
+  {
+   "front": "Erythema infectiosum?",
+   "back": "Parvovirus B19: slapped cheeks then reticulated limbs; arthritis in adults"
+  },
+  {
+   "front": "Ampicillin in infectious mononucleosis?",
+   "back": "~95% develop rash"
+  },
+  {
+   "front": "Typhoid skin?",
+   "back": "Rose spots on anterior trunk"
+  },
+  {
+   "front": "Acute GVHD rash start?",
+   "back": "Dorsal hands, forearms, upper trunk"
+  },
+  {
+   "front": "Scarlet fever features?",
+   "back": "Neck/upper trunk erythema, follicular puncta, strawberry tongue, palatal petechiae, circumoral pallor, antecubital linear petechiae"
+  },
+  {
+   "front": "Scarlet fever desquamation timing?",
+   "back": "5–20 days after rash onset"
+  },
+  {
+   "front": "Staphylococcal scarlet fever vs streptococcal?",
+   "back": "Same picture; ASO/anti-DNase B not elevated"
+  },
+  {
+   "front": "TSS toxin and phage group?",
+   "back": "TSST-1; staphylococcal phage group I"
+  },
+  {
+   "front": "TSS mucocutaneous criteria?",
+   "back": "Diffuse erythema, palm/sole desquamation 1–2 wk later, mucosal hyperemia"
+  },
+  {
+   "front": "Kawasaki clues vs TSS/scarlet fever?",
+   "back": "Cervical lymphadenopathy, cheilitis, thrombocytosis"
+  },
+  {
+   "front": "Most serious Kawasaki complication?",
+   "back": "Coronary aneurysms"
+  },
+  {
+   "front": "Scarlatiniform rash in young adults with pharyngitis besides GAS?",
+   "back": "Arcanobacterium haemolyticum"
+  },
+  {
+   "front": "Still disease urticaria?",
+   "back": "Transient, coincides with fever spike; neutrophilic"
+  },
+  {
+   "front": "Dermographism prevalence?",
+   "back": "~5% of population"
+  },
+  {
+   "front": "Solar urticaria systemic association?",
+   "back": "Erythropoietic protoporphyria"
+  },
+  {
+   "front": "Cold urticaria associations and precaution?",
+   "back": "Cryoglobulins/cryofibrinogens; avoid swimming in cold water"
+  },
+  {
+   "front": "Cholinergic urticaria?",
+   "back": "Heat/exercise/emotion; small wheals, large flares"
+  },
+  {
+   "front": "Urticaria in hereditary angioedema?",
+   "back": "Rarely, if ever"
+  },
+  {
+   "front": "Drug causing acquired angioedema?",
+   "back": "ACE inhibitors"
+  },
+  {
+   "front": "Urticarial vasculitis features?",
+   "back": "Lesions >24 h, central petechiae, burning; LCV on biopsy"
+  },
+  {
+   "front": "Urticarial vasculitis associations?",
+   "back": "SLE, Sjögren, complement deficiency, HBV, HCV, serum sickness"
+  },
+  {
+   "front": "Hypocomplementemia in urticarial vasculitis?",
+   "back": "One- to two-thirds of patients"
+  },
+  {
+   "front": "Metastatic calcinosis cutis cause?",
+   "back": "Elevated Ca × P (secondary hyperparathyroidism in renal failure)"
+  },
+  {
+   "front": "Dystrophic calcinosis in DM?",
+   "back": "Subcutaneous/fascial; more extensive, more common in children"
+  },
+  {
+   "front": "Childhood facial epidermoid cysts → consider?",
+   "back": "Gardner syndrome (osteomas, desmoids)"
+  },
+  {
+   "front": "Rheumatoid nodule prevalence?",
+   "back": "~20% of RA; ~5% of Still disease; palisading granulomas"
+  },
+  {
+   "front": "Neurofibroma sign?",
+   "back": "Button-hole sign"
+  },
+  {
+   "front": "NF1 skin findings?",
+   "back": "Multiple neurofibromas, ≥6 CALMs >1.5 cm, axillary freckling, Lisch nodules"
+  },
+  {
+   "front": "Multiple facial angiofibromas → consider?",
+   "back": "Tuberous sclerosis or MEN1"
+  },
+  {
+   "front": "Mucosal neuromas → syndrome?",
+   "back": "MEN2b"
+  },
+  {
+   "front": "MEN2b findings?",
+   "back": "Marfanoid habitus, protuberant lips, intestinal ganglioneuromas, medullary thyroid carcinoma (>75%)"
+  },
+  {
+   "front": "Basal cell nevus syndrome?",
+   "back": "Multiple BCCs (<30 y), jaw cysts, palmar/plantar pits, frontal bossing, medulloblastoma, falx calcification"
+  },
+  {
+   "front": "Cowden disease skin and gene?",
+   "back": "Facial tricholemmomas, oral cobblestoning, acral keratoses; PTEN"
+  },
+  {
+   "front": "Cowden internal involvement?",
+   "back": "Breast fibrocystic disease/cancer, thyroid adenoma/carcinoma, GU cancers, GI polyps"
+  },
+  {
+   "front": "Fibrofolliculomas → syndrome?",
+   "back": "Birt-Hogg-Dubé (renal tumors, pulmonary cysts)"
+  },
+  {
+   "front": "AL amyloidosis skin?",
+   "back": "Translucent pink periorbital papules, pinch purpura, macroglossia"
+  },
+  {
+   "front": "AL amyloidosis diagnosis?",
+   "back": "Abdominal fat pad biopsy + serum free light chain assay"
+  },
+  {
+   "front": "Skin-limited amyloidoses?",
+   "back": "Macular (upper back), lichen (legs), nodular"
+  },
+  {
+   "front": "Early-onset macular/lichen amyloidosis association?",
+   "back": "MEN2a"
+  },
+  {
+   "front": "Multicentric reticulohistiocytosis?",
+   "back": "Pink papules on face/hands + RA-like polyarthritis; giant cells"
+  },
+  {
+   "front": "Scleromyxedema paraprotein?",
+   "back": "Monoclonal IgG, usually λ"
+  },
+  {
+   "front": "Most common xanthoma and lipid?",
+   "back": "Eruptive; hypertriglyceridemia (I, IV, V)"
+  },
+  {
+   "front": "Most common setting for eruptive xanthomas?",
+   "back": "Uncontrolled diabetes mellitus"
+  },
+  {
+   "front": "Least specific sign of hyperlipidemia?",
+   "back": "Xanthelasma (≥50% normal lipids)"
+  },
+  {
+   "front": "Normolipemic plane xanthoma → consider?",
+   "back": "Plasma cell dyscrasia"
+  },
+  {
+   "front": "Tendon xanthoma sites?",
+   "back": "Achilles, extensor finger tendons"
+  },
+  {
+   "front": "Tophus diagnosis?",
+   "back": "Polarized microscopy of aspirate"
+  },
+  {
+   "front": "Necrobiosis lipoidica?",
+   "back": "Shins (90%); yellow atrophic center, telangiectasias, red-brown border; diabetes"
+  },
+  {
+   "front": "PXE gene and skin?",
+   "back": "ABCC6; plucked-chicken-skin yellow papules in flexures"
+  },
+  {
+   "front": "PXE eye and vascular findings?",
+   "back": "Angioid streaks; angina, HTN, GI bleeding, claudication"
+  },
+  {
+   "front": "Muir-Torre syndrome?",
+   "back": "Sebaceous adenomas ± keratoacanthomas; Lynch variant (colon, GU cancers)"
+  },
+  {
+   "front": "Bacillary angiomatosis organisms and stain?",
+   "back": "Bartonella henselae/quintana; Warthin-Starry"
+  },
+  {
+   "front": "Fabry disease?",
+   "back": "X-linked α-galactosidase A deficiency: angiokeratomas lower trunk, renal disease, neuropathy, cornea verticillata"
+  },
+  {
+   "front": "Sporotrichoid spread — two most common causes?",
+   "back": "Sporothrix schenckii, Mycobacterium marinum"
+  },
+  {
+   "front": "PMLE?",
+   "back": "Sun-exposed papules in late spring; 'hardening' with continued UV; recurs each spring"
+  },
+  {
+   "front": "Discoid lupus lesion features?",
+   "back": "Carpet-tack scale, follicular plugging, atrophy, telangiectasia, central hypo/peripheral hyperpigmentation"
+  },
+  {
+   "front": "Discoid-only lupus progression to SLE?",
+   "back": "10–15%"
+  },
+  {
+   "front": "Lupus DIF?",
+   "back": "Granular IgG/IgM and C3 at dermal-epidermal junction"
+  },
+  {
+   "front": "HTLV-1 ATLL skin/labs?",
+   "back": "Cutaneous plaques, hypercalcemia, CD25+ lymphocytes"
+  },
+  {
+   "front": "Leukemia cutis most common with?",
+   "back": "Monocytic leukemias"
+  },
+  {
+   "front": "Chloroma significance?",
+   "back": "May precede circulating blasts in AML"
+  },
+  {
+   "front": "Sweet syndrome features?",
+   "back": "Painful edematous plaques on head/neck/arms, fever, neutrophilia, dermal neutrophils"
+  },
+  {
+   "front": "Sweet syndrome malignancy?",
+   "back": "~10%; most commonly AML"
+  },
+  {
+   "front": "Drugs causing Sweet syndrome?",
+   "back": "G-CSF, hypomethylating agents, ATRA"
+  },
+  {
+   "front": "Panniculitis that doesn't ulcerate or scar?",
+   "back": "Erythema nodosum"
+  },
+  {
+   "front": "Erythema nodosum vs induratum location?",
+   "back": "EN shins; erythema induratum calves"
+  },
+  {
+   "front": "Erythema induratum association?",
+   "back": "M. tuberculosis DNA by PCR in lesions"
+  },
+  {
+   "front": "Common erythema nodosum associations?",
+   "back": "Strep, viral URI, sarcoidosis, IBD; drugs (OCPs, sulfonamides, penicillins)"
+  },
+  {
+   "front": "Lupus panniculitis sites?",
+   "back": "Cheeks, upper arms, buttocks"
+  },
+  {
+   "front": "Pancreatic panniculitis?",
+   "back": "Fat necrosis from circulating lipases; pancreatitis or pancreatic cancer"
+  },
+  {
+   "front": "Cutaneous PAN?",
+   "back": "Painful nodules and ulcers in livedo reticularis on legs; no systemic disease"
+  },
+  {
+   "front": "Sarcoid diascopy?",
+   "back": "Yellow-brown residual color"
+  },
+  {
+   "front": "Sarcoid biopsy?",
+   "back": "'Naked' granulomas"
+  },
+  {
+   "front": "Lupus vulgaris workup?",
+   "back": "Culture/PCR + IGRA (AFB rarely seen)"
+  },
+  {
+   "front": "Darier sign?",
+   "back": "Urtication after rubbing mastocytosis lesions"
+  },
+  {
+   "front": "Erythema elevatum diutinum?",
+   "back": "Chronic LCV; red-brown extensor plaques; flares with strep"
+  },
+  {
+   "front": "Blue rubber bleb syndrome?",
+   "back": "Multiple venous malformations + GI vascular lesions that bleed (TEK)"
+  },
+  {
+   "front": "Maffucci syndrome?",
+   "back": "Venous malformations + osteochondromas (IDH1)"
+  },
+  {
+   "front": "Lupus pernio?",
+   "back": "Violaceous sarcoid of nasal tip/alar rim/earlobes; upper respiratory tract involvement"
+  },
+  {
+   "front": "Pseudo-Kaposi sarcoma?",
+   "back": "Acral angiodermatitis from AV fistula or venous hypertension"
+  },
+  {
+   "front": "Angiosarcoma setting?",
+   "back": "Scalp/face of elderly or chronic lymphedema"
+  },
+  {
+   "front": "Cutaneous metastasis primaries in men vs women?",
+   "back": "Men: melanoma, oropharynx, lung, colon; women: breast, melanoma, ovary"
+  },
+  {
+   "front": "Petechiae vs purpura size?",
+   "back": "Petechiae ≤2 mm; purpura ≥3 mm"
+  },
+  {
+   "front": "Solar purpura site?",
+   "back": "Extensor forearms"
+  },
+  {
+   "front": "Capillaritis?",
+   "back": "1–2 mm red petechiae within yellow-brown hemosiderin patches on legs"
+  },
+  {
+   "front": "First site of thrombocytopenic petechiae?",
+   "back": "Distal lower extremity"
+  },
+  {
+   "front": "Scurvy skin?",
+   "back": "Corkscrew hairs, perifollicular hemorrhage, gingivitis"
+  },
+  {
+   "front": "Vitamin C enzyme cofactor role?",
+   "back": "Lysyl hydroxylase (collagen cross-links)"
+  },
+  {
+   "front": "Retiform purpura causes?",
+   "back": "DIC, purpura fulminans, monoclonal cryoglobulinemia, TTP, APS, warfarin, HIT, thrombocytosis"
+  },
+  {
+   "front": "Purpura fulminans setting?",
+   "back": "Children after varicella, scarlet fever, URI; DIC with fever, hypotension"
+  },
+  {
+   "front": "Monoclonal cryoglobulinemia associations?",
+   "back": "Plasma cell dyscrasias, CLL, lymphoma"
+  },
+  {
+   "front": "Warfarin necrosis timing and sites?",
+   "back": "Days 3–10; breasts, abdomen, buttocks, thighs, calves; women"
+  },
+  {
+   "front": "Risk factor for warfarin necrosis?",
+   "back": "Protein C deficiency"
+  },
+  {
+   "front": "Cholesterol emboli findings?",
+   "back": "Livedo, gangrene, cyanosis, ulcers, eosinophilia after anticoagulation/arteriogram"
+  },
+  {
+   "front": "Fat embolism petechiae?",
+   "back": "Upper body 2–3 days after major injury"
+  },
+  {
+   "front": "Gardner-Diamond syndrome?",
+   "back": "Women; painful ecchymoses (autoerythrocyte sensitivity)"
+  },
+  {
+   "front": "Waldenström hypergammaglobulinemic purpura?",
+   "back": "Recurrent leg petechiae, IgG/IgA RF complexes, worse with standing"
+  },
+  {
+   "front": "Most common cause of palpable purpura?",
+   "back": "Cutaneous small-vessel (leukocytoclastic) vasculitis"
+  },
+  {
+   "front": "LCV vs embolic purpura shape?",
+   "back": "LCV circular; emboli irregular (infarcts)"
+  },
+  {
+   "front": "HSP features?",
+   "back": "Legs/buttocks purpura, arthralgias, abdominal pain, GI bleeding, nephritis; IgA on DIF"
+  },
+  {
+   "front": "HSP renal concern?",
+   "back": "Particularly in adults"
+  },
+  {
+   "front": "Meningococcemia lesion color?",
+   "back": "Gunmetal gray"
+  },
+  {
+   "front": "Recurrent meningococcemia → test?",
+   "back": "Terminal complement components"
+  },
+  {
+   "front": "DGI skin?",
+   "back": "Few acral hemorrhagic vesicopustules; Gram stain lesions"
+  },
+  {
+   "front": "RMSF rash progression?",
+   "back": "Wrists, ankles, palms, soles → centripetal, purpuric"
+  },
+  {
+   "front": "Ecthyma gangrenosum organism?",
+   "back": "Pseudomonas aeruginosa (classically)"
+  },
+  {
+   "front": "Livedoid vasculopathy?",
+   "back": "Painful leg ulcers → white scars; venous hypertension, APS, factor V Leiden"
+  },
+  {
+   "front": "Pyoderma gangrenosum border?",
+   "back": "Undermined necrotic violaceous edge with erythematous halo"
+  },
+  {
+   "front": "Pathergy?",
+   "back": "Lesions at sites of trauma (pyoderma gangrenosum)"
+  },
+  {
+   "front": "Most common PG association?",
+   "back": "Inflammatory bowel disease"
+  },
+  {
+   "front": "Other PG associations?",
+   "back": "Seropositive RA, MDS, AML, IgA gammopathy, autoinflammatory"
+  },
+  {
+   "front": "Most common fever + rash scenario in hospital?",
+   "back": "Drug rash in a patient febrile from infection"
+  },
+  {
+   "front": "Drug reactions causing fever + rash?",
+   "back": "DRESS, AGEP, serum sickness–like reaction"
+  },
+  {
+   "front": "Septic emboli clue?",
+   "back": "Ischemia: purpura, necrosis, gunmetal gray"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 66-year-old man has numerous erythematous concentric arcs and wavefronts over his trunk that resemble the grain in wood and visibly shift position over days. What is the most important next step?",
+   "options": [
+    "Topical azole for presumed tinea",
+    "Patch testing",
+    "Evaluation for an underlying malignancy",
+    "Lyme serology and doxycycline",
+    "Reassurance that it is a benign primary skin disorder"
+   ],
+   "answer": 2,
+   "explain": "Erythema gyratum repens gives numerous mobile concentric arcs and wavefronts resembling wood grain. A search for an underlying malignancy is mandatory. (A: Tinea gives fixed annular scaly plaques, not migrating wood-grain arcs.) (B: Patch testing evaluates allergic contact dermatitis.) (D: Erythema migrans is usually a single expanding annular lesion after a tick bite.) (E: This is one of the migratory annular erythemas that signal systemic disease.) Source: Ch 0061, Figurate Skin Lesions"
+  },
+  {
+   "q": "A 70-year-old man has had erythema over most of his skin surface for many months, with severe pruritus and generalized lymphadenopathy. Peripheral blood shows circulating clonal atypical T lymphocytes. What is the most likely diagnosis?",
+   "options": [
+    "Sézary syndrome",
+    "Pityriasis rubra pilaris",
+    "Drug reaction with eosinophilia and systemic symptoms",
+    "Erythrodermic psoriasis",
+    "Seborrheic dermatitis"
+   ],
+   "answer": 0,
+   "explain": "Sézary syndrome is CTCL with erythroderma, circulating clonal atypical T cells, pruritus and lymphadenopathy. CTCL accounts for up to 25% of erythroderma in some series. (B: Pityriasis rubra pilaris gives salmon-colored follicular papules with skip areas and waxy keratoderma, and no clonal T cells in the blood.) (C: DRESS follows a drug and causes eosinophilia and organ involvement.) (D: Erythrodermic psoriasis has prior plaques and nail dystrophy, without circulating clonal T cells.) (E: Seborrheic erythroderma is rare in adults (mainly infants).) Source: Ch 0061, Erythroderma"
+  },
+  {
+   "q": "Three weeks after starting carbamazepine, a 34-year-old woman develops a widespread morbilliform eruption that is becoming confluent, with fever, facial swelling, peripheral eosinophilia and elevated transaminases. There are no blisters or pustules. What is the most likely diagnosis?",
+   "options": [
+    "Staphylococcal scalded-skin syndrome",
+    "Viral exanthem",
+    "Toxic epidermal necrolysis",
+    "Acute generalized exanthematous pustulosis",
+    "Drug reaction with eosinophilia and systemic symptoms"
+   ],
+   "answer": 4,
+   "explain": "Aromatic anticonvulsants can cause a morbilliform or erythrodermic eruption with fever, eosinophilia, facial swelling and hepatitis (DRESS/DIHS). Nephritis, myocarditis and delayed thyroiditis can also occur. (A: SSSS occurs mainly in infants and toddlers and causes superficial blistering.) (B: A viral exanthem would not explain the drug timing, facial swelling and eosinophilia with hepatitis.) (C: TEN causes bullae and sloughing of tender skin.) (D: AGEP causes erythema studded with sterile pustules.) Source: Ch 0061, Erythroderma"
+  },
+  {
+   "q": "A 48-year-old woman with proximal muscle weakness has visible telangiectasias and erythema of the proximal nailfolds, \"ragged\" cuticles and fingertip tenderness. Which disorder do these nail findings most strongly suggest?",
+   "options": [
+    "Systemic lupus erythematosus",
+    "Dermatomyositis",
+    "Hereditary hemorrhagic telangiectasia",
+    "Psoriasis",
+    "Limited systemic sclerosis"
+   ],
+   "answer": 1,
+   "explain": "Proximal nailfold telangiectasias are pathognomonic of lupus, systemic sclerosis and dermatomyositis. In DM, the nailfold erythema is often accompanied by ragged cuticles and fingertip tenderness. (A: Lupus has nailfold erythema, but ragged cuticles and fingertip tenderness are described for DM.) (C: HHT causes punctate AV malformations on mucosa, face and fingers, with epistaxis.) (D: Psoriasis causes pitting and onycholysis, not nailfold telangiectasia.) (E: Systemic sclerosis has nailfold telangiectasias, but nailfold erythema with ragged cuticles is described for DM (and erythema for lupus), not SSc.) Source: Ch 0061, Telangiectasias"
+  },
+  {
+   "q": "A 55-year-old man treated surgically for melanoma 3 years ago, now on no therapy, develops spontaneous patches of depigmentation that began on the upper trunk and extensor forearms. What is the most appropriate next step?",
+   "options": [
+    "Narrowband UV-B for vitiligo",
+    "KOH preparation for tinea versicolor",
+    "Thyroid function tests only",
+    "Evaluation for metastatic melanoma",
+    "Reassurance"
+   ],
+   "answer": 3,
+   "explain": "Unlike idiopathic vitiligo, melanoma-associated vitiligo-like leukoderma often begins on the upper trunk and extensor forearms. When it appears spontaneously, it should prompt a search for metastatic disease. (A: Treating it as vitiligo skips the required search for metastases.) (B: Tinea versicolor gives scaly macules, not complete depigmentation.) (C: Thyroid disease accompanies vitiligo, but it does not address the melanoma history.) (E: Reassurance is inappropriate given the history.) Source: Ch 0061, Hypopigmentation"
+  },
+  {
+   "q": "A 52-year-old man who drinks heavily and has chronic hepatitis C has fragile skin on the backs of his hands. Minor trauma causes erosions and tense vesicles that heal with scarring and small white milia, and he has hypertrichosis of the lateral malar region. Which test confirms the diagnosis?",
+   "options": [
+    "Urinary uroporphyrin level",
+    "Serum free light chain assay",
+    "Abdominal fat pad biopsy",
+    "Plasma porphyrin fluorescence emission at 626 nm alone",
+    "Antinuclear antibody titer"
+   ],
+   "answer": 0,
+   "explain": "This is porphyria cutanea tarda, exacerbated by alcohol and HCV. Raised urinary uroporphyrins, from decreased uroporphyrinogen decarboxylase activity, confirm it. (B: A serum free light chain assay evaluates AL amyloidosis.) (C: A fat pad biopsy evaluates AL amyloidosis.) (D: The 626-nm plasma fluorescence peak is diagnostic of porphyria variegata, which also has acute intermittent porphyria-type systemic findings.) (E: ANA does not diagnose a blistering photosensitive porphyria.) Source: Ch 0061, Vesicles/Bullae"
+  },
+  {
+   "q": "A 3-year-old has had 6 days of fever, bilateral conjunctival injection, a red strawberry tongue, dry fissured lips, edematous red hands and feet, cervical lymphadenopathy and thrombocytosis. What is the most serious associated complication?",
+   "options": [
+    "Glomerulonephritis",
+    "Septic arthritis",
+    "Coronary artery aneurysms",
+    "Hearing loss",
+    "Hypothyroidism"
+   ],
+   "answer": 2,
+   "explain": "In Kawasaki disease, cervical lymphadenopathy, cheilitis and thrombocytosis separate it from TSS and scarlet fever. The most serious systemic finding is coronary aneurysms from arteritis. (A: Nephritis is a feature of HSP, not the key Kawasaki complication.) (B: Septic arthritis is not a Kawasaki feature.) (D: Hearing loss is associated with Vogt-Koyanagi-Harada and Waardenburg syndromes.) (E: Thyroiditis is a delayed DRESS complication.) Source: Ch 0061, Exanthems"
+  },
+  {
+   "q": "A 19-year-old with fever and sore throat is given ampicillin and develops a widespread maculopapular eruption. He is later diagnosed with infectious mononucleosis. What best explains the rash?",
+   "options": [
+    "Measles",
+    "Scarlet fever",
+    "Stevens-Johnson syndrome",
+    "Rubella",
+    "An ampicillin eruption reflecting underlying infectious mononucleosis"
+   ],
+   "answer": 4,
+   "explain": "A maculopapular drug eruption can reflect an underlying viral infection: about 95% of patients with infectious mononucleosis who are given ampicillin develop a rash. (A: Measles begins with coryza, cough, conjunctivitis and Koplik spots, and the rash starts behind the ears.) (B: Scarlet fever is a scarlatiniform eruption with follicular puncta and a strawberry tongue.) (C: SJS causes dusky macules with significant mucosal involvement.) (D: Rubella spreads from the face downward, with retroauricular and suboccipital nodes.) Source: Ch 0061, Exanthems"
+  },
+  {
+   "q": "A woman with Sjögren syndrome has recurrent hives. Which feature most strongly favors urticarial vasculitis over ordinary urticaria?",
+   "options": [
+    "Intense pruritus",
+    "Individual lesions lasting >24 h and leaving central petechiae",
+    "A central wheal with an erythematous flare",
+    "Linear wheals after scratching",
+    "Lesions that clear within a few hours"
+   ],
+   "answer": 1,
+   "explain": "Urticarial vasculitis lesions tend to last longer than 24 h and usually develop central petechiae that persist after the urticarial phase. Patients may report burning rather than pruritus. (A: Itching is typical of simple urticaria; urticarial vasculitis often burns.) (C: A wheal and flare is the basic lesion of urticaria in general.) (D: Linear wheals after scratching are dermographism.) (E: Transient lesions favor simple urticaria.) Source: Ch 0061, Urticaria"
+  },
+  {
+   "q": "A 20-year-old with a marfanoid habitus has multiple firm, skin-colored papules on the eyelids, lips and distal tongue, with protuberant lips. Which malignancy should be sought?",
+   "options": [
+    "Pheochromocytoma alone, without thyroid evaluation",
+    "Basal cell carcinoma",
+    "Colon carcinoma",
+    "Medullary thyroid carcinoma",
+    "Renal cell carcinoma"
+   ],
+   "answer": 3,
+   "explain": "Multiple mucosal neuromas with a marfanoid habitus and protuberant lips indicate MEN2b. Medullary thyroid carcinoma occurs in >75% of patients. (A: Medullary thyroid carcinoma must be sought, so a thyroid evaluation cannot be omitted.) (B: Multiple BCCs point to basal cell nevus syndrome.) (C: Colon cancer is linked to Muir-Torre syndrome, Peutz-Jeghers syndrome and Gardner syndrome, not MEN2b.) (E: Renal tumors are linked to Birt-Hogg-Dubé syndrome (fibrofolliculomas).) Source: Ch 0061, Skin-Colored Lesions"
+  },
+  {
+   "q": "A 60-year-old has fever, neutrophilia and painful, edematous, pink-red plaques on the face, neck and arms. Biopsy shows a dense dermal neutrophilic infiltrate. Which associated malignancy is most common?",
+   "options": [
+    "Acute myelogenous leukemia",
+    "Hodgkin lymphoma",
+    "Pancreatic adenocarcinoma",
+    "Melanoma",
+    "Small cell lung cancer"
+   ],
+   "answer": 0,
+   "explain": "Sweet syndrome causes fever, neutrophilia and painful edematous plaques with dermal neutrophils. In about 10% of patients there is a malignancy, most commonly AML. (B: Hodgkin lymphoma is not the most common association.) (C: Pancreatic cancer is associated with subcutaneous fat necrosis, not Sweet syndrome.) (D: Melanoma is not the most common association.) (E: Solid tumors linked to Sweet syndrome are mainly genitourinary.) Source: Ch 0061, Red Lesions"
+  },
+  {
+   "q": "A 22-year-old is admitted for the second time with meningococcemia: fever, meningitis and purpuric lesions with gunmetal-gray centers on the trunk and legs. Which underlying abnormality should be sought?",
+   "options": [
+    "Protein C deficiency",
+    "IgA deficiency",
+    "Deficiency of the terminal components of complement",
+    "Factor V Leiden",
+    "α1-antitrypsin deficiency"
+   ],
+   "answer": 2,
+   "explain": "Some patients with meningococcemia have a deficiency of the terminal components of complement, which is relevant with recurrent episodes. (A: Protein C deficiency predisposes to warfarin necrosis and purpura fulminans, not recurrent *Neisseria* infection.) (B: IgA deficiency is not the association given.) (D: Factor V Leiden is associated with livedoid vasculopathy and thrombosis.) (E: α1-antitrypsin deficiency causes panniculitis.) Source: Ch 0061, Purpura"
+  },
+  {
+   "q": "On day 5 of warfarin therapy, a 45-year-old woman develops painful erythema of the thigh and breast that becomes purpuric and then necrotic with a black eschar. Which inherited condition most increases the risk of this reaction?",
+   "options": [
+    "Hemochromatosis",
+    "Protein C deficiency",
+    "Hereditary angioedema",
+    "Ehlers-Danlos syndrome",
+    "Factor VIII deficiency"
+   ],
+   "answer": 1,
+   "explain": "Warfarin necrosis appears on days 3–10 in fatty areas, more often in women, from a transient imbalance of vitamin K–dependent factors. Inherited or acquired protein C deficiency increases the risk. (A: Hemochromatosis exacerbates porphyria cutanea tarda.) (C: Hereditary angioedema causes subcutaneous swelling without urticaria.) (D: Ehlers-Danlos syndrome causes nonpalpable purpura from vascular fragility.) (E: Clotting factor defects cause nonthrombotic bleeding, not thrombotic necrosis.) Source: Ch 0061, Purpura"
+  },
+  {
+   "q": "A 2-year-old has conjunctivitis and rhinorrhea, then tender redness of the central face, neck and skinfolds, followed by flaccid bullae, superficial peeling and radial crusting around the mouth. There are no oral lesions. Which test most rapidly distinguishes this from toxic epidermal necrolysis?",
+   "options": [
+    "Culture of the blistered skin",
+    "Patch testing",
+    "KOH preparation",
+    "Frozen section of the blister roof",
+    "Urinary uroporphyrin level"
+   ],
+   "answer": 3,
+   "explain": "SSSS can be distinguished rapidly from TEN by a frozen section of the blister roof (or exfoliative cytology of the blister contents). SSSS splits more superficially. (A: In SSSS the infection is extracutaneous and the skin lesions are sterile, so a skin culture is unhelpful.) (B: Patch testing evaluates allergic contact dermatitis.) (C: A KOH prep looks for fungi.) (E: Urinary uroporphyrins diagnose PCT.) Source: Ch 0061, Vesicles/Bullae"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0062-immunologically-mediated-skin-diseases",
+ "name": "Immunologically Mediated Skin Diseases (Harrison Ch 62)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 62: Immunologically Mediated Skin Diseases.",
+ "chapter": "Dermatology",
+ "flashcards": [
+  {
+   "front": "Acantholysis?",
+   "back": "Loss of cohesion between epidermal cells (pemphigus)"
+  },
+  {
+   "front": "Nikolsky sign — specific to pemphigus?",
+   "back": "Characteristic but not specific; also TEN, SJS"
+  },
+  {
+   "front": "PV typical age and initial site?",
+   "back": ">40 years; begins on mucosa, then skin"
+  },
+  {
+   "front": "PV blister type?",
+   "back": "Fragile flaccid blisters → extensive denudation"
+  },
+  {
+   "front": "Does PV scar?",
+   "back": "Usually no (unless infection/mechanical wounds); leaves postinflammatory hyperpigmentation"
+  },
+  {
+   "front": "PV histology?",
+   "back": "Suprabasal acantholytic intraepidermal blister; basal cells remain attached"
+  },
+  {
+   "front": "PV DIF?",
+   "back": "IgG on keratinocyte cell surfaces (complement in lesional skin only)"
+  },
+  {
+   "front": "PV indirect IF sensitivity and substrate?",
+   "back": "80–90%; monkey esophagus"
+  },
+  {
+   "front": "Desmogleins are which molecule family?",
+   "back": "Calcium-dependent cadherins (desmosomal)"
+  },
+  {
+   "front": "Mucosal PV antibodies?",
+   "back": "Anti-Dsg3"
+  },
+  {
+   "front": "Mucocutaneous PV antibodies?",
+   "back": "Anti-Dsg3 + anti-Dsg1"
+  },
+  {
+   "front": "PV antibody titer and activity?",
+   "back": "Antibodies pathogenic; titer correlates with disease activity"
+  },
+  {
+   "front": "Desmoglein compensation principle?",
+   "back": "Coexpressed Dsg3+Dsg1 protects against antibodies to either alone, not both"
+  },
+  {
+   "front": "PV mortality before vs after steroids?",
+   "back": "60–90% → ~5%"
+  },
+  {
+   "front": "PV causes of death?",
+   "back": "Infection and treatment complications"
+  },
+  {
+   "front": "PV poor prognostic factors?",
+   "back": "Advanced age, widespread disease, need for high-dose steroids"
+  },
+  {
+   "front": "PV initial prednisone dose?",
+   "back": "≤1 mg/kg/d, single morning dose"
+  },
+  {
+   "front": "PV new lesions after 1–2 weeks of prednisone?",
+   "back": "Increase dose and/or add immunosuppressant"
+  },
+  {
+   "front": "Biologic that often achieves remission in PV?",
+   "back": "Rituximab (with prednisone); increasingly used early"
+  },
+  {
+   "front": "Steroid-sparing agents in PV?",
+   "back": "Azathioprine, MMF, cyclophosphamide"
+  },
+  {
+   "front": "Refractory PV options?",
+   "back": "Plasmapheresis (6 × 2–3 L over ~2 wk) and/or IVIg"
+  },
+  {
+   "front": "PF blister level?",
+   "back": "Just beneath stratum corneum (more superficial than PV)"
+  },
+  {
+   "front": "PF mucosa?",
+   "back": "Almost always spared"
+  },
+  {
+   "front": "PF appearance?",
+   "back": "Shallow erosions with erythema, scale, crust; rarely intact blisters"
+  },
+  {
+   "front": "Mild PF resembles?",
+   "back": "Severe seborrheic dermatitis"
+  },
+  {
+   "front": "PF aggravating factor?",
+   "back": "Sun (UV) exposure"
+  },
+  {
+   "front": "PF antigen?",
+   "back": "Desmoglein 1 (160 kDa)"
+  },
+  {
+   "front": "Why PF spares mucosa?",
+   "back": "Oral Dsg1 loss compensated by Dsg3"
+  },
+  {
+   "front": "Fogo salvagem?",
+   "back": "Endemic PF of rural south-central Brazil (also Latin America, Tunisia)"
+  },
+  {
+   "front": "Fogo salvagem trigger hypothesis?",
+   "back": "Sand fly salivary LJM11 antigen → cross-reactive anti-Dsg1"
+  },
+  {
+   "front": "Tumor/disease notably associated with pemphigus?",
+   "back": "Thymoma and/or myasthenia gravis (usually PF)"
+  },
+  {
+   "front": "Drug-induced pemphigus resembles?",
+   "back": "Pemphigus foliaceus"
+  },
+  {
+   "front": "Drugs most associated with drug-induced pemphigus?",
+   "back": "Thiol drugs: penicillamine, captopril, enalapril"
+  },
+  {
+   "front": "Nonthiol drugs causing pemphigus?",
+   "back": "Penicillins, cephalosporins, piroxicam"
+  },
+  {
+   "front": "PF prognosis vs PV?",
+   "back": "Generally less severe, better prognosis"
+  },
+  {
+   "front": "Paraneoplastic pemphigus clinical?",
+   "back": "Painful stomatitis + papulosquamous/lichenoid eruption → blisters; palms/soles"
+  },
+  {
+   "front": "PNP histology?",
+   "back": "Acantholysis, keratinocyte necrosis, vacuolar interface dermatitis"
+  },
+  {
+   "front": "PNP antigens?",
+   "back": "Plakins (desmoplakins I/II, BPAG1, envoplakin, periplakin, plectin), Dsg1/3, α2-macroglobulin-like-1"
+  },
+  {
+   "front": "PNP associated neoplasms?",
+   "back": "NHL, CLL, thymoma, spindle cell tumors, Waldenström, Castleman"
+  },
+  {
+   "front": "PNP neoplasm common in children?",
+   "back": "Castleman disease"
+  },
+  {
+   "front": "Life-threatening PNP complication?",
+   "back": "Bronchiolitis obliterans"
+  },
+  {
+   "front": "PNP treatment response?",
+   "back": "Resistant to conventional therapy; rarely remits after tumor removal"
+  },
+  {
+   "front": "BP typical patient?",
+   "back": "Elderly"
+  },
+  {
+   "front": "BP lesions?",
+   "back": "Urticarial plaques, then tense blisters on lower abdomen, groin, flexor extremities"
+  },
+  {
+   "front": "BP HLA?",
+   "back": "HLA-DQβ1*0301"
+  },
+  {
+   "front": "BP drug triggers?",
+   "back": "Furosemide, DPP-4 inhibitors, immune checkpoint inhibitors"
+  },
+  {
+   "front": "BP non-drug triggers?",
+   "back": "UV light, ionizing radiation"
+  },
+  {
+   "front": "BP neurologic associations?",
+   "back": "Stroke, dementia, Parkinson disease, MS"
+  },
+  {
+   "front": "BP histology?",
+   "back": "Subepidermal blister, eosinophil-rich in inflammatory lesions"
+  },
+  {
+   "front": "Can routine histology distinguish BP from other subepidermal diseases?",
+   "back": "No"
+  },
+  {
+   "front": "BP DIF?",
+   "back": "Linear IgG and/or C3 at epidermal basement membrane"
+  },
+  {
+   "front": "BP circulating antibodies?",
+   "back": "~70% by indirect IF"
+  },
+  {
+   "front": "BP salt-split skin?",
+   "back": "IgG binds epidermal side (roof)"
+  },
+  {
+   "front": "BP antigens?",
+   "back": "BPAG1 (230 kDa), BPAG2 (180 kDa) — hemidesmosomal"
+  },
+  {
+   "front": "BP pathogenesis?",
+   "back": "Anti-BPAG2 → complement activation → mast cell degranulation → granulocytes"
+  },
+  {
+   "front": "BP treatment?",
+   "back": "Potent topical steroids (limited); systemic steroids ± doxycycline, azathioprine, MMF, rituximab"
+  },
+  {
+   "front": "Pemphigoid gestationis — viral?",
+   "back": "No (old name herpes gestationis)"
+  },
+  {
+   "front": "PG timing?",
+   "back": "Any trimester or shortly after delivery"
+  },
+  {
+   "front": "PG flare after delivery?",
+   "back": "Within 24–48 h"
+  },
+  {
+   "front": "PG recurrence?",
+   "back": "Subsequent pregnancies, often earlier; flares with menses or OCPs"
+  },
+  {
+   "front": "PG histology?",
+   "back": "Teardrop subepidermal vesicles in dermal papillae; eosinophils"
+  },
+  {
+   "front": "PG DIF hallmark?",
+   "back": "Linear C3 at basement membrane"
+  },
+  {
+   "front": "PG antigen?",
+   "back": "BPAG2 (low-titer IgG)"
+  },
+  {
+   "front": "PG prednisone dose?",
+   "back": "20–40 mg/d"
+  },
+  {
+   "front": "PG infant risks?",
+   "back": "Slightly premature or small for dates"
+  },
+  {
+   "front": "Neonatal risk if PG mother on systemic steroids?",
+   "back": "Reversible adrenal insufficiency"
+  },
+  {
+   "front": "Do systemic steroids in PG change live-birth rates?",
+   "back": "No difference in uncomplicated live births"
+  },
+  {
+   "front": "DH distribution?",
+   "back": "Symmetric extensors: elbows, knees, buttocks, back, scalp, posterior neck"
+  },
+  {
+   "front": "DH prodrome?",
+   "back": "Burning/stinging 12–24 h before new lesions"
+  },
+  {
+   "front": "DH age of onset?",
+   "back": "Most often 2nd–4th decades"
+  },
+  {
+   "front": "DH and enteropathy?",
+   "back": "Almost all have (usually subclinical) gluten-sensitive enteropathy"
+  },
+  {
+   "front": "DH HLA?",
+   "back": ">90% HLA-B8/DRw3 and HLA-DQw2"
+  },
+  {
+   "front": "DH histology?",
+   "back": "Neutrophils in dermal papillae"
+  },
+  {
+   "front": "DH confirmatory test?",
+   "back": "DIF of normal perilesional skin: granular IgA in papillary dermis"
+  },
+  {
+   "front": "DH IgA deposits with dapsone? With gluten-free diet?",
+   "back": "Unchanged with drugs; fade/clear with long strict GFD"
+  },
+  {
+   "front": "DH small-bowel biopsy?",
+   "back": "Villous blunting, lamina propria lymphocytes"
+  },
+  {
+   "front": "DH antibodies?",
+   "back": "IgA anti-endomysial (tissue TG); IgA anti-epidermal transglutaminase"
+  },
+  {
+   "front": "DH other associations?",
+   "back": "Thyroid disease, achlorhydria, atrophic gastritis, anti-parietal cell antibodies"
+  },
+  {
+   "front": "DH mainstay treatment and speed?",
+   "back": "Dapsone; response 24–48 h"
+  },
+  {
+   "front": "Pre-dapsone screening?",
+   "back": "G6PD deficiency"
+  },
+  {
+   "front": "Expected dapsone effects at ≥100 mg/d?",
+   "back": "Hemolysis and methemoglobinemia in all"
+  },
+  {
+   "front": "Gluten-free diet in DH?",
+   "back": "Controls disease, lowers dapsone need; months to work; strict; dietitian"
+  },
+  {
+   "front": "Linear IgA disease vs DH?",
+   "back": "Distinct; no HLA-B8/DRw3 excess, no enteropathy, no GFD role"
+  },
+  {
+   "front": "Linear IgA disease DIF?",
+   "back": "Linear IgA (± C3) at BMZ"
+  },
+  {
+   "front": "Linear IgA disease antigen?",
+   "back": "Neoepitopes of processed BPAG2 ectodomain"
+  },
+  {
+   "front": "Linear IgA disease treatment?",
+   "back": "Dapsone 50–200 mg/d ± low-dose prednisone"
+  },
+  {
+   "front": "Classic EBA features?",
+   "back": "Trauma-site blisters, atrophic scars, milia, nail dystrophy, hair loss (mechanobullous)"
+  },
+  {
+   "front": "Inflammatory EBA resembles?",
+   "back": "Severe bullous pemphigoid"
+  },
+  {
+   "front": "EBA HLA and GI association?",
+   "back": "HLA-DR2; IBD (especially Crohn)"
+  },
+  {
+   "front": "Noninflammatory EBA histology resembles?",
+   "back": "Porphyria cutanea tarda"
+  },
+  {
+   "front": "EBA DIF location?",
+   "back": "Linear IgG at BMZ, sublamina densa (anchoring fibrils)"
+  },
+  {
+   "front": "EBA antigen?",
+   "back": "Type VII collagen (anchoring fibrils)"
+  },
+  {
+   "front": "EBA salt-split skin?",
+   "back": "IgG binds dermal side (floor)"
+  },
+  {
+   "front": "EBA circulating antibodies?",
+   "back": "~50%"
+  },
+  {
+   "front": "EBA treatment?",
+   "back": "Unsatisfactory; steroids ± immunosuppressants; dapsone for neutrophilic lesions"
+  },
+  {
+   "front": "MMP common sites?",
+   "back": "Oral mucosa (gingiva), conjunctiva"
+  },
+  {
+   "front": "MMP hallmark?",
+   "back": "Erosive lesions that scar"
+  },
+  {
+   "front": "MMP ocular complications?",
+   "back": "Shortened fornices, symblepharon, ankyloblepharon, entropion, corneal opacity, blindness"
+  },
+  {
+   "front": "MMP laryngeal/esophageal complications?",
+   "back": "Airway destruction; strictures with aspiration risk"
+  },
+  {
+   "front": "Why DIF matters in MMP?",
+   "back": "Many patients lack circulating antibodies"
+  },
+  {
+   "front": "MMP antigens?",
+   "back": "BPAG2, laminin-332, type VII collagen, α6β4 integrin"
+  },
+  {
+   "front": "Anti-laminin-332 MMP risk?",
+   "back": "Increased cancer risk"
+  },
+  {
+   "front": "MMP with ocular/laryngeal/esophageal disease treatment?",
+   "back": "Aggressive systemic: dapsone, prednisone ± rituximab/AZA/MMF/cyclophosphamide, IVIg"
+  },
+  {
+   "front": "DM skin–muscle correlation?",
+   "back": "Skin severity may not match myositis"
+  },
+  {
+   "front": "Childhood DM late sequela?",
+   "back": "Subcutaneous calcification"
+  },
+  {
+   "front": "DM associations?",
+   "back": "Interstitial lung disease, cancer"
+  },
+  {
+   "front": "Amyopathic DM?",
+   "back": "DM sine myositis — skin without muscle disease"
+  },
+  {
+   "front": "Most common DM skin sign?",
+   "back": "Heliotrope: purple-red upper eyelids ± periorbital edema"
+  },
+  {
+   "front": "Shawl sign?",
+   "back": "DM erythema of upper trunk and neck"
+  },
+  {
+   "front": "Holster sign?",
+   "back": "DM erythema of lateral thighs"
+  },
+  {
+   "front": "Gottron papules?",
+   "back": "Violaceous flat-topped papules over dorsal IP joints; pathognomonic; ~1/3"
+  },
+  {
+   "front": "Gottron sign?",
+   "back": "Violaceous papules/plaques on elbows and knees"
+  },
+  {
+   "front": "DM vs SLE finger erythema?",
+   "back": "SLE spares skin over IP joints; DM over joints"
+  },
+  {
+   "front": "Skin sign distinguishing DM from SLE and scleroderma?",
+   "back": "Poikiloderma (rare in SLE/SSc)"
+  },
+  {
+   "front": "DM skin DIF?",
+   "back": "Usually negative"
+  },
+  {
+   "front": "DM antimalarial caveat?",
+   "back": "Some develop drug eruption on starting"
+  },
+  {
+   "front": "DM systemic treatment?",
+   "back": "Antimalarials; systemic steroids + MTX, MMF, AZA, rituximab, IVIg"
+  },
+  {
+   "front": "Acute cutaneous LE?",
+   "back": "Sudden malar erythema with edema/scale; correlates with systemic flares"
+  },
+  {
+   "front": "ACLE DIF?",
+   "back": "Frequently Ig + complement at BMZ"
+  },
+  {
+   "front": "SCLE features?",
+   "back": "Widespread photosensitive nonscarring papulosquamous or annular-polycyclic"
+  },
+  {
+   "front": "SCLE distribution?",
+   "back": "Upper back/chest, shoulders, extensor arms, dorsal hands; spares central face"
+  },
+  {
+   "front": "SCLE renal/CNS?",
+   "back": "Mild or absent"
+  },
+  {
+   "front": "Drugs inducing SCLE?",
+   "back": "Hydrochlorothiazide, calcium channel blockers, antifungals, PPIs"
+  },
+  {
+   "front": "SCLE antibody?",
+   "back": "Anti-Ro (most patients)"
+  },
+  {
+   "front": "SCLE DIF pattern?",
+   "back": "BMZ Ig in ~1/2; particulate epidermal IgG"
+  },
+  {
+   "front": "SCLE treatment?",
+   "back": "Aminoquinoline antimalarials; UV-A and UV-B protection; local therapy alone fails"
+  },
+  {
+   "front": "Most common chronic cutaneous LE?",
+   "back": "Discoid LE"
+  },
+  {
+   "front": "DLE distribution rule?",
+   "back": "Face, scalp, ears; rarely below neck without lesions above"
+  },
+  {
+   "front": "Carpet tacking?",
+   "back": "Spiky excrescences on underside of DLE scale (follicular openings)"
+  },
+  {
+   "front": "Old DLE lesion?",
+   "back": "Central atrophy, scarring, hypopigmentation; red raised border"
+  },
+  {
+   "front": "DLE → SLE (Ch 62)?",
+   "back": "Up to 20% meet ACR criteria (fewer by SLICC/EULAR-ACR)"
+  },
+  {
+   "front": "DLE DIF positivity?",
+   "back": "~90% at BMZ"
+  },
+  {
+   "front": "DLE treatment?",
+   "back": "Photoprotection, topical/intralesional steroids; antimalarials if needed"
+  },
+  {
+   "front": "Scleroderma onset?",
+   "back": "Fingers, hands, toes, feet, face with recurrent nonpitting edema"
+  },
+  {
+   "front": "Scleroderma nails?",
+   "back": "Periungual telangiectasias usual; periungual erythema rare; nails curve over shrunken tips"
+  },
+  {
+   "front": "Scleroderma facial features?",
+   "back": "Smooth brow, taut nose, perioral shrinkage, radial furrowing, mat telangiectasias"
+  },
+  {
+   "front": "Raynaud in scleroderma?",
+   "back": "Almost all; may precede by years"
+  },
+  {
+   "front": "Anticentromere distribution?",
+   "back": "Very high % of CREST; small minority of other scleroderma"
+  },
+  {
+   "front": "Scleroderma skin DIF?",
+   "back": "Usually negative"
+  },
+  {
+   "front": "Scleroderma skin treatments?",
+   "back": "Emollients, antipruritics, UVA1 or PUVA"
+  },
+  {
+   "front": "Morphea?",
+   "back": "Localized sclerosis, mostly trunk; central hypopigmentation, erythematous border"
+  },
+  {
+   "front": "Generalized morphea association in adults?",
+   "back": "Concomitant rheumatic/autoimmune disease"
+  },
+  {
+   "front": "Morphea vs scleroderma biopsy?",
+   "back": "Indistinguishable"
+  },
+  {
+   "front": "Early progressive morphea treatment?",
+   "back": "UVA1/PUVA or MTX ± daily steroids; physical therapy"
+  },
+  {
+   "front": "Eosinophilic fasciitis triggers?",
+   "back": "Significant exertion, starting hemodialysis, drugs"
+  },
+  {
+   "front": "Eosinophilic fasciitis distribution?",
+   "back": "Proximal limbs > hands/feet"
+  },
+  {
+   "front": "Eosinophilic fasciitis skin?",
+   "back": "Woody, dimpled 'pseudocellulite', not bound down; early contractures"
+  },
+  {
+   "front": "Groove sign?",
+   "back": "Depressed veins/separated muscle groups in eosinophilic fasciitis"
+  },
+  {
+   "front": "Eosinophilic fasciitis labs?",
+   "back": "Eosinophilia, raised ESR, ± hypergammaglobulinemia"
+  },
+  {
+   "front": "Eosinophilic fasciitis diagnosis?",
+   "back": "Deep biopsy: thickened inflamed fascia with eosinophils"
+  },
+  {
+   "front": "Eosinophilic fasciitis hematologic risk?",
+   "back": "Bone marrow failure, other hematologic abnormalities"
+  },
+  {
+   "front": "Eosinophilic fasciitis treatment?",
+   "back": "Prednisone (add immunosuppressant for relapses)"
+  },
+  {
+   "front": "Eosinophilia-myalgia syndrome cause?",
+   "back": "L-tryptophan from one Japanese manufacturer (1989)"
+  },
+  {
+   "front": "EMS late findings (3–6 mo)?",
+   "back": "Localized sclerodermatous skin, weight loss, neuropathy"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 52-year-old has had painful oral erosions for 3 months and now has fragile, flaccid blisters and denuded areas on the scalp, chest and groin. Biopsy shows a suprabasal acantholytic blister, and DIF shows IgG on keratinocyte surfaces. Antibodies to which antigens are expected?",
+   "options": [
+    "Desmoglein 1 only",
+    "BPAG2",
+    "Type VII collagen",
+    "Desmoglein 3 and desmoglein 1",
+    "Epidermal transglutaminase"
+   ],
+   "answer": 3,
+   "explain": "Early (mucosal) pemphigus vulgaris has IgG to Dsg3. Advanced (mucocutaneous) PV has IgG to both Dsg3 and Dsg1. (A: Dsg1 alone is the antigen in pemphigus foliaceus, which spares the mucosa.) (B: BPAG2 is the antigen in bullous pemphigoid, a subepidermal disease.) (C: Type VII collagen is the antigen in EBA.) (E: Epidermal transglutaminase is the antigen in dermatitis herpetiformis.) Source: Ch 0062, Pemphigus Vulgaris; Table 62-1"
+  },
+  {
+   "q": "An 82-year-old with Parkinson disease has urticarial plaques and large tense bullae on the lower abdomen, groin and flexor thighs. DIF of perilesional skin shows linear IgG and C3 at the epidermal basement membrane, and the patient's IgG binds the epidermal side of 1 M NaCl split skin. What is the diagnosis?",
+   "options": [
+    "Epidermolysis bullosa acquisita",
+    "Bullous pemphigoid",
+    "Pemphigus vulgaris",
+    "Dermatitis herpetiformis",
+    "Pemphigus foliaceus"
+   ],
+   "answer": 1,
+   "explain": "Bullous pemphigoid occurs in the elderly with tense blisters on the lower abdomen, groin and flexor extremities. It shows linear IgG/C3 at the BMZ, with IgG binding the epidermal side of salt-split skin (BPAG1/BPAG2). It is associated with neurologic disease such as Parkinson disease. (A: EBA IgG binds the dermal side of split skin.) (C: PV gives flaccid blisters with intraepidermal cell-surface IgG.) (D: DH shows granular IgA.) (E: PF shows cell-surface IgG and superficial erosions.) Source: Ch 0062, Bullous Pemphigoid"
+  },
+  {
+   "q": "A 28-year-old has intensely pruritic grouped papulovesicles on the elbows, knees, buttocks and posterior neck. DIF of normal-appearing perilesional skin shows granular IgA in the dermal papillae. He wants the fastest relief while he starts a gluten-free diet. Which drug is the mainstay of treatment?",
+   "options": [
+    "Rituximab",
+    "Doxycycline",
+    "IVIg",
+    "Methotrexate",
+    "Dapsone"
+   ],
+   "answer": 4,
+   "explain": "Dapsone is the mainstay of DH treatment, and patients respond within 24–48 h. A strict gluten-free diet can take many months to help. (A: Rituximab is used for pemphigus, BP and MMP, not as DH mainstay.) (B: Doxycycline is a BP adjunct.) (C: IVIg is for refractory pemphigus, EBA and MMP.) (D: Methotrexate is used for DM and morphea, not DH.) Source: Ch 0062, Dermatitis Herpetiformis"
+  },
+  {
+   "q": "A 45-year-old has pruritic papulovesicles and small bullae on the trunk and flexures. DIF of perilesional skin shows a linear band of IgA along the epidermal basement membrane. Small-bowel biopsy is normal. What is the diagnosis?",
+   "options": [
+    "Linear IgA disease",
+    "Dermatitis herpetiformis",
+    "Bullous pemphigoid",
+    "Epidermolysis bullosa acquisita",
+    "Pemphigoid gestationis"
+   ],
+   "answer": 0,
+   "explain": "Linear IgA disease shows a linear band of IgA at the BMZ. It has no associated enteropathy and no HLA-B8/DRw3 excess. (B: DH has granular IgA in the dermal papillae and almost always gluten enteropathy.) (C: BP shows linear IgG and/or C3.) (D: EBA shows linear IgG.) (E: PG shows linear C3 and occurs in pregnancy.) Source: Ch 0062, Linear IgA Disease"
+  },
+  {
+   "q": "A 66-year-old with chronic lymphocytic leukemia develops severe painful stomatitis with a lichenoid eruption that involves the palms and soles and is beginning to blister. DIF shows IgG and C3 on keratinocyte surfaces and along the basement membrane zone. Which complication is most life-threatening?",
+   "options": [
+    "Esophageal stricture",
+    "Blindness from symblepharon",
+    "Bronchiolitis obliterans",
+    "Glomerulonephritis",
+    "Bone marrow failure"
+   ],
+   "answer": 2,
+   "explain": "Paraneoplastic pemphigus (associated with NHL, CLL, thymoma, Castleman disease and others) causes painful stomatitis, lichenoid lesions and palm/sole involvement. Many patients develop life-threatening bronchiolitis obliterans. (A: Strictures are complications of mucous membrane pemphigoid.) (B: Ocular scarring is a complication of mucous membrane pemphigoid.) (D: Glomerulonephritis is not a feature of PNP.) (E: Marrow failure is a risk in eosinophilic fasciitis.) Source: Ch 0062, Paraneoplastic Pemphigus"
+  },
+  {
+   "q": "A 60-year-old developed crusted, shallow erosions with scale on the scalp, central face and upper chest after starting a new medication. There are no oral lesions and no intact blisters. DIF shows IgG on the surface of keratinocytes high in the epidermis. Which medication is most likely responsible?",
+   "options": [
+    "Amlodipine",
+    "Captopril",
+    "Furosemide",
+    "Hydrochlorothiazide",
+    "Sitagliptin"
+   ],
+   "answer": 1,
+   "explain": "This is pemphigus foliaceus: superficial crusted erosions with mucosa spared. Drug-induced pemphigus usually resembles PF and is most often caused by thiol drugs such as captopril, enalapril and penicillamine. (A: Calcium channel blockers induce SCLE.) (C: Furosemide triggers bullous pemphigoid.) (D: Hydrochlorothiazide induces SCLE.) (E: DPP-4 inhibitors trigger bullous pemphigoid.) Source: Ch 0062, Pemphigus Foliaceus"
+  },
+  {
+   "q": "A 30-year-old woman at 26 weeks of gestation has extremely pruritic urticarial plaques rimmed by vesicles on the abdomen and extremities. DIF shows linear C3 at the epidermal basement membrane. She is started on prednisone 30 mg daily. Which neonatal risk is specifically linked to the maternal systemic glucocorticoids?",
+   "options": [
+    "Disseminated neonatal herpes simplex infection",
+    "Lifelong blistering disease",
+    "Macrosomia",
+    "Reversible adrenal insufficiency",
+    "Post-term delivery"
+   ],
+   "answer": 3,
+   "explain": "If systemic glucocorticoids are given for pemphigoid gestationis, newborns are at risk of reversible adrenal insufficiency. (A: PG is nonviral despite the old name \"herpes gestationis.\") (B: Infants occasionally have only transient skin lesions.) (C: Infants are at increased risk of being small for dates.) (E: Infants are at increased risk of being slightly premature.) Source: Ch 0062, Pemphigoid Gestationis"
+  },
+  {
+   "q": "A 40-year-old with Crohn disease has blisters, erosions, atrophic scars and milia over the knuckles, elbows and other sites of minor trauma, with nail dystrophy. DIF shows linear IgG at the basement membrane, and his IgG binds the dermal side of 1 M NaCl split skin. What is the target antigen?",
+   "options": [
+    "Type VII collagen",
+    "BPAG1",
+    "Desmoglein 1",
+    "Epidermal transglutaminase",
+    "Envoplakin"
+   ],
+   "answer": 0,
+   "explain": "EBA (classic mechanobullous form, associated with Crohn disease) has IgG to type VII collagen, the anchoring-fibril collagen. The IgG binds the dermal side of salt-split skin. (B: BPAG1 is a BP antigen; BP IgG binds the epidermal side.) (C: Dsg1 is the pemphigus foliaceus antigen, intraepidermal with cell-surface IgG.) (D: Epidermal transglutaminase is the DH antigen, with granular IgA.) (E: Envoplakin is a paraneoplastic pemphigus antigen.) Source: Ch 0062, Epidermolysis Bullosa Acquisita"
+  },
+  {
+   "q": "A 70-year-old has chronic erosive gingivitis and bilateral conjunctival scarring with symblepharon. DIF of perilesional mucosa shows linear IgG and C3 at the basement membrane. What is the most appropriate treatment?",
+   "options": [
+    "Topical glucocorticoids alone",
+    "A gluten-free diet",
+    "Observation",
+    "Oral acyclovir",
+    "Aggressive systemic therapy (e.g., dapsone or prednisone ± another immunosuppressant)"
+   ],
+   "answer": 4,
+   "explain": "Mucous membrane pemphigoid with ocular (or laryngeal, esophageal or anogenital) involvement can cause blindness or airway loss. It requires aggressive systemic therapy: dapsone, prednisone, or prednisone with rituximab, azathioprine, MMF or cyclophosphamide, or IVIg. (A: Topical or intralesional steroids are reserved for less threatening disease.) (B: Gluten restriction applies to DH.) (C: MMP is chronic and progressive; observation risks blindness.) (D: Acyclovir has no role in this autoimmune disease.) Source: Ch 0062, Mucous Membrane Pemphigoid"
+  },
+  {
+   "q": "A 58-year-old woman has purple-red erythema of the upper eyelids with periorbital edema, violaceous flat-topped papules over the dorsal interphalangeal joints, and proximal muscle weakness. Besides interstitial lung disease, what should she be evaluated for?",
+   "options": [
+    "Celiac disease",
+    "Thymoma",
+    "Malignancy",
+    "Crohn disease",
+    "Hepatitis C"
+   ],
+   "answer": 2,
+   "explain": "Heliotrope erythema and Gottron papules (pathognomonic) indicate dermatomyositis, which may be associated with interstitial lung disease or cancer. (A: Celiac disease is associated with DH.) (B: Thymoma is associated with pemphigus.) (D: Crohn disease is associated with EBA.) (E: Hepatitis C is not the association given for DM.) Source: Ch 0062, Dermatomyositis"
+  },
+  {
+   "q": "A 62-year-old started hydrochlorothiazide and then developed a photosensitive, nonscarring eruption of annular, polycyclic erythematous plaques on the upper back, chest and extensor arms. The central face is spared. Which autoantibody is most likely present?",
+   "options": [
+    "Anti-Ro",
+    "Anticentromere",
+    "Anti-desmoglein 3",
+    "Anti-type VII collagen",
+    "IgA anti-tissue transglutaminase"
+   ],
+   "answer": 0,
+   "explain": "SCLE is photosensitive and nonscarring, with annular-polycyclic or psoriasiform lesions on the upper trunk and extensor arms, sparing the central face. Drugs such as hydrochlorothiazide can induce it, and most patients have anti-Ro. (B: Anticentromere is linked to CREST.) (C: Anti-Dsg3 is linked to pemphigus vulgaris.) (D: Anti-type VII collagen is linked to EBA.) (E: IgA anti-tTG is linked to gluten-sensitive enteropathy (DH).) Source: Ch 0062, Lupus Erythematosus"
+  },
+  {
+   "q": "A 35-year-old has well-defined plaques on the scalp and ears with thick adherent scale. The underside of the scale shows small spiky excrescences, and older plaques have central atrophic scarring and hypopigmentation. There are no systemic symptoms. What is the most appropriate initial treatment?",
+   "options": [
+    "Rituximab",
+    "Dapsone",
+    "Systemic cyclophosphamide",
+    "Photoprotection and topical or intralesional glucocorticoids",
+    "A gluten-free diet"
+   ],
+   "answer": 3,
+   "explain": "This is discoid LE, with relatively specific \"carpet tacking\" scale. Treatment focuses on photoprotection and topical or intralesional glucocorticoids, with antimalarials if local therapy fails. (A: Rituximab is not the initial therapy for skin-limited DLE.) (B: Dapsone is not the listed DLE therapy.) (C: Systemic cyclophosphamide is not indicated for skin-limited DLE.) (E: A gluten-free diet applies to DH.) Source: Ch 0062, Lupus Erythematosus"
+  },
+  {
+   "q": "After a weekend of intense physical exertion, a 45-year-old develops sudden swelling and woody induration of the upper arms and thighs with a dimpled \"pseudocellulite\" look and linear depressions along superficial veins. The hands are spared. He has peripheral eosinophilia and a raised ESR. What is the diagnosis?",
+   "options": [
+    "Diffuse systemic sclerosis",
+    "Eosinophilic fasciitis",
+    "Generalized morphea",
+    "Eosinophilia-myalgia syndrome",
+    "Dermatomyositis"
+   ],
+   "answer": 1,
+   "explain": "Eosinophilic fasciitis begins suddenly, often after significant exertion. It involves the proximal limbs more than the hands and feet, gives woody \"pseudocellulite\" skin and a groove sign, and comes with eosinophilia and a raised ESR. (A: Scleroderma starts distally (sclerodactyly), with bound-down skin and Raynaud.) (C: Morphea is localized sclerosis, mostly of the trunk, without eosinophilia and the groove sign.) (D: Eosinophilia-myalgia syndrome was linked to L-tryptophan ingestion and causes debilitating myalgias.) (E: Dermatomyositis gives heliotrope erythema and Gottron papules.) Source: Ch 0062, Scleroderma and Morphea"
+  },
+  {
+   "q": "A 79-year-old with type 2 diabetes develops intensely pruritic urticarial plaques and tense bullae a few months after a new glucose-lowering agent is added. Which drug class is a recognized trigger of this blistering disease?",
+   "options": [
+    "Thiazide diuretics",
+    "Calcium channel blockers",
+    "Dipeptidyl peptidase-4 inhibitors",
+    "Thiol-containing ACE inhibitors",
+    "Proton pump inhibitors"
+   ],
+   "answer": 2,
+   "explain": "Bullous pemphigoid can be triggered by medications including DPP-4 inhibitors, furosemide and immune checkpoint inhibitors. (A: Thiazides induce SCLE.) (B: Calcium channel blockers induce SCLE.) (D: Thiol drugs induce pemphigus, usually PF-like.) (E: PPIs induce SCLE.) Source: Ch 0062, Bullous Pemphigoid"
+  }
+ ]
+},
+{
  "id": "harrison-ch0066-anemia-and-polycythemia",
  "name": "Anemia and Polycythemia (Harrison Ch 66)",
  "blurb": "Step 2 CK review of Harrison's 22e Chapter 66: Anemia and Polycythemia.",
