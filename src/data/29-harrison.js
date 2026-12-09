@@ -22819,6 +22819,424 @@ const HARRISON_TOPICS = [
  ]
 },
 {
+ "id": "harrison-ch0085-upper-gastrointestinal-tract-cancers",
+ "name": "Upper Gastrointestinal Tract Cancers (Harrison Ch 85)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 85: Upper Gastrointestinal Tract Cancers.",
+ "chapter": "Oncology",
+ "flashcards": [
+  {
+   "front": "Esophageal SCC vs adenocarcinoma location?",
+   "back": "SCC upper/mid; adenocarcinoma lower esophagus and GEJ"
+  },
+  {
+   "front": "Predominant esophageal cancer type in US/Western Europe?",
+   "back": "Adenocarcinoma (>75%)"
+  },
+  {
+   "front": "Esophageal SCC risk factors?",
+   "back": "Alcohol + tobacco, hot beverages, betel nut, achalasia, prior radiation, lye, Plummer-Vinson, tylosis"
+  },
+  {
+   "front": "Plummer-Vinson syndrome?",
+   "back": "Iron deficiency anemia, glossitis, cheilosis, esophageal webs → esophageal SCC"
+  },
+  {
+   "front": "Esophageal adenocarcinoma risk factors?",
+   "back": "Chronic reflux → Barrett esophagus; obesity"
+  },
+  {
+   "front": "Barrett esophagus definition and cancer risk?",
+   "back": "Gastric-type glandular mucosa in esophagus; ~0.4–0.5%/year"
+  },
+  {
+   "front": "Inherited syndrome causing esophageal SCC?",
+   "back": "Tylosis (RHBDF2)"
+  },
+  {
+   "front": "General-population esophageal cancer screening in US?",
+   "back": "Not recommended; surveil Barrett (esp. dysplasia)"
+  },
+  {
+   "front": "Biomarkers to test in esophageal/GEJ adenocarcinoma?",
+   "back": "HER2/ERBB2, PD-L1, MSI/dMMR"
+  },
+  {
+   "front": "Why most esophageal cancers present late?",
+   "back": "Dysphagia appears only after substantial luminal obstruction"
+  },
+  {
+   "front": "Staging sequence for esophageal cancer?",
+   "back": "CT + PET/CT for metastases → EUS for T/N; bronchoscopy for upper/mid tumors"
+  },
+  {
+   "front": "Finding that rules out curative esophageal surgery?",
+   "back": "Tracheobronchial invasion (or metastases)"
+  },
+  {
+   "front": "Esophageal N stage by node count?",
+   "back": "N1 1–2, N2 3–6, N3 ≥7"
+  },
+  {
+   "front": "Very early esophageal cancer treatment (Tis/T1a <2 cm)?",
+   "back": "Endoscopic mucosal resection or submucosal dissection"
+  },
+  {
+   "front": "Locally advanced esophageal/GEJ adenocarcinoma preop therapy?",
+   "back": "Perioperative FLOT (superior to CROSS chemoradiation in ESOPEC)"
+  },
+  {
+   "front": "Esophageal SCC curative approach?",
+   "back": "Chemoradiation (can be definitive); surgery if incomplete response"
+  },
+  {
+   "front": "Radiation alone vs chemoradiation in esophageal cancer?",
+   "back": "Chemoradiation superior"
+  },
+  {
+   "front": "Adjuvant therapy for residual disease after neoadjuvant CRT + R0 resection?",
+   "back": "Nivolumab (CheckMate 577)"
+  },
+  {
+   "front": "HER2+ metastatic esophagogastric adenocarcinoma?",
+   "back": "Trastuzumab + chemotherapy (± pembrolizumab); later trastuzumab-deruxtecan"
+  },
+  {
+   "front": "HER2− metastatic esophagogastric adenocarcinoma first line?",
+   "back": "PD-1 inhibitor + platinum/fluoropyrimidine (best if PD-L1 CPS >5)"
+  },
+  {
+   "front": "MSI-high esophagogastric cancer?",
+   "back": "Immunotherapy (pembrolizumab or nivolumab + ipilimumab)"
+  },
+  {
+   "front": "Palliation of malignant esophageal obstruction?",
+   "back": "Endoluminal stent, PEG feeding, laser/photodynamic therapy"
+  },
+  {
+   "front": "Gastric cancer global rank?",
+   "back": "Third leading cause of cancer death"
+  },
+  {
+   "front": "Gastric cancer dietary risk?",
+   "back": "Nitrates in dried, smoked, salted foods"
+  },
+  {
+   "front": "Who should have asymptomatic H. pylori treated to prevent gastric cancer?",
+   "back": "First-degree relative with gastric cancer; prior early gastric cancer"
+  },
+  {
+   "front": "CDH1 germline mutation?",
+   "back": "E-cadherin; diffuse (signet-ring) gastric cancer + lobular breast cancer; prophylactic gastrectomy"
+  },
+  {
+   "front": "Other syndromes raising gastric cancer risk?",
+   "back": "Lynch, BRCA, FAP, juvenile polyposis, Peutz-Jeghers"
+  },
+  {
+   "front": "Gastric cancer endoscopic screening — where effective?",
+   "back": "Japan, Korea; not cost-effective in US"
+  },
+  {
+   "front": "Gastric cancer metastatic exam signs?",
+   "back": "Virchow node (L supraclavicular), Sister Mary Joseph (periumbilical), Blumer shelf (rectal), Krukenberg (ovary)"
+  },
+  {
+   "front": "Diffuse gastric cancer endoscopy?",
+   "back": "May show only thickened rugae; superficial biopsy may miss — EUS-guided biopsy"
+  },
+  {
+   "front": "Lauren classification?",
+   "back": "Intestinal (H. pylori, atrophic gastritis; more common) vs diffuse (~20%, CDH1)"
+  },
+  {
+   "front": "Worst-prognosis TCGA gastric subtype?",
+   "back": "Genomically stable (diffuse, CDH1/RHOA)"
+  },
+  {
+   "front": "Biomarkers in metastatic gastric cancer?",
+   "back": "HER2 (~20%), PD-L1 CPS, MSI/dMMR, Claudin 18.2"
+  },
+  {
+   "front": "Gastric cancer staging steps?",
+   "back": "CT → PET/CT if negative → EUS → laparoscopy with peritoneal washings before neoadjuvant therapy"
+  },
+  {
+   "front": "Positive peritoneal cytology in gastric cancer?",
+   "back": "Staged M1 — rules out curative resection"
+  },
+  {
+   "front": "Only curative gastric cancer therapy?",
+   "back": "R0 resection with regional lymphadenectomy"
+  },
+  {
+   "front": "Minimum lymph nodes to examine in gastrectomy?",
+   "back": "≥15 (modified D2/D1+ in US)"
+  },
+  {
+   "front": "Gastric cancer surgery by site?",
+   "back": "Distal: subtotal gastrectomy; proximal: total/proximal; GEJ: esophagogastrectomy"
+  },
+  {
+   "front": "Criteria for endoscopic resection of gastric cancer?",
+   "back": "≤2 cm, well/moderately differentiated, T1 (not deep submucosa), no LVI/nodes"
+  },
+  {
+   "front": "Perioperative chemotherapy benefit in gastric cancer?",
+   "back": "+10–15% 5-yr survival (MAGIC 36% vs 23%)"
+  },
+  {
+   "front": "Perioperative gastric cancer regimens?",
+   "back": "FLOT (fit) or FOLFOX — 3–4 cycles preop; trastuzumab adds nothing"
+  },
+  {
+   "front": "Metastatic HER2− gastric cancer first line?",
+   "back": "Nivolumab + chemotherapy (CheckMate 649)"
+  },
+  {
+   "front": "Second-line metastatic gastric cancer?",
+   "back": "Ramucirumab ± paclitaxel"
+  },
+  {
+   "front": "Claudin 18.2-targeted agent?",
+   "back": "Zolbetuximab (+ FOLFOX)"
+  },
+  {
+   "front": "Most common extranodal NHL site?",
+   "back": "GI tract — stomach most common"
+  },
+  {
+   "front": "Gastric lymphoma subtypes?",
+   "back": "DLBCL ~55%, MALT ~40%"
+  },
+  {
+   "front": "Gastric MALT lymphoma H. pylori+, t(11;18)−?",
+   "back": "H. pylori eradication (remission may take 15–16 months)"
+  },
+  {
+   "front": "Significance of t(11;18) in MALT lymphoma?",
+   "back": "API2-MALT1 — poor response to eradication; add radiation or rituximab"
+  },
+  {
+   "front": "Surgery in gastric lymphoma?",
+   "back": "No role except perforation or uncontrolled bleeding"
+  },
+  {
+   "front": "GIST mutations and cell of origin?",
+   "back": "KIT (most) or PDGFRA; interstitial cells of Cajal"
+  },
+  {
+   "front": "Most common GIST site?",
+   "back": "Stomach (~60%), small bowel (~25%)"
+  },
+  {
+   "front": "GIST adjuvant therapy?",
+   "back": "Imatinib for 3 years if high risk (size, mitoses, site)"
+  },
+  {
+   "front": "GIST with PDGFRA mutation drug?",
+   "back": "Avapritinib"
+  },
+  {
+   "front": "Small-bowel adenocarcinoma risk factors?",
+   "back": "Crohn disease, Lynch, FAP, Peutz-Jeghers, celiac disease"
+  },
+  {
+   "front": "Most common small-bowel neoplasm in US?",
+   "back": "Neuroendocrine tumor (carcinoid), most often ileum"
+  },
+  {
+   "front": "Contraindication to capsule endoscopy?",
+   "back": "Bowel obstruction"
+  },
+  {
+   "front": "Carcinoid syndrome from small-bowel NET implies?",
+   "back": "Hepatic metastases (liver clears serotonin)"
+  },
+  {
+   "front": "Small-bowel NET workup?",
+   "back": "CT/MRI, DOTATATE PET, urine/plasma 5-HIAA, colonoscopy to terminal ileum"
+  },
+  {
+   "front": "Prevent carcinoid crisis during surgery?",
+   "back": "Octreotide before anesthesia"
+  },
+  {
+   "front": "Systemic therapy for metastatic carcinoid?",
+   "back": "Somatostatin analogues (octreotide, lanreotide), lutetium-177 PRRT, everolimus"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 58-year-old man with 20 years of reflux symptoms has an adenocarcinoma at the gastroesophageal junction. Which precursor condition is most associated with this cancer?",
+   "options": [
+    "Barrett esophagus",
+    "Achalasia",
+    "Plummer-Vinson syndrome",
+    "Prior lye ingestion",
+    "Tylosis"
+   ],
+   "answer": 0,
+   "explain": "Chronic reflux leading to Barrett esophagus is the main risk factor for adenocarcinoma of the lower esophagus and GEJ. (B: Achalasia is a risk factor for SCC.) (C: Plummer-Vinson syndrome is a risk factor for SCC.) (D: Lye ingestion is a risk factor for SCC.) (E: Tylosis (RHBDF2) predisposes to SCC.) Source: Ch 0085, Global Differences in Incidence and Causative Factors"
+  },
+  {
+   "q": "What is the approximate annual risk that Barrett esophagus progresses to cancer?",
+   "options": [
+    "0.01% per year",
+    "5% per year",
+    "0.4–0.5% per year",
+    "10% per year",
+    "25% per year"
+   ],
+   "answer": 2,
+   "explain": "Barrett esophagus progresses to cancer at about 0.4–0.5% per year. (A: 0.01% is far too low.) (B: 5% is far too high.) (D: 10% is far too high.) (E: 25% is far too high.) Source: Ch 0085, Esophageal Cancer"
+  },
+  {
+   "q": "In the ESOPEC trial in locally advanced esophageal and GEJ adenocarcinoma, which preoperative strategy improved survival compared with CROSS chemoradiation?",
+   "options": [
+    "Radiation therapy alone",
+    "Nivolumab alone",
+    "Trastuzumab plus radiation",
+    "Endoscopic submucosal dissection",
+    "Perioperative FLOT chemotherapy"
+   ],
+   "answer": 4,
+   "explain": "In ESOPEC, preoperative systemic FLOT chemotherapy improved survival compared with CROSS chemoradiation. (A: Radiation alone is inferior to chemoradiation.) (B: Nivolumab was studied in the adjuvant setting (CheckMate 577).) (C: This was not studied in ESOPEC.) (D: ESD is for very early (Tis/T1a) tumors.) Source: Ch 0085, Treatment: Esophageal Cancer"
+  },
+  {
+   "q": "A patient with esophageal adenocarcinoma received preoperative chemoradiation and then underwent an R0 resection. The surgical specimen still contains residual tumor. Which adjuvant therapy improved survival in this setting?",
+   "options": [
+    "Trastuzumab",
+    "Nivolumab",
+    "Ramucirumab",
+    "Imatinib",
+    "Observation only"
+   ],
+   "answer": 1,
+   "explain": "In CheckMate 577, adjuvant nivolumab improved survival in patients with residual tumor after preoperative chemoradiation and R0 resection. (A: Trastuzumab is for HER2-positive metastatic disease.) (C: Ramucirumab is second-line therapy for gastric cancer.) (D: Imatinib is for GIST.) (E: Adjuvant nivolumab improves survival here, so observation alone falls short.) Source: Ch 0085, Treatment: Esophageal Cancer"
+  },
+  {
+   "q": "A patient has metastatic GEJ adenocarcinoma with HER2/ERBB2 amplification. Which first-line regimen is appropriate?",
+   "options": [
+    "FOLFOX alone",
+    "Ramucirumab alone",
+    "Imatinib",
+    "Trastuzumab plus platinum–fluoropyrimidine chemotherapy",
+    "Zolbetuximab plus FOLFOX"
+   ],
+   "answer": 3,
+   "explain": "HER2-amplified esophageal and GEJ adenocarcinoma is treated with trastuzumab plus chemotherapy, with or without pembrolizumab. (A: Chemotherapy alone gives inferior response and survival.) (B: Ramucirumab is second-line therapy.) (C: Imatinib targets KIT in GIST.) (E: Zolbetuximab was studied in HER2-negative, Claudin 18.2–positive disease.) Source: Ch 0085, Table 85-3 and metastatic therapy"
+  },
+  {
+   "q": "A 45-year-old asymptomatic person, whose father had gastric cancer, tests positive for H. pylori. What is the recommended action?",
+   "options": [
+    "Treat to eradicate H. pylori",
+    "Annual upper endoscopy",
+    "Prophylactic total gastrectomy",
+    "Serial CEA monitoring",
+    "No action, because they have no symptoms"
+   ],
+   "answer": 0,
+   "explain": "Eradicating H. pylori lowered gastric cancer incidence in people with a first-degree relative with gastric cancer, so treatment should be considered. (B: Endoscopic screening is not cost-effective in low-incidence populations.) (C: Prophylactic gastrectomy is for germline CDH1 mutation carriers.) (D: CEA is nonspecific and is not used for screening.) (E: Treating asymptomatic infection is recommended in this high-risk group.) Source: Ch 0085, Adenocarcinoma of the Stomach"
+  },
+  {
+   "q": "A 30-year-old's family includes several relatives with diffuse, signet-ring gastric cancer and lobular breast cancer. Which germline gene is most likely mutated?",
+   "options": [
+    "APC",
+    "MLH1",
+    "CDH1",
+    "BRCA2",
+    "STK11"
+   ],
+   "answer": 2,
+   "explain": "Germline CDH1 (E-cadherin) mutations markedly increase the risk of diffuse (signet-ring) gastric cancer and also of lobular breast cancer. (A: APC causes FAP, with colonic polyposis.) (B: MLH1 (Lynch syndrome) only slightly raises gastric cancer risk.) (D: BRCA2 only slightly raises gastric cancer risk.) (E: STK11 causes Peutz-Jeghers syndrome.) Source: Ch 0085, Incidence and Causative Factors"
+  },
+  {
+   "q": "A patient with gastric cancer has a firm periumbilical nodule. What is this finding called?",
+   "options": [
+    "Virchow node",
+    "Sister Mary Joseph nodule",
+    "Blumer shelf",
+    "Krukenberg tumor",
+    "Hutchinson sign"
+   ],
+   "answer": 1,
+   "explain": "A periumbilical metastatic nodule is a Sister Mary Joseph nodule. (A: Virchow node is a left supraclavicular node.) (C: Blumer shelf is a pelvic mass felt on rectal exam.) (D: Krukenberg tumor is an ovarian metastasis.) (E: Hutchinson sign is not a finding of gastric cancer spread.) Source: Ch 0085, Presenting Symptoms"
+  },
+  {
+   "q": "Biopsy shows localized gastric MALT lymphoma. The patient is H. pylori–positive and negative for t(11;18). What is the initial therapy?",
+   "options": [
+    "R-CHOP chemotherapy",
+    "Partial gastrectomy",
+    "Involved-site radiation 30 Gy",
+    "An H. pylori eradication regimen",
+    "Rituximab"
+   ],
+   "answer": 3,
+   "explain": "For H. pylori–positive, t(11;18)-negative MALT lymphoma, an H. pylori eradication regimen is the initial therapy, and most patients achieve complete remission. (A: Chemotherapy is reserved for advanced or refractory disease.) (B: Surgery has no role without complications.) (C: Radiation is for H. pylori–negative or refractory disease.) (E: Rituximab is for H. pylori–negative or refractory disease.) Source: Ch 0085, Treatment: Gastric Lymphoma"
+  },
+  {
+   "q": "A patient with H. pylori–positive gastric MALT lymphoma is found to have the t(11;18) translocation. Which treatment approach is recommended?",
+   "options": [
+    "Gastrectomy",
+    "H. pylori eradication alone",
+    "Observation",
+    "R-CHOP",
+    "H. pylori eradication plus involved-field radiation therapy"
+   ],
+   "answer": 4,
+   "explain": "t(11;18) predicts a poorer response to eradication alone. Options are antibiotics plus involved-field radiation, or rituximab if radiation is contraindicated. (A: Surgery has no role.) (B: Eradication alone is less likely to work in this subgroup.) (C: The lymphoma should be treated.) (D: Chemotherapy is reserved for advanced, refractory disease.) Source: Ch 0085, Treatment: Gastric Lymphoma"
+  },
+  {
+   "q": "A patient underwent complete resection of an 11-cm gastric GIST with a mitotic index above 5%. Next-generation sequencing shows a KIT exon 11 mutation. Which adjuvant therapy is standard?",
+   "options": [
+    "Imatinib for 3 years",
+    "Avapritinib",
+    "Observation",
+    "Doxorubicin-based chemotherapy",
+    "Radiation therapy"
+   ],
+   "answer": 0,
+   "explain": "Postoperative adjuvant imatinib for 3 years is standard for higher-risk resected GIST, such as one at least 10 cm with more than 5% mitoses. (B: Avapritinib is used for certain PDGFRA mutations.) (C: Observation is appropriate for low-risk GIST (≤2 cm, ≤5% mitoses).) (D: Cytotoxic chemotherapy is not standard for GIST.) (E: Radiation is not the standard adjuvant therapy.) Source: Ch 0085, Gastrointestinal Stromal Tumors"
+  },
+  {
+   "q": "After gastrectomy for gastric cancer, what is the minimum number of lymph nodes that should be examined in the resected specimen?",
+   "options": [
+    "4",
+    "8",
+    "15",
+    "25",
+    "40"
+   ],
+   "answer": 2,
+   "explain": "The goal is to examine at least 15 lymph nodes in the resected specimen. (A: 4 is too few for adequate staging.) (B: 8 is too few for adequate staging.) (D: This is not the stated benchmark.) (E: This is not the stated benchmark.) Source: Ch 0085, Treatment: Gastric Cancer"
+  },
+  {
+   "q": "A patient with a small-bowel neuroendocrine tumor of the ileum has episodic flushing and diarrhea. What does the presence of carcinoid syndrome most likely indicate?",
+   "options": [
+    "A duodenal primary",
+    "A small tumor confined to the mucosa",
+    "A gastrin-secreting tumor",
+    "Hepatic metastases",
+    "An unrelated second primary"
+   ],
+   "answer": 3,
+   "explain": "The liver efficiently clears serotonin on first pass, so carcinoid syndrome from a small-bowel NET usually does not occur without hepatic metastases. (A: Ileal NETs cause carcinoid syndrome once they metastasize to the liver. Duodenal tumors may make gastrin instead.) (B: Localized tumors usually don't cause the syndrome.) (C: Gastrin causes peptic disease, not carcinoid syndrome.) (E: The tumor itself explains the syndrome.) Source: Ch 0085, Neuroendocrine Tumors (Carcinoid) of the Small Bowel"
+  },
+  {
+   "q": "A patient with a functional ileal neuroendocrine tumor is scheduled for resection. Which drug should be given before anesthesia induction to prevent carcinoid crisis?",
+   "options": [
+    "Everolimus",
+    "Octreotide",
+    "Propranolol",
+    "Lutetium-177 DOTATATE",
+    "Ondansetron"
+   ],
+   "answer": 1,
+   "explain": "For functional carcinoid tumors, octreotide should be given before induction of anesthesia to avoid carcinoid crisis. (A: Everolimus has modest activity in metastatic disease.) (C: Propranolol is not the stated prophylaxis.) (D: PRRT treats metastatic disease.) (E: Ondansetron does not prevent carcinoid crisis.) Source: Ch 0085, Neuroendocrine Tumors (Carcinoid) of the Small Bowel"
+  }
+ ]
+},
+{
  "id": "harrison-ch0086-colorectal-cancer",
  "name": "Colorectal Cancer (Harrison Ch 86)",
  "blurb": "Step 2 CK review of Harrison's 22e Chapter 86: Colorectal Cancer.",
@@ -23201,6 +23619,1088 @@ const HARRISON_TOPICS = [
    ],
    "answer": 3,
    "explain": "BRAF V600E colon cancer (more often right-sided and in women) responds poorly to standard chemotherapy. Encorafenib with cetuximab is approved. (A: Right-sided tumors resist anti-EGFR monotherapy.) (B: Tucatinib plus trastuzumab requires HER2 positivity.) (C: Checkpoint inhibitors are for MSI-high tumors.) (E: Selpercatinib requires a RET fusion.) Source: Ch 0086, Metastatic Colorectal Cancer"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0087-tumors-of-the-liver-and-biliary-tree",
+ "name": "Tumors of the Liver and Biliary Tree (Harrison Ch 87)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 87: Tumors of the Liver and Biliary Tree.",
+ "chapter": "Oncology",
+ "flashcards": [
+  {
+   "front": "Main risk factor for HCC?",
+   "back": "Cirrhosis of any cause (one-third develop HCC over lifetime)"
+  },
+  {
+   "front": "Annual HCC risk in HBV/HCV cirrhosis vs alcohol/MASH cirrhosis?",
+   "back": "3–8%/year vs 1–2%/year"
+  },
+  {
+   "front": "Leading cause of HCC worldwide vs in Europe/North America?",
+   "back": "HBV (~50% globally) vs HCV"
+  },
+  {
+   "front": "Why can HBV cause HCC without cirrhosis?",
+   "back": "DNA virus integrates into genome (insertional mutagenesis, e.g., TERT)"
+  },
+  {
+   "front": "Fraction of MASH-associated HCC without cirrhosis?",
+   "back": "25–30%"
+  },
+  {
+   "front": "Aflatoxin B1 signature mutation in HCC?",
+   "back": "TP53 R249S"
+  },
+  {
+   "front": "Most common driver mutations in HCC?",
+   "back": "TERT promoter (56%), TP53 (27%), CTNNB1 (26%) — none actionable"
+  },
+  {
+   "front": "HCC risk after HCV SVR in established cirrhosis?",
+   "back": "Lower but persists → continue surveillance"
+  },
+  {
+   "front": "Who gets HCC surveillance?",
+   "back": "Cirrhosis (any cause), HCV advanced fibrosis, HBV: Asian >40, African >20, family history, high PAGE-B"
+  },
+  {
+   "front": "Cirrhotic group excluded from HCC surveillance?",
+   "back": "Child-Pugh C (unless on transplant waiting list)"
+  },
+  {
+   "front": "HCC surveillance method and interval?",
+   "back": "Ultrasound every 6 months ± AFP"
+  },
+  {
+   "front": "Surveillance nodule <1 cm next step?",
+   "back": "Repeat ultrasound in 3–4 months"
+  },
+  {
+   "front": "Trigger for multiphase CT/MRI in HCC surveillance?",
+   "back": "Nodule >1 cm, AFP ≥20 ng/mL, or rising AFP"
+  },
+  {
+   "front": "Radiologic hallmark of HCC?",
+   "back": "Arterial-phase hyperenhancement + washout in portal venous/delayed phase"
+  },
+  {
+   "front": "When can HCC be diagnosed without biopsy?",
+   "back": "Cirrhotic patient with nodule >1 cm showing typical hallmark (specificity ~95–100%)"
+  },
+  {
+   "front": "LI-RADS 4 vs LI-RADS 5 probability of HCC?",
+   "back": "LR-4 60–70% (repeat imaging 3–6 mo or biopsy); LR-5 ~95%"
+  },
+  {
+   "front": "Indications for biopsy to diagnose HCC?",
+   "back": "No cirrhosis, atypical imaging, LI-RADS 4 lesion"
+  },
+  {
+   "front": "Three parameters guiding HCC treatment (BCLC)?",
+   "back": "Tumor burden, performance status (ECOG), liver function (Child-Pugh)"
+  },
+  {
+   "front": "Child-Pugh components?",
+   "back": "Bilirubin, albumin, prothrombin time, ascites, encephalopathy"
+  },
+  {
+   "front": "BCLC 0 definition and treatment?",
+   "back": "Single ≤2 cm, Child A, ECOG 0 → ablation or resection"
+  },
+  {
+   "front": "BCLC A definition and treatment?",
+   "back": "Single or ≤3 nodules ≤3 cm, ECOG 0 → resection, transplant, or ablation"
+  },
+  {
+   "front": "BCLC B definition and treatment?",
+   "back": "Multinodular liver-only, ECOG 0 → TACE"
+  },
+  {
+   "front": "BCLC C definition and treatment?",
+   "back": "Macrovascular/portal invasion, N1, M1, or ECOG 1–2 → systemic therapy"
+  },
+  {
+   "front": "BCLC D definition and treatment?",
+   "back": "Child-Pugh C or ECOG >2 → best supportive care"
+  },
+  {
+   "front": "Requirements for HCC resection in cirrhosis?",
+   "back": "Child A, normal bilirubin, no portal hypertension (no varices, platelets >100,000)"
+  },
+  {
+   "front": "Contraindications to HCC resection?",
+   "back": "Macrovascular invasion, extrahepatic spread, Child B–C"
+  },
+  {
+   "front": "Adjuvant therapy for high-risk HCC after resection/ablation?",
+   "back": "Atezolizumab + bevacizumab for 12 months"
+  },
+  {
+   "front": "Milan criteria?",
+   "back": "Single ≤5 cm or ≤3 nodules each ≤3 cm; no macrovascular invasion or extrahepatic spread"
+  },
+  {
+   "front": "HCC patient best served by transplant rather than resection?",
+   "back": "Within Milan with portal hypertension or Child B–C"
+  },
+  {
+   "front": "Transplant waiting time >6 months in HCC?",
+   "back": "Neoadjuvant locoregional therapy (bridging)"
+  },
+  {
+   "front": "Ablation for HCC <2 cm?",
+   "back": "RF or microwave ablation — 90–100% complete response, competes with resection"
+  },
+  {
+   "front": "TACE contraindications?",
+   "back": "Liver failure (Child B, ascites, encephalopathy), impaired portal vein flow, massive tumor >10 cm"
+  },
+  {
+   "front": "Intra-arterial therapy usable with portal vein thrombosis?",
+   "back": "TARE (Y-90 radioembolization) — minimally embolic"
+  },
+  {
+   "front": "First-line systemic therapy for advanced HCC?",
+   "back": "Atezolizumab + bevacizumab (or durvalumab + tremelimumab)"
+  },
+  {
+   "front": "Required test before atezolizumab + bevacizumab in HCC?",
+   "back": "Upper endoscopy for varices (bevacizumab bleeding risk)"
+  },
+  {
+   "front": "HCC immunotherapy contraindications and alternative?",
+   "back": "Autoimmune disease or prior liver transplant → sorafenib or lenvatinib"
+  },
+  {
+   "front": "Sorafenib key toxicity and contraindication?",
+   "back": "Hand-foot skin reaction, diarrhea, hypertension; active coronary/peripheral vascular disease"
+  },
+  {
+   "front": "Second-line HCC agents after sorafenib?",
+   "back": "Regorafenib, cabozantinib, ramucirumab (AFP ≥400)"
+  },
+  {
+   "front": "Only biomarker-guided HCC therapy?",
+   "back": "Ramucirumab — AFP ≥400"
+  },
+  {
+   "front": "Most common cholangiocarcinoma location?",
+   "back": "Perihilar (50–60%)"
+  },
+  {
+   "front": "Mutations characteristic of intrahepatic CCA?",
+   "back": "FGFR2 fusions, IDH1/2 mutations"
+  },
+  {
+   "front": "Cholangiocarcinoma risk factors?",
+   "back": "PSC, choledochal cysts, hepatolithiasis, Caroli disease, liver flukes"
+  },
+  {
+   "front": "Liver flukes causing CCA and prevention?",
+   "back": "Opisthorchis viverrini, Clonorchis sinensis; praziquantel"
+  },
+  {
+   "front": "Must exclude before diagnosing perihilar CCA?",
+   "back": "IgG4 cholangiopathy (serum IgG4)"
+  },
+  {
+   "front": "Perihilar CCA classic presentation?",
+   "back": "Painless jaundice (90%)"
+  },
+  {
+   "front": "Adjuvant therapy after CCA resection?",
+   "back": "Capecitabine for 6 months (BILCAP)"
+  },
+  {
+   "front": "First-line therapy for advanced CCA/gallbladder cancer?",
+   "back": "Gemcitabine + cisplatin + durvalumab (or pembrolizumab)"
+  },
+  {
+   "front": "Targeted second-line therapy for iCCA?",
+   "back": "IDH1 → ivosidenib; FGFR2 fusion → pemigatinib; MSI-H → pembrolizumab"
+  },
+  {
+   "front": "Unresectable perihilar CCA <3 cm option?",
+   "back": "Liver transplant after neoadjuvant chemoradiation (~70% 5-yr survival)"
+  },
+  {
+   "front": "Distal CCA surgery?",
+   "back": "Whipple procedure"
+  },
+  {
+   "front": "Gallbladder cancer major risk factor and sex ratio?",
+   "back": "Cholelithiasis; female:male 3:1"
+  },
+  {
+   "front": "Gallbladder polyp size at risk of malignancy?",
+   "back": "≥10 mm"
+  },
+  {
+   "front": "Fibrolamellar HCC?",
+   "back": "Young (10–30 y), no liver disease, PRKACA-DNAJB1 fusion; better prognosis, resection"
+  },
+  {
+   "front": "Most common primary liver tumor in children?",
+   "back": "Hepatoblastoma (<3 years; CTNNB1, doxorubicin/cisplatin + resection)"
+  },
+  {
+   "front": "AFP prognosis in hepatoblastoma?",
+   "back": "Low AFP <100 = poor prognosis (opposite of HCC)"
+  },
+  {
+   "front": "Liver hemangioma management?",
+   "back": "Conservative; no follow-up unless symptomatic"
+  },
+  {
+   "front": "FNH imaging and management?",
+   "back": "MRI: arterial enhancement + central scar; no treatment"
+  },
+  {
+   "front": "Hepatic adenoma risk factors?",
+   "back": "Oral contraceptives (women), anabolic steroids (men)"
+  },
+  {
+   "front": "Hepatic adenoma resection indications?",
+   "back": "Size >5 cm, any adenoma in a man, CTNNB1 (β-catenin) mutation"
+  },
+  {
+   "front": "Bleeding hepatic adenoma?",
+   "back": "Embolization, then resection"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What is the approximate annual risk of developing HCC in a patient with HBV- or HCV-related cirrhosis?",
+   "options": [
+    "0.1% per year",
+    "1–2% per year",
+    "3–8% per year",
+    "15–20% per year",
+    "30% per year"
+   ],
+   "answer": 2,
+   "explain": "In HBV- or HCV-infected cirrhotic patients the annual HCC risk is 3–8%. (A: Far below the established risk.) (B: 1–2% per year applies to cirrhosis from alcohol, MASH and other non-viral causes.) (D: Overstates the risk.) (E: About one-third of cirrhotic patients develop HCC over a lifetime, not per year.) Source: Ch 0087, Hepatocellular carcinoma — Epidemiology and risk factors"
+  },
+  {
+   "q": "A 55-year-old man has compensated (Child-Pugh A) alcohol-related cirrhosis. Which HCC surveillance strategy is recommended?",
+   "options": [
+    "Ultrasound every 6 months, with or without serum AFP",
+    "Four-phase CT every 6 months",
+    "Serum AFP alone every 12 months",
+    "PET-CT every 12 months",
+    "Liver biopsy every 2 years"
+   ],
+   "answer": 0,
+   "explain": "The recommended surveillance is ultrasound every 6 months with serum AFP (sensitivity ~65%, specificity >90%). (B: CT is not recommended for screening (cost, radiation, lack of accuracy data).) (C: AFP alone is not the recommended method.) (D: PET performs poorly for early HCC.) (E: Biopsy is not a surveillance tool.) Source: Ch 0087, Surveillance"
+  },
+  {
+   "q": "A 62-year-old woman with HCV cirrhosis has a new 2.5-cm nodule on surveillance ultrasound. On four-phase CT the nodule shows arterial-phase hyperenhancement with washout in the portal venous phase. What is the next step?",
+   "options": [
+    "Percutaneous biopsy of the nodule",
+    "PET scan to confirm malignancy",
+    "Repeat ultrasound in 3 months",
+    "Diagnose HCC radiologically and proceed to staging",
+    "Measure AFP-L3 and des-γ-carboxyprothrombin"
+   ],
+   "answer": 3,
+   "explain": "In cirrhosis, a nodule >1 cm with arterial enhancement and venous or delayed washout has ~95–100% specificity for HCC, so no biopsy is needed. (A: Biopsy is unnecessary when the radiological hallmark is present in a cirrhotic patient.) (B: PET performs poorly for early HCC diagnosis.) (C: Repeat ultrasound at 3–4 months is for nodules <1 cm.) (E: The diagnostic accuracy of DCP and AFP-L3 is not known.) Source: Ch 0087, Noninvasive (radiological) diagnosis"
+  },
+  {
+   "q": "In which patient is a biopsy required to diagnose HCC?",
+   "options": [
+    "A cirrhotic patient with a 3-cm LI-RADS-5 lesion",
+    "A patient without cirrhosis who has a 4-cm arterially enhancing liver mass with washout",
+    "A cirrhotic patient with a 2-cm nodule showing the typical arterial enhancement and washout pattern",
+    "A cirrhotic patient on the transplant list with a typical 2.5-cm lesion",
+    "A cirrhotic patient with a 1.5-cm nodule showing typical enhancement and washout on MRI"
+   ],
+   "answer": 1,
+   "explain": "Noninvasive criteria apply only to cirrhotic patients. A patient without cirrhosis requires a pathological diagnosis. (A: LI-RADS-5 lesions are ~95% HCC; no biopsy is needed in cirrhosis.) (C: The typical pattern in a cirrhotic nodule >1 cm is diagnostic.) (D: Transplant listing does not change the noninvasive criteria.) (E: A typical-pattern nodule >1 cm in cirrhosis is diagnosed radiologically.) Source: Ch 0087, Pathological diagnosis"
+  },
+  {
+   "q": "A 60-year-old man with HBV cirrhosis, Child-Pugh A, normal bilirubin, platelets 190,000/µL and no varices has a single 4-cm HCC with no vascular invasion. He is asymptomatic (ECOG 0). What is the preferred treatment?",
+   "options": [
+    "Transarterial chemoembolization",
+    "Atezolizumab plus bevacizumab",
+    "Sorafenib",
+    "Best supportive care",
+    "Surgical resection"
+   ],
+   "answer": 4,
+   "explain": "A single tumor >2 cm (BCLC A) in a Child A patient with normal bilirubin and no portal hypertension is best treated with resection. (A: TACE is first-line for multinodular BCLC B disease.) (B: Systemic immunotherapy is for BCLC C disease.) (C: Sorafenib is for advanced disease.) (D: Supportive care is for BCLC D (Child C or ECOG >2).) Source: Ch 0087, Resection"
+  },
+  {
+   "q": "A 57-year-old woman has decompensated HCV cirrhosis (Child-Pugh B) with portal hypertension and a single 4.5-cm HCC. There is no vascular invasion or extrahepatic spread, and ECOG is 0. Which treatment offers the best long-term outcome?",
+   "options": [
+    "Liver transplantation",
+    "Surgical resection",
+    "Lenvatinib",
+    "External-beam radiotherapy",
+    "Durvalumab plus tremelimumab"
+   ],
+   "answer": 0,
+   "explain": "Within Milan criteria (single tumor ≤5 cm) with portal hypertension or Child B–C, transplant is the first choice. It cures both tumor and cirrhosis (median survival ~10 years). (B: Child B and portal hypertension are contraindications to resection.) (C: Lenvatinib is for advanced disease when immunotherapy is contraindicated.) (D: Radiotherapy is not a standard curative option here.) (E: STRIDE is first-line for advanced (BCLC C) disease.) Source: Ch 0087, Liver transplantation"
+  },
+  {
+   "q": "A 66-year-old man with Child-Pugh A cirrhosis has five HCC nodules in both lobes. There is no vascular invasion or extrahepatic spread, and ECOG is 0. Which BCLC stage is this, and what is the first-line treatment?",
+   "options": [
+    "BCLC A; liver transplantation",
+    "BCLC A; radiofrequency ablation",
+    "BCLC B; transarterial chemoembolization",
+    "BCLC C; atezolizumab plus bevacizumab",
+    "BCLC D; best supportive care"
+   ],
+   "answer": 2,
+   "explain": "Multinodular, liver-only HCC with ECOG 0 and Child A–B is BCLC B, and TACE is first-line. (A: BCLC A is a single tumor or ≤3 nodules ≤3 cm; five nodules exceed Milan criteria.) (B: Five nodules are not BCLC A.) (D: BCLC C requires vascular invasion, nodes, metastases or ECOG 1–2.) (E: BCLC D requires Child C or ECOG >2.) Source: Ch 0087, Staging systems; Chemoembolization"
+  },
+  {
+   "q": "A patient with HCC and portal vein invasion (Child-Pugh A, ECOG 1) is starting atezolizumab plus bevacizumab. Which evaluation is standard before the first dose?",
+   "options": [
+    "Cardiac stress testing",
+    "Upper endoscopy to screen for varices",
+    "Bone marrow biopsy",
+    "Tumor next-generation sequencing for actionable mutations",
+    "Pulmonary function testing"
+   ],
+   "answer": 1,
+   "explain": "Upper endoscopy to screen for varices is standard before first-line therapy, because bevacizumab raises bleeding risk. Varices are treated with banding or carvedilol. (A: Not a standard requirement for this regimen.) (C: Not indicated.) (D: Only ~20–25% of HCCs have an actionable mutation, and no precision therapy is standard in HCC.) (E: Not indicated.) Source: Ch 0087, Systemic therapies — First-line therapies"
+  },
+  {
+   "q": "A man who received a liver transplant 8 years ago now has recurrent HCC with lung metastases (Child-Pugh A, ECOG 1). Which first-line systemic therapy is most appropriate?",
+   "options": [
+    "Atezolizumab plus bevacizumab",
+    "Durvalumab plus tremelimumab",
+    "Pembrolizumab",
+    "Lenvatinib",
+    "Gemcitabine plus cisplatin"
+   ],
+   "answer": 3,
+   "explain": "A prior liver transplant contraindicates immunotherapy. Sorafenib or lenvatinib is recommended instead. (A: Contains a checkpoint inhibitor, which is contraindicated after transplant.) (B: Contains checkpoint inhibitors, which are contraindicated after transplant.) (C: A checkpoint inhibitor, and a second-line option.) (E: Classical chemotherapy has not improved survival in HCC; gemcitabine-cisplatin is used for cholangiocarcinoma.) Source: Ch 0087, Systemic therapies"
+  },
+  {
+   "q": "A patient with advanced HCC progresses on sorafenib. Which agent is indicated only when the serum AFP is ≥400?",
+   "options": [
+    "Regorafenib",
+    "Cabozantinib",
+    "Ramucirumab",
+    "Nivolumab plus ipilimumab",
+    "Lenvatinib"
+   ],
+   "answer": 2,
+   "explain": "Ramucirumab (anti-VEGFR2) is the only biomarker-guided HCC therapy; it is used when AFP is ≥400. (A: Regorafenib benefits patients progressing on sorafenib, regardless of AFP.) (B: Cabozantinib benefits patients progressing on sorafenib, regardless of AFP.) (D: Accelerated approval in second line, not AFP-restricted.) (E: Lenvatinib is a first-line alternative to sorafenib.) Source: Ch 0087, Second-line therapies"
+  },
+  {
+   "q": "A patient with advanced intrahepatic cholangiocarcinoma progresses after gemcitabine, cisplatin and durvalumab. Tumor sequencing shows an IDH1 mutation. Which agent targets this alteration?",
+   "options": [
+    "Ivosidenib",
+    "Pemigatinib",
+    "Ramucirumab",
+    "Trastuzumab",
+    "Sorafenib"
+   ],
+   "answer": 0,
+   "explain": "Ivosidenib, an IDH1 inhibitor, improved progression-free survival versus placebo in second-line IDH1-mutant iCCA. (B: Pemigatinib targets FGFR2 fusions.) (C: Ramucirumab is used in HCC with high AFP.) (D: Trastuzumab is not the approved iCCA second-line targeted agent described.) (E: Sorafenib is an HCC therapy.) Source: Ch 0087, Intrahepatic cholangiocarcinoma — Treatment"
+  },
+  {
+   "q": "Above what size is a gallbladder polyp considered at risk of malignant transformation?",
+   "options": [
+    "≥3 mm",
+    "≥10 mm",
+    "≥25 mm",
+    "≥40 mm",
+    "Any size, if gallstones are present"
+   ],
+   "answer": 1,
+   "explain": "Gallbladder polyps ≥10 mm are at risk of transformation. (A: Too small to be considered at risk.) (C: The threshold is lower.) (D: The threshold is lower.) (E: Fewer than 1% of patients with gallstones develop gallbladder cancer; risk depends on polyp size.) Source: Ch 0087, Gallbladder cancer"
+  },
+  {
+   "q": "A 19-year-old woman with no history of liver disease has a large solitary liver mass. Resection shows a tumor carrying a PRKACA-DNAJB1 fusion. What is the diagnosis?",
+   "options": [
+    "Hepatoblastoma",
+    "Hepatocellular adenoma",
+    "Intrahepatic cholangiocarcinoma",
+    "Fibrolamellar hepatocellular carcinoma",
+    "Focal nodular hyperplasia"
+   ],
+   "answer": 3,
+   "explain": "Fibrolamellar HCC affects people aged 10–30 without liver disease and carries the PRKACA-DNAJB1 fusion in 80–100% of cases. (A: Hepatoblastoma presents before age 3 and is driven by CTNNB1.) (B: Adenomas are defined by HNF1A, CTNNB1, inflammatory or Hedgehog subtypes.) (C: iCCA is characterized by FGFR2 fusions and IDH mutations.) (E: FNH is a polyclonal lesion with a central scar.) Source: Ch 0087, Other malignant liver tumors"
+  },
+  {
+   "q": "A 32-year-old woman on oral contraceptives has a 6-cm hepatocellular adenoma on MRI. She has no bleeding. What is the recommended management after she stops the contraceptives?",
+   "options": [
+    "Observation with no further imaging",
+    "Repeat imaging in 1 year, with resection only if it grows",
+    "Transarterial chemoembolization",
+    "Radiofrequency ablation",
+    "Surgical resection"
+   ],
+   "answer": 4,
+   "explain": "Hepatocellular adenomas >5 cm carry a risk of hemorrhage and malignant transformation; resection is indicated. (A: Observation is inappropriate for an adenoma >5 cm.) (B: One-year follow-up is for adenomas <5 cm.) (C: Embolization is used for active bleeding, followed by resection.) (D: Ablation is not the recommended treatment.) Source: Ch 0087, Benign liver tumors"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0088-pancreatic-cancer",
+ "name": "Pancreatic Cancer (Harrison Ch 88)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 88: Pancreatic Cancer.",
+ "chapter": "Oncology",
+ "flashcards": [
+  {
+   "front": "Pancreatic cancer rank in US cancer mortality?",
+   "back": "Third (projected second by 2030)"
+  },
+  {
+   "front": "Overall 5-year survival of pancreatic cancer?",
+   "back": "~13% (localized ~44%, metastatic ~3%)"
+  },
+  {
+   "front": "Median age at pancreatic cancer diagnosis?",
+   "back": "71 years"
+  },
+  {
+   "front": "Blood type associated with pancreatic cancer?",
+   "back": "Non-O blood type"
+  },
+  {
+   "front": "Greatest risk factor for pancreatic cancer?",
+   "back": "Cigarette smoking (25–30% of cases; risk persists ≥10 yr after quitting)"
+  },
+  {
+   "front": "Are coffee and moderate alcohol pancreatic cancer risk factors?",
+   "back": "No"
+  },
+  {
+   "front": "Medical conditions raising pancreatic cancer risk?",
+   "back": "Chronic pancreatitis, diabetes, obesity (BMI ≥30 doubles risk), physical inactivity"
+  },
+  {
+   "front": "New-onset diabetes with weight loss in an older adult — concern?",
+   "back": "Pancreatic cancer"
+  },
+  {
+   "front": "Proportion of pancreatic cancer that is hereditary?",
+   "back": "10–16%"
+  },
+  {
+   "front": "Germline syndrome with highest pancreatic cancer risk?",
+   "back": "Peutz-Jeghers (STK11/LKB1): 76–140-fold"
+  },
+  {
+   "front": "Hereditary pancreatitis genes and pancreatic cancer risk?",
+   "back": "PRSS1/SPINK1: 53-fold (~40% by age 70)"
+  },
+  {
+   "front": "CDKN2A germline syndrome linked to pancreatic cancer?",
+   "back": "FAMMM (familial atypical multiple mole melanoma): 15–22-fold"
+  },
+  {
+   "front": "BRCA2 pancreatic cancer association?",
+   "back": "3.5–10-fold risk; common in Ashkenazi Jewish heritage; PARP inhibitor eligibility"
+  },
+  {
+   "front": "Why does Lynch syndrome matter in pancreatic cancer?",
+   "back": "MSI → responds to immune checkpoint blockade"
+  },
+  {
+   "front": "Pancreatic cancer risk with 3+ affected first-degree relatives?",
+   "back": "32-fold"
+  },
+  {
+   "front": "Screening for high-risk pancreatic cancer individuals?",
+   "back": "Genetic counseling + periodic MRI and EUS in early-detection program"
+  },
+  {
+   "front": "Pancreatic cancer screening in average-risk people?",
+   "back": "Not recommended"
+  },
+  {
+   "front": "Histologic hallmark of pancreatic ductal adenocarcinoma?",
+   "back": "Infiltrating tumor with dense desmoplastic stroma"
+  },
+  {
+   "front": "Four core genes in pancreatic adenocarcinoma?",
+   "back": "KRAS 90–95%, CDKN2A >90%, TP53 ~75%, SMAD4 ~50%"
+  },
+  {
+   "front": "KRAS wild-type pancreatic cancer features?",
+   "back": "Younger (<55); look for BRAF, NRG1/NTRK fusions, MSI"
+  },
+  {
+   "front": "Most common precursor of pancreatic adenocarcinoma?",
+   "back": "PanIN (grades 1–3; not visible on imaging)"
+  },
+  {
+   "front": "Higher-risk IPMN type?",
+   "back": "Main-duct IPMN (vs side-branch)"
+  },
+  {
+   "front": "Mucinous cystic neoplasm features?",
+   "back": "Women, body/tail; worrisome if >3 cm or mural nodule/thickening"
+  },
+  {
+   "front": "Classic presentation of pancreatic head cancer?",
+   "back": "Painless jaundice (pruritus, pale stools)"
+  },
+  {
+   "front": "Typical pancreatic cancer pain?",
+   "back": "Epigastric boring pain radiating to back; worse eating or lying flat"
+  },
+  {
+   "front": "Courvoisier sign?",
+   "back": "Palpable gallbladder with biliary obstruction"
+  },
+  {
+   "front": "Trousseau syndrome?",
+   "back": "Migratory superficial thrombophlebitis + venous/arterial thromboses"
+  },
+  {
+   "front": "Virchow node and Sister Mary Joseph node?",
+   "back": "Left supraclavicular node; periumbilical nodule (peritoneal metastases)"
+  },
+  {
+   "front": "Key imaging to stage pancreatic cancer?",
+   "back": "Dual-phase (arterial + portal venous) pancreas-protocol CT"
+  },
+  {
+   "front": "Preferred tissue diagnosis for pancreatic mass?",
+   "back": "EUS-guided core (Tru-Cut) biopsy; FNA less preferred"
+  },
+  {
+   "front": "Why obtain adequate tissue in pancreatic cancer?",
+   "back": "NGS (KRAS allele, actionable alterations) and MSI testing"
+  },
+  {
+   "front": "When to measure CA19-9?",
+   "back": "After bilirubin normalizes (obstruction falsely raises it)"
+  },
+  {
+   "front": "Undetectable CA19-9 in pancreatic cancer?",
+   "back": "Lewis antigen non-secretors (8–15%); use CA125"
+  },
+  {
+   "front": "Biliary stent before pancreatic cancer surgery?",
+   "back": "Not necessarily before upfront surgery; required before neoadjuvant therapy"
+  },
+  {
+   "front": "Anticoagulant for pancreatic cancer–associated VTE?",
+   "back": "DOAC or LMWH"
+  },
+  {
+   "front": "Treatment of malabsorption in pancreatic cancer?",
+   "back": "Pancreatic enzyme replacement therapy (PERT)"
+  },
+  {
+   "front": "Pancreatic T4?",
+   "back": "Involves celiac axis, SMA, and/or common hepatic artery"
+  },
+  {
+   "front": "Pancreatic N1 vs N2?",
+   "back": "N1 1–3 nodes; N2 ≥4 nodes (N2 = stage III)"
+  },
+  {
+   "front": "Resectable pancreatic cancer definition?",
+   "back": "No arterial contact; SMV/portal contact <180°; patent veins"
+  },
+  {
+   "front": "Locally advanced pancreatic cancer definition?",
+   "back": "Arterial contact >180° or unreconstructable venous occlusion"
+  },
+  {
+   "front": "Proportion resectable / locally advanced / metastatic at diagnosis?",
+   "back": "10–20% / 25–30% / 50–60%"
+  },
+  {
+   "front": "Surgery for pancreatic head vs body/tail tumor?",
+   "back": "Pancreaticoduodenectomy (Whipple) vs distal pancreatectomy + splenectomy"
+  },
+  {
+   "front": "R0 vs R1 vs R2 resection?",
+   "back": "No residual vs microscopic margin vs gross residual"
+  },
+  {
+   "front": "Adjuvant therapy after pancreatic cancer resection?",
+   "back": "Modified FOLFIRINOX for 24 weeks (OS 54 vs 35 mo vs gemcitabine)"
+  },
+  {
+   "front": "Rationale for neoadjuvant therapy in pancreatic cancer?",
+   "back": "Treat micrometastases, test biology, assure chemo delivery, downstage for R0"
+  },
+  {
+   "front": "Treatment of borderline resectable/locally advanced pancreatic cancer?",
+   "back": "Neoadjuvant chemotherapy ± radiation, then reassess surgery (~20% resectable)"
+  },
+  {
+   "front": "First-line chemotherapy for metastatic pancreatic cancer?",
+   "back": "FOLFIRINOX, gemcitabine + nab-paclitaxel, or NALIRIFOX"
+  },
+  {
+   "front": "Second-line after gemcitabine for metastatic pancreatic cancer?",
+   "back": "Nanoliposomal irinotecan + 5-FU/leucovorin (NAPOLI-1)"
+  },
+  {
+   "front": "Median OS metastatic pancreatic cancer?",
+   "back": "6–12 months"
+  },
+  {
+   "front": "BRCA1/2 or PALB2 pancreatic cancer therapy?",
+   "back": "Platinum-based chemotherapy; PARP inhibitor"
+  },
+  {
+   "front": "Olaparib maintenance criteria in pancreatic cancer?",
+   "back": "Germline BRCA1/2, no progression on first-line platinum"
+  },
+  {
+   "front": "MSI-H pancreatic cancer frequency and treatment?",
+   "back": "~1%; checkpoint inhibitors (pembrolizumab, nivolumab)"
+  },
+  {
+   "front": "Targetable KRAS mutation currently in guidelines?",
+   "back": "KRAS G12C (~1%)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What is the single greatest environmental risk factor for pancreatic cancer?",
+   "options": [
+    "Coffee consumption",
+    "Cigarette smoking",
+    "Low-to-moderate alcohol intake",
+    "Cadmium exposure",
+    "High citrus fruit intake"
+   ],
+   "answer": 1,
+   "explain": "Smoking is the greatest risk factor. It causes 25–30% of cases, and the risk persists ≥10 years after quitting. (A: Coffee is not associated with increased risk.) (C: Low-to-moderate alcohol is not associated with increased risk.) (D: Cadmium is only weakly associated.) (E: Citrus fruits and vegetables are associated with decreased risk.) Source: Ch 0088, Risk factors — Environment"
+  },
+  {
+   "q": "Which germline variant and syndrome carries the highest fold increase in pancreatic cancer risk?",
+   "options": [
+    "BRCA2 — hereditary breast/ovarian cancer",
+    "PALB2 — familial breast cancer",
+    "CDKN2A — familial atypical multiple mole melanoma",
+    "STK11 — Peutz-Jeghers syndrome",
+    "ATM — ataxia-telangiectasia"
+   ],
+   "answer": 3,
+   "explain": "Peutz-Jeghers syndrome (STK11/LKB1) carries a 76–140-fold risk, the highest in Table 88-1. (A: BRCA2 confers 3.5–10-fold risk.) (B: PALB2 confers about 6-fold risk.) (C: FAMMM (CDKN2A) confers 15–22-fold risk.) (E: ATM confers about 6-fold risk.) Source: Ch 0088, Table 88-1"
+  },
+  {
+   "q": "A 68-year-old man has 6 weeks of jaundice, pruritus, pale stools and weight loss. On examination there is a nontender, palpable gallbladder. What is this sign called?",
+   "options": [
+    "Courvoisier sign",
+    "Trousseau sign",
+    "Virchow node",
+    "Sister Mary Joseph node",
+    "Murphy sign"
+   ],
+   "answer": 0,
+   "explain": "A palpable gallbladder in the setting of biliary obstruction is Courvoisier sign. (B: Trousseau describes migratory thrombophlebitis.) (C: Virchow node is a left supraclavicular node.) (D: Sister Mary Joseph node is a periumbilical metastasis.) (E: Murphy sign is not the eponym for a palpable gallbladder with obstructive jaundice.) Source: Ch 0088, History and physical"
+  },
+  {
+   "q": "Which imaging study is key for staging a suspected pancreatic adenocarcinoma and judging its resectability?",
+   "options": [
+    "Abdominal ultrasound alone",
+    "Non-contrast CT",
+    "Dual-phase (arterial and portal venous) pancreas-protocol contrast CT",
+    "Plain abdominal radiograph",
+    "Upper GI barium study"
+   ],
+   "answer": 2,
+   "explain": "Dual-phase pancreas-protocol CT shows tumor–vessel relationships, which inform resectability and stage. (A: Ultrasound is an initial study for jaundice but does not stage the tumor.) (B: Contrast enhancement in two phases is required.) (D: A plain film does not stage pancreatic cancer.) (E: A barium study does not assess vascular involvement.) Source: Ch 0088, Imaging"
+  },
+  {
+   "q": "A 64-year-old woman has a 3-cm mass in the pancreatic head on CT. Neoadjuvant therapy is being considered. What is the preferred way to obtain a diagnosis?",
+   "options": [
+    "Serum CA19-9 level alone",
+    "Brush cytology at ERCP without a biopsy",
+    "Diagnostic staging laparotomy",
+    "PET scan",
+    "Endoscopic ultrasound–guided core (Tru-Cut) needle biopsy"
+   ],
+   "answer": 4,
+   "explain": "A tissue diagnosis is essential and is preferably obtained with a core (Tru-Cut) needle, which also gives enough tissue for molecular testing. EUS guidance is used for tumors localized to the pancreas. (A: A tumor marker cannot replace a histologic diagnosis.) (B: Cytology alone gives less tissue; core biopsy is preferred.) (C: Laparotomy is not the diagnostic approach; laparoscopy is used selectively for staging.) (D: PET aids detection of metastases but does not give a tissue diagnosis.) Source: Ch 0088, Histologic diagnosis"
+  },
+  {
+   "q": "A patient with biopsy-proven pancreatic adenocarcinoma and a normal bilirubin has an undetectable serum CA19-9. What is the most likely explanation?",
+   "options": [
+    "Biliary obstruction suppressing CA19-9",
+    "The patient is a Lewis antigen–negative non-secretor",
+    "The tumor is KRAS wild-type",
+    "The tumor carries a BRCA2 mutation",
+    "The tumor is a mucinous cystic neoplasm"
+   ],
+   "answer": 1,
+   "explain": "8–15% of patients are Lewis antigen non-secretors with undetectable CA19-9. CA125 can help in these patients. (A: Biliary obstruction raises CA19-9, and the bilirubin is normal.) (C: KRAS status does not determine CA19-9 secretion.) (D: BRCA2 status does not determine CA19-9 secretion.) (E: The biopsy shows ductal adenocarcinoma.) Source: Ch 0088, Serum markers"
+  },
+  {
+   "q": "A 59-year-old man is recovering well after an R0 pancreaticoduodenectomy for stage IB adenocarcinoma. What is the standard adjuvant therapy?",
+   "options": [
+    "Observation only",
+    "Gemcitabine plus erlotinib",
+    "Modified FOLFIRINOX for 24 weeks",
+    "Olaparib maintenance",
+    "External-beam radiation alone"
+   ],
+   "answer": 2,
+   "explain": "24 weeks of adjuvant modified FOLFIRINOX is the standard of care (median OS 54 vs 35 months with gemcitabine). (A: Adjuvant therapy is standard after resection.) (B: Gemcitabine-erlotinib is a modest metastatic regimen.) (D: Olaparib is maintenance therapy for metastatic BRCA-mutant disease.) (E: The role of radiation in localized disease is controversial, and radiation alone is not standard.) Source: Ch 0088, Postoperative adjuvant therapy"
+  },
+  {
+   "q": "CT shows a pancreatic body adenocarcinoma encasing the superior mesenteric artery by more than 180° with no distant metastases. What is the appropriate approach?",
+   "options": [
+    "Immediate distal pancreatectomy and splenectomy",
+    "Immediate pancreaticoduodenectomy with arterial resection",
+    "Best supportive care only",
+    "Systemic chemotherapy (± radiation), then re-evaluation for surgery",
+    "Celiac plexus block alone"
+   ],
+   "answer": 3,
+   "explain": "Arterial contact >180° defines locally advanced disease. It is treated with systemic chemotherapy ± radiation and re-evaluated for surgery; ~20% become resectable. (A: Arterial encasement >180° is not upfront resectable.) (B: Upfront arterial resection is not the approach.) (C: Active therapy is indicated.) (E: Pain control alone does not treat the cancer.) Source: Ch 0088, Locally advanced disease; Table 88-3"
+  },
+  {
+   "q": "A 52-year-old woman with a germline BRCA2 mutation has metastatic pancreatic cancer that has not progressed during first-line platinum-based chemotherapy. Which maintenance therapy improves progression-free survival?",
+   "options": [
+    "Gemcitabine monotherapy",
+    "Erlotinib",
+    "Pembrolizumab",
+    "KRAS G12C inhibitor",
+    "Olaparib"
+   ],
+   "answer": 4,
+   "explain": "Olaparib maintenance in germline BRCA-mutant metastatic disease without progression on platinum improved PFS (7.4 vs 3.8 months). (A: Not the maintenance strategy shown to benefit this group.) (B: Erlotinib added only marginally to gemcitabine in unselected patients.) (C: Checkpoint inhibitors are for MSI-H/dMMR tumors.) (D: KRAS G12C inhibitors require that specific mutation (~1%).) Source: Ch 0088, Maintenance therapy"
+  },
+  {
+   "q": "Molecular testing of a metastatic pancreatic adenocarcinoma shows microsatellite instability (deficient mismatch repair). Which treatment is this tumor most likely to benefit from?",
+   "options": [
+    "Immune checkpoint blockade (e.g., pembrolizumab)",
+    "PARP inhibitor",
+    "KRAS G12C inhibitor",
+    "Somatostatin analogue",
+    "Pancreatic enzyme replacement alone"
+   ],
+   "answer": 0,
+   "explain": "About 1% of pancreatic cancers have MSI/dMMR, and these are likely to benefit from anti-PD-1 (± anti-CTLA-4) checkpoint blockade. (B: PARP inhibitors are for BRCA1/2 or PALB2 variants.) (C: Requires a KRAS G12C mutation.) (D: Somatostatin analogues are for neuroendocrine tumors.) (E: PERT treats malabsorption, not the cancer.) Source: Ch 0088, Patients with a specific molecular profile"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0090-renal-cell-carcinoma",
+ "name": "Renal Cell Carcinoma (Harrison Ch 90)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 90: Renal Cell Carcinoma.",
+ "chapter": "Oncology",
+ "flashcards": [
+  {
+   "front": "Share of malignant kidney tumors that are RCC vs urothelial?",
+   "back": "RCC 90–95%; renal pelvis urothelial 5–10%"
+  },
+  {
+   "front": "RCC sex ratio and peak age?",
+   "back": "Male:female 2:1; peak 55–75 years"
+  },
+  {
+   "front": "RCC risk factors?",
+   "back": "Smoking, obesity, hypertension, PKD with chronic renal failure"
+  },
+  {
+   "front": "VHL syndrome kidney tumor and lifetime risk?",
+   "back": "Clear cell RCC; ~70%"
+  },
+  {
+   "front": "VHL syndrome other tumors?",
+   "back": "Retinal/CNS hemangioblastomas, pheochromocytoma, pancreatic/renal cysts, NETs"
+  },
+  {
+   "front": "Drug approved for VHL-associated cancers?",
+   "back": "Belzutifan (oral HIF-2α inhibitor)"
+  },
+  {
+   "front": "Hereditary papillary RCC gene?",
+   "back": "MET (bilateral, multifocal papillary tumors)"
+  },
+  {
+   "front": "HLRCC gene and findings?",
+   "back": "FH (fumarate hydratase); cutaneous and uterine leiomyomas/leiomyosarcoma"
+  },
+  {
+   "front": "Birt-Hogg-Dubé gene and findings?",
+   "back": "FLCN; facial fibrofolliculomas, pulmonary cysts, chromophobe RCC"
+  },
+  {
+   "front": "Tuberous sclerosis kidney lesion?",
+   "back": "Angiomyolipoma (also LAM; rare RCC)"
+  },
+  {
+   "front": "BAP1 tumor predisposition syndrome associations?",
+   "back": "Clear cell RCC, uveal and cutaneous melanoma, mesothelioma, BCC"
+  },
+  {
+   "front": "Most common RCC histology?",
+   "back": "Clear cell (70%; >80% of metastatic cases)"
+  },
+  {
+   "front": "Clear cell RCC cell of origin?",
+   "back": "Proximal tubule epithelium"
+  },
+  {
+   "front": "Earliest genetic event in clear cell RCC?",
+   "back": "Loss of chromosome 3p (VHL, PBRM1, BAP1, SETD2)"
+  },
+  {
+   "front": "How VHL loss drives clear cell RCC?",
+   "back": "HIF not ubiquitinated → VEGF overexpression → angiogenesis (VEGF-targeted therapy)"
+  },
+  {
+   "front": "Chromosome event predicting early metastasis in clear cell RCC?",
+   "back": "Early 9p loss"
+  },
+  {
+   "front": "Papillary RCC genetics?",
+   "back": "MET mutation or chromosome 7 gain (MET inhibitors)"
+  },
+  {
+   "front": "Chromophobe RCC origin and course?",
+   "back": "Distal nephron; whole-chromosome losses; indolent"
+  },
+  {
+   "front": "Predominant RCC histology in children?",
+   "back": "TFE3-rearranged (Xp11.2 translocation)"
+  },
+  {
+   "front": "RCC associated with sickle cell trait?",
+   "back": "SMARCB1-deficient (renal medullary) carcinoma — very aggressive"
+  },
+  {
+   "front": "Classic RCC triad?",
+   "back": "Hematuria, flank pain, palpable abdominal mass (now uncommon)"
+  },
+  {
+   "front": "How is RCC most often discovered today?",
+   "back": "Incidentally on CT/MRI"
+  },
+  {
+   "front": "Scrotal sign that can accompany RCC?",
+   "back": "Varicocele"
+  },
+  {
+   "front": "RCC paraneoplastic syndromes?",
+   "back": "Erythrocytosis, hypercalcemia, Stauffer syndrome, acquired dysfibrinogenemia"
+  },
+  {
+   "front": "Stauffer syndrome?",
+   "back": "Nonmetastatic hepatic dysfunction from RCC"
+  },
+  {
+   "front": "Erythrocytosis vs anemia in RCC?",
+   "back": "Erythrocytosis only ~3%; anemia more common, signals advanced disease"
+  },
+  {
+   "front": "Common RCC metastatic sites?",
+   "back": "Lung, lymph nodes, liver, bone, brain"
+  },
+  {
+   "front": "Workup of suspected renal tumor?",
+   "back": "CT abdomen/pelvis, chest radiograph, urinalysis (chest CT if CXR abnormal)"
+  },
+  {
+   "front": "Role of MRI in RCC?",
+   "back": "Evaluate IVC tumor thrombus; when contrast CT contraindicated"
+  },
+  {
+   "front": "Solid renal mass default assumption?",
+   "back": "Malignant until proven otherwise"
+  },
+  {
+   "front": "Does renal vein/IVC invasion preclude RCC surgery?",
+   "back": "No — nephrectomy with thrombectomy if no metastases"
+  },
+  {
+   "front": "Small renal mass (esp. clear cell) when delaying surgery?",
+   "back": "Needle biopsy to confirm histology + radiographic surveillance"
+  },
+  {
+   "front": "Benign renal masses in differential?",
+   "back": "Cysts, adenoma, angiomyolipoma, oncocytoma"
+  },
+  {
+   "front": "RCC stage I vs II?",
+   "back": "Both confined to kidney: I ≤7 cm; II >7 cm"
+  },
+  {
+   "front": "RCC stage III?",
+   "back": "Through capsule within Gerota fascia, renal vein/IVC invasion, or N1"
+  },
+  {
+   "front": "RCC stage IV?",
+   "back": "Beyond Gerota fascia/adjacent organ, nonregional nodes, or distant metastases"
+  },
+  {
+   "front": "Overall RCC 5-year survival?",
+   "back": "77%"
+  },
+  {
+   "front": "IMDC risk factors (6)?",
+   "back": "Poor PS, low Hb, high calcium, high neutrophils, high platelets, <1 yr diagnosis to treatment"
+  },
+  {
+   "front": "Standard treatment for stage I–II RCC?",
+   "back": "Radical or partial nephrectomy"
+  },
+  {
+   "front": "Radical nephrectomy contents?",
+   "back": "En bloc Gerota fascia + kidney (often adrenal and abnormal nodes)"
+  },
+  {
+   "front": "Indications for partial nephrectomy?",
+   "back": "Solitary kidney, bilateral tumors, CKD; elective for small masses"
+  },
+  {
+   "front": "Why prefer partial nephrectomy when feasible?",
+   "back": "Radical nephrectomy → more CKD and cardiovascular morbidity/mortality"
+  },
+  {
+   "front": "Adjuvant therapy for high-risk resected RCC?",
+   "back": "Pembrolizumab for 12 months (low risk: surveillance)"
+  },
+  {
+   "front": "Surgical options in metastatic RCC?",
+   "back": "Metastasectomy of solitary relapse; cytoreductive nephrectomy in selected patients"
+  },
+  {
+   "front": "RCC response to cytotoxic chemotherapy?",
+   "back": "Refractory"
+  },
+  {
+   "front": "Second-line checkpoint inhibitor that beat everolimus after TKI?",
+   "back": "Nivolumab"
+  },
+  {
+   "front": "First-line metastatic clear cell RCC regimens?",
+   "back": "Nivolumab+ipilimumab, pembrolizumab+axitinib, nivolumab+cabozantinib, pembrolizumab+lenvatinib"
+  },
+  {
+   "front": "Response rates with first-line IO doublets in RCC?",
+   "back": "40–70% objective; ~10% complete"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 34-year-old woman has a history of cerebellar and retinal hemangioblastomas and a pheochromocytoma. Imaging now shows a solid renal mass. Which renal tumor histology is most likely?",
+   "options": [
+    "Clear cell RCC",
+    "Papillary RCC",
+    "Chromophobe RCC",
+    "Angiomyolipoma",
+    "Renal medullary carcinoma"
+   ],
+   "answer": 0,
+   "explain": "Von Hippel-Lindau syndrome (VHL, 3p25) causes clear cell RCC, with a ~70% lifetime risk, alongside hemangioblastomas and pheochromocytoma. (B: Papillary RCC is associated with hereditary papillary RCC (MET).) (C: Chromophobe RCC is typical of Birt-Hogg-Dubé syndrome.) (D: Angiomyolipomas are associated with tuberous sclerosis.) (E: Renal medullary carcinoma is associated with sickle cell trait.) Source: Ch 0090, Epidemiology; Table 90-1"
+  },
+  {
+   "q": "A 45-year-old man has facial fibrofolliculomas, recurrent pneumothoraces from pulmonary cysts, and a chromophobe RCC. Which gene is most likely mutated?",
+   "options": [
+    "VHL",
+    "FLCN",
+    "MET",
+    "FH",
+    "TSC2"
+   ],
+   "answer": 1,
+   "explain": "Birt-Hogg-Dubé syndrome (FLCN, folliculin) causes fibrofolliculomas, pulmonary cysts and RCC, most commonly chromophobe. (A: VHL causes clear cell RCC and hemangioblastomas.) (C: MET causes hereditary papillary RCC.) (D: FH causes HLRCC with leiomyomas.) (E: TSC2 causes tuberous sclerosis, with angiomyolipomas.) Source: Ch 0090, Table 90-1"
+  },
+  {
+   "q": "A 22-year-old man with sickle cell trait presents with a rapidly progressive, highly aggressive renal tumor. Which RCC subtype is most likely?",
+   "options": [
+    "Chromophobe RCC",
+    "Papillary RCC",
+    "SMARCB1-deficient (renal medullary) carcinoma",
+    "TFE3-rearranged RCC",
+    "Oncocytoma"
+   ],
+   "answer": 2,
+   "explain": "SMARCB1-deficient RCC (formerly renal medullary carcinoma) is rare, very aggressive, and associated with sickle cell trait. (A: Chromophobe RCC tends to be indolent.) (B: Papillary RCC is associated with MET and chromosome 7 gain, not sickle cell trait.) (D: TFE3-rearranged RCC is the predominant histology in children but is not linked to sickle trait.) (E: Oncocytoma is a benign neoplasm.) Source: Ch 0090, Pathology and genetics"
+  },
+  {
+   "q": "A 61-year-old man with a newly diagnosed renal mass has an elevated alkaline phosphatase and prolonged prothrombin time. Imaging shows no liver metastases, and the abnormalities resolve after nephrectomy. What is this paraneoplastic syndrome called?",
+   "options": [
+    "Trousseau syndrome",
+    "Lambert-Eaton syndrome",
+    "Cushing syndrome",
+    "Stauffer syndrome",
+    "Erythrocytosis"
+   ],
+   "answer": 3,
+   "explain": "Stauffer syndrome is nonmetastatic hepatic dysfunction associated with RCC. (A: Trousseau syndrome is migratory thrombophlebitis.) (B: Lambert-Eaton syndrome is not among the listed RCC paraneoplastic syndromes.) (C: Cushing syndrome is not among the listed RCC paraneoplastic syndromes.) (E: Erythrocytosis is a separate RCC paraneoplastic syndrome (~3%) and would not explain hepatic dysfunction.) Source: Ch 0090, Clinical presentation"
+  },
+  {
+   "q": "A 66-year-old woman has a 9-cm right renal mass with tumor thrombus extending into the inferior vena cava. Staging shows no distant metastases. What is the recommended management?",
+   "options": [
+    "Systemic chemotherapy with gemcitabine",
+    "Palliative radiotherapy only",
+    "Observation, because IVC invasion makes the tumor unresectable",
+    "Belzutifan monotherapy",
+    "Radical nephrectomy with thrombectomy"
+   ],
+   "answer": 4,
+   "explain": "Without metastases, surgery is indicated even when the renal vein or IVC is invaded. Resection includes thrombectomy. (A: RCC is refractory to cytotoxic chemotherapy.) (B: Radiation is used to palliate bone or brain metastases.) (C: IVC extension does not preclude resection.) (D: Belzutifan is approved for VHL-associated cancers.) Source: Ch 0090, Evaluation; Localized tumor"
+  },
+  {
+   "q": "An 8-cm renal cell carcinoma is confined to the kidney, with no nodal involvement and no distant metastases. What is the AJCC stage?",
+   "options": [
+    "Stage II",
+    "Stage I",
+    "Stage III",
+    "Stage IV",
+    "Stage 0"
+   ],
+   "answer": 0,
+   "explain": "A tumor >7 cm confined to the kidney is stage II. (B: Stage I is ≤7 cm.) (C: Stage III requires extension beyond the capsule within Gerota fascia, renal vein invasion, or N1.) (D: Stage IV requires extension beyond Gerota fascia, nonregional nodes or distant metastases.) (E: Not applicable to an invasive 8-cm tumor.) Source: Ch 0090, Staging and prognosis"
+  },
+  {
+   "q": "Which of the following is one of the six adverse factors in the IMDC risk model for metastatic RCC?",
+   "options": [
+    "Tumor size >7 cm",
+    "Elevated serum calcium",
+    "Low platelet count",
+    "Papillary histology",
+    "Interval of >2 years from diagnosis to systemic therapy"
+   ],
+   "answer": 1,
+   "explain": "The IMDC factors are poor performance status, low hemoglobin, high calcium, high neutrophils, high platelets, and <1 year from diagnosis to treatment. (A: Tumor size is not an IMDC factor.) (C: High, not low, platelets are a risk factor.) (D: Histology is not an IMDC factor.) (E: The adverse factor is an interval of <1 year.) Source: Ch 0090, Staging and prognosis"
+  },
+  {
+   "q": "A 58-year-old man who had a nephrectomy for trauma many years ago has a 3-cm solid mass in his remaining kidney. There is no evidence of metastases. Which surgical approach is most appropriate?",
+   "options": [
+    "Radical nephrectomy followed by dialysis",
+    "Observation without biopsy",
+    "Systemic TKI therapy alone",
+    "Partial (nephron-sparing) nephrectomy",
+    "Cytoreductive radiotherapy"
+   ],
+   "answer": 3,
+   "explain": "Nephron-sparing partial nephrectomy is particularly relevant for patients with a solitary kidney, bilateral tumors or CKD. (A: Radical nephrectomy would remove his only kidney; a nephron-sparing option is appropriate.) (B: A solid renal mass should be considered malignant until proven otherwise.) (C: Systemic therapy is for metastatic disease.) (E: Radiation is used for palliating metastases.) Source: Ch 0090, Localized tumor"
+  },
+  {
+   "q": "After radical nephrectomy for clear cell RCC, a patient is judged to be at increased risk of recurrence. Which adjuvant therapy has been shown to improve disease-free survival?",
+   "options": [
+    "Interferon-α",
+    "Sunitinib plus everolimus",
+    "Cytotoxic chemotherapy with doxorubicin",
+    "External-beam radiation to the renal bed",
+    "Pembrolizumab for 12 months"
+   ],
+   "answer": 4,
+   "explain": "Pembrolizumab for 12 months improved disease-free survival versus placebo in patients at increased risk of recurrence after nephrectomy. (A: Adjuvant cytokines were largely negative.) (B: Adjuvant targeted agents were largely negative.) (C: RCC is resistant to cytotoxic chemotherapy.) (D: Adjuvant radiation is not described as standard.) Source: Ch 0090, Localized tumor"
+  },
+  {
+   "q": "A 63-year-old man has newly diagnosed metastatic clear cell RCC with lung and bone metastases and is fit for systemic therapy. Which first-line regimen is appropriate?",
+   "options": [
+    "Gemcitabine plus cisplatin",
+    "Everolimus monotherapy",
+    "Nivolumab plus ipilimumab",
+    "Sunitinib after cytotoxic chemotherapy",
+    "Observation until symptomatic, regardless of tumor burden"
+   ],
+   "answer": 2,
+   "explain": "Immunotherapy-containing doublets (nivolumab + ipilimumab, pembrolizumab + axitinib, nivolumab + cabozantinib, pembrolizumab + lenvatinib) beat sunitinib and are the first-line standard. (A: Metastatic RCC is refractory to cytotoxic chemotherapy.) (B: Everolimus was inferior to nivolumab after TKI and is not first-line.) (D: Cytotoxic chemotherapy has no role.) (E: Observation may suit selected asymptomatic indolent cases, but not regardless of tumor burden.) Source: Ch 0090, Metastatic disease"
   }
  ]
 },
