@@ -26591,6 +26591,822 @@ const HARRISON_TOPICS = [
  ]
 },
 {
+ "id": "harrison-ch0098-paraneoplastic-syndromes-endocrinologic-hematologic",
+ "name": "Paraneoplastic Syndromes: Endocrinologic/Hematologic (Harrison Ch 98)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 98: Paraneoplastic Syndromes: Endocrinologic/Hematologic.",
+ "chapter": "Oncology",
+ "flashcards": [
+  {
+   "front": "Paraneoplastic syndrome definition?",
+   "back": "Tumor-associated disorder not due to mass effect or invasion"
+  },
+  {
+   "front": "Tumors most often causing paraneoplastic syndromes?",
+   "back": "Neuroendocrine tumors (SCLC, carcinoids)"
+  },
+  {
+   "front": "Three most common paraneoplastic endocrine syndromes?",
+   "back": "Hypercalcemia (PTHrP), SIADH (vasopressin), Cushing (ACTH)"
+  },
+  {
+   "front": "Features confirming ectopic hormone syndrome?",
+   "back": "Atypical source, tumor hormone production, vascular gradient, fall after tumor reduction"
+  },
+  {
+   "front": "Mainstay of paraneoplastic endocrine syndrome treatment?",
+   "back": "Treat the underlying tumor"
+  },
+  {
+   "front": "Most common cause of humoral hypercalcemia of malignancy?",
+   "back": "PTHrP (squamous cancers, breast, GU)"
+  },
+  {
+   "front": "Mechanism of lymphoma hypercalcemia?",
+   "back": "Tumor makes 1,25-(OH)2 vitamin D"
+  },
+  {
+   "front": "HHM frequency in cancer?",
+   "back": "Up to 20%"
+  },
+  {
+   "front": "ECG effects of hypercalcemia?",
+   "back": "Short QT/ST, bundle branch blocks, bradyarrhythmias"
+  },
+  {
+   "front": "Features favoring HHM over primary hyperparathyroidism?",
+   "back": "Known cancer, recent onset, very high calcium, metabolic alkalosis"
+  },
+  {
+   "front": "HHM labs?",
+   "back": "Suppressed PTH, low phosphate, hypercalciuria, ↑PTHrP (~80%)"
+  },
+  {
+   "front": "First step in treating hypercalcemia of malignancy?",
+   "back": "IV saline rehydration (remove calcium sources)"
+  },
+  {
+   "front": "When to use loop diuretic in hypercalcemia?",
+   "back": "Only after full rehydration, mainly life-threatening cases"
+  },
+  {
+   "front": "Bisphosphonates for hypercalcemia of malignancy?",
+   "back": "Zoledronate 4–8 mg IV or pamidronate 60–90 mg IV; effect in 1–2 days"
+  },
+  {
+   "front": "Hypercalcemia refractory to bisphosphonates?",
+   "back": "Denosumab (RANKL inhibitor)"
+  },
+  {
+   "front": "Hypercalcemia responsive to glucocorticoids?",
+   "back": "Lymphoma, myeloma, leukemia"
+  },
+  {
+   "front": "Cinacalcet role in malignant hypercalcemia?",
+   "back": "Parathyroid carcinoma or ectopic PTH"
+  },
+  {
+   "front": "Proportion of SCLC with ectopic vasopressin?",
+   "back": "At least half"
+  },
+  {
+   "front": "SIADH diagnostic criteria?",
+   "back": "Low Na/serum osm, inappropriately high urine osm, urine Na normal/high, euvolemia"
+  },
+  {
+   "front": "Conditions to exclude before diagnosing SIADH?",
+   "back": "Renal, adrenal, thyroid insufficiency; drugs; heart failure/cirrhosis"
+  },
+  {
+   "front": "Chronic asymptomatic tumor SIADH treatment?",
+   "back": "Fluid restriction (± vaptan)"
+  },
+  {
+   "front": "Why avoid saline/salt tablets in SIADH?",
+   "back": "Not helpful unless volume-depleted"
+  },
+  {
+   "front": "Vaptan mechanism in SIADH?",
+   "back": "V2 receptor antagonist (tolvaptan, conivaptan)"
+  },
+  {
+   "front": "Severe hyponatremia (<115) or altered mental status in SIADH?",
+   "back": "Hypertonic 3% saline (± furosemide)"
+  },
+  {
+   "front": "Safe sodium correction rate?",
+   "back": "0.5–1 mEq/L per hour (avoid central pontine myelinolysis)"
+  },
+  {
+   "front": "Share of Cushing syndrome from ectopic ACTH?",
+   "back": "10–20%"
+  },
+  {
+   "front": "Most common cause of ectopic ACTH?",
+   "back": "Small-cell lung cancer (then bronchial/thymic carcinoids)"
+  },
+  {
+   "front": "Clinical clues to ectopic ACTH?",
+   "back": "Severe hypokalemia, metabolic alkalosis, hypertension, edema, hyperpigmentation; little weight gain"
+  },
+  {
+   "front": "Why severe hypokalemia in ectopic ACTH?",
+   "back": "Cortisol overwhelms renal 11β-HSD2 → mineralocorticoid receptor activation"
+  },
+  {
+   "front": "Why hyperpigmentation in ectopic ACTH?",
+   "back": "POMC-derived MSH"
+  },
+  {
+   "front": "ACTH level in ectopic ACTH syndrome?",
+   "back": "Usually >100 pg/mL; suppressed ACTH = ACTH-independent cause"
+  },
+  {
+   "front": "High-dose dexamethasone test result in ectopic ACTH?",
+   "back": "Fails to suppress (~90%); pituitary suppresses (~80%)"
+  },
+  {
+   "front": "Ectopic ACTH source that can mimic pituitary on suppression test?",
+   "back": "Bronchial carcinoid"
+  },
+  {
+   "front": "Petrosal sinus sampling result for pituitary source?",
+   "back": "Petrosal:peripheral ACTH ≥3:1 after CRH"
+  },
+  {
+   "front": "Common cause of death in ectopic ACTH?",
+   "back": "Opportunistic infections (Pneumocystis, fungi)"
+  },
+  {
+   "front": "Medical therapy for ectopic ACTH hypercortisolism?",
+   "back": "Ketoconazole, metyrapone, mitotane, etomidate; mifepristone"
+  },
+  {
+   "front": "Non-islet cell tumor hypoglycemia mediator and tumors?",
+   "back": "IGF-II; large mesenchymal tumors, hemangiopericytoma, hepatic, adrenal"
+  },
+  {
+   "front": "Non-islet cell tumor hypoglycemia labs?",
+   "back": "Low glucose, suppressed insulin, IGF-II:IGF-I >10:1"
+  },
+  {
+   "front": "Gynecomastia or precocious puberty in males — check?",
+   "back": "hCG (testicular/ectopic tumor)"
+  },
+  {
+   "front": "Oncogenic osteomalacia mediator and tumors?",
+   "back": "FGF23; benign mesenchymal tumors (hemangiopericytoma, fibroma, giant cell)"
+  },
+  {
+   "front": "Oncogenic osteomalacia labs?",
+   "back": "Very low phosphate, renal phosphate wasting, low 1,25-D, normal Ca and PTH"
+  },
+  {
+   "front": "Oncogenic osteomalacia treatment?",
+   "back": "Resect tumor; phosphate + vitamin D; burosumab (anti-FGF23)"
+  },
+  {
+   "front": "Consumptive hypothyroidism?",
+   "back": "Infant hepatic hemangioma; type 3 deiodinase; low T4/T3, high TSH, high reverse T3"
+  },
+  {
+   "front": "Most common checkpoint inhibitor endocrinopathies?",
+   "back": "Hypophysitis (esp. anti-CTLA-4) and thyroid disease (~10% overall)"
+  },
+  {
+   "front": "Reversibility of checkpoint inhibitor endocrinopathies?",
+   "back": "Usually irreversible — lifelong replacement"
+  },
+  {
+   "front": "Paraneoplastic erythrocytosis tumors?",
+   "back": "Renal cell (~3%), hepatoma (~10%), cerebellar hemangioblastoma (~15%)"
+  },
+  {
+   "front": "Workup of erythrocytosis in such tumors?",
+   "back": "Red cell mass, then erythropoietin level"
+  },
+  {
+   "front": "Paraneoplastic thrombocytosis significance?",
+   "back": "IL-6; ~35% with platelets >400k have cancer; advanced stage, poor prognosis"
+  },
+  {
+   "front": "Paraneoplastic eosinophilia mediator?",
+   "back": "IL-5 (lymphoma, leukemia)"
+  },
+  {
+   "front": "Most consequential hematologic abnormality in cancer?",
+   "back": "Hypercoagulability"
+  },
+  {
+   "front": "Trousseau syndrome?",
+   "back": "Migratory venous thrombosis with visceral carcinoma, especially pancreatic"
+  },
+  {
+   "front": "Proportion of DVT/PE patients with cancer?",
+   "back": "~15%"
+  },
+  {
+   "front": "Chemotherapy agents with high VTE risk?",
+   "back": "L-asparaginase, thalidomide analogues, cisplatin, bleomycin, nitrogen mustard"
+  },
+  {
+   "front": "D-dimer usefulness in cancer patients?",
+   "back": "Less predictive of DVT"
+  },
+  {
+   "front": "Cancer search after first unprovoked VTE?",
+   "back": "History and exam only, unless refractory, unusual site, or migratory/recurrent"
+  },
+  {
+   "front": "Cancer-associated VTE treatment options?",
+   "back": "LMWH 6 months, apixaban (noninferior to dalteparin), or heparin → warfarin"
+  },
+  {
+   "front": "IVC filter indication in cancer VTE?",
+   "back": "Proximal DVT with contraindication to anticoagulation (hemorrhagic brain mets)"
+  },
+  {
+   "front": "VTE prophylaxis in thalidomide-analogue therapy?",
+   "back": "LMWH or low-dose aspirin"
+  },
+  {
+   "front": "Khorana score use?",
+   "back": "Predicts chemotherapy VTE risk (cancer type, therapy, counts, BMI)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 66-year-old man with squamous cell carcinoma of the lung has a serum calcium of 14.5 mg/dL. What is the most likely mechanism?",
+   "options": [
+    "Tumor secretion of PTH-related protein",
+    "Tumor production of 1,25-dihydroxyvitamin D",
+    "Ectopic secretion of intact PTH",
+    "Tumor secretion of FGF23",
+    "Excess vitamin D supplementation"
+   ],
+   "answer": 0,
+   "explain": "Humoral hypercalcemia of malignancy is most commonly caused by PTHrP, particularly from squamous cell cancers. (B: 1,25-dihydroxyvitamin D is the mechanism in lymphomas.) (C: Ectopic PTH is rare.) (D: FGF23 causes hypophosphatemic osteomalacia.) (E: Not suggested by the presentation.) Source: Ch 0098, Hypercalcemia caused by ectopic production of PTHrP"
+  },
+  {
+   "q": "A 58-year-old woman with diffuse large B-cell lymphoma has hypercalcemia with a suppressed PTH and a normal PTHrP. Which mechanism is most likely?",
+   "options": [
+    "Tumor PTHrP secretion",
+    "Tumor conversion of 25-hydroxyvitamin D to 1,25-dihydroxyvitamin D",
+    "Ectopic PTH secretion",
+    "Prostaglandin E2 secretion",
+    "Calcitonin deficiency"
+   ],
+   "answer": 1,
+   "explain": "Like granulomatous disorders, lymphomas convert 25-hydroxyvitamin D to 1,25-dihydroxyvitamin D, increasing gut calcium absorption. (A: PTHrP is normal.) (C: Ectopic PTH is rare, and PTH is suppressed.) (D: PGE2 is a rare mechanism, typical of renal and lung tumors.) (E: Not a cause of hypercalcemia.) Source: Ch 0098, Hypercalcemia caused by ectopic production of PTHrP"
+  },
+  {
+   "q": "Which laboratory pattern is most consistent with humoral hypercalcemia of malignancy caused by PTHrP?",
+   "options": [
+    "High PTH, low phosphate, hyperchloremic acidosis",
+    "High PTH, high phosphate, low urine calcium",
+    "Suppressed PTH, low phosphate, hypercalciuria",
+    "Suppressed PTH, high 1,25-dihydroxyvitamin D, high phosphate",
+    "Normal PTH, normal phosphate, low urine calcium"
+   ],
+   "answer": 2,
+   "explain": "PTHrP causes hypercalciuria and hypophosphatemia, as in hyperparathyroidism, but PTH is suppressed. (A: High PTH with hyperchloremic acidosis suggests primary hyperparathyroidism.) (B: Inconsistent with PTHrP action.) (D: 1,25-D is not raised by PTHrP, and phosphate is low.) (E: Inconsistent with HHM.) Source: Ch 0098, Diagnosis (HHM)"
+  },
+  {
+   "q": "A 70-year-old woman with metastatic breast cancer is confused and dehydrated, with a calcium of 15 mg/dL. What is the first step in management?",
+   "options": [
+    "Furosemide 80 mg IV immediately",
+    "Calcitonin as the only therapy",
+    "Cinacalcet",
+    "Vigorous IV normal saline rehydration",
+    "Oral phosphate alone"
+   ],
+   "answer": 3,
+   "explain": "Management begins with removing calcium sources and saline rehydration (200–500 mL/h) to dilute calcium and promote calciuresis. (A: Loop diuretics are given only after complete rehydration.) (B: Calcitonin now has little utility.) (C: Cinacalcet is for parathyroid carcinoma or ectopic PTH.) (E: Phosphate is adjunctive, not first-line.) Source: Ch 0098, Treatment: humoral hypercalcemia of malignancy"
+  },
+  {
+   "q": "A patient with humoral hypercalcemia of malignancy has persistent hypercalcemia despite hydration and repeated zoledronate. Which agent is the next option?",
+   "options": [
+    "Mithramycin",
+    "Cinacalcet",
+    "Demeclocycline",
+    "Calcitonin as monotherapy",
+    "Denosumab"
+   ],
+   "answer": 4,
+   "explain": "Denosumab (RANKL inhibitor) can be used in patients who do not respond adequately to bisphosphonates. (A: Mithramycin now has little utility.) (B: Cinacalcet is for PTH-mediated hypercalcemia.) (C: Demeclocycline is used for SIADH.) (D: Calcitonin now has little utility.) Source: Ch 0098, Treatment: humoral hypercalcemia of malignancy"
+  },
+  {
+   "q": "Hypercalcemia associated with which malignancy may respond to glucocorticoid therapy?",
+   "options": [
+    "Lymphoma",
+    "Squamous cell lung cancer",
+    "Renal cell carcinoma",
+    "Parathyroid carcinoma",
+    "Head and neck squamous cancer"
+   ],
+   "answer": 0,
+   "explain": "Hypercalcemia associated with lymphoma, myeloma or leukemia may respond to glucocorticoids. (B: PTHrP-mediated; not described as steroid-responsive.) (C: Not described as steroid-responsive.) (D: Parathyroid carcinoma is treated with cinacalcet.) (E: PTHrP-mediated; not described as steroid-responsive.) Source: Ch 0098, Treatment: humoral hypercalcemia of malignancy"
+  },
+  {
+   "q": "A 63-year-old man with small-cell lung cancer has a serum sodium of 126 mEq/L, a serum osmolality of 260 mOsm/kg, a urine osmolality of 480 mOsm/kg and a urine sodium of 60 mEq/L. He is euvolemic and asymptomatic, with normal thyroid and adrenal function. What is the most appropriate initial treatment?",
+   "options": [
+    "3% hypertonic saline bolus",
+    "Fluid restriction to less than urine output plus insensible losses",
+    "Normal saline infusion",
+    "Salt tablets alone",
+    "Demeclocycline as the only therapy"
+   ],
+   "answer": 1,
+   "explain": "Chronic asymptomatic SIADH is corrected gradually. Fluid restriction to less than urine output plus insensible losses is often enough. (A: Hypertonic saline is reserved for severe hyponatremia (<115) or altered mental status.) (C: Saline is not helpful unless volume depletion is present.) (D: Salt tablets are not helpful unless volume depletion is present.) (E: Demeclocycline is slow and largely replaced by vaptans.) Source: Ch 0098, Treatment: tumor-associated SIADH"
+  },
+  {
+   "q": "In treating tumor-associated SIADH, why is the sodium corrected slowly (about 0.5–1 mEq/L per hour)?",
+   "options": [
+    "To avoid hyperkalemia",
+    "To avoid volume overload from vaptans",
+    "To prevent central pontine myelinolysis",
+    "To allow chemotherapy to take effect",
+    "To prevent hypercalcemia"
+   ],
+   "answer": 2,
+   "explain": "Rapid correction causes brain dehydration and central pontine myelinolysis. (A: Not the stated reason.) (B: Not the stated reason.) (D: Tumor treatment reduces vasopressin slowly, if at all; that is not why correction is slow.) (E: Not related.) Source: Ch 0098, Treatment: tumor-associated SIADH"
+  },
+  {
+   "q": "A 59-year-old smoker with small-cell lung cancer has weakness, hypertension, edema, a potassium of 2.4 mEq/L, metabolic alkalosis, and new skin hyperpigmentation, but little central obesity. Which hormone is most likely being produced by the tumor?",
+   "options": [
+    "Vasopressin",
+    "PTHrP",
+    "IGF-II",
+    "ACTH",
+    "Renin"
+   ],
+   "answer": 3,
+   "explain": "Ectopic ACTH causes hypokalemia (cortisol overwhelms 11β-HSD2), metabolic alkalosis, hypertension, edema and hyperpigmentation (MSH), with less weight gain. (A: Vasopressin causes hyponatremia.) (B: PTHrP causes hypercalcemia.) (C: IGF-II causes hypoglycemia.) (E: Renin-secreting tumors are rare and would not cause hyperpigmentation.) Source: Ch 0098, Cushing syndrome caused by ectopic ACTH production"
+  },
+  {
+   "q": "A patient has ACTH-dependent Cushing syndrome with an unclear source. Inferior petrosal sinus sampling after CRH stimulation shows a petrosal-to-peripheral ACTH ratio of 4:1. What does this indicate?",
+   "options": [
+    "Ectopic ACTH from small-cell lung cancer",
+    "An adrenal adenoma",
+    "Exogenous glucocorticoid use",
+    "A CRH-secreting islet cell tumor",
+    "A pituitary source of ACTH"
+   ],
+   "answer": 4,
+   "explain": "After CRH stimulation, a petrosal-to-peripheral ACTH ratio of ≥3:1 strongly suggests a pituitary source. (A: Ectopic sources do not create a petrosal gradient.) (B: Adrenal adenomas are ACTH-independent.) (C: Exogenous steroids suppress ACTH.) (D: An ectopic CRH source would not create a pituitary ACTH gradient on this test.) Source: Ch 0098, Diagnosis (ectopic ACTH)"
+  },
+  {
+   "q": "A 61-year-old man with a 15-cm retroperitoneal sarcoma has recurrent fasting hypoglycemia. Insulin and C-peptide levels are suppressed. Which finding supports the likely diagnosis?",
+   "options": [
+    "An IGF-II:IGF-I ratio greater than 10:1",
+    "Markedly elevated insulin levels",
+    "Positive sulfonylurea screen",
+    "Elevated growth hormone and IGF-I",
+    "Elevated proinsulin"
+   ],
+   "answer": 0,
+   "explain": "Non-islet cell tumor hypoglycemia (IGF-II) occurs with large mesenchymal tumors and suppressed insulin. An IGF-II:IGF-I ratio >10:1 is suggestive. (B: Insulin is suppressed.) (C: Insulin and C-peptide would be high with sulfonylureas.) (D: IGF-II suppresses GH and IGF-I.) (E: Not the described finding.) Source: Ch 0098, Tumor-induced hypoglycemia (IGF-II)"
+  },
+  {
+   "q": "A 45-year-old woman has bone pain, proximal weakness and fractures. Serum phosphate is very low with renal phosphate wasting; calcium and PTH are normal; 1,25-dihydroxyvitamin D is low. A small mesenchymal tumor is found in her foot. Besides resecting the tumor, which targeted therapy is approved?",
+   "options": [
+    "Denosumab",
+    "Burosumab (anti-FGF23 antibody)",
+    "Cinacalcet as first-line therapy",
+    "Zoledronate",
+    "Teriparatide"
+   ],
+   "answer": 1,
+   "explain": "Tumor-induced osteomalacia is caused by FGF23. Burosumab, an anti-FGF23 antibody, is approved. (A: Denosumab is used for hypercalcemia.) (C: Cinacalcet has helped some patients but is not the approved targeted therapy.) (D: Bisphosphonates are used for hypercalcemia.) (E: Not described.) Source: Ch 0098, Oncogenic osteomalacia"
+  },
+  {
+   "q": "A patient receiving ipilimumab develops headache and fatigue, with low ACTH and low cortisol. Which statement about this complication is correct?",
+   "options": [
+    "It usually resolves completely, so hormone replacement can be stopped within weeks",
+    "It occurs only after more than 1 year of therapy",
+    "It is linked to CTLA-4 expression in the pituitary and usually requires lifelong replacement",
+    "Routine prophylactic glucocorticoids are recommended at the start of immunotherapy",
+    "It occurs in less than 0.1% of treated patients"
+   ],
+   "answer": 2,
+   "explain": "Anti-CTLA-4 hypophysitis is linked to CTLA-4 expression in the pituitary. These endocrinopathies are generally irreversible and need lifelong replacement. (A: These deficits are generally irreversible.) (B: They can appear within weeks.) (D: Screening and prophylaxis are not routinely recommended.) (E: Incidence is about 10%.) Source: Ch 0098, Cancer immunotherapy–associated endocrinopathies"
+  },
+  {
+   "q": "A 52-year-old man with no history of cancer has his first unprovoked deep venous thrombosis in the calf. History and physical examination are unremarkable. Which additional cancer evaluation is recommended?",
+   "options": [
+    "CT of chest, abdomen and pelvis",
+    "Whole-body PET scan",
+    "Serum tumor marker panel",
+    "No additional testing beyond the careful history and examination",
+    "Upper and lower endoscopy"
+   ],
+   "answer": 3,
+   "explain": "A first episode of thrombophlebitis or PE without cancer needs only a careful history and examination. Testing asymptomatic patients is wasteful. (A: Not indicated unless the clot is refractory, in an unusual site, or migratory/recurrent.) (B: Not indicated without those features.) (C: Not indicated.) (E: Not indicated.) Source: Ch 0098, Thrombophlebitis and deep venous thrombosis — Diagnosis"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0099-paraneoplastic-neurologic-syndromes-and-autoimmune-encephalitis",
+ "name": "Paraneoplastic Neurologic Syndromes and Autoimmune Encephalitis (Harrison Ch 99)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 99: Paraneoplastic Neurologic Syndromes and Autoimmune Encephalitis.",
+ "chapter": "Oncology",
+ "flashcards": [
+  {
+   "front": "Proportion of PNDs where neurologic symptoms precede cancer diagnosis?",
+   "back": "60%"
+  },
+  {
+   "front": "Tumors with highest PND frequency?",
+   "back": "Thymoma (30–50%); SCLC and neuroblastoma (2–3%)"
+  },
+  {
+   "front": "Mechanism of PNDs with intracellular-antigen antibodies?",
+   "back": "Cytotoxic T cells → neuronal loss; poor response to therapy"
+  },
+  {
+   "front": "Mechanism of PNDs with cell-surface antibodies?",
+   "back": "Direct antibody effects on receptors; good response to immunotherapy"
+  },
+  {
+   "front": "High-risk antibody against a cell-surface antigen?",
+   "back": "Anti-Tr (DNER) — Hodgkin lymphoma"
+  },
+  {
+   "front": "Intermediate/low-risk antibodies with intracellular targets?",
+   "back": "GAD65, GFAP"
+  },
+  {
+   "front": "Proportion of CNS vs peripheral PNDs with diagnostic antibodies?",
+   "back": "CNS 60–70%; peripheral <20%"
+  },
+  {
+   "front": "Key first step in suspected CNS PND?",
+   "back": "MRI and CSF to exclude metastases/leptomeningeal disease"
+  },
+  {
+   "front": "Typical CSF in CNS PND?",
+   "back": "Mild lymphocytic pleocytosis, raised protein, ± oligoclonal bands"
+  },
+  {
+   "front": "Tumors PET may miss in PND workup?",
+   "back": "Testicular germ cell tumors, ovarian teratomas → ultrasound + MRI/CT"
+  },
+  {
+   "front": "LEMS with negative initial cancer screen?",
+   "back": "Repeat tumor screening for at least 3 years"
+  },
+  {
+   "front": "Anti-Hu syndrome and tumor?",
+   "back": "Encephalomyelitis, sensory neuronopathy — SCLC"
+  },
+  {
+   "front": "Anti-Yo syndrome and tumor?",
+   "back": "Pure cerebellar degeneration — ovary, breast"
+  },
+  {
+   "front": "Anti-Ri syndrome and tumor?",
+   "back": "Opsoclonus, cerebellar/brainstem — breast, gynecologic, SCLC"
+  },
+  {
+   "front": "Anti-CRMP5 features?",
+   "back": "Encephalomyelitis with chorea, optic neuritis, uveitis — SCLC, thymoma"
+  },
+  {
+   "front": "Anti-Ma2 syndrome and tumor?",
+   "back": "Limbic/hypothalamic/brainstem encephalitis — testicular germ cell"
+  },
+  {
+   "front": "Anti-KLHL11 syndrome and tumor?",
+   "back": "Brainstem encephalitis, ataxia, hearing loss — seminoma/teratoma"
+  },
+  {
+   "front": "Anti-amphiphysin syndrome and tumor?",
+   "back": "Stiff-person syndrome — breast, SCLC"
+  },
+  {
+   "front": "Anti-SOX1 association?",
+   "back": "LEMS ± cerebellar syndrome — SCLC"
+  },
+  {
+   "front": "Anti-VGCC association?",
+   "back": "LEMS, cerebellar degeneration — SCLC"
+  },
+  {
+   "front": "Anti-GABA-B receptor encephalitis?",
+   "back": "Limbic encephalitis with early seizures — SCLC (~50%)"
+  },
+  {
+   "front": "Anti-AMPAR encephalitis?",
+   "back": "Middle-aged women, relapsing limbic encephalitis — lung, breast, thymus (70% tumor)"
+  },
+  {
+   "front": "Anti-mGluR5 encephalitis tumor?",
+   "back": "Hodgkin lymphoma"
+  },
+  {
+   "front": "Anti-NMDAR encephalitis typical patient?",
+   "back": "Young women and children"
+  },
+  {
+   "front": "Anti-NMDAR encephalitis course?",
+   "back": "Viral prodrome → psychiatric symptoms, insomnia, seizures, orofacial dyskinesias, autonomic instability, hypoventilation"
+  },
+  {
+   "front": "Anti-NMDAR MRI?",
+   "back": "Normal in ~65%"
+  },
+  {
+   "front": "Anti-NMDAR misdiagnoses?",
+   "back": "Primary psychosis, viral encephalitis, neuroleptic malignant syndrome"
+  },
+  {
+   "front": "Anti-NMDAR tumor association?",
+   "back": "Ovarian teratoma in 46% of females ≥12 (<7% of girls <12)"
+  },
+  {
+   "front": "Anti-NMDAR first-line treatment?",
+   "back": "Tumor removal + steroids, IVIg, or plasma exchange"
+  },
+  {
+   "front": "Anti-NMDAR second-line treatment?",
+   "back": "Rituximab, cyclophosphamide"
+  },
+  {
+   "front": "Anti-NMDAR outcome?",
+   "back": "85–90% substantial improvement or recovery (slow)"
+  },
+  {
+   "front": "Autoimmune encephalitis after HSV encephalitis?",
+   "back": "~25%; NMDAR antibodies; choreoathetosis in children"
+  },
+  {
+   "front": "Anti-LGI1 encephalitis features?",
+   "back": "Age >50, male; limbic encephalitis, hyponatremia, faciobrachial dystonic seizures"
+  },
+  {
+   "front": "Faciobrachial dystonic seizures?",
+   "back": "Brief unilateral arm/face contractions many times daily — anti-LGI1"
+  },
+  {
+   "front": "Anti-Caspr2 and Morvan syndrome?",
+   "back": "Encephalitis + insomnia + dysautonomia + neuromyotonia; thymoma (~50% in Morvan)"
+  },
+  {
+   "front": "Anti-GABA-A receptor encephalitis?",
+   "back": "Refractory seizures/status epilepticus; multifocal cortical FLAIR lesions; some thymoma"
+  },
+  {
+   "front": "Anti-DPPX encephalitis?",
+   "back": "Diarrhea/weight loss then hyperekplexia, tremor, myoclonus"
+  },
+  {
+   "front": "Anti-glycine receptor syndrome?",
+   "back": "PERM (progressive encephalomyelitis with rigidity and myoclonus) or stiff-person"
+  },
+  {
+   "front": "Anti-IgLON5 disease?",
+   "back": "REM/NREM parasomnia, obstructive sleep apnea, stridor; HLA-DRB1*10:01; poor response"
+  },
+  {
+   "front": "MOG antibody syndromes?",
+   "back": "Children/young adults: optic neuritis, myelitis, ADEM; no tumor"
+  },
+  {
+   "front": "Paraneoplastic cerebellar degeneration presentation?",
+   "back": "Prodrome then rapid dysarthria, ataxia, downbeat nystagmus; Purkinje cell loss"
+  },
+  {
+   "front": "Tumors in paraneoplastic cerebellar degeneration?",
+   "back": "SCLC, breast, ovary, Hodgkin"
+  },
+  {
+   "front": "Non-paraneoplastic GAD65 ataxia?",
+   "back": "Women ~60; type 1 diabetes/autoimmunity in 80%; poor response"
+  },
+  {
+   "front": "Opsoclonus definition?",
+   "back": "Involuntary chaotic saccades in all directions"
+  },
+  {
+   "front": "Opsoclonus-myoclonus tumors in adults vs children?",
+   "back": "Adults: lung, breast; children: neuroblastoma (≥50%)"
+  },
+  {
+   "front": "Stiff-person syndrome features?",
+   "back": "Axial/leg rigidity, stimulus-triggered painful spasms; continuous motor unit activity"
+  },
+  {
+   "front": "Paraneoplastic vs idiopathic stiff-person antibodies?",
+   "back": "Amphiphysin → paraneoplastic; GAD65 → mostly non-paraneoplastic"
+  },
+  {
+   "front": "Symptomatic stiff-person treatment?",
+   "back": "GABA-ergic drugs: diazepam, baclofen (± valproate, tiagabine, vigabatrin)"
+  },
+  {
+   "front": "Sensory neuronopathy electrophysiology?",
+   "back": "Absent sensory potentials, normal motor conduction"
+  },
+  {
+   "front": "Paraneoplastic myelitis antibodies?",
+   "back": "CRMP5, amphiphysin (breast, lung)"
+  },
+  {
+   "front": "Paraneoplastic autonomic neuropathy complications?",
+   "back": "GI pseudo-obstruction, arrhythmia, orthostatic hypotension"
+  },
+  {
+   "front": "Neuromyotonia (Isaacs) treatment?",
+   "back": "Phenytoin, carbamazepine, plasma exchange"
+  },
+  {
+   "front": "Paraneoplastic nerve/muscle vasculitis?",
+   "back": "Elderly men, painful asymmetric neuropathy, high ESR; SCLC/lymphoma; steroids + cyclophosphamide"
+  },
+  {
+   "front": "Necrotizing myopathy antibodies most linked to cancer?",
+   "back": "Anti-HMGCR and seronegative (vs anti-SRP)"
+  },
+  {
+   "front": "Cancer-associated retinopathy?",
+   "back": "Photosensitivity, color loss, ring scotoma, night blindness; SCLC; recoverin antibodies"
+  },
+  {
+   "front": "Melanoma-associated retinopathy?",
+   "back": "Night blindness + shimmering photopsias; reduced ERG b-wave"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 64-year-old smoker develops painful, asymmetric sensory loss in all modalities with absent reflexes, followed by confusion and memory loss. Serum anti-Hu (ANNA1) antibodies are positive. Which tumor is most likely?",
+   "options": [
+    "Small-cell lung cancer",
+    "Ovarian cancer",
+    "Hodgkin lymphoma",
+    "Testicular germ cell tumor",
+    "Thymoma"
+   ],
+   "answer": 0,
+   "explain": "Anti-Hu is associated with encephalomyelitis and sensory neuronopathy in SCLC. (B: Ovarian cancer is associated with anti-Yo.) (C: Hodgkin lymphoma is associated with anti-Tr and mGluR5.) (D: Testicular tumors are associated with anti-Ma2 and KLHL11.) (E: Thymoma is associated with Caspr2, AChR and CRMP5.) Source: Ch 0099, Table 99-2; Sensory neuronopathy"
+  },
+  {
+   "q": "A 58-year-old woman develops dizziness and nausea, followed within weeks by severe dysarthria, gait and limb ataxia, and downbeat nystagmus. MRI is normal, and anti-Yo (PCA1) antibodies are positive. Which tumors should be sought?",
+   "options": [
+    "Small-cell lung cancer and thymoma",
+    "Ovarian and breast cancer",
+    "Testicular germ cell tumor",
+    "Neuroblastoma",
+    "Renal cell carcinoma"
+   ],
+   "answer": 1,
+   "explain": "Anti-Yo in breast or gynecologic cancer typically causes prominent or pure cerebellar degeneration. (A: SCLC is associated with anti-Hu, VGCC and SOX1; thymoma with Caspr2 and AChR.) (C: Associated with anti-Ma2.) (D: Neuroblastoma causes opsoclonus-myoclonus in children.) (E: Not an anti-Yo association.) Source: Ch 0099, Paraneoplastic cerebellar degeneration"
+  },
+  {
+   "q": "A 22-year-old woman develops a flu-like illness, then psychosis, insomnia, seizures, orofacial dyskinesias and autonomic instability. CSF NMDA receptor antibodies are positive and brain MRI is normal. Which study is most important to look for an associated tumor?",
+   "options": [
+    "Mammography",
+    "Testicular ultrasound",
+    "Pelvic or transvaginal ultrasound and MRI for an ovarian teratoma",
+    "Bone marrow biopsy",
+    "Chest CT for small-cell lung cancer"
+   ],
+   "answer": 2,
+   "explain": "46% of females aged 12 or older with anti-NMDAR encephalitis have ovarian teratomas. Ultrasound and MRI can find teratomas missed by PET. (A: Breast cancer occurs in some patients over 45, not as the main association in a young woman.) (B: Tumors are rare in young males, and she is female.) (D: Not indicated.) (E: SCLC is associated with GABA-B R and Hu, not NMDAR in young women.) Source: Ch 0099, Anti-NMDAR encephalitis; Diagnostic approach"
+  },
+  {
+   "q": "Why do paraneoplastic syndromes associated with antibodies against intracellular antigens (e.g., anti-Hu) usually respond poorly to IVIg and plasma exchange?",
+   "options": [
+    "The antibodies are IgM and are not removed by plasma exchange",
+    "The tumors are always unresectable",
+    "The antibodies directly block surface receptors irreversibly",
+    "Neuronal damage is mediated mainly by cytotoxic T cells",
+    "These syndromes are caused by viral infection"
+   ],
+   "answer": 3,
+   "explain": "With intracellular antigens, cytotoxic CD8+ T cells in contact with neurons cause neuronal loss. Removing antibodies does not help, so treatment focuses on the tumor and T-cell immunity. (A: Not the explanation given.) (B: Prompt tumor treatment is possible and improves outcome.) (C: Direct receptor effects characterize cell-surface antibodies, which respond better.) (E: These are tumor-triggered autoimmune disorders.) Source: Ch 0099, Pathogenesis"
+  },
+  {
+   "q": "An 18-month-old child develops chaotic multidirectional eye movements, myoclonus, ataxia and irritability. Which underlying tumor is found in at least half of such children?",
+   "options": [
+    "Medulloblastoma",
+    "Wilms tumor",
+    "Hepatoblastoma",
+    "Retinoblastoma",
+    "Neuroblastoma"
+   ],
+   "answer": 4,
+   "explain": "At least 50% of children with opsoclonus-myoclonus have an underlying neuroblastoma. (A: Not the associated tumor.) (B: Not the associated tumor.) (C: Not the associated tumor.) (D: Not the associated tumor.) Source: Ch 0099, Paraneoplastic opsoclonus-myoclonus syndrome"
+  },
+  {
+   "q": "A 67-year-old man has many brief daily episodes of contraction of his left arm and face, followed weeks later by short-term memory loss. Serum sodium is 126 mEq/L. Which antibody is most likely?",
+   "options": [
+    "Anti-LGI1",
+    "Anti-NMDAR",
+    "Anti-GAD65",
+    "Anti-Hu",
+    "Anti-IgLON5"
+   ],
+   "answer": 0,
+   "explain": "LGI1 encephalitis affects people over 50 (mostly men), with limbic encephalitis and hyponatremia. It is often preceded by faciobrachial dystonic seizures. (B: NMDAR encephalitis affects young women and children, with psychiatric symptoms and dyskinesias.) (C: GAD65 causes stiff-person syndrome, ataxia and epilepsy.) (D: Hu causes encephalomyelitis and sensory neuronopathy with SCLC.) (E: IgLON5 causes parasomnia and sleep apnea.) Source: Ch 0099, Encephalitis with LGI1 antibodies"
+  },
+  {
+   "q": "A 32-year-old man develops limbic and hypothalamic encephalitis with hypersomnia and cataplexy. Anti-Ma2 antibodies are positive. Which tumor is most likely?",
+   "options": [
+    "Small-cell lung cancer",
+    "Testicular germ cell tumor",
+    "Ovarian teratoma",
+    "Hodgkin lymphoma",
+    "Thymoma"
+   ],
+   "answer": 1,
+   "explain": "Anti-Ma2 encephalitis (limbic, hypothalamic, brainstem) is associated with testicular germ cell tumors. ~30% respond to tumor treatment plus immunotherapy. (A: SCLC is associated with Hu.) (C: Associated with NMDAR.) (D: Associated with Tr and mGluR5.) (E: Associated with Caspr2 and AChR.) Source: Ch 0099, Table 99-2; Encephalomyelitis"
+  },
+  {
+   "q": "A 61-year-old woman has progressive stiffness of the trunk and legs with painful spasms triggered by sudden noises. EMG shows continuous motor unit activity, and anti-amphiphysin antibodies are positive. Which tumors are most associated?",
+   "options": [
+    "Thymoma and Hodgkin lymphoma",
+    "Ovarian teratoma",
+    "Breast cancer and small-cell lung cancer",
+    "Testicular seminoma",
+    "Melanoma"
+   ],
+   "answer": 2,
+   "explain": "Amphiphysin antibodies usually indicate paraneoplastic stiff-person syndrome related to breast cancer and SCLC. (A: Not the amphiphysin association.) (B: Associated with NMDAR.) (D: Associated with Ma2 and KLHL11.) (E: Melanoma causes melanoma-associated retinopathy.) Source: Ch 0099, Paraneoplastic stiff-person syndrome"
+  },
+  {
+   "q": "A 19-year-old woman has anti-NMDAR encephalitis. An ovarian teratoma is found and removed. Which immunotherapy is appropriate first line?",
+   "options": [
+    "No immunotherapy, since tumor removal is sufficient",
+    "Rituximab only after 6 months of observation",
+    "Cyclophosphamide alone as initial therapy",
+    "Glucocorticoids, IVIg, or plasma exchange",
+    "Antipsychotics alone"
+   ],
+   "answer": 3,
+   "explain": "Treatment is tumor removal plus first-line immunotherapy (steroids, IVIg or plasma exchange), escalating to rituximab or cyclophosphamide if there is no response. (A: Immunotherapy plus tumor removal improves outcome.) (B: Delaying treatment worsens outcome; prompt treatment is key.) (C: Cyclophosphamide is second line.) (E: Not disease-directed therapy.) Source: Ch 0099, Anti-NMDAR encephalitis"
+  },
+  {
+   "q": "A 66-year-old smoker is diagnosed with Lambert-Eaton myasthenic syndrome. CT of the chest and abdomen and body PET show no tumor. What is the recommended next step?",
+   "options": [
+    "No further cancer evaluation",
+    "Exploratory thoracotomy",
+    "Empiric chemotherapy for SCLC",
+    "Bronchoscopy with blind biopsies",
+    "Periodic tumor screening for at least 3 years"
+   ],
+   "answer": 4,
+   "explain": "Because LEMS is frequently associated with SCLC, a negative initial CT or PET should be followed by periodic tumor screening for at least 3 years. (A: The strong SCLC association warrants continued screening.) (B: Not indicated without a lesion.) (C: Not indicated without a diagnosis.) (D: Not indicated.) Source: Ch 0099, PND of nerve and muscle"
+  },
+  {
+   "q": "A 6-year-old boy recovers from herpes simplex encephalitis treated with acyclovir. Three weeks later he develops new choreoathetosis and behavioral change. HSV PCR in the CSF is now negative. What is the most likely explanation?",
+   "options": [
+    "Autoimmune encephalitis with new NMDAR antibodies",
+    "Acyclovir-resistant HSV relapse",
+    "Paraneoplastic anti-Hu encephalomyelitis",
+    "Medulloblastoma",
+    "Acyclovir neurotoxicity"
+   ],
+   "answer": 0,
+   "explain": "About 25% of HSV encephalitis patients develop autoimmune encephalitis weeks later, with new NMDAR antibodies. Children typically present with choreoathetosis. (B: The viral infection has resolved and PCR is negative.) (C: Hu is a paraneoplastic SCLC antibody.) (D: Not consistent with this presentation.) (E: Not the described mechanism.) Source: Ch 0099, Encephalitides with intermediate- or low-risk antibodies"
+  },
+  {
+   "q": "A 63-year-old smoker presents with limbic encephalitis and early, prominent seizures. Which antibody is most likely, and which tumor is it associated with?",
+   "options": [
+    "Anti-LGI1; thymoma",
+    "Anti-GABA-B receptor; small-cell lung cancer",
+    "Anti-NMDAR; ovarian teratoma",
+    "Anti-Caspr2; thymoma",
+    "Anti-IgLON5; no tumor"
+   ],
+   "answer": 1,
+   "explain": "GABA-B receptor encephalitis presents with limbic encephalitis and seizures, and 50% of patients have SCLC or a lung neuroendocrine tumor. (A: LGI1 presents with hyponatremia and faciobrachial dystonic seizures, and thymoma is rare.) (C: NMDAR affects young women.) (D: Caspr2 causes Morvan syndrome.) (E: IgLON5 causes a sleep disorder.) Source: Ch 0099, Table 99-3"
+  },
+  {
+   "q": "A 29-year-old man develops a rapidly progressive cerebellar syndrome. Anti-Tr (DNER) antibodies are positive. Which tumor should be sought?",
+   "options": [
+    "Small-cell lung cancer",
+    "Ovarian cancer",
+    "Hodgkin lymphoma",
+    "Testicular germ cell tumor",
+    "Breast cancer"
+   ],
+   "answer": 2,
+   "explain": "Anti-Tr (DNER), the cell-surface high-risk antibody, causes cerebellar degeneration with Hodgkin lymphoma and responds better to immunotherapy. (A: SCLC is associated with Hu, SOX1 and VGCC.) (B: Ovarian cancer is associated with Yo.) (D: Associated with Ma2.) (E: Breast cancer is associated with Yo, Ri and amphiphysin.) Source: Ch 0099, Table 99-2; Paraneoplastic cerebellar degeneration"
+  },
+  {
+   "q": "A 58-year-old man has confusion, hallucinations, severe insomnia, dysautonomia, and muscle twitching with myokymic discharges on EMG (Morvan syndrome). Anti-Caspr2 antibodies are positive. Which tumor is most strongly associated?",
+   "options": [
+    "Small-cell lung cancer",
+    "Hodgkin lymphoma",
+    "Ovarian teratoma",
+    "Thymoma",
+    "Neuroblastoma"
+   ],
+   "answer": 3,
+   "explain": "About 20% of Caspr2 syndromes involve thymoma, rising to ~50% in Morvan syndrome. (A: Not the main Caspr2 association.) (B: Associated with Tr and mGluR5.) (C: Associated with NMDAR.) (E: Associated with opsoclonus-myoclonus in children.) Source: Ch 0099, Encephalitis with Caspr2 antibodies"
+  }
+ ]
+},
+{
  "id": "harrison-ch0102-iron-deficiency-and-other-hypoproliferative-anemias",
  "name": "Iron Deficiency and Other Hypoproliferative Anemias (Harrison Ch 102)",
  "blurb": "Step 2 CK review of Harrison's 22e Chapter 102: Iron Deficiency and Other Hypoproliferative Anemias.",
@@ -28155,6 +28971,830 @@ const HARRISON_TOPICS = [
    ],
    "answer": 3,
    "explain": "Atypical (familial) HUS from complement dysregulation (e.g., CFH) is treated with eculizumab, which has largely replaced plasma exchange. It may be stopped after 3–6 months of full remission. (A: Splenectomy doesn't treat complement-driven HUS.) (B: This isn't autoimmune hemolysis.) (C: Shiga toxin is absent and antibiotics don't treat aHUS.) (E: Iron doesn't treat aHUS.) Source: Ch 0105, Familial (Atypical) Hemolytic-Uremic Syndrome"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0107-bone-marrow-failure-syndromes-including-aplastic-anemia-and-myelodysplasia",
+ "name": "Bone Marrow Failure Syndromes Including Aplastic Anemia and Myelodysplasia (Harrison Ch 107)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 107: Bone Marrow Failure Syndromes Including Aplastic Anemia and Myelodysplasia.",
+ "chapter": "Hematology",
+ "flashcards": [
+  {
+   "front": "Aplastic anemia definition?",
+   "back": "Pancytopenia + hypocellular (fatty) marrow"
+  },
+  {
+   "front": "Main mechanism of acquired aplastic anemia?",
+   "back": "Immune (cytotoxic T-cell, IFN-γ/Fas) destruction of stem cells"
+  },
+  {
+   "front": "Age distribution of aplastic anemia?",
+   "back": "Biphasic: teens–20s and older adults; men = women"
+  },
+  {
+   "front": "Causes of pancytopenia with hypocellular marrow?",
+   "back": "Aplastic anemia, hypoplastic MDS, constitutional syndromes, copper deficiency, rare leukemia/lymphoma"
+  },
+  {
+   "front": "Chemical classically causing aplastic anemia and leukemia?",
+   "back": "Benzene"
+  },
+  {
+   "front": "Drugs with idiosyncratic aplastic anemia?",
+   "back": "Chloramphenicol, NSAIDs, sulfonamides, antithyroid drugs, carbamazepine/felbamate, gold"
+  },
+  {
+   "front": "Posthepatitis aplastic anemia?",
+   "back": "Young men 1–2 mo after seronegative (non-A/B/C) hepatitis; very severe"
+  },
+  {
+   "front": "PNH and aplastic anemia relationship?",
+   "back": "PNH clones in ≥½ of AA patients; each can evolve into the other"
+  },
+  {
+   "front": "Fanconi anemia features?",
+   "back": "AR; short stature, café-au-lait, thumb/radius & GU anomalies, pancytopenia, cancer risk"
+  },
+  {
+   "front": "Fanconi anemia diagnostic test?",
+   "back": "Chromosome breakage with diepoxybutane or mitomycin C"
+  },
+  {
+   "front": "Dyskeratosis congenita triad?",
+   "back": "Leukoplakia, dystrophic nails, reticular hyperpigmentation (+ aplastic anemia)"
+  },
+  {
+   "front": "Telomere biology disorder clues in adults?",
+   "back": "Early graying, pulmonary fibrosis, cirrhosis, moderate macrocytic AA"
+  },
+  {
+   "front": "Shwachman-Diamond syndrome?",
+   "back": "SBDS ribosomopathy: neutropenia + pancreatic insufficiency"
+  },
+  {
+   "front": "GATA2 deficiency clues?",
+   "back": "Warts, mycobacterial/fungal infections; absent monocytes, B and NK cells"
+  },
+  {
+   "front": "Most common early symptom of aplastic anemia?",
+   "back": "Bleeding (bruising, gum/nose bleeds, menorrhagia, petechiae)"
+  },
+  {
+   "front": "Exam findings atypical of aplastic anemia?",
+   "back": "Lymphadenopathy, splenomegaly"
+  },
+  {
+   "front": "Blood smear in aplastic anemia?",
+   "back": "Macrocytosis, few/absent reticulocytes, few platelets and granulocytes"
+  },
+  {
+   "front": "Marrow biopsy in aplastic anemia?",
+   "back": "<25% cellularity, mostly fat; megakaryocytes absent; normal residual morphology"
+  },
+  {
+   "front": "Severe aplastic anemia criteria?",
+   "back": "2 of 3: ANC <500, platelets <20,000, corrected retic <1%"
+  },
+  {
+   "front": "Predictors of response to immunosuppression in AA?",
+   "back": "Retic >25,000/µL, lymphocytes >1000/µL, PNH clone"
+  },
+  {
+   "front": "Glucocorticoids in aplastic anemia?",
+   "back": "Not useful as primary therapy (fungal risk)"
+  },
+  {
+   "front": "First-line therapy for young AA patient with matched sibling?",
+   "back": "Allogeneic HSCT (~90% survival in children)"
+  },
+  {
+   "front": "Transfusion caution in AA transplant candidates?",
+   "back": "Avoid family-member blood (sensitization); leukoreduce"
+  },
+  {
+   "front": "Standard immunosuppression for aplastic anemia?",
+   "back": "Horse ATG + cyclosporine + eltrombopag (70–80% response)"
+  },
+  {
+   "front": "Horse vs rabbit ATG in AA?",
+   "back": "Horse more effective (rabbit depletes Tregs)"
+  },
+  {
+   "front": "ATG reaction ~10 days after?",
+   "back": "Serum sickness (rash, arthralgia, flu-like); give methylprednisolone"
+  },
+  {
+   "front": "Eltrombopag main toxicity?",
+   "back": "Hepatotoxicity"
+  },
+  {
+   "front": "Late complication after immunosuppression for AA?",
+   "back": "Relapse; clonal evolution to MDS/AML (~10–15%); PNH hemolysis"
+  },
+  {
+   "front": "Transplant vs immunosuppression in adult AA with sibling donor?",
+   "back": "Older → IST; profound neutropenia → transplant"
+  },
+  {
+   "front": "Fever in neutropenic AA?",
+   "back": "Immediate empiric IV broad-spectrum antibiotics"
+  },
+  {
+   "front": "Persistent fever despite antibiotics in AA?",
+   "back": "Fungal infection (Candida, Aspergillus)"
+  },
+  {
+   "front": "Prophylactic platelet threshold in AA?",
+   "back": "Keep >10,000/µL"
+  },
+  {
+   "front": "RBC transfusion threshold in marrow failure?",
+   "back": "Hb 70 g/L (90 with cardiopulmonary disease)"
+  },
+  {
+   "front": "When to start iron chelation in transfusion dependence?",
+   "back": "~50th transfusion (deferoxamine, deferasirox)"
+  },
+  {
+   "front": "EPO/G-CSF in aplastic anemia?",
+   "back": "Not effective"
+  },
+  {
+   "front": "Pure red cell aplasia definition?",
+   "back": "Anemia, reticulocytopenia, absent marrow erythroid precursors"
+  },
+  {
+   "front": "Acquired PRCA associations?",
+   "back": "Thymoma, LGL leukemia, CLL, 5q− MDS, SLE, drugs, anti-EPO antibodies, B19"
+  },
+  {
+   "front": "Diamond-Blackfan anemia?",
+   "back": "Congenital PRCA; ribosomal protein genes; steroid-responsive"
+  },
+  {
+   "front": "Parvovirus B19 marrow finding and receptor?",
+   "back": "Giant pronormoblasts; P antigen"
+  },
+  {
+   "front": "Diagnosis and treatment of persistent B19 in immunodeficiency?",
+   "back": "Viral DNA in blood (antibodies absent); IVIG"
+  },
+  {
+   "front": "MDS definition?",
+   "back": "Clonal stem cell disorder: cytopenias, dysplasia, risk of AML"
+  },
+  {
+   "front": "MDS vs AML blast cutoff (WHO)?",
+   "back": "≥20% marrow blasts = AML"
+  },
+  {
+   "front": "Therapy-related MDS latency?",
+   "back": "Alkylators/radiation 5–7 yr; topoisomerase II inhibitors ~2 yr (11q23)"
+  },
+  {
+   "front": "MDS before age 40?",
+   "back": "Likely constitutional → germline testing"
+  },
+  {
+   "front": "MDS mutation with ring sideroblasts and good prognosis?",
+   "back": "SF3B1"
+  },
+  {
+   "front": "MDS mutations with poor prognosis?",
+   "back": "TP53, EZH2, RUNX1, ASXL1"
+  },
+  {
+   "front": "MDS with inflammatory disease (Sweet syndrome)?",
+   "back": "Consider VEXAS (somatic UBA1; vacuolated precursors)"
+  },
+  {
+   "front": "MDS differentials to exclude?",
+   "back": "B12/folate, copper deficiency, B6 (ring sideroblasts), drugs, viral infection"
+  },
+  {
+   "front": "Main cause of death in MDS?",
+   "back": "Pancytopenia complications (not leukemia)"
+  },
+  {
+   "front": "Only cure for MDS?",
+   "back": "Allogeneic HSCT"
+  },
+  {
+   "front": "Hypomethylating agents in MDS?",
+   "back": "Azacitidine (improves survival), decitabine; ≥4 cycles; myelosuppression"
+  },
+  {
+   "front": "Lenalidomide indication and toxicities in MDS?",
+   "back": "5q− MDS; myelosuppression, DVT/PE"
+  },
+  {
+   "front": "Who responds to immunosuppression in MDS?",
+   "back": "Younger (<60), lower risk, hypocellular marrow"
+  },
+  {
+   "front": "EPO in MDS best candidates?",
+   "back": "Low serum EPO and low transfusion needs"
+  },
+  {
+   "front": "Luspatercept indication?",
+   "back": "Anemia in low-risk MDS, esp. SF3B1-mutant"
+  },
+  {
+   "front": "Myelophthisis causes?",
+   "back": "Marrow metastases (breast, lung, prostate), TB/MAC, fungi, Gaucher, radiation"
+  },
+  {
+   "front": "Leukoerythroblastic smear?",
+   "back": "Nucleated RBCs, teardrop cells, immature myeloid cells"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 19-year-old man has severe pancytopenia. Marrow biopsy shows <10% cellularity with mostly fat, and cytogenetics are normal. His 22-year-old brother is a full HLA match. What is the preferred definitive treatment?",
+   "options": [
+    "Allogeneic hematopoietic stem cell transplant from his brother",
+    "High-dose glucocorticoids",
+    "G-CSF plus erythropoietin",
+    "Androgen therapy",
+    "Observation for spontaneous recovery"
+   ],
+   "answer": 0,
+   "explain": "HSCT is first choice for a young patient with a fully matched sibling. Long-term survival in young patients is ~90%. (B: Glucocorticoids have no value as primary therapy and increase fungal infection risk.) (C: Hematopoietic growth factors are not effective in aplastic anemia.) (D: Androgens are reserved for moderate disease, especially telomere defects.) (E: Spontaneous recovery from severe aplasia is rare, and untreated disease is rapidly fatal.) Source: Ch 0107, Treatment: aplastic anemia — HSCT"
+  },
+  {
+   "q": "A 58-year-old woman with severe acquired aplastic anemia has no matched sibling. Which first-line treatment is standard?",
+   "options": [
+    "Rabbit ATG alone",
+    "Prednisone plus G-CSF",
+    "Horse ATG, cyclosporine, and eltrombopag",
+    "Azacitidine",
+    "Lenalidomide"
+   ],
+   "answer": 2,
+   "explain": "Triple therapy with horse ATG, cyclosporine and eltrombopag is the FDA-approved standard, with ~70–80% hematologic response. (A: Rabbit ATG is much less effective than horse ATG.) (B: Glucocorticoids and growth factors are ineffective.) (D: Azacitidine is for MDS.) (E: Lenalidomide is for 5q− MDS.) Source: Ch 0107, Immunosuppression with eltrombopag"
+  },
+  {
+   "q": "A 7-year-old boy has progressive pancytopenia, short stature, café-au-lait spots, and an absent thumb. Which test confirms the most likely diagnosis?",
+   "options": [
+    "Flow cytometry for GPI-anchored proteins",
+    "Telomere length measurement",
+    "Serum copper level",
+    "Chromosome breakage testing with diepoxybutane or mitomycin C",
+    "Parvovirus B19 PCR"
+   ],
+   "answer": 3,
+   "explain": "Fanconi anemia (short stature, café-au-lait spots, thumb and radius anomalies) is confirmed by chromosome breakage after exposure to diepoxybutane or mitomycin C. (A: Tests for PNH.) (B: Tests for telomere biology disorders.) (C: Copper deficiency does not explain the congenital anomalies.) (E: Parvovirus causes PRCA.) Source: Ch 0107, Constitutional syndromes; Ancillary studies"
+  },
+  {
+   "q": "A 42-year-old man has moderate pancytopenia with macrocytosis and a hypocellular marrow. He has had gray hair since his 20s, and his father died of pulmonary fibrosis. Which disorder is most likely?",
+   "options": [
+    "Shwachman-Diamond syndrome",
+    "Paroxysmal nocturnal hemoglobinuria",
+    "Hairy cell leukemia",
+    "Fanconi anemia",
+    "A telomere biology disorder (e.g., TERT or TERC mutation)"
+   ],
+   "answer": 4,
+   "explain": "Early graying, a family history of pulmonary fibrosis, and moderate macrocytic marrow failure in an adult point to a telomere biology disorder. (A: Shwachman-Diamond presents early in life with neutropenia and pancreatic insufficiency.) (B: PNH is diagnosed by flow cytometry and is not linked to graying or fibrosis.) (C: Hairy cell leukemia gives a cellular marrow, often with splenomegaly.) (D: Fanconi anemia usually presents in childhood with physical anomalies.) Source: Ch 0107, Constitutional syndromes"
+  },
+  {
+   "q": "A 30-year-old woman has pancytopenia. Which examination finding argues most strongly against aplastic anemia?",
+   "options": [
+    "Petechiae",
+    "Splenomegaly",
+    "Pallor",
+    "Retinal hemorrhages",
+    "Ecchymoses"
+   ],
+   "answer": 1,
+   "explain": "Lymphadenopathy and splenomegaly are highly atypical of aplastic anemia and suggest another cause of pancytopenia. (A: Typical of aplastic anemia.) (C: Typical of aplastic anemia.) (D: Can occur in aplastic anemia.) (E: Typical of aplastic anemia.) Source: Ch 0107, Physical examination"
+  },
+  {
+   "q": "A 17-year-old boy develops severe pancytopenia 6 weeks after recovering from acute hepatitis. Which feature is typical of this posthepatitis aplastic anemia?",
+   "options": [
+    "The hepatitis is seronegative for known hepatitis viruses",
+    "It is usually caused by hepatitis B",
+    "It is usually caused by hepatitis C",
+    "It mostly affects older women",
+    "The pancytopenia is usually mild"
+   ],
+   "answer": 0,
+   "explain": "Posthepatitis marrow failure (~5% of cases) follows seronegative (non-A, non-B, non-C) hepatitis, usually in young men 1–2 months later. (B: The hepatitis is seronegative.) (C: The hepatitis is seronegative.) (D: It is typically seen in young men.) (E: The pancytopenia is very severe.) Source: Ch 0107, Etiology — Hepatitis"
+  },
+  {
+   "q": "A patient with severe aplastic anemia is awaiting definitive therapy and is not bleeding. Above what level should prophylactic platelet transfusions maintain the count?",
+   "options": [
+    "1000/µL",
+    "2000/µL",
+    "10,000/µL",
+    "50,000/µL",
+    "100,000/µL"
+   ],
+   "answer": 2,
+   "explain": "The goal of prophylactic platelet transfusion is >10,000/µL. Gut oozing rises sharply below 5000/µL. (A: Too low.) (B: Too low.) (D: Higher than the prophylactic target.) (E: Higher than the prophylactic target.) Source: Ch 0107, Supportive care"
+  },
+  {
+   "q": "A patient with severe aplastic anemia (ANC 150/µL) develops a fever of 39°C. What is the most appropriate immediate action?",
+   "options": [
+    "Obtain cultures and wait for results before treating",
+    "Start oral fluoroquinolone and see in clinic in 3 days",
+    "Start high-dose glucocorticoids",
+    "Start empiric parenteral broad-spectrum antibiotics immediately",
+    "Start G-CSF alone"
+   ],
+   "answer": 3,
+   "explain": "Infection with severe neutropenia must be treated promptly with empiric parenteral broad-spectrum antibiotics, without waiting for cultures. (A: Therapy must not await culture results.) (B: Inadequate for febrile severe neutropenia.) (C: Glucocorticoids increase fungal risk and do not treat infection.) (E: G-CSF is not effective in aplastic anemia.) Source: Ch 0107, Supportive care"
+  },
+  {
+   "q": "A 35-year-old man with advanced HIV has severe anemia with reticulocytopenia. His marrow shows absent erythroid precursors and giant pronormoblasts. Parvovirus B19 IgM and IgG are negative. What is the best next step?",
+   "options": [
+    "Treat with erythropoietin",
+    "Measure parvovirus B19 DNA in blood and, if positive, give IVIG",
+    "Start horse ATG and cyclosporine",
+    "Proceed to stem cell transplant",
+    "Prescribe lenalidomide"
+   ],
+   "answer": 1,
+   "explain": "Persistent B19 infection in immunodeficiency causes PRCA with giant pronormoblasts. Diagnosis needs viral DNA because antibodies are often absent, and almost all patients respond to IVIG. (A: Does not address the viral cause.) (C: Immunosuppression is for immune PRCA, not viral infection.) (D: Not indicated for a treatable infection.) (E: Lenalidomide is for 5q− MDS.) Source: Ch 0107, Persistent parvovirus B19 infection; Treatment: PRCA"
+  },
+  {
+   "q": "A 74-year-old woman has transfusion-dependent macrocytic anemia. Marrow shows <5% blasts, hypolobated megakaryocytes, and an isolated 5q deletion. Which therapy is most likely to produce transfusion independence and cytogenetic remission?",
+   "options": [
+    "Decitabine",
+    "Horse ATG",
+    "G-CSF",
+    "Eltrombopag",
+    "Lenalidomide"
+   ],
+   "answer": 4,
+   "explain": "Lenalidomide reverses anemia in 5q− MDS, often with transfusion independence and normal cytogenetics. (A: Hypomethylating agents are mainly used for high-risk MDS.) (B: ATG suits younger, hypocellular, lower-risk MDS.) (C: G-CSF alone does not improve survival and does not fix the anemia.) (D: TPO mimetics target platelets.) Source: Ch 0107, Treatment: myelodysplasia"
+  },
+  {
+   "q": "A 70-year-old man has transfusion-dependent anemia from lower-risk MDS with an SF3B1 mutation and ring sideroblasts. He has not responded to erythropoietin. Which agent is approved for this setting?",
+   "options": [
+    "Luspatercept",
+    "Romiplostim",
+    "Alemtuzumab",
+    "Venetoclax",
+    "Rabbit ATG"
+   ],
+   "answer": 0,
+   "explain": "Luspatercept is FDA-approved for anemia in low-risk MDS, particularly SF3B1-mutant disease. (B: Romiplostim raises platelets, not hemoglobin.) (C: Alemtuzumab is an immunosuppressive option for younger, favorable-risk patients.) (D: Venetoclax remains investigational in MDS.) (E: Rabbit ATG is not the approved agent here.) Source: Ch 0107, Treatment: myelodysplasia"
+  },
+  {
+   "q": "A 78-year-old man with high-risk MDS (excess blasts, complex karyotype) is not a transplant candidate. Which therapy improves survival compared with supportive care?",
+   "options": [
+    "G-CSF alone",
+    "Eltrombopag",
+    "Azacitidine",
+    "Intensive AML-type induction chemotherapy",
+    "Pyridoxine"
+   ],
+   "answer": 2,
+   "explain": "Azacitidine improves blood counts and survival compared with best supportive care. Hypomethylating agents are used in high-risk patients who cannot have a transplant. (A: G-CSF alone failed to improve survival.) (B: TPO agonists may increase leukemic progression in high-risk MDS.) (D: Cytotoxic chemotherapy is poorly tolerated, toxic and gives brief remissions.) (E: Pyridoxine is a diagnostic trial for B6-responsive sideroblastic anemia.) Source: Ch 0107, Treatment: myelodysplasia"
+  },
+  {
+   "q": "By WHO criteria, what marrow blast percentage separates acute myeloid leukemia from MDS?",
+   "options": [
+    "5%",
+    "20%",
+    "10%",
+    "30%",
+    "50%"
+   ],
+   "answer": 1,
+   "explain": "The WHO uses 20% marrow blasts to separate AML from MDS. (A: <5% defines low-blast MDS.) (C: 10–19% is MDS with increased blasts-2.) (D: An older, superseded cutoff.) (E: Not a defining cutoff.) Source: Ch 0107, Differential diagnosis (MDS)"
+  },
+  {
+   "q": "A 32-year-old woman is diagnosed with MDS. She has no history of chemotherapy or radiation. What additional evaluation is specifically indicated because of her age?",
+   "options": [
+    "Serum erythropoietin level only",
+    "Repeat marrow in 1 year",
+    "Serum copper level only",
+    "Germline genetic screening for a constitutional predisposition",
+    "Bone scan"
+   ],
+   "answer": 3,
+   "explain": "MDS before age 40 has a high probability of being constitutional (e.g., GATA2, RUNX1, telomere genes), so germline genetic screening is indicated. (A: Guides EPO therapy but does not address her age.) (B: Delays evaluation.) (C: Copper deficiency should be considered, but age specifically calls for germline testing.) (E: Not indicated.) Source: Ch 0107, Etiology and pathophysiology (MDS)"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0108-polycythemia-vera-and-other-myeloproliferative-neoplasms",
+ "name": "Polycythemia Vera and Other Myeloproliferative Neoplasms (Harrison Ch 108)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 108: Polycythemia Vera and Other Myeloproliferative Neoplasms.",
+ "chapter": "Hematology",
+ "flashcards": [
+  {
+   "front": "Three JAK2-driven MPNs?",
+   "back": "Polycythemia vera, primary myelofibrosis, essential thrombocytosis"
+  },
+  {
+   "front": "Shared features of MPNs?",
+   "back": "Stem cell origin, overproduction without dysplasia, extramedullary hematopoiesis, fibrosis, leukemic transformation"
+  },
+  {
+   "front": "Mutation in chronic neutrophilic leukemia?",
+   "back": "CSF3R"
+  },
+  {
+   "front": "Chronic eosinophilic leukemia lesion?",
+   "back": "PDGFRA (FIP1L1) rearrangement (also PDGFRB, FGFR1)"
+  },
+  {
+   "front": "JAK2 V617F frequency in PV / PMF / ET?",
+   "back": "PV >95%; PMF ~55%; ET ~50%"
+  },
+  {
+   "front": "JAK2 V617F-negative PV mutation?",
+   "back": "JAK2 exon 12"
+  },
+  {
+   "front": "CALR and MPL frequency in ET?",
+   "back": "CALR ~30%, MPL ~8%"
+  },
+  {
+   "front": "Most common cytogenetic abnormality in PV?",
+   "back": "9p uniparental disomy (JAK2 V617F homozygosity)"
+  },
+  {
+   "front": "Most common MPN?",
+   "back": "Polycythemia vera"
+  },
+  {
+   "front": "Symptoms distinguishing PV from other erythrocytoses?",
+   "back": "Aquagenic pruritus, erythromelalgia"
+  },
+  {
+   "front": "PV hyperviscosity symptoms?",
+   "back": "Headache, vertigo, tinnitus, visual disturbance, TIA; systolic hypertension"
+  },
+  {
+   "front": "Woman with hepatic vein thrombosis (Budd-Chiari) — suspect?",
+   "back": "Polycythemia vera (JAK2 V617F)"
+  },
+  {
+   "front": "Extreme thrombocytosis bleeding mechanism?",
+   "back": "Acquired von Willebrand disease (large VWF multimers cleared)"
+  },
+  {
+   "front": "Erythromelalgia?",
+   "back": "Burning, red, painful extremities from platelet stickiness; responds to aspirin"
+  },
+  {
+   "front": "Why PV can hide a raised red cell mass?",
+   "back": "PV uniquely expands plasma volume (esp. women, splenomegaly)"
+  },
+  {
+   "front": "Hb/Hct level at which true erythrocytosis is certain?",
+   "back": "Hb ≥20 g/dL (Hct ≥60%)"
+  },
+  {
+   "front": "Relative (spurious) erythrocytosis?",
+   "back": "Reduced plasma volume (Gaisböck): dehydration, diuretics, alcohol, tobacco"
+  },
+  {
+   "front": "Serum EPO in erythrocytosis workup?",
+   "back": "High EPO → secondary cause; normal EPO doesn't exclude PV"
+  },
+  {
+   "front": "Causes of microcytic erythrocytosis?",
+   "back": "β-thal trait (normal RDW), hypoxic erythrocytosis, PV (high RDW)"
+  },
+  {
+   "front": "Current diagnostic test for PV?",
+   "back": "Quantitative JAK2 V617F/exon 12 testing (NGS)"
+  },
+  {
+   "front": "Tumors secreting EPO?",
+   "back": "Renal cell carcinoma, hepatoma, cerebellar hemangioblastoma, uterine myoma, pheochromocytoma"
+  },
+  {
+   "front": "Drugs causing erythrocytosis?",
+   "back": "Androgens, SGLT2 inhibitors, recombinant EPO"
+  },
+  {
+   "front": "Hypoxic causes of erythrocytosis?",
+   "back": "CO, high-affinity Hb, altitude, lung disease, R→L shunt, sleep apnea"
+  },
+  {
+   "front": "Chuvash polycythemia gene?",
+   "back": "VHL"
+  },
+  {
+   "front": "PV with massive splenomegaly and normal Hct?",
+   "back": "Assume elevated red cell mass until proven otherwise"
+  },
+  {
+   "front": "PV phlebotomy targets?",
+   "back": "Hct <45% men, <42% women"
+  },
+  {
+   "front": "Main driver of thrombosis in PV?",
+   "back": "Erythrocytosis (not platelets or WBC)"
+  },
+  {
+   "front": "Aspirin caution in PV?",
+   "back": "Harmful if red cell mass uncontrolled; more bleeding >60"
+  },
+  {
+   "front": "Anticoagulation choice after PV thrombosis?",
+   "back": "DOAC (or vitamin K antagonist)"
+  },
+  {
+   "front": "Treatment of acquired vWD bleeding in MPN?",
+   "back": "Tranexamic acid or ε-aminocaproic acid"
+  },
+  {
+   "front": "Non-mutagenic cytoreductive therapies in PV?",
+   "back": "Ruxolitinib, pegylated interferon-α"
+  },
+  {
+   "front": "Hydroxyurea limitations in PV?",
+   "back": "Mutagenic/leukemogenic; no thrombosis or fibrosis prevention; short-term only"
+  },
+  {
+   "front": "Agents to avoid in PV/ET (leukemogenic)?",
+   "back": "Alkylating agents, ³²P"
+  },
+  {
+   "front": "PV pruritus therapies?",
+   "back": "Antihistamines, doxepin, ruxolitinib, peg-IFN, PUVA, hydroxyurea"
+  },
+  {
+   "front": "PV patient with poor venous access?",
+   "back": "Ruxolitinib or pegylated IFN (never chemo for red cell mass)"
+  },
+  {
+   "front": "PMF epidemiology?",
+   "back": "Least common MPN; men ≥60s"
+  },
+  {
+   "front": "PMF driver mutation frequencies?",
+   "back": "JAK2 ~55%, CALR ~36%, MPL ~4%"
+  },
+  {
+   "front": "PMF driver status with worst prognosis?",
+   "back": "Triple-negative"
+  },
+  {
+   "front": "Are PMF fibroblasts clonal?",
+   "back": "No — polyclonal reactive (TGF-β driven)"
+  },
+  {
+   "front": "PMF blood smear?",
+   "back": "Teardrop cells, nucleated RBCs, myelocytes, promyelocytes (leukoerythroblastic)"
+  },
+  {
+   "front": "PMF marrow aspiration?",
+   "back": "Dry tap; biopsy shows reticulin fibrosis + clustered dysplastic megakaryocytes"
+  },
+  {
+   "front": "Why is PMF a diagnosis of exclusion?",
+   "back": "Fibrosis/splenomegaly also in CML, PV, hairy cell, lymphoma, myeloma, MDS, metastases, TB, SLE"
+  },
+  {
+   "front": "IPSS/DIPSS risk factors in PMF?",
+   "back": "Hb <10, WBC >25,000, blasts ≥1%, constitutional symptoms, age >65"
+  },
+  {
+   "front": "Mutations predicting poor outcome in PMF?",
+   "back": "ASXL1, EZH2, SRSF2, IDH1/2"
+  },
+  {
+   "front": "PMF leukemic transformation rate?",
+   "back": "~10%"
+  },
+  {
+   "front": "Splenectomy risks in PMF?",
+   "back": "Mesenteric thrombosis, hemorrhage, rebound thrombocytosis, ↑ blast transformation"
+  },
+  {
+   "front": "Ruxolitinib benefit and toxicity in PMF?",
+   "back": "↓ spleen and symptoms, maybe survival; dose-dependent anemia, thrombocytopenia"
+  },
+  {
+   "front": "PMF JAK inhibitor for thrombocytopenia / anemia / ruxolitinib failure?",
+   "back": "Pacritinib / momelotinib / fedratinib"
+  },
+  {
+   "front": "Only cure for PMF?",
+   "back": "Allogeneic stem cell transplantation"
+  },
+  {
+   "front": "ET epidemiology?",
+   "back": "1–2/100,000; female predominance; any adult age"
+  },
+  {
+   "front": "Driver-negative ET prognosis?",
+   "back": "Benign"
+  },
+  {
+   "front": "Common causes of reactive thrombocytosis?",
+   "back": "Iron deficiency, inflammation, infection, malignancy, bleeding, surgery, splenectomy"
+  },
+  {
+   "front": "Splenomegaly in suspected ET implies?",
+   "back": "Another MPN (PV, PMF, CML)"
+  },
+  {
+   "front": "Pseudohyperkalemia in ET?",
+   "back": "Platelet K release during clotting; normal ECG"
+  },
+  {
+   "front": "JAK2-negative thrombocytosis — required test?",
+   "back": "Cytogenetics/FISH for BCR-ABL (exclude CML) and MDS (5q−)"
+  },
+  {
+   "front": "Main thrombosis risk factor in ET?",
+   "back": "Tobacco use (not platelet count)"
+  },
+  {
+   "front": "Platelets >1×10⁶/µL in ET risk?",
+   "back": "Bleeding from acquired vWD (low ristocetin cofactor); aspirin may worsen"
+  },
+  {
+   "front": "Asymptomatic ET without risk factors?",
+   "back": "No therapy (normal survival)"
+  },
+  {
+   "front": "ET erythromelalgia treatment?",
+   "back": "Aspirin or ibuprofen without lowering platelets"
+  },
+  {
+   "front": "Platelet-lowering agents in symptomatic ET?",
+   "back": "Hydroxyurea, anagrelide, pegylated IFN-α"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What proportion of patients with polycythemia vera carry the JAK2 V617F mutation?",
+   "options": [
+    "~4%",
+    "~30%",
+    ">95%",
+    "~50%",
+    "~10%"
+   ],
+   "answer": 2,
+   "explain": "More than 95% of PV patients express JAK2 V617F. Most of the rest have JAK2 exon 12 mutations. (A: ~4% is the MPL frequency in PMF.) (B: ~30% approximates the CALR frequency in ET.) (D: ~50% is the JAK2 V617F frequency in ET and PMF.) (E: Understates the frequency.) Source: Ch 0108, Polycythemia vera — Etiology"
+  },
+  {
+   "q": "A 32-year-old woman presents with abdominal pain, ascites and hepatomegaly, and Doppler shows hepatic vein thrombosis. Her hemoglobin is 15.5 g/dL. Which underlying disorder should be specifically suspected?",
+   "options": [
+    "Polycythemia vera",
+    "Essential thrombocytosis with a CALR mutation",
+    "Chronic myeloid leukemia",
+    "Primary myelofibrosis",
+    "Chronic neutrophilic leukemia"
+   ],
+   "answer": 0,
+   "explain": "Hepatic vein thrombosis (Budd-Chiari) is particularly common in young women with PV. PV should be suspected in any woman who develops it. (B: This specific association is with PV/JAK2 V617F.) (C: CML is not the classic cause.) (D: Reports of abdominal thrombosis in PMF most likely represent unrecognized PV.) (E: Not associated with this presentation.) Source: Ch 0108, Polycythemia vera — Clinical features"
+  },
+  {
+   "q": "A 58-year-old man with a hemoglobin of 19.5 g/dL has a markedly elevated serum erythropoietin level. What does this finding suggest most strongly?",
+   "options": [
+    "Polycythemia vera",
+    "A secondary cause of erythrocytosis",
+    "Relative (spurious) erythrocytosis",
+    "Essential thrombocytosis",
+    "JAK2 exon 12 mutation"
+   ],
+   "answer": 1,
+   "explain": "An elevated erythropoietin level is most consistent with a secondary cause of erythrocytosis. (A: A normal EPO does not exclude PV, but a high EPO argues against it.) (C: Relative erythrocytosis reflects plasma volume contraction, not EPO excess.) (D: ET is a platelet disorder.) (E: Exon 12 mutations cause PV, which does not raise EPO.) Source: Ch 0108, Polycythemia vera — Diagnosis"
+  },
+  {
+   "q": "What is the hematocrit target for phlebotomy in a man with polycythemia vera?",
+   "options": [
+    "<55%",
+    "<50%",
+    "<48%",
+    "<45%",
+    "<38%"
+   ],
+   "answer": 3,
+   "explain": "Keep hemoglobin ≤14 g/dL (hematocrit <45%) in men and ≤12 g/dL (hematocrit <42%) in women to avoid thrombosis. (A: Too permissive.) (B: Too permissive.) (C: Too permissive.) (E: Below the recommended target.) Source: Ch 0108, Treatment: polycythemia vera"
+  },
+  {
+   "q": "A 55-year-old man is newly diagnosed with JAK2 V617F–positive polycythemia vera (hematocrit 56%). He has no prior thrombosis and normal venous access. What is the cornerstone of initial therapy?",
+   "options": [
+    "Hydroxyurea",
+    "Busulfan",
+    "Radioactive phosphorus (³²P)",
+    "Low-dose aspirin alone",
+    "Phlebotomy"
+   ],
+   "answer": 4,
+   "explain": "Phlebotomy reduces red cell mass and hyperviscosity and induces iron deficiency. Chemotherapy is never indicated to control red cell mass. (A: Hydroxyurea is mutagenic and reserved for short-term use.) (B: Alkylating agents are leukemogenic in PV.) (C: ³²P is leukemogenic in PV.) (D: Aspirin can be harmful when the red cell mass is uncontrolled.) Source: Ch 0108, Treatment: polycythemia vera"
+  },
+  {
+   "q": "A man with erythrocytosis has microcytic red cells and a normal red cell distribution width. Which cause is most likely?",
+   "options": [
+    "β-thalassemia trait",
+    "Polycythemia vera with iron deficiency",
+    "Hypoxic erythrocytosis with iron deficiency",
+    "Erythropoietin-secreting renal cell carcinoma",
+    "Carbon monoxide intoxication"
+   ],
+   "answer": 0,
+   "explain": "Only three conditions cause microcytic erythrocytosis. β-thalassemia trait has a normal RDW; PV and hypoxic erythrocytosis raise the RDW through iron deficiency. (B: The RDW would be elevated.) (C: The RDW would be elevated.) (D: Not a cause of microcytic erythrocytosis.) (E: Not among the causes of microcytic erythrocytosis.) Source: Ch 0108, Polycythemia vera — Diagnosis"
+  },
+  {
+   "q": "A patient with polycythemia vera and massive splenomegaly has a hematocrit of 44%. How should this hematocrit be interpreted?",
+   "options": [
+    "The red cell mass is normal, and phlebotomy can stop",
+    "The red cell mass should be assumed elevated, because plasma volume expansion masks it",
+    "The patient has transformed to iron-deficiency anemia",
+    "The patient has transformed to essential thrombocytosis",
+    "Thrombotic risk is lower than in patients without splenomegaly"
+   ],
+   "answer": 1,
+   "explain": "Massive splenomegaly expands plasma volume and masks the red cell mass. A \"normal\" hematocrit should be considered elevated red cell mass until proven otherwise, and these patients are especially prone to thrombosis. (A: The hematocrit underestimates the red cell mass.) (C: Not supported.) (D: Not supported.) (E: Thrombotic risk is higher with massive splenomegaly.) Source: Ch 0108, Polycythemia vera — Complications"
+  },
+  {
+   "q": "A 67-year-old man has fatigue, night sweats and massive splenomegaly. The blood smear shows teardrop red cells, nucleated red cells and myelocytes. Marrow aspiration yields a dry tap, and biopsy shows reticulin fibrosis with clustered, dysplastic megakaryocytes. BCR-ABL is negative. What is the most likely diagnosis?",
+   "options": [
+    "Essential thrombocytosis",
+    "Polycythemia vera",
+    "Primary myelofibrosis",
+    "Chronic myeloid leukemia",
+    "Hairy cell leukemia"
+   ],
+   "answer": 2,
+   "explain": "Teardrop cells, nucleated RBCs and immature myeloid cells (extramedullary hematopoiesis) with an inaspirable, fibrotic marrow and clustered dysplastic megakaryocytes fit PMF. It typically affects older men. (A: Splenomegaly suggests another MPN, and reticulin fibrosis argues against ET.) (B: PV would show erythrocytosis.) (D: Excluded by negative BCR-ABL.) (E: Possible in myelofibrosis, but the smear and megakaryocyte findings point to an MPN.) Source: Ch 0108, Primary myelofibrosis"
+  },
+  {
+   "q": "A 52-year-old man has high-risk primary myelofibrosis by DIPSS-Plus. Which treatment is the only potentially curative option?",
+   "options": [
+    "Ruxolitinib",
+    "Splenectomy",
+    "Pegylated interferon-α",
+    "Allogeneic hematopoietic stem cell transplantation",
+    "Splenic irradiation"
+   ],
+   "answer": 3,
+   "explain": "Allogeneic stem cell transplantation is the only curative treatment for PMF. (A: Ruxolitinib relieves splenomegaly and symptoms but is not curative.) (B: Splenectomy is morbid and raises the risk of blast transformation.) (C: Peg-IFN may help early PMF but is not curative.) (E: Splenic irradiation is temporary palliation.) Source: Ch 0108, Treatment: primary myelofibrosis"
+  },
+  {
+   "q": "A patient with primary myelofibrosis and symptomatic splenomegaly has a platelet count of 40,000/µL. Which JAK2 inhibitor is particularly useful in this thrombocytopenic setting?",
+   "options": [
+    "Fedratinib",
+    "Momelotinib",
+    "Imatinib",
+    "Anagrelide",
+    "Pacritinib"
+   ],
+   "answer": 4,
+   "explain": "Pacritinib is useful in PMF when thrombocytopenia is present. (A: Fedratinib is used for disease refractory to ruxolitinib.) (B: Momelotinib may improve red cell production.) (C: Imatinib is a BCR-ABL inhibitor.) (D: Anagrelide lowers platelets.) Source: Ch 0108, Treatment: primary myelofibrosis"
+  },
+  {
+   "q": "A 45-year-old woman with essential thrombocytosis (platelets 1.6 × 10⁶/µL) has recurrent epistaxis and bruising after starting aspirin. Which laboratory finding explains her bleeding?",
+   "options": [
+    "Reduced ristocetin cofactor activity from acquired von Willebrand disease",
+    "Prolonged prothrombin time",
+    "Factor VIII inhibitor",
+    "Prolonged thrombin time from hypofibrinogenemia",
+    "Thrombocytopenia from marrow failure"
+   ],
+   "answer": 0,
+   "explain": "Platelet counts >1 × 10⁶/µL remove high-molecular-weight VWF multimers, causing acquired von Willebrand disease with reduced ristocetin cofactor activity. Aspirin can promote hemorrhage. (B: PT and PTT are normal in ET.) (C: Not the mechanism described.) (D: Not described in ET.) (E: Her platelet count is markedly elevated.) Source: Ch 0108, Treatment: essential thrombocytosis"
+  },
+  {
+   "q": "A 38-year-old woman who does not smoke and has no cardiovascular risk factors has JAK2 V617F–positive essential thrombocytosis (platelets 750,000/µL). She is asymptomatic. What is the appropriate management?",
+   "options": [
+    "Hydroxyurea to normalize the platelet count",
+    "No therapy",
+    "Plateletpheresis",
+    "Anagrelide plus aspirin",
+    "Busulfan"
+   ],
+   "answer": 1,
+   "explain": "An elevated platelet count in an asymptomatic patient without cardiovascular risk factors or tobacco use needs no therapy. Survival matches the general population. (A: Normalizing the platelet count does not prevent thrombosis, and hydroxyurea has toxicity.) (C: Plateletpheresis is a temporary, rarely needed measure.) (D: Therapy is not indicated without symptoms.) (E: Alkylating agents are leukemogenic.) Source: Ch 0108, Treatment: essential thrombocytosis"
+  },
+  {
+   "q": "A 60-year-old man has persistent isolated thrombocytosis (900,000/µL) without iron deficiency or inflammation. JAK2 V617F testing is negative, and routine karyotype shows no Philadelphia chromosome. What is the preferred next test to exclude chronic myeloid leukemia?",
+   "options": [
+    "Serum thrombopoietin level",
+    "Bleeding time",
+    "FISH for BCR-ABL",
+    "Platelet aggregation studies",
+    "Serum erythropoietin level"
+   ],
+   "answer": 2,
+   "explain": "BCR-ABL can be present without a visible Ph chromosome, and RT-PCR gives false positives. FISH for BCR-ABL is preferred. (A: Not a diagnostic test for CML.) (B: Not a diagnostic test for CML.) (D: No platelet function test is characteristic of ET or diagnostic of CML.) (E: Used in erythrocytosis evaluation.) Source: Ch 0108, Essential thrombocytosis — Diagnosis"
+  },
+  {
+   "q": "A patient with essential thrombocytosis (platelets 1.4 × 10⁶/µL) has a serum potassium of 6.4 mEq/L. The ECG is normal. What is the most likely explanation?",
+   "options": [
+    "Renal failure from anagrelide",
+    "Tumor lysis syndrome",
+    "Adrenal insufficiency",
+    "Pseudohyperkalemia from potassium release by platelets during clotting",
+    "Hemolysis from hydroxyurea"
+   ],
+   "answer": 3,
+   "explain": "Platelets release potassium during clotting, causing a test-tube artifact (pseudohyperkalemia) without ECG changes. (A: Not supported; the ECG is normal and the platelet count explains the finding.) (B: Not supported in a chronic MPN.) (C: Not supported.) (E: Not supported.) Source: Ch 0108, Essential thrombocytosis — Clinical features"
   }
  ]
 },
