@@ -32225,6 +32225,842 @@ const HARRISON_TOPICS = [
  ]
 },
 {
+ "id": "harrison-ch0117-amyloidosis",
+ "name": "Amyloidosis (Harrison Ch 117)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 117: Amyloidosis.",
+ "chapter": "Hematology",
+ "flashcards": [
+  {
+   "front": "Shared structure of amyloid fibrils?",
+   "back": "Extracellular antiparallel β-pleated sheet fibrils (misfolded protein)"
+  },
+  {
+   "front": "Amyloid nomenclature 'AX'?",
+   "back": "A = amyloidosis; X = precursor protein in the fibril"
+  },
+  {
+   "front": "Most toxic species in amyloidogenesis (current hypothesis)?",
+   "back": "Soluble oligomeric intermediates"
+  },
+  {
+   "front": "AL amyloid precursor and source?",
+   "back": "Immunoglobulin light chain from a clonal plasma cell/B-cell disorder"
+  },
+  {
+   "front": "AA amyloid precursor?",
+   "back": "Serum amyloid A (hepatic acute-phase reactant)"
+  },
+  {
+   "front": "ATTR amyloid precursor?",
+   "back": "Transthyretin (prealbumin), variant or wild type"
+  },
+  {
+   "front": "Aβ2M amyloid setting?",
+   "back": "Long-term hemodialysis (β2-microglobulin)"
+  },
+  {
+   "front": "Most common localized amyloidosis?",
+   "back": "Aβ in Alzheimer's disease (also Down syndrome)"
+  },
+  {
+   "front": "Amyloid in medullary thyroid carcinoma?",
+   "back": "ACal (calcitonin)"
+  },
+  {
+   "front": "Amyloid in type 2 diabetes pancreas?",
+   "back": "AIAPP (islet amyloid polypeptide/amylin)"
+  },
+  {
+   "front": "Clinical scenarios prompting amyloid workup?",
+   "back": "Unexplained nephropathy, cardiomyopathy (diastolic), neuropathy, enteropathy, arthropathy, macroglossia, periorbital ecchymoses"
+  },
+  {
+   "front": "First tissue test for suspected systemic amyloidosis?",
+   "back": "Abdominal fat aspirate with Congo red (positive >80%)"
+  },
+  {
+   "front": "Next step if fat aspirate negative but suspicion high?",
+   "back": "Biopsy an involved organ (kidney, heart, liver, tongue, GI)"
+  },
+  {
+   "front": "Congo red appearance of amyloid under polarized light?",
+   "back": "Apple-green birefringence"
+  },
+  {
+   "front": "Diagnostic standard for amyloid typing?",
+   "back": "Laser capture microdissection + tandem mass spectrometry (sens 88%, spec 96%)"
+  },
+  {
+   "front": "Diagnostic standard for hereditary amyloid mutation?",
+   "back": "DNA sequencing"
+  },
+  {
+   "front": "Why must amyloid always be typed?",
+   "back": "Therapy differs by type and genetic counseling for hereditary forms"
+  },
+  {
+   "front": "Liver amyloid lab pattern?",
+   "back": "Cholestasis: high alkaline phosphatase, near-normal transaminases, preserved synthesis"
+  },
+  {
+   "front": "Most common systemic amyloidosis in North America?",
+   "back": "AL amyloidosis"
+  },
+  {
+   "front": "Predominant light chain type in AL amyloid?",
+   "back": "Lambda"
+  },
+  {
+   "front": "Organ AL amyloid spares?",
+   "back": "Central nervous system"
+  },
+  {
+   "front": "Leading cause of death in AL amyloidosis?",
+   "back": "Cardiac involvement (70–80% of patients)"
+  },
+  {
+   "front": "Kidney involvement in AL amyloidosis?",
+   "back": "60–70%; nephrotic proteinuria, hypoalbuminemia, edema"
+  },
+  {
+   "front": "ECG in cardiac amyloidosis?",
+   "back": "Low limb-lead voltage with pseudo-infarct pattern"
+  },
+  {
+   "front": "Echo in cardiac amyloidosis?",
+   "back": "Concentric thickening, diastolic dysfunction, abnormal global longitudinal strain"
+  },
+  {
+   "front": "Cardiac MRI in amyloidosis?",
+   "back": "Delayed subendocardial gadolinium enhancement"
+  },
+  {
+   "front": "Why anticoagulate some amyloid patients in sinus rhythm?",
+   "back": "Poor atrial contractility causes atrial thrombi"
+  },
+  {
+   "front": "Pathognomonic signs of AL amyloidosis?",
+   "back": "Macroglossia (~10%) and periorbital ecchymoses ('raccoon eyes')"
+  },
+  {
+   "front": "Mechanisms of bleeding in AL amyloidosis?",
+   "back": "Capillary amyloid fragility and factor X deficiency (adsorbed to fibrils)"
+  },
+  {
+   "front": "Autonomic features of amyloidosis?",
+   "back": "Orthostatic hypotension, GI dysmotility, impotence, neurogenic bladder, dry eyes/mouth"
+  },
+  {
+   "front": "Why SPEP/UPEP are poor AL screens?",
+   "back": "Light chain often too low to make an M-spike"
+  },
+  {
+   "front": "Best tests for the AL clone?",
+   "back": "Serum/urine immunofixation + serum free light chains (>90% positive)"
+  },
+  {
+   "front": "Why use free light chain ratio, not absolute levels?",
+   "back": "Renal insufficiency raises both κ and λ"
+  },
+  {
+   "front": "Typical marrow plasma cell % in AL?",
+   "back": "5–30% (in ~90%)"
+  },
+  {
+   "front": "MGUS + biopsy-proven amyloid — conclusion?",
+   "back": "AL not proven; tissue typing required (MGUS common in elderly)"
+  },
+  {
+   "front": "Mayo 2004 AL staging markers?",
+   "back": "NT-proBNP and cardiac troponin"
+  },
+  {
+   "front": "Mayo 2012 addition?",
+   "back": "dFLC (involved minus uninvolved free light chain)"
+  },
+  {
+   "front": "Untreated AL median survival?",
+   "back": "~1–2 years"
+  },
+  {
+   "front": "HDM/SCT in AL?",
+   "back": "High-dose melphalan + autologous SCT; ~40% complete response; only 20–30% eligible"
+  },
+  {
+   "front": "Organ improvement timing after hematologic response?",
+   "back": "6–12 months"
+  },
+  {
+   "front": "Best therapy for transplant-ineligible AL?",
+   "back": "CyBorD (cyclophosphamide, bortezomib, dexamethasone) + daratumumab"
+  },
+  {
+   "front": "AL with pre-existing neuropathy — avoid?",
+   "back": "Bortezomib; use MDex or lenalidomide/pomalidomide"
+  },
+  {
+   "front": "Localized AL (bladder, airway, skin) treatment?",
+   "back": "Surgery or low-dose radiation (~20 Gy); no systemic therapy"
+  },
+  {
+   "front": "Cardiac drugs relatively contraindicated in amyloid cardiomyopathy?",
+   "back": "Digitalis, calcium channel blockers, beta blockers (heart block, worse HF)"
+  },
+  {
+   "front": "Mainstay for amyloid heart failure?",
+   "back": "Diuretics"
+  },
+  {
+   "front": "Orthostatic hypotension from amyloid autonomic neuropathy?",
+   "back": "Midodrine (α agonist)"
+  },
+  {
+   "front": "Causes of AA amyloidosis?",
+   "back": "RA, IBD, ankylosing spondylitis, FMF/periodic fevers, TB, osteomyelitis, SBE; also Castleman, lymphoma, RCC"
+  },
+  {
+   "front": "First organ in AA amyloidosis?",
+   "back": "Kidney"
+  },
+  {
+   "front": "Treatment of AA amyloidosis?",
+   "back": "Treat underlying inflammation/infection (lowers SAA); TNF/IL-1/IL-6 antagonists"
+  },
+  {
+   "front": "AA amyloidosis in FMF treatment?",
+   "back": "Colchicine 1.2–1.8 mg/d"
+  },
+  {
+   "front": "Inheritance of familial amyloidoses?",
+   "back": "Autosomal dominant"
+  },
+  {
+   "front": "TTR V122I?",
+   "back": "~4% of African Americans; late-onset cardiac amyloidosis"
+  },
+  {
+   "front": "ATTRwt typical patient?",
+   "back": "Older men (7th decade+); cardiac; most prevalent amyloidosis worldwide"
+  },
+  {
+   "front": "Soft tissue clues preceding ATTR heart/nerve disease by 1–2 decades?",
+   "back": "Carpal tunnel, spinal stenosis, biceps/patellar/Achilles tendon rupture"
+  },
+  {
+   "front": "ATTRv neuropathy pattern?",
+   "back": "Length-dependent small-fiber sensorimotor, feet first, ascending; plus autonomic"
+  },
+  {
+   "front": "Heart failure-to-death survival ATTR vs AL?",
+   "back": "ATTR 42–48 months vs AL ~6 months"
+  },
+  {
+   "front": "TTR stabilizers?",
+   "back": "Tafamidis (cardiomyopathy), diflunisal (polyneuropathy); slow but rarely stop"
+  },
+  {
+   "front": "TTR gene silencers?",
+   "back": "Patisiran, inotersen, vutrisiran, eplontersen; halt neuropathy, 35–60% improve"
+  },
+  {
+   "front": "Gelsolin (Finnish) amyloidosis?",
+   "back": "Cranial neuropathy + corneal lattice dystrophy"
+  },
+  {
+   "front": "Aβ2M amyloid features?",
+   "back": "Carpal tunnel (first), bilateral large-joint effusions, spondyloarthropathy, cystic bone lesions"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 62-year-old man has nephrotic-range proteinuria, hepatomegaly and orthostatic hypotension. Systemic amyloidosis is suspected. What is the most appropriate first tissue test?",
+   "options": [
+    "Endomyocardial biopsy",
+    "Renal biopsy",
+    "Abdominal fat aspirate stained with Congo red",
+    "Bone marrow biopsy stained with CD138",
+    "Liver biopsy"
+   ],
+   "answer": 2,
+   "explain": "Abdominal fat aspirate stained with Congo red is the most accessible tissue and is positive in >80% of systemic amyloidosis. It avoids a surgical biopsy. (A: Organ biopsy is used if the fat aspirate is negative.) (B: Renal biopsy is more invasive. It is reserved for a negative fat aspirate.) (D: Marrow examines the plasma cell clone but is not the first test to confirm amyloid.) (E: Liver biopsy is invasive. It is not the first step.) Source: Ch 0117, General principles"
+  },
+  {
+   "q": "A Congo red–stained tissue specimen is examined under polarized light. Which finding confirms amyloid?",
+   "options": [
+    "Apple-green birefringence",
+    "White birefringence",
+    "Periodic acid–Schiff–positive basement membrane thickening",
+    "Eosinophilic intracellular inclusions",
+    "Crescent formation"
+   ],
+   "answer": 0,
+   "explain": "The β-sheet structure of amyloid gives green birefringence with Congo red under polarized light. (B: White birefringence is seen with other regular structures such as collagen.) (C: PAS staining is not the amyloid test described.) (D: Amyloid is extracellular, not intracellular inclusions.) (E: Crescents are not a feature of amyloid.) Source: Ch 0117, General principles"
+  },
+  {
+   "q": "Amyloid deposits are found on a renal biopsy of a 70-year-old woman who also has an IgG monoclonal gammopathy. Which test is now considered the best way to determine the amyloid type?",
+   "options": [
+    "Serum protein electrophoresis",
+    "Immunohistochemistry with a commercial antibody panel",
+    "Electron microscopy for 10-nm fibrils",
+    "Serum free light chain ratio",
+    "Laser capture microdissection with tandem mass spectrometry of the deposits"
+   ],
+   "answer": 4,
+   "explain": "Mass spectrometry typing (laser capture microdissection plus tandem MS) is now the diagnostic standard. It has a sensitivity of 88% and specificity of 96%, higher than immunochemical methods. (A: SPEP doesn't type tissue amyloid and is often normal in AL.) (B: Commercial antibodies may be inaccurate for typing.) (C: EM confirms fibrils but doesn't identify the precursor.) (D: A monoclonal protein alone doesn't prove AL, since MGUS is common in older patients.) Source: Ch 0117, AL amyloidosis — Diagnosis"
+  },
+  {
+   "q": "A 58-year-old woman has fatigue, nephrotic syndrome and macroglossia. Her serum protein electrophoresis shows no M-spike. Which test is most likely to show the underlying clonal disorder?",
+   "options": [
+    "Repeat serum protein electrophoresis in 3 months",
+    "Serum and urine immunofixation with serum free light chain measurement",
+    "24-hour urine protein electrophoresis alone",
+    "Serum β2-microglobulin",
+    "Erythrocyte sedimentation rate"
+   ],
+   "answer": 1,
+   "explain": "More than 90% of AL patients have a monoclonal protein on serum/urine immunofixation or serum free light chains. SPEP/UPEP are poor screening tests because the light chain often makes no M-spike. (A: Repeating a poor screening test doesn't help.) (C: UPEP alone is likewise insensitive.) (D: β2-microglobulin relates to dialysis amyloid, not to finding a clone.) (E: ESR is nonspecific.) Source: Ch 0117, AL amyloidosis — Diagnosis"
+  },
+  {
+   "q": "A 66-year-old man with biopsy-proven AL amyloidosis has heart failure with preserved ejection fraction. Which finding fits cardiac amyloidosis?",
+   "options": [
+    "High QRS voltage meeting LVH criteria",
+    "Eccentric left ventricular dilation",
+    "Diffuse ST elevation with PR depression",
+    "Low limb-lead voltage with a pseudo-infarct pattern",
+    "A delta wave with a short PR interval"
+   ],
+   "answer": 3,
+   "explain": "Early on, the ECG may show low limb-lead voltage with a pseudo-infarct pattern, despite thick ventricles. (A: High voltage would argue against amyloid infiltration.) (B: Amyloid causes concentric thickening, not dilation.) (C: This is the pattern of pericarditis.) (E: This is pre-excitation.) Source: Ch 0117, AL amyloidosis — Clinical features"
+  },
+  {
+   "q": "A 64-year-old man with AL cardiac amyloidosis has new atrial fibrillation with a rapid ventricular rate and worsening edema. Which drug class is relatively contraindicated because it can cause heart block and worsening heart failure?",
+   "options": [
+    "Calcium channel blockers",
+    "Loop diuretics",
+    "Amiodarone",
+    "Midodrine",
+    "Albumin infusion"
+   ],
+   "answer": 0,
+   "explain": "Digitalis, calcium channel blockers and beta blockers are relatively contraindicated in amyloid cardiomyopathy. They can interact with fibrils and cause heart block and worsening failure. (B: Diuretics are the mainstay for heart failure.) (C: Amiodarone has been used for atrial and ventricular arrhythmias.) (D: Midodrine treats orthostatic hypotension from autonomic neuropathy.) (E: Albumin infusion aids diuresis in nephrotic edema.) Source: Ch 0117, Supportive care"
+  },
+  {
+   "q": "A 55-year-old man with AL amyloidosis and cardiac stage II disease is not a transplant candidate. He has no neuropathy. Which regimen does the chapter describe as the best FDA-approved therapy?",
+   "options": [
+    "Colchicine",
+    "Tafamidis",
+    "Cyclophosphamide, bortezomib and dexamethasone (CyBorD) with daratumumab",
+    "Diflunisal",
+    "Patisiran"
+   ],
+   "answer": 2,
+   "explain": "For transplant-ineligible patients, the best therapy is the FDA-approved CyBorD plus daratumumab (anti-CD38). (A: Colchicine treats FMF-associated AA amyloidosis, not AL.) (B: Tafamidis stabilizes transthyretin (ATTR).) (D: Diflunisal stabilizes transthyretin (ATTR).) (E: Patisiran silences the TTR gene (ATTR).) Source: Ch 0117, Treatment: AL amyloidosis"
+  },
+  {
+   "q": "A 48-year-old woman has had poorly controlled rheumatoid arthritis for 20 years. She now has nephrotic-range proteinuria, and a renal biopsy shows Congo red–positive deposits. Which protein most likely forms the fibrils?",
+   "options": [
+    "Immunoglobulin light chain",
+    "Serum amyloid A",
+    "Transthyretin",
+    "β2-microglobulin",
+    "Gelsolin"
+   ],
+   "answer": 1,
+   "explain": "Chronic inflammatory diseases such as rheumatoid arthritis cause AA amyloidosis, which usually starts in the kidneys. The fibrils are made of serum amyloid A, an acute-phase reactant. (A: Light chains (AL) come from a plasma cell clone, not chronic inflammation.) (C: Transthyretin causes hereditary or age-related ATTR.) (D: β2-microglobulin amyloid occurs with long-term dialysis.) (E: Gelsolin causes a hereditary corneal and cranial nerve syndrome.) Source: Ch 0117, AA amyloidosis"
+  },
+  {
+   "q": "A 30-year-old man with familial Mediterranean fever has proteinuria from AA amyloidosis. What is the standard treatment?",
+   "options": [
+    "Melphalan and dexamethasone",
+    "Eprodisate",
+    "Autologous stem cell transplantation",
+    "Colchicine 1.2–1.8 mg/day",
+    "Tafamidis"
+   ],
+   "answer": 3,
+   "explain": "Colchicine 1.2–1.8 mg/day is standard for FMF. It hasn't helped AA amyloidosis of other causes. (A: Melphalan-dexamethasone targets the plasma cell clone in AL.) (B: Eprodisate failed in phase 3 trials.) (C: Transplant is an AL therapy.) (E: Tafamidis is an ATTR stabilizer.) Source: Ch 0117, Treatment: AA amyloidosis"
+  },
+  {
+   "q": "A 72-year-old African American man has heart failure, concentric left ventricular hypertrophy and diastolic dysfunction. He has no history of hypertension or valve disease, and serum and urine immunofixation are negative. Which diagnosis should be considered?",
+   "options": [
+    "AA amyloidosis",
+    "AL amyloidosis",
+    "Aβ2M amyloidosis",
+    "Gelsolin amyloidosis",
+    "Variant transthyretin (V122I) amyloidosis"
+   ],
+   "answer": 4,
+   "explain": "V122I TTR occurs in nearly 4% of African Americans and causes late-onset cardiac amyloidosis. Consider it with concentric hypertrophy and diastolic heart failure without hypertension or valve disease. (A: AA needs a chronic inflammatory disease and usually starts in the kidneys.) (B: Negative immunofixation makes AL less likely (>90% have a detectable monoclonal protein).) (C: Aβ2M requires long-term dialysis.) (D: Gelsolin causes corneal and cranial nerve disease.) Source: Ch 0117, ATTR and other hereditary amyloidoses"
+  },
+  {
+   "q": "An 81-year-old man has heart failure with thick ventricular walls. Over the past 15 years he had bilateral carpal tunnel syndrome, lumbar spinal stenosis and a spontaneous biceps tendon rupture. TTR gene sequencing is normal. What is the most likely diagnosis?",
+   "options": [
+    "Wild-type transthyretin (ATTRwt) amyloidosis",
+    "AL amyloidosis",
+    "AA amyloidosis",
+    "Hereditary apolipoprotein AI amyloidosis",
+    "Aβ2M amyloidosis"
+   ],
+   "answer": 0,
+   "explain": "ATTRwt affects older men, is cardiac, and is preceded by 1–2 decades of soft tissue disease (carpal tunnel, spinal stenosis, tendon rupture). Normal TTR sequencing excludes ATTRv. (B: AL causes deposits from a plasma cell clone. The soft tissue history and age profile point to ATTRwt.) (C: There is no chronic inflammatory disease.) (D: ApoAI causes hereditary hepatic and renal amyloidosis.) (E: Aβ2M requires long-term dialysis.) Source: Ch 0117, ATTR — Clinical features"
+  },
+  {
+   "q": "A 40-year-old woman with a family history of neuropathy has length-dependent small-fiber neuropathy starting in her feet, plus diarrhea and orthostatic hypotension. A pathogenic TTR variant is found. Which therapy most reliably halts progression of her neuropathy?",
+   "options": [
+    "Tafamidis",
+    "A TTR gene silencer such as patisiran",
+    "Colchicine",
+    "Melphalan with autologous stem cell transplantation",
+    "Diflunisal"
+   ],
+   "answer": 1,
+   "explain": "TTR gene silencers (patisiran, inotersen, vutrisiran, eplontersen) halt neurologic progression more reliably than stabilizers. 35–60% of patients improve. (A: Tafamidis slows, but infrequently stops, progression. Its trials were in cardiomyopathy.) (C: Colchicine is for FMF-associated AA amyloidosis.) (D: Melphalan with SCT is AL therapy.) (E: Diflunisal slows, but infrequently stops, polyneuropathy.) Source: Ch 0117, Treatment: ATTR amyloidosis"
+  },
+  {
+   "q": "A 60-year-old man has had hemodialysis for 14 years. He has bilateral carpal tunnel syndrome, persistent painless effusions in both shoulders and knees, and cystic bone lesions. Synovial fluid is noninflammatory. Which protein most likely forms the deposits?",
+   "options": [
+    "Serum amyloid A",
+    "Immunoglobulin light chain",
+    "β2-Microglobulin",
+    "Transthyretin",
+    "Lysozyme"
+   ],
+   "answer": 2,
+   "explain": "β2-microglobulin builds up in long-term dialysis. It causes carpal tunnel (often first), bilateral large-joint effusions, spondyloarthropathy and cystic bone lesions, with noninflammatory synovial fluid. (A: SAA amyloid needs chronic inflammation and affects the kidney.) (B: AL doesn't specifically follow dialysis.) (D: ATTR causes carpal tunnel but not dialysis-related cystic bone lesions.) (E: Lysozyme causes hereditary renal and hepatic amyloidosis.) Source: Ch 0117, Aβ2M amyloidosis"
+  },
+  {
+   "q": "A 50-year-old Finnish man has lattice dystrophy of the cornea and multiple cranial neuropathies. Which amyloid precursor protein is responsible?",
+   "options": [
+    "Transthyretin",
+    "Fibrinogen Aα",
+    "Leukocyte chemotactic factor 2",
+    "Gelsolin",
+    "Apolipoprotein AII"
+   ],
+   "answer": 3,
+   "explain": "Cranial neuropathy with corneal lattice dystrophy is pathognomonic of gelsolin (Finnish) amyloidosis. (A: Transthyretin causes polyneuropathy and cardiomyopathy.) (B: Fibrinogen Aα causes renal and vascular disease.) (C: LECT2 causes renal amyloidosis in Hispanic and Pakistani patients.) (E: ApoAII causes renal amyloidosis.) Source: Ch 0117, ATTR and other hereditary amyloidoses"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0118-transfusion-therapy-and-biology",
+ "name": "Transfusion Therapy and Biology (Harrison Ch 118)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 118: Transfusion Therapy and Biology.",
+ "chapter": "Hematology",
+ "flashcards": [
+  {
+   "front": "Benefits of prestorage leukocyte reduction?",
+   "back": "Fewer febrile nonhemolytic reactions, less CMV (intracellular pathogens), less alloimmunization, less immunomodulation"
+  },
+  {
+   "front": "Purpose of irradiating cellular blood components?",
+   "back": "Prevent transfusion-associated GVHD"
+  },
+  {
+   "front": "Indication for washed or plasma-reduced components?",
+   "back": "Prior severe allergic reactions (removes plasma proteins)"
+  },
+  {
+   "front": "RBC concentrate storage temperature and shelf life?",
+   "back": "4 ± 2°C; 25–42 days (24 h after irradiation)"
+  },
+  {
+   "front": "Platelet concentrate storage conditions?",
+   "back": "20–24°C with constant agitation, 3–7 days (or 4°C up to 14–21 days)"
+  },
+  {
+   "front": "Why are platelets the component most at risk of bacterial contamination?",
+   "back": "Stored at room temperature, allowing bacterial growth"
+  },
+  {
+   "front": "Contents of cryoprecipitate?",
+   "back": "Fibrinogen, factor VIII, von Willebrand factor"
+  },
+  {
+   "front": "Which component must always be irradiated?",
+   "back": "Granulocyte concentrates (many lymphocytes)"
+  },
+  {
+   "front": "Origin of natural anti-A/anti-B antibodies?",
+   "back": "A/B-like antigens on gut microbiota (no transfusion or pregnancy needed)"
+  },
+  {
+   "front": "Why are ABO mismatches so dangerous?",
+   "back": "Natural IgM fixes complement to the membrane attack complex → intravascular hemolysis"
+  },
+  {
+   "front": "Universal RBC donor / universal plasma donor?",
+   "back": "Group O RBCs; group AB plasma"
+  },
+  {
+   "front": "Group AB recipient: acceptable RBCs and plasma?",
+   "back": "RBCs: any group; plasma: AB only"
+  },
+  {
+   "front": "Group O recipient: acceptable RBCs and plasma?",
+   "back": "RBCs: O only; plasma: any group"
+  },
+  {
+   "front": "Five routinely investigated protein blood group systems?",
+   "back": "Rh, Kell, Duffy, Kidd, MNS"
+  },
+  {
+   "front": "Most immunogenic protein RBC antigen?",
+   "back": "RhD (Kell is third overall after ABO and Rh)"
+  },
+  {
+   "front": "McLeod phenotype?",
+   "back": "Absent Kx (X-linked): weak Kell, acanthocytosis, shortened RBC survival, muscular dystrophy with cardiac defects"
+  },
+  {
+   "front": "Duffy-null Fy(a–b–) significance?",
+   "back": "Common in African ancestry; resistance to P. vivax; may make anti-Fy3/Fy5"
+  },
+  {
+   "front": "Warm vs cold autoantibodies?",
+   "back": "Warm: IgG, 37°C, often anti-Rh; cold: IgM, 4°C, anti-I/i, ABO, P"
+  },
+  {
+   "front": "Hb transfusion threshold, stable patient?",
+   "back": "<7 g/dL"
+  },
+  {
+   "front": "Hb threshold in acute coronary disease?",
+   "back": "<9–10 g/dL"
+  },
+  {
+   "front": "Expected rise per RBC unit?",
+   "back": "Hb +1 g/dL, Hct +3%"
+  },
+  {
+   "front": "Anemias in which RBC transfusion is not recommended?",
+   "back": "Nutritional: iron, B12 or folate deficiency"
+  },
+  {
+   "front": "Prophylactic platelet threshold without fever or infection?",
+   "back": "≤5000/µL"
+  },
+  {
+   "front": "Platelet threshold for surgery, DIC, endoscopy, invasive procedures?",
+   "back": "≤50,000/µL"
+  },
+  {
+   "front": "Platelet threshold for neurosurgery, eye surgery, ECMO?",
+   "back": "≤80,000/µL"
+  },
+  {
+   "front": "Thrombocytopenias where platelet transfusion is not recommended?",
+   "back": "ITP, thrombotic microangiopathy (TTP), HIT"
+  },
+  {
+   "front": "Plasma exchange in TTP — rationale?",
+   "back": "Removes anti-ADAMTS13 antibody and supplies the enzyme"
+  },
+  {
+   "front": "Leading cause of transfusion-related death?",
+   "back": "TACO (32%), then TRALI and hemolysis (21% each)"
+  },
+  {
+   "front": "First step for any suspected transfusion reaction?",
+   "back": "Stop the transfusion"
+  },
+  {
+   "front": "Most common cause of fatal acute hemolytic reactions?",
+   "back": "ABO incompatibility from patient/product identification error"
+  },
+  {
+   "front": "Acute hemolytic reaction — clinical features?",
+   "back": "Fever, chills, chest/back pain, hypotension, hemoglobinuria; DIC, renal failure, shock"
+  },
+  {
+   "front": "Acute hemolytic reaction — lab findings?",
+   "back": "Low haptoglobin, high LDH and unconjugated bilirubin, hemoglobinemia/uria, positive DAT"
+  },
+  {
+   "front": "Acute hemolytic reaction — management?",
+   "back": "Stop, clerical check, vigorous isotonic saline plus diuretics; support DIC"
+  },
+  {
+   "front": "Delayed hemolytic transfusion reaction?",
+   "back": "Anamnestic response; icterus and worsening anemia; antibody detectable 1–2 weeks later"
+  },
+  {
+   "front": "Classic delayed hemolysis antibody and mechanism?",
+   "back": "Kidd (anti-Jka): C3b opsonization → extravascular hemolysis"
+  },
+  {
+   "front": "Minor ABO incompatibility?",
+   "back": "Donor plasma high-titer anti-A/B lyses recipient RBCs; mainly with platelet concentrates"
+  },
+  {
+   "front": "Passenger lymphocyte syndrome?",
+   "back": "Donor B cells in a transplant make anti-recipient RBC antibodies; hemolysis 5–14 days post-transplant"
+  },
+  {
+   "front": "Hyperhemolysis in sickle cell disease?",
+   "back": "Bystander lysis, Hb below pretransfusion level; more transfusion worsens it"
+  },
+  {
+   "front": "Anti-CD38 therapy interferes with antibody screen — fix?",
+   "back": "Dithiothreitol (DTT) pretreatment of the sample"
+  },
+  {
+   "front": "Most frequent transfusion reaction?",
+   "back": "Febrile nonhemolytic transfusion reaction (≥1°C rise, chills)"
+  },
+  {
+   "front": "Prevention of FNHTR?",
+   "back": "Prestorage leukocyte reduction (antipyretic premedication ineffective)"
+  },
+  {
+   "front": "Mild allergic transfusion reaction — management?",
+   "back": "Pause the transfusion and give an antihistamine"
+  },
+  {
+   "front": "Transfusion anaphylaxis — treatment?",
+   "back": "Stop transfusion, keep IV access, adrenaline; steroids, antihistamine, bronchodilator"
+  },
+  {
+   "front": "Anaphylaxis to plasma — test for?",
+   "back": "IgA deficiency (give IgA-deficient plasma, washed cells)"
+  },
+  {
+   "front": "Transfusion-associated GVHD features?",
+   "back": "5–10 days: pancytopenia, fever, rash, diarrhea, abnormal LFTs; fatal >90%"
+  },
+  {
+   "front": "Who is at risk for TA-GVHD?",
+   "back": "Inherited immunodeficiency, HSCT, purine analogues/anti-CD52/ATG, intrauterine transfusion, relative donors"
+  },
+  {
+   "front": "TRALI definition?",
+   "back": "Hypoxia with noncardiogenic bilateral pulmonary edema within 6 h of transfusion"
+  },
+  {
+   "front": "TRALI mechanism and prevention?",
+   "back": "Donor anti-HLA class II (or HNA) antibodies; use male or antibody-negative female plasma donors"
+  },
+  {
+   "front": "TRALI vs TACO?",
+   "back": "TACO: hypertension, high BNP, responds to diuretics; TRALI: noncardiogenic, supportive care"
+  },
+  {
+   "front": "TACO prevention?",
+   "back": "Identify at-risk patients, slow rate (1 unit over 3–4 h), diuretics if prior TACO"
+  },
+  {
+   "front": "Posttransfusion purpura?",
+   "back": "Thrombocytopenic bleeding 5–12 days after transfusion, mostly women; anti-HPA-1a"
+  },
+  {
+   "front": "Platelet refractoriness from anti-HLA — management?",
+   "back": "HLA-compatible (crossmatched) platelets"
+  },
+  {
+   "front": "Nonimmune causes of poor platelet increment?",
+   "back": "Fever, splenomegaly, bleeding, DIC, amphotericin B"
+  },
+  {
+   "front": "D-negative woman of childbearing age given D-positive RBCs?",
+   "back": "Give anti-D immunoglobulin"
+  },
+  {
+   "front": "Massive transfusion — circumoral paresthesia?",
+   "back": "Citrate-induced hypocalcemia; give calcium via a separate line"
+  },
+  {
+   "front": "Massive transfusion complications?",
+   "back": "Hypocalcemia (citrate), hypothermia, hyperkalemia, dilutional coagulopathy"
+  },
+  {
+   "front": "Iron content of one RBC unit?",
+   "back": "200–250 mg"
+  },
+  {
+   "front": "Hypotensive transfusion reaction — predisposing drug?",
+   "back": "ACE inhibitor (impaired bradykinin breakdown)"
+  },
+  {
+   "front": "Bacterium contaminating refrigerated RBCs?",
+   "back": "Yersinia (grows at 4°C)"
+  },
+  {
+   "front": "Pathogens resistant to pathogen reduction?",
+   "back": "Spores and nonenveloped viruses: HAV, parvovirus B19, HEV"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "An 82-year-old woman with chronic kidney disease and heart failure receives two units of RBCs over 90 minutes for a hemoglobin of 6.8 g/dL. Three hours later she becomes dyspneic and hypoxic. Her blood pressure is 178/92 mmHg, chest x-ray shows bilateral alveolar infiltrates, and BNP is markedly elevated. What is the most likely diagnosis?",
+   "options": [
+    "Transfusion-related acute lung injury",
+    "Anaphylactic transfusion reaction",
+    "Transfusion-associated circulatory overload",
+    "Acute hemolytic transfusion reaction",
+    "Transfusion-transmitted bacterial infection"
+   ],
+   "answer": 2,
+   "explain": "Elderly age, renal failure, cardiac dysfunction and a fast transfusion are risk factors for TACO. The picture of dyspnea, alveolar infiltrates, systolic hypertension and elevated BNP within 12 h is TACO. Treatment: stop the transfusion, oxygen, diuretics. (A: TRALI is noncardiogenic and is not the hypertensive, BNP-elevated picture.) (B: Anaphylaxis brings hypotension, rash and bronchospasm within minutes.) (D: Acute hemolysis brings fever, back pain, hypotension and hemoglobinuria.) (E: Bacterial contamination brings high fever, chills and shock.) Source: Ch 0118, Nonimmunologic transfusion adverse reactions — Fluid overload"
+  },
+  {
+   "q": "A 45-year-old man undergoing liver transplantation receives several units of plasma. Two hours later he develops severe hypoxia and hypotension, with bilateral interstitial infiltrates on chest x-ray. Echocardiography shows normal filling pressures. What is the usual mechanism of this reaction?",
+   "options": [
+    "Donor anti-HLA antibodies binding recipient leukocyte antigens",
+    "Recipient anti-IgA antibodies reacting with donor plasma IgA",
+    "Recipient anti-A antibodies lysing donor red cells",
+    "Donor T lymphocytes engrafting in the recipient",
+    "Volume of transfused plasma exceeding cardiac tolerance"
+   ],
+   "answer": 0,
+   "explain": "TRALI (noncardiogenic pulmonary edema within 6 h) usually results from donor plasma with high-titer anti-HLA class II antibodies (also class I or anti-HNA) binding recipient antigens. Liver transplantation is a recipient risk factor. (B: The anti-IgA mechanism causes anaphylaxis, not lung injury.) (C: Recipient anti-A causes acute hemolysis.) (D: Engrafting donor T cells cause transfusion-associated GVHD days later.) (E: The volume mechanism is TACO, which shows raised filling pressures.) Source: Ch 0118, Immune-mediated adverse reactions — TRALI"
+  },
+  {
+   "q": "Ten minutes into an RBC transfusion, a 60-year-old man develops fever, chills, back pain, hypotension and red urine. What is the first step in management?",
+   "options": [
+    "Give acetaminophen and slow the infusion rate",
+    "Give intravenous diphenhydramine and continue the transfusion",
+    "Send a direct antiglobulin test and continue the transfusion",
+    "Give intravenous furosemide",
+    "Stop the transfusion"
+   ],
+   "answer": 4,
+   "explain": "When an adverse reaction, here acute hemolysis, is suspected, the transfusion must be stopped first. Then do a workup and a clerical check, and give saline and diuretics to maintain urine output. (A: Acetaminophen and slowing the rate don't address hemolysis. Continuing exposes the patient to more incompatible blood.) (B: Antihistamines are for mild allergic reactions only.) (C: The DAT is part of the workup, but continuing the transfusion is wrong.) (D: Diuretics come after stopping, together with isotonic saline.) Source: Ch 0118, Adverse reactions to blood components; Hemolytic transfusion adverse reactions"
+  },
+  {
+   "q": "A 35-year-old woman with two prior pregnancies has a negative antibody screen and receives two units of RBCs after surgery. Eight days later she has jaundice and her hemoglobin is lower than before the transfusion. Her direct antiglobulin test is positive and a new anti-Jka antibody is identified. What best explains this reaction?",
+   "options": [
+    "ABO-incompatible plasma in the transfused units",
+    "An anamnestic response in a previously sensitized patient",
+    "Passenger lymphocytes from the donor units",
+    "Complement fixation to the membrane attack complex by natural IgM",
+    "Bacterial contamination of the RBC units"
+   ],
+   "answer": 1,
+   "explain": "A delayed hemolytic reaction is an anamnestic response in a previously sensitized patient (here, through pregnancy) whose antibody screen was negative because the titer was low. Icterus and worsening anemia follow, and the antibody becomes detectable 1–2 weeks later. Anti-Jka causes C3b-mediated extravascular hemolysis. (A: Minor ABO incompatibility occurs mainly with platelet concentrates and doesn't produce a new anti-Jka.) (C: Passenger lymphocyte syndrome follows stem cell or organ transplantation.) (D: MAC-mediated intravascular hemolysis is typical of acute ABO reactions.) (E: Bacterial contamination presents acutely with fever and shock.) Source: Ch 0118, Immune-mediated adverse reactions — Delayed hemolytic reactions; Fig 118-1"
+  },
+  {
+   "q": "A 58-year-old man with chronic lymphocytic leukemia was recently treated with antithymocyte globulin and now needs a platelet transfusion. Which processing step specifically prevents a reaction that is fatal in more than 90% of cases?",
+   "options": [
+    "Washing the platelet concentrate",
+    "Suspension in platelet additive solution",
+    "Volume reduction",
+    "Irradiation of the component",
+    "Selecting ABO-identical platelets"
+   ],
+   "answer": 3,
+   "explain": "Transfusion-associated GVHD (fatal in >90%) is prevented by irradiation (minimum 25 Gy) or pathogen reduction. Patients given antithymocyte globulin are explicitly at risk. (A: Washing removes plasma (allergic reactions), not viable T cells.) (B: Additive solution reduces febrile and allergic reactions and minor ABO incompatibility.) (C: Volume reduction prevents allergic reactions.) (E: ABO identity doesn't prevent T-cell engraftment.) Source: Ch 0118, Immune-mediated adverse reactions — Graft-versus-host disease"
+  },
+  {
+   "q": "A 62-year-old woman develops gum bleeding and purpura nine days after receiving a platelet transfusion during cardiac surgery. Her platelet count is 6000/µL. What antibody is most likely responsible?",
+   "options": [
+    "Anti-HPA-1a",
+    "Anti-HLA class II from the donor",
+    "Anti-ADAMTS13",
+    "Anti-PF4/heparin",
+    "Anti-D"
+   ],
+   "answer": 0,
+   "explain": "Posttransfusion purpura is thrombocytopenic bleeding 5–12 days after a platelet transfusion, mostly in women. It is caused most often by anti-HPA-1a in an HPA-1a-negative recipient. (B: Donor anti-HLA class II causes TRALI.) (C: Anti-ADAMTS13 causes TTP, which is unrelated to transfusion timing.) (D: The chapter doesn't discuss anti-PF4/heparin as a transfusion reaction.) (E: Anti-D causes RBC hemolysis, not thrombocytopenia.) Source: Ch 0118, Immune-mediated adverse reactions — Posttransfusion purpura"
+  },
+  {
+   "q": "A 40-year-old man develops hypotension, bronchospasm and a diffuse rash within minutes of starting a fresh frozen plasma infusion. He had a milder reaction to plasma last year. After acute treatment, which test is recommended to guide future transfusions?",
+   "options": [
+    "Direct antiglobulin test",
+    "HLA antibody screen",
+    "Serum IgA level",
+    "Platelet count increment",
+    "Blood culture of the unit"
+   ],
+   "answer": 2,
+   "explain": "Patients with anaphylactic or repeated allergic reactions to BCs should be tested for IgA deficiency. Those with severe IgA deficiency should receive IgA-deficient plasma and washed cellular BCs. (A: The DAT is used for suspected hemolysis.) (B: The HLA antibody screen is relevant to TRALI and platelet refractoriness.) (D: Platelet increment assesses refractoriness.) (E: Culture of the unit is for suspected bacterial contamination.) Source: Ch 0118, Immune-mediated adverse reactions — Allergic reactions"
+  },
+  {
+   "q": "A 70-year-old man with hypertension receives an RBC transfusion. Within minutes his systolic blood pressure falls by 40 mmHg. It recovers within minutes of stopping the transfusion, without other treatment. He has no fever, rash or dyspnea. Which home medication most likely predisposed him to this reaction?",
+   "options": [
+    "A beta-blocker",
+    "An angiotensin-converting enzyme inhibitor",
+    "A thiazide diuretic",
+    "A calcium channel blocker",
+    "An alpha-blocker"
+   ],
+   "answer": 1,
+   "explain": "An acute hypotensive reaction is a systolic drop >30 mmHg that resolves quickly when the transfusion is stopped. Vasoactive kinins cause it, and it is more likely with ACE inhibitors, which impair bradykinin breakdown. (A, C, D, E: The chapter links only ACE inhibitors to this reaction.) Source: Ch 0118, Nonimmunologic transfusion adverse reactions — Hypotensive reactions"
+  },
+  {
+   "q": "A trauma patient receives 12 units of RBCs over 2 hours. He reports tingling around his mouth, and his ECG shows QT changes. What is the cause?",
+   "options": [
+    "Hyperkalemia from stored units",
+    "Hypothermia from refrigerated units",
+    "Dilutional thrombocytopenia",
+    "Citrate-induced hypocalcemia",
+    "Iron overload"
+   ],
+   "answer": 3,
+   "explain": "Citrate in BCs chelates calcium. Massive, rapid transfusion causes hypocalcemia with circumoral paresthesia and cardiac changes. Calcium may be needed through a separate line. (A: Hyperkalemia is a massive-transfusion risk but doesn't cause perioral paresthesia.) (B: Hypothermia causes dysrhythmias and is prevented with an inline warmer.) (C: Dilutional coagulopathy causes bleeding.) (E: Iron overload is a chronic complication of frequent transfusion.) Source: Ch 0118, Nonimmunologic transfusion adverse reactions — Massive transfusion"
+  },
+  {
+   "q": "A 50-year-old woman with acute myeloid leukemia receives a pooled platelet concentrate. Within 15 minutes her temperature rises by 2.5°C, and she develops rigors and hypotension. Her direct antiglobulin test is negative. After stopping the transfusion, what is the most appropriate next step?",
+   "options": [
+    "Give acetaminophen and resume the transfusion more slowly",
+    "Give epinephrine 0.3–0.5 mg",
+    "Give furosemide",
+    "Start HLA-matched platelets",
+    "Draw cultures and start broad-spectrum antibiotics"
+   ],
+   "answer": 4,
+   "explain": "A temperature rise >2°C, or onset within 15 min with chills and hypotension, suggests bacterial contamination. The risk is highest with platelets stored at room temperature. After sampling for culture, start broad-spectrum antibiotics promptly. (A: Resuming is wrong. FNHTR is a diagnosis of exclusion once infection and hemolysis are ruled out.) (B: Epinephrine is for anaphylaxis (rash, bronchospasm).) (C: Diuretics treat TACO.) (D: HLA-matched platelets treat alloimmune refractoriness.) Source: Ch 0118, Infectious adverse reactions; Table 118-5"
+  },
+  {
+   "q": "A 66-year-old man admitted with an acute coronary syndrome has a hemoglobin of 8.5 g/dL. Below what hemoglobin threshold is RBC transfusion suggested for this patient?",
+   "options": [
+    "9–10 g/dL",
+    "7 g/dL",
+    "8 g/dL",
+    "6 g/dL",
+    "5 g/dL"
+   ],
+   "answer": 0,
+   "explain": "The suggested RBC threshold is <9–10 g/dL in acute coronary disease. (B: <7 g/dL applies to hemodynamically stable patients without these conditions.) (C: <8 g/dL applies to orthopedic surgery, cardiac surgery or preexisting cardiovascular disease.) (D, E: These are not thresholds the chapter gives.) Source: Ch 0118, Table 118-4"
+  },
+  {
+   "q": "Which patient most clearly meets an indication for prophylactic platelet transfusion?",
+   "options": [
+    "A woman with immune thrombocytopenia, platelets 15,000/µL, no bleeding",
+    "A man with heparin-induced thrombocytopenia, platelets 40,000/µL",
+    "A man with platelets 65,000/µL scheduled for neurosurgery",
+    "An afebrile woman on chemotherapy with platelets 12,000/µL",
+    "A woman with thrombotic thrombocytopenic purpura, platelets 20,000/µL"
+   ],
+   "answer": 2,
+   "explain": "Neurosurgery, eye surgery and ECMO call for platelets at ≤80,000/µL, so 65,000/µL qualifies. (A, B, E: Platelet transfusion is not recommended in ITP, HIT or thrombotic microangiopathy.) (D: An afebrile patient without infection is transfused at ≤5000/µL.) Source: Ch 0118, Table 118-4"
+  },
+  {
+   "q": "A 30-year-old woman with aplastic anemia, multiparous and heavily transfused, has repeatedly poor platelet count increments 1 hour after transfusion. She has no fever, splenomegaly, bleeding or DIC. Anti-HLA antibodies are detected. What is the best approach to her next platelet transfusion?",
+   "options": [
+    "Premedicate with an antihistamine",
+    "Give HLA-compatible (crossmatched) platelets",
+    "Give platelets from a blood relative",
+    "Give platelets stored at room temperature for more than 5 days",
+    "Give fresh frozen plasma instead"
+   ],
+   "answer": 1,
+   "explain": "Poor 1-h increments with anti-HLA antibodies, and no nonimmune cause (fever, splenomegaly, bleeding, DIC, amphotericin B), indicate alloimmune refractoriness. HLA-compatible (crossmatched) platelets are preferred. (A: Antihistamines don't affect platelet survival.) (C: Platelets from a blood relative raise the risk of transfusion-associated GVHD and don't address HLA incompatibility.) (D: Storage duration doesn't overcome anti-HLA destruction.) (E: Plasma doesn't replace platelets.) Source: Ch 0118, Alloimmunization/platelet refractoriness; Table 118-4"
+  },
+  {
+   "q": "A 68-year-old man with multiple myeloma treated with an anti-CD38 monoclonal antibody needs an RBC transfusion. His antibody screen shows panreactivity with all reagent red cells. What step allows a valid alloantibody screen?",
+   "options": [
+    "Testing a sample drawn after a dose of IVIG",
+    "Switching to a cold-agglutinin screen at 4°C",
+    "Transfusing group O, D-negative RBCs without testing",
+    "Dithiothreitol pretreatment of the sample",
+    "Repeating the screen with type AB reagent cells"
+   ],
+   "answer": 3,
+   "explain": "Anti-CD38 IgG binds reagent erythrocytes and interferes with the alloantibody screen. Dithiothreitol pretreatment of the sample offsets this. (A: IVIG doesn't remove the interference.) (B: A 4°C screen detects cold antibodies, not the clinically relevant 37°C alloantibodies.) (C: Transfusing without testing risks hemolysis from undetected alloantibodies.) (E: The antibody screen uses type O reagent cells.) Source: Ch 0118, Hemolytic transfusion adverse reactions — Prevention"
+  }
+ ]
+},
+{
  "id": "harrison-ch0120-disorders-of-platelets-and-vessel-wall",
  "name": "Disorders of Platelets and Vessel Wall (Harrison Ch 120)",
  "blurb": "Step 2 CK review of Harrison's 22e Chapter 120: Disorders of Platelets and Vessel Wall.",
@@ -34641,6 +35477,416 @@ const HARRISON_TOPICS = [
  ]
 },
 {
+ "id": "harrison-ch0130-health-recommendations-for-international-travel",
+ "name": "Health Recommendations for International Travel (Harrison Ch 130)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 130: Health Recommendations for International Travel.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "Most common vaccine-preventable infections acquired during travel?",
+   "back": "Influenza and COVID-19"
+  },
+  {
+   "front": "Leading causes of death in travelers?",
+   "back": "Cardiovascular events and injury (far more than infection)"
+  },
+  {
+   "front": "Ideal timing of a pretravel consultation?",
+   "back": "4–6 weeks before travel"
+  },
+  {
+   "front": "Interval between oral cholera and oral typhoid vaccines?",
+   "back": "Oral typhoid ≥8 h after oral cholera vaccine"
+  },
+  {
+   "front": "Rule for spacing live virus vaccines (YF, MMR, varicella, LAIV)?",
+   "back": "Same day or ≥28 days apart; otherwise repeat the second after ≥28 days"
+  },
+  {
+   "front": "Hepatitis A vaccine before travel in a healthy young adult?",
+   "back": "One dose is protective; booster at 6–18 months gives lifelong immunity"
+  },
+  {
+   "front": "Hepatitis A traveler >40 y or immunocompromised?",
+   "back": "Consider hepatitis A immune globulin (0.1 mL/kg) at a separate site with the first dose"
+  },
+  {
+   "front": "Hepatitis B options for a traveler departing soon?",
+   "back": "Accelerated Twinrix (days 0, 7, 21–30) or Heplisav-B (0 and 1 month)"
+  },
+  {
+   "front": "Evidence of measles immunity in U.S. adults?",
+   "back": "2 doses ≥28 days apart, serology, lab-confirmed disease, or birth before 1957"
+  },
+  {
+   "front": "Rubella immunity — doses needed?",
+   "back": "One dose"
+  },
+  {
+   "front": "Region where most U.S. typhoid is acquired?",
+   "back": "South Asia (rising antimicrobial resistance)"
+  },
+  {
+   "front": "Two typhoid vaccines and boosters?",
+   "back": "Injectable Vi polysaccharide (2 y); oral live attenuated, 4 doses 48 h apart (5 y)"
+  },
+  {
+   "front": "Typhoid vaccine in immunocompromise?",
+   "back": "Vi polysaccharide (oral live vaccine contraindicated)"
+  },
+  {
+   "front": "Do typhoid vaccines protect against paratyphoid?",
+   "back": "No"
+  },
+  {
+   "front": "Yellow fever endemic regions?",
+   "back": "Sub-Saharan Africa and South America"
+  },
+  {
+   "front": "Yellow fever entry rules triggered by prior travel?",
+   "back": "Endemic country within 10 days; transit ≥12 h in an endemic country"
+  },
+  {
+   "front": "When is yellow fever vaccine valid, and for how long?",
+   "back": "From 10 days after vaccination, for life"
+  },
+  {
+   "front": "Who still needs a 10-year yellow fever booster?",
+   "back": "Pregnant or HIV-infected at vaccination, HSCT after vaccination, high-risk travel"
+  },
+  {
+   "front": "Yellow fever vaccine contraindications?",
+   "back": "Severe immunosuppression (incl. symptomatic HIV or CD4 <200), malignancy, thymus disorder, severe egg allergy"
+  },
+  {
+   "front": "Yellow fever vaccine precautions?",
+   "back": "Age ≥60, pregnancy, breastfeeding, asymptomatic HIV with CD4 200–499"
+  },
+  {
+   "front": "YEL-AVD?",
+   "back": "Yellow fever vaccine viscerotropic disease; resembles YF, can be fatal (~0.3/100,000; higher in elderly, immunosuppressed)"
+  },
+  {
+   "front": "Polio booster for adult traveler?",
+   "back": "Single lifetime IPV booster if going to a country with polio transmission in past 12 months"
+  },
+  {
+   "front": "Hajj/Umrah vaccine requirement?",
+   "back": "Quadrivalent (A, C, Y, W-135) meningococcal vaccine within 3 years"
+  },
+  {
+   "front": "Rabies wound care after any bite or scratch?",
+   "back": "Thorough washing with soap and water (or povidone iodine) and immediate evaluation"
+  },
+  {
+   "front": "Rabies PEP in an unvaccinated traveler?",
+   "back": "Rabies immune globulin + vaccine series"
+  },
+  {
+   "front": "Rabies preexposure series (2022)?",
+   "back": "2 doses, days 0 and 7"
+  },
+  {
+   "front": "Bite in a traveler who had rabies preexposure vaccine?",
+   "back": "Urgent postexposure booster doses still needed"
+  },
+  {
+   "front": "Leading cause of fever in travelers returning from tropics outside sub-Saharan Africa?",
+   "back": "Dengue (malaria from sub-Saharan Africa)"
+  },
+  {
+   "front": "Dengue vaccine for U.S. travelers?",
+   "back": "None FDA-approved (Dengvaxia only for endemic residents with prior infection)"
+  },
+  {
+   "front": "Leading cause of life-threatening infection in travelers?",
+   "back": "Malaria (mostly P. falciparum, sub-Saharan Africa)"
+  },
+  {
+   "front": "Preferred insect repellent?",
+   "back": "DEET 20–50% (plus permethrin-treated clothing, bed nets)"
+  },
+  {
+   "front": "Antimalarials active against dormant P. vivax/ovale liver stages?",
+   "back": "Primaquine and tafenoquine (require normal G6PD)"
+  },
+  {
+   "front": "Presumptive antirelapse therapy?",
+   "back": "Primaquine for returned travelers (G6PD normal) with prolonged vivax/ovale exposure"
+  },
+  {
+   "front": "Antimalarials approved for chemoprophylaxis in pregnancy?",
+   "back": "Mefloquine and chloroquine"
+  },
+  {
+   "front": "Reliable-supply malaria treatment rule?",
+   "back": "In addition to prophylaxis; don't use atovaquone-proguanil if it is the prophylactic drug"
+  },
+  {
+   "front": "Most common causes of travelers' diarrhea?",
+   "back": "Bacterial (~80%): E. coli, Campylobacter, Shigella, Salmonella"
+  },
+  {
+   "front": "Bismuth subsalicylate TD prophylaxis — limits?",
+   "back": "~50% reduction; not >21 days; black tongue, constipation; acetazolamide/warfarin interactions"
+  },
+  {
+   "front": "Antibiotic TD prophylaxis?",
+   "back": "Generally not recommended; rare high-risk travelers — rifaximin over fluoroquinolones"
+  },
+  {
+   "front": "Travelers' diarrhea severity classification?",
+   "back": "Mild (no impact), moderate (interferes), severe (incapacitating); all dysentery = severe"
+  },
+  {
+   "front": "Mild–moderate TD self-treatment?",
+   "back": "Fluids; loperamide alone can be considered"
+  },
+  {
+   "front": "When are antibiotics routinely recommended for TD?",
+   "back": "Severe TD (consider in moderate)"
+  },
+  {
+   "front": "Preferred TD antibiotic and dose?",
+   "back": "Azithromycin 500 mg daily ×3 days or 1000 mg once"
+  },
+  {
+   "front": "Why avoid quinolones for TD in Southeast/South Asia?",
+   "back": "Quinolone-resistant Campylobacter"
+  },
+  {
+   "front": "Rifaximin limitations in TD?",
+   "back": "Campylobacter resistant; efficacy in dysentery not established"
+  },
+  {
+   "front": "Risks of antibiotics for TD?",
+   "back": "C. difficile, MDR colonization (ESBL Enterobacteriaceae), interactions"
+  },
+  {
+   "front": "Causes of persistent TD (≥14 days)?",
+   "back": "Protozoa, C. difficile, postinfectious IBS"
+  },
+  {
+   "front": "Freshwater exposure risks?",
+   "back": "Schistosomiasis, leptospirosis (e.g., Lake Malawi, Nile rafting)"
+  },
+  {
+   "front": "Altitude at which to counsel on altitude illness?",
+   "back": ">2500 m (prophylaxis e.g. acetazolamide)"
+  },
+  {
+   "front": "TD antibiotics + antiarrhythmics/antidepressants?",
+   "back": "Additive QT prolongation (azithromycin, quinolones)"
+  },
+  {
+   "front": "Glucocorticoid dose that precludes live vaccines?",
+   "back": "Prednisone ≥20 mg/day for ≥2 weeks"
+  },
+  {
+   "front": "Timing of vaccines before planned immunosuppression?",
+   "back": "Inactivated ≥2 weeks; live ≥4 weeks before"
+  },
+  {
+   "front": "Live MMR/varicella in HIV?",
+   "back": "CD4 >200 for ≥6 months"
+  },
+  {
+   "front": "Vaccines to avoid in HIV?",
+   "back": "Oral typhoid and live attenuated influenza"
+  },
+  {
+   "front": "Best time in pregnancy to travel (ACOG)?",
+   "back": "Weeks 14–28"
+  },
+  {
+   "front": "Why are VFR travelers high risk?",
+   "back": "Off-tourist areas, local food/housing; wrongly assume malaria immunity"
+  },
+  {
+   "front": "Fever in a returned traveler — must exclude?",
+   "back": "Malaria, typhoid, leptospirosis"
+  },
+  {
+   "front": "Infections with incubation that can exceed 14 days?",
+   "back": "Typhoid, malaria, leptospirosis, acute schistosomiasis"
+  },
+  {
+   "front": "How long after travel should malaria be considered?",
+   "back": "Up to a year after exposure"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 34-year-old man with asymptomatic HIV infection (CD4+ count 350/μL) plans a trip to an area of South America where yellow fever vaccination is recommended. How is yellow fever vaccine classified for him?",
+   "options": [
+    "Contraindicated",
+    "No restriction; give routinely",
+    "Precaution",
+    "Indicated only with concurrent immune globulin",
+    "Indicated only if he is ≥60 years old"
+   ],
+   "answer": 2,
+   "explain": "Asymptomatic HIV with a CD4+ count of 200–499/μL is a precaution for yellow fever vaccine. (A: Contraindication applies to symptomatic HIV or a CD4+ count <200/μL.) (B: HIV at this CD4 count is a precaution, not unrestricted.) (D: Immune globulin is not part of yellow fever vaccination.) (E: Age ≥60 is itself a precaution, not a requirement.) Source: Ch 0130, Yellow Fever"
+  },
+  {
+   "q": "A 29-year-old woman develops fever, headache and myalgias 5 days after returning from 2 weeks in Thailand. According to the chapter, which infection is the leading cause of fever in travelers returning from tropical destinations outside sub-Saharan Africa?",
+   "options": [
+    "Dengue",
+    "Malaria",
+    "Typhoid fever",
+    "Japanese encephalitis",
+    "Chikungunya"
+   ],
+   "answer": 0,
+   "explain": "Dengue is the leading cause of fever in travelers returning from tropical and subtropical destinations outside sub-Saharan Africa. (B: Malaria is most common from sub-Saharan Africa.) (C: Typhoid is important but less common; most U.S. cases come from South Asia.) (D: Japanese encephalitis risk is <1 per million travelers.) (E: Chikungunya causes ~100–200 U.S. traveler cases a year.) Source: Ch 0130, Dengue"
+  },
+  {
+   "q": "A 40-year-old man traveling in Southeast Asia develops bloody diarrhea with fever that keeps him in bed. Which self-treatment antibiotic is preferred?",
+   "options": [
+    "Ciprofloxacin",
+    "Rifaximin",
+    "Metronidazole",
+    "Loperamide alone, without an antibiotic",
+    "Azithromycin"
+   ],
+   "answer": 4,
+   "explain": "Azithromycin is first line for severe (all dysenteric) diarrhea and in areas of quinolone resistance such as Southeast and South Asia. (A: Quinolone resistance, especially in Campylobacter, limits fluoroquinolones in Southeast Asia.) (B: Rifamycins are ineffective against Campylobacter and unproven in dysentery.) (C: Empirical metronidazole is not recommended.) (D: Antimotility agents alone are for mild or moderate TD; dysentery is severe.) Source: Ch 0130, Gastrointestinal Illness — Self-Treatment"
+  },
+  {
+   "q": "A 25-year-old woman received MMR vaccine at a pharmacy 10 days ago. She now needs varicella vaccine before a trip abroad. How should the varicella vaccine be timed?",
+   "options": [
+    "Give it today; no further dose is needed",
+    "Give it at least 28 days after the MMR dose",
+    "Give it at least 8 h after the MMR dose",
+    "Do not give it; MMR and varicella vaccines cannot both be given within a year",
+    "Give it today with immune globulin at a separate site"
+   ],
+   "answer": 1,
+   "explain": "Live virus vaccines (MMR, varicella, yellow fever, live influenza) are given the same day or at least 28 days apart. (A: A live vaccine given <28 days after another may have an impaired response; if given, it should be repeated after ≥28 days.) (C: The 8-h interval applies to oral typhoid after oral cholera vaccine.) (D: There is no 1-year restriction.) (E: Immune globulin is not part of this schedule.) Source: Ch 0130, Immunizations for Travelers"
+  },
+  {
+   "q": "A 30-year-old woman who is 20 weeks pregnant cannot postpone travel to a malarious area. Which agent is approved for malaria chemoprophylaxis in pregnancy?",
+   "options": [
+    "Doxycycline",
+    "Primaquine",
+    "Atovaquone-proguanil",
+    "Mefloquine",
+    "Tafenoquine"
+   ],
+   "answer": 3,
+   "explain": "Only mefloquine and chloroquine are approved for malaria chemoprophylaxis in pregnancy. (A, B, C, E: Not among the agents the chapter lists as approved in pregnancy.) Source: Ch 0130, Pregnant Travelers"
+  },
+  {
+   "q": "A 35-year-old aid worker returns after 8 months in a region where *Plasmodium vivax* is common. He took atovaquone-proguanil throughout and is well. G6PD activity is normal. Which additional measure should be considered?",
+   "options": [
+    "Primaquine presumptive antirelapse therapy",
+    "A course of mefloquine",
+    "Artemether-lumefantrine treatment",
+    "Extending atovaquone-proguanil for 6 months",
+    "No further measure; atovaquone-proguanil eradicates liver stages"
+   ],
+   "answer": 0,
+   "explain": "Primaquine can be used for presumptive antirelapse therapy in returned travelers without G6PD deficiency who had prolonged P. vivax/ovale exposure and did not use primaquine or tafenoquine. (B, C, D: These do not target dormant liver stages.) (E: Only primaquine and tafenoquine are described as active against dormant liver stages.) Source: Ch 0130, Malaria Prevention"
+  },
+  {
+   "q": "A 52-year-old man is planning the Hajj pilgrimage to Saudi Arabia. Which vaccination must he show proof of?",
+   "options": [
+    "Yellow fever",
+    "Serogroup B meningococcal vaccine",
+    "Quadrivalent meningococcal vaccine within the preceding 3 years",
+    "Typhoid vaccine within the preceding 2 years",
+    "Oral cholera vaccine"
+   ],
+   "answer": 2,
+   "explain": "Hajj and Umrah pilgrims must show proof of quadrivalent meningococcal vaccination within the preceding 3 years. (A: Yellow fever requirements depend on travel to endemic countries, not the Hajj.) (B: Serogroup B vaccine is not recommended for travelers except in outbreaks.) (D, E: Not stated as Hajj requirements.) Source: Ch 0130, Meningococcal Disease"
+  },
+  {
+   "q": "A 27-year-old woman plans to scuba dive in Lake Malawi. Which infection should the pretravel counseling specifically address for this activity?",
+   "options": [
+    "Strongyloidiasis",
+    "Schistosomiasis",
+    "Chagas disease",
+    "Cholera",
+    "Hepatitis A"
+   ],
+   "answer": 1,
+   "explain": "Freshwater contact risks schistosomiasis (and leptospirosis); diving in African Rift Valley lakes, especially Lake Malawi, is a classic exposure. (A: Strongyloides is prevented by footwear.) (C: Chagas is transmitted by triatomine bugs in mud or thatch housing.) (D, E: Food- and waterborne infections from ingestion, not diving.) Source: Ch 0130, Activity-Specific Infection Risks"
+  },
+  {
+   "q": "A traveler at high risk of complications from travelers' diarrhea is going on a short trip, and antibiotic prophylaxis is judged appropriate. Which agent is favored?",
+   "options": [
+    "Ciprofloxacin",
+    "Azithromycin",
+    "Doxycycline",
+    "Rifaximin",
+    "Metronidazole"
+   ],
+   "answer": 3,
+   "explain": "Prophylactic antibiotics are generally not recommended, but in rare high-risk travelers short-term prophylaxis with rifaximin is favored over fluoroquinolones. (A: Fluoroquinolones are less favored than rifaximin.) (B: Azithromycin is the preferred treatment, not the favored prophylactic agent.) (C: Not stated for TD prophylaxis.) (E: Metronidazole is not recommended even for empiric treatment.) Source: Ch 0130, Gastrointestinal Illness — Prophylaxis"
+  },
+  {
+   "q": "A 24-year-old veterinary student completed the 2-dose rabies preexposure vaccine series last year. While traveling in Asia she is bitten by a stray dog. After thorough washing with soap and water, what does she need?",
+   "options": [
+    "Nothing further; she is protected by the preexposure series",
+    "Rabies immune globulin alone",
+    "Oral antibiotics only",
+    "A rabies antibody titer before deciding on treatment",
+    "Urgent postexposure booster doses of rabies vaccine"
+   ],
+   "answer": 4,
+   "explain": "People who received the preexposure series still need urgent postexposure booster doses of vaccine after a potential exposure. (A: Preexposure vaccination does not remove the need for postexposure doses.) (B: Immune globulin without vaccine is not the regimen described.) (C: Antibiotics do not prevent rabies.) (D: Titer checks are for ongoing risk >3 years, not for deciding after a bite.) Source: Ch 0130, Rabies"
+  },
+  {
+   "q": "A 55-year-old man born in the United States in 1970 has documentation of one dose of measles-containing vaccine and no serology. He is going to a country with a measles outbreak. What should he receive?",
+   "options": [
+    "A second dose of MMR vaccine",
+    "Nothing; one dose is adequate for adults",
+    "Immune globulin",
+    "Monovalent measles vaccine",
+    "Rubella vaccine only"
+   ],
+   "answer": 0,
+   "explain": "Measles immunity in U.S. adults born after 1956 requires two doses ≥28 days apart, serology, or lab-confirmed disease. MMR is the only measles vaccine for U.S. adults. (B: One dose is adequate only for rubella.) (C: Immune globulin is not the immunity criterion.) (D: Monovalent measles vaccine is not available for adults in the U.S.) (E: He needs measles protection.) Source: Ch 0130, Measles, Mumps, and Rubella"
+  },
+  {
+   "q": "Which of the following regimens is defined as high-dose glucocorticoid therapy that precludes live virus vaccines?",
+   "options": [
+    "Prednisone 10 mg daily for 1 month",
+    "Inhaled glucocorticoid daily for 1 year",
+    "Prednisone 20 mg daily for 3 weeks",
+    "Prednisone 20 mg daily for 5 days",
+    "Topical glucocorticoid cream for 3 weeks"
+   ],
+   "answer": 2,
+   "explain": "High-dose glucocorticoid therapy is ≥20 mg prednisone (or equivalent) daily for ≥2 weeks. (A: Below the dose threshold.) (B, E: Not systemic high-dose therapy.) (D: Below the duration threshold.) Source: Ch 0130, Immunocompromised Travelers"
+  },
+  {
+   "q": "A 48-year-old kidney transplant recipient on tacrolimus and mycophenolate is traveling to South Asia. Which typhoid vaccine is appropriate?",
+   "options": [
+    "Oral live attenuated typhoid vaccine",
+    "None; all typhoid vaccines are contraindicated in transplant recipients",
+    "Oral cholera vaccine, for cross-protection",
+    "Injectable Vi capsular polysaccharide vaccine",
+    "Hepatitis A/B combined vaccine"
+   ],
+   "answer": 3,
+   "explain": "Oral typhoid vaccine is contraindicated in immunocompromised persons; the injectable Vi capsular polysaccharide vaccine is used. (A: Live oral vaccine is contraindicated.) (B: The inactivated Vi vaccine can be given.) (C: Oral cholera vaccine does not protect against typhoid.) (E: Twinrix protects against hepatitis A and B.) Source: Ch 0130, Typhoid Fever; HIV-Infected Travelers"
+  },
+  {
+   "q": "A 62-year-old man taking an antiarrhythmic drug is prescribed azithromycin for self-treatment of travelers' diarrhea. Which drug interaction is the main concern?",
+   "options": [
+    "Rise in INR",
+    "Additive QT interval prolongation",
+    "Serotonin syndrome",
+    "Hypoglycemia",
+    "Reduced absorption of the antiarrhythmic"
+   ],
+   "answer": 1,
+   "explain": "Azithromycin and quinolones can cause additive QT prolongation with some antidepressants and antiarrhythmics. (A: INR changes are described with malaria prophylaxis and warfarin.) (C, D, E: Not interactions the chapter describes.) Source: Ch 0130, Travelers with Preexisting Medical Conditions"
+  }
+ ]
+},
+{
  "id": "harrison-ch0131-pneumonia",
  "name": "Pneumonia (Harrison Ch 131)",
  "blurb": "Step 2 CK review of Harrison's 22e Chapter 131: Pneumonia.",
@@ -35115,6 +36361,348 @@ const HARRISON_TOPICS = [
    ],
    "answer": 2,
    "explain": "Community aspiration pneumonia usually involves CAP pathogens. Routine anaerobic coverage is unnecessary unless dentition is poor or there is a lung abscess, necrotizing pneumonia or empyema. (A: Metronidazole isn't routinely needed.) (B: Clindamycin isn't the standard.) (D: An infiltrate with symptoms warrants treatment.) (E: MDR coverage isn't indicated.) Source: Ch 0131, Etiology; Initial Antibiotic Management"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0132-lung-abscess",
+ "name": "Lung Abscess (Harrison Ch 132)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 132: Lung Abscess.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "Lung abscess definition?",
+   "back": "Necrosis and cavitation of lung after microbial infection; usually single dominant cavity >2 cm"
+  },
+  {
+   "front": "Primary vs secondary lung abscess?",
+   "back": "Primary (~80%): aspiration, anaerobes, no underlying disease. Secondary: underlying condition (obstruction, immunocompromise)"
+  },
+  {
+   "front": "Acute vs chronic lung abscess cutoff?",
+   "back": "Acute <4–6 weeks; chronic ~40% of cases"
+  },
+  {
+   "front": "Major risk factor for primary lung abscess?",
+   "back": "Aspiration"
+  },
+  {
+   "front": "Conditions predisposing to aspiration abscess?",
+   "back": "Altered mental status, alcoholism, overdose, seizures, bulbar dysfunction, stroke, neuromuscular disease, esophageal dysmotility/stricture, GERD, recumbency"
+  },
+  {
+   "front": "Oral factor key to lung abscess development?",
+   "back": "Gingivitis/periodontal disease (anaerobic colonization of gingival crevices)"
+  },
+  {
+   "front": "Lung abscess in an edentulous patient?",
+   "back": "Considered extremely rare by many physicians (teeth are the nidus for bacterial colonization)"
+  },
+  {
+   "front": "Causes of secondary lung abscess?",
+   "back": "Bronchial obstruction (tumor, foreign body); immunocompromise (HIV, transplant); septic emboli"
+  },
+  {
+   "front": "Organisms in primary lung abscess?",
+   "back": "Polymicrobial anaerobes (Peptostreptococcus, Prevotella, Bacteroides, milleri-group strep) + microaerophilic streptococci"
+  },
+  {
+   "front": "Most common organisms in secondary lung abscess?",
+   "back": "Pseudomonas aeruginosa and other gram-negative rods"
+  },
+  {
+   "front": "Secondary lung abscess pathogens in immunocompromise?",
+   "back": "S. aureus, GNRs, Nocardia, Aspergillus, Mucorales, Cryptococcus, Legionella, Rhodococcus equi, Pneumocystis"
+  },
+  {
+   "front": "Lung abscess after influenza — likely organism?",
+   "back": "S. aureus"
+  },
+  {
+   "front": "Embolic lung abscess sources?",
+   "back": "Tricuspid valve endocarditis (S. aureus); Lemierre's syndrome (Fusobacterium necrophorum)"
+  },
+  {
+   "front": "Lemierre's syndrome?",
+   "back": "Pharyngeal infection (F. necrophorum) spreading to carotid sheath → septic jugular vein thrombophlebitis → septic lung emboli"
+  },
+  {
+   "front": "Endemic causes of cavitary lung abscess?",
+   "back": "TB (also M. avium, M. kansasii), Coccidioides, Histoplasma, Blastomyces, Entamoeba, Paragonimus, Strongyloides"
+  },
+  {
+   "front": "Timeline from aspiration pneumonitis to cavitation?",
+   "back": "Necrosis and cavitation over 7–14 days"
+  },
+  {
+   "front": "Most common locations of primary lung abscess?",
+   "back": "Dependent segments: posterior upper lobes and superior lower lobes"
+  },
+  {
+   "front": "Why is the right lung affected more often?",
+   "back": "Right mainstem bronchus is less angulated"
+  },
+  {
+   "front": "Nonspecific lung abscess?",
+   "back": "No pathogen isolated (up to 40% of primary); anaerobes presumed"
+  },
+  {
+   "front": "Putrid lung abscess significance?",
+   "back": "Foul breath/sputum/empyema — essentially diagnostic of anaerobic infection"
+  },
+  {
+   "front": "Typical presentation of anaerobic lung abscess?",
+   "back": "Chronic, indolent: night sweats, fatigue, anemia, foul sputum"
+  },
+  {
+   "front": "Presentation of S. aureus lung abscess?",
+   "back": "Fulminant: high fevers, rapid progression"
+  },
+  {
+   "front": "Exam findings in lung abscess?",
+   "back": "Fever, poor dentition/gingival disease, amphoric/cavernous breath sounds, clubbing, absent gag reflex"
+  },
+  {
+   "front": "Noninfectious mimics of cavitary lung lesion?",
+   "back": "Malignancy, infarction, sequestration, COP, sarcoidosis, GPA, fluid-filled cysts/bullae, septic emboli"
+  },
+  {
+   "front": "Classic chest x-ray of lung abscess?",
+   "back": "Thick-walled cavity with air-fluid level"
+  },
+  {
+   "front": "Advantages of CT in lung abscess?",
+   "back": "Earlier cavitation, underlying cause (malignancy), distinguishes abscess from empyema"
+  },
+  {
+   "front": "Why distinguish peripheral abscess from empyema?",
+   "back": "Empyema may require urgent drainage"
+  },
+  {
+   "front": "Diagnostic approach to primary lung abscess today?",
+   "back": "Empirical anaerobic coverage rather than invasive sampling (e.g. transtracheal aspiration)"
+  },
+  {
+   "front": "Limitation of sputum culture in lung abscess?",
+   "back": "Polymicrobial; may not reflect anaerobes"
+  },
+  {
+   "front": "Workup when secondary abscess or empirical therapy fails?",
+   "back": "Sputum + blood cultures, serology for opportunists; bronchoscopy/BAL or CT-guided aspiration"
+  },
+  {
+   "front": "Risk of bronchoscopy in lung abscess?",
+   "back": "Spillage of abscess contents into the other lung"
+  },
+  {
+   "front": "Risks of CT-guided needle aspiration of abscess?",
+   "back": "Pneumothorax, bronchopleural fistula"
+  },
+  {
+   "front": "Why early diagnostics in immunocompromised hosts?",
+   "back": "Fragile, broad pathogen range, less likely to respond to empirical therapy"
+  },
+  {
+   "front": "Lung abscess with possible bronchial obstruction — next step?",
+   "back": "Early bronchoscopy"
+  },
+  {
+   "front": "Lung abscess with malignancy risk or atypical features?",
+   "back": "Early diagnostics: bronchoscopy with biopsy or CT-guided aspiration"
+  },
+  {
+   "front": "Lung abscess in TB-endemic patient or HIV?",
+   "back": "Early induced sputum to rule out TB"
+  },
+  {
+   "front": "Why is clindamycin preferred to penicillin for primary abscess?",
+   "back": "Oral anaerobes produce β-lactamases; clindamycin superior in trials"
+  },
+  {
+   "front": "Clindamycin regimen for primary lung abscess?",
+   "back": "600 mg IV TID, then 300 mg PO QID after defervescence/improvement"
+  },
+  {
+   "front": "Alternative regimen for primary lung abscess?",
+   "back": "IV β-lactam/β-lactamase inhibitor → PO amoxicillin-clavulanate"
+  },
+  {
+   "front": "Oral fluoroquinolone studied for lung abscess?",
+   "back": "Moxifloxacin 400 mg/d PO (comparable to ampicillin-sulbactam)"
+  },
+  {
+   "front": "Why not metronidazole alone?",
+   "back": "Misses microaerophilic streptococci in the mixed flora"
+  },
+  {
+   "front": "Duration of therapy for primary lung abscess?",
+   "back": "Until imaging shows clearance or small scar (3–14 weeks; ≥6 weeks may be better)"
+  },
+  {
+   "front": "Treatment of secondary lung abscess?",
+   "back": "Target identified pathogen, prolonged course; relieve obstruction / treat underlying condition"
+  },
+  {
+   "front": "Presumed primary abscess not improving?",
+   "back": "Search for underlying cause of secondary abscess"
+  },
+  {
+   "front": "Expected time to defervescence on therapy?",
+   "back": "Up to 7 days"
+  },
+  {
+   "front": "Proportion not responding to antibiotics?",
+   "back": "10–20%"
+  },
+  {
+   "front": "Abscess size unlikely to respond to antibiotics alone?",
+   "back": ">6–8 cm"
+  },
+  {
+   "front": "Options for antibiotic nonresponders without treatable pathogen?",
+   "back": "Surgical resection or percutaneous drainage (esp. poor surgical candidates)"
+  },
+  {
+   "front": "Complications of percutaneous abscess drainage?",
+   "back": "Pleural contamination, pneumothorax, hemothorax"
+  },
+  {
+   "front": "Complications of lung abscess?",
+   "back": "Pneumatoceles, bronchiectasis, recurrence, empyema, life-threatening hemoptysis, massive aspiration"
+  },
+  {
+   "front": "Mortality: primary vs secondary lung abscess?",
+   "back": "Primary as low as 2%; secondary up to 75%"
+  },
+  {
+   "front": "Poor prognostic factors in lung abscess?",
+   "back": "Age >60, malignancy, aerobic bacteria, sepsis, symptoms >8 weeks, size >6 cm"
+  },
+  {
+   "front": "Prevention of aspiration lung abscess?",
+   "back": "Airway protection, oral hygiene, minimize sedation, elevate head of bed"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 52-year-old man with alcohol use disorder and severe periodontal disease has had 5 weeks of low-grade fever, night sweats, fatigue and foul-smelling sputum. Chest radiograph shows a 4-cm thick-walled cavity with an air-fluid level in the superior segment of the right lower lobe. Which organisms are most likely responsible?",
+   "options": [
+    "Pseudomonas aeruginosa and other gram-negative rods",
+    "Staphylococcus aureus",
+    "Mixed anaerobes and microaerophilic streptococci",
+    "Mycobacterium tuberculosis",
+    "Aspergillus species"
+   ],
+   "answer": 2,
+   "explain": "Aspiration risk, gingival disease, an indolent course with night sweats, and putrid sputum point to a primary abscess. These are polymicrobial, with anaerobes and microaerophilic streptococci. Putrid sputum is essentially diagnostic of anaerobic infection. (A: Gram-negative rods are the most common cause of secondary abscesses, not of aspiration-related primary abscesses.) (B: S. aureus causes a fulminant course with high fevers, or embolic abscesses.) (D: TB is an endemic cause, but foul sputum and aspiration risk favor anaerobes.) (E: Aspergillus causes secondary abscesses in immunocompromised hosts.) Source: Ch 0132, Pathology and Microbiology; Clinical Manifestations"
+  },
+  {
+   "q": "In a patient with a primary lung abscess from aspiration, why is the right lung affected more often than the left?",
+   "options": [
+    "The right mainstem bronchus is less angulated",
+    "The right lung has more dependent segments than the left",
+    "The right lower lobe receives more pulmonary blood flow",
+    "Lymphatic drainage of the right lung is slower",
+    "The right lung has a larger pleural surface"
+   ],
+   "answer": 0,
+   "explain": "The right mainstem bronchus is less angulated, so aspirated material reaches the right lung more readily. (B: The source attributes the right-sided predominance to bronchial angulation, not to the number of dependent segments.) (C: Blood flow is not the stated mechanism.) (D: Lymphatic drainage is not the stated mechanism.) (E: Pleural surface area is not the stated mechanism.) Source: Ch 0132, Pathology and Microbiology — Primary Lung Abscesses"
+  },
+  {
+   "q": "A 48-year-old woman with a seizure disorder is diagnosed with a primary lung abscess on CT. She is febrile but hemodynamically stable. Which initial antibiotic regimen is recommended?",
+   "options": [
+    "Metronidazole monotherapy",
+    "Penicillin G monotherapy",
+    "Vancomycin plus cefepime",
+    "Fluconazole plus ceftriaxone",
+    "Clindamycin 600 mg IV three times daily"
+   ],
+   "answer": 4,
+   "explain": "For primary abscess, clindamycin 600 mg IV three times daily (then 300 mg PO four times daily) or an IV β-lactam/β-lactamase inhibitor is recommended. (A: Metronidazole alone misses microaerophilic streptococci.) (B: Clindamycin proved superior to penicillin because oral anaerobes can produce β-lactamases.) (C: Broad gram-negative and MRSA coverage is not the recommended regimen for an uncomplicated primary abscess.) (D: Antifungal therapy is not indicated for an aspiration abscess.) Source: Ch 0132, Treatment"
+  },
+  {
+   "q": "A clinician plans to treat a primary lung abscess with metronidazole alone because it provides excellent anaerobic coverage. What is the main problem with this plan?",
+   "options": [
+    "Metronidazole does not penetrate abscess cavities",
+    "Metronidazole does not cover the microaerophilic streptococci in the mixed flora",
+    "Oral anaerobes are uniformly resistant to metronidazole",
+    "Metronidazole cannot be given orally",
+    "Metronidazole causes rapid emergence of β-lactamase production"
+   ],
+   "answer": 1,
+   "explain": "Metronidazole covers anaerobes but not the microaerophilic streptococci that are often part of the mixed flora, so it is ineffective as a single agent. (A: Penetration is not the stated reason.) (C: The source does not describe anaerobe resistance to metronidazole.) (D: Route is not the stated reason.) (E: β-lactamase production by oral anaerobes is why penicillin underperforms, not a problem with metronidazole.) Source: Ch 0132, Treatment"
+  },
+  {
+   "q": "A 22-year-old man had a sore throat 10 days ago. He now has fever, neck pain and tenderness along the jugular vein, and chest CT shows multiple cavitary lung lesions. Which organism is classically responsible?",
+   "options": [
+    "Streptococcus pyogenes",
+    "Nocardia species",
+    "Staphylococcus aureus",
+    "Fusobacterium necrophorum",
+    "Haemophilus influenzae"
+   ],
+   "answer": 3,
+   "explain": "Lemierre's syndrome is a pharyngeal infection, classically F. necrophorum, that spreads to the carotid sheath. It causes septic jugular thrombophlebitis and septic emboli to the lung. (A: Not the classic Lemierre's organism.) (B: Nocardia causes secondary abscesses in immunocompromised hosts.) (C: S. aureus septic emboli come typically from tricuspid valve endocarditis.) (E: Not listed among lung abscess pathogens.) Source: Ch 0132, Etiology (Lemierre's syndrome); Table 132-1"
+  },
+  {
+   "q": "A 45-year-old man on long-term immunosuppression after a kidney transplant develops a cavitary lung lesion. He shows no improvement after 5 days of empirical therapy. What is the most appropriate next step?",
+   "options": [
+    "Continue the same regimen for 6 weeks before reassessing",
+    "Bronchoscopy with BAL, blood cultures and serology for opportunistic pathogens",
+    "Switch to metronidazole monotherapy",
+    "Immediate lobectomy",
+    "Repeat chest radiograph in 4 weeks"
+   ],
+   "answer": 1,
+   "explain": "In secondary abscesses, or when empirical therapy fails, obtain sputum and blood cultures, serology for opportunistic pathogens, and consider bronchoscopy with BAL or CT-guided aspiration. Immunocompromised hosts are fragile, face a broad range of pathogens and respond less to empirical therapy. (A: Delaying diagnostics is inappropriate in an immunocompromised nonresponder.) (C: Metronidazole alone is ineffective and does not address opportunistic pathogens.) (D: Surgery is for nonresponders whose diagnostics fail to find a treatable pathogen.) (E: Waiting is inappropriate.) Source: Ch 0132, Diagnosis"
+  },
+  {
+   "q": "A 60-year-old patient has a peripheral cavitary lesion with an air-fluid level abutting the chest wall on chest radiograph. Why is CT especially useful in this setting?",
+   "options": [
+    "CT can identify the specific anaerobic species",
+    "CT replaces the need for any antibiotic therapy",
+    "CT is required to measure the cavity's wall thickness for staging",
+    "CT shows whether the patient is likely to respond to clindamycin",
+    "CT distinguishes a peripheral abscess from an empyema that may need urgent drainage"
+   ],
+   "answer": 4,
+   "explain": "CT may distinguish a peripheral lung abscess from a pleural infection such as empyema, which may require urgent drainage. CT also shows cavitation earlier and may reveal an underlying cause. (A: Imaging cannot identify organisms.) (B: Antibiotics remain the primary therapy.) (C: The source describes no CT staging by wall thickness.) (D: The source gives no CT predictor of clindamycin response.) Source: Ch 0132, Diagnosis"
+  },
+  {
+   "q": "A 58-year-old smoker with weight loss and recurrent pneumonia in the same lobe now has a cavitary lesion. Imaging suggests a possible endobronchial obstruction. What is the most appropriate next step?",
+   "options": [
+    "Early bronchoscopy",
+    "Empirical clindamycin alone and reassessment in 6 weeks",
+    "Percutaneous drainage of the cavity",
+    "Induced sputum for acid-fast bacilli only",
+    "Transtracheal aspiration for anaerobic culture"
+   ],
+   "answer": 0,
+   "explain": "Bronchoscopy should be performed early when the history, symptoms or imaging suggest possible bronchial obstruction. Malignancy risk also favors early diagnostics. (B: Empirical therapy alone suits patients with low malignancy likelihood and aspiration risk factors.) (C: Drainage is for antibiotic nonresponders.) (D: Induced sputum is for patients with TB risk factors and does not address obstruction.) (E: Transtracheal aspiration has been largely abandoned for primary abscesses.) Source: Ch 0132, Approach to the Patient"
+  },
+  {
+   "q": "Which feature at presentation predicts a poorer prognosis in a patient with a lung abscess?",
+   "options": [
+    "Age 35 years",
+    "Putrid, foul-smelling sputum",
+    "Isolation of anaerobes only",
+    "Abscess diameter >6 cm",
+    "Symptom duration of 2 weeks"
+   ],
+   "answer": 3,
+   "explain": "Poor prognostic factors are age >60, malignancy-related abscess, aerobic bacteria, sepsis at presentation, symptoms >8 weeks and abscess size >6 cm. (A: Age >60, not young age, is a poor prognostic factor.) (B: Putrid sputum indicates anaerobes; it is not listed as a poor prognostic factor.) (C: Aerobic bacteria, not anaerobes, worsen prognosis.) (E: Only symptom duration >8 weeks is adverse.) Source: Ch 0132, Prognosis and Prevention"
+  },
+  {
+   "q": "A patient with a 9-cm primary lung abscess remains febrile, and the cavity enlarges after 3 weeks of appropriate antibiotics. Cultures identify no treatable pathogen. He is a poor surgical candidate because of severe COPD. What is the most appropriate management?",
+   "options": [
+    "Add metronidazole to the current regimen",
+    "Stop antibiotics and observe",
+    "Percutaneous drainage of the abscess",
+    "Switch to penicillin G",
+    "Bronchoscopic lavage every week"
+   ],
+   "answer": 2,
+   "explain": "Antibiotic nonresponders with no treatable pathogen may need surgical resection or percutaneous drainage. Drainage is especially suited to poor surgical candidates. Abscesses >6–8 cm are less likely to respond to antibiotics alone. (A: Adding another agent does not address a large abscess that is not responding.) (B: Persistent infection requires definitive clearance.) (D: Clindamycin is superior to penicillin.) (E: The source does not describe serial lavage as treatment; bronchoscopy risks spillage into the other lung.) Source: Ch 0132, Treatment"
   }
  ]
 },
