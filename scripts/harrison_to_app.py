@@ -32,7 +32,7 @@ CHAPTER_MAP = {
     104: "Hematology", 105: "Hematology", 107: "Hematology", 108: "Hematology", 117: "Hematology", 118: "Hematology", 109: "Hematology", 110: "Hematology", 111: "Hematology", 112: "Hematology",
     113: "Hematology", 114: "Hematology", 116: "Hematology", 120: "Hematology", 121: "Hematology", 122: "Hematology",
     123: "Hematology", 127: "Infectious Diseases", 129: "Infectious Diseases", 130: "Infectious Diseases", 131: "Infectious Diseases", 132: "Infectious Diseases", 133: "Infectious Diseases", 134: "Infectious Diseases",
-    37: "Infectious Diseases", 135: "Infectious Diseases", 136: "Infectious Diseases", 138: "Infectious Diseases", 139: "Infectious Diseases", 140: "Infectious Diseases", 141: "Infectious Diseases", 143: "Infectious Diseases", 183: "Infectious Diseases",
+    37: "Infectious Diseases", 135: "Infectious Diseases", 136: "Infectious Diseases", 137: "Infectious Diseases", 138: "Infectious Diseases", 139: "Infectious Diseases", 140: "Infectious Diseases", 141: "Infectious Diseases", 142: "Infectious Diseases", 143: "Infectious Diseases", 145: "Infectious Diseases", 146: "Infectious Diseases", 183: "Infectious Diseases",
     187: "Infectious Diseases", 191: "Infectious Diseases", 197: "Infectious Diseases", 198: "Infectious Diseases", 206: "Infectious Diseases", 208: "Infectious Diseases",
     247: "Cardiology", 252: "Cardiology", 256: "Cardiology", 258: "Cardiology", 264: "Cardiology", 265: "Cardiology", 272: "Cardiology", 273: "Cardiology",
     274: "Cardiology", 275: "Cardiology", 281: "Cardiology", 284: "Cardiology", 285: "Cardiology", 286: "Cardiology", 288: "Cardiology", 290: "Cardiology",

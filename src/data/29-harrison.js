@@ -38487,6 +38487,424 @@ const HARRISON_TOPICS = [
  ]
 },
 {
+ "id": "harrison-ch0137-intraabdominal-infections-and-abscesses",
+ "name": "Intraabdominal Infections and Abscesses (Harrison Ch 137)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 137: Intraabdominal Infections and Abscesses.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "Sites where intraperitoneal fluid/pus most often collects?",
+   "back": "Pelvis, right and left subphrenic spaces, Morrison's pouch"
+  },
+  {
+   "front": "Most common setting of primary bacterial peritonitis (PBP) in adults?",
+   "back": "Cirrhosis with preexisting ascites"
+  },
+  {
+   "front": "Most common manifestation of PBP?",
+   "back": "Fever (up to 80%)"
+  },
+  {
+   "front": "PBP clues besides fever and pain?",
+   "back": "Encephalopathy, or unexplained jaundice or AKI in a cirrhotic"
+  },
+  {
+   "front": "Diagnostic ascitic criterion for PBP?",
+   "back": ">250 PMN/µL (not applicable to secondary peritonitis)"
+  },
+  {
+   "front": "Typical PBP microbiology?",
+   "back": "Single organism, usually enteric GNB (E. coli); sometimes streptococci, enterococci, pneumococci"
+  },
+  {
+   "front": "Presumed PBP grows multiple organisms including anaerobes — implication?",
+   "back": "Reconsider; search for secondary peritonitis (CT)"
+  },
+  {
+   "front": "How to improve ascitic culture yield?",
+   "back": "10 mL into blood culture bottle, before antibiotics, plus simultaneous blood cultures"
+  },
+  {
+   "front": "Risk factors for MDR PBP?",
+   "back": "Nosocomial origin, long-term norfloxacin prophylaxis, recent MDR infection, recent β-lactam use"
+  },
+  {
+   "front": "Empirical PBP therapy (moderate illness, low MDR)?",
+   "back": "Third-generation cephalosporin, e.g., cefotaxime"
+  },
+  {
+   "front": "Is anaerobic coverage needed in PBP?",
+   "back": "No"
+  },
+  {
+   "front": "Albumin regimen in PBP?",
+   "back": "1.5 g/kg within 6 h, then 1.0 g/kg on day 3 (mortality benefit)"
+  },
+  {
+   "front": "PBP patients who benefit most from albumin?",
+   "back": "Creatinine ≥1 mg/dL, BUN ≥30 mg/dL or bilirubin ≥5 mg/dL"
+  },
+  {
+   "front": "PBP treatment duration?",
+   "back": "As little as 5 days if rapid response and negative blood cultures; up to 2 weeks if bacteremic or slow"
+  },
+  {
+   "front": "PBP 1-year recurrence without prophylaxis?",
+   "back": "Up to 70%"
+  },
+  {
+   "front": "Secondary PBP prophylaxis options?",
+   "back": "Fluoroquinolone or TMP-SMX one DS tablet daily"
+  },
+  {
+   "front": "Primary PBP prophylaxis — highest-risk group?",
+   "back": "Ascitic protein <1.5 g/dL plus renal dysfunction and/or liver failure"
+  },
+  {
+   "front": "Microbiology of secondary peritonitis?",
+   "back": "Mixed facultative GNB plus anaerobes (especially colonic source)"
+  },
+  {
+   "front": "Ruptured gastric ulcer vs ruptured colon — peritonitis type?",
+   "back": "Gastric: chemical, low bacterial load; colon: little chemical, intense infection"
+  },
+  {
+   "front": "Role of paracentesis in secondary peritonitis?",
+   "back": "Rarely indicated (exception: trauma to exclude hemoperitoneum)"
+  },
+  {
+   "front": "Suspected secondary peritonitis — stable vs unstable?",
+   "back": "Stable: emergent abdominal CT; unstable: surgery without imaging"
+  },
+  {
+   "front": "Empirical therapy, community-acquired mild-moderate secondary peritonitis?",
+   "back": "Piperacillin/tazobactam, or FQ or 3rd-gen cephalosporin plus metronidazole"
+  },
+  {
+   "front": "ICU / health care–associated secondary peritonitis — coverage?",
+   "back": "Antipseudomonal: imipenem, meropenem, high-dose pip/tazo, or cefepime/ceftazidime + metronidazole"
+  },
+  {
+   "front": "Main survival determinant in secondary peritonitis?",
+   "back": "Urgency and success of source control (not antibiotic choice)"
+  },
+  {
+   "front": "Usual organisms in CAPD peritonitis?",
+   "back": "Skin flora — Staphylococcus spp. (~45%); single organism"
+  },
+  {
+   "front": "CAPD peritonitis dialysate criterion?",
+   "back": ">100 WBC/µL with >50% neutrophils"
+  },
+  {
+   "front": "Short-dwell automated PD — how to diagnose peritonitis?",
+   "back": "Use PMN percentage (>50%) rather than absolute WBC count"
+  },
+  {
+   "front": "Most common pathogen in CAPD exit-site infection?",
+   "back": "S. aureus (more common in nasal carriers)"
+  },
+  {
+   "front": "Empirical CAPD peritonitis therapy?",
+   "back": "Cefazolin (vancomycin if high MRSA) plus ceftazidime or FQ, intraperitoneally"
+  },
+  {
+   "front": "CAPD peritonitis duration?",
+   "back": "14 days; up to 21 days (and consider catheter removal) with exit-site/tunnel infection"
+  },
+  {
+   "front": "Fungal CAPD peritonitis — catheter?",
+   "back": "Remove immediately"
+  },
+  {
+   "front": "Anaerobe most often isolated from intraabdominal infections and abscesses?",
+   "back": "Bacteroides fragilis (only 0.5% of colonic flora)"
+  },
+  {
+   "front": "Diverticular abscess — rupture risk and surgery?",
+   "back": "Least likely to rupture; usually walls off, surgery not routinely needed"
+  },
+  {
+   "front": "Preemptive antibiotics in necrotizing pancreatitis?",
+   "back": "Not recommended (no RCT benefit)"
+  },
+  {
+   "front": "Infected necrosis on CT-guided aspirate?",
+   "back": "Antibiotics plus surgical and/or percutaneous drainage"
+  },
+  {
+   "front": "Best imaging for intraabdominal abscess?",
+   "back": "CT (ultrasound for RUQ, kidneys, pelvis)"
+  },
+  {
+   "front": "Mainstay of abscess treatment?",
+   "back": "Drainage; antibiotics are adjunctive"
+  },
+  {
+   "front": "Commonest cause of abscess treatment failure?",
+   "back": "Failure to drain (no source control)"
+  },
+  {
+   "front": "Antibiotic duration after adequate source control?",
+   "back": "4–5 days"
+  },
+  {
+   "front": "No improvement 48 h after percutaneous abscess drainage?",
+   "back": "Repeat CT with contrast into cavity and redrain; surgery if still failing"
+  },
+  {
+   "front": "Most common source of pyogenic liver abscess today?",
+   "back": "Biliary tract disease"
+  },
+  {
+   "front": "Liver abscess presentation in the elderly?",
+   "back": "May be FUO only (half lack localizing signs)"
+  },
+  {
+   "front": "Most reliable lab in liver abscess?",
+   "back": "Elevated alkaline phosphatase (70%)"
+  },
+  {
+   "front": "Liver abscess organisms: biliary vs pelvic source?",
+   "back": "Biliary: GNB, enterococci (no anaerobes); pelvic: mixed with B. fragilis"
+  },
+  {
+   "front": "Hematogenous liver abscess organisms?",
+   "back": "Single organism: S. aureus or streptococci (S. milleri group)"
+  },
+  {
+   "front": "Hypermucoviscous K. pneumoniae syndrome?",
+   "back": "Liver abscess, bacteremia, metastatic eye and lung infection; risk after recent ampicillin/amoxicillin"
+  },
+  {
+   "front": "Candida liver abscess setting?",
+   "back": "After fungemia in chemotherapy; presents when neutrophils recover"
+  },
+  {
+   "front": "Amebic liver abscess — serology sensitivity?",
+   "back": ">95% (negative result helps exclude)"
+  },
+  {
+   "front": "Predictors of failed percutaneous liver abscess drainage?",
+   "back": "Multiple large abscesses, viscous pus, yeast, obstructed biliary tree, biliary surgery needed, no response in 4–7 days"
+  },
+  {
+   "front": "Most common associated infection with splenic abscess?",
+   "back": "Bacterial endocarditis (hematogenous)"
+  },
+  {
+   "front": "Most common organisms in splenic abscess?",
+   "back": "Streptococci, then S. aureus"
+  },
+  {
+   "front": "Splenic abscess in sickle cell disease — organism?",
+   "back": "Salmonella"
+  },
+  {
+   "front": "Splenic abscess treatment?",
+   "back": "Splenectomy for multiple/multilocular; percutaneous drainage for single small (<3 cm); vaccinate after splenectomy"
+  },
+  {
+   "front": "Perinephric abscess — current main origin?",
+   "back": "Ascending UTI (>75%)"
+  },
+  {
+   "front": "Most important risk factor for perinephric abscess?",
+   "back": "Obstructing nephrolithiasis (stones in 20–60%)"
+  },
+  {
+   "front": "Organisms in perinephric/renal abscess?",
+   "back": "E. coli, Proteus, Klebsiella"
+  },
+  {
+   "front": "Key clue to perinephric abscess?",
+   "back": "Pyelonephritis still febrile after 4–5 days of therapy"
+  },
+  {
+   "front": "Other clues to perinephric abscess?",
+   "back": "Polymicrobial urine culture, known stones, fever with pyuria but sterile urine"
+  },
+  {
+   "front": "Psoas abscess organism: osteomyelitis vs abdominal source?",
+   "back": "Osteomyelitis/hematogenous: S. aureus; abdominal/pelvic: mixed enteric flora"
+  },
+  {
+   "front": "Psoas abscess presentation?",
+   "back": "Fever, lower abdominal/back pain, pain referred to hip or knee"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 56-year-old man with alcoholic cirrhosis and known ascites presents with fever and mild confusion. He has no abdominal tenderness. Paracentesis is performed. Which ascitic fluid finding establishes the diagnosis of primary (spontaneous) bacterial peritonitis?",
+   "options": [
+    "Total protein >30 g/L",
+    ">100 white blood cells/µL with >50% lymphocytes",
+    ">250 polymorphonuclear leukocytes/µL",
+    "A positive Gram stain",
+    ">300 white blood cells/µL, predominantly mononuclear"
+   ],
+   "answer": 2,
+   "explain": "More than 250 PMNs/µL is diagnostic of primary bacterial peritonitis. Fever is its most common sign, and peritoneal signs may be absent. Sample the fluid of any cirrhotic patient with ascites and fever. (A: Normal peritoneal fluid protein is <30 g/L. Protein content is not the diagnostic criterion.) (B: >100 WBC/µL with >50% neutrophils is the CAPD peritonitis criterion, and lymphocyte predominance is not diagnostic.) (D: Gram stain is often negative in PBP.) (E: Normal fluid has <300 WBC/µL, mostly mononuclear. The PMN count is the criterion.) Source: Ch 0137, Primary (spontaneous) bacterial peritonitis"
+  },
+  {
+   "q": "A 61-year-old woman with cirrhosis is being treated for presumed primary bacterial peritonitis. Ascitic fluid cultures grow Escherichia coli, Enterococcus faecalis and Bacteroides fragilis. What is the most appropriate next step?",
+   "options": [
+    "Contrast-enhanced abdominal CT to look for an intraabdominal source",
+    "Continue the current regimen and repeat paracentesis in 2 weeks",
+    "Start rifaximin prophylaxis",
+    "Discontinue antibiotics because the culture is likely contaminated",
+    "Narrow therapy to ampicillin alone"
+   ],
+   "answer": 0,
+   "explain": "PBP typically yields a single organism. If multiple organisms including anaerobes are recovered, the diagnosis must be reconsidered and a source of secondary peritonitis sought. Contrast-enhanced CT identifies an intraabdominal source. (B: Polymicrobial growth with anaerobes should not be accepted as PBP.) (C: Rifaximin is a prophylaxis option, not a response to a possible perforation.) (D: Mixed flora with anaerobes is the hallmark of secondary peritonitis, not contamination.) (E: Ampicillin does not cover the gram-negative and anaerobic flora, and the source still needs to be found.) Source: Ch 0137, Primary (spontaneous) bacterial peritonitis"
+  },
+  {
+   "q": "A 49-year-old man with cirrhosis is diagnosed with community-acquired primary bacterial peritonitis. He is moderately ill, has had no recent hospitalization or antibiotic exposure, and the local prevalence of multidrug-resistant organisms is low. Which empirical regimen is most appropriate while cultures are pending?",
+   "options": [
+    "Metronidazole alone",
+    "Vancomycin plus metronidazole",
+    "Meropenem plus daptomycin",
+    "Oral rifaximin",
+    "Cefotaxime"
+   ],
+   "answer": 4,
+   "explain": "Third-generation cephalosporins such as cefotaxime (2 g q8h IV) give reasonable initial coverage of gram-negative bacilli and gram-positive cocci. This suits moderately ill patients when the local multidrug-resistant prevalence is low. (A: Anaerobic coverage is not necessary in PBP, and metronidazole misses the usual pathogens.) (B: Vancomycin is added only after prior MRSA infection or colonization. Metronidazole adds nothing needed.) (C: Broader carbapenem/VRE coverage is for nosocomial PBP, prior resistant infection or critical illness.) (D: Rifaximin is being studied for prophylaxis, not for treatment.) Source: Ch 0137, Treatment: Primary Bacterial Peritonitis"
+  },
+  {
+   "q": "A 58-year-old woman with cirrhosis is diagnosed with primary bacterial peritonitis and started on a third-generation cephalosporin. Her serum creatinine is 1.6 mg/dL and total bilirubin is 6 mg/dL. Which additional therapy has been shown to reduce mortality in this setting?",
+   "options": [
+    "Recombinant human activated protein C",
+    "IV albumin, 1.5 g/kg within 6 hours and 1.0 g/kg on day 3",
+    "Empirical anaerobic coverage with metronidazole",
+    "Emergent exploratory laparotomy",
+    "Fluconazole for empirical antifungal coverage"
+   ],
+   "answer": 1,
+   "explain": "Albumin, 1.5 g/kg within 6 h of detection and 1.0 g/kg on day 3, reduces mortality in PBP. Benefit is greatest with creatinine ≥1 mg/dL, BUN ≥30 mg/dL or bilirubin ≥5 mg/dL. (A: Activated protein C was withdrawn in 2011 for bleeding risk and inadequate benefit.) (C: Empirical anaerobic coverage is not necessary in PBP.) (D: Surgery is rarely indicated in PBP in adults.) (E: The chapter gives no role for empirical antifungal therapy in PBP.) Source: Ch 0137, Treatment: Primary Bacterial Peritonitis"
+  },
+  {
+   "q": "A 64-year-old man with cirrhosis has recovered from his first episode of primary bacterial peritonitis. He has normal renal function. Which statement best guides further management?",
+   "options": [
+    "No prophylaxis is needed because recurrence is rare",
+    "Long-term IV vancomycin should be given",
+    "Oral metronidazole should be given daily",
+    "Antibiotic prophylaxis such as trimethoprim-sulfamethoxazole one DS tablet daily is recommended because up to 70% recur within 1 year",
+    "Proton-pump inhibitor therapy should be started to prevent recurrence"
+   ],
+   "answer": 3,
+   "explain": "Up to 70% of patients have a recurrence within 1 year. Antibiotic prophylaxis (a fluoroquinolone or TMP-SMX one DS tablet daily) is recommended after an episode, though the recommendation is being reconsidered as MDRO risks rise. (A: Recurrence is common, not rare.) (B: IV vancomycin is not a prophylactic regimen.) (C: Metronidazole is not a listed prophylaxis regimen.) (E: Gastric acid suppression may increase PBP risk.) Source: Ch 0137, Prevention"
+  },
+  {
+   "q": "A 70-year-old woman presents with fever, diffuse abdominal pain and rebound tenderness. She has marked leukocytosis with a left shift. She is hemodynamically stable. Secondary peritonitis from a perforated viscus is suspected. Which is the most appropriate next step to identify the source?",
+   "options": [
+    "Emergent abdominal CT",
+    "Diagnostic paracentesis with cell count",
+    "Barium enema",
+    "Gallium scan",
+    "Culture of fluid from an existing surgical drain"
+   ],
+   "answer": 0,
+   "explain": "In secondary peritonitis, emergent studies such as abdominal CT should be done to find the source if the patient is hemodynamically stable. Unstable patients may need surgery without imaging. (B: Paracentesis is rarely the procedure of choice in secondary peritonitis. Trauma, to exclude hemoperitoneum, is the exception.) (C: Barium should not be given if perforation is suspected.) (D: Gallium scans are not definitive and need CT follow-up.) (E: Cultures from chronic drain sites are unreliable.) Source: Ch 0137, Secondary peritonitis"
+  },
+  {
+   "q": "A 66-year-old man is admitted with secondary peritonitis from a perforated sigmoid colon. Which factor was shown in a recent study to affect his odds of survival, whereas the choice of empirical antibiotic did not?",
+   "options": [
+    "Addition of enterococcal coverage",
+    "Addition of empirical antifungal therapy",
+    "Urgency and success of source control",
+    "Use of a carbapenem instead of a cephalosporin",
+    "Measurement of serum procalcitonin"
+   ],
+   "answer": 2,
+   "explain": "In a recent study, the urgency and success of source control affected survival, while the choice of empirical antibiotics did not. Secondary peritonitis usually needs surgery as well as antibiotics. (A: Enterococcal coverage is optional in very ill patients and was not the survival determinant.) (B: Antifungals are warranted only when Candida grows from a sterile site.) (D: The antibiotic choice did not affect survival.) (E: Not discussed in the chapter.) Source: Ch 0137, Treatment: Secondary Peritonitis"
+  },
+  {
+   "q": "A 45-year-old woman on continuous ambulatory peritoneal dialysis (CAPD) has abdominal pain and cloudy dialysate with 600 WBC/µL, 85% neutrophils. Dialysate culture grows Candida albicans. Besides antifungal therapy, what is the most appropriate management?",
+   "options": [
+    "Continue intraperitoneal antibiotics for 21 days",
+    "Remove the peritoneal dialysis catheter immediately",
+    "Repeat the cell count and culture after 96 hours before acting",
+    "Switch to intermittent once-daily intraperitoneal dosing",
+    "Add intraperitoneal vancomycin"
+   ],
+   "answer": 1,
+   "explain": "In fungal CAPD peritonitis, the catheter should be removed immediately. (A: 21 days is for exit-site or tunnel infection in bacterial peritonitis.) (C: Waiting 48–96 h applies to bacterial infection not responding to treatment, not to fungal infection.) (D: The dosing schedule does not address a fungal catheter infection.) (E: Vancomycin does not treat Candida.) Source: Ch 0137, Treatment: CAPD Peritonitis"
+  },
+  {
+   "q": "A 52-year-old man on CAPD presents with diffuse abdominal pain and cloudy dialysate with >100 WBC/µL, mostly neutrophils. He has no exit-site infection. His dialysis center has a high rate of methicillin-resistant Staphylococcus aureus. Which empirical regimen is most appropriate while cultures are pending?",
+   "options": [
+    "Intraperitoneal cefazolin alone",
+    "Oral metronidazole plus fluconazole",
+    "Intraperitoneal cefazolin plus metronidazole",
+    "Intraperitoneal vancomycin plus ceftazidime",
+    "No antibiotics until cultures return"
+   ],
+   "answer": 3,
+   "explain": "Empirical therapy must cover S. aureus, coagulase-negative staphylococci and gram-negative bacilli. Where MRSA rates are high, vancomycin replaces cefazolin. Ceftazidime covers gram-negatives. Loading doses are given intraperitoneally. (A: Cefazolin alone misses MRSA and gram-negative bacilli.) (B: Neither drug targets the usual skin staphylococci.) (C: Lacks MRSA and gram-negative coverage.) (E: Therapy should start empirically while cultures are pending.) Source: Ch 0137, Treatment: CAPD Peritonitis"
+  },
+  {
+   "q": "A 78-year-old woman has had fever of unknown origin for 3 weeks. She has no abdominal pain, no jaundice and no hepatomegaly. Chest radiography shows a new elevation of the right hemidiaphragm. CT reveals a multilocular hepatic abscess. Which laboratory abnormality is the single most reliable finding in this condition?",
+   "options": [
+    "Elevated bilirubin",
+    "Elevated aspartate aminotransferase",
+    "Hypoalbuminemia",
+    "Positive blood cultures",
+    "Elevated alkaline phosphatase"
+   ],
+   "answer": 4,
+   "explain": "An elevated alkaline phosphatase (70%) is the single most reliable laboratory finding in liver abscess. FUO may be its only manifestation, especially in the elderly. (A: Bilirubin is elevated in only ~50%.) (B: AST is elevated in only ~48%.) (C: Hypoalbuminemia occurs in ~33%.) (D: Bacteremia occurs in only one-third to one-half.) Source: Ch 0137, Liver abscess"
+  },
+  {
+   "q": "A 50-year-old man who recently moved from Southeast Asia presents with fever and right upper quadrant pain, followed by sudden painful vision loss in one eye. He took amoxicillin 3 weeks ago for sinusitis. CT shows a liver abscess, and blood cultures are positive. Which organism is the most likely cause?",
+   "options": [
+    "Hypermucoviscous Klebsiella pneumoniae",
+    "Bacteroides fragilis",
+    "Entamoeba histolytica",
+    "Candida albicans",
+    "Streptococcus milleri group"
+   ],
+   "answer": 0,
+   "explain": "Community-acquired hypermucoviscous K. pneumoniae causes liver abscess, bacteremia and metastatic eye and lung infection. It was described in Southeast Asia. Ampicillin/amoxicillin in the previous 30 days increases risk. (B: B. fragilis is typical of abscesses from pelvic or intraperitoneal sources, without metastatic eye infection.) (C: Amebic abscess is not associated with metastatic eye infection in the chapter.) (D: Candida liver abscess follows fungemia during chemotherapy-induced neutropenia.) (E: S. milleri group causes hematogenous abscesses, but the eye syndrome and amoxicillin link point to Klebsiella.) Source: Ch 0137, Liver abscess"
+  },
+  {
+   "q": "A 38-year-old woman with infective endocarditis develops persistent fever and left-sided pleuritic pain. CT of the abdomen shows a solitary splenic abscess. Which organism is most commonly isolated from splenic abscesses?",
+   "options": [
+    "Salmonella species",
+    "Bacteroides fragilis",
+    "Streptococcal species",
+    "Candida species",
+    "Escherichia coli"
+   ],
+   "answer": 2,
+   "explain": "Streptococcal species are the most common isolates from splenic abscesses, followed by S. aureus, reflecting the link with endocarditis. (A: Salmonella is fairly common, especially in sickle cell disease, but is not the most common.) (B: Anaerobes accounted for only 5% of isolates in the largest series.) (D: Candida is not the predominant cause in the chapter.) (E: Gram-negative aerobes are increasing but are not the most common.) Source: Ch 0137, Splenic abscess"
+  },
+  {
+   "q": "A 60-year-old woman with diabetes and known kidney stones is treated for pyelonephritis. She remains febrile after 5 days of appropriate IV antibiotics. Which is the most appropriate next step?",
+   "options": [
+    "Extend the same antibiotics for another 2 weeks without imaging",
+    "Renal ultrasonography or abdominal CT",
+    "Cystoscopy",
+    "Switch to an oral fluoroquinolone",
+    "Indium-labeled WBC scan as the definitive test"
+   ],
+   "answer": 1,
+   "explain": "Perinephric or renal abscess should be considered when pyelonephritis remains febrile after 4–5 days of treatment, especially with renal stones. Renal ultrasonography and abdominal CT are the most useful diagnostic tests. (A: Prolonging antibiotics without imaging misses an abscess that needs drainage.) (C: Cystoscopy is not the recommended diagnostic test.) (D: Changing antibiotics does not address a possible abscess.) (E: Tagged WBC scans are not definitive and require CT follow-up.) Source: Ch 0137, Perinephric and renal abscesses"
+  },
+  {
+   "q": "A 55-year-old man has fever, back pain and pain referred to the hip. CT shows a psoas abscess adjacent to an area of vertebral osteomyelitis. He has no intraabdominal disease. Which organism is most likely?",
+   "options": [
+    "Mixed enteric aerobic and anaerobic gram-negative bacilli",
+    "Mycobacterium tuberculosis",
+    "Proteus mirabilis",
+    "Staphylococcus aureus",
+    "Candida albicans"
+   ],
+   "answer": 3,
+   "explain": "S. aureus is most likely when a psoas abscess arises from hematogenous spread or a contiguous focus of osteomyelitis. (A: Mixed enteric flora is most likely with an intraabdominal or pelvic source.) (B: M. tuberculosis was a frequent cause when Pott's disease was common.) (C: Proteus is a cause of perinephric and renal abscesses, not psoas abscesses.) (E: Candida is not a listed cause of psoas abscess.) Source: Ch 0137, Psoas abscess"
+  }
+ ]
+},
+{
  "id": "harrison-ch0138-acute-infectious-diarrheal-diseases-and-bacterial-food-poisoning",
  "name": "Acute Infectious Diarrheal Diseases and Bacterial Food Poisoning (Harrison Ch 138)",
  "blurb": "Step 2 CK review of Harrison's 22e Chapter 138: Acute Infectious Diarrheal Diseases and Bacterial Food Poisoning.",
@@ -40119,6 +40537,424 @@ const HARRISON_TOPICS = [
  ]
 },
 {
+ "id": "harrison-ch0142-encephalitis",
+ "name": "Encephalitis (Harrison Ch 142)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 142: Encephalitis.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "Core features of encephalitis vs meningitis?",
+   "back": "Fever plus altered/depressed consciousness, focal or diffuse neurologic signs, often seizures"
+  },
+  {
+   "front": "Hypothalamic-pituitary complications of encephalitis?",
+   "back": "Temperature dysregulation, diabetes insipidus, SIADH"
+  },
+  {
+   "front": "Most common identified causes of sporadic encephalitis in immunocompetent adults?",
+   "back": "Herpesviruses: HSV, VZV, EBV"
+  },
+  {
+   "front": "Most common cause of sporadic encephalitis (North America)?",
+   "back": "HSV-1"
+  },
+  {
+   "front": "Most common cause of epidemic encephalitis (North America)?",
+   "back": "West Nile virus"
+  },
+  {
+   "front": "Typical CSF in viral encephalitis?",
+   "back": "Lymphocytic pleocytosis, mildly raised protein, normal glucose"
+  },
+  {
+   "front": "CSF pleocytosis >1000/µL in suspected viral encephalitis suggests?",
+   "back": "Nonviral infection or another inflammatory process"
+  },
+  {
+   "front": "Viral encephalitis with neutrophilic CSF in ~45%?",
+   "back": "West Nile virus"
+  },
+  {
+   "front": "Persisting CSF neutrophilia — consider?",
+   "back": "Bacterial infection, leptospirosis, amebic infection, acute hemorrhagic leukoencephalitis"
+  },
+  {
+   "front": "CSF RBCs (>500/µL) in encephalitis — specific for HSV?",
+   "back": "No; ~20% of encephalitis, equally common in nonherpetic focal encephalitis"
+  },
+  {
+   "front": "Low CSF glucose in suspected viral encephalitis suggests?",
+   "back": "Bacterial, fungal, TB, parasitic, leptospiral, syphilitic, sarcoid or neoplastic meningitis"
+  },
+  {
+   "front": "Sensitivity and specificity of HSV CSF PCR?",
+   "back": "~96% and ~99% (equal to or better than brain biopsy)"
+  },
+  {
+   "front": "When can HSV CSF PCR be falsely negative?",
+   "back": "Early (≤72 h after onset) and late (only ~20% positive after ≥14 days)"
+  },
+  {
+   "front": "Early negative HSV PCR but high suspicion?",
+   "back": "Continue acyclovir; repeat CSF PCR in 1–3 days"
+  },
+  {
+   "front": "Does acyclovir make HSV PCR negative?",
+   "back": "Not within ≤1 week (98% still positive); ~50% at 8–14 days"
+  },
+  {
+   "front": "CSF studies needed for VZV CNS infection?",
+   "back": "Both CSF PCR and CSF IgM/intrathecal antibody (complementary)"
+  },
+  {
+   "front": "Best diagnostic test for West Nile encephalitis?",
+   "back": "CSF WNV IgM (diagnostic; IgM doesn't cross the BBB)"
+  },
+  {
+   "front": "Serum WNV IgM alone?",
+   "back": "Shows recent infection; does not establish neuroinvasive disease (may persist >1 year)"
+  },
+  {
+   "front": "Value of serum HSV serology for HSV encephalitis?",
+   "back": "None (high seroprevalence)"
+  },
+  {
+   "front": "HSV encephalitis PCR-negative with illness >1 week — test?",
+   "back": "Intrathecal HSV antibody synthesis (CSF/serum antibody ratio)"
+  },
+  {
+   "front": "Value of negative CSF viral culture in HSV or EBV encephalitis?",
+   "back": "None; >95% of HSV cases are culture negative"
+  },
+  {
+   "front": "Caveat of positive EBV CSF PCR?",
+   "back": "Specificity unknown; may be reactivation in lymphocytes entering the CNS"
+  },
+  {
+   "front": "EV-D68 acute flaccid myelitis — best specimen?",
+   "back": "Nasopharyngeal swab (CSF PCR positive <3%)"
+  },
+  {
+   "front": "Clinical clues to HSV encephalitis?",
+   "back": "Olfactory/gustatory hallucinations, anosmia, bizarre behavior, memory disturbance, any focal finding"
+  },
+  {
+   "front": "HSV encephalitis MRI?",
+   "back": "T2/FLAIR/DWI signal in frontotemporal, cingulate, insular regions (~80% temporal; ~10% normal)"
+  },
+  {
+   "front": "HSV encephalitis EEG?",
+   "back": "Periodic temporal sharp-and-slow complexes every 2–3 s (days 2–15)"
+  },
+  {
+   "front": "MRI pattern of West Nile and other flaviviruses?",
+   "back": "Deep gray matter: thalamus, basal ganglia, brainstem; movement disorders, parkinsonism"
+  },
+  {
+   "front": "VZV CNS disease on MRI?",
+   "back": "Multifocal hemorrhagic and ischemic infarcts (vasculopathy)"
+  },
+  {
+   "front": "CMV encephalitis MRI in immunocompromised patients?",
+   "back": "Enlarged ventricles, periventricular T2 signal, subependymal enhancement"
+  },
+  {
+   "front": "Causes of brainstem encephalitis?",
+   "back": "Flaviviruses, HSV, EV-A71, rabies, Listeria monocytogenes"
+  },
+  {
+   "front": "Causes of acute flaccid (poliomyelitis-like) myelitis?",
+   "back": "WNV, EV-A71, EV-D68"
+  },
+  {
+   "front": "When is brain biopsy indicated in encephalitis?",
+   "back": "PCR nondiagnostic + focal MRI lesion + no autoimmune evidence + deterioration despite acyclovir"
+  },
+  {
+   "front": "Autoimmune encephalitis after HSV encephalitis?",
+   "back": "NMDA receptor antibodies (up to 25%); new symptoms weeks later need immunosuppression"
+  },
+  {
+   "front": "Naegleria fowleri meningoencephalitis?",
+   "back": "Child swimming in warm water; neutrophilic, low-glucose CSF; motile trophozoites on fresh CSF wet mount"
+  },
+  {
+   "front": "Encephalitis in a child with raccoon exposure and eosinophilia?",
+   "back": "Baylisascaris procyonis (raccoon roundworm)"
+  },
+  {
+   "front": "Most common rabies risk in the US?",
+   "back": "Bat exposure (often no recalled bite)"
+  },
+  {
+   "front": "Furious rabies features?",
+   "back": "Fever, fluctuating consciousness, autonomic hyperactivity, hydrophobia/aerophobia"
+  },
+  {
+   "front": "Bat rabies presentation?",
+   "back": "Focal deficits, myoclonus, seizures, hallucinations; phobic spasms not typical"
+  },
+  {
+   "front": "Rabies diagnosis?",
+   "back": "Antigen in nape-of-neck skin biopsy (hair follicle nerves) or brain; PCR of CSF, saliva, tears"
+  },
+  {
+   "front": "Empiric therapy for suspected viral encephalitis?",
+   "back": "IV acyclovir, especially with focal features, while awaiting studies"
+  },
+  {
+   "front": "Acyclovir dose for adult HSV encephalitis?",
+   "back": "10 mg/kg IV q8h for 21 days"
+  },
+  {
+   "front": "Acyclovir dose for neonatal HSV encephalitis?",
+   "back": "20 mg/kg IV q8h for ≥21 days"
+  },
+  {
+   "front": "How to reduce acyclovir nephrotoxicity?",
+   "back": "Dilute ≤7 mg/mL, infuse over 1 h (no bolus), adjust for renal function"
+  },
+  {
+   "front": "Oral valacyclovir after IV acyclovir for HSV encephalitis?",
+   "back": "No added benefit"
+  },
+  {
+   "front": "Treatment of CMV encephalitis?",
+   "back": "Ganciclovir + foscarnet"
+  },
+  {
+   "front": "Dose-limiting toxicity of ganciclovir?",
+   "back": "Granulocytopenia and thrombocytopenia"
+  },
+  {
+   "front": "Foscarnet toxicities?",
+   "back": "Renal impairment (~1/3); low Ca, Mg, K (tetany, arrhythmia, seizures)"
+  },
+  {
+   "front": "Ribavirin use and toxicity in encephalitis?",
+   "back": "Severe La Crosse encephalitis; hemolytic anemia"
+  },
+  {
+   "front": "Specific therapy for West Nile encephalitis?",
+   "back": "None proven; no human vaccine"
+  },
+  {
+   "front": "Encephalitis with ~80% severe sequelae in survivors?",
+   "back": "Eastern equine encephalitis"
+  },
+  {
+   "front": "Predictors of outcome in HSV encephalitis?",
+   "back": "Age and level of consciousness when acyclovir is started"
+  },
+  {
+   "front": "Cause of PML?",
+   "back": "JC virus reactivation; multifocal demyelination sparing spinal cord and optic nerves"
+  },
+  {
+   "front": "Most common PML presentation?",
+   "back": "Visual deficit (homonymous hemianopia), cognitive impairment, hemiparesis, ataxia"
+  },
+  {
+   "front": "Most common condition associated with PML?",
+   "back": "AIDS (up to 5% of AIDS patients)"
+  },
+  {
+   "front": "Natalizumab PML risk factors?",
+   "back": "Anti-JCV antibody positive (high index), prior immunosuppressants, >24 months of therapy"
+  },
+  {
+   "front": "PML MRI?",
+   "back": "Asymmetric coalescing white matter lesions, T2 bright; no edema or mass effect; HIV-PML nonenhancing"
+  },
+  {
+   "front": "PML diagnosis?",
+   "back": "CSF JCV PCR + typical MRI; negative PCR doesn't exclude (biopsy if needed)"
+  },
+  {
+   "front": "PML treatment?",
+   "back": "Restore immunity: ART in HIV; stop natalizumab immediately; steroids for IRIS"
+  },
+  {
+   "front": "SSPE?",
+   "back": "Measles at ~2 years, latency 6–8 years; school decline, myoclonus, no fever; age 5–15"
+  },
+  {
+   "front": "SSPE EEG and CSF?",
+   "back": "Periodic high-voltage sharp slow bursts every 3–8 s; acellular CSF, gamma globulin >20%, high antimeasles antibody"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 45-year-old man is brought in with 2 days of fever, confusion and bizarre behavior. His wife says he complained of a persistent smell of burning rubber. He has a focal seizure in the emergency department. CT shows no mass effect. Lumbar puncture is performed and CSF is sent for HSV PCR. What is the most appropriate next step?",
+   "options": [
+    "Withhold antiviral therapy until the HSV PCR result is available",
+    "Arrange brain biopsy of the temporal lobe",
+    "Start intravenous acyclovir 10 mg/kg every 8 hours",
+    "Start intravenous ganciclovir 5 mg/kg every 12 hours",
+    "Start oral valacyclovir"
+   ],
+   "answer": 2,
+   "explain": "Olfactory hallucinations, bizarre behavior and a focal seizure point to HSV encephalitis. Acyclovir should be started empirically in suspected viral encephalitis, especially with focal features, while awaiting studies; the adult dose is 10 mg/kg IV every 8 h. (A: Efficacy of acyclovir is enhanced when it is started early; therapy should not wait for PCR.) (B: Biopsy is reserved for PCR-negative patients with focal MRI lesions who deteriorate despite acyclovir.) (D: Ganciclovir is used for CMV CNS infection.) (E: Oral antivirals have not been evaluated as primary therapy for encephalitis.) Source: Ch 0142, Treatment: Viral Encephalitis"
+  },
+  {
+   "q": "A 38-year-old woman has fever, aphasia and a right temporal FLAIR abnormality. CSF obtained 36 hours after symptom onset shows 60 lymphocytes/µL, normal glucose and a negative HSV PCR. No alternative diagnosis has been found. She is receiving intravenous acyclovir. What is the most appropriate next step?",
+   "options": [
+    "Continue acyclovir and repeat CSF HSV PCR in 1–3 days",
+    "Stop acyclovir because a negative PCR excludes HSV encephalitis",
+    "Proceed directly to brain biopsy",
+    "Send serum HSV IgG antibodies to establish the diagnosis",
+    "Send CSF viral culture to confirm or exclude HSV"
+   ],
+   "answer": 0,
+   "explain": "HSV CSF PCR can be negative in the first 72 h; with high suspicion and no alternative diagnosis, repeat the PCR (positive when repeated 1–3 days later). PCR results are not affected by ≤1 week of acyclovir, so treatment can continue. (B: A negative PCR greatly reduces but does not exclude HSV encephalitis, especially early.) (C: Biopsy is reserved for progressive deterioration with nondiagnostic PCR.) (D: Serum serology alone is of no value because of high seroprevalence.) (E: >95% of HSV encephalitis cases have negative CSF cultures.) Source: Ch 0142, CSF Polymerase Chain Reaction; Table 142-2"
+  },
+  {
+   "q": "A 72-year-old man in Ohio develops fever, confusion, coarse tremor and asymmetric flaccid weakness of the left arm with absent reflexes and normal sensation in late August. CSF shows 220 cells/µL (50% neutrophils), protein 95 mg/dL and normal glucose. Which test is best for establishing the diagnosis?",
+   "options": [
+    "Serum West Nile virus IgM",
+    "CSF West Nile virus PCR",
+    "CSF viral culture",
+    "MRI of the brain",
+    "CSF West Nile virus IgM"
+   ],
+   "answer": 4,
+   "explain": "Late-summer encephalitis with tremor, poliomyelitis-like flaccid weakness and a neutrophil-rich CSF suggests West Nile virus. CSF WNV IgM is the best test and is diagnostic, because IgM does not cross the blood-brain barrier. (A: Serum IgM shows recent infection but does not establish neuroinvasive disease.) (B: CSF PCR is less sensitive than CSF IgM (useful mainly in the immunocompromised).) (C: CSF culture is of limited utility in viral encephalitis.) (D: MRI is abnormal in only about two-thirds of WNV encephalitis and is not diagnostic.) Source: Ch 0142, Serologic Studies and Antigen Detection"
+  },
+  {
+   "q": "A 41-year-old woman with relapsing multiple sclerosis has received natalizumab for 30 months after prior immunosuppressant therapy; she is anti-JC virus antibody positive. She develops a progressive right homonymous hemianopia and cognitive slowing. MRI shows a coalescing left parieto-occipital white matter lesion without mass effect, and CSF JC virus PCR is positive. What is the most important immediate step?",
+   "options": [
+    "Start mefloquine",
+    "Stop natalizumab immediately",
+    "Start intravenous cidofovir",
+    "Continue natalizumab and add intravenous glucocorticoids",
+    "Switch natalizumab to an extended 6–8-week dosing interval"
+   ],
+   "answer": 1,
+   "explain": "Patients receiving natalizumab who are suspected of having PML should have therapy halted immediately; restoring immune function is the main intervention. (A: A prospective trial of mefloquine showed no benefit.) (C: A randomized trial of cidofovir in PML showed no significant benefit.) (D: Continuing natalizumab is wrong; glucocorticoids are used for IRIS, not as primary PML therapy.) (E: Extended-interval dosing may reduce PML risk but is not management of established PML.) Source: Ch 0142, Treatment: Progressive Multifocal Leukoencephalopathy"
+  },
+  {
+   "q": "An 11-year-old boy, who emigrated from a country without routine childhood immunization, has declining school performance and personality change for 4 months, followed by myoclonic jerks and ataxia. He has had no fever or headache. EEG shows periodic bursts of high-voltage sharp slow waves every 5 seconds on a flat background. Which CSF finding is expected?",
+   "options": [
+    "Neutrophilic pleocytosis with low glucose",
+    "Lymphocytic pleocytosis of several hundred cells with a positive HSV PCR",
+    "Positive JC virus PCR",
+    "Markedly elevated antimeasles antibody with gamma globulin >20% of total protein",
+    "Rubella virus–specific oligoclonal bands in a boy with congenital rubella"
+   ],
+   "answer": 3,
+   "explain": "Measles-associated SSPE presents at 5–15 years with school decline, myoclonus and no fever, with periodic EEG complexes every 3–8 s. CSF is acellular with gamma globulin >20% of total protein and invariably raised antimeasles antibody. (A: A neutrophilic, low-glucose CSF fits Naegleria or bacterial infection.) (B: SSPE CSF is acellular; HSV causes an acute febrile encephalitis.) (C: JC virus causes PML in immunosuppressed patients.) (E: Rubella-specific bands occur in progressive rubella panencephalitis, which follows congenital rubella; nothing here suggests it.) Source: Ch 0142, Subacute Sclerosing Panencephalitis"
+  },
+  {
+   "q": "A previously healthy 9-year-old girl develops severe headache, fever and confusion 5 days after swimming in a warm freshwater lake in July. CSF shows 1800 cells/µL (90% neutrophils), low glucose and a negative Gram stain. Which test is most likely to establish the diagnosis rapidly?",
+   "options": [
+    "Wet mount of warm, fresh CSF",
+    "CSF HSV PCR",
+    "CSF West Nile virus IgM",
+    "Serum anti-NMDA receptor antibodies",
+    "Repeat CSF Gram stain in 24 hours"
+   ],
+   "answer": 0,
+   "explain": "Naegleria fowleri primary amebic meningoencephalitis affects immunocompetent children who swim in warm water; CSF resembles bacterial meningitis, and motile trophozoites can be seen on a wet mount of warm, fresh CSF. (B: HSV encephalitis does not give a neutrophilic, low-glucose CSF.) (C: WNV does not fit a bacterial-type CSF after freshwater swimming.) (D: Autoimmune encephalitis does not cause this acute febrile neutrophilic picture.) (E: Delaying for a repeat Gram stain does not identify amebae.) Source: Ch 0142, Differential Diagnosis"
+  },
+  {
+   "q": "A 50-year-old man in Texas presents with fever, seizures, myoclonus, a left hemiparesis and visual hallucinations. He has no difficulty swallowing water. Two months earlier he found a bat in his bedroom but recalls no bite. CSF shows a lymphocytic pleocytosis. Which test is most useful for diagnosis?",
+   "options": [
+    "Serum rabies antibody in the first week of illness",
+    "CSF viral culture",
+    "Skin biopsy from the nape of the neck for rabies antigen",
+    "EEG for periodic temporal complexes",
+    "CSF HSV PCR as the definitive test for rabies exclusion"
+   ],
+   "answer": 2,
+   "explain": "In the US the most common rabies risk is bat exposure, often without a recalled bite; bat rabies gives focal deficits, myoclonus, seizures and hallucinations without phobic spasms. Diagnosis can be made by rabies antigen in the nerves of hair follicles at the nape of the neck. (A: Serology is frequently negative in the first week.) (B: Culture is not the stated diagnostic method.) (D: Periodic temporal complexes are an HSV feature.) (E: HSV PCR does not diagnose or exclude rabies.) Source: Ch 0142, Differential Diagnosis"
+  },
+  {
+   "q": "A 24-year-old woman completed 21 days of intravenous acyclovir for PCR-proven HSV encephalitis and improved. Four weeks later she develops new agitation, abnormal movements and insomnia. Repeat MRI shows no new lesions. Which test is most appropriate next?",
+   "options": [
+    "HSV resistance genotyping to guide a switch to foscarnet",
+    "Serum and CSF NMDA receptor antibodies",
+    "CSF HSV culture",
+    "Brain biopsy",
+    "Serum HSV IgG titer"
+   ],
+   "answer": 1,
+   "explain": "NMDA receptor antibodies appear in up to 25% of patients after HSV encephalitis; worsening weeks after recovery is often NMDA receptor encephalitis needing immunosuppression rather than acyclovir resistance. (A: Acyclovir resistance has not been a significant clinical problem in immunocompetent patients.) (C: CSF culture is insensitive for HSV.) (D: Biopsy is not indicated before antibody testing.) (E: Serum HSV serology has no diagnostic value.) Source: Ch 0142, Treatment: Viral Encephalitis; Differential Diagnosis"
+  },
+  {
+   "q": "A 70-kg man is to start intravenous acyclovir for suspected HSV encephalitis. Which administration practice minimizes his risk of renal dysfunction?",
+   "options": [
+    "Give each 700-mg dose as a rapid IV bolus",
+    "Give the drug intramuscularly to avoid phlebitis",
+    "Concentrate each dose to 20 mg/mL to reduce fluid volume",
+    "Infuse each dose slowly over 1 hour after dilution to ≤7 mg/mL",
+    "Give the full 30 mg/kg daily dose as one infusion"
+   ],
+   "answer": 3,
+   "explain": "Acyclovir should be diluted to ≤7 mg/mL (700 mg in 100 mL) and each dose infused slowly over 1 h, rather than rapidly, to minimize renal dysfunction. (A: Rapid or bolus infusion increases renal risk.) (B: Intramuscular or subcutaneous administration should be avoided.) (C: Concentrations above 7 mg/mL contradict the dilution guidance.) (E: The dose is divided every 8 h, not given as one daily infusion.) Source: Ch 0142, Treatment: Viral Encephalitis"
+  },
+  {
+   "q": "A 46-year-old man with advanced AIDS develops confusion and fever. MRI shows enlarged ventricles with periventricular T2 hyperintensity and subependymal enhancement on postcontrast T1 images. CSF PCR is positive for cytomegalovirus. Which treatment is recommended?",
+   "options": [
+    "Intravenous acyclovir",
+    "Intravenous ribavirin",
+    "Intravenous isoprinosine",
+    "Mirtazapine",
+    "Ganciclovir combined with foscarnet"
+   ],
+   "answer": 4,
+   "explain": "CMV ventriculitis in the immunocompromised (enlarged ventricles, periventricular T2 signal, subependymal enhancement) is treated with ganciclovir and foscarnet in combination. (A: Acyclovir is the HSV drug.) (B: Ribavirin has reported benefit in La Crosse and some arenavirus or adenovirus encephalitis.) (C: Isoprinosine has been tried in SSPE.) (D: Mirtazapine has case-report use in PML.) Source: Ch 0142, Treatment: Viral Encephalitis; MRI, CT, and EEG"
+  },
+  {
+   "q": "A patient receiving intravenous foscarnet for CMV encephalitis develops perioral tingling, carpopedal spasm and a seizure. Which laboratory abnormality most likely explains this?",
+   "options": [
+    "Low serum calcium and magnesium",
+    "Hemolytic anemia",
+    "Granulocytopenia",
+    "Thrombocytopenia",
+    "Hyperkalemia"
+   ],
+   "answer": 0,
+   "explain": "Foscarnet reduces serum calcium, magnesium and potassium in ~15% of patients, which can cause tetany, arrhythmias or seizures. (B: Hemolytic anemia is the main toxicity of ribavirin.) (C: Granulocytopenia is a major toxicity of ganciclovir.) (D: Thrombocytopenia is listed for ganciclovir and acyclovir, and would not cause tetany.) (E: Foscarnet lowers potassium; it does not raise it.) Source: Ch 0142, Treatment: Viral Encephalitis"
+  },
+  {
+   "q": "A 12-day-old neonate has fever, lethargy and focal seizures; CSF HSV PCR is positive. What is the recommended acyclovir regimen?",
+   "options": [
+    "10 mg/kg IV every 8 hours for 14 days",
+    "10 mg/kg IV every 8 hours for 21 days",
+    "20 mg/kg IV every 8 hours for at least 21 days",
+    "20 mg/kg IV every 12 hours for 10 days",
+    "Oral valacyclovir for 21 days"
+   ],
+   "answer": 2,
+   "explain": "Neonatal HSV CNS infection is less responsive to acyclovir; neonates receive 20 mg/kg every 8 h (60 mg/kg/day) for a minimum of 21 days. (A: Both the dose and the duration are too low.) (B: This is the adult regimen.) (D: Wrong interval and too short.) (E: Oral agents have not been evaluated as primary therapy.) Source: Ch 0142, Treatment: Viral Encephalitis"
+  },
+  {
+   "q": "A 66-year-old woman develops fever, confusion, rest tremor, bradykinesia and myoclonus in September. MRI shows bilateral T2/FLAIR hyperintensity in the thalami and basal ganglia with normal cortex. Which virus is most likely?",
+   "options": [
+    "Herpes simplex virus type 1",
+    "West Nile virus",
+    "Varicella-zoster virus",
+    "JC virus",
+    "Epstein-Barr virus"
+   ],
+   "answer": 1,
+   "explain": "Deep gray matter involvement (thalamus, basal ganglia) with movement disorders such as tremor, myoclonus and parkinsonism suggests a flavivirus; WNV is the leading US cause of epidemic encephalitis, peaking in late summer. (A: HSV favors the frontotemporal, cingulate and insular cortex.) (C: VZV produces a vasculopathy with multifocal hemorrhagic and ischemic infarcts.) (D: JC virus causes white matter PML in immunosuppressed patients.) (E: EBV is not linked to this deep gray matter pattern in the chapter.) Source: Ch 0142, Differential Diagnosis; MRI, CT, and EEG"
+  },
+  {
+   "q": "Four patients with multiple sclerosis are being considered for natalizumab. Which patient has the highest risk of progressive multifocal leukoencephalopathy?",
+   "options": [
+    "Anti-JC virus antibody negative, 36 months of natalizumab",
+    "Anti-JC virus antibody negative, prior immunosuppressant therapy",
+    "Anti-JC virus antibody positive with a low antibody index, 6 months of natalizumab, no prior immunosuppressants",
+    "Anti-JC virus antibody positive, prior immunosuppressant therapy, more than 24 months of natalizumab",
+    "Anti-JC virus antibody positive, 12 months of natalizumab given every 8 weeks"
+   ],
+   "answer": 3,
+   "explain": "PML risk on natalizumab rises with anti-JCV antibody positivity, prior immunosuppressant use and >24 months of therapy; with all three the risk exceeds 1.3 per 100 treated patients. (A: JCV-seronegative patients have a risk <0.1 per 1000.) (B: Seronegativity keeps the risk very low.) (C: Short exposure, low antibody index and no prior immunosuppression carry lower risk.) (E: Extended-interval dosing may significantly reduce risk.) Source: Ch 0142, Chronic Encephalitis — Clinical Features and Pathology"
+  }
+ ]
+},
+{
  "id": "harrison-ch0143-acute-meningitis",
  "name": "Acute Meningitis (Harrison Ch 143)",
  "blurb": "Step 2 CK review of Harrison's 22e Chapter 143: Acute Meningitis.",
@@ -40609,6 +41445,782 @@ const HARRISON_TOPICS = [
    ],
    "answer": 0,
    "explain": "Syphilitic meningitis (a reactive CSF VDRL is diagnostic) is treated with aqueous penicillin G 3–4 MU IV every 4 hours for 10–14 days, followed by weekly benzathine penicillin for 3 weeks. Repeat CSF every 6 months. (B: Benzathine alone is inadequate for neurosyphilis.) (C: Doxycycline isn't the standard.) (D: Single-dose ceftriaxone is inadequate.) (E: Azithromycin is inadequate.) Source: Ch 0143, Treatment: Subacute Meningitis"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0145-brain-abscess-and-empyema",
+ "name": "Brain Abscess and Empyema (Harrison Ch 145)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 145: Brain Abscess and Empyema.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "Brain abscess vs cerebritis?",
+   "back": "Abscess: focal suppurative parenchymal infection with a vascularized capsule; cerebritis: nonencapsulated"
+  },
+  {
+   "front": "Main brain abscess pathogens in immunocompetent hosts?",
+   "back": "Streptococci (incl. viridans), anaerobes (Bacteroides, Fusobacterium), Enterobacteriaceae, staphylococci"
+  },
+  {
+   "front": "Brain abscess pathogens in immunocompromised hosts?",
+   "back": "Nocardia, Toxoplasma gondii, Aspergillus, Candida, Cryptococcus neoformans"
+  },
+  {
+   "front": "Most common cause of brain abscess in Latin America?",
+   "back": "Taenia solium (neurocysticercosis)"
+  },
+  {
+   "front": "Share of brain abscesses with no source?",
+   "back": "Up to 25% (cryptogenic)"
+  },
+  {
+   "front": "Most common source of brain abscess?",
+   "back": "Otitis media/mastoiditis (~1/3), often with cholesteatoma"
+  },
+  {
+   "front": "Location of otogenic abscesses?",
+   "back": "Temporal lobe (55–75%), cerebellum (20–30%)"
+  },
+  {
+   "front": "Location of sinus- or dental-origin abscesses?",
+   "back": "Frontal lobe"
+  },
+  {
+   "front": "Classic organism of sinusitis-related brain abscess?",
+   "back": "Streptococcus milleri"
+  },
+  {
+   "front": "Features of hematogenous brain abscesses?",
+   "back": "Often multiple, MCA territory, gray–white junction, poorly encapsulated"
+  },
+  {
+   "front": "Endocarditis-related brain abscess organisms?",
+   "back": "Viridans streptococci, S. aureus"
+  },
+  {
+   "front": "Why right-to-left shunts cause brain abscess?",
+   "back": "Bacteria bypass the lung filter; hypoxemia/polycythemia create ischemic nidus"
+  },
+  {
+   "front": "Most common pathogen with right-to-left shunt or pulmonary AVM?",
+   "back": "Streptococci"
+  },
+  {
+   "front": "Post-trauma or post-neurosurgical brain abscess organisms?",
+   "back": "MRSA, S. epidermidis, Enterobacteriaceae, Pseudomonas, Clostridium"
+  },
+  {
+   "front": "Stage when ring enhancement appears?",
+   "back": "Early capsule formation (days 10–13)"
+  },
+  {
+   "front": "Why brain abscess survivors develop seizures?",
+   "back": "Gliosis around the capsule"
+  },
+  {
+   "front": "Frequency of the triad headache, fever, focal deficit in brain abscess?",
+   "back": "<50%"
+  },
+  {
+   "front": "Most common symptom of brain abscess?",
+   "back": "Headache (>75%), progressive and refractory"
+  },
+  {
+   "front": "Fever frequency in brain abscess?",
+   "back": "~50%; absence does not exclude it"
+  },
+  {
+   "front": "Temporal lobe abscess signs?",
+   "back": "Dysphasia, upper homonymous quadrantanopia"
+  },
+  {
+   "front": "Cerebellar abscess signs?",
+   "back": "Nystagmus, ataxia, raised ICP"
+  },
+  {
+   "front": "When is meningismus present in brain abscess?",
+   "back": "Only if it ruptures into the ventricle or spreads to subarachnoid space"
+  },
+  {
+   "front": "Imaging advantage of MRI over CT for abscess?",
+   "back": "Detects cerebritis and posterior fossa lesions"
+  },
+  {
+   "front": "DWI finding distinguishing abscess from tumor?",
+   "back": "Restricted diffusion: bright DWI, dark ADC"
+  },
+  {
+   "front": "Best test for organism in brain abscess?",
+   "back": "CT-guided stereotactic aspiration: Gram stain and culture"
+  },
+  {
+   "front": "Brain abscess with positive blood cultures in >85%?",
+   "back": "Listeria"
+  },
+  {
+   "front": "LP in suspected brain abscess or empyema?",
+   "back": "Contraindicated: no diagnostic value, risk of herniation"
+  },
+  {
+   "front": "Main differential of a ring lesion without fever?",
+   "back": "Primary or metastatic brain tumor"
+  },
+  {
+   "front": "Empirical therapy, community-acquired brain abscess?",
+   "back": "3rd/4th-gen cephalosporin + metronidazole"
+  },
+  {
+   "front": "Empirical therapy, post-neurosurgical or trauma brain abscess?",
+   "back": "Ceftazidime + vancomycin (or meropenem + vancomycin)"
+  },
+  {
+   "front": "Indications for craniotomy excision of brain abscess?",
+   "back": "Multiloculated abscess or failed stereotactic aspiration"
+  },
+  {
+   "front": "When is medical therapy alone acceptable for brain abscess?",
+   "back": "Inaccessible, <2–3 cm or cerebritis, or too unstable for surgery"
+  },
+  {
+   "front": "Duration of IV antibiotics for brain abscess?",
+   "back": "At least 6–8 weeks"
+  },
+  {
+   "front": "Anticonvulsants after brain abscess?",
+   "back": "Prophylactic; ≥3 months after resolution, then stop only if EEG normal"
+  },
+  {
+   "front": "Steroids in brain abscess?",
+   "back": "Not routine; only for mass effect/raised ICP, taper fast (delay encapsulation)"
+  },
+  {
+   "front": "Brain abscess mortality and sequelae?",
+   "back": "Mortality <15%; sequelae in ≥20%"
+  },
+  {
+   "front": "Most common parasitic CNS disease worldwide?",
+   "back": "Neurocysticercosis"
+  },
+  {
+   "front": "How neurocysticercosis is acquired?",
+   "back": "Ingesting T. solium eggs"
+  },
+  {
+   "front": "Most common presentation of neurocysticercosis?",
+   "back": "New-onset partial seizures"
+  },
+  {
+   "front": "Vesicular-stage cysticercus on MRI?",
+   "back": "Cyst with scolex, no edema"
+  },
+  {
+   "front": "Colloidal-stage cysticercus on MRI?",
+   "back": "Ring enhancement with substantial edema"
+  },
+  {
+   "front": "Which neurocysticercosis stages get cysticidal therapy?",
+   "back": "Vesicular and colloidal (viable); never calcified"
+  },
+  {
+   "front": "Neurocysticercosis: 1–2 viable cysts vs >2 viable cysts?",
+   "back": "Albendazole alone vs albendazole + praziquantel"
+  },
+  {
+   "front": "Why give steroids before cysticidal therapy?",
+   "back": "Blunt inflammatory reaction to dying parasites"
+  },
+  {
+   "front": "When to stop antiepileptics in neurocysticercosis?",
+   "back": "Lesion resolved and seizure-free 24 months"
+  },
+  {
+   "front": "CNS toxoplasmosis lesion sites?",
+   "back": "Multiple: basal ganglia, thalamus, deep white matter, gray–white junction"
+  },
+  {
+   "front": "CNS toxoplasmosis treatment?",
+   "back": "Sulfadiazine + pyrimethamine + folinic acid"
+  },
+  {
+   "front": "Why folinic acid with pyrimethamine?",
+   "back": "Prevents megaloblastic anemia"
+  },
+  {
+   "front": "Subdural empyema location?",
+   "back": "Between dura and arachnoid"
+  },
+  {
+   "front": "Most common cause and demographic of subdural empyema?",
+   "back": "Frontal sinusitis; young males (3:1, 2nd–3rd decades)"
+  },
+  {
+   "front": "Clinical clues to subdural empyema?",
+   "back": "Sinusitis + fever, headache, contralateral hemiparesis, seizures, nuchal rigidity"
+  },
+  {
+   "front": "Imaging hallmark of subdural empyema?",
+   "back": "Crescent collection; mass effect out of proportion to size"
+  },
+  {
+   "front": "Subdural empyema management?",
+   "back": "Emergent evacuation + 3rd-gen cephalosporin, vancomycin, metronidazole ≥3–4 wk"
+  },
+  {
+   "front": "Cranial epidural abscess vs SDE?",
+   "back": "Between skull and dura; smaller, insidious, little mass effect; mortality <5%"
+  },
+  {
+   "front": "Pott's puffy tumor?",
+   "back": "Frontal bone osteomyelitis (forehead swelling) with epidural abscess"
+  },
+  {
+   "front": "Superior sagittal sinus septic thrombosis: cause and sign?",
+   "back": "Bacterial meningitis; bilateral leg weakness with bilateral Babinski"
+  },
+  {
+   "front": "Septic cavernous sinus thrombosis: source and signs?",
+   "back": "Sphenoid/ethmoid sinusitis; ptosis, proptosis, chemosis, CN III/IV/VI palsies"
+  },
+  {
+   "front": "Gradenigo's syndrome?",
+   "back": "Otitis media + CN VI palsy + retro-orbital/facial pain (transverse sinus thrombosis)"
+  },
+  {
+   "front": "Septic venous sinus thrombosis diagnosis?",
+   "back": "Absent flow void on MRI; confirm with MR/CT venography"
+  },
+  {
+   "front": "Heparin in septic sinus thrombosis?",
+   "back": "If deteriorating despite antibiotics/fluids after meningitis; small hemorrhage not absolute CI"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 19-year-old man with uncorrected cyanotic congenital heart disease and a right-to-left shunt presents with 10 days of worsening headache and new left hemiparesis. MRI shows a ring-enhancing lesion in the right parietal lobe. Which organism group is most likely responsible?",
+   "options": [
+    "Staphylococcus aureus",
+    "Bacteroides spp.",
+    "Streptococci",
+    "Pseudomonas aeruginosa",
+    "Nocardia spp."
+   ],
+   "answer": 2,
+   "explain": "A right-to-left shunt lets bloodborne bacteria bypass the pulmonary capillary bed. Hypoxemia and polycythemia create focal ischemia as a nidus. Streptococci are the most common pathogens in this setting. (A: S. aureus is typical of endocarditis-related or postoperative abscesses.) (B: Bacteroides are typical of otogenic, dental or lung-source abscesses.) (D: Pseudomonas is linked to urinary sepsis, otogenic and post-neurosurgical abscesses.) (E: Nocardia affects immunocompromised hosts.) Source: Ch 0145, Brain abscess — Etiology"
+  },
+  {
+   "q": "A 34-year-old man with long-standing chronic otitis media and a cholesteatoma presents with headache, vomiting, drowsiness, nystagmus and gait ataxia. Fundoscopy shows papilledema. Where is an abscess most likely located?",
+   "options": [
+    "Cerebellum",
+    "Frontal lobe",
+    "Occipital lobe",
+    "Thalamus",
+    "Corpus callosum"
+   ],
+   "answer": 0,
+   "explain": "Otogenic abscesses occur in the temporal lobe (55–75%) and cerebellum (20–30%), and up to 90% of cerebellar abscesses are otogenic. Nystagmus and ataxia localize to the cerebellum, where raised ICP (papilledema, vomiting, drowsiness) may dominate. (B: Frontal abscesses come from sinus or dental infection and cause hemiparesis.) (C: Occipital involvement does not explain ataxia and nystagmus.) (D: The thalamus is a typical site of Toxoplasma lesions, not otogenic spread.) (E: The corpus callosum is not a site of otogenic spread.) Source: Ch 0145, Brain abscess — Etiology; Clinical presentation"
+  },
+  {
+   "q": "A 50-year-old woman has 2 weeks of progressive headache and right arm weakness. MRI shows a 3.5-cm ring-enhancing left frontal lesion with surrounding edema and restricted diffusion. She is hemodynamically stable. Which step most accurately identifies the causative organism?",
+   "options": [
+    "Lumbar puncture with CSF Gram stain and culture",
+    "Serum C-reactive protein",
+    "Two sets of blood cultures alone",
+    "Empirical antibiotics without tissue sampling",
+    "CT-guided stereotactic aspiration with Gram stain and culture"
+   ],
+   "answer": 4,
+   "explain": "Microbiologic diagnosis is most accurate from Gram stain and culture of material obtained by CT-guided stereotactic aspiration. Aspiration is also therapeutic. (A: LP is contraindicated: CSF adds nothing and it risks herniation.) (B: CRP is raised in ~80% but identifies no organism.) (C: Blood cultures are positive in only ~10% overall (>85% only with Listeria).) (D: Therapy should be tailored to aspirate Gram stain and culture.) Source: Ch 0145, Brain abscess — Diagnosis"
+  },
+  {
+   "q": "A 62-year-old afebrile man presents with headache and a single ring-enhancing lesion on contrast MRI. The team must distinguish a brain abscess from a metastatic tumor. Which imaging finding most supports an abscess?",
+   "options": [
+    "Low signal on noncontrast T1-weighted images",
+    "High signal on diffusion-weighted imaging with low signal on the ADC map",
+    "Hypodensity on noncontrast CT",
+    "Normal flow on MR angiography",
+    "Hyperintense edema on FLAIR"
+   ],
+   "answer": 1,
+   "explain": "On diffusion-weighted imaging, an abscess shows high signal from restricted diffusion, with low signal on the ADC map. This helps separate abscess from primary or metastatic tumor, the main differential when fever is absent. (A: Low T1 signal is nonspecific.) (C: Hypodensity on CT does not separate abscess from tumor.) (D: MR angiography does not characterize the lesion.) (E: Surrounding edema occurs with both.) Source: Ch 0145, Brain abscess — Diagnosis; Differential diagnosis"
+  },
+  {
+   "q": "Three weeks after a craniotomy for meningioma resection, a 58-year-old woman develops fever, headache and confusion. MRI shows a ring-enhancing collection in the resection bed. Which empirical regimen is most appropriate while awaiting cultures?",
+   "options": [
+    "Ceftriaxone plus metronidazole",
+    "Cefotaxime alone",
+    "Metronidazole alone",
+    "Ceftazidime plus vancomycin",
+    "Cefepime alone"
+   ],
+   "answer": 3,
+   "explain": "After penetrating trauma or neurosurgery, empirical therapy uses ceftazidime (Pseudomonas coverage) plus vancomycin (staphylococci, including MRSA). Meropenem plus vancomycin is an alternative. (A: Ceftriaxone plus metronidazole is the community-acquired regimen and misses Pseudomonas and MRSA.) (B: Cefotaxime alone misses Pseudomonas, MRSA and anaerobes.) (C: Metronidazole covers only anaerobes.) (E: Cefepime alone lacks staphylococcal (MRSA) coverage.) Source: Ch 0145, Treatment: Brain abscess"
+  },
+  {
+   "q": "In which situation is antibiotic therapy without neurosurgical drainage of a bacterial brain abscess most appropriate?",
+   "options": [
+    "A 1.5-cm nonencapsulated lesion in the cerebritis stage",
+    "A 4-cm encapsulated, surgically accessible frontal abscess",
+    "A multiloculated temporal abscess",
+    "A cerebellar abscess with positive blood cultures",
+    "A frontal abscess in a patient without fever"
+   ],
+   "answer": 0,
+   "explain": "Medical therapy alone is reserved for small (<2–3 cm) or nonencapsulated abscesses (cerebritis), for inaccessible abscesses, and for patients too unstable for surgery. (B: A large, accessible, encapsulated abscess needs drainage.) (C: Multiloculated abscesses are an indication for excision by craniotomy.) (D: Positive blood cultures do not replace drainage.) (E: Fever is absent in ~50% and does not affect the need for drainage.) Source: Ch 0145, Treatment: Brain abscess"
+  },
+  {
+   "q": "A 40-year-old man undergoes stereotactic aspiration of a temporal lobe abscess, and cultures grow streptococci and Bacteroides. What is the minimum duration of parenteral antibiotic therapy?",
+   "options": [
+    "10–14 days",
+    "3–4 weeks",
+    "6–8 weeks",
+    "12 weeks",
+    "7 days"
+   ],
+   "answer": 2,
+   "explain": "All patients with a brain abscess should receive at least 6–8 weeks of parenteral antibiotics. (A: Too short.) (B: 3–4 weeks after drainage is the minimum for subdural empyema, not brain abscess.) (D: The minimum is 6–8 weeks, not 12.) (E: Too short.) Source: Ch 0145, Treatment: Brain abscess"
+  },
+  {
+   "q": "A 45-year-old woman treated for a frontal brain abscess has received prophylactic anticonvulsants. Follow-up MRI now shows resolution of the abscess. How should the anticonvulsant be managed?",
+   "options": [
+    "Stop it immediately once the abscess has resolved",
+    "Continue for at least 3 months after resolution, then decide based on the EEG",
+    "Continue lifelong regardless of the EEG",
+    "Stop it when parenteral antibiotics are completed",
+    "Stop it once CRP normalizes"
+   ],
+   "answer": 1,
+   "explain": "Seizure risk is ~35%. Anticonvulsants continue for at least 3 months after the abscess resolves. If the EEG is abnormal, continue; if normal, taper slowly with a repeat EEG. (A: Stopping at resolution is too early.) (C: A normal EEG allows withdrawal.) (D: Withdrawal is tied to abscess resolution and the EEG, not the antibiotic course.) (E: CRP does not guide anticonvulsant withdrawal.) Source: Ch 0145, Treatment: Brain abscess"
+  },
+  {
+   "q": "A 27-year-old man who emigrated from Mexico presents with his first focal seizure. MRI shows three parenchymal cystic lesions, each containing a small eccentric nodule, with no surrounding edema. Besides an anticonvulsant, which treatment is recommended?",
+   "options": [
+    "Albendazole alone",
+    "No anthelmintic therapy",
+    "Praziquantel alone",
+    "Albendazole plus praziquantel, with a glucocorticoid started beforehand",
+    "Surgical excision of all cysts"
+   ],
+   "answer": 3,
+   "explain": "Cysts with a scolex and no edema are in the vesicular (viable) stage. For more than two viable cysts, albendazole plus praziquantel is recommended, with prednisone or dexamethasone begun first to limit the inflammation from degenerating parasites. (A: Albendazole alone is for 1–2 parenchymal cysts.) (B: Viable (vesicular) cysts should receive cysticidal therapy.) (C: Praziquantel is used with albendazole, not alone.) (E: Surgery is not the recommended treatment for parenchymal cysts.) Source: Ch 0145, Treatment: Infectious focal CNS lesions"
+  },
+  {
+   "q": "A 38-year-old woman from Guatemala has had recurrent focal seizures. Head CT shows several small punctate parenchymal calcifications. MRI shows no cystic or enhancing lesions and no edema. Which management is most appropriate?",
+   "options": [
+    "Albendazole for 10–14 days",
+    "Albendazole plus praziquantel",
+    "Praziquantel for 10–14 days",
+    "Glucocorticoids followed by albendazole",
+    "Anticonvulsant therapy without cysticidal therapy"
+   ],
+   "answer": 4,
+   "explain": "Calcifications are the nodular-calcified stage: the parasite is no longer viable. There is universal agreement that calcified lesions need no cysticidal therapy. Anticonvulsants treat the seizures. (A: Cysticidal drugs are not given for calcified lesions.) (B: Combination therapy is for more than two viable cysts.) (C: Calcified lesions need no cysticidal therapy.) (D: Pretreatment steroids accompany cysticidal therapy, which is not indicated here.) Source: Ch 0145, Diagnosis and Treatment: Infectious focal CNS lesions"
+  },
+  {
+   "q": "A 36-year-old man with untreated HIV infection presents with fever, headache and a seizure. MRI shows multiple ring-enhancing lesions in the basal ganglia, thalamus and gray–white junction with surrounding edema. Serum Toxoplasma IgG is positive. Which regimen is most appropriate?",
+   "options": [
+    "Sulfadiazine, pyrimethamine and folinic acid",
+    "Albendazole plus praziquantel",
+    "Ceftriaxone plus metronidazole",
+    "Dexamethasone alone",
+    "Clindamycin alone"
+   ],
+   "answer": 0,
+   "explain": "Multiple enhancing lesions in the deep white matter, thalamus, basal ganglia and gray–white junction in an HIV-infected patient with positive IgG indicate CNS toxoplasmosis. Treat with sulfadiazine plus pyrimethamine plus folinic acid (folinic acid prevents megaloblastic anemia). (B: Albendazole plus praziquantel treats neurocysticercosis.) (C: This is the empirical regimen for a bacterial abscess.) (D: Glucocorticoids do not treat the parasite.) (E: Clindamycin is an alternative only when combined with pyrimethamine.) Source: Ch 0145, Nonbacterial causes — Diagnosis; Treatment"
+  },
+  {
+   "q": "A 17-year-old boy admitted for frontal sinusitis develops worsening headache, fever, nuchal rigidity, right-sided hemiparesis and focal motor seizures that become generalized. CT shows a crescent-shaped hypodense collection over the left hemisphere, with midline shift far greater than its size would suggest. What is the most appropriate management?",
+   "options": [
+    "Lumbar puncture, then antibiotics based on CSF results",
+    "IV antibiotics alone with repeat imaging in 2 weeks",
+    "Emergent neurosurgical evacuation plus a 3rd-generation cephalosporin, vancomycin and metronidazole",
+    "High-dose dexamethasone alone",
+    "Oral antibiotics and sinus irrigation"
+   ],
+   "answer": 2,
+   "explain": "This is subdural empyema: sinusitis in a young male, then fever, headache, nuchal rigidity, contralateral hemiparesis and seizures. Mass effect is out of proportion to the collection. It is a medical emergency: emergent evacuation is definitive, with a 3rd-generation cephalosporin, vancomycin and metronidazole. (A: LP adds nothing and risks herniation.) (B: Drainage, not antibiotics alone, is definitive. SDE can evolve very rapidly.) (D: Steroids do not treat the infection.) (E: Oral therapy is inadequate for an intracranial empyema.) Source: Ch 0145, Subdural empyema — Clinical presentation; Treatment"
+  },
+  {
+   "q": "A 15-year-old boy with frontal sinusitis has 2 weeks of fever and headache, with soft swelling over the forehead and periorbital edema. He has no focal deficits. Gadolinium MRI shows a lentiform extra-axial collection beneath the frontal bone with linear dural enhancement and no mass effect. What is the diagnosis?",
+   "options": [
+    "Subdural empyema",
+    "Cranial epidural abscess",
+    "Frontal lobe brain abscess",
+    "Superior sagittal sinus thrombosis",
+    "Bacterial meningitis"
+   ],
+   "answer": 1,
+   "explain": "A cranial epidural abscess lies between the inner skull table and the dura. It arises from frontal sinusitis, presents insidiously, and is often accompanied by periorbital edema and Pott's puffy tumor (frontal osteomyelitis). MRI shows a lentiform collection with linear dural enhancement, and mass effect is uncommon. (A: SDE evolves rapidly, with focal deficits and marked mass effect.) (C: A brain abscess is intraparenchymal, not extra-axial.) (D: Sagittal sinus thrombosis presents with seizures, leg weakness and an absent flow void.) (E: Meningitis does not produce an extra-axial collection.) Source: Ch 0145, Cranial epidural abscess"
+  },
+  {
+   "q": "A 42-year-old woman with sphenoid and ethmoid sinusitis develops fever, headache, retro-orbital pain and diplopia. Examination shows ptosis, proptosis, chemosis, impaired movement of the eye, reduced sensation over the forehead and cheek, and a decreased corneal reflex. What is the most likely diagnosis?",
+   "options": [
+    "Superior sagittal sinus thrombosis",
+    "Transverse sinus thrombosis",
+    "Subdural empyema",
+    "Septic cavernous sinus thrombosis",
+    "Temporal lobe abscess"
+   ],
+   "answer": 3,
+   "explain": "Septic cavernous sinus thrombosis most often follows sphenoid or ethmoid sinusitis. It causes fever, headache, retro-orbital pain, diplopia, ptosis, proptosis, chemosis and palsies of CN III, IV and VI, with V1/V2 hyperesthesia and a decreased corneal reflex. (A: Superior sagittal sinus thrombosis presents with seizures, stupor and bilateral leg weakness.) (B: Transverse sinus thrombosis follows otitis or mastoiditis, with headache and earache.) (C: SDE causes hemiparesis and seizures, not orbital signs.) (E: A temporal abscess causes dysphasia or a quadrantanopia.) Source: Ch 0145, Suppurative thrombophlebitis"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0146-infectious-complications-of-bites",
+ "name": "Infectious Complications of Bites (Harrison Ch 146)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 146: Infectious Complications of Bites.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "Main determinant of bite-wound microbiology?",
+   "back": "Oral flora of the biting animal"
+  },
+  {
+   "front": "Share of animal bites from dogs, and dog-bite infection rate?",
+   "back": "80% of animal bites; 15–20% become infected"
+  },
+  {
+   "front": "Onset of dog-bite wound infection?",
+   "back": "8–24 h after the bite"
+  },
+  {
+   "front": "Key organisms in dog-bite infections?",
+   "back": "Pasteurella, β-hemolytic strep, S. aureus (incl. MRSA), S. intermedius, Neisseria weaveri, Eikenella, Capnocytophaga canimorsus, anaerobes"
+  },
+  {
+   "front": "Host factors for systemic infection after dog or cat bites?",
+   "back": "Limb edema/lymphatic compromise (e.g., post-mastectomy arm), immunocompromise (steroids, SLE, leukemia, cirrhosis)"
+  },
+  {
+   "front": "Capnocytophaga canimorsus exposure?",
+   "back": "Dog bite or dog licking a preexisting wound"
+  },
+  {
+   "front": "Capnocytophaga canimorsus clinical picture?",
+   "back": "Fulminant sepsis, DIC, renal failure"
+  },
+  {
+   "front": "Capnocytophaga risk factors?",
+   "back": "Asplenia, impaired liver function, immunosuppression"
+  },
+  {
+   "front": "Capnocytophaga microbiology clue?",
+   "back": "Thin gram-negative rod; blood cultures may take up to 14 days; seen inside neutrophils on Wright-stained smear"
+  },
+  {
+   "front": "Capnocytophaga bacteremia treatment?",
+   "back": "2 weeks IV penicillin G or ampicillin/sulbactam, then oral once improved"
+  },
+  {
+   "front": "Cat-bite infection rate?",
+   "back": "More than half become infected"
+  },
+  {
+   "front": "Why cat bites cause septic arthritis/osteomyelitis more than dog bites?",
+   "back": "Narrow, sharp teeth penetrate deeply, especially over joints of the hand"
+  },
+  {
+   "front": "Main cat-bite pathogen?",
+   "back": "Pasteurella multocida (small gram-negative coccobacillus)"
+  },
+  {
+   "front": "Pasteurella wound infection tempo?",
+   "back": "Rapid, often within hours; severe inflammation, purulent drainage, adenitis"
+  },
+  {
+   "front": "Serious P. multocida infection (pneumonia, sepsis, meningitis) treatment?",
+   "back": "IV penicillin G"
+  },
+  {
+   "front": "Late consequence of cat bites and scratches?",
+   "back": "Cat-scratch disease (Bartonella henselae)"
+  },
+  {
+   "front": "Alligator or piranha bite organism?",
+   "back": "Aeromonas hydrophila"
+  },
+  {
+   "front": "Shark, moray eel, barracuda bite organism?",
+   "back": "Marine Vibrio species"
+  },
+  {
+   "front": "Aquatic animal bite empirical therapy?",
+   "back": "3rd-generation cephalosporin plus doxycycline"
+  },
+  {
+   "front": "Aquatic animal bite: other key step?",
+   "back": "Prompt surgical consult (high risk of necrotizing infection)"
+  },
+  {
+   "front": "Macaque monkey bite: specific risk?",
+   "back": "B virus (Macacine herpesvirus 1): serious CNS infection"
+  },
+  {
+   "front": "Macaque bite: prophylaxis?",
+   "back": "Acyclovir for B virus, plus antibacterial cover as for human bites"
+  },
+  {
+   "front": "Seal, walrus, polar bear bite infection?",
+   "back": "Seal finger (probably Mycoplasma); doxycycline"
+  },
+  {
+   "front": "Snakebite preferred antibiotic (Table 146-1)?",
+   "back": "Piperacillin/tazobactam"
+  },
+  {
+   "front": "Venomous snakebite: other measures?",
+   "back": "Antivenin and tetanus prophylaxis"
+  },
+  {
+   "front": "Rat-bite fever organisms?",
+   "back": "Streptobacillus moniliformis (most US cases), Spirillum minor (mainly Asia)"
+  },
+  {
+   "front": "Feature distinguishing rat-bite fever from acute bite infection?",
+   "back": "Appears after the initial wound has healed"
+  },
+  {
+   "front": "Streptobacillary rat-bite fever presentation?",
+   "back": "3–10 day incubation; fever, headache, severe migratory arthralgias, then maculopapular rash on palms and soles"
+  },
+  {
+   "front": "Spirillary rat-bite fever (sodoku) presentation?",
+   "back": "1–4 week incubation; purple painful swelling at bite, lymphangitis, adenopathy, fever; may form eschar"
+  },
+  {
+   "front": "Rat-bite fever treatment (penicillin allergy)?",
+   "back": "Penicillin VK or ceftriaxone (doxycycline)"
+  },
+  {
+   "front": "Human-bite infection risk by depth?",
+   "back": "~2% superficial vs >25% deep (clenched-fist)"
+  },
+  {
+   "front": "Human-bite aerobes?",
+   "back": "Viridans strep, S. aureus, Eikenella corrodens, H. influenzae"
+  },
+  {
+   "front": "Human-bite anaerobes?",
+   "back": "Present in 50%; many β-lactamase producers (Fusobacterium, Prevotella, Porphyromonas, Peptostreptococcus)"
+  },
+  {
+   "front": "Organism particularly common in clenched-fist injury?",
+   "back": "Eikenella corrodens"
+  },
+  {
+   "front": "Why clenched-fist ('fight bite') injuries are serious?",
+   "back": "Deep spaces of hand inoculated; tendons retract carrying bacteria; care sought late"
+  },
+  {
+   "front": "Clenched-fist injury exam focus?",
+   "back": "Extensor tendons, joints and bone"
+  },
+  {
+   "front": "HIV risk from human bite?",
+   "back": "Possible but quite low; none if skin intact; consider PEP with severe trauma and blood in saliva"
+  },
+  {
+   "front": "Suspicious human-bite wound — ask about?",
+   "back": "Domestic or child abuse"
+  },
+  {
+   "front": "Bite to the hand: consult?",
+   "back": "Hand surgeon"
+  },
+  {
+   "front": "Which uninfected bite wounds should be cultured?",
+   "back": "Bites from animals other than dogs and cats"
+  },
+  {
+   "front": "Cat-bite puncture wound closure?",
+   "back": "Leave unsutured"
+  },
+  {
+   "front": "Facial bite wound closure?",
+   "back": "Usually sutured after cleaning (cosmesis, good blood supply)"
+  },
+  {
+   "front": "Age limit for primary closure of bite wounds?",
+   "back": "Not if >12 h (arm/leg) or >24 h (face)"
+  },
+  {
+   "front": "First-line antibiotic for dog, cat or human bites?",
+   "back": "Amoxicillin/clavulanate (or IV ampicillin/sulbactam)"
+  },
+  {
+   "front": "Bite-infection alternative with cephalosporin?",
+   "back": "Ceftriaxone plus metronidazole (or clindamycin)"
+  },
+  {
+   "front": "Penicillin-allergic bite infection regimen?",
+   "back": "Clindamycin or metronidazole plus TMP-SMX or fluoroquinolone; or moxifloxacin alone"
+  },
+  {
+   "front": "Why avoid clindamycin monotherapy for bites?",
+   "back": "Poor activity against Pasteurella"
+  },
+  {
+   "front": "Why avoid azithromycin for bites?",
+   "back": "Variable activity against P. multocida, E. corrodens, fusobacteria"
+  },
+  {
+   "front": "Eikenella in vitro resistance?",
+   "back": "Clindamycin, metronidazole, penicillinase-resistant penicillins, 1st/2nd-gen cephalosporins, aminoglycosides"
+  },
+  {
+   "front": "Duration for established bite infection?",
+   "back": "5–7 days, no more than 14 (longer for osteomyelitis/septic arthritis)"
+  },
+  {
+   "front": "Which bites always get presumptive antibiotics?",
+   "back": "All human and monkey bites (and aquatic animal bites)"
+  },
+  {
+   "front": "Factors favoring prophylactic antibiotics for bites?",
+   "back": "Crush injury, bone/joint involvement, hand or genital site, diabetes, liver disease, asplenia, lymphatic/venous compromise, prior mastectomy"
+  },
+  {
+   "front": "Prophylactic antibiotic duration for bites?",
+   "back": "3–5 days"
+  },
+  {
+   "front": "Rabies PEP components?",
+   "back": "Rabies immune globulin infiltrated into and around wound plus rabies vaccine"
+  },
+  {
+   "front": "US rabid animals?",
+   "back": "90% wild (raccoons, skunks, foxes, bats); more cats than dogs reported rabid"
+  },
+  {
+   "front": "Tetanus after a bite: primary series done, last booster >5 years?",
+   "back": "Tetanus booster"
+  },
+  {
+   "front": "Tetanus after a bite: primary series incomplete?",
+   "back": "Immunize plus tetanus immune globulin"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 54-year-old man who underwent splenectomy after trauma presents with fever, hypotension, petechiae and acute kidney injury. His dog licked a small cut on his hand 3 days ago. Labs show DIC, and a Wright-stained peripheral smear shows thin rods inside neutrophils. Which organism is most likely?",
+   "options": [
+    "Pasteurella multocida",
+    "Eikenella corrodens",
+    "Capnocytophaga canimorsus",
+    "Staphylococcus intermedius",
+    "Bartonella henselae"
+   ],
+   "answer": 2,
+   "explain": "Capnocytophaga canimorsus follows dog bites or licking of existing wounds and causes fulminant sepsis, DIC and renal failure, especially after splenectomy. It is occasionally seen inside neutrophils on Wright-stained peripheral smears. (A: Pasteurella causes rapid local infection, mainly after cat bites; the smear finding and asplenic sepsis point to Capnocytophaga.) (B: Eikenella is linked to human bites, especially clenched-fist injuries.) (D: S. intermedius is part of dog-bite flora but not this asplenic sepsis syndrome.) (E: Bartonella henselae causes cat-scratch disease, a late consequence of cat bites and scratches.) Source: Ch 0146, Dog Bites"
+  },
+  {
+   "q": "A 35-year-old woman is bitten on the hand by her cat. Within several hours the site is red, swollen and painful, with purulent drainage and tender adenopathy. Which organism is most likely responsible?",
+   "options": [
+    "Pasteurella multocida",
+    "Capnocytophaga canimorsus",
+    "Bartonella henselae",
+    "Aeromonas hydrophila",
+    "Streptobacillus moniliformis"
+   ],
+   "answer": 0,
+   "explain": "Pasteurella multocida, part of normal feline oral flora, causes most cat-bite infections. It advances rapidly, often within hours, with severe inflammation, purulent drainage and adenitis. (B: Capnocytophaga is mainly associated with dog bites and fulminant sepsis in asplenic or cirrhotic hosts.) (C: Bartonella henselae causes cat-scratch disease, a late consequence, not infection within hours.) (D: Aeromonas is linked to bites from aquatic animals such as alligators and piranhas.) (E: Streptobacillus causes rat-bite fever after the wound has healed.) Source: Ch 0146, Cat Bites"
+  },
+  {
+   "q": "A 24-year-old man presents 2 days after punching another man in the mouth. There is a small, swollen, purulent laceration over the third metacarpophalangeal joint. Which organism is particularly associated with this type of injury?",
+   "options": [
+    "Pasteurella multocida",
+    "Capnocytophaga canimorsus",
+    "Aeromonas hydrophila",
+    "Neisseria weaveri",
+    "Eikenella corrodens"
+   ],
+   "answer": 4,
+   "explain": "Eikenella corrodens is a common aerobic isolate in human-bite infections and is particularly common in clenched-fist injuries. (A: Pasteurella is the classic cat- (and dog-) bite pathogen.) (B: Capnocytophaga canimorsus is linked to dog bites.) (C: Aeromonas is linked to aquatic animal bites.) (D: Neisseria weaveri is part of dog-bite flora.) Source: Ch 0146, Human Bites"
+  },
+  {
+   "q": "A 29-year-old laboratory worker was bitten on the finger by a rat; the wound healed uneventfully. One week later she develops fever, chills, headache, severe migratory joint pains and then a maculopapular rash on her palms and soles. Which organism is most likely?",
+   "options": [
+    "Spirillum minor",
+    "Streptobacillus moniliformis",
+    "Pasteurella multocida",
+    "Leptospira species",
+    "Bartonella henselae"
+   ],
+   "answer": 1,
+   "explain": "Streptobacillus moniliformis causes most US rat-bite fever. After the wound heals and a 3–10 day incubation, it causes fever, chills, headache, severe migratory arthralgias and a maculopapular rash on the palms and soles. (A: Spirillum minor (sodoku) occurs mainly in Asia, has a 1–4 week incubation and causes purple swelling at the bite site with lymphangitis.) (C: Pasteurella causes acute wound infection within hours, not illness after healing.) (D: Leptospirosis is in the differential, but this is the classic streptobacillary picture.) (E: Bartonella is associated with cat scratches and bites.) Source: Ch 0146, Other Animal Bites"
+  },
+  {
+   "q": "A 61-year-old woman is bitten on the left forearm by a neighbor's dog 3 hours ago. She had a left mastectomy with axillary node dissection and has lymphedema of that arm. The wound is a small laceration with no sign of infection. Besides irrigation and wound care, what is the most appropriate management?",
+   "options": [
+    "No antibiotics unless signs of infection develop",
+    "Azithromycin for 5 days",
+    "Clindamycin alone for 5 days",
+    "Amoxicillin/clavulanate for 3–5 days",
+    "Amoxicillin/clavulanate for 14 days"
+   ],
+   "answer": 3,
+   "explain": "Bites to an extremity with lymphatic compromise, including prior mastectomy on that side, favor prophylactic antibiotics. Amoxicillin/clavulanate gives the most reliable coverage, and prophylaxis is usually given for 3–5 days. (A: Her lymphedema after mastectomy raises the risk of serious infection, so prophylaxis is favored.) (B: Azithromycin has variable activity against P. multocida, E. corrodens and fusobacteria and should be avoided unless no alternative exists.) (C: Clindamycin monotherapy has poor activity against Pasteurella.) (E: 14 days is the upper limit for treating established infection; prophylaxis lasts 3–5 days.) Source: Ch 0146, Treatment — Presumptive or Prophylactic Therapy"
+  },
+  {
+   "q": "A 40-year-old man presents 2 hours after his cat bit his forearm, leaving two deep, uninfected puncture wounds. After irrigation, how should the puncture wounds be managed?",
+   "options": [
+    "Leave them unsutured",
+    "Close them primarily with sutures",
+    "Close them primarily because they are less than 12 hours old",
+    "Close them primarily because the arm has a good blood supply",
+    "Excise and close them primarily"
+   ],
+   "answer": 0,
+   "explain": "Cat-bite puncture wounds should be left unsutured because of their high rate of infection. (B: Primary suture is avoided for cat-bite punctures.) (C: The 12-hour limit is a reason not to close older wounds; it does not make cat punctures safe to close.) (D: The good blood supply argument applies to facial wounds, which are usually sutured.) (E: Cat-bite punctures are left open, not closed.) Source: Ch 0146, Treatment — Wound Management"
+  },
+  {
+   "q": "A 30-year-old man has an infected dog bite on his calf. He had anaphylaxis to penicillin. Which antibiotic regimen is most appropriate?",
+   "options": [
+    "Clindamycin alone",
+    "Azithromycin alone",
+    "Clindamycin plus trimethoprim-sulfamethoxazole",
+    "Ceftriaxone plus metronidazole",
+    "Amoxicillin/clavulanate"
+   ],
+   "answer": 2,
+   "explain": "For penicillin-allergic patients, especially with immediate-type hypersensitivity, an agent active against gram-positive cocci and anaerobes (clindamycin or metronidazole) is combined with TMP-SMX or a fluoroquinolone. (A: Clindamycin alone has poor activity against Pasteurella.) (B: Azithromycin has variable activity against P. multocida and should be avoided unless no alternative exists.) (D: Cephalosporins can be hazardous with immediate-type penicillin hypersensitivity.) (E: Amoxicillin/clavulanate is a penicillin and is contraindicated after anaphylaxis.) Source: Ch 0146, Treatment — Antibiotic Therapy"
+  },
+  {
+   "q": "A 47-year-old fisherman is bitten on the leg by a shark. The wound is irrigated and debrided. Which empirical antibiotic regimen is preferred?",
+   "options": [
+    "Amoxicillin/clavulanate",
+    "Penicillin VK",
+    "Piperacillin/tazobactam",
+    "Clindamycin alone",
+    "Ceftriaxone plus doxycycline"
+   ],
+   "answer": 4,
+   "explain": "Shark bites carry marine Vibrio species (and Aeromonas from other aquatic animals). A third-generation cephalosporin plus doxycycline is preferred, with prompt surgical consultation because of the high risk of necrotizing infection. (A: Amoxicillin/clavulanate is preferred for dog, cat and human bites.) (B: Penicillin VK is preferred for rodent bites.) (C: Piperacillin/tazobactam is listed for snakebites.) (D: Clindamycin alone does not cover Vibrio or Aeromonas.) Source: Ch 0146, Table 146-1"
+  },
+  {
+   "q": "A 33-year-old woman is bitten on the hand by a dog. She completed her primary tetanus immunization series as a child; her last booster was 7 years ago. What tetanus prophylaxis does she need?",
+   "options": [
+    "No tetanus prophylaxis",
+    "Tetanus booster only",
+    "Tetanus immune globulin only",
+    "Tetanus booster plus tetanus immune globulin",
+    "A full new primary series plus tetanus immune globulin"
+   ],
+   "answer": 1,
+   "explain": "A patient who completed primary immunization but has had no booster in the past 5 years should get a tetanus booster. (A: More than 5 years since her last booster means she needs one.) (C: Tetanus immune globulin is for patients who never completed primary immunization.) (D: Immune globulin plus vaccine is for incomplete primary immunization.) (E: She completed her primary series.) Source: Ch 0146, Treatment — Rabies and Tetanus Prophylaxis"
+  },
+  {
+   "q": "A 27-year-old research technician is bitten on the hand by a macaque monkey. The wound is uninfected. In addition to wound care and presumptive antibacterial therapy, what should be considered?",
+   "options": [
+    "Doxycycline for seal finger",
+    "Hepatitis B immune globulin alone",
+    "Piperacillin/tazobactam for Pseudomonas",
+    "Acyclovir for B virus prophylaxis",
+    "Penicillin VK for rat-bite fever"
+   ],
+   "answer": 3,
+   "explain": "Bites from Old World (macaque) monkeys can transmit B virus, a cause of serious CNS infection; acyclovir prophylaxis should be considered. Monkey bites, like human bites, are always treated presumptively. (A: Seal finger follows bites from seals, walruses and polar bears.) (B: Hepatitis B prophylaxis relates to human bites and relies mainly on vaccine.) (C: Piperacillin/tazobactam is listed for snakebites.) (E: Rat-bite fever follows rodent bites.) Source: Ch 0146, Other Animal Bites; Table 146-1"
   }
  ]
 },
