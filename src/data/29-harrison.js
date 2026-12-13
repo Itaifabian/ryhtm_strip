@@ -8677,20 +8677,8 @@ const HARRISON_TOPICS = [
    "back": "N3 (slow-wave) sleep; 15–25% of total sleep in young adults"
   },
   {
-   "front": "When does the first REM period usually occur?",
-   "back": "In the second hour of sleep"
-  },
-  {
-   "front": "REM proportion of total sleep in young adults?",
-   "back": "20–25%"
-  },
-  {
    "front": "Characteristic sleep changes with aging?",
    "back": "Reduced or absent N3, fragmented NREM, frequent awakenings; ~1 h less sleep after age 70"
-  },
-  {
-   "front": "Hormone secreted with N3 sleep?",
-   "back": "Growth hormone (in men)"
   },
   {
    "front": "Neurons lost in narcolepsy?",
@@ -8729,10 +8717,6 @@ const HARRISON_TOPICS = [
    "back": "CPAP; upper airway surgery (UPPP); dental appliance; weight loss"
   },
   {
-   "front": "Sleep apnea prevalence in middle age?",
-   "back": "≥24% of men, 9% of women"
-  },
-  {
    "front": "Physician duty for a sleepy driver?",
    "back": "Warn of accident risk, advise no driving until treated, document (esp. commercial drivers)"
   },
@@ -8751,10 +8735,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Narcolepsy diagnostic sequence?",
    "back": "Polysomnogram, then MSLT the next day"
-  },
-  {
-   "front": "Stop stimulants and antidepressants how long before MSLT?",
-   "back": "Stimulants 1 week; antidepressants 3 weeks"
   },
   {
    "front": "Nighttime REM latency suggesting narcolepsy?",
@@ -8849,10 +8829,6 @@ const HARRISON_TOPICS = [
    "back": "N3, in the first hours of the night"
   },
   {
-   "front": "Sleepwalking prevalence?",
-   "back": "~15% of children; ~1% of adults"
-  },
-  {
    "front": "Sleep terror treatment?",
    "back": "Reassure — benign, self-limited; avoid insufficient sleep"
   },
@@ -8863,10 +8839,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Adult enuresis drugs?",
    "back": "Desmopressin 0.2 mg, oxybutynin 5 mg, imipramine 10–25 mg qhs"
-  },
-  {
-   "front": "RBD prevalence?",
-   "back": "~2% of adults >70; more in men"
   },
   {
    "front": "RBD conversion to synucleinopathy?",
@@ -8895,10 +8867,6 @@ const HARRISON_TOPICS = [
   {
    "front": "When do melatonin doses help jet lag?",
    "back": "Only during the biological day (low endogenous melatonin)"
-  },
-  {
-   "front": "Why do MI and stroke peak in early morning?",
-   "back": "↑ platelet aggregability"
   }
  ],
  "quiz": [
@@ -9079,10 +9047,6 @@ const HARRISON_TOPICS = [
  "chapter": "Neurology",
  "flashcards": [
   {
-   "front": "Legal blindness definition?",
-   "back": "Best corrected ≤20/200 in the better eye or binocular field ≤20°"
-  },
-  {
    "front": "Causes of light-near dissociation?",
    "back": "Argyll Robertson (neurosyphilis), Parinaud (dorsal midbrain), aberrant regeneration (CN III, Adie)"
   },
@@ -9143,10 +9107,6 @@ const HARRISON_TOPICS = [
    "back": "Adenovirus (watery discharge)"
   },
   {
-   "front": "Allergic conjunctivitis hallmark?",
-   "back": "Itching; cobblestone papillae"
-  },
-  {
    "front": "Pathognomonic HSV keratitis sign?",
    "back": "Dendritic ulcer on fluorescein"
   },
@@ -9179,10 +9139,6 @@ const HARRISON_TOPICS = [
    "back": "Milky retina with cherry-red fovea"
   },
   {
-   "front": "Retinal vein occlusion appearance?",
-   "back": "'Blood and thunder' hemorrhages"
-  },
-  {
    "front": "Arteritic AION management?",
    "back": "Immediate high-dose steroids, then temporal artery biopsy soon"
   },
@@ -9211,10 +9167,6 @@ const HARRISON_TOPICS = [
    "back": "Acetazolamide + weight loss (GLP-1 RA); shunt if severe/progressive loss"
   },
   {
-   "front": "Retinal detachment risk factors?",
-   "back": "Myopia, trauma, prior cataract surgery; lattice degeneration"
-  },
-  {
    "front": "Cataract from steroids or radiation — location?",
    "back": "Posterior subcapsular"
   },
@@ -9235,16 +9187,8 @@ const HARRISON_TOPICS = [
    "back": "Bull's-eye maculopathy; regular OCT screening"
   },
   {
-   "front": "Most common primary intraocular tumor?",
-   "back": "Uveal melanoma (metastasizes to liver; GNAQ/GNA11)"
-  },
-  {
    "front": "Leading cause of proptosis in adults?",
    "back": "Graves' ophthalmopathy"
-  },
-  {
-   "front": "Orbital pseudotumor vs Graves'?",
-   "back": "Pseudotumor: painful, tendons enlarged; dramatic steroid response"
   },
   {
    "front": "Orbital cellulitis source?",
@@ -9279,10 +9223,6 @@ const HARRISON_TOPICS = [
    "back": "Ipsilateral CN III + contralateral hemiparesis (cerebral peduncle)"
   },
   {
-   "front": "Trochlear palsy head tilt test?",
-   "back": "Worse tilting toward the palsied side"
-  },
-  {
    "front": "False localizing CN VI palsy?",
    "back": "Raised intracranial pressure"
   },
@@ -9305,10 +9245,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Parinaud syndrome features?",
    "back": "Upgaze palsy, convergence-retraction nystagmus, lid retraction, light-near dissociation"
-  },
-  {
-   "front": "Downbeat nystagmus localization?",
-   "back": "Craniocervical junction (Chiari)"
   }
  ],
  "quiz": [
@@ -9489,14 +9425,6 @@ const HARRISON_TOPICS = [
  "chapter": "General Medicine",
  "flashcards": [
   {
-   "front": "Hearing loss prevalence in adults and >65?",
-   "back": "~10% of adults; one-third of those >65 need hearing aids"
-  },
-  {
-   "front": "Where on the cochlea are high frequencies detected?",
-   "back": "Base (low frequencies at apex)"
-  },
-  {
    "front": "Conductive vs sensorineural loss — anatomy?",
    "back": "Conductive: auricle, canal, middle ear; SNHL: cochlea, CN VIII, central"
   },
@@ -9521,10 +9449,6 @@ const HARRISON_TOPICS = [
    "back": "Vertigo with sound (Tullio)/Valsalva/tragal pressure, aural fullness, pulsatile tinnitus; low VEMP threshold + bone erosion on CT"
   },
   {
-   "front": "Acoustic reflex: otosclerosis vs third window?",
-   "back": "Absent in otosclerosis; present in third window"
-  },
-  {
    "front": "Ototoxic drugs?",
    "back": "Salicylates, quinine, aminoglycosides, loop diuretics, cisplatin"
   },
@@ -9545,16 +9469,8 @@ const HARRISON_TOPICS = [
    "back": "Reduce cognitive decline and falls"
   },
   {
-   "front": "Word recognition below which hearing aids help little?",
-   "back": "<50%"
-  },
-  {
    "front": "Ménière tetrad?",
    "back": "Episodic vertigo, fluctuating SNHL, tinnitus, aural fullness"
-  },
-  {
-   "front": "Fluctuating SNHL + fullness without vertigo?",
-   "back": "Cochlear hydrops (not Ménière)"
   },
   {
    "front": "Ménière pathology?",
@@ -9563,10 +9479,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Ménière hearing pattern?",
    "back": "Low-frequency unilateral SNHL"
-  },
-  {
-   "front": "Tumor mimicking Ménière?",
-   "back": "Endolymphatic sac tumor (von Hippel-Lindau)"
   },
   {
    "front": "Ménière first-line treatment?",
@@ -9595,10 +9507,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Pulsatile tinnitus workup?",
    "back": "Vascular imaging (MRA/MRV or CTA)"
-  },
-  {
-   "front": "Most common cause of pulsatile tinnitus?",
-   "back": "Jugular bulb abnormality"
   },
   {
    "front": "Tinnitus as first symptom of what tumor?",
@@ -9669,20 +9577,12 @@ const HARRISON_TOPICS = [
    "back": "Lateralizes to unaffected ear"
   },
   {
-   "front": "Rollover phenomenon?",
-   "back": "Discrimination worsens at higher intensity → CN VIII/central lesion"
-  },
-  {
    "front": "Type B tympanogram?",
    "back": "Flat — middle ear effusion"
   },
   {
    "front": "Type C tympanogram?",
    "back": "Negative pressure — Eustachian tube obstruction"
-  },
-  {
-   "front": "Type Ad vs As tympanogram?",
-   "back": "Ad: ossicular discontinuity; As: otosclerosis"
   },
   {
    "front": "Acoustic reflex decay?",
@@ -9715,10 +9615,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Preventing aminoglycoside ototoxicity?",
    "back": "Monitor peak and trough levels"
-  },
-  {
-   "front": "OSHA hearing program trigger?",
-   "back": "8-h average exposure of 85 dB"
   }
  ],
  "quiz": [
@@ -9915,10 +9811,6 @@ const HARRISON_TOPICS = [
    "back": "Oxymetazoline ≤5 days"
   },
   {
-   "front": "Cough and cold medicines in children?",
-   "back": "Not under age 6"
-  },
-  {
    "front": "URI red flags?",
    "back": "Fever >102°F, chest pain, dyspnea, dizziness, confusion, new ear/sinus pain, >14 days"
   },
@@ -9963,10 +9855,6 @@ const HARRISON_TOPICS = [
    "back": "<6 mo; bilateral 6 mo–2 y; otorrhea ≥6 mo; severe otalgia, pain ≥2 d or T >102.2°F"
   },
   {
-   "front": "AOM NNT vs NNH?",
-   "back": "NNT 20 (pain day 2–3); NNH 14; NNT ~5000 to prevent mastoiditis"
-  },
-  {
    "front": "AOM first-line antibiotic?",
    "back": "High-dose amoxicillin 90 mg/kg/d (max 3 g)"
   },
@@ -9995,20 +9883,8 @@ const HARRISON_TOPICS = [
    "back": "Postauricular erythema, tenderness, fluctuance, protruding auricle"
   },
   {
-   "front": "Bezold abscess?",
-   "back": "Abscess medial to SCM tracking into deep cervical fascia"
-  },
-  {
    "front": "Mastoiditis treatment?",
    "back": "Admit, IV antibiotics + myringotomy; mastoidectomy if no improvement in 48 h"
-  },
-  {
-   "front": "Sinus symptom time categories?",
-   "back": "Acute <4 wk; subacute 4–12; chronic ≥12"
-  },
-  {
-   "front": "Rhinitis from topical decongestants?",
-   "back": "Rhinitis medicamentosa"
   },
   {
    "front": "Proportion of acute sinusitis that is bacterial?",
@@ -10043,10 +9919,6 @@ const HARRISON_TOPICS = [
    "back": "Men, adults, anosmia, asthma, aspirin sensitivity; TH2/eosinophilic"
   },
   {
-   "front": "Allergic fungal sinusitis mucus?",
-   "back": "Greenish-brown, peanut butter–like with hyphae"
-  },
-  {
    "front": "Mainstay for chronic sinusitis with polyps?",
    "back": "Intranasal glucocorticoids"
   },
@@ -10065,10 +9937,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Centor score management?",
    "back": "0–1: no test, no antibiotic; 2–3: rapid antigen test; 4: empiric antibiotics or rapid test"
-  },
-  {
-   "front": "Rapid strep test accuracy?",
-   "back": "Sensitivity ~80%, specificity ~95%"
   },
   {
    "front": "Strep pharyngitis antibiotic of choice?",
@@ -10117,10 +9985,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Epiglottitis x-ray sign?",
    "back": "Thumb sign"
-  },
-  {
-   "front": "Adult epiglottitis organisms?",
-   "back": "S. pneumoniae, S. pyogenes, S. aureus (H. influenzae less common)"
   },
   {
    "front": "Croup?",
@@ -11103,20 +10967,12 @@ const HARRISON_TOPICS = [
  "chapter": "Pulmonology",
  "flashcards": [
   {
-   "front": "Pasteur effect?",
-   "back": "Shift from aerobic to anaerobic glycolysis in hypoxia → less ATP per glucose"
-  },
-  {
    "front": "Transcription factor governing hypoxia-induced gene expression?",
    "back": "HIF-1 (hypoxia-inducible factor-1)"
   },
   {
    "front": "Hypoxia-induced growth factors?",
    "back": "VEGF and erythropoietin"
-  },
-  {
-   "front": "Systemic arteriolar response to hypoxia and mechanism?",
-   "back": "Dilation — KATP channels open as ATP falls"
   },
   {
    "front": "Pulmonary arterial response to hypoxia?",
@@ -11159,14 +11015,6 @@ const HARRISON_TOPICS = [
    "back": "TOF, TGA, ASD/VSD, PDA, Eisenmenger syndrome"
   },
   {
-   "front": "Alveolar Po2 at rapid ascent to 3000 m?",
-   "back": "~60 mmHg"
-  },
-  {
-   "front": "Altitude at which unacclimated people can't function normally?",
-   "back": "5000 m"
-  },
-  {
    "front": "Hb-O2 curve shift with persistent respiratory failure?",
    "back": "Right (more O2 released)"
   },
@@ -11187,20 +11035,8 @@ const HARRISON_TOPICS = [
    "back": "Normal Pao2 with ↑ arterial–mixed venous O2 difference"
   },
   {
-   "front": "Hypoxia from fever/thyrotoxicosis appearance?",
-   "back": "Warm, flushed skin; cyanosis usually absent"
-  },
-  {
    "front": "Histotoxic hypoxia cause and venous finding?",
    "back": "Cyanide (impaired electron transport); high venous Po2"
-  },
-  {
-   "front": "Four ways exercise meets O2 demand?",
-   "back": "↑ CO and ventilation; flow to muscle; ↑ extraction; ↓ pH right-shifting the curve"
-  },
-  {
-   "front": "Effect of hypocapnia on cerebral flow in hypoxia?",
-   "back": "↑ Cerebrovascular resistance → ↓ cerebral blood flow"
   },
   {
    "front": "Hypoxia in patients with heart disease?",
@@ -11217,10 +11053,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Cyanosis definition?",
    "back": "Bluish skin/mucosa from ↑ reduced Hb or Hb derivatives in small vessels"
-  },
-  {
-   "front": "Sites where cyanosis is most marked?",
-   "back": "Lips, nail beds, ears, malar eminences"
   },
   {
    "front": "CO poisoning skin color?",
@@ -11263,10 +11095,6 @@ const HARRISON_TOPICS = [
    "back": "Warming/massage abolishes peripheral only"
   },
   {
-   "front": "Altitude at which cyanosis usually appears?",
-   "back": "~4000 m (13,000 ft)"
-  },
-  {
    "front": "Disease with pulmonary AV fistulae?",
    "back": "Hereditary hemorrhagic telangiectasia (also cirrhosis)"
   },
@@ -11289,10 +11117,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Most common cause of peripheral cyanosis?",
    "back": "Cold exposure (normal vasoconstriction)"
-  },
-  {
-   "front": "Venous obstruction effect on cyanosis?",
-   "back": "Dilates subpapillary venous plexuses → intensifies cyanosis"
   },
   {
    "front": "Cyanosis since birth or infancy?",
@@ -12633,10 +12457,6 @@ const HARRISON_TOPICS = [
    "back": "NK1"
   },
   {
-   "front": "SMA syndrome setting?",
-   "back": "Weight loss or immobilization → duodenal compression"
-  },
-  {
    "front": "Most prevalent type of gastroparesis?",
    "back": "Idiopathic (post-viral in 15–20%)"
   },
@@ -12645,20 +12465,12 @@ const HARRISON_TOPICS = [
    "back": "Diabetes, scleroderma, Parkinson's, amyloidosis, vagotomy, neoplasm, ischemia"
   },
   {
-   "front": "Cyclic vomiting syndrome prevalence and associations?",
-   "back": "1.4%; migraine, autonomic dysfunction, menses"
-  },
-  {
    "front": "Cannabinoid hyperemesis criteria?",
    "back": ">1 year heavy use ≥4 days/week; resolves after stopping ≥6 months"
   },
   {
    "front": "Chemo emesis: acute vs delayed mediators?",
    "back": "Acute: 5-HT3; delayed: NK1"
-  },
-  {
-   "front": "Protein linked to hyperemesis gravidarum?",
-   "back": "GDF15"
   },
   {
    "front": "Vomiting within an hour of eating?",
@@ -12697,20 +12509,12 @@ const HARRISON_TOPICS = [
    "back": "Gastric emptying scintigraphy (or 13C breath test)"
   },
   {
-   "front": "Test confirming pseudo-obstruction?",
-   "back": "Small-intestinal manometry"
-  },
-  {
    "front": "Motion sickness drugs?",
    "back": "Meclizine, dimenhydrinate, scopolamine"
   },
   {
    "front": "Postoperative and chemo emesis drug class?",
    "back": "5-HT3 antagonists (ondansetron)"
-  },
-  {
-   "front": "NK1 antagonists?",
-   "back": "Aprepitant, fosaprepitant, netupitant, rolapitant"
   },
   {
    "front": "Metoclopramide mechanism?",
@@ -12735,10 +12539,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Highly emetogenic chemo regimen?",
    "back": "5-HT3 antagonist + NK1 antagonist + glucocorticoid"
-  },
-  {
-   "front": "Pyloric botox for gastroparesis?",
-   "back": "No better than sham in controlled trials"
   },
   {
    "front": "CVS acute treatment?",
@@ -12773,10 +12573,6 @@ const HARRISON_TOPICS = [
    "back": "H. pylori and NSAIDs"
   },
   {
-   "front": "Barrett's frequency in GERD?",
-   "back": "8–20%"
-  },
-  {
    "front": "Esophageal SCC risk factors?",
    "back": "Tobacco, ethanol, caustic ingestion, achalasia, tylosis"
   },
@@ -12795,10 +12591,6 @@ const HARRISON_TOPICS = [
   {
    "front": "When to scope for Barrett's?",
    "back": "Heartburn >5 years, especially >50"
-  },
-  {
-   "front": "PPI nonresponse rate in presumed GERD?",
-   "back": "Up to one-third"
   },
   {
    "front": "Dyspepsia <60 without alarms?",
@@ -12829,10 +12621,6 @@ const HARRISON_TOPICS = [
    "back": "No"
   },
   {
-   "front": "Drug reducing TLESRs?",
-   "back": "Baclofen (GABA-B agonist)"
-  },
-  {
    "front": "Antidepressants effective in functional dyspepsia?",
    "back": "TCAs (amitriptyline, imipramine), mirtazapine; not SSRIs/SNRIs"
   },
@@ -12843,10 +12631,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Predictors of poor fundoplication response?",
    "back": "Atypical symptoms, normal pH, esophageal dysmotility, delayed emptying"
-  },
-  {
-   "front": "Recurrent GERD after fundoplication?",
-   "back": "~60% over time"
   }
  ],
  "quiz": [
@@ -16049,20 +15833,8 @@ const HARRISON_TOPICS = [
    "back": "Skin thickening with accentuated skin markings"
   },
   {
-   "front": "Scale?",
-   "back": "Excess stratum corneum"
-  },
-  {
    "front": "Erosion vs ulcer?",
    "back": "Erosion: epidermis only; ulcer: epidermis + part of dermis"
-  },
-  {
-   "front": "Poikiloderma?",
-   "back": "Variegated pigmentation + atrophy + telangiectasias"
-  },
-  {
-   "front": "Lichenoid eruption?",
-   "back": "Violaceous polygonal lesions like lichen planus"
   },
   {
    "front": "Systemic causes of pruritus?",
@@ -16103,10 +15875,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Lichen planus distribution and morphology?",
    "back": "Wrists, ankles, mouth; violaceous flat-topped papules"
-  },
-  {
-   "front": "Keratosis pilaris?",
-   "back": "Keratotic follicular papules on extensor arms/thighs, buttocks"
   },
   {
    "front": "Vitiligo appearance?",
@@ -16157,14 +15925,6 @@ const HARRISON_TOPICS = [
    "back": "Rough adherent scale on sun-exposed skin"
   },
   {
-   "front": "Transient acantholytic dermatosis site?",
-   "back": "Anterior chest"
-  },
-  {
-   "front": "Four features to note on skin exam?",
-   "back": "Distribution, lesion type, shape, arrangement"
-  },
-  {
    "front": "Generalized exanthem in a hospitalized patient?",
    "back": "Drug eruption likely"
   },
@@ -16185,14 +15945,6 @@ const HARRISON_TOPICS = [
    "back": "External cause — allergic contact or irritant dermatitis"
   },
   {
-   "front": "Family history most relevant in derm?",
-   "back": "Melanoma, atopy, psoriasis, acne"
-  },
-  {
-   "front": "Punch biopsy depth?",
-   "back": "To subcutaneous tissue"
-  },
-  {
    "front": "Where to scrape for KOH?",
    "back": "Edge of scaling lesion"
   },
@@ -16203,10 +15955,6 @@ const HARRISON_TOPICS = [
   {
    "front": "KOH 'spaghetti and meatballs'?",
    "back": "Tinea versicolor"
-  },
-  {
-   "front": "Tzanck smear technique?",
-   "back": "Unroof early vesicle, scrape base, Giemsa/Wright"
   },
   {
    "front": "Tzanck multinucleated giant cells?",
@@ -16223,10 +15971,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Dermoscopy main use?",
    "back": "Pigmented lesions"
-  },
-  {
-   "front": "Wood's lamp wavelength?",
-   "back": "360 nm UV"
   },
   {
    "front": "Wood's lamp coral pink?",
@@ -16447,20 +16191,12 @@ const HARRISON_TOPICS = [
    "back": "Flexures — antecubital and popliteal fossae"
   },
   {
-   "front": "AD: 'an itch that ___'?",
-   "back": "Rashes"
-  },
-  {
    "front": "Steroid potency for face/intertriginous AD?",
    "back": "Low potency (or nonsteroidal agents) — avoid atrophy"
   },
   {
    "front": "First-line antibiotic for secondary S. aureus infection of AD (adults)?",
    "back": "Dicloxacillin or cephalexin 250 mg qid × 7–10 days (culture-guided)"
-  },
-  {
-   "front": "Antihistamines for AD itch?",
-   "back": "Sedating ones at bedtime (diphenhydramine, hydroxyzine, doxepin); nonsedating antihistamines/H2 blockers of little use"
   },
   {
    "front": "Role of systemic steroids in AD?",
@@ -16483,10 +16219,6 @@ const HARRISON_TOPICS = [
    "back": "Plants — Toxicodendron (poison ivy, oak, sumac)"
   },
   {
-   "front": "When not to patch test?",
-   "back": "Widespread active dermatitis or on systemic glucocorticoids"
-  },
-  {
    "front": "Prednisone regimen for severe contact dermatitis?",
    "back": "1 mg/kg (usually ≤60 mg/d), taper over 2–3 weeks, morning with food"
   },
@@ -16495,16 +16227,8 @@ const HARRISON_TOPICS = [
    "back": "Pruritic small vesicles on thenar/hypothenar eminences and sides of fingers, in crops"
   },
   {
-   "front": "Hand eczema: test to exclude?",
-   "back": "Dermatophyte infection — KOH and culture"
-  },
-  {
    "front": "Stasis dermatitis vs cellulitis?",
    "back": "Bilateral/symmetric → stasis; unilateral → possible cellulitis"
-  },
-  {
-   "front": "Compression for stasis dermatitis?",
-   "back": "Stockings with gradient ≥30–40 mmHg; antiembolism hose poor substitute"
   },
   {
    "front": "Steroids on stasis ulcers?",
@@ -16529,10 +16253,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Guttate psoriasis trigger?",
    "back": "URI with β-hemolytic streptococci"
-  },
-  {
-   "front": "Generalized pustular psoriasis features?",
-   "back": "Fever 39–40°C, sterile pustules on intense erythema, recurrent"
   },
   {
    "front": "Treatment of choice for pustular psoriasis (nonpregnant)?",
@@ -16595,16 +16315,8 @@ const HARRISON_TOPICS = [
    "back": "S. aureus (sometimes group A strep)"
   },
   {
-   "front": "Bullous impetigo toxin?",
-   "back": "Exfoliative toxin of S. aureus phage type II (same as SSSS)"
-  },
-  {
    "front": "Tinea cruris vs candida: scrotum?",
    "back": "Tinea spares scrotum; candida may involve it"
-  },
-  {
-   "front": "Proximal subungual onychomycosis suggests?",
-   "back": "HIV or other immunocompromise"
   },
   {
    "front": "Predominant tinea capitis organism?",
@@ -16925,14 +16637,6 @@ const HARRISON_TOPICS = [
    "back": "Lentigines + atrial myxomas, mucocutaneous myxomas, blue nevi; Cushing (PPNAD), acromegaly"
   },
   {
-   "front": "NF1 CALM criterion?",
-   "back": ">90% of adults have ≥6 CALMs ≥1.5 cm"
-  },
-  {
-   "front": "Addison pigmentation accentuated where?",
-   "back": "Sun-exposed areas, palmar creases, friction sites, scars"
-  },
-  {
    "front": "EM diagnostic clue?",
    "back": "Dusky violet center (target lesions not required)"
   },
@@ -16993,10 +16697,6 @@ const HARRISON_TOPICS = [
    "back": "Multiple BCCs (<30 y), jaw cysts, palmar/plantar pits, frontal bossing, medulloblastoma, falx calcification"
   },
   {
-   "front": "Cowden disease skin and gene?",
-   "back": "Facial tricholemmomas, oral cobblestoning, acral keratoses; PTEN"
-  },
-  {
    "front": "AL amyloidosis skin?",
    "back": "Translucent pink periorbital papules, pinch purpura, macroglossia"
   },
@@ -17005,24 +16705,12 @@ const HARRISON_TOPICS = [
    "back": "Abdominal fat pad biopsy + serum free light chain assay"
   },
   {
-   "front": "Least specific sign of hyperlipidemia?",
-   "back": "Xanthelasma (≥50% normal lipids)"
-  },
-  {
    "front": "Necrobiosis lipoidica?",
    "back": "Shins (90%); yellow atrophic center, telangiectasias, red-brown border; diabetes"
   },
   {
-   "front": "PXE gene and findings?",
-   "back": "ABCC6; plucked-chicken-skin yellow flexural papules, angioid streaks, angina, HTN, GI bleeding, claudication"
-  },
-  {
    "front": "Muir-Torre syndrome?",
    "back": "Sebaceous adenomas ± keratoacanthomas; Lynch variant (colon, GU cancers)"
-  },
-  {
-   "front": "Fabry disease?",
-   "back": "X-linked α-galactosidase A deficiency: angiokeratomas lower trunk, renal disease, neuropathy, cornea verticillata"
   },
   {
    "front": "Sweet syndrome features?",
@@ -17035,10 +16723,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Common erythema nodosum associations?",
    "back": "Strep, viral URI, sarcoidosis, IBD; drugs (OCPs, sulfonamides, penicillins)"
-  },
-  {
-   "front": "Scurvy skin?",
-   "back": "Corkscrew hairs, perifollicular hemorrhage, gingivitis"
   },
   {
    "front": "Warfarin necrosis timing, sites and risk factor?",
@@ -17275,10 +16959,6 @@ const HARRISON_TOPICS = [
    "back": "Rituximab (with prednisone); increasingly used early"
   },
   {
-   "front": "PF mucosa?",
-   "back": "Almost always spared"
-  },
-  {
    "front": "PF antigen and why mucosa is spared?",
    "back": "Desmoglein 1; oral Dsg1 loss compensated by Dsg3"
   },
@@ -17303,10 +16983,6 @@ const HARRISON_TOPICS = [
    "back": "Bronchiolitis obliterans"
   },
   {
-   "front": "BP typical patient?",
-   "back": "Elderly"
-  },
-  {
    "front": "BP lesions?",
    "back": "Urticarial plaques, then tense blisters on lower abdomen, groin, flexor extremities"
   },
@@ -17329,10 +17005,6 @@ const HARRISON_TOPICS = [
   {
    "front": "BP treatment?",
    "back": "Potent topical steroids (limited); systemic steroids ± doxycycline, azathioprine, MMF, rituximab"
-  },
-  {
-   "front": "Pemphigoid gestationis timing?",
-   "back": "Any trimester or shortly after delivery; often flares within 24–48 h of delivery"
   },
   {
    "front": "PG DIF hallmark?",
@@ -17375,10 +17047,6 @@ const HARRISON_TOPICS = [
    "back": "Trauma-site blisters, atrophic scars, milia, nail dystrophy, hair loss (mechanobullous)"
   },
   {
-   "front": "EBA HLA and GI association?",
-   "back": "HLA-DR2; IBD (especially Crohn)"
-  },
-  {
    "front": "EBA antigen?",
    "back": "Type VII collagen (anchoring fibrils)"
   },
@@ -17397,10 +17065,6 @@ const HARRISON_TOPICS = [
   {
    "front": "MMP ocular complications?",
    "back": "Shortened fornices, symblepharon, ankyloblepharon, entropion, corneal opacity, blindness"
-  },
-  {
-   "front": "Anti-laminin-332 MMP risk?",
-   "back": "Increased cancer risk"
   },
   {
    "front": "DM associations?",
@@ -17447,10 +17111,6 @@ const HARRISON_TOPICS = [
    "back": "Face, scalp, ears; rarely below neck without lesions above"
   },
   {
-   "front": "Carpet tacking?",
-   "back": "Spiky excrescences on underside of DLE scale (follicular openings)"
-  },
-  {
    "front": "DLE → SLE (Ch 62)?",
    "back": "Up to 20% meet ACR criteria (fewer by SLICC/EULAR-ACR)"
   },
@@ -17463,24 +17123,12 @@ const HARRISON_TOPICS = [
    "back": "Localized sclerosis, mostly trunk; central hypopigmentation, erythematous border"
   },
   {
-   "front": "Morphea vs scleroderma biopsy?",
-   "back": "Indistinguishable"
-  },
-  {
    "front": "Eosinophilic fasciitis skin?",
    "back": "Woody, dimpled 'pseudocellulite', not bound down; early contractures"
   },
   {
    "front": "Eosinophilic fasciitis diagnosis?",
    "back": "Deep biopsy: thickened inflamed fascia with eosinophils"
-  },
-  {
-   "front": "Eosinophilic fasciitis hematologic risk?",
-   "back": "Bone marrow failure, other hematologic abnormalities"
-  },
-  {
-   "front": "Eosinophilia-myalgia syndrome cause?",
-   "back": "L-tryptophan from one Japanese manufacturer (1989)"
   }
  ],
  "quiz": [
@@ -17697,14 +17345,6 @@ const HARRISON_TOPICS = [
    "back": "HLA-B*58:01"
   },
   {
-   "front": "Dapsone/sulfonamide DRESS/SJS HLA?",
-   "back": "HLA-B*13:01"
-  },
-  {
-   "front": "EGFR inhibitor acneiform rash significance?",
-   "back": "Severity correlates with better anticancer effect"
-  },
-  {
    "front": "Drug-induced lupus antibodies?",
    "back": "ANA, antihistone; anti-dsDNA (penicillamine, anti-TNF); p-ANCA (minocycline)"
   },
@@ -17733,10 +17373,6 @@ const HARRISON_TOPICS = [
    "back": "0.01–0.1%; days 3–10; women; breasts, thighs, buttocks; protein C/S deficiency → transient hypercoagulability"
   },
   {
-   "front": "Levamisole cocaine necrosis?",
-   "back": "Ears and cheeks, retiform/stellate purpura, abnormal WBC, dual P- and C-ANCA"
-  },
-  {
    "front": "Most common drug reaction overall?",
    "back": "Morbilliform (maculopapular) eruption"
   },
@@ -17755,10 +17391,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Lamotrigine rash risk factors?",
    "back": "High start dose, rapid escalation, valproate, children"
-  },
-  {
-   "front": "High- vs low-osmolality contrast reaction?",
-   "back": "High-osmolality ~5× more likely (urticaria ~1%)"
   },
   {
    "front": "Contrast premedication?",
@@ -17781,20 +17413,12 @@ const HARRISON_TOPICS = [
    "back": "Hepatitis > nephritis > pneumonitis > myositis > gastroenteritis"
   },
   {
-   "front": "DRESS organ by drug: allopurinol vs minocycline?",
-   "back": "Allopurinol: kidney; minocycline: heart and lung"
-  },
-  {
    "front": "DRESS onset?",
    "back": "2–8 weeks after starting drug"
   },
   {
    "front": "DRESS relapse timing?",
    "back": "During steroid taper"
-  },
-  {
-   "front": "Aromatic anticonvulsant cross-reactivity?",
-   "back": "Common (up to 50%) — phenytoin, carbamazepine, phenobarbital"
   },
   {
    "front": "Viruses reactivated in DRESS?",
@@ -17859,10 +17483,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Typical latency: morbilliform, AGEP, SJS/TEN, DIHS?",
    "back": "4–14 d; 2–4 d; 5–28 d; 14–48 d"
-  },
-  {
-   "front": "Pharmacologic cross-sensitivity example?",
-   "back": "Angioedema with aspirin/NSAIDs (COX-1) and ACE inhibitors"
   },
   {
    "front": "Do sulfonamide diuretics cross-react with sulfamethoxazole?",
@@ -18071,10 +17691,6 @@ const HARRISON_TOPICS = [
    "back": "Feathered edge (single layer, barely touching)"
   },
   {
-   "front": "Order of smear examination (author)?",
-   "back": "Platelets → red cells → white cells"
-  },
-  {
    "front": "Platelet estimate from smear?",
    "back": "Average platelets per 100× field × 20,000"
   },
@@ -18093,14 +17709,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Cause of falsely low automated platelet count?",
    "back": "Platelet clumping (often from anticoagulant)"
-  },
-  {
-   "front": "Cause of falsely high automated platelet count?",
-   "back": "Neutrophil fragmentation"
-  },
-  {
-   "front": "Absent platelet granules?",
-   "back": "Handling artifact, marrow disease, or gray platelet syndrome"
   },
   {
    "front": "Elevated platelet count usual causes?",
@@ -18127,10 +17735,6 @@ const HARRISON_TOPICS = [
    "back": "Variation in size vs variation in shape"
   },
   {
-   "front": "RDW formula?",
-   "back": "(SD of MCV ÷ mean MCV) × 100"
-  },
-  {
    "front": "Normal RDW and with anisocytosis?",
    "back": "11–14%; 15–18%"
   },
@@ -18141,14 +17745,6 @@ const HARRISON_TOPICS = [
   {
    "front": "High RDW in atrophic gastritis suggests?",
    "back": "Dimorphic anemia (B12 malabsorption + iron-deficiency blood loss)"
-  },
-  {
-   "front": "RDW and mortality?",
-   "back": "Elevated RDW is a risk factor for all-cause mortality (unexplained)"
-  },
-  {
-   "front": "Can red cells be hyperchromic?",
-   "back": "No — extra hemoglobin makes cells larger, not darker"
   },
   {
    "front": "Basophilic stippling?",
@@ -18259,24 +17855,12 @@ const HARRISON_TOPICS = [
    "back": "Benign; bilobed 'pince-nez' granulocytes"
   },
   {
-   "front": "Eosinophil normal proportion?",
-   "back": "<1/30 of neutrophil count"
-  },
-  {
-   "front": "Eosinophil diseases manifest as?",
-   "back": "Too many cells, not morphologic change"
-  },
-  {
    "front": "Basophils increased in?",
    "back": "Chronic myeloid leukemia"
   },
   {
    "front": "Reactive lymphocytes?",
    "back": "Neutrophil-sized, abundant cytoplasm; viral infection"
-  },
-  {
-   "front": "Large granular lymphocytes proportion?",
-   "back": "About 1%"
   },
   {
    "front": "Smudge cells?",
@@ -18289,10 +17873,6 @@ const HARRISON_TOPICS = [
   {
    "front": "How to increase yield for abnormal circulating cells?",
    "back": "Buffy coat smear"
-  },
-  {
-   "front": "Finger-stick smear artifact cells?",
-   "back": "Endothelial cells"
   }
  ],
  "quiz": [
@@ -18747,24 +18327,8 @@ const HARRISON_TOPICS = [
    "back": "Folate/B12 deficiency, WHIM syndrome"
   },
   {
-   "front": "Pelger-Hüet anomaly gene?",
-   "back": "Lamin B receptor (heterozygous, dominant, benign)"
-  },
-  {
    "front": "Pseudo-Pelger-Hüet causes?",
    "back": "Acute infection, myelodysplastic syndromes"
-  },
-  {
-   "front": "Döhle bodies are?",
-   "back": "Ribosome-rich ER fragments"
-  },
-  {
-   "front": "Hypochlorous acid generation?",
-   "back": "H₂O₂ + Cl⁻ + myeloperoxidase"
-  },
-  {
-   "front": "What gives pus its green color?",
-   "back": "Myeloperoxidase"
   },
   {
    "front": "Clues to phagocytic cell disorder?",
@@ -18817,10 +18381,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Glucocorticoid effect on neutrophils?",
    "back": "Increased marrow release + demargination"
-  },
-  {
-   "front": "Epinephrine effect on neutrophils?",
-   "back": "Demargination from spleen/lungs; doubles count in minutes"
   },
   {
    "front": "Leukemoid reaction definition?",
@@ -18883,10 +18443,6 @@ const HARRISON_TOPICS = [
    "back": "DHR (flow) or NBT"
   },
   {
-   "front": "False-abnormal DHR causes?",
-   "back": "MPO deficiency, acetaminophen"
-  },
-  {
    "front": "CGD prophylaxis?",
    "back": "TMP-SMX + itraconazole"
   },
@@ -18901,14 +18457,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Infections causing monocytosis?",
    "back": "TB, brucellosis, SBE, RMSF, malaria, visceral leishmaniasis"
-  },
-  {
-   "front": "CIAS1 syndromes?",
-   "back": "NOMID, familial cold urticaria, Muckle-Wells"
-  },
-  {
-   "front": "PAPA syndrome?",
-   "back": "Pyoderma gangrenosum, acne, sterile pyogenic arthritis; PSTPIP1"
   },
   {
    "front": "Dominant eosinophil growth factor?",
@@ -18937,10 +18485,6 @@ const HARRISON_TOPICS = [
   {
    "front": "HES subset responsive to imatinib?",
    "back": "PDGFR mutations"
-  },
-  {
-   "front": "Eosinophilia-myalgia syndrome?",
-   "back": "Eosinophils >1000/μL + disabling myalgias; L-tryptophan contaminants"
   },
   {
    "front": "Job syndrome gene?",
@@ -19491,10 +19035,6 @@ const HARRISON_TOPICS = [
    "back": "Left supraclavicular node with metastatic GI cancer"
   },
   {
-   "front": "Other primaries metastasizing to supraclavicular nodes?",
-   "back": "Lung, breast, testis, ovary"
-  },
-  {
    "front": "Axillary adenopathy causes?",
    "back": "Usually ipsilateral arm injury/infection; malignant: melanoma, lymphoma, breast cancer (women)"
   },
@@ -19531,10 +19071,6 @@ const HARRISON_TOPICS = [
    "back": "Malignant (lymphoma; germ cell tumors in young men)"
   },
   {
-   "front": "Kikuchi's disease?",
-   "back": "Histiocytic necrotizing lymphadenitis"
-  },
-  {
    "front": "Indications for prompt node biopsy?",
    "back": "Solitary hard nontender cervical node in older smoker; supraclavicular nodes; firm movable nodes suggesting lymphoma"
   },
@@ -19545,10 +19081,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Should FNA be the first procedure for lymphadenopathy?",
    "back": "No — too little tissue, delays diagnosis"
-  },
-  {
-   "front": "Appropriate uses of FNA?",
-   "back": "Thyroid nodules; confirming relapse of known diagnosis"
   },
   {
    "front": "Positive predictors for biopsy (hematology unit model)?",
@@ -19579,10 +19111,6 @@ const HARRISON_TOPICS = [
    "back": "Removing inclusions (parasites, Howell-Jolly, Heinz bodies) as RBCs pass slits"
   },
   {
-   "front": "Fraction of total body platelets in the spleen?",
-   "back": "About one-third"
-  },
-  {
    "front": "Normal spleen weight?",
    "back": "<250 g"
   },
@@ -19591,24 +19119,8 @@ const HARRISON_TOPICS = [
    "back": "Max cephalocaudad diameter 13 cm"
   },
   {
-   "front": "Nixon's method?",
-   "back": "Right side down; dullness >8 cm above costal margin = enlarged"
-  },
-  {
-   "front": "Castell's method?",
-   "back": "Supine; lowest ICS anterior axillary line dull on full inspiration = enlarged"
-  },
-  {
-   "front": "Borders of Traube's space?",
-   "back": "6th rib, left midaxillary line, left costal margin"
-  },
-  {
    "front": "Imaging of choice for spleen size?",
    "back": "Ultrasonography"
-  },
-  {
-   "front": "Advantage of radionuclide spleen scan?",
-   "back": "Shows accessory splenic tissue"
   },
   {
    "front": "Massive splenomegaly definition?",
@@ -19647,10 +19159,6 @@ const HARRISON_TOPICS = [
    "back": "Aniso/poikilocytosis, Howell-Jolly, Heinz bodies, basophilic stippling, occasional nucleated RBC"
   },
   {
-   "front": "Postsplenectomy RBC changes with spleen present suggest?",
-   "back": "Splenic infiltration by tumor"
-  },
-  {
    "front": "Bacteria threatening splenectomized patients?",
    "back": "S. pneumoniae, H. influenzae, some gram-negative enterics"
   },
@@ -19681,10 +19189,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Palpable spleen in sickle cell disease after age 5 suggests?",
    "back": "Coexisting hemoglobinopathy (thalassemia, Hb C)"
-  },
-  {
-   "front": "Congenital asplenia?",
-   "back": "Failed left coelomic development: liver on left, two right lungs, two right atria/ventricles"
   }
  ],
  "quiz": [
@@ -19869,10 +19373,6 @@ const HARRISON_TOPICS = [
    "back": "Better quality of life and longer overall survival (31.2 vs 26 months)"
   },
   {
-   "front": "Free symptom scale recommended for cancer patients?",
-   "back": "Edmonton Symptom Assessment System–Revised (includes financial and spiritual distress)"
-  },
-  {
    "front": "Most commonly reported cancer symptom?",
    "back": "Fatigue (70–80%)"
   },
@@ -19955,10 +19455,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Most common oral mucositis cause among common chemotherapy drugs?",
    "back": "Doxorubicin (5-FU worst but less used)"
-  },
-  {
-   "front": "Targeted agents causing oral mucositis?",
-   "back": "Regorafenib, sorafenib, erdafitinib, palbociclib, everolimus (30–40%)"
   },
   {
    "front": "Typical onset of chemotherapy mucositis?",
@@ -20065,16 +19561,8 @@ const HARRISON_TOPICS = [
    "back": "Citalopram 20 mg (SSRIs/SNRIs), gabapentin, oxybutynin, fezolinetant; megestrol or medroxyprogesterone if refractory"
   },
   {
-   "front": "Fezolinetant mechanism?",
-   "back": "NK3 receptor antagonist (nonhormonal)"
-  },
-  {
    "front": "Hot flash drugs in men on androgen deprivation?",
    "back": "Gabapentin 900 mg/day, oxybutynin, progesterone analogues (venlafaxine failed RCT)"
-  },
-  {
-   "front": "Nasal vestibulitis in cancer patients — drugs and treatment?",
-   "back": "Taxanes, bevacizumab (>75%); saline or rose geranium in sesame oil"
   }
  ],
  "quiz": [
@@ -20545,10 +20033,6 @@ const HARRISON_TOPICS = [
    "back": "Hypogammaglobulinemia → recurrent sinopulmonary infections, poor vaccine response"
   },
   {
-   "front": "Infection associated with hairy cell leukemia?",
-   "back": "Nontuberculous mycobacteria"
-  },
-  {
    "front": "HTLV-1 T-cell leukemia/lymphoma opportunistic infections?",
    "back": "PJP, Cryptococcus, TB, disseminated Strongyloides"
   },
@@ -20625,28 +20109,12 @@ const HARRISON_TOPICS = [
    "back": "Invasive aspergillosis (especially with steroids)"
   },
   {
-   "front": "CRS treatment and infection consequence?",
-   "back": "High-dose steroids + IL-6 blockade → further infection risk"
-  },
-  {
-   "front": "CD19 CAR-T immune consequence?",
-   "back": "B-cell aplasia for years; prolonged cytopenias"
-  },
-  {
-   "front": "Prophylaxis after CAR-T?",
-   "back": "Levofloxacin during neutropenia, TMP-SMX (steroids or CD4 <200), acyclovir, ± posaconazole"
-  },
-  {
    "front": "Testing before starting chemotherapy (viral)?",
    "back": "HIV, hepatitis B, hepatitis C"
   },
   {
    "front": "Neutropenic fever definition?",
    "back": "Oral temp ≥38.3°C once or ≥38.0°C for 1 h, with ANC <500 (or expected <500 within 48 h)"
-  },
-  {
-   "front": "Share of neutropenic fever episodes with documented infection?",
-   "back": "~40% (standard methods)"
   },
   {
    "front": "Source of most infections during neutropenia?",
@@ -20673,10 +20141,6 @@ const HARRISON_TOPICS = [
    "back": "No outcome benefit; more nephrotoxicity"
   },
   {
-   "front": "Usual time to defervescence in neutropenic fever?",
-   "back": "24–72 h"
-  },
-  {
    "front": "Persistent neutropenic fever, stable, no new data?",
    "back": "Continue same antibiotics — don't modify for fever alone"
   },
@@ -20689,20 +20153,12 @@ const HARRISON_TOPICS = [
    "back": "Infection usually found → broaden to resistant bacteria and fungi + CT imaging"
   },
   {
-   "front": "Fever at neutrophil recovery management?",
-   "back": "Thorough diagnostic evaluation (may be engraftment or unmasked infection)"
-  },
-  {
    "front": "Outpatient neutropenic fever criteria?",
    "back": "Solid tumor, neutropenia ≤7 days, stable, no localizing signs, eating, no major comorbidity, normal renal/liver function, access to care"
   },
   {
    "front": "Oral outpatient neutropenic fever regimen?",
    "back": "Quinolone + amoxicillin-clavulanate (if no quinolone prophylaxis)"
-  },
-  {
-   "front": "Most common source of bacteremia in neutropenia?",
-   "back": "Mucosal barrier injury (gut translocation)"
   },
   {
    "front": "Single positive bottle of skin flora after >24 h?",
@@ -20733,10 +20189,6 @@ const HARRISON_TOPICS = [
    "back": "Impaired cellular immunity (steroids etc.), not neutropenia alone"
   },
   {
-   "front": "Gold-standard PJP diagnostic test?",
-   "back": "PCR of respiratory secretions (BAL)"
-  },
-  {
    "front": "CT signs of invasive fungal disease?",
    "back": "Nodules >2 cm, halo sign, reverse halo (mucormycosis), wedge infiltrates"
   },
@@ -20757,20 +20209,12 @@ const HARRISON_TOPICS = [
    "back": "Ampicillin + gentamicin (TMP-SMX if penicillin allergy)"
   },
   {
-   "front": "CNS aspergillosis vs mucormycosis drug?",
-   "back": "Voriconazole vs liposomal amphotericin B (echinocandins don't penetrate CNS)"
-  },
-  {
    "front": "Ecthyma gangrenosum?",
    "back": "Papule → necrotic ulcer; P. aeruginosa (also GNRs, Fusarium)"
   },
   {
    "front": "Febrile neutropenic patient with tender plaques at catheter site, culture-negative, no antibiotic response?",
    "back": "Sweet syndrome (pathergy) — biopsy; responds to prednisone"
-  },
-  {
-   "front": "Low-microbial (neutropenic) diet?",
-   "back": "No proven benefit — use CDC food safety guidance"
   },
   {
    "front": "Live vaccines and cancer patients?",
@@ -21329,16 +20773,8 @@ const HARRISON_TOPICS = [
    "back": "CDKN2A carrier (14–28), personal history of melanoma (8–13), many nevi/atypical nevi, indoor tanning <30 y"
   },
   {
-   "front": "CDKN2A: proteins and pathways?",
-   "back": "p16 (RB pathway) and ARF (p53 pathway), chromosome 9p21"
-  },
-  {
    "front": "Other cancer in CDKN2A melanoma families?",
    "back": "Pancreatic cancer"
-  },
-  {
-   "front": "MC1R variants and melanoma?",
-   "back": "Red hair phenotype; pheomelanin instead of eumelanin → ↑ risk"
   },
   {
    "front": "Melanoma genetic testing indications?",
@@ -21369,20 +20805,12 @@ const HARRISON_TOPICS = [
    "back": "Upper back (men), lower legs (women); BRAF ~57%"
   },
   {
-   "front": "Acral lentiginous melanoma mutations?",
-   "back": "NRAS 25%, c-KIT 5–10%, BRAF 10%"
-  },
-  {
    "front": "Uveal melanoma genes and metastatic site?",
    "back": "GNAQ/GNA11, BAP1; liver; poor checkpoint response"
   },
   {
    "front": "BRAF mutation frequency and typical melanoma?",
    "back": "40–50%; V600E; younger patients, intermittent sun exposure"
-  },
-  {
-   "front": "Other common melanoma driver mutations?",
-   "back": "NRAS 15–20%, NF1 10–15%, c-KIT (acral/mucosal)"
   },
   {
    "front": "Best predictor of melanoma recurrence?",
@@ -21413,10 +20841,6 @@ const HARRISON_TOPICS = [
    "back": "In situ 0.5–1 cm; ≤1 mm 1 cm; 1–2 mm 1–2 cm; >2 mm 2 cm"
   },
   {
-   "front": "Topical option for lentigo maligna in cosmetic sites?",
-   "back": "Imiquimod (TLR agonist)"
-  },
-  {
    "front": "SLNB indications?",
    "back": "Recommended: >1 mm (T2+) or T1b ulcerated (≥10% risk); consider 0.75–1 mm or LVI/transected (5–10%)"
   },
@@ -21441,16 +20865,8 @@ const HARRISON_TOPICS = [
    "back": "↓ Local recurrence, no OS benefit; for nodes >3–4 cm, ≥4 nodes, extranodal spread"
   },
   {
-   "front": "Talimogene laherparepvec?",
-   "back": "Oncolytic HSV-1 injected into unresectable melanoma lesions"
-  },
-  {
    "front": "Bulky stage IIIC/IIID melanoma approach?",
    "back": "Neoadjuvant + adjuvant immunotherapy (better EFS/OS)"
-  },
-  {
-   "front": "Proportion of melanoma deaths in patients initially stage I–II?",
-   "back": "60%"
   },
   {
    "front": "First step in stage IV melanoma?",
@@ -21463,14 +20879,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Sequence for BRAF-mutant metastatic melanoma?",
    "back": "Combination immunotherapy first, BRAF/MEK at progression (better OS)"
-  },
-  {
-   "front": "Ipilimumab + nivolumab regimen response rate?",
-   "back": "~56% (4 induction doses q3wk then nivolumab maintenance)"
-  },
-  {
-   "front": "Checkpoint toxicity severity ranking?",
-   "back": "CTLA-4 + PD-1 > CTLA-4 > LAG-3 + PD-1 > PD-1 alone"
   },
   {
    "front": "Does immunosuppression for irAEs reduce antitumor effect?",
@@ -21491,10 +20899,6 @@ const HARRISON_TOPICS = [
   {
    "front": "c-KIT mutant melanoma treatment?",
    "back": "Imatinib (acral/mucosal)"
-  },
-  {
-   "front": "Tebentafusp?",
-   "back": "gp100×CD3 bispecific for metastatic uveal melanoma in HLA-A*02:01"
   },
   {
    "front": "Chemotherapy in metastatic melanoma?",
@@ -22849,10 +22253,6 @@ const HARRISON_TOPICS = [
    "back": "Gastric-type glandular mucosa in esophagus; ~0.4–0.5%/year"
   },
   {
-   "front": "Inherited syndrome causing esophageal SCC?",
-   "back": "Tylosis (RHBDF2)"
-  },
-  {
    "front": "General-population esophageal cancer screening in US?",
    "back": "Not recommended; surveil Barrett (esp. dysplasia)"
   },
@@ -22873,10 +22273,6 @@ const HARRISON_TOPICS = [
    "back": "Tracheobronchial invasion (or metastases)"
   },
   {
-   "front": "Esophageal N stage by node count?",
-   "back": "N1 1–2, N2 3–6, N3 ≥7"
-  },
-  {
    "front": "Very early esophageal cancer treatment (Tis/T1a <2 cm)?",
    "back": "Endoscopic mucosal resection or submucosal dissection"
   },
@@ -22887,10 +22283,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Esophageal SCC curative approach?",
    "back": "Chemoradiation (can be definitive); surgery if incomplete response"
-  },
-  {
-   "front": "Radiation alone vs chemoradiation in esophageal cancer?",
-   "back": "Chemoradiation superior"
   },
   {
    "front": "Adjuvant therapy for residual disease after neoadjuvant CRT + R0 resection?",
@@ -22913,10 +22305,6 @@ const HARRISON_TOPICS = [
    "back": "Endoluminal stent, PEG feeding, laser/photodynamic therapy"
   },
   {
-   "front": "Gastric cancer global rank?",
-   "back": "Third leading cause of cancer death"
-  },
-  {
    "front": "Gastric cancer dietary risk?",
    "back": "Nitrates in dried, smoked, salted foods"
   },
@@ -22933,10 +22321,6 @@ const HARRISON_TOPICS = [
    "back": "Lynch, BRCA, FAP, juvenile polyposis, Peutz-Jeghers"
   },
   {
-   "front": "Gastric cancer endoscopic screening — where effective?",
-   "back": "Japan, Korea; not cost-effective in US"
-  },
-  {
    "front": "Gastric cancer metastatic exam signs?",
    "back": "Virchow node (L supraclavicular), Sister Mary Joseph (periumbilical), Blumer shelf (rectal), Krukenberg (ovary)"
   },
@@ -22947,10 +22331,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Lauren classification?",
    "back": "Intestinal (H. pylori, atrophic gastritis; more common) vs diffuse (~20%, CDH1)"
-  },
-  {
-   "front": "Worst-prognosis TCGA gastric subtype?",
-   "back": "Genomically stable (diffuse, CDH1/RHOA)"
   },
   {
    "front": "Biomarkers in metastatic gastric cancer?",
@@ -22969,20 +22349,12 @@ const HARRISON_TOPICS = [
    "back": "R0 resection with regional lymphadenectomy"
   },
   {
-   "front": "Minimum lymph nodes to examine in gastrectomy?",
-   "back": "≥15 (modified D2/D1+ in US)"
-  },
-  {
    "front": "Gastric cancer surgery by site?",
    "back": "Distal: subtotal gastrectomy; proximal: total/proximal; GEJ: esophagogastrectomy"
   },
   {
    "front": "Criteria for endoscopic resection of gastric cancer?",
    "back": "≤2 cm, well/moderately differentiated, T1 (not deep submucosa), no LVI/nodes"
-  },
-  {
-   "front": "Perioperative chemotherapy benefit in gastric cancer?",
-   "back": "+10–15% 5-yr survival (MAGIC 36% vs 23%)"
   },
   {
    "front": "Perioperative gastric cancer regimens?",
@@ -23003,10 +22375,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Most common extranodal NHL site?",
    "back": "GI tract — stomach most common"
-  },
-  {
-   "front": "Gastric lymphoma subtypes?",
-   "back": "DLBCL ~55%, MALT ~40%"
   },
   {
    "front": "Gastric MALT lymphoma H. pylori+, t(11;18)−?",
@@ -23033,20 +22401,12 @@ const HARRISON_TOPICS = [
    "back": "Imatinib for 3 years if high risk (size, mitoses, site)"
   },
   {
-   "front": "GIST with PDGFRA mutation drug?",
-   "back": "Avapritinib"
-  },
-  {
    "front": "Small-bowel adenocarcinoma risk factors?",
    "back": "Crohn disease, Lynch, FAP, Peutz-Jeghers, celiac disease"
   },
   {
    "front": "Most common small-bowel neoplasm in US?",
    "back": "Neuroendocrine tumor (carcinoid), most often ileum"
-  },
-  {
-   "front": "Contraindication to capsule endoscopy?",
-   "back": "Bowel obstruction"
   },
   {
    "front": "Carcinoid syndrome from small-bowel NET implies?",
@@ -23645,18 +23005,6 @@ const HARRISON_TOPICS = [
    "back": "DNA virus integrates into genome (insertional mutagenesis, e.g., TERT)"
   },
   {
-   "front": "Fraction of MASH-associated HCC without cirrhosis?",
-   "back": "25–30%"
-  },
-  {
-   "front": "Aflatoxin B1 signature mutation in HCC?",
-   "back": "TP53 R249S"
-  },
-  {
-   "front": "Most common driver mutations in HCC?",
-   "back": "TERT promoter (56%), TP53 (27%), CTNNB1 (26%) — none actionable"
-  },
-  {
    "front": "HCC risk after HCV SVR in established cirrhosis?",
    "back": "Lower but persists → continue surveillance"
   },
@@ -23671,10 +23019,6 @@ const HARRISON_TOPICS = [
   {
    "front": "HCC surveillance method and interval?",
    "back": "Ultrasound every 6 months ± AFP"
-  },
-  {
-   "front": "Surveillance nodule <1 cm next step?",
-   "back": "Repeat ultrasound in 3–4 months"
   },
   {
    "front": "Trigger for multiphase CT/MRI in HCC surveillance?",
@@ -23699,10 +23043,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Three parameters guiding HCC treatment (BCLC)?",
    "back": "Tumor burden, performance status (ECOG), liver function (Child-Pugh)"
-  },
-  {
-   "front": "Child-Pugh components?",
-   "back": "Bilirubin, albumin, prothrombin time, ascites, encephalopathy"
   },
   {
    "front": "BCLC 0 definition and treatment?",
@@ -23773,16 +23113,8 @@ const HARRISON_TOPICS = [
    "back": "Autoimmune disease or prior liver transplant → sorafenib or lenvatinib"
   },
   {
-   "front": "Sorafenib key toxicity and contraindication?",
-   "back": "Hand-foot skin reaction, diarrhea, hypertension; active coronary/peripheral vascular disease"
-  },
-  {
    "front": "Second-line HCC agents after sorafenib?",
    "back": "Regorafenib, cabozantinib, ramucirumab (AFP ≥400)"
-  },
-  {
-   "front": "Only biomarker-guided HCC therapy?",
-   "back": "Ramucirumab — AFP ≥400"
   },
   {
    "front": "Most common cholangiocarcinoma location?",
@@ -23795,10 +23127,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Cholangiocarcinoma risk factors?",
    "back": "PSC, choledochal cysts, hepatolithiasis, Caroli disease, liver flukes"
-  },
-  {
-   "front": "Liver flukes causing CCA and prevention?",
-   "back": "Opisthorchis viverrini, Clonorchis sinensis; praziquantel"
   },
   {
    "front": "Must exclude before diagnosing perihilar CCA?",
@@ -23825,10 +23153,6 @@ const HARRISON_TOPICS = [
    "back": "Liver transplant after neoadjuvant chemoradiation (~70% 5-yr survival)"
   },
   {
-   "front": "Distal CCA surgery?",
-   "back": "Whipple procedure"
-  },
-  {
    "front": "Gallbladder cancer major risk factor and sex ratio?",
    "back": "Cholelithiasis; female:male 3:1"
   },
@@ -23843,10 +23167,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Most common primary liver tumor in children?",
    "back": "Hepatoblastoma (<3 years; CTNNB1, doxorubicin/cisplatin + resection)"
-  },
-  {
-   "front": "AFP prognosis in hepatoblastoma?",
-   "back": "Low AFP <100 = poor prognosis (opposite of HCC)"
   },
   {
    "front": "Liver hemangioma management?",
@@ -24047,20 +23367,8 @@ const HARRISON_TOPICS = [
  "chapter": "Oncology",
  "flashcards": [
   {
-   "front": "Pancreatic cancer rank in US cancer mortality?",
-   "back": "Third (projected second by 2030)"
-  },
-  {
    "front": "Overall 5-year survival of pancreatic cancer?",
    "back": "~13% (localized ~44%, metastatic ~3%)"
-  },
-  {
-   "front": "Median age at pancreatic cancer diagnosis?",
-   "back": "71 years"
-  },
-  {
-   "front": "Blood type associated with pancreatic cancer?",
-   "back": "Non-O blood type"
   },
   {
    "front": "Greatest risk factor for pancreatic cancer?",
@@ -24213,10 +23521,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Surgery for pancreatic head vs body/tail tumor?",
    "back": "Pancreaticoduodenectomy (Whipple) vs distal pancreatectomy + splenectomy"
-  },
-  {
-   "front": "R0 vs R1 vs R2 resection?",
-   "back": "No residual vs microscopic margin vs gross residual"
   },
   {
    "front": "Adjuvant therapy after pancreatic cancer resection?",
@@ -25427,10 +24731,6 @@ const HARRISON_TOPICS = [
    "back": "Prior testicular GCT, cryptorchidism, germ cell neoplasia in situ"
   },
   {
-   "front": "Contralateral GCT risk after testicular GCT?",
-   "back": "1–2% (usually metachronous)"
-  },
-  {
    "front": "Cryptorchidism and testicular cancer risk?",
    "back": "4–6-fold; orchidopexy before puberty lowers but doesn't eliminate; contralateral testis also at risk"
   },
@@ -25453,10 +24753,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Seminoma sensitivity?",
    "back": "Exquisitely sensitive to chemotherapy and radiation"
-  },
-  {
-   "front": "Peak age seminoma vs NSGCT?",
-   "back": "Seminoma 4th decade; NSGCT 3rd decade"
   },
   {
    "front": "Yolk sac tumor marker?",
@@ -25499,14 +24795,6 @@ const HARRISON_TOPICS = [
    "back": "Liver disease, hereditary persistence of AFP"
   },
   {
-   "front": "False-positive hCG causes?",
-   "back": "Hypogonadism, marijuana, assay interference"
-  },
-  {
-   "front": "Role of LDH in GCT?",
-   "back": "Nonspecific; risk classification in metastatic disease"
-  },
-  {
    "front": "Initial treatment of suspected testicular GCT?",
    "back": "Radical inguinal orchiectomy (testis + cord to internal ring)"
   },
@@ -25517,10 +24805,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Lymphatic landing zone of left vs right testis?",
    "back": "Left: para-aortic below left renal vein; right: aortocaval below right renal vessels"
-  },
-  {
-   "front": "When are inguinal nodes involved in testicular cancer?",
-   "back": "After scrotal violation"
   },
   {
    "front": "Most common hematogenous metastasis site in GCT?",
@@ -25537,10 +24821,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Stage I seminoma management?",
    "back": "Active surveillance (most common); alt carboplatin ×1–2 or para-aortic RT"
-  },
-  {
-   "front": "Why is adjuvant RT for stage I seminoma rarely used?",
-   "back": "Late radiation-induced secondary malignancies"
   },
   {
    "front": "Stage IS GCT?",
@@ -25785,16 +25065,8 @@ const HARRISON_TOPICS = [
    "back": "Oral contraceptives, multiparity, tubal ligation, breast-feeding, aspirin"
   },
   {
-   "front": "Type 2 ovarian cancer genetics?",
-   "back": "TP53 loss (95%) + BRCA1/2 dysfunction"
-  },
-  {
    "front": "BRCA1 vs BRCA2 lifetime ovarian cancer risk?",
    "back": "BRCA1 39–63% (40s–50s); BRCA2 16.5–27% (50s–60s)"
-  },
-  {
-   "front": "Non-ovarian cancers with BRCA2?",
-   "back": "Male breast, pancreatic, prostate"
   },
   {
    "front": "Who gets germline BRCA testing in ovarian cancer?",
@@ -25829,10 +25101,6 @@ const HARRISON_TOPICS = [
    "back": "Surgery by gynecologic oncologist (diagnosis + staging/debulking)"
   },
   {
-   "front": "Target of ovarian cytoreductive surgery?",
-   "back": "R0 — no visible residual disease (optimal ≤1 cm)"
-  },
-  {
    "front": "When to use neoadjuvant chemo + interval debulking in ovarian cancer?",
    "back": "When large unresectable residual disease is anticipated"
   },
@@ -25849,16 +25117,8 @@ const HARRISON_TOPICS = [
    "back": "Rising CA-125"
   },
   {
-   "front": "Platinum-sensitive recurrent ovarian cancer?",
-   "back": "Repeat platinum doublet"
-  },
-  {
    "front": "Platinum-resistant ovarian cancer definition and therapy?",
    "back": "Recurrence <6 mo after platinum; single agent ± bevacizumab, mirvetuximab"
-  },
-  {
-   "front": "Borderline ovarian tumors?",
-   "back": "Age 30–50, BRAF/KRAS, indolent (~98% 10-yr survival); surgery"
   },
   {
    "front": "Granulosa cell tumor presentation?",
@@ -25873,24 +25133,12 @@ const HARRISON_TOPICS = [
    "back": "Ovarian fibroma + ascites + hydrothorax"
   },
   {
-   "front": "Stromal tumor treatment?",
-   "back": "Complete resection; no adjuvant chemotherapy"
-  },
-  {
    "front": "Most common ovarian germ cell tumor?",
    "back": "Mature teratoma (dermoid cyst); can transform to SCC in older women"
   },
   {
    "front": "Ovarian germ cell tumor surgery?",
    "back": "Fertility-sparing unilateral salpingo-oophorectomy + node sampling"
-  },
-  {
-   "front": "Ovarian germ cell tumor often bilateral?",
-   "back": "Dysgerminoma (10–15%)"
-  },
-  {
-   "front": "Advanced malignant ovarian germ cell tumor chemo?",
-   "back": "BEP"
   },
   {
    "front": "Dysgerminoma counterpart and preferred treatment?",
@@ -25907,10 +25155,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Most common cervical cancer histology?",
    "back": "Squamous cell (~80%); adenocarcinoma can be missed on Pap"
-  },
-  {
-   "front": "HPV testing vs cytology tradeoff?",
-   "back": "More sensitive but detects transient infections"
   },
   {
    "front": "Gardasil-9 recommended ages and schedule?",
@@ -25969,24 +25213,12 @@ const HARRISON_TOPICS = [
    "back": "MSI/mismatch repair (dMMR → PD-1 inhibitor)"
   },
   {
-   "front": "Hormonal therapy for low-grade metastatic endometrial cancer?",
-   "back": "Progestins or tamoxifen"
-  },
-  {
    "front": "Stage III–IV endometrial cancer treatment?",
    "back": "Carboplatin + paclitaxel + immune checkpoint inhibitor"
   },
   {
-   "front": "Second-line endometrial cancer (even MSS)?",
-   "back": "Lenvatinib + pembrolizumab"
-  },
-  {
    "front": "Complete vs partial mole genetics?",
    "back": "Complete: diploid, all paternal, no fetus; partial: triploid, 2/3 paternal, fetal parts"
-  },
-  {
-   "front": "Molar pregnancy risk factor?",
-   "back": "Extremes of maternal age (<16 or >50)"
   },
   {
    "front": "Complications of very high β-hCG in molar pregnancy?",
@@ -26215,28 +25447,12 @@ const HARRISON_TOPICS = [
    "back": "Non-enzyme-inducing: levetiracetam, lamotrigine, valproate, lacosamide, topiramate"
   },
   {
-   "front": "Why avoid phenytoin/carbamazepine in brain tumors?",
-   "back": "Enzyme induction alters glucocorticoid and chemotherapy metabolism"
-  },
-  {
    "front": "Anticoagulation for VTE in brain tumor patients?",
    "back": "Therapeutic anticoagulation is safe (no ↑ hemorrhage)"
   },
   {
-   "front": "Only established risk factors for primary brain tumors?",
-   "back": "Ionizing radiation; immunosuppression (PCNSL)"
-  },
-  {
    "front": "Adult diffuse glioma molecular classes?",
    "back": "IDH-mut astrocytoma (1p/19q intact); IDH-mut oligodendroglioma (1p/19q codeleted); IDH-wt glioblastoma"
-  },
-  {
-   "front": "CDKN2A/B homozygous deletion in IDH-mutant astrocytoma?",
-   "back": "Upgrades to grade 4 (poor prognosis)"
-  },
-  {
-   "front": "Molecular features defining glioblastoma without necrosis?",
-   "back": "IDH-wt with EGFR amplification, +7/−10, or TERT promoter mutation"
   },
   {
    "front": "Oligodendroglioma histology and imaging?",
@@ -26245,14 +25461,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Low-grade glioma high-risk features prompting RT + chemo?",
    "back": "Subtotal resection or age >40"
-  },
-  {
-   "front": "Chemotherapy regimen for low-grade/anaplastic glioma?",
-   "back": "PCV (procarbazine, lomustine, vincristine) or temozolomide"
-  },
-  {
-   "front": "IDH inhibitor for low-grade glioma?",
-   "back": "Vorasidenib"
   },
   {
    "front": "Glioblastoma MRI?",
@@ -26269,10 +25477,6 @@ const HARRISON_TOPICS = [
   {
    "front": "MGMT promoter methylation significance?",
    "back": "Better temozolomide response and prognosis"
-  },
-  {
-   "front": "Glioblastoma adverse prognostic factors?",
-   "back": "Older age, unmethylated MGMT, poor KPS, unresectable"
   },
   {
    "front": "Bevacizumab effect in recurrent glioblastoma?",
@@ -26307,20 +25511,12 @@ const HARRISON_TOPICS = [
    "back": "Cytolytic to lymphoma → nondiagnostic biopsy"
   },
   {
-   "front": "PCNSL staging workup?",
-   "back": "HIV, body PET/CT, spine MRI, CSF, slit-lamp eye exam"
-  },
-  {
    "front": "PCNSL treatment backbone?",
    "back": "High-dose methotrexate-based chemotherapy (WBRT neurotoxic, esp. >60)"
   },
   {
    "front": "Most common malignant brain tumor of childhood?",
    "back": "Medulloblastoma (posterior fossa)"
-  },
-  {
-   "front": "Medulloblastoma best and worst subgroups?",
-   "back": "WNT best; group 3 worst"
   },
   {
    "front": "Medulloblastoma treatment?",
@@ -26401,14 +25597,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Pseudoprogression?",
    "back": "Early delayed post-RT enhancement mimicking glioma recurrence (esp. with temozolomide)"
-  },
-  {
-   "front": "Radiation necrosis vs tumor on PET/perfusion?",
-   "back": "Necrosis hypometabolic, low blood volume"
-  },
-  {
-   "front": "Radiation vs tumor plexopathy?",
-   "back": "RT: painless, myokymia, lymphedema; tumor: painful"
   },
   {
    "front": "Cisplatin neuropathy?",
@@ -26609,10 +25797,6 @@ const HARRISON_TOPICS = [
    "back": "Hypercalcemia (PTHrP), SIADH (vasopressin), Cushing (ACTH)"
   },
   {
-   "front": "Features confirming ectopic hormone syndrome?",
-   "back": "Atypical source, tumor hormone production, vascular gradient, fall after tumor reduction"
-  },
-  {
    "front": "Mainstay of paraneoplastic endocrine syndrome treatment?",
    "back": "Treat the underlying tumor"
   },
@@ -26623,10 +25807,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Mechanism of lymphoma hypercalcemia?",
    "back": "Tumor makes 1,25-(OH)2 vitamin D"
-  },
-  {
-   "front": "HHM frequency in cancer?",
-   "back": "Up to 20%"
   },
   {
    "front": "ECG effects of hypercalcemia?",
@@ -26661,14 +25841,6 @@ const HARRISON_TOPICS = [
    "back": "Lymphoma, myeloma, leukemia"
   },
   {
-   "front": "Cinacalcet role in malignant hypercalcemia?",
-   "back": "Parathyroid carcinoma or ectopic PTH"
-  },
-  {
-   "front": "Proportion of SCLC with ectopic vasopressin?",
-   "back": "At least half"
-  },
-  {
    "front": "SIADH diagnostic criteria?",
    "back": "Low Na/serum osm, inappropriately high urine osm, urine Na normal/high, euvolemia"
   },
@@ -26697,10 +25869,6 @@ const HARRISON_TOPICS = [
    "back": "0.5–1 mEq/L per hour (avoid central pontine myelinolysis)"
   },
   {
-   "front": "Share of Cushing syndrome from ectopic ACTH?",
-   "back": "10–20%"
-  },
-  {
    "front": "Most common cause of ectopic ACTH?",
    "back": "Small-cell lung cancer (then bronchial/thymic carcinoids)"
   },
@@ -26713,24 +25881,12 @@ const HARRISON_TOPICS = [
    "back": "Cortisol overwhelms renal 11β-HSD2 → mineralocorticoid receptor activation"
   },
   {
-   "front": "Why hyperpigmentation in ectopic ACTH?",
-   "back": "POMC-derived MSH"
-  },
-  {
    "front": "ACTH level in ectopic ACTH syndrome?",
    "back": "Usually >100 pg/mL; suppressed ACTH = ACTH-independent cause"
   },
   {
    "front": "High-dose dexamethasone test result in ectopic ACTH?",
    "back": "Fails to suppress (~90%); pituitary suppresses (~80%)"
-  },
-  {
-   "front": "Ectopic ACTH source that can mimic pituitary on suppression test?",
-   "back": "Bronchial carcinoid"
-  },
-  {
-   "front": "Petrosal sinus sampling result for pituitary source?",
-   "back": "Petrosal:peripheral ACTH ≥3:1 after CRH"
   },
   {
    "front": "Common cause of death in ectopic ACTH?",
@@ -26765,10 +25921,6 @@ const HARRISON_TOPICS = [
    "back": "Resect tumor; phosphate + vitamin D; burosumab (anti-FGF23)"
   },
   {
-   "front": "Consumptive hypothyroidism?",
-   "back": "Infant hepatic hemangioma; type 3 deiodinase; low T4/T3, high TSH, high reverse T3"
-  },
-  {
    "front": "Most common checkpoint inhibitor endocrinopathies?",
    "back": "Hypophysitis (esp. anti-CTLA-4) and thyroid disease (~10% overall)"
   },
@@ -26789,10 +25941,6 @@ const HARRISON_TOPICS = [
    "back": "IL-6; ~35% with platelets >400k have cancer; advanced stage, poor prognosis"
   },
   {
-   "front": "Paraneoplastic eosinophilia mediator?",
-   "back": "IL-5 (lymphoma, leukemia)"
-  },
-  {
    "front": "Most consequential hematologic abnormality in cancer?",
    "back": "Hypercoagulability"
   },
@@ -26807,10 +25955,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Chemotherapy agents with high VTE risk?",
    "back": "L-asparaginase, thalidomide analogues, cisplatin, bleomycin, nitrogen mustard"
-  },
-  {
-   "front": "D-dimer usefulness in cancer patients?",
-   "back": "Less predictive of DVT"
   },
   {
    "front": "Cancer search after first unprovoked VTE?",
@@ -27027,14 +26171,6 @@ const HARRISON_TOPICS = [
    "back": "Direct antibody effects on receptors; good response to immunotherapy"
   },
   {
-   "front": "High-risk antibody against a cell-surface antigen?",
-   "back": "Anti-Tr (DNER) — Hodgkin lymphoma"
-  },
-  {
-   "front": "Intermediate/low-risk antibodies with intracellular targets?",
-   "back": "GAD65, GFAP"
-  },
-  {
    "front": "Proportion of CNS vs peripheral PNDs with diagnostic antibodies?",
    "back": "CNS 60–70%; peripheral <20%"
   },
@@ -27075,10 +26211,6 @@ const HARRISON_TOPICS = [
    "back": "Limbic/hypothalamic/brainstem encephalitis — testicular germ cell"
   },
   {
-   "front": "Anti-KLHL11 syndrome and tumor?",
-   "back": "Brainstem encephalitis, ataxia, hearing loss — seminoma/teratoma"
-  },
-  {
    "front": "Anti-amphiphysin syndrome and tumor?",
    "back": "Stiff-person syndrome — breast, SCLC"
   },
@@ -27097,10 +26229,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Anti-AMPAR encephalitis?",
    "back": "Middle-aged women, relapsing limbic encephalitis — lung, breast, thymus (70% tumor)"
-  },
-  {
-   "front": "Anti-mGluR5 encephalitis tumor?",
-   "back": "Hodgkin lymphoma"
   },
   {
    "front": "Anti-NMDAR encephalitis typical patient?",
@@ -27155,16 +26283,8 @@ const HARRISON_TOPICS = [
    "back": "Refractory seizures/status epilepticus; multifocal cortical FLAIR lesions; some thymoma"
   },
   {
-   "front": "Anti-DPPX encephalitis?",
-   "back": "Diarrhea/weight loss then hyperekplexia, tremor, myoclonus"
-  },
-  {
    "front": "Anti-glycine receptor syndrome?",
    "back": "PERM (progressive encephalomyelitis with rigidity and myoclonus) or stiff-person"
-  },
-  {
-   "front": "Anti-IgLON5 disease?",
-   "back": "REM/NREM parasomnia, obstructive sleep apnea, stridor; HLA-DRB1*10:01; poor response"
   },
   {
    "front": "MOG antibody syndromes?",
@@ -27207,16 +26327,8 @@ const HARRISON_TOPICS = [
    "back": "Absent sensory potentials, normal motor conduction"
   },
   {
-   "front": "Paraneoplastic myelitis antibodies?",
-   "back": "CRMP5, amphiphysin (breast, lung)"
-  },
-  {
    "front": "Paraneoplastic autonomic neuropathy complications?",
    "back": "GI pseudo-obstruction, arrhythmia, orthostatic hypotension"
-  },
-  {
-   "front": "Neuromyotonia (Isaacs) treatment?",
-   "back": "Phenytoin, carbamazepine, plasma exchange"
   },
   {
    "front": "Paraneoplastic nerve/muscle vasculitis?",
@@ -28989,10 +28101,6 @@ const HARRISON_TOPICS = [
    "back": "Immune (cytotoxic T-cell, IFN-γ/Fas) destruction of stem cells"
   },
   {
-   "front": "Age distribution of aplastic anemia?",
-   "back": "Biphasic: teens–20s and older adults; men = women"
-  },
-  {
    "front": "Causes of pancytopenia with hypocellular marrow?",
    "back": "Aplastic anemia, hypoplastic MDS, constitutional syndromes, copper deficiency, rare leukemia/lymphoma"
   },
@@ -29029,14 +28137,6 @@ const HARRISON_TOPICS = [
    "back": "Early graying, pulmonary fibrosis, cirrhosis, moderate macrocytic AA"
   },
   {
-   "front": "Shwachman-Diamond syndrome?",
-   "back": "SBDS ribosomopathy: neutropenia + pancreatic insufficiency"
-  },
-  {
-   "front": "GATA2 deficiency clues?",
-   "back": "Warts, mycobacterial/fungal infections; absent monocytes, B and NK cells"
-  },
-  {
    "front": "Most common early symptom of aplastic anemia?",
    "back": "Bleeding (bruising, gum/nose bleeds, menorrhagia, petechiae)"
   },
@@ -29069,24 +28169,12 @@ const HARRISON_TOPICS = [
    "back": "Allogeneic HSCT (~90% survival in children)"
   },
   {
-   "front": "Transfusion caution in AA transplant candidates?",
-   "back": "Avoid family-member blood (sensitization); leukoreduce"
-  },
-  {
    "front": "Standard immunosuppression for aplastic anemia?",
    "back": "Horse ATG + cyclosporine + eltrombopag (70–80% response)"
   },
   {
-   "front": "Horse vs rabbit ATG in AA?",
-   "back": "Horse more effective (rabbit depletes Tregs)"
-  },
-  {
    "front": "ATG reaction ~10 days after?",
    "back": "Serum sickness (rash, arthralgia, flu-like); give methylprednisolone"
-  },
-  {
-   "front": "Eltrombopag main toxicity?",
-   "back": "Hepatotoxicity"
   },
   {
    "front": "Late complication after immunosuppression for AA?",
@@ -29111,10 +28199,6 @@ const HARRISON_TOPICS = [
   {
    "front": "RBC transfusion threshold in marrow failure?",
    "back": "Hb 70 g/L (90 with cardiopulmonary disease)"
-  },
-  {
-   "front": "When to start iron chelation in transfusion dependence?",
-   "back": "~50th transfusion (deferoxamine, deferasirox)"
   },
   {
    "front": "EPO/G-CSF in aplastic anemia?",
@@ -29165,10 +28249,6 @@ const HARRISON_TOPICS = [
    "back": "TP53, EZH2, RUNX1, ASXL1"
   },
   {
-   "front": "MDS with inflammatory disease (Sweet syndrome)?",
-   "back": "Consider VEXAS (somatic UBA1; vacuolated precursors)"
-  },
-  {
    "front": "MDS differentials to exclude?",
    "back": "B12/folate, copper deficiency, B6 (ring sideroblasts), drugs, viral infection"
   },
@@ -29187,10 +28267,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Lenalidomide indication and toxicities in MDS?",
    "back": "5q− MDS; myelosuppression, DVT/PE"
-  },
-  {
-   "front": "Who responds to immunosuppression in MDS?",
-   "back": "Younger (<60), lower risk, hypocellular marrow"
   },
   {
    "front": "EPO in MDS best candidates?",
@@ -29395,28 +28471,12 @@ const HARRISON_TOPICS = [
    "back": "Stem cell origin, overproduction without dysplasia, extramedullary hematopoiesis, fibrosis, leukemic transformation"
   },
   {
-   "front": "Mutation in chronic neutrophilic leukemia?",
-   "back": "CSF3R"
-  },
-  {
-   "front": "Chronic eosinophilic leukemia lesion?",
-   "back": "PDGFRA (FIP1L1) rearrangement (also PDGFRB, FGFR1)"
-  },
-  {
    "front": "JAK2 V617F frequency in PV / PMF / ET?",
    "back": "PV >95%; PMF ~55%; ET ~50%"
   },
   {
    "front": "JAK2 V617F-negative PV mutation?",
    "back": "JAK2 exon 12"
-  },
-  {
-   "front": "CALR and MPL frequency in ET?",
-   "back": "CALR ~30%, MPL ~8%"
-  },
-  {
-   "front": "Most common cytogenetic abnormality in PV?",
-   "back": "9p uniparental disomy (JAK2 V617F homozygosity)"
   },
   {
    "front": "Most common MPN?",
@@ -29479,10 +28539,6 @@ const HARRISON_TOPICS = [
    "back": "CO, high-affinity Hb, altitude, lung disease, R→L shunt, sleep apnea"
   },
   {
-   "front": "Chuvash polycythemia gene?",
-   "back": "VHL"
-  },
-  {
    "front": "PV with massive splenomegaly and normal Hct?",
    "back": "Assume elevated red cell mass until proven otherwise"
   },
@@ -29519,16 +28575,8 @@ const HARRISON_TOPICS = [
    "back": "Alkylating agents, ³²P"
   },
   {
-   "front": "PV pruritus therapies?",
-   "back": "Antihistamines, doxepin, ruxolitinib, peg-IFN, PUVA, hydroxyurea"
-  },
-  {
    "front": "PV patient with poor venous access?",
    "back": "Ruxolitinib or pegylated IFN (never chemo for red cell mass)"
-  },
-  {
-   "front": "PMF epidemiology?",
-   "back": "Least common MPN; men ≥60s"
   },
   {
    "front": "PMF driver mutation frequencies?",
@@ -29537,10 +28585,6 @@ const HARRISON_TOPICS = [
   {
    "front": "PMF driver status with worst prognosis?",
    "back": "Triple-negative"
-  },
-  {
-   "front": "Are PMF fibroblasts clonal?",
-   "back": "No — polyclonal reactive (TGF-β driven)"
   },
   {
    "front": "PMF blood smear?",
@@ -29557,10 +28601,6 @@ const HARRISON_TOPICS = [
   {
    "front": "IPSS/DIPSS risk factors in PMF?",
    "back": "Hb <10, WBC >25,000, blasts ≥1%, constitutional symptoms, age >65"
-  },
-  {
-   "front": "Mutations predicting poor outcome in PMF?",
-   "back": "ASXL1, EZH2, SRSF2, IDH1/2"
   },
   {
    "front": "PMF leukemic transformation rate?",
@@ -29583,10 +28623,6 @@ const HARRISON_TOPICS = [
    "back": "Allogeneic stem cell transplantation"
   },
   {
-   "front": "ET epidemiology?",
-   "back": "1–2/100,000; female predominance; any adult age"
-  },
-  {
    "front": "Driver-negative ET prognosis?",
    "back": "Benign"
   },
@@ -29597,10 +28633,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Splenomegaly in suspected ET implies?",
    "back": "Another MPN (PV, PMF, CML)"
-  },
-  {
-   "front": "Pseudohyperkalemia in ET?",
-   "back": "Platelet K release during clotting; normal ECG"
   },
   {
    "front": "JAK2-negative thrombocytosis — required test?",
@@ -32235,14 +31267,6 @@ const HARRISON_TOPICS = [
    "back": "Extracellular antiparallel β-pleated sheet fibrils (misfolded protein)"
   },
   {
-   "front": "Amyloid nomenclature 'AX'?",
-   "back": "A = amyloidosis; X = precursor protein in the fibril"
-  },
-  {
-   "front": "Most toxic species in amyloidogenesis (current hypothesis)?",
-   "back": "Soluble oligomeric intermediates"
-  },
-  {
    "front": "AL amyloid precursor and source?",
    "back": "Immunoglobulin light chain from a clonal plasma cell/B-cell disorder"
   },
@@ -32259,16 +31283,8 @@ const HARRISON_TOPICS = [
    "back": "Long-term hemodialysis (β2-microglobulin)"
   },
   {
-   "front": "Most common localized amyloidosis?",
-   "back": "Aβ in Alzheimer's disease (also Down syndrome)"
-  },
-  {
    "front": "Amyloid in medullary thyroid carcinoma?",
    "back": "ACal (calcitonin)"
-  },
-  {
-   "front": "Amyloid in type 2 diabetes pancreas?",
-   "back": "AIAPP (islet amyloid polypeptide/amylin)"
   },
   {
    "front": "Clinical scenarios prompting amyloid workup?",
@@ -32289,14 +31305,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Diagnostic standard for amyloid typing?",
    "back": "Laser capture microdissection + tandem mass spectrometry (sens 88%, spec 96%)"
-  },
-  {
-   "front": "Diagnostic standard for hereditary amyloid mutation?",
-   "back": "DNA sequencing"
-  },
-  {
-   "front": "Why must amyloid always be typed?",
-   "back": "Therapy differs by type and genetic counseling for hereditary forms"
   },
   {
    "front": "Liver amyloid lab pattern?",
@@ -32363,10 +31371,6 @@ const HARRISON_TOPICS = [
    "back": "Renal insufficiency raises both κ and λ"
   },
   {
-   "front": "Typical marrow plasma cell % in AL?",
-   "back": "5–30% (in ~90%)"
-  },
-  {
    "front": "MGUS + biopsy-proven amyloid — conclusion?",
    "back": "AL not proven; tissue typing required (MGUS common in elderly)"
   },
@@ -32375,20 +31379,8 @@ const HARRISON_TOPICS = [
    "back": "NT-proBNP and cardiac troponin"
   },
   {
-   "front": "Mayo 2012 addition?",
-   "back": "dFLC (involved minus uninvolved free light chain)"
-  },
-  {
-   "front": "Untreated AL median survival?",
-   "back": "~1–2 years"
-  },
-  {
    "front": "HDM/SCT in AL?",
    "back": "High-dose melphalan + autologous SCT; ~40% complete response; only 20–30% eligible"
-  },
-  {
-   "front": "Organ improvement timing after hematologic response?",
-   "back": "6–12 months"
   },
   {
    "front": "Best therapy for transplant-ineligible AL?",
@@ -32461,10 +31453,6 @@ const HARRISON_TOPICS = [
   {
    "front": "TTR gene silencers?",
    "back": "Patisiran, inotersen, vutrisiran, eplontersen; halt neuropathy, 35–60% improve"
-  },
-  {
-   "front": "Gelsolin (Finnish) amyloidosis?",
-   "back": "Cranial neuropathy + corneal lattice dystrophy"
   },
   {
    "front": "Aβ2M amyloid features?",
@@ -32661,28 +31649,12 @@ const HARRISON_TOPICS = [
    "back": "Prior severe allergic reactions (removes plasma proteins)"
   },
   {
-   "front": "RBC concentrate storage temperature and shelf life?",
-   "back": "4 ± 2°C; 25–42 days (24 h after irradiation)"
-  },
-  {
-   "front": "Platelet concentrate storage conditions?",
-   "back": "20–24°C with constant agitation, 3–7 days (or 4°C up to 14–21 days)"
-  },
-  {
    "front": "Why are platelets the component most at risk of bacterial contamination?",
    "back": "Stored at room temperature, allowing bacterial growth"
   },
   {
    "front": "Contents of cryoprecipitate?",
    "back": "Fibrinogen, factor VIII, von Willebrand factor"
-  },
-  {
-   "front": "Which component must always be irradiated?",
-   "back": "Granulocyte concentrates (many lymphocytes)"
-  },
-  {
-   "front": "Origin of natural anti-A/anti-B antibodies?",
-   "back": "A/B-like antigens on gut microbiota (no transfusion or pregnancy needed)"
   },
   {
    "front": "Why are ABO mismatches so dangerous?",
@@ -32701,20 +31673,8 @@ const HARRISON_TOPICS = [
    "back": "RBCs: O only; plasma: any group"
   },
   {
-   "front": "Five routinely investigated protein blood group systems?",
-   "back": "Rh, Kell, Duffy, Kidd, MNS"
-  },
-  {
    "front": "Most immunogenic protein RBC antigen?",
    "back": "RhD (Kell is third overall after ABO and Rh)"
-  },
-  {
-   "front": "McLeod phenotype?",
-   "back": "Absent Kx (X-linked): weak Kell, acanthocytosis, shortened RBC survival, muscular dystrophy with cardiac defects"
-  },
-  {
-   "front": "Duffy-null Fy(a–b–) significance?",
-   "back": "Common in African ancestry; resistance to P. vivax; may make anti-Fy3/Fy5"
   },
   {
    "front": "Warm vs cold autoantibodies?",
@@ -32793,16 +31753,8 @@ const HARRISON_TOPICS = [
    "back": "Donor plasma high-titer anti-A/B lyses recipient RBCs; mainly with platelet concentrates"
   },
   {
-   "front": "Passenger lymphocyte syndrome?",
-   "back": "Donor B cells in a transplant make anti-recipient RBC antibodies; hemolysis 5–14 days post-transplant"
-  },
-  {
    "front": "Hyperhemolysis in sickle cell disease?",
    "back": "Bystander lysis, Hb below pretransfusion level; more transfusion worsens it"
-  },
-  {
-   "front": "Anti-CD38 therapy interferes with antibody screen — fix?",
-   "back": "Dithiothreitol (DTT) pretreatment of the sample"
   },
   {
    "front": "Most frequent transfusion reaction?",
@@ -32857,10 +31809,6 @@ const HARRISON_TOPICS = [
    "back": "HLA-compatible (crossmatched) platelets"
   },
   {
-   "front": "Nonimmune causes of poor platelet increment?",
-   "back": "Fever, splenomegaly, bleeding, DIC, amphotericin B"
-  },
-  {
    "front": "D-negative woman of childbearing age given D-positive RBCs?",
    "back": "Give anti-D immunoglobulin"
   },
@@ -32873,20 +31821,12 @@ const HARRISON_TOPICS = [
    "back": "Hypocalcemia (citrate), hypothermia, hyperkalemia, dilutional coagulopathy"
   },
   {
-   "front": "Iron content of one RBC unit?",
-   "back": "200–250 mg"
-  },
-  {
    "front": "Hypotensive transfusion reaction — predisposing drug?",
    "back": "ACE inhibitor (impaired bradykinin breakdown)"
   },
   {
    "front": "Bacterium contaminating refrigerated RBCs?",
    "back": "Yersinia (grows at 4°C)"
-  },
-  {
-   "front": "Pathogens resistant to pathogen reduction?",
-   "back": "Spores and nonenveloped viruses: HAV, parvovirus B19, HEV"
   }
  ],
  "quiz": [
@@ -35483,20 +34423,12 @@ const HARRISON_TOPICS = [
  "chapter": "Infectious Diseases",
  "flashcards": [
   {
-   "front": "Most common vaccine-preventable infections acquired during travel?",
-   "back": "Influenza and COVID-19"
-  },
-  {
    "front": "Leading causes of death in travelers?",
    "back": "Cardiovascular events and injury (far more than infection)"
   },
   {
    "front": "Ideal timing of a pretravel consultation?",
    "back": "4–6 weeks before travel"
-  },
-  {
-   "front": "Interval between oral cholera and oral typhoid vaccines?",
-   "back": "Oral typhoid ≥8 h after oral cholera vaccine"
   },
   {
    "front": "Rule for spacing live virus vaccines (YF, MMR, varicella, LAIV)?",
@@ -35511,16 +34443,8 @@ const HARRISON_TOPICS = [
    "back": "Consider hepatitis A immune globulin (0.1 mL/kg) at a separate site with the first dose"
   },
   {
-   "front": "Hepatitis B options for a traveler departing soon?",
-   "back": "Accelerated Twinrix (days 0, 7, 21–30) or Heplisav-B (0 and 1 month)"
-  },
-  {
    "front": "Evidence of measles immunity in U.S. adults?",
    "back": "2 doses ≥28 days apart, serology, lab-confirmed disease, or birth before 1957"
-  },
-  {
-   "front": "Rubella immunity — doses needed?",
-   "back": "One dose"
   },
   {
    "front": "Region where most U.S. typhoid is acquired?",
@@ -35543,10 +34467,6 @@ const HARRISON_TOPICS = [
    "back": "Sub-Saharan Africa and South America"
   },
   {
-   "front": "Yellow fever entry rules triggered by prior travel?",
-   "back": "Endemic country within 10 days; transit ≥12 h in an endemic country"
-  },
-  {
    "front": "When is yellow fever vaccine valid, and for how long?",
    "back": "From 10 days after vaccination, for life"
   },
@@ -35563,16 +34483,8 @@ const HARRISON_TOPICS = [
    "back": "Age ≥60, pregnancy, breastfeeding, asymptomatic HIV with CD4 200–499"
   },
   {
-   "front": "YEL-AVD?",
-   "back": "Yellow fever vaccine viscerotropic disease; resembles YF, can be fatal (~0.3/100,000; higher in elderly, immunosuppressed)"
-  },
-  {
    "front": "Polio booster for adult traveler?",
    "back": "Single lifetime IPV booster if going to a country with polio transmission in past 12 months"
-  },
-  {
-   "front": "Hajj/Umrah vaccine requirement?",
-   "back": "Quadrivalent (A, C, Y, W-135) meningococcal vaccine within 3 years"
   },
   {
    "front": "Rabies wound care after any bite or scratch?",
@@ -35627,16 +34539,8 @@ const HARRISON_TOPICS = [
    "back": "Bacterial (~80%): E. coli, Campylobacter, Shigella, Salmonella"
   },
   {
-   "front": "Bismuth subsalicylate TD prophylaxis — limits?",
-   "back": "~50% reduction; not >21 days; black tongue, constipation; acetazolamide/warfarin interactions"
-  },
-  {
    "front": "Antibiotic TD prophylaxis?",
    "back": "Generally not recommended; rare high-risk travelers — rifaximin over fluoroquinolones"
-  },
-  {
-   "front": "Travelers' diarrhea severity classification?",
-   "back": "Mild (no impact), moderate (interferes), severe (incapacitating); all dysentery = severe"
   },
   {
    "front": "Mild–moderate TD self-treatment?",
@@ -35673,10 +34577,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Altitude at which to counsel on altitude illness?",
    "back": ">2500 m (prophylaxis e.g. acetazolamide)"
-  },
-  {
-   "front": "TD antibiotics + antiarrhythmics/antidepressants?",
-   "back": "Additive QT prolongation (azithromycin, quinolones)"
   },
   {
    "front": "Glucocorticoid dose that precludes live vaccines?",
@@ -36379,10 +35279,6 @@ const HARRISON_TOPICS = [
    "back": "Primary (~80%): aspiration, anaerobes, no underlying disease. Secondary: underlying condition (obstruction, immunocompromise)"
   },
   {
-   "front": "Acute vs chronic lung abscess cutoff?",
-   "back": "Acute <4–6 weeks; chronic ~40% of cases"
-  },
-  {
    "front": "Major risk factor for primary lung abscess?",
    "back": "Aspiration"
   },
@@ -36393,10 +35289,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Oral factor key to lung abscess development?",
    "back": "Gingivitis/periodontal disease (anaerobic colonization of gingival crevices)"
-  },
-  {
-   "front": "Lung abscess in an edentulous patient?",
-   "back": "Considered extremely rare by many physicians (teeth are the nidus for bacterial colonization)"
   },
   {
    "front": "Causes of secondary lung abscess?",
@@ -36491,14 +35383,6 @@ const HARRISON_TOPICS = [
    "back": "Sputum + blood cultures, serology for opportunists; bronchoscopy/BAL or CT-guided aspiration"
   },
   {
-   "front": "Risk of bronchoscopy in lung abscess?",
-   "back": "Spillage of abscess contents into the other lung"
-  },
-  {
-   "front": "Risks of CT-guided needle aspiration of abscess?",
-   "back": "Pneumothorax, bronchopleural fistula"
-  },
-  {
    "front": "Why early diagnostics in immunocompromised hosts?",
    "back": "Fragile, broad pathogen range, less likely to respond to empirical therapy"
   },
@@ -36561,10 +35445,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Options for antibiotic nonresponders without treatable pathogen?",
    "back": "Surgical resection or percutaneous drainage (esp. poor surgical candidates)"
-  },
-  {
-   "front": "Complications of percutaneous abscess drainage?",
-   "back": "Pleural contamination, pneumothorax, hemothorax"
   },
   {
    "front": "Complications of lung abscess?",
@@ -38493,20 +37373,12 @@ const HARRISON_TOPICS = [
  "chapter": "Infectious Diseases",
  "flashcards": [
   {
-   "front": "Sites where intraperitoneal fluid/pus most often collects?",
-   "back": "Pelvis, right and left subphrenic spaces, Morrison's pouch"
-  },
-  {
    "front": "Most common setting of primary bacterial peritonitis (PBP) in adults?",
    "back": "Cirrhosis with preexisting ascites"
   },
   {
    "front": "Most common manifestation of PBP?",
    "back": "Fever (up to 80%)"
-  },
-  {
-   "front": "PBP clues besides fever and pain?",
-   "back": "Encephalopathy, or unexplained jaundice or AKI in a cirrhotic"
   },
   {
    "front": "Diagnostic ascitic criterion for PBP?",
@@ -38521,14 +37393,6 @@ const HARRISON_TOPICS = [
    "back": "Reconsider; search for secondary peritonitis (CT)"
   },
   {
-   "front": "How to improve ascitic culture yield?",
-   "back": "10 mL into blood culture bottle, before antibiotics, plus simultaneous blood cultures"
-  },
-  {
-   "front": "Risk factors for MDR PBP?",
-   "back": "Nosocomial origin, long-term norfloxacin prophylaxis, recent MDR infection, recent β-lactam use"
-  },
-  {
    "front": "Empirical PBP therapy (moderate illness, low MDR)?",
    "back": "Third-generation cephalosporin, e.g., cefotaxime"
   },
@@ -38541,16 +37405,8 @@ const HARRISON_TOPICS = [
    "back": "1.5 g/kg within 6 h, then 1.0 g/kg on day 3 (mortality benefit)"
   },
   {
-   "front": "PBP patients who benefit most from albumin?",
-   "back": "Creatinine ≥1 mg/dL, BUN ≥30 mg/dL or bilirubin ≥5 mg/dL"
-  },
-  {
    "front": "PBP treatment duration?",
    "back": "As little as 5 days if rapid response and negative blood cultures; up to 2 weeks if bacteremic or slow"
-  },
-  {
-   "front": "PBP 1-year recurrence without prophylaxis?",
-   "back": "Up to 70%"
   },
   {
    "front": "Secondary PBP prophylaxis options?",
@@ -38567,10 +37423,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Ruptured gastric ulcer vs ruptured colon — peritonitis type?",
    "back": "Gastric: chemical, low bacterial load; colon: little chemical, intense infection"
-  },
-  {
-   "front": "Role of paracentesis in secondary peritonitis?",
-   "back": "Rarely indicated (exception: trauma to exclude hemoperitoneum)"
   },
   {
    "front": "Suspected secondary peritonitis — stable vs unstable?",
@@ -38595,14 +37447,6 @@ const HARRISON_TOPICS = [
   {
    "front": "CAPD peritonitis dialysate criterion?",
    "back": ">100 WBC/µL with >50% neutrophils"
-  },
-  {
-   "front": "Short-dwell automated PD — how to diagnose peritonitis?",
-   "back": "Use PMN percentage (>50%) rather than absolute WBC count"
-  },
-  {
-   "front": "Most common pathogen in CAPD exit-site infection?",
-   "back": "S. aureus (more common in nasal carriers)"
   },
   {
    "front": "Empirical CAPD peritonitis therapy?",
@@ -38657,10 +37501,6 @@ const HARRISON_TOPICS = [
    "back": "Biliary tract disease"
   },
   {
-   "front": "Liver abscess presentation in the elderly?",
-   "back": "May be FUO only (half lack localizing signs)"
-  },
-  {
    "front": "Most reliable lab in liver abscess?",
    "back": "Elevated alkaline phosphatase (70%)"
   },
@@ -38675,10 +37515,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Hypermucoviscous K. pneumoniae syndrome?",
    "back": "Liver abscess, bacteremia, metastatic eye and lung infection; risk after recent ampicillin/amoxicillin"
-  },
-  {
-   "front": "Candida liver abscess setting?",
-   "back": "After fungemia in chemotherapy; presents when neutrophils recover"
   },
   {
    "front": "Amebic liver abscess — serology sensitivity?",
@@ -38719,10 +37555,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Key clue to perinephric abscess?",
    "back": "Pyelonephritis still febrile after 4–5 days of therapy"
-  },
-  {
-   "front": "Other clues to perinephric abscess?",
-   "back": "Polymicrobial urine culture, known stones, fever with pyuria but sterile urine"
   },
   {
    "front": "Psoas abscess organism: osteomyelitis vs abdominal source?",
@@ -40547,10 +39379,6 @@ const HARRISON_TOPICS = [
    "back": "Fever plus altered/depressed consciousness, focal or diffuse neurologic signs, often seizures"
   },
   {
-   "front": "Hypothalamic-pituitary complications of encephalitis?",
-   "back": "Temperature dysregulation, diabetes insipidus, SIADH"
-  },
-  {
    "front": "Most common identified causes of sporadic encephalitis in immunocompetent adults?",
    "back": "Herpesviruses: HSV, VZV, EBV"
   },
@@ -40575,14 +39403,6 @@ const HARRISON_TOPICS = [
    "back": "West Nile virus"
   },
   {
-   "front": "Persisting CSF neutrophilia — consider?",
-   "back": "Bacterial infection, leptospirosis, amebic infection, acute hemorrhagic leukoencephalitis"
-  },
-  {
-   "front": "CSF RBCs (>500/µL) in encephalitis — specific for HSV?",
-   "back": "No; ~20% of encephalitis, equally common in nonherpetic focal encephalitis"
-  },
-  {
    "front": "Low CSF glucose in suspected viral encephalitis suggests?",
    "back": "Bacterial, fungal, TB, parasitic, leptospiral, syphilitic, sarcoid or neoplastic meningitis"
   },
@@ -40599,14 +39419,6 @@ const HARRISON_TOPICS = [
    "back": "Continue acyclovir; repeat CSF PCR in 1–3 days"
   },
   {
-   "front": "Does acyclovir make HSV PCR negative?",
-   "back": "Not within ≤1 week (98% still positive); ~50% at 8–14 days"
-  },
-  {
-   "front": "CSF studies needed for VZV CNS infection?",
-   "back": "Both CSF PCR and CSF IgM/intrathecal antibody (complementary)"
-  },
-  {
    "front": "Best diagnostic test for West Nile encephalitis?",
    "back": "CSF WNV IgM (diagnostic; IgM doesn't cross the BBB)"
   },
@@ -40615,24 +39427,8 @@ const HARRISON_TOPICS = [
    "back": "Shows recent infection; does not establish neuroinvasive disease (may persist >1 year)"
   },
   {
-   "front": "Value of serum HSV serology for HSV encephalitis?",
-   "back": "None (high seroprevalence)"
-  },
-  {
    "front": "HSV encephalitis PCR-negative with illness >1 week — test?",
    "back": "Intrathecal HSV antibody synthesis (CSF/serum antibody ratio)"
-  },
-  {
-   "front": "Value of negative CSF viral culture in HSV or EBV encephalitis?",
-   "back": "None; >95% of HSV cases are culture negative"
-  },
-  {
-   "front": "Caveat of positive EBV CSF PCR?",
-   "back": "Specificity unknown; may be reactivation in lymphocytes entering the CNS"
-  },
-  {
-   "front": "EV-D68 acute flaccid myelitis — best specimen?",
-   "back": "Nasopharyngeal swab (CSF PCR positive <3%)"
   },
   {
    "front": "Clinical clues to HSV encephalitis?",
@@ -40655,10 +39451,6 @@ const HARRISON_TOPICS = [
    "back": "Multifocal hemorrhagic and ischemic infarcts (vasculopathy)"
   },
   {
-   "front": "CMV encephalitis MRI in immunocompromised patients?",
-   "back": "Enlarged ventricles, periventricular T2 signal, subependymal enhancement"
-  },
-  {
    "front": "Causes of brainstem encephalitis?",
    "back": "Flaviviruses, HSV, EV-A71, rabies, Listeria monocytogenes"
   },
@@ -40677,10 +39469,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Naegleria fowleri meningoencephalitis?",
    "back": "Child swimming in warm water; neutrophilic, low-glucose CSF; motile trophozoites on fresh CSF wet mount"
-  },
-  {
-   "front": "Encephalitis in a child with raccoon exposure and eosinophilia?",
-   "back": "Baylisascaris procyonis (raccoon roundworm)"
   },
   {
    "front": "Most common rabies risk in the US?",
@@ -40729,10 +39517,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Foscarnet toxicities?",
    "back": "Renal impairment (~1/3); low Ca, Mg, K (tetany, arrhythmia, seizures)"
-  },
-  {
-   "front": "Ribavirin use and toxicity in encephalitis?",
-   "back": "Severe La Crosse encephalitis; hemolytic anemia"
   },
   {
    "front": "Specific therapy for West Nile encephalitis?",
@@ -41471,16 +40255,8 @@ const HARRISON_TOPICS = [
    "back": "Taenia solium (neurocysticercosis)"
   },
   {
-   "front": "Share of brain abscesses with no source?",
-   "back": "Up to 25% (cryptogenic)"
-  },
-  {
    "front": "Most common source of brain abscess?",
    "back": "Otitis media/mastoiditis (~1/3), often with cholesteatoma"
-  },
-  {
-   "front": "Location of otogenic abscesses?",
-   "back": "Temporal lobe (55–75%), cerebellum (20–30%)"
   },
   {
    "front": "Location of sinus- or dental-origin abscesses?",
@@ -41495,28 +40271,12 @@ const HARRISON_TOPICS = [
    "back": "Often multiple, MCA territory, gray–white junction, poorly encapsulated"
   },
   {
-   "front": "Endocarditis-related brain abscess organisms?",
-   "back": "Viridans streptococci, S. aureus"
-  },
-  {
    "front": "Why right-to-left shunts cause brain abscess?",
    "back": "Bacteria bypass the lung filter; hypoxemia/polycythemia create ischemic nidus"
   },
   {
-   "front": "Most common pathogen with right-to-left shunt or pulmonary AVM?",
-   "back": "Streptococci"
-  },
-  {
    "front": "Post-trauma or post-neurosurgical brain abscess organisms?",
    "back": "MRSA, S. epidermidis, Enterobacteriaceae, Pseudomonas, Clostridium"
-  },
-  {
-   "front": "Stage when ring enhancement appears?",
-   "back": "Early capsule formation (days 10–13)"
-  },
-  {
-   "front": "Why brain abscess survivors develop seizures?",
-   "back": "Gliosis around the capsule"
   },
   {
    "front": "Frequency of the triad headache, fever, focal deficit in brain abscess?",
@@ -41537,10 +40297,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Cerebellar abscess signs?",
    "back": "Nystagmus, ataxia, raised ICP"
-  },
-  {
-   "front": "When is meningismus present in brain abscess?",
-   "back": "Only if it ruptures into the ventricle or spreads to subarachnoid space"
   },
   {
    "front": "Imaging advantage of MRI over CT for abscess?",
@@ -41595,16 +40351,8 @@ const HARRISON_TOPICS = [
    "back": "Not routine; only for mass effect/raised ICP, taper fast (delay encapsulation)"
   },
   {
-   "front": "Brain abscess mortality and sequelae?",
-   "back": "Mortality <15%; sequelae in ≥20%"
-  },
-  {
    "front": "Most common parasitic CNS disease worldwide?",
    "back": "Neurocysticercosis"
-  },
-  {
-   "front": "How neurocysticercosis is acquired?",
-   "back": "Ingesting T. solium eggs"
   },
   {
    "front": "Most common presentation of neurocysticercosis?",
@@ -41643,10 +40391,6 @@ const HARRISON_TOPICS = [
    "back": "Sulfadiazine + pyrimethamine + folinic acid"
   },
   {
-   "front": "Why folinic acid with pyrimethamine?",
-   "back": "Prevents megaloblastic anemia"
-  },
-  {
    "front": "Subdural empyema location?",
    "back": "Between dura and arachnoid"
   },
@@ -41667,10 +40411,6 @@ const HARRISON_TOPICS = [
    "back": "Emergent evacuation + 3rd-gen cephalosporin, vancomycin, metronidazole ≥3–4 wk"
   },
   {
-   "front": "Cranial epidural abscess vs SDE?",
-   "back": "Between skull and dura; smaller, insidious, little mass effect; mortality <5%"
-  },
-  {
    "front": "Pott's puffy tumor?",
    "back": "Frontal bone osteomyelitis (forehead swelling) with epidural abscess"
   },
@@ -41689,10 +40429,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Septic venous sinus thrombosis diagnosis?",
    "back": "Absent flow void on MRI; confirm with MR/CT venography"
-  },
-  {
-   "front": "Heparin in septic sinus thrombosis?",
-   "back": "If deteriorating despite antibiotics/fluids after meningitis; small hemorrhage not absolute CI"
   }
  ],
  "quiz": [
@@ -41881,10 +40617,6 @@ const HARRISON_TOPICS = [
    "back": "80% of animal bites; 15–20% become infected"
   },
   {
-   "front": "Onset of dog-bite wound infection?",
-   "back": "8–24 h after the bite"
-  },
-  {
    "front": "Key organisms in dog-bite infections?",
    "back": "Pasteurella, β-hemolytic strep, S. aureus (incl. MRSA), S. intermedius, Neisseria weaveri, Eikenella, Capnocytophaga canimorsus, anaerobes"
   },
@@ -41905,10 +40637,6 @@ const HARRISON_TOPICS = [
    "back": "Asplenia, impaired liver function, immunosuppression"
   },
   {
-   "front": "Capnocytophaga microbiology clue?",
-   "back": "Thin gram-negative rod; blood cultures may take up to 14 days; seen inside neutrophils on Wright-stained smear"
-  },
-  {
    "front": "Capnocytophaga bacteremia treatment?",
    "back": "2 weeks IV penicillin G or ampicillin/sulbactam, then oral once improved"
   },
@@ -41925,24 +40653,12 @@ const HARRISON_TOPICS = [
    "back": "Pasteurella multocida (small gram-negative coccobacillus)"
   },
   {
-   "front": "Pasteurella wound infection tempo?",
-   "back": "Rapid, often within hours; severe inflammation, purulent drainage, adenitis"
-  },
-  {
    "front": "Serious P. multocida infection (pneumonia, sepsis, meningitis) treatment?",
    "back": "IV penicillin G"
   },
   {
    "front": "Late consequence of cat bites and scratches?",
    "back": "Cat-scratch disease (Bartonella henselae)"
-  },
-  {
-   "front": "Alligator or piranha bite organism?",
-   "back": "Aeromonas hydrophila"
-  },
-  {
-   "front": "Shark, moray eel, barracuda bite organism?",
-   "back": "Marine Vibrio species"
   },
   {
    "front": "Aquatic animal bite empirical therapy?",
@@ -41959,10 +40675,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Macaque bite: prophylaxis?",
    "back": "Acyclovir for B virus, plus antibacterial cover as for human bites"
-  },
-  {
-   "front": "Seal, walrus, polar bear bite infection?",
-   "back": "Seal finger (probably Mycoplasma); doxycycline"
   },
   {
    "front": "Snakebite preferred antibiotic (Table 146-1)?",
@@ -41983,14 +40695,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Streptobacillary rat-bite fever presentation?",
    "back": "3–10 day incubation; fever, headache, severe migratory arthralgias, then maculopapular rash on palms and soles"
-  },
-  {
-   "front": "Spirillary rat-bite fever (sodoku) presentation?",
-   "back": "1–4 week incubation; purple painful swelling at bite, lymphangitis, adenopathy, fever; may form eschar"
-  },
-  {
-   "front": "Rat-bite fever treatment (penicillin allergy)?",
-   "back": "Penicillin VK or ceftriaxone (doxycycline)"
   },
   {
    "front": "Human-bite infection risk by depth?",
@@ -42063,10 +40767,6 @@ const HARRISON_TOPICS = [
   {
    "front": "Why avoid azithromycin for bites?",
    "back": "Variable activity against P. multocida, E. corrodens, fusobacteria"
-  },
-  {
-   "front": "Eikenella in vitro resistance?",
-   "back": "Clindamycin, metronidazole, penicillinase-resistant penicillins, 1st/2nd-gen cephalosporins, aminoglycosides"
   },
   {
    "front": "Duration for established bite infection?",
