@@ -40925,6 +40925,1514 @@ const HARRISON_TOPICS = [
  ]
 },
 {
+ "id": "harrison-ch0147-infections-acquired-in-health-care-facilities",
+ "name": "Infections Acquired in Health Care Facilities (Harrison Ch 147)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 147: Infections Acquired in Health Care Facilities.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "Proportion of hospitalized patients with a health care–associated infection at any time?",
+   "back": "At least 3%"
+  },
+  {
+   "front": "Time cutoff for classifying an infection as nosocomial?",
+   "back": "Onset after the first 48–72 h of admission (earlier = community acquired or the transferring facility's)"
+  },
+  {
+   "front": "Essential interventions to interrupt nosocomial transmission?",
+   "back": "Hand hygiene and environmental cleaning"
+  },
+  {
+   "front": "Timing of surgical antibiotic prophylaxis?",
+   "back": "Within 1 h before surgery; stop immediately after"
+  },
+  {
+   "front": "Hair removal before surgery?",
+   "back": "Clip, don't shave (avoids skin microtrauma)"
+  },
+  {
+   "front": "Skin antisepsis for surgery and central lines?",
+   "back": "Chlorhexidine/alcohol"
+  },
+  {
+   "front": "VAP bundle elements?",
+   "back": "Avoid intubation (HFNO, NIPPV); head of bed 30–45°; daily toothbrushing; no tap water for equipment; minimize sedation, early mobilization, early enteral feeding, daily extubation readiness"
+  },
+  {
+   "front": "Frequency of ventilator-associated pneumonia?",
+   "back": "Up to 10% of ventilated patients"
+  },
+  {
+   "front": "Main way to prevent catheter-associated UTI?",
+   "back": "Avoid indwelling catheters; reevaluate need daily"
+  },
+  {
+   "front": "Alternatives to an indwelling urinary catheter?",
+   "back": "Bladder scan, condom catheter, intermittent catheterization"
+  },
+  {
+   "front": "Who needs treatment for asymptomatic bacteriuria?",
+   "back": "Pregnant patients (most others: no culture, no treatment)"
+  },
+  {
+   "front": "Elderly catheterized patient with confusion and bacteriuria but no UTI symptoms?",
+   "back": "Asymptomatic bacteriuria — don't treat; confusion is nonspecific"
+  },
+  {
+   "front": "Effect of catheter-associated bloodstream infection on mortality?",
+   "back": "Triples the risk of in-hospital death"
+  },
+  {
+   "front": "Central line site least / most prone to infection (ICU)?",
+   "back": "Subclavian least; femoral most"
+  },
+  {
+   "front": "Central line insertion bundle?",
+   "back": "Checklist, hand hygiene, maximum sterile barrier, chlorhexidine-alcohol prep, ultrasound guidance, all-inclusive kit"
+  },
+  {
+   "front": "Central line maintenance measures?",
+   "back": "Daily chlorhexidine baths (ICU), scrub the hub, chlorhexidine dressings/site care, disinfectant caps, reassess need daily"
+  },
+  {
+   "front": "Daily 2% chlorhexidine bathing — evidence?",
+   "back": "Prevents bloodstream (central line) infections in the ICU; standard of care"
+  },
+  {
+   "front": "Elements of standard precautions?",
+   "back": "Hand hygiene, respiratory etiquette, PPE by exposure risk, safe injection practices"
+  },
+  {
+   "front": "Contact precautions — what and for whom?",
+   "back": "Hand hygiene + gown and gloves; C. difficile, MDROs"
+  },
+  {
+   "front": "Droplet precautions — PPE?",
+   "back": "Gown, gloves, eye protection, mask or respirator"
+  },
+  {
+   "front": "Pathogens needing airborne precautions?",
+   "back": "Measles, tuberculosis, varicella, COVID-19"
+  },
+  {
+   "front": "Airborne isolation room requirements?",
+   "back": "Negative pressure, ≥12 air changes/h, exhaust outside or HEPA recirculation; staff respirators"
+  },
+  {
+   "front": "Precautions for varicella or SARS-CoV-2?",
+   "back": "Contact + airborne"
+  },
+  {
+   "front": "Most common hospital-acquired infection in the U.S.?",
+   "back": "Clostridioides difficile infection"
+  },
+  {
+   "front": "First-line measure to prevent C. difficile infection?",
+   "back": "Antimicrobial stewardship (restrict quinolones, clindamycin)"
+  },
+  {
+   "front": "Hand hygiene and cleaning for C. difficile and norovirus?",
+   "back": "Soap-and-water handwashing and bleach (alcohol gel and standard cleaners don't kill them)"
+  },
+  {
+   "front": "Inpatients most likely to develop C. difficile infection?",
+   "back": "Those already colonized on admission"
+  },
+  {
+   "front": "Criteria before testing for C. difficile?",
+   "back": "≥3 unformed stools in 24 h, no alternative cause, not on laxatives"
+  },
+  {
+   "front": "C. difficile test of cure?",
+   "back": "No utility; use a two-step algorithm including toxin detection"
+  },
+  {
+   "front": "Pyuria threshold before urine culture (non-neutropenic)?",
+   "back": ">10 WBC/hpf"
+  },
+  {
+   "front": "Respiratory protection for staff caring for TB?",
+   "back": "Fit-tested N95 or powered air-purifying respirator"
+  },
+  {
+   "front": "Preferred TB screening test for health care personnel?",
+   "back": "IGRA (higher positive predictive value than TST)"
+  },
+  {
+   "front": "Room for prolonged neutropenia or stem cell transplant?",
+   "back": "Positive pressure, HEPA-filtered, sealed seams (protects from mold)"
+  },
+  {
+   "front": "Hospital construction — infection risk and control?",
+   "back": "Invasive mold infection in immunosuppressed; negative airflow, HEPA, sealed walls, sticky mats"
+  },
+  {
+   "front": "Effect of antifungal prophylaxis on Candida species?",
+   "back": "Selects non-albicans species (C. glabrata)"
+  },
+  {
+   "front": "Candida auris — why hard to control?",
+   "back": "Multidrug resistant, survives on surfaces, resists some disinfectants, spreads via shared equipment"
+  },
+  {
+   "front": "Transfer from long-term care — C. auris approach?",
+   "back": "Screen by PCR or culture; isolate pending results"
+  },
+  {
+   "front": "Single nosocomial Legionnaires' case?",
+   "back": "Prompts a thorough investigation"
+  },
+  {
+   "front": "Hospital reservoirs of MDR gram-negatives in plumbing?",
+   "back": "Sink, shower and toilet drains (splashback, flushing)"
+  },
+  {
+   "front": "Device linked to MDR gram-negative outbreaks from disinfection failures?",
+   "back": "Duodenoscopes"
+  },
+  {
+   "front": "ICU MRSA strategy more effective than screening + contact precautions?",
+   "back": "Universal decolonization: chlorhexidine bathing + 5 days nasal mupirocin"
+  },
+  {
+   "front": "Most common health care–associated infection in neonatal ICUs?",
+   "back": "MRSA"
+  },
+  {
+   "front": "Antibiotics driving VRE acquisition?",
+   "back": "Vancomycin, third-generation cephalosporins, anti-anaerobic agents"
+  },
+  {
+   "front": "MDR gram-negatives — gowns/gloves and decolonization?",
+   "back": "Universal gown and glove use failed; no proven decolonization"
+  },
+  {
+   "front": "Health care worker anti-HBs <10 mIU/mL after series?",
+   "back": "Reimmunize (test 1–2 months after the last dose)"
+  },
+  {
+   "front": "HBIG timing after exposure in a nonimmune person?",
+   "back": "Ideally within 24 h; effective up to 7 days"
+  },
+  {
+   "front": "HIV PEP start window after occupational exposure?",
+   "back": "Within 72 h; efficacy falls with delay"
+  },
+  {
+   "front": "Most efficiently transmitted bloodborne pathogen after needlestick?",
+   "back": "Hepatitis B"
+  },
+  {
+   "front": "Follow-up testing after bloodborne exposure?",
+   "back": "HIV, HBV, HCV at 6 weeks and 3 months; HCV and HIV at 6 months if HBV-immune or given HBIG"
+  },
+  {
+   "front": "H5N1 close contacts — prophylaxis?",
+   "back": "Oseltamivir"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A nurse is leaving the room of a patient on contact precautions for confirmed Clostridioides difficile infection. She removes her gown and gloves. Which hand hygiene method is preferred?",
+   "options": [
+    "Alcohol-based hand gel",
+    "Alcohol-based hand gel applied twice",
+    "Handwashing with soap and water",
+    "No hand hygiene, because gloves were worn",
+    "Wiping hands with a standard hospital disinfectant cleaner"
+   ],
+   "answer": 2,
+   "explain": "Alcohol gel and standard hospital cleaners do not kill C. difficile spores. Soap-and-water handwashing removes them mechanically. (A: Alcohol does not kill the spores.) (B: Repeating alcohol gel does not overcome spore resistance.) (D: Hand hygiene is required after glove removal; contact precautions use hand hygiene plus barrier methods.) (E: Standard cleaners do not kill spores; rooms need sporicidal disinfectants such as bleach.) Source: Ch 0147, Clostridioides difficile Infection"
+  },
+  {
+   "q": "An 82-year-old woman with a long-term indwelling urinary catheter becomes mildly confused. She is afebrile, has no flank pain and her vital signs are normal. A urine culture grows >10⁵ CFU/mL Escherichia coli. What is the most appropriate next step?",
+   "options": [
+    "Do not treat the bacteriuria; look for another cause of the confusion",
+    "Start ciprofloxacin and repeat the culture after treatment to document clearance",
+    "Begin catheter irrigation with an antibiotic solution",
+    "Treat with antibiotics because confusion is a sign of urinary tract infection in the elderly",
+    "Replace the catheter and send a culture from the drainage bag"
+   ],
+   "answer": 0,
+   "explain": "This is asymptomatic bacteriuria. Apart from pregnant patients, most patients need no culture or treatment for it. In the elderly, nonspecific symptoms such as confusion are often unrelated. (B: Treating and then testing for \"clearance\" creates a cycle of escalating antibiotic use and resistance.) (C: Catheter irrigation is to be avoided.) (D: Confusion is listed as a nonspecific symptom that leads to inappropriate treatment.) (E: Urine should not be collected from the bag.) Source: Ch 0147, Catheter-Associated Urinary Tract Infections; Table 147-2"
+  },
+  {
+   "q": "A 24-year-old unvaccinated man is admitted with fever, cough, conjunctivitis and a maculopapular rash, and measles is suspected. Which placement is required?",
+   "options": [
+    "Private room with contact precautions only",
+    "Shared room with a surgical mask on the patient",
+    "Positive-pressure room with HEPA-filtered air",
+    "Cohorting with other febrile rash patients under droplet precautions",
+    "Negative-pressure airborne isolation room with ≥12 air changes per hour, and respirators for staff"
+   ],
+   "answer": 4,
+   "explain": "Measles is an airborne pathogen. Airborne precautions need a negative-pressure isolation room with at least 12 air changes per hour and respirators. (A: Contact precautions do not stop airborne spread.) (B: A shared room exposes others.) (C: Positive pressure is for protecting neutropenic patients from mold, not containing airborne infection.) (D: Droplet precautions are insufficient for measles.) Source: Ch 0147, Transmission-Based Precautions"
+  },
+  {
+   "q": "Which of the following infections would be classified as health care–associated (nosocomial) and attributed to the current hospital?",
+   "options": [
+    "Urinary tract infection with symptoms beginning 30 h after admission",
+    "Pneumonia developing on hospital day 6 in a patient admitted for a hip fracture",
+    "Cellulitis present on the leg at the time of admission",
+    "Bacteremia beginning 20 h after transfer from another acute care hospital",
+    "Diarrhea that began at home 2 days before admission"
+   ],
+   "answer": 1,
+   "explain": "Infections arising after the first 48–72 h of admission are considered health care–associated. (A: Onset within 48–72 h is generally considered community acquired.) (C: Present on admission.) (D: Early infection in a transferred patient is attributed to the transferring institution.) (E: Began before admission.) Source: Ch 0147, Epidemiologic Basis and General Measures"
+  },
+  {
+   "q": "A patient in the intensive care unit needs a central venous catheter. Which insertion site is least prone to infection?",
+   "options": [
+    "Femoral vein",
+    "Internal jugular vein",
+    "Femoral vein with ultrasound guidance",
+    "Subclavian vein",
+    "All sites carry an equal infection risk"
+   ],
+   "answer": 3,
+   "explain": "In the ICU, the subclavian vein is least prone and the femoral vein most prone to infection. (A: The femoral vein is the most infection-prone site.) (B: The source names the subclavian, not the internal jugular, as least prone.) (C: Ultrasound guidance is part of the bundle but does not make the femoral site least prone.) (E: The source describes a site difference.) Source: Ch 0147, Table 147-1"
+  },
+  {
+   "q": "A nurse who never completed hepatitis B vaccination sustains a needlestick from a patient with chronic hepatitis B. She reports the injury 3 days later. Regarding hepatitis B immune globulin (HBIG), what is the most appropriate action?",
+   "options": [
+    "Give HBIG now, because it can be effective up to 7 days after exposure",
+    "Do not give HBIG, because it is effective only within 24 h",
+    "Do not give HBIG; test for hepatitis B at 6 weeks and treat if positive",
+    "Give HIV postexposure prophylaxis instead of HBIG",
+    "Give HBIG only if hepatitis B surface antigen is positive at 3 months"
+   ],
+   "answer": 0,
+   "explain": "For significant hepatitis B exposure in a nonimmune person, HBIG is ideally given within 24 h and can effectively prevent transmission up to 7 days after exposure. (B: 24 h is the ideal window, not the limit.) (C: Delaying prophylaxis forgoes effective prevention.) (D: HIV PEP addresses a different pathogen and does not replace HBIG.) (E: Waiting 3 months is far outside the 7-day window.) Source: Ch 0147, Bloodborne Pathogen Exposure"
+  },
+  {
+   "q": "A patient is being admitted from a long-term care facility where several residents are mechanically ventilated. The receiving hospital's infection control program is concerned about Candida auris. What is the recommended approach on arrival?",
+   "options": [
+    "Start empiric fluconazole",
+    "Place the patient in a positive-pressure HEPA room",
+    "Screen for C. auris by PCR or culture and isolate pending results",
+    "Clean the room with alcohol-based products after discharge",
+    "No action unless the patient has a positive blood culture"
+   ],
+   "answer": 2,
+   "explain": "Patients transferred from long-term care facilities are often screened for C. auris by PCR or culture and isolated pending results. (A: Empiric antifungal therapy is not the control measure described.) (B: Positive-pressure HEPA rooms protect neutropenic patients from mold.) (D: C. auris resists some hospital disinfectants and needs select products.) (E: Colonized patients are reservoirs; waiting for infection allows spread.) Source: Ch 0147, Candida auris; Figure 147-1"
+  },
+  {
+   "q": "A newly hired emergency physician completed a hepatitis B vaccine series. Her hepatitis B surface antibody level 1–2 months after the last dose is 4 mIU/mL. What is the next step?",
+   "options": [
+    "No further action; vaccination is complete",
+    "Reimmunize with a repeat vaccine series",
+    "Give hepatitis B immune globulin monthly",
+    "Restrict her from all patient contact",
+    "Recheck the antibody level in 5 years"
+   ],
+   "answer": 1,
+   "explain": "Personnel should be tested 1–2 months after the last dose and reimmunized if anti-HBs is <10 mIU/mL. Nonresponders after a repeat series are considered susceptible. (A: A level <10 mIU/mL does not indicate immunity.) (C: HBIG is for exposures, not routine protection.) (D: Work restriction is not the stated response.) (E: Delaying leaves her susceptible.) Source: Ch 0147, Vaccination of Health Care Personnel"
+  },
+  {
+   "q": "A hospital with no history of nosocomial Legionella has a patient on a stem cell transplant ward who develops Legionnaires' disease on day 12 of admission. What is the appropriate response?",
+   "options": [
+    "No action, because one case does not constitute an outbreak",
+    "Treat the patient and wait for a second case before investigating",
+    "Begin routine monthly water testing only on the transplant ward",
+    "Conduct a thorough investigation for a nosocomial source",
+    "Replace all hospital sink faucets"
+   ],
+   "answer": 3,
+   "explain": "In nosocomial Legionnaires' disease, a single case should prompt a thorough investigation. (A: One case is enough to investigate.) (B: Waiting for a second case is not recommended.) (C: Routine water testing applies after nosocomial cases as part of the water plan, but the immediate step is a full investigation, not testing limited to one ward.) (E: Angled faucets address drain splashback of gram-negatives, not this investigation.) Source: Ch 0147, Water Safety"
+  },
+  {
+   "q": "A patient is intubated in the ICU for pneumonia. Which measure belongs in the bundle to prevent ventilator-associated pneumonia?",
+   "options": [
+    "Keeping the patient flat in the supine position",
+    "Rinsing respiratory equipment with tap water",
+    "Maintaining deep sedation until the pneumonia resolves",
+    "Delaying enteral feeding until after extubation",
+    "Elevating the head of the bed to 30–45 degrees"
+   ],
+   "answer": 4,
+   "explain": "Elevating the head of the bed to 30–45° reduces risk from gastric contents. (A: Supine positioning increases aspiration risk.) (B: Tap water should not be used to rinse respiratory equipment.) (C: The bundle minimizes sedation.) (D: The bundle uses early enteral feeding.) Source: Ch 0147, Table 147-1"
+  },
+  {
+   "q": "A hospitalized patient has had three loose stools in the past 24 h. He started a laxative 2 days ago. The resident orders a C. difficile test. What is the best course of action?",
+   "options": [
+    "Do not send the test while the patient is receiving laxatives",
+    "Send the test and start empiric oral therapy",
+    "Send the test and repeat it in 3 days if negative",
+    "Send a single toxin test and a test of cure after treatment",
+    "Place the patient on droplet precautions"
+   ],
+   "answer": 0,
+   "explain": "Diagnostic stewardship alerts discourage C. difficile testing in patients on laxatives. (B: Testing and treating here promotes antibiotic overuse.) (C: Repeat testing within 7 days of a negative result is auto-cancelled.) (D: A test of cure has no utility, and testing should use a two-step algorithm including toxin detection.) (E: C. difficile requires contact, not droplet, precautions.) Source: Ch 0147, Table 147-2"
+  },
+  {
+   "q": "An ICU currently screens for MRSA and places carriers on contact precautions. Which strategy has been shown to be more effective at reducing MRSA?",
+   "options": [
+    "Continuing screening and contact precautions unchanged",
+    "Screening with targeted decolonization of carriers only",
+    "Universal decolonization with chlorhexidine bathing and nasal mupirocin",
+    "Stopping chlorhexidine bathing to limit resistance",
+    "Restricting vancomycin use"
+   ],
+   "answer": 2,
+   "explain": "Universal decolonization (chlorhexidine bathing and 5-day nasal mupirocin) is more effective than screening and contact precautions, with or without targeted decolonization. (A: Screening and contact precautions are less effective than universal decolonization.) (B: Universal decolonization outperformed screening and contact precautions even with concurrent targeted decolonization.) (D: Chlorhexidine bathing is part of the effective decolonization approach.) (E: Not a strategy the chapter reports for MRSA reduction in ICUs.) Source: Ch 0147, Methicillin-Resistant Staphylococcus aureus"
+  },
+  {
+   "q": "A respiratory therapist is about to enter the airborne isolation room of a patient with suspected cavitary tuberculosis. Which respiratory protection is required?",
+   "options": [
+    "A surgical mask",
+    "A fit-tested N95 respirator",
+    "Eye protection alone",
+    "Gown and gloves only",
+    "None, if the patient wears a surgical mask"
+   ],
+   "answer": 1,
+   "explain": "Staff caring for infectious TB use fit-tested N95 respirators (or powered air-purifying respirators). (A: A surgical mask is not a respirator.) (C: Eye protection alone does not filter airborne particles.) (D: Contact barriers do not prevent airborne transmission.) (E: Airborne precautions still require a respirator.) Source: Ch 0147, Tuberculosis"
+  },
+  {
+   "q": "A 45-year-old woman is starting induction chemotherapy for acute leukemia with expected prolonged neutropenia. Which room is most appropriate?",
+   "options": [
+    "Negative-pressure airborne isolation room",
+    "Standard room near the hospital construction site with sticky mats at the door",
+    "Shared room with another neutropenic patient",
+    "Positive-pressure room with HEPA-filtered airflow and sealed seams",
+    "Standard room; she should wear a mask at all times inside it"
+   ],
+   "answer": 3,
+   "explain": "Patients with prolonged neutropenia during leukemia treatment need protective rooms with positive pressure, HEPA filtration and sealed seams to repel mold spores. (A: Negative pressure contains airborne infection; it does not protect the patient from mold.) (B: Hospital construction is a known risk factor for invasive fungal infection.) (C: Shared rooms do not provide the engineered airflow required.) (E: Masks are advised when leaving the room, not as a substitute for a protective room.) Source: Ch 0147, Mold Infections"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0148-infections-in-transplant-recipients",
+ "name": "Infections in Transplant Recipients (Harrison Ch 148)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 148: Infections in Transplant Recipients.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "Early infections after SOT vs after HCT: main driver?",
+   "back": "SOT: surgical/technical complications. HCT: neutropenia from conditioning"
+  },
+  {
+   "front": "Duration of immunosuppression: SOT vs auto-HCT vs allo-HCT?",
+   "back": "SOT lifelong; auto-HCT none; allo-HCT a few months then tapered"
+  },
+  {
+   "front": "Allo-HCT donor types in order of increasing infection risk?",
+   "back": "Matched sibling < matched unrelated < haploidentical < mismatched"
+  },
+  {
+   "front": "Very early phase after HCT (to engraftment): dominant infections?",
+   "back": "Bacteria (neutropenia + mucosal barrier injury); HSV, Candida; Aspergillus/molds"
+  },
+  {
+   "front": "Neutropenic fever: initial management?",
+   "back": "Exam of portals (mouth, perianal, catheter), blood cultures, broad-spectrum antibiotics with antipseudomonal activity"
+  },
+  {
+   "front": "Persistent neutropenic fever >4 days on antibiotics?",
+   "back": "Search for invasive fungal disease / modify antifungals (persistent fever alone doesn't justify changing antibacterials)"
+  },
+  {
+   "front": "Antifungal prophylaxis in allo-HCT that improves survival?",
+   "back": "Fluconazole (posaconazole if mold risk high)"
+  },
+  {
+   "front": "Breakthrough infections on fluconazole vs posaconazole?",
+   "back": "Fluconazole: non-albicans Candida. Posaconazole: Fusarium, Mucorales, azole-resistant molds"
+  },
+  {
+   "front": "PJP prophylaxis around HCT: before vs after stem cell infusion?",
+   "back": "TMP-SMX until infusion; then pentamidine (TMP-SMX myelotoxic, delays engraftment)"
+  },
+  {
+   "front": "Standard HSV/VZV prophylaxis after HCT?",
+   "back": "Acyclovir"
+  },
+  {
+   "front": "HSV breaks through acyclovir prophylaxis: management?",
+   "back": "Suspect resistance; high-dose IV acyclovir, then foscarnet or cidofovir if no response"
+  },
+  {
+   "front": "Letermovir: key limitation?",
+   "back": "No activity against HSV/VZV; give acyclovir/valacyclovir with it"
+  },
+  {
+   "front": "Early phase (engraftment-day 100) after HCT: immune defect and infections?",
+   "back": "No functioning lymphoid immunity; latent reactivation (herpesviruses, adenovirus, Toxoplasma) + community respiratory viruses"
+  },
+  {
+   "front": "Indication for posaconazole prophylaxis in GVHD?",
+   "back": "High-dose steroids (>0.5 mg/kg prednisone) or combination immunosuppression"
+  },
+  {
+   "front": "Why avoid galactomannan/beta-D-glucan screening on posaconazole?",
+   "back": "Mold-active azoles markedly reduce test sensitivity"
+  },
+  {
+   "front": "HHV-6 encephalitis after HCT: presentation?",
+   "back": "Limbic encephalitis: often afebrile, short-term memory loss, tremor; then seizures, coma; MRI bilateral amygdala"
+  },
+  {
+   "front": "HHV-6 encephalitis: diagnosis and treatment?",
+   "back": "HHV-6 in CSF with no other cause; ganciclovir or foscarnet"
+  },
+  {
+   "front": "BK virus after allo-HCT?",
+   "back": "Hemorrhagic cystitis: dysuria, bladder spasms, macroscopic hematuria; no effective treatment, self-limited"
+  },
+  {
+   "front": "RSV after HCT: risk factor for pneumonia and treatment?",
+   "back": "Lymphopenia (ALC <1000/uL); ribavirin"
+  },
+  {
+   "front": "Toxoplasmosis after allo-HCT: timing, diagnosis, treatment?",
+   "back": "Seropositive recipients, 95% within 6 months; blood PCR; pyrimethamine + sulfadiazine (TMP-SMX may be equal)"
+  },
+  {
+   "front": "Late (>100 days) post-HCT: main risk factor and key pathogen?",
+   "back": "Chronic GVHD and its treatment; functional asplenia -> S. pneumoniae"
+  },
+  {
+   "front": "SOT infections in the first month?",
+   "back": "Nosocomial, surgical-technical, bacterial; opportunistic infection now suggests donor-derived"
+  },
+  {
+   "front": "SOT infections 1-6 months?",
+   "back": "Classic opportunists (PJP, CMV); reactivation of TB, Chagas, endemic mycoses, cryptococcus; BK, EBV, molds"
+  },
+  {
+   "front": "SOT infections >6 months?",
+   "back": "Community-acquired; late CMV, Nocardia, PJP, Listeria, fungi, EBV-PTLD; rejection treatment resets risk"
+  },
+  {
+   "front": "Most common infection after kidney transplant?",
+   "back": "Urinary tract infection (catheters, stents)"
+  },
+  {
+   "front": "Kidney transplant UTI with pyuria/hematuria but negative cultures?",
+   "back": "Consider M. tuberculosis or yeasts"
+  },
+  {
+   "front": "Characteristic infection site after lung transplant?",
+   "back": "Tracheal (bronchial) anastomosis, especially fungal"
+  },
+  {
+   "front": "Lung transplant encephalopathy with ammonia >200 umol/L?",
+   "back": "Infectious hyperammonemia syndrome: Ureaplasma (donor lung colonization)"
+  },
+  {
+   "front": "Heart transplant D+/R- Toxoplasma: prevention?",
+   "back": "TMP-SMX prophylaxis and blood PCR monitoring"
+  },
+  {
+   "front": "Unexpected donor-derived infection: timing and mandatory action?",
+   "back": "Almost all within 90 days; notify public health and organ procurement organization"
+  },
+  {
+   "front": "Clues to donor-derived infection?",
+   "back": "Opportunist outside expected period, no recipient exposure, unusual syndrome, unexplained fever, clusters from same donor"
+  },
+  {
+   "front": "Absolute donor contraindication related to infection?",
+   "back": "Meningoencephalitis of unknown etiology"
+  },
+  {
+   "front": "Is donor bacteremia a contraindication to organ use?",
+   "back": "No, if effective antimicrobial therapy exists (give recipient targeted prophylaxis)"
+  },
+  {
+   "front": "CMV: highest-risk serostatus in SOT vs HCT?",
+   "back": "SOT: D+/R-. HCT: D-/R+"
+  },
+  {
+   "front": "Most common vs most feared CMV end-organ disease?",
+   "back": "Most common: GI (colitis). Most feared after allo-HCT: pneumonitis"
+  },
+  {
+   "front": "CMV prevention: two strategies and drugs?",
+   "back": "Universal prophylaxis (valganciclovir after SOT 3-6 mo; letermovir after allo-HCT 100 d) or preemptive weekly PCR"
+  },
+  {
+   "front": "CMV treatment: drugs and main toxicities?",
+   "back": "Ganciclovir (myelotoxicity) or foscarnet (electrolytes, nephrotoxicity)"
+  },
+  {
+   "front": "Refractory CMV: definition and next step?",
+   "back": "Viremia rises after 2 weeks of optimal therapy; genotypic resistance testing"
+  },
+  {
+   "front": "PTLD after SOT: highest-risk recipient and organ?",
+   "back": "EBV-seronegative recipient (children); intestinal highest, kidney lowest"
+  },
+  {
+   "front": "PTLD treatment sequence in SOT?",
+   "back": "Reduce immunosuppression -> rituximab (CD20+) -> chemotherapy -> EBV-specific T cells"
+  },
+  {
+   "front": "BK nephropathy (kidney transplant): diagnosis and treatment?",
+   "back": "Viremia + renal dysfunction; biopsy with SV40 staining; reduce immunosuppression"
+  },
+  {
+   "front": "Most common invasive fungal infection in SOT; first-line treatment?",
+   "back": "Invasive candidiasis; echinocandin (except CNS/urinary) + source control"
+  },
+  {
+   "front": "Aspergillus CT in SOT vs hematologic malignancy?",
+   "back": "SOT: nonspecific infiltrates, halo almost never. Heme malignancy: dense nodules, halo sign"
+  },
+  {
+   "front": "Cryptococcus in SOT: timing and key workup?",
+   "back": "Mostly 1-3 years post-transplant; serum CrAg, then LP with opening pressure"
+  },
+  {
+   "front": "PJP in transplant: presentation and preferred test?",
+   "back": "Hypoxemia out of proportion to imaging, ground-glass; BAL PCR (beta-D-glucan usually high)"
+  },
+  {
+   "front": "TB treatment in SOT: rifampin problem and alternative?",
+   "back": "CYP450 induction lowers tacrolimus/sirolimus -> rejection; rifabutin"
+  },
+  {
+   "front": "LTBI threshold for TST in transplant candidates?",
+   "back": "TST >5 mm (prefer IGRA after BCG)"
+  },
+  {
+   "front": "LTBI regimen if transplant is imminent vs >4-6 months away?",
+   "back": "Imminent: isoniazid 9 months. Later: rifampin 4 months or isoniazid + rifapentine 12 weeks"
+  },
+  {
+   "front": "Nocardia in transplant: mandatory imaging and empiric drug?",
+   "back": "Brain MRI (CNS in 25%, often silent); linezolid"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 52-year-old CMV-seropositive man undergoes allogeneic HCT and is started on letermovir prophylaxis at the time of transplant. Which additional antiviral should he receive?",
+   "options": [
+    "Valganciclovir",
+    "Foscarnet",
+    "Acyclovir",
+    "Oseltamivir",
+    "Ribavirin"
+   ],
+   "answer": 2,
+   "explain": "Letermovir has no activity against HSV or VZV, so acyclovir (or valacyclovir) must be given concomitantly. (A: Valganciclovir is an alternative CMV agent, not an add-on for HSV/VZV here.) (B: Foscarnet is a CMV treatment drug, not routine HSV/VZV prophylaxis.) (D: Oseltamivir treats influenza.) (E: Ribavirin is used for RSV and some adenoviruses.) Source: Ch 0148, Very Early Infections"
+  },
+  {
+   "q": "Five weeks after a cord blood allogeneic HCT, a 40-year-old woman develops short-term memory loss and a tremor. She is afebrile and initially alert. Two weeks later she has seizures, and MRI now shows bilateral amygdala involvement. Which pathogen is most likely?",
+   "options": [
+    "Human herpesvirus 6",
+    "JC virus",
+    "Toxoplasma gondii",
+    "Cytomegalovirus",
+    "Cryptococcus neoformans"
+   ],
+   "answer": 0,
+   "explain": "HHV-6 limbic encephalitis: often afebrile, initially clear sensorium with short-term memory loss and tremor, progressing to seizures; MRI later shows bilateral amygdala involvement. Cord blood grafts raise the risk of herpesvirus reactivation. (B: JC virus (PML) is rare and late, with demyelination.) (C: Toxoplasma causes brain abscesses or encephalitis, not this classic limbic picture.) (D: CMV affects the GI tract and lungs most often; CNS disease is rare.) (E: Cryptococcosis is less common after allo-HCT and presents as meningitis.) Source: Ch 0148, Early Infections — Herpesviruses"
+  },
+  {
+   "q": "Six weeks after allogeneic HCT, a 35-year-old man develops dysuria, bladder spasms and macroscopic hematuria. Urine shows high-level BK viruria. Which statement best describes management?",
+   "options": [
+    "Start ganciclovir because BK virus is a herpesvirus",
+    "Supportive care; the condition is almost always self-limited, with bladder irrigation if clots obstruct",
+    "Immediate cystectomy",
+    "Start fluconazole for presumed Candida cystitis",
+    "Start letermovir"
+   ],
+   "answer": 1,
+   "explain": "BK hemorrhagic cystitis after allo-HCT has no known effective treatment but is almost always self-limited; clot obstruction may need continuous bladder irrigation. (A: BK is a polyomavirus, not a herpesvirus.) (C: Surgery is not the approach for a self-limited process.) (D: The findings point to BK virus, not Candida.) (E: Letermovir is a CMV agent.) Source: Ch 0148, Early Infections — BK Virus"
+  },
+  {
+   "q": "A 48-year-old woman 5 months after kidney transplant has a rising creatinine and BK viremia of 50,000 copies/mL. Which intervention is the only one known to be effective?",
+   "options": [
+    "Ganciclovir",
+    "Cidofovir",
+    "Increased corticosteroid dose",
+    "Reduction of immunosuppression",
+    "Ciprofloxacin"
+   ],
+   "answer": 3,
+   "explain": "In polyomavirus-associated nephropathy, the only effective intervention is reducing immunosuppression. BK viremia >10,000 copies/mL is a risk factor. (A: Ganciclovir has no stated role against BK.) (B: The chapter states no effective antiviral for polyomaviruses.) (C: More immunosuppression worsens BK replication.) (E: Not an intervention described for PVAN.) Source: Ch 0148, Polyomaviruses; Table 148-2"
+  },
+  {
+   "q": "Which donor/recipient CMV serostatus carries the highest risk of CMV disease after solid organ transplantation?",
+   "options": [
+    "D–/R–",
+    "D–/R+",
+    "D+/R+",
+    "Recipient seropositive regardless of donor",
+    "D+/R–"
+   ],
+   "answer": 4,
+   "explain": "In SOT the highest risk is a seropositive donor into a seronegative recipient (D+/R–); up to 50% become viremic after prophylaxis stops. (A: D–/R– is the lowest risk.) (B: D–/R+ is the highest-risk pairing after HCT, not SOT.) (C: Seropositive recipients have some immunity.) (D: Recipient seropositivity drives risk after HCT, not SOT.) Source: Ch 0148, Cytomegalovirus"
+  },
+  {
+   "q": "A 60-year-old heart transplant recipient on tacrolimus, mycophenolate and prednisone is diagnosed with pulmonary tuberculosis 8 months after transplant. Which rifamycin is easier to use because its drug interactions are more manageable?",
+   "options": [
+    "Rifampin",
+    "Rifabutin",
+    "Rifapentine",
+    "Rifaximin",
+    "Rifamycins should be avoided entirely"
+   ],
+   "answer": 1,
+   "explain": "Rifabutin is a weaker CYP450 inducer than rifampin, so interactions with calcineurin/mTOR inhibitors and steroids are much easier to manage. (A: Rifampin is a potent inducer linked to acute rejection.) (C: Rifapentine is discussed only for latent TB (with isoniazid).) (D: Rifaximin is not an antituberculous drug.) (E: Rifamycin-containing regimens are preferred for their sterilizing activity.) Source: Ch 0148, Mycobacterium tuberculosis"
+  },
+  {
+   "q": "A 55-year-old kidney transplant recipient not receiving TMP-SMX has a cavitating lung nodule. BAL grows Nocardia. He has no neurologic symptoms. What is the next step?",
+   "options": [
+    "Repeat chest CT in 3 months",
+    "Lumbar puncture for cryptococcal antigen",
+    "Brain MRI",
+    "Echocardiography",
+    "Stop all immunosuppression"
+   ],
+   "answer": 2,
+   "explain": "Nocardia spreads to the CNS in ~25% of cases, often without symptoms, so brain MRI is recommended in all patients. (A: Delay is inappropriate; treatment is needed now.) (B: CSF cryptococcal antigen is not the evaluation for Nocardia.) (D: Echocardiography is not the recommended staging test.) (E: Stopping all immunosuppression risks rejection and is not the recommended step.) Source: Ch 0148, Nocardiosis"
+  },
+  {
+   "q": "Two weeks after a deceased-donor liver transplant, a 45-year-old man who has never travelled to an endemic area develops disseminated coccidioidomycosis. A kidney recipient from the same donor has a similar illness. Besides treating the patient, what is essential?",
+   "options": [
+    "Immediate communication with public health authorities and the organ procurement organization",
+    "Retransplantation within 48 hours",
+    "Stopping all antifungal therapy until cultures return",
+    "Repeat serology on the recipient's household contacts only",
+    "No further action, as donor-derived infections are expected"
+   ],
+   "answer": 0,
+   "explain": "A classic opportunistic infection early after SOT, with no recipient exposure and a cluster in recipients from the same donor, suggests donor-derived infection. Public health and the organ procurement organization must be informed at once to protect other recipients. (B: Retransplantation is not the required response.) (C: Antifungal therapy must not be withheld.) (D: Household contacts are not the at-risk group; other recipients are.) (E: This is an unexpected donor-derived infection, not an expected one.) Source: Ch 0148, Donor-Derived Infections"
+  },
+  {
+   "q": "A 38-year-old woman 14 months after allogeneic HCT has chronic GVHD on prednisone and sirolimus. She presents with fever and lobar pneumonia. Why is Streptococcus pneumoniae a particularly important pathogen in her case?",
+   "options": [
+    "Sirolimus selectively depletes neutrophils",
+    "Persistent mucositis",
+    "Hypogammaglobulinemia from letermovir",
+    "Chronic GVHD causes functional asplenia",
+    "Central venous catheter colonization"
+   ],
+   "answer": 3,
+   "explain": "Chronic GVHD causes functional asplenia, making S. pneumoniae especially important in late (>100 days) infections. (A: Not stated; neutropenia is not the late-phase mechanism.) (B: Mucositis resolves after the very early phase.) (C: Letermovir does not cause hypogammaglobulinemia.) (E: Catheter infection is not linked to pneumococcal risk.) Source: Ch 0148, Late Infections"
+  },
+  {
+   "q": "A 50-year-old man undergoing allogeneic HCT has neutropenic fever. Blood cultures are negative, and he remains febrile after 5 days of broad-spectrum antipseudomonal antibiotics without new findings. What is the most appropriate next step?",
+   "options": [
+    "Stop antibiotics",
+    "Add vancomycin for persistent fever alone",
+    "Switch to a different antipseudomonal agent",
+    "Add a fluoroquinolone",
+    "Search for invasive fungal disease or modify antifungal therapy"
+   ],
+   "answer": 4,
+   "explain": "Persistent neutropenic fever on broad-spectrum antibiotics (>4 days) identifies patients likely to have invasive fungal disease; search for it or modify antifungals. (A: Antibiotics are continued during neutropenic fever.) (B: Persistent fever alone does not justify changing antibacterials.) (C: Same principle; no new data to justify a switch.) (D: Fluoroquinolones are used as prophylaxis, not escalation.) Source: Ch 0148, Very Early Infections"
+  },
+  {
+   "q": "A 7-year-old EBV-seronegative boy who received an intestinal transplant from an EBV-seropositive donor develops lymphadenopathy 8 months later. Biopsy shows EBV-positive PTLD. What is the preferred initial treatment?",
+   "options": [
+    "Reduction of immunosuppression",
+    "Rituximab",
+    "Cytotoxic chemotherapy",
+    "Tabelecleucel",
+    "Ganciclovir"
+   ],
+   "answer": 0,
+   "explain": "In SOT, reduction of immunosuppression is the preferred initial treatment for PTLD; rituximab follows if CD20-positive, then chemotherapy, then EBV-specific T cells for refractory disease. (B: Rituximab is the next step, not the first.) (C: Chemotherapy is reserved for later.) (D: Tabelecleucel is for refractory cases.) (E: Not part of the stated PTLD treatment sequence.) Source: Ch 0148, Epstein-Barr Virus"
+  },
+  {
+   "q": "A 30-year-old woman receiving allogeneic HCT for leukemia took TMP-SMX for Pneumocystis prophylaxis before transplant. Stem cells are now being infused. Which PJP prophylaxis is preferred after infusion?",
+   "options": [
+    "Continue TMP-SMX",
+    "Pentamidine",
+    "Atovaquone",
+    "Fluconazole",
+    "Posaconazole"
+   ],
+   "answer": 1,
+   "explain": "TMP-SMX can be used until stem cell infusion; afterward, myelotoxicity and delayed engraftment make pentamidine (inhaled or IV) preferable. (A: TMP-SMX risks myelotoxicity after infusion.) (C: Atovaquone needs a fatty meal, hard with mucositis, and is expensive.) (D: Fluconazole does not cover Pneumocystis.) (E: Posaconazole is antimold prophylaxis.) Source: Ch 0148, Very Early Infections"
+  },
+  {
+   "q": "Three days after a bilateral lung transplant, a 58-year-old man becomes progressively encephalopathic. Serum ammonia is 260 µmol/L, and liver function is normal. What is the most likely cause?",
+   "options": [
+    "Hepatic encephalopathy from occult cirrhosis",
+    "HHV-6 encephalitis",
+    "Ureaplasma infection",
+    "Tacrolimus neurotoxicity",
+    "Cryptococcal meningitis"
+   ],
+   "answer": 2,
+   "explain": "Infectious hyperammonemia syndrome after lung transplant is caused by systemic Ureaplasma (less often Mycoplasma) from donor lung colonization, with ammonia >200 µmol/L. (A: Normal liver function argues against hepatic encephalopathy.) (B: HHV-6 does not raise ammonia.) (D: Does not explain hyperammonemia.) (E: Cryptococcosis presents later and does not raise ammonia.) Source: Ch 0148, Table 148-2"
+  },
+  {
+   "q": "Two years after liver transplant, a 62-year-old man has mild headache and a positive serum cryptococcal antigen. What is the most appropriate next step?",
+   "options": [
+    "Repeat serum cryptococcal antigen in 4 weeks",
+    "Chest CT only",
+    "Start fluconazole and follow serum antigen titers to set treatment duration",
+    "Lumbar puncture with opening pressure, cell count and culture",
+    "Increase immunosuppression to prevent IRIS"
+   ],
+   "answer": 3,
+   "explain": "Patients with cryptococcal disease or mental status changes need a lumbar puncture with opening pressure, cell count and culture to assess CNS involvement. (A: Delays diagnosis of possible meningitis.) (B: Does not assess the CNS.) (C: Antigen titers are not used to set treatment duration (they persist).) (E: Increasing immunosuppression is not appropriate; IRIS arises from aggressive tapering.) Source: Ch 0148, Cryptococcosis"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0149-treatment-and-prophylaxis-of-bacterial-infections",
+ "name": "Treatment and Prophylaxis of Bacterial Infections (Harrison Ch 149)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 149: Treatment and Prophylaxis of Bacterial Infections.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "When are bactericidal agents preferred over bacteriostatic ones?",
+   "back": "Impaired host defenses (neutropenia) and sites with limited defenses (meningitis, endocarditis)"
+  },
+  {
+   "front": "β-Lactam target?",
+   "back": "Transpeptidases = penicillin-binding proteins (cross-linking of peptidoglycan)"
+  },
+  {
+   "front": "Vancomycin mechanism?",
+   "back": "Binds terminal D-Ala-D-Ala of the stem peptide → blocks cell wall synthesis"
+  },
+  {
+   "front": "Aminoglycoside mechanism, and why poor activity in anaerobic conditions?",
+   "back": "Irreversible 30S (16S rRNA) binding → mRNA misreading; uptake needs an electrochemical gradient that is reduced anaerobically"
+  },
+  {
+   "front": "Linezolid mechanism?",
+   "back": "Binds 23S rRNA A site of 50S → blocks initiation of protein synthesis"
+  },
+  {
+   "front": "Sulfonamide vs trimethoprim enzyme targets?",
+   "back": "Sulfonamide: dihydropteroate synthetase (PABA analogue); trimethoprim: dihydrofolate reductase"
+  },
+  {
+   "front": "Fluoroquinolone mechanism?",
+   "back": "Trap DNA gyrase and topoisomerase IV–DNA complexes → double-strand breaks (bactericidal)"
+  },
+  {
+   "front": "Rifampin mechanism?",
+   "back": "Binds β subunit of bacterial RNA polymerase"
+  },
+  {
+   "front": "Daptomycin mechanism?",
+   "back": "Calcium-dependent binding to gram-positive membrane → K+ leak, depolarization"
+  },
+  {
+   "front": "Oral agents with IV-equivalent levels (high bioavailability)?",
+   "back": "Metronidazole, fluoroquinolones, tetracyclines, linezolid"
+  },
+  {
+   "front": "PD index: aminoglycosides / β-lactams / fluoroquinolones and vancomycin?",
+   "back": "Cmax/MIC / time above MIC / AUC/MIC"
+  },
+  {
+   "front": "Basis of once-daily (extended-interval) aminoglycoside dosing?",
+   "back": "Concentration-dependent killing + postantibiotic effect"
+  },
+  {
+   "front": "Vancomycin targets in MRSA infection?",
+   "back": "AUC/MIC >400; trough 15–20 μg/mL (nephrotoxicity rises with trough >20)"
+  },
+  {
+   "front": "Meningitis: dexamethasone reduces vancomycin CSF penetration — what is added?",
+   "back": "Rifampin (penetration not reduced by dexamethasone)"
+  },
+  {
+   "front": "Empirical coverage priority in asplenia vs neutropenia?",
+   "back": "Asplenia: encapsulated organisms, esp. S. pneumoniae; neutropenia: broad gram-negative"
+  },
+  {
+   "front": "Self-reported penicillin allergy: how many tolerate penicillin/cephalosporin?",
+   "back": "Up to 10% report allergy; >90% of them tolerate"
+  },
+  {
+   "front": "Only β-lactam with no cross-reactivity to penicillins?",
+   "back": "Aztreonam (caution: structurally related to ceftazidime)"
+  },
+  {
+   "front": "Aztreonam spectrum and inactivation?",
+   "back": "Gram-negatives only, incl. Pseudomonas; inactivated by ESBLs and carbapenemases"
+  },
+  {
+   "front": "Penicillin allergy: β-lactams with very low cross-reactivity?",
+   "back": "2nd-, 3rd-, 4th-gen cephalosporins and carbapenems (choose dissimilar side chain); desensitize if no alternative"
+  },
+  {
+   "front": "β-Lactams most linked to seizures?",
+   "back": "Cefepime and imipenem (high doses, renal impairment, seizure history, age)"
+  },
+  {
+   "front": "Ceftriaxone + calcium IV solutions?",
+   "back": "Contraindicated in neonates <28 days (precipitation)"
+  },
+  {
+   "front": "Only 3rd-gen cephalosporin with Pseudomonas activity?",
+   "back": "Ceftazidime (lacks gram-positive activity)"
+  },
+  {
+   "front": "Cefepime spectrum?",
+   "back": "4th gen: gram-negatives incl. Pseudomonas + gram-positive cocci; febrile neutropenia"
+  },
+  {
+   "front": "Only β-lactam active against MRSA?",
+   "back": "Ceftaroline (5th gen; no Pseudomonas)"
+  },
+  {
+   "front": "Cephalosporins with anaerobic activity (intraabdominal, PID)?",
+   "back": "Cefoxitin, cefotetan (2nd gen)"
+  },
+  {
+   "front": "Most reliable class for ESBL producers?",
+   "back": "Carbapenems"
+  },
+  {
+   "front": "Carbapenem gaps?",
+   "back": "No MRSA; ertapenem poor vs Pseudomonas/Acinetobacter; Stenotrophomonas intrinsically resistant; lowers valproate levels"
+  },
+  {
+   "front": "Which β-lactamase inhibitors cover KPC, and what do they miss?",
+   "back": "Avibactam, vaborbactam, relebactam: ESBL, AmpC, KPC — not metallo-β-lactamases (NDM)"
+  },
+  {
+   "front": "β-Lactamase inhibitor with its own activity?",
+   "back": "Sulbactam (Acinetobacter)"
+  },
+  {
+   "front": "Vancomycin infusion reaction ('red man')?",
+   "back": "Histamine release → flushing/pruritus of face, neck, upper trunk; slow infusion + diphenhydramine"
+  },
+  {
+   "front": "Oral vancomycin use?",
+   "back": "C. difficile only (not absorbed)"
+  },
+  {
+   "front": "Daptomycin toxicities?",
+   "back": "CPK elevation/myopathy (monitor CPK); eosinophilic pneumonia"
+  },
+  {
+   "front": "Aminoglycoside toxicities — reversibility?",
+   "back": "Nephrotoxicity (usually reversible); vestibular/cochlear ototoxicity (may be irreversible)"
+  },
+  {
+   "front": "Aminoglycoside role in gram-positive endocarditis?",
+   "back": "Synergy with a cell wall–active agent (gentamicin, streptomycin)"
+  },
+  {
+   "front": "Fluoroquinolone adverse effects?",
+   "back": "QT (moxifloxacin most), tendinopathy/Achilles rupture (elderly, steroids, transplant), dysglycemia, seizures, neuropathy, myasthenia worsening, aortic aneurysm"
+  },
+  {
+   "front": "Fluoroquinolones and antacids/iron/zinc/sucralfate?",
+   "back": "Reduced absorption; give FQ 2 h before or 6 h after"
+  },
+  {
+   "front": "Macrolide toxicities and CYP3A4?",
+   "back": "GI, QT (azithromycin → excess CV death in high-risk), myasthenia worsening; erythromycin/clarithromycin inhibit CYP3A4, azithromycin does not"
+  },
+  {
+   "front": "Clindamycin role in toxic shock?",
+   "back": "Added to a bactericidal agent to inhibit toxin synthesis (strep/staph TSS)"
+  },
+  {
+   "front": "Tetracycline restrictions?",
+   "back": "Avoid in pregnancy and children <8 y (bone growth); photosensitivity; Ca/Fe/milk reduce absorption"
+  },
+  {
+   "front": "Tigecycline cautions?",
+   "back": "IV only, no Pseudomonas; black box for increased mortality"
+  },
+  {
+   "front": "TMP-SMX gaps and key adverse effects?",
+   "back": "No anaerobe or Pseudomonas activity; rash, hyperkalemia, hyponatremia, cytopenias; raises warfarin, phenytoin, methotrexate"
+  },
+  {
+   "front": "Metronidazole interactions and toxicities?",
+   "back": "Disulfiram-like reaction with alcohol; raises warfarin effect; metallic taste; neuropathy/CNS toxicity with long use"
+  },
+  {
+   "front": "Linezolid toxicities and interactions?",
+   "back": "Myelosuppression, optic/peripheral neuropathy (prolonged); weak MAOI → serotonin syndrome with SSRIs, avoid tyramine"
+  },
+  {
+   "front": "Rifampin use as a single agent?",
+   "back": "Latent TB; prophylaxis for contacts of H. influenzae or N. meningitidis meningitis (otherwise always combination)"
+  },
+  {
+   "front": "Rifampin interactions?",
+   "back": "Strong CYP inducer → lowers warfarin, cyclosporine, protease inhibitors, azoles, oral contraceptives (use backup)"
+  },
+  {
+   "front": "Nitrofurantoin use and adverse effects?",
+   "back": "Lower UTI (preferred in pregnancy), cystitis prophylaxis; pulmonary fibrosis, hepatitis, neuropathy in renal failure, hemolysis in G6PD deficiency"
+  },
+  {
+   "front": "Fosfomycin use?",
+   "back": "Single 3-g oral dose for uncomplicated cystitis (incl. ESBL, VRE); avoid if pyelonephritis suspected"
+  },
+  {
+   "front": "Polymyxin (colistin) spectrum gaps and main toxicity?",
+   "back": "No Proteus, Providencia, Serratia, Burkholderia, gram-positives; dose-dependent reversible nephrotoxicity"
+  },
+  {
+   "front": "Surgical prophylaxis timing and duration?",
+   "back": "Within 1 h before incision, re-dose for long cases, stop at incisional closure (3–5 days only for dirty wounds)"
+  },
+  {
+   "front": "Prophylaxis after exposure to meningococcal meningitis?",
+   "back": "Rifampin 2 days or ciprofloxacin single dose"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 55-year-old man with a history of anaphylaxis to penicillin develops hospital-acquired gram-negative bacteremia, and Pseudomonas aeruginosa is suspected. Which β-lactam is the only one with no cross-reactivity with the penicillin group?",
+   "options": [
+    "Cefepime",
+    "Piperacillin-tazobactam",
+    "Aztreonam",
+    "Meropenem",
+    "Ceftriaxone"
+   ],
+   "answer": 2,
+   "explain": "Aztreonam, the only monobactam in use, is the only β-lactam with no cross-reactivity with penicillins. It covers gram-negatives including P. aeruginosa, and its main use is in patients with serious β-lactam allergy. (A: Cefepime is a cephalosporin; cross-reactivity is very low but not absent.) (B: Piperacillin is a penicillin.) (D: Carbapenems show very low, but not zero, cross-reactivity.) (E: Ceftriaxone is a cephalosporin and lacks Pseudomonas activity.) Source: Ch 0149, Monobactams; Adverse Reactions to β-Lactam Drugs"
+  },
+  {
+   "q": "A 60-year-old woman with gram-negative pyelonephritis is started on gentamicin as a single large daily dose rather than smaller doses several times a day. Which pharmacologic property is the rationale for this extended-interval dosing?",
+   "options": [
+    "Concentration-dependent killing plus a postantibiotic effect",
+    "Time-dependent killing best predicted by time above the MIC",
+    "Saturable hepatic CYP3A4 metabolism at higher doses",
+    "Increased uptake of the drug under anaerobic conditions",
+    "Higher protein binding at higher serum concentrations"
+   ],
+   "answer": 0,
+   "explain": "Aminoglycosides kill in a concentration-dependent (Cmax/MIC) manner and have a significant dose-dependent postantibiotic effect. Together these justify extended-interval, once-daily dosing. (B: T > MIC predicts efficacy of β-lactams, not aminoglycosides.) (C: CYP3A4 metabolism is not the basis of aminoglycoside dosing.) (D: Anaerobic conditions reduce aminoglycoside uptake and activity.) (E: Protein binding is not the stated rationale.) Source: Ch 0149, Pharmacodynamics; Aminoglycosides"
+  },
+  {
+   "q": "A 45-year-old man with pneumococcal meningitis receives dexamethasone with the first dose of ceftriaxone and vancomycin. Because dexamethasone may reduce vancomycin penetration into the CSF, which agent is added whose CSF penetration is not reduced by dexamethasone?",
+   "options": [
+    "Gentamicin",
+    "Metronidazole",
+    "Linezolid",
+    "Aztreonam",
+    "Rifampin"
+   ],
+   "answer": 4,
+   "explain": "Dexamethasone may reduce vancomycin CSF penetration, so rifampin is added; its penetration is not reduced by dexamethasone. (A: Gentamicin is not the agent given for this purpose.) (B: Metronidazole targets anaerobes, not pneumococci.) (C: Linezolid is not the agent named for this purpose.) (D: Aztreonam has no gram-positive activity.) Source: Ch 0149, Site of Infection"
+  },
+  {
+   "q": "A 26-year-old woman taking a combined oral contraceptive is started on rifampin. What is the most appropriate counseling?",
+   "options": [
+    "No interaction is expected because rifampin is not metabolized by the liver",
+    "Use an alternative or additional form of birth control because rifampin lowers hormone levels",
+    "Rifampin raises estrogen levels, so the contraceptive dose should be halved",
+    "Take rifampin with a fatty meal to prevent the interaction",
+    "Separate the two drugs by at least 6 hours to avoid the interaction"
+   ],
+   "answer": 1,
+   "explain": "Rifampin induces CYP enzymes and lowers hormone levels. With oral contraceptives, use alternative or additional birth control. (A: Rifampin is a potent inducer of hepatic drug metabolism.) (C: Rifampin lowers, not raises, hormone levels.) (D: Rifampin absorption is enhanced on an empty stomach, and food does not prevent the interaction.) (E: The interaction is via enzyme induction, not absorption, so spacing doses does not help.) Source: Ch 0149, Table 149-3; Rifamycins"
+  },
+  {
+   "q": "A 74-year-old man taking prednisone for polymyalgia rheumatica is treated for community-acquired pneumonia. Ten days later he feels a sudden snap in his heel and cannot plantar-flex the foot. Which antibiotic most likely contributed?",
+   "options": [
+    "Azithromycin",
+    "Doxycycline",
+    "Trimethoprim-sulfamethoxazole",
+    "Levofloxacin",
+    "Amoxicillin-clavulanate"
+   ],
+   "answer": 3,
+   "explain": "Fluoroquinolones cause tendinopathy with Achilles tendon rupture, particularly in older patients and those taking glucocorticoids. Levofloxacin is a respiratory fluoroquinolone used for CAP. (A: Macrolide toxicities are GI, QT prolongation and ototoxicity.) (B: Tetracycline toxicities are GI and photosensitivity.) (C: TMP-SMX toxicities include rash, hyperkalemia and cytopenias.) (E: β-Lactam toxicities are mainly hypersensitivity.) Source: Ch 0149, Fluoroquinolones; Table 149-2"
+  },
+  {
+   "q": "A 50-year-old woman taking sertraline is started on linezolid for a VRE infection. Two days later she has agitation, hyperthermia, tremor and clonus. What property of linezolid explains this reaction?",
+   "options": [
+    "Weak, reversible monoamine oxidase inhibition",
+    "Potent CYP3A4 induction",
+    "Direct binding to the 30S ribosomal subunit of host mitochondria",
+    "Calcium-dependent membrane depolarization",
+    "Histamine release from mast cells and basophils"
+   ],
+   "answer": 0,
+   "explain": "Linezolid is a weak, reversible MAO inhibitor. Combined with SSRIs it has caused serotonin syndrome, and tyramine-rich foods and sympathomimetics should be avoided. (B: Linezolid is not a CYP inducer; rifampin is.) (C: Linezolid binds the 50S subunit (23S rRNA), and this does not explain serotonin syndrome.) (D: Calcium-dependent membrane depolarization is daptomycin's mechanism.) (E: Histamine release explains the vancomycin infusion reaction.) Source: Ch 0149, Oxazolidinones; Table 149-3"
+  },
+  {
+   "q": "Which antibiotic should be avoided in pregnancy and in children younger than 8 years because of effects on fetal and childhood bone growth?",
+   "options": [
+    "Amoxicillin",
+    "Azithromycin",
+    "Doxycycline",
+    "Cephalexin",
+    "Clindamycin"
+   ],
+   "answer": 2,
+   "explain": "Tetracyclines are linked to fetal bone-growth abnormalities and should be avoided in pregnancy and in children under 8 years (category D; contraindicated in the 2nd and 3rd trimesters). (A: Penicillins are compatible with pregnancy.) (B: Azithromycin is category B (low risk).) (D: Cephalosporins are compatible.) (E: Clindamycin is compatible.) Source: Ch 0149, Tetracyclines; Table 149-1"
+  },
+  {
+   "q": "A 40-year-old man has a skin and soft tissue infection, and cultures grow methicillin-resistant Staphylococcus aureus. Which cephalosporin is active against MRSA?",
+   "options": [
+    "Cefazolin",
+    "Ceftaroline",
+    "Ceftriaxone",
+    "Cefepime",
+    "Ceftazidime"
+   ],
+   "answer": 1,
+   "explain": "Ceftaroline (fifth generation) differs from other cephalosporins by its activity against MRSA, which is resistant to all other β-lactams. (A: Cefazolin covers MSSA, not MRSA.) (C: Ceftriaxone has no MRSA activity.) (D: Cefepime has no MRSA activity.) (E: Ceftazidime lacks gram-positive activity.) Source: Ch 0149, Cephalosporins"
+  },
+  {
+   "q": "A 67-year-old woman has bacteremia from a urinary source, and the E. coli isolate produces an extended-spectrum β-lactamase (ESBL). Which class offers the most reliable coverage for ESBL-producing strains?",
+   "options": [
+    "Third-generation cephalosporins (ceftriaxone)",
+    "Aminopenicillins (ampicillin)",
+    "First-generation cephalosporins (cefazolin)",
+    "Carbapenems (meropenem)",
+    "Monobactams (aztreonam)"
+   ],
+   "answer": 3,
+   "explain": "Carbapenems offer the most reliable coverage for ESBL-containing strains. (A: ESBLs hydrolyze third-generation cephalosporins.) (B: Aminopenicillins are hydrolyzed by many common β-lactamases.) (C: First-generation cephalosporins are not reliable against ESBLs.) (E: Aztreonam is inactivated by ESBLs.) Source: Ch 0149, Carbapenems; Monobactams"
+  },
+  {
+   "q": "A 35-year-old man has streptococcal toxic shock syndrome with necrotizing soft tissue infection and is started on penicillin. Which agent should be added specifically to inhibit new toxin synthesis?",
+   "options": [
+    "Gentamicin",
+    "Vancomycin",
+    "Metronidazole",
+    "Rifampin",
+    "Clindamycin"
+   ],
+   "answer": 4,
+   "explain": "Clindamycin is given together with a bactericidal agent (penicillin or vancomycin) to inhibit new toxin synthesis in streptococcal or staphylococcal toxic shock syndrome. (A: Gentamicin synergy is used for endocarditis, not toxin suppression.) (B: Vancomycin is a bactericidal partner, not the toxin-suppressing agent.) (C: Metronidazole targets anaerobes.) (D: Rifampin's combination role is for staphylococcal foreign-body infections.) Source: Ch 0149, Clindamycin; Table 149-4"
+  },
+  {
+   "q": "A 66-year-old woman without β-lactam allergy or MRSA colonization is scheduled for total knee arthroplasty. Which antibiotic prophylaxis regimen is appropriate?",
+   "options": [
+    "Cefazolin within 1 hour before incision, re-dosed if prolonged, stopped at incisional closure",
+    "Cefazolin within 1 hour before incision, continued for 3–5 days after surgery",
+    "Cefazolin given at the time of wound closure only",
+    "Ceftriaxone plus metronidazole within 1 hour before incision, continued for 3–5 days",
+    "Oral amoxicillin started the day before surgery and continued until suture removal"
+   ],
+   "answer": 0,
+   "explain": "For clean orthopedic surgery, cefazolin is given within 1 h before incision and re-dosed for long procedures. Antibiotics are stopped at incisional closure. (B: Continuing for 3–5 days applies only to dirty wounds (ruptured viscus, traumatic wound).) (C: Prophylaxis must precede the incision to maximize tissue levels.) (D: Ceftriaxone plus metronidazole continued 3–5 days is the dirty (ruptured viscus) regimen.) (E: Extending prophylaxis adds no benefit and increases resistance and C. difficile risk.) Source: Ch 0149, Approach to Prophylaxis of Infection; Table 149-5"
+  },
+  {
+   "q": "A college roommate of a student hospitalized with meningococcal meningitis asks for prophylaxis. Which regimen is listed for exposure to a patient with meningococcal meningitis?",
+   "options": [
+    "Amoxicillin for 5 days",
+    "Doxycycline as a single dose",
+    "Ciprofloxacin as a single dose",
+    "Benzathine penicillin IM monthly",
+    "Trimethoprim-sulfamethoxazole for 7 days"
+   ],
+   "answer": 2,
+   "explain": "For exposure to meningococcal meningitis, Table 149-5 lists rifampin for 2 days or ciprofloxacin as a single dose. (A: Amoxicillin is not listed for meningococcal exposure.) (B: Doxycycline is not listed for this indication.) (D: Monthly benzathine penicillin is for recurrent cellulitis with lymphatic disruption.) (E: TMP-SMX is listed for recurrent cystitis prophylaxis, not meningococcal exposure.) Source: Ch 0149, Table 149-5"
+  },
+  {
+   "q": "A 30-year-old woman being treated for bacterial vaginosis drinks wine at dinner and develops flushing, headache, nausea and vomiting. Which drug is she most likely taking?",
+   "options": [
+    "Doxycycline",
+    "Metronidazole",
+    "Nitrofurantoin",
+    "Azithromycin",
+    "Ciprofloxacin"
+   ],
+   "answer": 1,
+   "explain": "Metronidazole, used for bacterial vaginosis, can cause a disulfiram-like reaction with alcohol. Patients are told to avoid alcohol during treatment. (A: Doxycycline has no alcohol interaction listed.) (C: Nitrofurantoin is used for UTI and has no listed alcohol reaction.) (D: Azithromycin has no listed alcohol reaction.) (E: Ciprofloxacin interacts with cations, theophylline and QT drugs, not alcohol.) Source: Ch 0149, Metronidazole; Table 149-3"
+  },
+  {
+   "q": "A 58-year-old ventilated ICU patient develops pneumonia due to Stenotrophomonas maltophilia. Which agent is active against this organism?",
+   "options": [
+    "Meropenem",
+    "Ertapenem",
+    "Imipenem",
+    "Trimethoprim-sulfamethoxazole",
+    "Gentamicin"
+   ],
+   "answer": 3,
+   "explain": "TMP-SMX is active against S. maltophilia. Stenotrophomonas is intrinsically resistant to carbapenems because of a zinc-dependent carbapenemase. (A: Carbapenems are inactive (intrinsic zinc carbapenemase).) (B: Ertapenem is a carbapenem.) (C: Imipenem is a carbapenem.) (E: Aminoglycosides have no activity against S. maltophilia.) Source: Ch 0149, Trimethoprim-Sulfamethoxazole; Carbapenems; Aminoglycosides"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0151-pneumococcal-infections",
+ "name": "Pneumococcal Infections (Harrison Ch 151)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 151: Pneumococcal Infections.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "S. pneumoniae on Gram stain and blood agar?",
+   "back": "Gram-positive diplococci; α-hemolytic (greenish); mucoid colonies if encapsulated"
+  },
+  {
+   "front": "Tests separating pneumococcus from other α-hemolytic streptococci?",
+   "back": "Optochin sensitive (growth inhibited) and bile soluble"
+  },
+  {
+   "front": "Quellung reaction?",
+   "back": "Capsular swelling with type-specific antiserum; used for serotyping"
+  },
+  {
+   "front": "Most important pneumococcal virulence determinant?",
+   "back": "Polysaccharide capsule (antiphagocytic without type-specific antibody)"
+  },
+  {
+   "front": "Pneumolysin?",
+   "back": "Secreted cytotoxin; activates complement and induces proinflammatory cytokines"
+  },
+  {
+   "front": "Molecular basis of penicillin resistance?",
+   "back": "Altered penicillin-binding proteins (DNA transfer from related streptococci) → lower affinity"
+  },
+  {
+   "front": "Age groups with highest IPD rates (pre-PCV)?",
+   "back": "Children <2 y (188/100,000) and adults ≥65 y (60/100,000)"
+  },
+  {
+   "front": "Definition of invasive pneumococcal disease (IPD)?",
+   "back": "Infection of a normally sterile site (e.g., blood, CSF)"
+  },
+  {
+   "front": "Pneumococcal carriage rates by age (developed world)?",
+   "back": "20–50% of children <5 y; 5–15% of adults"
+  },
+  {
+   "front": "Main vectors of pneumococcal transmission?",
+   "back": "Young children (esp. day care); spread by respiratory droplets"
+  },
+  {
+   "front": "Fraction of pneumococcal pneumonia that is bacteremic?",
+   "back": "Minority: ~10–30% (blood cultures positive <30%)"
+  },
+  {
+   "front": "Effect of PCV on childhood IPD in the US?",
+   "back": "Fell >75% (near elimination of vaccine-serotype IPD)"
+  },
+  {
+   "front": "Serotype replacement?",
+   "back": "Rise in non-vaccine-serotype disease after PCV (marked in UK adults, Alaska Natives)"
+  },
+  {
+   "front": "Vaccine serotypes that persist despite PCV?",
+   "back": "Serotypes 3 and 19A"
+  },
+  {
+   "front": "Viral infection classically preceding pneumococcal pneumonia?",
+   "back": "Influenza"
+  },
+  {
+   "front": "Pneumococcal case fatality depends on?",
+   "back": "Severity at presentation and age (not bacteremia); <5% at 18–44 y vs >12% at >65 y"
+  },
+  {
+   "front": "Early deaths in pneumococcal pneumonia and antibiotics?",
+   "back": "Death in first 24 h unchanged by antibiotics → ICU support matters"
+  },
+  {
+   "front": "Splenic risk groups for pneumococcal infection?",
+   "back": "Asplenia/splenic dysfunction: sickle cell disease, hemoglobinopathies, celiac disease"
+  },
+  {
+   "front": "Glucocorticoid dose that counts as immunosuppression for pneumococcal risk?",
+   "back": "≥20 mg/d for >1 month (children ≥1 mg/kg/d)"
+  },
+  {
+   "front": "Non-immune anatomic risks for pneumococcal meningitis?",
+   "back": "Cochlear implants, CSF leaks, skull-base fracture"
+  },
+  {
+   "front": "Route of most pneumococcal meningitis?",
+   "back": "Hematogenous (direct spread only with skull-base fracture)"
+  },
+  {
+   "front": "Capsule expression in nasopharynx vs after invasion?",
+   "back": "Downregulated in nasopharynx (rough); upregulated after invasion (smooth)"
+  },
+  {
+   "front": "What causes the tissue damage in pneumococcal infection?",
+   "back": "Inflammation: cell-wall teichoic acid/peptidoglycan → IL-1, IL-6, TNF, alternative complement → PMNs"
+  },
+  {
+   "front": "CRP role against pneumococcus?",
+   "back": "Binds cell-wall phosphorylcholine → complement activation"
+  },
+  {
+   "front": "Inherited TLR-signaling defect with pneumococcal susceptibility?",
+   "back": "IRAK-4 deficiency"
+  },
+  {
+   "front": "Basis of acquired immunity to pneumococcus?",
+   "back": "Serum IgG to capsular polysaccharide (serotype-specific)"
+  },
+  {
+   "front": "Why are children <2 y susceptible to pneumococcus?",
+   "back": "Poor B cell responses to T cell–independent polysaccharide antigens"
+  },
+  {
+   "front": "Antibody deficiency with extremely high pneumococcal risk?",
+   "back": "Agammaglobulinemia"
+  },
+  {
+   "front": "Classic pneumococcal pneumonia presentation?",
+   "back": "Abrupt cough, dyspnea, fever, shaking chills, myalgias; purulent/blood-tinged sputum; pleuritic pain"
+  },
+  {
+   "front": "Pneumococcal pneumonia in the elderly?",
+   "back": "May present with confusion or malaise without fever or cough"
+  },
+  {
+   "front": "Pneumonia with upper abdominal pain?",
+   "back": "Diaphragmatic pleural involvement; mimics cholecystitis, appendicitis, perforated ulcer"
+  },
+  {
+   "front": "Pneumonia without infiltrate on CXR?",
+   "back": "Early in course or dehydration; infiltrate appears after rehydration"
+  },
+  {
+   "front": "Typical CXR of pneumococcal pneumonia?",
+   "back": "Lobar or segmental consolidation; >1 lobe in ~30%"
+  },
+  {
+   "front": "Round pneumonia in a child?",
+   "back": "Pneumococcal etiology (consider cancer in adults)"
+  },
+  {
+   "front": "Poor prognostic lab sign in pneumococcal pneumonia?",
+   "back": "Leukopenia (<10% of cases; associated with fatal outcome)"
+  },
+  {
+   "front": "Urinary pneumococcal antigen: adults vs children?",
+   "back": "Predictive in adults (low colonization); usually uninformative in children (colonization)"
+  },
+  {
+   "front": "Most common focal complication of pneumococcal pneumonia?",
+   "back": "Empyema (<5%)"
+  },
+  {
+   "front": "When to suspect empyema?",
+   "back": "Effusion with fever/leukocytosis after 4–5 days of appropriate therapy"
+  },
+  {
+   "front": "Pleural fluid criteria for empyema and management?",
+   "back": "Frank pus, bacteria on microscopy, or pH ≤7.1 → complete chest tube drainage"
+  },
+  {
+   "front": "Commonest bacterial meningitis causes after Hib vaccine?",
+   "back": "S. pneumoniae and N. meningitidis"
+  },
+  {
+   "front": "Pneumococcal meningitis mortality and sequelae?",
+   "back": "~20% mortality; up to 50% of survivors with sequelae (deafness, hydrocephalus)"
+  },
+  {
+   "front": "Most common pneumococcal syndrome overall?",
+   "back": "Otitis media (young children)"
+  },
+  {
+   "front": "Otitis media exam findings?",
+   "back": "Red, bulging TM with reduced mobility; redness alone is not diagnostic"
+  },
+  {
+   "front": "Penicillin G breakpoints for meningitis?",
+   "back": "Susceptible ≤0.06 μg/mL; resistant ≥0.12 μg/mL"
+  },
+  {
+   "front": "Penicillin G breakpoints for nonmeningeal infection?",
+   "back": "Susceptible ≤2 μg/mL; resistant ≥8 μg/mL"
+  },
+  {
+   "front": "Empiric pneumococcal meningitis therapy where resistance is prevalent?",
+   "back": "Vancomycin + cefotaxime or ceftriaxone"
+  },
+  {
+   "front": "Dexamethasone in adult pneumococcal meningitis?",
+   "back": "Give before or with first antibiotic dose; ↓ mortality, hearing loss, neuro sequelae"
+  },
+  {
+   "front": "Best oral outpatient agent for pneumococcal pneumonia worldwide?",
+   "back": "High-dose amoxicillin"
+  },
+  {
+   "front": "Risk of empirical azithromycin for pneumococcal pneumonia?",
+   "back": "Macrolide resistance → bacteremic treatment failure"
+  },
+  {
+   "front": "AOM: who gets amoxicillin vs observation?",
+   "back": "Amoxicillin: <6 mo, or 6–23 mo bilateral; observe nonsevere (uncertain dx 6 mo–2 y; any >2 y)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Sputum from a 62-year-old man with lobar pneumonia grows α-hemolytic, gram-positive diplococci in mucoid colonies on blood agar. Which laboratory finding distinguishes Streptococcus pneumoniae from other α-hemolytic streptococci?",
+   "options": [
+    "Growth on agar without any source of catalase",
+    "Rough colonies on blood agar",
+    "Growth inhibited by optochin and solubility in bile",
+    "β-hemolysis around colonies",
+    "Growth enhanced in the presence of optochin"
+   ],
+   "answer": 2,
+   "explain": "Unlike other α-hemolytic streptococci, pneumococcal growth is inhibited by optochin, and pneumococci are bile soluble. (A: Pneumococci require a catalase source (e.g., blood) to grow on agar.) (B: Rough colonies indicate unencapsulated pneumococci; this does not separate them from other streptococci.) (D: S. pneumoniae is α-hemolytic.) (E: Optochin inhibits pneumococcal growth.) Source: Ch 0151, Etiologic Agent"
+  },
+  {
+   "q": "In the absence of type-specific antibody, which pneumococcal component is the most important determinant of virulence by protecting the organism from phagocytosis?",
+   "options": [
+    "Polysaccharide capsule",
+    "Pneumolysin",
+    "Pneumococcal surface protein A",
+    "Neuraminidase",
+    "Hyaluronate lyase"
+   ],
+   "answer": 0,
+   "explain": "Without type-specific antibody, the capsule protects against phagocytosis and is arguably the most important virulence determinant. (B: Pneumolysin is a cytotoxin that drives inflammation, but it is not the main antiphagocytic factor.) (C: PspA interferes with complement deposition but is not the principal determinant.) (D: Neuraminidase aids adherence.) (E: Hyaluronate lyase degrades extracellular matrix.) Source: Ch 0151, Etiologic Agent; Virulence Factors"
+  },
+  {
+   "q": "A 19-year-old man with sickle cell disease presents with fever and hypotension and dies within 24 hours; blood cultures grow S. pneumoniae. Which host factor best explains his susceptibility to overwhelming pneumococcal disease?",
+   "options": [
+    "T cell deficiency",
+    "Deficiency of IgA",
+    "Defective TLR4 signaling",
+    "Absence of C-reactive protein",
+    "Abnormal splenic function"
+   ],
+   "answer": 4,
+   "explain": "Patients who lack a spleen or have abnormal splenic function, such as those with sickle cell disease, are at high risk of overwhelming pneumococcal disease. (A: T cell deficiency is not the defect described in sickle cell disease.) (B: IgA deficiency is not the mechanism given for sickle cell disease.) (C: TLR4 defects are not described in sickle cell disease.) (D: CRP is part of innate defense, but its absence is not the defect in sickle cell disease.) Source: Ch 0151, Pathogenesis — Innate Immunity; Table 151-1"
+  },
+  {
+   "q": "Why do children younger than 2 years respond poorly to the 23-valent pneumococcal polysaccharide vaccine (PPSV23)?",
+   "options": [
+    "Children of this age are rarely colonized with pneumococci",
+    "Capsular polysaccharides are T cell–independent antigens, and B cell responses to them are poorly developed before 1–2 years of age",
+    "Pneumococci do not express capsule during invasive infection",
+    "Invasive disease in this age group is caused mainly by unencapsulated strains",
+    "Invasive pneumococcal disease rates are lowest in this age group"
+   ],
+   "answer": 1,
+   "explain": "Polysaccharides are T cell–independent antigens. B cell responses to them are poorly developed in children <1–2 years, which is why conjugate vaccines were developed for infants. (A: About 50% of children have been colonized by 1 year of age.) (C: Capsule expression is upregulated after invasion.) (D: Invasive disease is due to encapsulated serotypes.) (E: Pre-PCV IPD rates were highest in children <2 years (188/100,000).) Source: Ch 0151, Acquired Immunity; Polysaccharide–Protein Conjugate Vaccines"
+  },
+  {
+   "q": "A 3-year-old child in day care has fever, cough and a right lower lobe infiltrate. A urinary pneumococcal antigen test is positive. How should this result be interpreted?",
+   "options": [
+    "It confirms pneumococcal pneumonia",
+    "It indicates pneumococcal bacteremia",
+    "It indicates concomitant pneumococcal meningitis",
+    "It is usually uninformative because nasopharyngeal colonization is common in children",
+    "It indicates a penicillin-resistant strain"
+   ],
+   "answer": 3,
+   "explain": "Colonization alone makes the urinary antigen test positive. Because colonization rates in children are high, a positive test is usually uninformative for the cause of their pneumonia. (A: A positive test is predictive in adults, where colonization is low, not in children.) (B: The test detects cell-wall polysaccharide, not bacteremia.) (C: The test does not localize infection to the CSF.) (E: The test gives no susceptibility information.) Source: Ch 0151, Pneumonia — Diagnosis"
+  },
+  {
+   "q": "A 60-year-old man with pneumococcal pneumonia remains febrile with a rising white cell count after 5 days of appropriate IV ceftriaxone. Chest radiograph shows a pleural effusion; thoracentesis yields turbid fluid with pH 7.0 and gram-positive diplococci. What is the most appropriate next step?",
+   "options": [
+    "Complete drainage, usually by chest tube insertion",
+    "Switch ceftriaxone to vancomycin and observe",
+    "Add azithromycin",
+    "Observe, as parapneumonic effusions are self-limited",
+    "Repeat blood cultures and continue current therapy unchanged"
+   ],
+   "answer": 0,
+   "explain": "Persistent fever and leukocytosis after 4–5 days of appropriate therapy suggest empyema. Pus, bacteria on microscopy or pH ≤7.1 confirms empyema and demands complete drainage, usually by chest tube. (B: Changing antibiotics does not address an undrained empyema.) (C: Adding a macrolide does not drain the collection.) (D: This fluid meets empyema criteria and is not a simple parapneumonic effusion.) (E: Continuing unchanged therapy without drainage is inadequate.) Source: Ch 0151, Pneumonia — Complications"
+  },
+  {
+   "q": "A 45-year-old woman has fever, headache and neck stiffness; CSF shows high protein, low glucose and gram-positive diplococci. She lives in an area with a high prevalence of resistant pneumococci. Which empirical antibiotic regimen is recommended?",
+   "options": [
+    "Ceftriaxone alone",
+    "Penicillin G alone",
+    "Vancomycin plus ceftriaxone",
+    "Vancomycin alone",
+    "Levofloxacin alone"
+   ],
+   "answer": 2,
+   "explain": "Where resistant pneumococci are prevalent, first-line meningitis therapy is vancomycin plus cefotaxime or ceftriaxone. (A: A cephalosporin alone is used only in low-prevalence areas without recent travel.) (B: Penicillin is used only once the isolate proves susceptible.) (D: Vancomycin is combined with a third-generation cephalosporin, not used alone.) (E: Fluoroquinolone monotherapy is not the recommended meningitis regimen.) Source: Ch 0151, Treatment — Meningitis"
+  },
+  {
+   "q": "A 50-year-old man in a high-income country is diagnosed with community-acquired pneumococcal meningitis. What is the recommended use of glucocorticoids?",
+   "options": [
+    "Give dexamethasone after 48 hours once cultures confirm the organism",
+    "Give dexamethasone before or with the first antibiotic dose",
+    "Avoid glucocorticoids in adults",
+    "Give glucocorticoids only if hearing loss is already present",
+    "Give glucocorticoids only to children"
+   ],
+   "answer": 1,
+   "explain": "In adults with community-acquired bacterial meningitis, glucocorticoids reduce mortality, severe hearing loss and neurologic sequelae. Dexamethasone should be given before or with the first antibiotic dose. (A: Delayed administration is not recommended.) (C: Adults benefit; glucocorticoids should be given.) (D: The aim is to prevent hearing loss, not to treat it once established.) (E: The chapter recommends glucocorticoids for adults.) Source: Ch 0151, Treatment — Meningitis"
+  },
+  {
+   "q": "A 70-year-old woman has bacteremic pneumococcal pneumonia without meningitis. The isolate has a penicillin MIC of 1 μg/mL. How should this be interpreted under the 2008 CLSI breakpoints?",
+   "options": [
+    "Resistant; switch to vancomycin",
+    "Intermediate; requires 18–24 million units/day of penicillin G",
+    "Resistant, because the MIC is ≥0.12 μg/mL",
+    "Susceptible; IV penicillin G is appropriate",
+    "Uninterpretable outside meningitis"
+   ],
+   "answer": 3,
+   "explain": "For nonmeningeal infection treated with IV penicillin G, the susceptible breakpoint is ≤2 μg/mL, so an MIC of 1 μg/mL is susceptible. (A: Resistance for nonmeningeal infection begins at ≥8 μg/mL.) (B: The intermediate category lies between 2 and 8 μg/mL.) (C: ≥0.12 μg/mL defines resistance only for meningitis.) (E: Separate nonmeningeal breakpoints exist precisely for this situation.) Source: Ch 0151, Treatment — penicillin breakpoints"
+  },
+  {
+   "q": "A previously healthy adult is to be treated as an outpatient for pneumococcal pneumonia. According to the chapter, which oral agent remains the best option worldwide?",
+   "options": [
+    "Azithromycin",
+    "Clindamycin",
+    "An oral cephalosporin",
+    "Trimethoprim-sulfamethoxazole",
+    "High-dose amoxicillin"
+   ],
+   "answer": 4,
+   "explain": "Oral amoxicillin treats virtually all pneumococcal pneumonia, and high-dose amoxicillin remains the best option worldwide. (A: Macrolides work in about 80%, and bacteremic failures with empirical azithromycin are well documented.) (B: Clindamycin works in about 90% of cases.) (C: Cephalosporins are far more expensive and offer no advantage over amoxicillin.) (D: Resistance to TMP-SMX is frequently encountered.) Source: Ch 0151, Treatment — Sepsis (outpatient management)"
+  },
+  {
+   "q": "Which laboratory finding in a patient with pneumococcal pneumonia is a poor prognostic sign associated with a fatal outcome?",
+   "options": [
+    "Leukopenia",
+    "White cell count of 18,000/μL",
+    "Positive blood culture, regardless of severity",
+    "Mixed conjugated and unconjugated hyperbilirubinemia",
+    "Positive urinary pneumococcal antigen"
+   ],
+   "answer": 0,
+   "explain": "Leukopenia occurs in <10% of cases and is a poor prognostic sign associated with a fatal outcome. (B: Leukocytosis >15,000/μL is the usual finding.) (C: Case fatality varies with severity at presentation rather than with bacteremia.) (D: Hyperbilirubinemia is a nonspecific finding.) (E: Urinary antigen is a diagnostic test, not a prognostic marker.) Source: Ch 0151, Pneumonia — Diagnosis; Epidemiology"
+  },
+  {
+   "q": "A 3-year-old boy has 1 day of right ear pain and low-grade fever after a cold. He is well appearing; the right tympanic membrane is red and bulging with reduced mobility. Illness is nonsevere. What is the recommended management?",
+   "options": [
+    "Amoxicillin 80–90 mg/kg per day for 10 days",
+    "High-dose amoxicillin-clavulanate",
+    "Observation with symptom-based treatment",
+    "Tympanocentesis for culture",
+    "Azithromycin"
+   ],
+   "answer": 2,
+   "explain": "For children >2 years with nonsevere illness, observation and symptom-based treatment are advocated even when the diagnosis seems certain. (A: Immediate amoxicillin is for infants <6 months and for children 6–23 months with bilateral disease.) (B: High-dose amoxicillin-clavulanate is a second-line agent after treatment failure.) (D: Tympanocentesis is reserved for failure of second-line antibiotics.) (E: Macrolides are not the recommended treatment.) Source: Ch 0151, Treatment — Acute Otitis Media"
+  },
+  {
+   "q": "A healthy 66-year-old man has never received a pneumococcal vaccine. Which vaccine does the US ACIP now recommend?",
+   "options": [
+    "PPSV23 alone",
+    "PCV20",
+    "PCV13 followed by PPSV23",
+    "No vaccine, because he has no risk condition",
+    "PCV15 alone"
+   ],
+   "answer": 1,
+   "explain": "ACIP now recommends PCV20 instead of PPSV23 for all persons ≥65 years. (A: PCV20 has replaced PPSV23 for this group.) (C: The chapter does not give this as the current recommendation.) (D: Age ≥65 years alone is an indication.) (E: When PCV15 is used, it is followed by PPSV23.) Source: Ch 0151, Prevention — Polysaccharide–Protein Conjugate Vaccines"
+  },
+  {
+   "q": "After routine infant PCV introduction, vaccine-serotype invasive disease also declined sharply among unvaccinated adults because vaccinated infants stopped carrying these serotypes. What is this phenomenon called?",
+   "options": [
+    "Serotype replacement",
+    "Cross-protection",
+    "Antigenic drift",
+    "Indirect effect",
+    "Secular trend"
+   ],
+   "answer": 3,
+   "explain": "Protection of unimmunized community members through vaccination of a subset of the community is termed the indirect effect. It results from near elimination of vaccine-serotype carriage in immunized infants. (A: Replacement is the rise in non-vaccine-serotype disease.) (B: Cross-protection refers to related serotypes, such as 6B antibodies protecting against 6A.) (C: Antigenic drift is not the mechanism described.) (E: Secular trends are changes unrelated to vaccine use.) Source: Ch 0151, Prevention — Polysaccharide–Protein Conjugate Vaccines"
+  }
+ ]
+},
+{
  "id": "harrison-ch0183-tuberculosis",
  "name": "Tuberculosis (Harrison Ch 183)",
  "blurb": "Step 2 CK review of Harrison's 22e Chapter 183: Tuberculosis.",
