@@ -42433,6 +42433,2926 @@ const HARRISON_TOPICS = [
  ]
 },
 {
+ "id": "harrison-ch0152-staphylococcal-infections",
+ "name": "Staphylococcal Infections (Harrison Ch 152)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 152: Staphylococcal Infections.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "Lab features distinguishing S. aureus from other staphylococci?",
+   "back": "Coagulase-positive; ferments mannitol; protein A; DNase; golden β-hemolytic colonies"
+  },
+  {
+   "front": "Proportion of healthy people colonized with S. aureus; main site?",
+   "back": "20–40% (~10% persistently); anterior nares"
+  },
+  {
+   "front": "Groups with increased S. aureus colonization?",
+   "back": "Type 1 diabetes, HIV, hemodialysis, injection drug users, damaged skin"
+  },
+  {
+   "front": "Neutrophil disorders predisposing to S. aureus infection?",
+   "back": "Neutropenia, chronic granulomatous disease, Job syndrome (hyper-IgE), Chédiak-Higashi"
+  },
+  {
+   "front": "Most common cause of surgical wound infections?",
+   "back": "S. aureus"
+  },
+  {
+   "front": "Predominant US CA-MRSA clone?",
+   "back": "USA300 (ST8)"
+  },
+  {
+   "front": "Gene and element conferring methicillin resistance?",
+   "back": "mecA (encodes PBP2a) on SCCmec"
+  },
+  {
+   "front": "Toxin linked to CA-MRSA necrotizing postinfluenza pneumonia?",
+   "back": "Panton-Valentine leukocidin (lyses PMNs, macrophages, monocytes)"
+  },
+  {
+   "front": "How does protein A evade host defense?",
+   "back": "Binds Fc of IgG → blocks opsonophagocytosis"
+  },
+  {
+   "front": "TSS superantigen mechanism?",
+   "back": "TSST-1/enterotoxin binds MHC II outside the groove + TCR Vβ → massive T-cell expansion → cytokine storm"
+  },
+  {
+   "front": "Staphylococcal food poisoning: incubation, features, treatment?",
+   "back": "1–6 h; nausea/vomiting, no fever, epidemic without secondary spread; supportive"
+  },
+  {
+   "front": "Why does reheating not prevent staphylococcal food poisoning?",
+   "back": "Preformed enterotoxin is heat-stable"
+  },
+  {
+   "front": "SSSS mechanism?",
+   "back": "Exfoliative toxins (ETA/ETB) cleave desmosomal cadherins → split at granular layer"
+  },
+  {
+   "front": "SSSS clinical picture?",
+   "back": "Newborns/children: fragile tender bullae, Nikolsky sign, mucous membranes spared"
+  },
+  {
+   "front": "Significance of S. aureus in a blood culture?",
+   "back": "Rarely a contaminant — treat as true bacteremia"
+  },
+  {
+   "front": "Most common cause of native-joint septic arthritis?",
+   "back": "S. aureus (children and adults)"
+  },
+  {
+   "front": "Septic arthritis synovial fluid?",
+   "back": "Turbid, >50,000 PMNs/μL, gram-positive cocci in clusters"
+  },
+  {
+   "front": "Most common cause of spinal epidural abscess; presentation?",
+   "back": "S. aureus; back pain, fever, radicular pain, difficulty voiding or walking — often surgical emergency"
+  },
+  {
+   "front": "Best imaging for osteomyelitis; limitation of x-ray?",
+   "back": "MRI; x-ray may be normal up to 14 days (CT if no MRI)"
+  },
+  {
+   "front": "Hematogenous osteomyelitis: children vs adults?",
+   "back": "Children: long bones; adults: vertebral"
+  },
+  {
+   "front": "S. aureus pneumonia in infants: chest x-ray?",
+   "back": "Pneumatoceles; pneumothorax and empyema"
+  },
+  {
+   "front": "Community S. aureus pneumonia typically follows?",
+   "back": "Influenza (fever, bloody sputum, pneumatoceles)"
+  },
+  {
+   "front": "Leading cause of endocarditis worldwide?",
+   "back": "S. aureus (25–35%)"
+  },
+  {
+   "front": "Endocarditis rate in catheter-associated S. aureus bacteremia (TEE)?",
+   "back": "~25%"
+  },
+  {
+   "front": "Injection drug use S. aureus endocarditis: valve and imaging?",
+   "back": "Tricuspid; septic pulmonary emboli (peripheral round lesions that cavitate)"
+  },
+  {
+   "front": "Risk factors for complicated S. aureus bacteremia?",
+   "back": "Community acquisition, no identifiable focus, prosthetic devices; diabetes, HIV, renal failure"
+  },
+  {
+   "front": "Significance of S. aureus in urine?",
+   "back": "Suggests hematogenous spread (UTI uncommon)"
+  },
+  {
+   "front": "Invasive CA-MRSA syndromes?",
+   "back": "Necrotizing fasciitis, necrotizing pneumonia, sepsis with Waterhouse-Friderichsen/purpura fulminans"
+  },
+  {
+   "front": "Toxin causing >90% of menstrual TSS?",
+   "back": "TSST-1 (nonmenstrual often enterotoxin B)"
+  },
+  {
+   "front": "TSS clinical criteria (CDC)?",
+   "back": "Fever ≥38.9°C, diffuse erythroderma, desquamation 1–2 wk, hypotension (SBP ≤90), ≥3 organ systems"
+  },
+  {
+   "front": "Who gets TSS?",
+   "back": "Only people lacking anti-TSST-1 antibody; recurs if antibody fails to develop"
+  },
+  {
+   "front": "TSS management?",
+   "back": "Fluids/pressors; remove tampon or packing; clindamycin + SPRP (or vancomycin if MRSA); no steroids"
+  },
+  {
+   "front": "Why clindamycin in TSS?",
+   "back": "Protein synthesis inhibitor → reduces toxin production"
+  },
+  {
+   "front": "NSaS species most associated with prosthetic device infection; key factor?",
+   "back": "S. epidermidis; biofilm (slime, ica polysaccharide adhesin)"
+  },
+  {
+   "front": "Novobiocin-resistant staphylococcus causing UTI in young women?",
+   "back": "S. saprophyticus"
+  },
+  {
+   "front": "Aggressive NSaS causing native-valve endocarditis with valve destruction?",
+   "back": "S. lugdunensis"
+  },
+  {
+   "front": "Clues that an NSaS blood culture is true bacteremia?",
+   "back": "Same strain in separate cultures, growth <48 h, both aerobic and anaerobic bottles, clinical signs"
+  },
+  {
+   "front": "S. aureus bacteremia: standard duration and when 2 weeks is acceptable?",
+   "back": "4–6 weeks; 2 weeks only if removable focus, response in 3–4 days, no metastatic foci, no prostheses"
+  },
+  {
+   "front": "Marker of complicated S. aureus bacteremia on cultures?",
+   "back": "Blood cultures still positive 96 h after starting therapy"
+  },
+  {
+   "front": "Mandatory test in S. aureus bacteremia?",
+   "back": "TEE to exclude endocarditis"
+  },
+  {
+   "front": "Drug of choice for MSSA; why not vancomycin?",
+   "back": "Nafcillin/oxacillin or cefazolin; vancomycin less effective than β-lactams"
+  },
+  {
+   "front": "Cephalosporin active against MRSA?",
+   "back": "Ceftaroline (5th generation)"
+  },
+  {
+   "front": "Drugs of choice for invasive MRSA?",
+   "back": "Vancomycin or daptomycin"
+  },
+  {
+   "front": "Daptomycin: mechanism, key limitation, monitoring?",
+   "back": "Disrupts cell membrane; not for pneumonia; CPK (rhabdomyolysis), eosinophilic pneumonia"
+  },
+  {
+   "front": "Linezolid key toxicities?",
+   "back": "Thrombocytopenia (± neutropenia), lactic acidosis, peripheral/optic neuropathy with long courses"
+  },
+  {
+   "front": "VISA vs VRSA mechanism?",
+   "back": "VISA: thick cell wall traps vancomycin; VRSA: vanA (from enterococci) → D-Ala-D-Lac"
+  },
+  {
+   "front": "Salvage for persistent MRSA bacteremia?",
+   "back": "Daptomycin or vancomycin + β-lactam (e.g., ceftaroline)"
+  },
+  {
+   "front": "Prosthetic-valve S. aureus endocarditis regimen?",
+   "back": "β-lactam (or vanc/dapto) + gentamicin 2 wk + rifampin ≥6 wk; often surgery"
+  },
+  {
+   "front": "Small skin abscess management?",
+   "back": "Incision and drainage plus antibiotics (clindamycin, TMP-SMX, doxycycline, linezolid)"
+  },
+  {
+   "front": "Decolonization agents and use?",
+   "back": "Nasal mupirocin ± chlorhexidine; ICU, pre-surgery carriers, after S. aureus bacteremia"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 60-year-old man on hemodialysis has fever, and 2 of 2 blood cultures grow S. aureus susceptible to oxacillin. He has no drug allergies. Empirical vancomycin was started. What is the most appropriate definitive therapy?",
+   "options": [
+    "Continue vancomycin",
+    "Ceftriaxone",
+    "Cefazolin",
+    "Ciprofloxacin",
+    "Tigecycline"
+   ],
+   "answer": 2,
+   "explain": "For methicillin-sensitive isolates, the drugs of choice are nafcillin/oxacillin or cefazolin. Vancomycin is less effective than a β-lactam for MSSA. (A: Vancomycin is less effective than SPRPs for methicillin-susceptible strains.) (B: Some third-generation cephalosporins (ceftazidime, ceftriaxone) have considerably less activity and should be avoided.) (D: Quinolone resistance has increased; quinolones are not drugs of choice.) (E: Tigecycline is bacteriostatic and not recommended for invasive infections.) Source: Ch 0152, Choice of antimicrobial agents; Table 152-3"
+  },
+  {
+   "q": "A 19-year-old woman develops fever of 39.6°C, hypotension, diffuse macular erythroderma, conjunctival hyperemia and vomiting on the third day of her menses. A tampon is removed and fluids are started. Which antibiotic is added specifically because it reduces toxin production?",
+   "options": [
+    "Clindamycin",
+    "Gentamicin",
+    "Ceftriaxone",
+    "Daptomycin",
+    "Ciprofloxacin"
+   ],
+   "answer": 0,
+   "explain": "Clindamycin, a protein synthesis inhibitor, is advocated in TSS because it reduces toxin production. It is given with a semisynthetic penicillin, or vancomycin if MRSA. (B: Gentamicin has no role in TSS.) (C: Ceftriaxone has poor antistaphylococcal activity.) (D: Daptomycin is not part of the TSS regimen described.) (E: Quinolones are not part of the TSS regimen.) Source: Ch 0152, Antimicrobial therapy — Toxic shock syndrome"
+  },
+  {
+   "q": "Twelve guests at a picnic develop abrupt nausea and vomiting about 3 hours after eating custard pastries. None is febrile, and the illness resolves within a day. Why did reheating the pastries fail to prevent the illness?",
+   "options": [
+    "The organism forms heat-resistant spores",
+    "The organism survives inside food-handler macrophages",
+    "Illness requires intestinal invasion by surviving organisms",
+    "The toxin acts as a superantigen only after it is absorbed",
+    "The preformed enterotoxin is heat-stable"
+   ],
+   "answer": 4,
+   "explain": "Staphylococcal food poisoning is caused by ingesting preformed, heat-stable enterotoxin. Warming kills the bacteria but does not destroy the toxin. Onset is 1–6 h, with no fever. (A: Staphylococci do not form spores.) (B: Not the mechanism of food poisoning.) (C: Illness occurs without viable bacteria.) (D: A different region of the enterotoxin causes food poisoning, by stimulating the vagus nerve and vomiting center.) Source: Ch 0152, Toxin-mediated diseases — Food poisoning"
+  },
+  {
+   "q": "A 55-year-old man with community-acquired MSSA bacteremia and no identifiable source is treated with nafcillin. Blood cultures drawn 96 hours after starting therapy are still positive. TEE shows no vegetation. What is the most appropriate duration of therapy?",
+   "options": [
+    "7 days",
+    "4–6 weeks",
+    "2 weeks",
+    "10 days",
+    "3 months"
+   ],
+   "answer": 1,
+   "explain": "S. aureus bacteremia is generally treated for 4–6 weeks. Cultures still positive 96 h after therapy and community acquisition mark a complicated bacteremia. (A: Too short for any S. aureus bacteremia.) (C: A 2-week course is reserved for uncomplicated bacteremia (removable focus, response within 3–4 days).) (D: Too short.) (E: Not the recommended duration.) Source: Ch 0152, Duration of antimicrobial therapy"
+  },
+  {
+   "q": "A 2-year-old has fever, irritability and widespread tender, fragile bullae that slough with gentle pressure; the oral mucosa is spared. What is the mechanism of the skin findings?",
+   "options": [
+    "Superantigen binding of MHC class II outside the peptide groove",
+    "Immune complex deposition at the dermal–epidermal junction",
+    "Pore formation in keratinocytes by α toxin",
+    "Serine protease cleavage of desmosomal cadherins at the granular layer",
+    "Neutrophil lysis by Panton-Valentine leukocidin"
+   ],
+   "answer": 3,
+   "explain": "In SSSS, exfoliative toxins ETA and ETB are serine proteases that cleave desmosomal cadherins. This splits the epidermis at the granular layer; mucous membranes are spared. (A: The superantigen mechanism causes TSS.) (B: Not the mechanism in SSSS.) (C: α toxin forms pores but does not cause SSSS.) (E: PVL is linked to CA-MRSA SSTIs and necrotizing pneumonia.) Source: Ch 0152, Pathogenesis — Exfoliative toxins and SSSS"
+  },
+  {
+   "q": "A patient with a central venous catheter has one of two blood culture sets positive for a non–S. aureus staphylococcus. Which finding most strongly favors true bacteremia over contamination?",
+   "options": [
+    "The same strain grows from separate blood cultures",
+    "Growth appears only after 4 days of incubation",
+    "Growth occurs only in the aerobic bottle",
+    "The isolate is methicillin-resistant",
+    "The patient is afebrile with a clean catheter site"
+   ],
+   "answer": 0,
+   "explain": "Only 10–20% of NSaS-positive blood cultures reflect true bacteremia. Repeated isolation of the same strain from separate cultures favors true infection. (B: Growth within 48 h favors true bacteremia.) (C: Growth in both aerobic and anaerobic bottles favors true bacteremia.) (D: Methicillin resistance is common in NSaS and does not distinguish infection from contamination.) (E: Fever and local catheter-site signs favor true bacteremia; their absence does not.) Source: Ch 0152, NSaS — Diagnosis"
+  },
+  {
+   "q": "A 28-year-old man who injects drugs presents with high fever, pleuritic chest pain and blood-streaked purulent sputum. He has no known valve disease. Blood cultures grow S. aureus. What finding on chest CT is most expected?",
+   "options": [
+    "A single upper-lobe cavity with an air-fluid level",
+    "Bilateral hilar lymphadenopathy",
+    "Multiple small peripheral round lesions, some cavitating",
+    "Lobar consolidation with a bulging fissure",
+    "Diffuse ground-glass opacities"
+   ],
+   "answer": 2,
+   "explain": "Right-sided tricuspid S. aureus endocarditis in people who inject drugs causes septic pulmonary emboli. These appear as small, peripheral, circular lesions that may cavitate. (A: More typical of a lung abscess.) (B: Not a feature of septic emboli.) (D: Lobar consolidation is not the described pattern.) (E: Not the described pattern.) Source: Ch 0152, Bacteremia, sepsis and infective endocarditis"
+  },
+  {
+   "q": "A previously healthy 24-year-old develops rapidly progressive necrotizing pneumonia with hemoptysis a week after influenza. Sputum grows MRSA of the USA300 clone. Which toxin is epidemiologically linked to this presentation?",
+   "options": [
+    "Exfoliative toxin B",
+    "Panton-Valentine leukocidin",
+    "Toxic shock syndrome toxin 1",
+    "Staphylococcal enterotoxin A",
+    "Protein A"
+   ],
+   "answer": 1,
+   "explain": "The Panton-Valentine leukocidin gene is strongly linked epidemiologically with CA-MRSA SSTIs and necrotizing postinfluenza pneumonia. USA300 is the predominant US CA-MRSA clone. (A: Exfoliative toxins cause SSSS.) (C: TSST-1 causes most menstrual TSS.) (D: Enterotoxins cause food poisoning and nonmenstrual TSS.) (E: Protein A is a surface protein that binds IgG Fc, not a toxin linked to this syndrome.) Source: Ch 0152, Pathogenesis of community-acquired MRSA infections"
+  },
+  {
+   "q": "A 64-year-old man on hemodialysis has 3 weeks of back pain and low-grade fever. Today he reports radicular pain and difficulty voiding. Plain spine x-rays are normal. What is the most reliable imaging test to establish the diagnosis?",
+   "options": [
+    "Repeat plain films in 2 weeks",
+    "Ultrasound of the spine",
+    "Bone scintigraphy",
+    "MRI of the spine",
+    "Transthoracic echocardiography"
+   ],
+   "answer": 3,
+   "explain": "MRI is the most reliable imaging test for osteomyelitis, including vertebral osteomyelitis with epidural abscess. Plain films may be normal for up to 14 days. With neurologic signs, surgery is often an emergency. (A: Waiting delays an urgent diagnosis.) (B: Not a modality for vertebral osteomyelitis.) (C: Not the most reliable modality; CT is the stated alternative if MRI isn't possible.) (E: Echocardiography may be needed for endocarditis but does not image the spine.) Source: Ch 0152, Musculoskeletal infections"
+  },
+  {
+   "q": "A clinical S. aureus isolate is fully resistant to vancomycin. The patient was also colonized with vancomycin-resistant enterococci. What is the mechanism of resistance?",
+   "options": [
+    "An abnormally thickened cell wall that traps vancomycin",
+    "Production of PBP2a",
+    "Plasmid-encoded penicillinase",
+    "Efflux pump overexpression",
+    "vanA-mediated replacement of D-Ala-D-Ala with D-Ala-D-Lac"
+   ],
+   "answer": 4,
+   "explain": "VRSA carries vanA, acquired from vancomycin-resistant Enterococcus faecalis. vanA makes D-Ala-D-Lac in place of D-Ala-D-Ala, so vancomycin cannot bind. (A: A thickened cell wall is the mechanism of VISA (intermediate resistance).) (B: PBP2a (mecA) causes methicillin resistance.) (C: Penicillinase causes penicillin resistance.) (D: Efflux pumps contribute to quinolone resistance.) Source: Ch 0152, Choice of antimicrobial agents — vancomycin resistance"
+  },
+  {
+   "q": "A 70-year-old woman with rheumatoid arthritis has an acutely hot, swollen knee. Aspiration yields turbid fluid with 85,000 PMNs/μL and gram-positive cocci in clusters. IV antibiotics are started. Besides antibiotics, what is a critical component of management?",
+   "options": [
+    "Repeated joint aspiration or arthroscopy",
+    "Intra-articular glucocorticoid injection",
+    "Immobilization in a cast for 6 weeks",
+    "Adding gentamicin for synergy",
+    "Bleach baths three times weekly"
+   ],
+   "answer": 0,
+   "explain": "S. aureus is the most common cause of native-joint septic arthritis. Repeated aspiration or arthroscopy is critical to prevent joint damage from leukocytes. (B: Not recommended.) (C: Not part of management.) (D: Gentamicin combinations are no longer routinely recommended.) (E: Bleach baths are for recurrent skin infections.) Source: Ch 0152, Antimicrobial therapy — Bone and joint infections"
+  },
+  {
+   "q": "A 58-year-old man with MRSA bacteremia remains bacteremic after 5 days of appropriately dosed vancomycin. Imaging finds no drainable focus. Which approach has been used successfully as salvage therapy?",
+   "options": [
+    "Switching to tigecycline",
+    "Adding ciprofloxacin",
+    "Daptomycin combined with a β-lactam such as ceftaroline",
+    "Switching to ceftriaxone",
+    "Switching to a carbapenem"
+   ],
+   "answer": 2,
+   "explain": "For persistent MRSA bacteremia, daptomycin or vancomycin combined with a β-lactam such as ceftaroline has been used successfully. The β-lactam reduces cell-surface charge, which enhances daptomycin binding. (A: Tigecycline is not recommended for invasive infections.) (B: Quinolones are not recommended for MRSA; resistance can emerge during therapy.) (D: Methicillin resistance means resistance to all cephalosporins except ceftaroline.) (E: Carbapenems are not active against MRSA.) Source: Ch 0152, Antimicrobial therapy — Salvage therapy"
+  },
+  {
+   "q": "A 66-year-old woman develops MSSA endocarditis 6 weeks after aortic valve replacement. Cardiac surgery is consulted. Which antibiotic regimen is recommended?",
+   "options": [
+    "Nafcillin alone for 2 weeks",
+    "Nafcillin plus gentamicin for 2 weeks plus rifampin for ≥6 weeks",
+    "Vancomycin plus ciprofloxacin for 4 weeks",
+    "Cefazolin plus clindamycin for 6 weeks",
+    "Daptomycin alone for 2 weeks"
+   ],
+   "answer": 1,
+   "explain": "For prosthetic-valve endocarditis, a β-lactam (or vancomycin/daptomycin if resistant) plus gentamicin for 2 weeks and rifampin for ≥6 weeks is recommended. Surgery is often needed. (A: Too short, and it lacks gentamicin and rifampin.) (C: Quinolones are not recommended, and vancomycin is inferior for MSSA.) (D: Not the recommended combination.) (E: Too short, and it lacks the combination.) Source: Ch 0152, Antimicrobial therapy — Endocarditis; Table 152-3"
+  },
+  {
+   "q": "A patient has been taking oral linezolid for 5 weeks for MRSA osteomyelitis. Which adverse effect is most characteristic of this drug?",
+   "options": [
+    "Rhabdomyolysis with raised CPK",
+    "Eosinophilic pneumonia",
+    "Red man syndrome",
+    "Thrombocytopenia",
+    "Ototoxicity"
+   ],
+   "answer": 3,
+   "explain": "Linezolid's serious adverse effects include thrombocytopenia, occasional neutropenia, and rarely lactic acidosis or peripheral/optic neuropathy, usually after prolonged courses. (A: CPK monitoring for rhabdomyolysis applies to daptomycin.) (B: Eosinophilic pneumonia is a daptomycin effect.) (C: Not linked to linezolid in this chapter.) (E: Not linked to linezolid in this chapter.) Source: Ch 0152, Choice of antimicrobial agents — Linezolid"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0153-streptococcal-infections",
+ "name": "Streptococcal Infections (Harrison Ch 153)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 153: Streptococcal Infections.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "Lancefield groups that are β-hemolytic?",
+   "back": "A, B, C and G (with rare exceptions)"
+  },
+  {
+   "front": "Streptococci typically causing brain and visceral abscesses?",
+   "back": "S. milleri (anginosus/intermedius) group: S. intermedius, S. anginosus, S. constellatus"
+  },
+  {
+   "front": "Postinfectious syndromes of GAS?",
+   "back": "Acute rheumatic fever (uniquely GAS) and poststreptococcal glomerulonephritis"
+  },
+  {
+   "front": "Main GAS virulence factor and basis of typing?",
+   "back": "M protein (antiphagocytic; emm typing; type-specific immunity)"
+  },
+  {
+   "front": "Antibodies used to document recent GAS infection (ARF/PSGN)?",
+   "back": "Antistreptolysin O and anti-DNase B"
+  },
+  {
+   "front": "Features making GAS pharyngitis unlikely?",
+   "back": "Conjunctivitis, coryza, cough, hoarseness, discrete oral ulcers (viral features)"
+  },
+  {
+   "front": "Gold standard for GAS pharyngitis diagnosis?",
+   "back": "Throat culture (swab both tonsillar pillars)"
+  },
+  {
+   "front": "Positive rapid strep antigen test — need culture?",
+   "back": "No: specificity >95%, positive result is definitive"
+  },
+  {
+   "front": "Negative rapid strep test — when to confirm with culture?",
+   "back": "History of ARF/immunocompromise (or in family), dorms/military, household GAS contact, ARF-endemic area"
+  },
+  {
+   "front": "Duration of penicillin needed to prevent ARF?",
+   "back": "10 days (eradication from pharynx)"
+  },
+  {
+   "front": "Single-dose treatment of GAS pharyngitis?",
+   "back": "Benzathine penicillin G 1.2 million U IM (600,000 U if <27 kg)"
+  },
+  {
+   "front": "GAS pharyngitis with non-anaphylactic penicillin allergy?",
+   "back": "First-generation cephalosporin (cephalexin, cefadroxil)"
+  },
+  {
+   "front": "Azithromycin course for GAS pharyngitis, and caveat?",
+   "back": "5 days; avoid macrolides where resistance >5–10% unless susceptible"
+  },
+  {
+   "front": "Effect of penicillin on ARF vs PSGN risk?",
+   "back": "Reduces ARF; does not reduce PSGN"
+  },
+  {
+   "front": "Asymptomatic GAS throat culture after full treatment?",
+   "back": "Do not re-treat unless symptoms recur (carriers rarely get ARF or transmit)"
+  },
+  {
+   "front": "When to eradicate GAS carriage?",
+   "back": "Carrier transmitting to others (food-borne or puerperal outbreaks); cephalexin or clindamycin × 10 days"
+  },
+  {
+   "front": "Scarlet fever rash features?",
+   "back": "Starts upper trunk day 1–2, spares palms/soles, sandpaper papules; circumoral pallor, strawberry tongue, Pastia's lines; later palm/sole desquamation"
+  },
+  {
+   "front": "Impetigo lesion?",
+   "back": "Painless papules → vesicles → pustules → honey-colored crusts; face (nose/mouth) and legs; no fever"
+  },
+  {
+   "front": "Bullous impetigo cause and crust?",
+   "back": "S. aureus; thin paper-like crusts (vs thick amber crusts of GAS)"
+  },
+  {
+   "front": "Empirical treatment of impetigo?",
+   "back": "Cover GAS and S. aureus: dicloxacillin or cephalexin × 10 days, or topical mupirocin"
+  },
+  {
+   "front": "Does ARF follow streptococcal skin infection?",
+   "back": "Generally no (exception: indigenous N. Australia/Pacific Islands); PSGN follows skin or throat"
+  },
+  {
+   "front": "Erysipelas appearance?",
+   "back": "Bright red, raised, sharply demarcated plaque; peau d'orange; malar face or lower leg; fever"
+  },
+  {
+   "front": "Cause of classic erysipelas?",
+   "back": "β-hemolytic streptococci (usually GAS, occasionally C or G)"
+  },
+  {
+   "front": "Cellulitis around a wound or ulcer — suspect?",
+   "back": "S. aureus (broaden coverage)"
+  },
+  {
+   "front": "Sites predisposed to streptococcal cellulitis?",
+   "back": "Disrupted lymphatics: prior cellulitis, post-mastectomy arm, post-DVT/lymphedema leg, saphenous harvest leg"
+  },
+  {
+   "front": "Recurrent cellulitis in a saphenous-harvest leg — preventive step?",
+   "back": "Treat tinea pedis on that foot (fissures are the portal of entry)"
+  },
+  {
+   "front": "Surgical wound infection within 24 h of surgery?",
+   "back": "GAS (thin exudate, rapid spread)"
+  },
+  {
+   "front": "Share of necrotizing fasciitis due to GAS?",
+   "back": "~60% (bowel-source cases are polymicrobial)"
+  },
+  {
+   "front": "Clue to necrotizing fasciitis on exam?",
+   "back": "Severe pain/toxicity out of proportion to minimal skin findings; tenderness later becomes anesthesia"
+  },
+  {
+   "front": "Key treatment of necrotizing fasciitis?",
+   "back": "Early surgical exploration and debridement (life-saving) + penicillin G + clindamycin"
+  },
+  {
+   "front": "Why add clindamycin in severe GAS infection?",
+   "back": "At high density GAS slows growth, β-lactams lose efficacy; protein synthesis inhibitor stops toxin production"
+  },
+  {
+   "front": "GAS pneumonia effusion?",
+   "back": "~50% have one; almost always empyema, loculates fast — drain early"
+  },
+  {
+   "front": "Streptococcal TSS case definition?",
+   "back": "GAS from sterile site + hypotension + ≥2 of renal, coagulopathy, liver, ARDS, rash, soft tissue necrosis"
+  },
+  {
+   "front": "Streptococcal vs staphylococcal TSS?",
+   "back": "Streptococcal: most bacteremic, rash usually absent, usually soft tissue focus; mortality ≥30%"
+  },
+  {
+   "front": "Mechanism of streptococcal TSS?",
+   "back": "Pyrogenic exotoxins (e.g., exotoxin A) act as superantigens → T-cell cytokine release"
+  },
+  {
+   "front": "Treatment of streptococcal TSS?",
+   "back": "High-dose penicillin + clindamycin + IVIG 2 g/kg; debride necrotizing fasciitis; linezolid if clindamycin-resistant"
+  },
+  {
+   "front": "Group C/G bacteremia without a focus in elderly patient?",
+   "back": "Endocarditis (also septic arthritis, sometimes multiple joints)"
+  },
+  {
+   "front": "Drug of choice for group C/G streptococci?",
+   "back": "Penicillin (all sensitive; prosthetic joint infection needs prosthesis removal)"
+  },
+  {
+   "front": "Early- vs late-onset neonatal GBS?",
+   "back": "Early: <1 week (median 20 h), sepsis/respiratory distress; late: 1 wk–3 mo, meningitis (capsular type III)"
+  },
+  {
+   "front": "Empiric therapy for neonatal sepsis; GBS drug of choice?",
+   "back": "Ampicillin + gentamicin; penicillin for all GBS infections"
+  },
+  {
+   "front": "When to screen pregnant women for GBS?",
+   "back": "35–37 weeks; swab lower vagina and anorectum"
+  },
+  {
+   "front": "Indications for intrapartum GBS prophylaxis?",
+   "back": "Positive culture; prior GBS-infected infant; GBS bacteriuria this pregnancy; unknown status with labor <37 wk, ROM >18 h, fever or positive NAAT"
+  },
+  {
+   "front": "Intrapartum GBS prophylaxis regimen and allergy options?",
+   "back": "Penicillin G 5 mU then 2.5 mU q4h; cefazolin if low anaphylaxis risk; clindamycin if susceptible, else vancomycin"
+  },
+  {
+   "front": "GBS in nonpregnant adults — who and what?",
+   "back": "Elderly, diabetes, malignancy: cellulitis/diabetic foot ulcer, UTI, pneumonia, endocarditis, septic arthritis"
+  },
+  {
+   "front": "Penicillin dosing for GBS vs GAS?",
+   "back": "GBS less sensitive, needs higher doses; endocarditis/meningitis 18–24 mU/d"
+  },
+  {
+   "front": "S. gallolyticus (S. bovis) endocarditis — next step?",
+   "back": "Colonoscopy: colon carcinoma or polyp (GI lesions in >60%)"
+  },
+  {
+   "front": "Viridans strep bacteremia in neutropenia — empiric drug and risk factors?",
+   "back": "Vancomycin (often penicillin-resistant); high-dose cytarabine, mucositis, prior TMP-SMX/fluoroquinolone, antacids/H2 blockers"
+  },
+  {
+   "front": "Nutritionally variant streptococci — growth need and treatment?",
+   "back": "Abiotrophia/Granulicatella; need thiols or vitamin B6; endocarditis: add gentamicin to penicillin"
+  },
+  {
+   "front": "S. suis and S. iniae exposures?",
+   "back": "S. suis: pigs → meningitis; S. iniae: handling fish → hand cellulitis"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 19-year-old college student living in a dormitory has 2 days of fever, sore throat and tender anterior cervical nodes, with tonsillar exudate and no cough. A rapid streptococcal antigen test is negative. What is the most appropriate next step?",
+   "options": [
+    "Reassure; no further testing is needed",
+    "Start amoxicillin empirically for 10 days",
+    "Send a throat culture",
+    "Repeat the rapid antigen test in 48 hours",
+    "Measure antistreptolysin O titer"
+   ],
+   "answer": 2,
+   "explain": "Rapid tests are less sensitive than culture (70–90%). A negative result should be confirmed by throat culture in higher-risk settings, including congregate young-adult housing such as dormitories. (A: Omitting culture is acceptable for most adults in low-ARF settings, but not in a dormitory.) (B: Treat once the diagnosis is confirmed; empiric treatment is not the recommended step.) (D: Repeating the less sensitive test adds nothing over culture.) (E: Antibody titers document preceding infection (for ARF/PSGN), not acute pharyngitis.) Source: Ch 0153, Group A streptococci — Pharyngitis"
+  },
+  {
+   "q": "A 45-year-old man scraped his forearm on a fence 2 days ago. He now has fever, a toxic appearance and severe forearm pain far out of proportion to minimal overlying erythema. Blood pressure is 96/60 mm Hg. What is the most important next step in management?",
+   "options": [
+    "Emergency surgical exploration and debridement plus IV penicillin and clindamycin",
+    "IV penicillin alone with daily reassessment of the margins",
+    "MRI of the forearm before any further intervention",
+    "Oral clindamycin and outpatient follow-up in 24 hours",
+    "IV immunoglobulin as the initial therapy"
+   ],
+   "answer": 0,
+   "explain": "Pain out of proportion to minimal skin findings with toxicity suggests necrotizing fasciitis. Early surgical exploration is diagnostic and therapeutic and is life-saving. Antibiotics (penicillin plus clindamycin) are an adjunct. (B: Penicillin alone without surgery misses the central intervention; β-lactams also lose efficacy at high bacterial density.) (C: Imaging must not delay exploration once necrotizing fasciitis is suspected.) (D: Inappropriate for a toxic, hypotensive patient.) (E: IVIG is adjunctive in streptococcal TSS, not first-line treatment of necrotizing fasciitis.) Source: Ch 0153, Deep soft tissue infections — Treatment"
+  },
+  {
+   "q": "A 7-year-old boy has fever and sore throat, and on day 2 develops a rash. Which finding is most consistent with scarlet fever?",
+   "options": [
+    "A rash that begins on the palms and soles and spreads centrally",
+    "Grouped vesicles on an erythematous base",
+    "Painless honey-colored crusts around the nose",
+    "Bilateral nonpurulent conjunctivitis with cracked lips",
+    "A fine papular \"sandpaper\" rash on the upper trunk with circumoral pallor and accentuation in skin folds"
+   ],
+   "answer": 4,
+   "explain": "The scarlet fever rash starts on the upper trunk on day 1–2, spreads to the extremities sparing palms and soles, and feels like sandpaper. Circumoral pallor, strawberry tongue and Pastia's lines are associated. (A: The rash spares the palms and soles (which later desquamate).) (B: Grouped vesicles suggest herpesvirus infection.) (C: Honey-colored crusts describe impetigo.) (D: Conjunctivitis with cracked lips suggests Kawasaki disease, part of the differential.) Source: Ch 0153, Scarlet fever"
+  },
+  {
+   "q": "A 6-year-old girl had crusted facial skin lesions 3 weeks ago, treated with topical care only. She now has cola-colored urine and periorbital edema. Which statement about this sequela of streptococcal infection is correct?",
+   "options": [
+    "It does not follow streptococcal skin infection",
+    "It may follow either skin or throat infection, and penicillin treatment of pharyngitis does not reduce its likelihood",
+    "It is prevented by a 10-day course of penicillin for the preceding pharyngitis",
+    "It is uniquely associated with pharyngeal M types and never with skin strains",
+    "It is a suppurative complication caused by bacteremic spread to the kidney"
+   ],
+   "answer": 1,
+   "explain": "This is PSGN, which may follow skin or throat infection. Penicillin treatment of pharyngitis reduces ARF but not PSGN. (A: PSGN does follow skin infection; ARF generally does not.) (C: Antibiotic prevention applies to ARF, not PSGN.) (D: Pharyngeal strains are linked to rheumatogenic potential (ARF), not PSGN.) (E: PSGN is a nonsuppurative, immune-mediated complication.) Source: Ch 0153, Impetigo — Treatment"
+  },
+  {
+   "q": "A 68-year-old man has fever and a new murmur. Blood cultures grow *Streptococcus gallolyticus* (formerly *S. bovis*). He is started on penicillin. Which additional evaluation is most important?",
+   "options": [
+    "Panoramic dental radiograph",
+    "Transesophageal echocardiogram only, as no further workup is needed",
+    "Sputum culture for co-pathogens",
+    "Colonoscopy",
+    "Lumbar puncture"
+   ],
+   "answer": 3,
+   "explain": "*S. gallolyticus* (*S. bovis*) endocarditis is associated with GI neoplasms, most often colon carcinoma or polyp; lesions are found in >60% when sought. (A: Dental sources are typical of viridans streptococci.) (B: The bowel association requires a GI search.) (C: Not relevant to this organism.) (E: No meningeal signs are described.) Source: Ch 0153, Nonenterococcal group D streptococci"
+  },
+  {
+   "q": "A woman at 39 weeks of gestation presents in labor. Her GBS culture status is unknown. Membranes ruptured 20 hours ago and she is afebrile. She has no drug allergies. What is the most appropriate management?",
+   "options": [
+    "IV penicillin G 5 million units, then 2.5 million units every 4 hours until delivery",
+    "No prophylaxis because she is term and afebrile",
+    "Oral amoxicillin after delivery",
+    "Obtain a vaginal culture and treat only if positive",
+    "Treat the newborn with ampicillin and gentamicin for 10 days regardless of status"
+   ],
+   "answer": 0,
+   "explain": "Unknown GBS status plus rupture of membranes >18 h is an indication for intrapartum prophylaxis: penicillin G 5 million units, then 2.5 million units every 4 h until delivery. (B: Prolonged rupture qualifies regardless of term status or fever.) (C: Prophylaxis must be given intrapartum.) (D: Culture results would not be available in time; risk factors alone indicate prophylaxis.) (E: This is empiric therapy for suspected neonatal sepsis, not prevention.) Source: Ch 0153, Group B streptococci — Prevention"
+  },
+  {
+   "q": "A 34-year-old woman with leg cellulitis develops hypotension, rising creatinine, coagulopathy and ARDS. Blood cultures grow group A *Streptococcus*. There is no clinical evidence of necrotizing fasciitis. Besides supportive care, what is the most appropriate antimicrobial regimen?",
+   "options": [
+    "Vancomycin alone",
+    "Penicillin G alone",
+    "High-dose penicillin G plus clindamycin, with IV immunoglobulin as an adjunct",
+    "Ceftriaxone plus azithromycin",
+    "Oral penicillin V for 10 days"
+   ],
+   "answer": 2,
+   "explain": "This is streptococcal TSS (GAS from a sterile site, hypotension and ≥2 organ findings). High-dose penicillin is the agent of choice. Clindamycin is added to stop toxin production, and IVIG is used as an adjunct. (A: Vancomycin is a parenteral alternative only in penicillin allergy.) (B: Penicillin alone does not address toxin production.) (D: Not the recommended regimen.) (E: Oral therapy is inappropriate for shock.) Source: Ch 0153, Streptococcal toxic shock syndrome — Treatment"
+  },
+  {
+   "q": "A 3-week-old infant presents with fever, irritability, poor feeding and seizures. CSF shows neutrophilic pleocytosis and gram-positive cocci in chains. The mother had no intrapartum risk factors. Which organism characteristic is most likely?",
+   "options": [
+    "Group A *Streptococcus*, M type 1",
+    "Group B *Streptococcus*, capsular type III",
+    "*S. gallolyticus*",
+    "Nutritionally variant streptococcus",
+    "*S. milleri* group"
+   ],
+   "answer": 1,
+   "explain": "Late-onset GBS infection (1 week to 3 months) most often presents as meningitis, usually with capsular type III strains. (A: GAS is not the typical cause of neonatal meningitis.) (C: Causes bacteremia and endocarditis associated with colon lesions.) (D: Associated with endocarditis isolates that fail to grow on subculture.) (E: Causes abscesses (brain, viscera), not neonatal meningitis.) Source: Ch 0153, Group B streptococci — Infection in neonates"
+  },
+  {
+   "q": "A 50-year-old woman receiving high-dose cytosine arabinoside for AML has profound neutropenia and oral mucositis. She develops fever and hypotension, and blood cultures grow α-hemolytic streptococci. Susceptibility results are pending. What is the most appropriate antibiotic for this organism?",
+   "options": [
+    "Penicillin G",
+    "Ampicillin",
+    "Clindamycin",
+    "Vancomycin",
+    "Azithromycin"
+   ],
+   "answer": 3,
+   "explain": "Viridans streptococci from neutropenic patients are often penicillin-resistant, so treat presumptively with vancomycin until susceptibilities are known. (A: Penicillin is unreliable in this setting.) (B: Same problem as penicillin.) (C: Not the recommended empiric agent.) (E: Not recommended for this infection.) Source: Ch 0153, Viridans streptococci — Treatment"
+  },
+  {
+   "q": "A 24-year-old woman has culture-proven group A streptococcal pharyngitis. She reports a mild, nonurticarial rash after amoxicillin in childhood, with no anaphylaxis. What is the most appropriate treatment?",
+   "options": [
+    "Azithromycin regardless of local resistance",
+    "Ciprofloxacin for 5 days",
+    "Symptomatic care only",
+    "Doxycycline for 10 days",
+    "Cephalexin for 10 days"
+   ],
+   "answer": 4,
+   "explain": "A first-generation cephalosporin (cephalexin, cefadroxil) may replace penicillin when the allergy was not immediate hypersensitivity or life-threatening. A 10-day course eradicates the organism to prevent ARF. (A: Macrolides should be avoided where resistance exceeds 5–10% unless susceptibility is known.) (B: Not a listed alternative.) (C: Treatment is given to prevent ARF and suppurative complications.) (D: Not a listed alternative.) Source: Ch 0153, Treatment: GAS pharyngitis"
+  },
+  {
+   "q": "A previously healthy 30-year-old man has fever, pleuritic chest pain and dyspnea. Chest radiograph shows lobar pneumonia with a moderate pleural effusion; blood cultures grow group A *Streptococcus*. What is the most appropriate management of the effusion?",
+   "options": [
+    "Early drainage, because it is usually infected and loculates rapidly",
+    "Observation, because parapneumonic effusions are typically sterile",
+    "Repeat imaging after 2 weeks of antibiotics",
+    "Thoracotomy as first-line therapy",
+    "Diuretics to reduce effusion volume"
+   ],
+   "answer": 0,
+   "explain": "About half of GAS pneumonias have an effusion, which is almost always infected. It enlarges and loculates rapidly, so drain early. (B: Sterile parapneumonic effusions are typical of pneumococcal, not GAS, pneumonia.) (C: Delay risks loculation and fibrosis.) (D: Thoracotomy may be needed if drainage is delayed, not first-line.) (E: The effusion is infected; diuretics are not treatment.) Source: Ch 0153, Pneumonia and empyema"
+  },
+  {
+   "q": "A 62-year-old man has had three episodes of cellulitis of his left leg since a saphenous vein was harvested for coronary bypass 2 years ago. Each responded to penicillin. Examination now shows fissuring and scaling between the toes of that foot. What is the most appropriate step to prevent further episodes?",
+   "options": [
+    "Lifelong daily clindamycin",
+    "Treat the tinea pedis on the affected foot",
+    "Duplex ultrasound to exclude DVT before each episode",
+    "Surgical excision of the harvest scar",
+    "Decolonize the nares with mupirocin"
+   ],
+   "answer": 1,
+   "explain": "Recurrent cellulitis after saphenous vein harvest may stop only after tinea pedis on that foot is treated. Fissures act as the portal of entry. (A: Not supported by the chapter.) (C: Prior DVT predisposes, but this does not prevent recurrence.) (D: Not a described intervention.) (E: Nasal decolonization targets *S. aureus*, not this mechanism.) Source: Ch 0153, Cellulitis"
+  },
+  {
+   "q": "A 10-year-old girl completed 10 days of penicillin for symptomatic GAS pharyngitis. She is now asymptomatic, but a throat culture done by her parents' request is still positive for GAS. No one around her has been infected and there is no ARF in the community. What is the most appropriate management?",
+   "options": [
+    "Repeat 10 days of penicillin",
+    "Start oral vancomycin plus rifampin",
+    "No further treatment unless symptoms recur",
+    "Tonsillectomy",
+    "Azithromycin weekly for 6 months"
+   ],
+   "answer": 2,
+   "explain": "After one 10-day course for symptomatic pharyngitis, persistent positive cultures should not be retreated unless symptoms recur. Carriers have low risk of ARF and transmission. (A: Not recommended for an asymptomatic carrier.) (B: Eradication regimens are reserved for carriers transmitting infection to others.) (D: Not indicated.) (E: Not supported by the chapter.) Source: Ch 0153, Bacteriologic treatment failure and the asymptomatic carrier state"
+  },
+  {
+   "q": "A patient with endocarditis has blood cultures that grew streptococci in broth, but the isolate fails to grow on subculture to solid media unless pyridoxal is added. In addition to penicillin, which therapy is recommended?",
+   "options": [
+    "Rifampin",
+    "Clindamycin",
+    "Doxycycline",
+    "Gentamicin",
+    "No additional agent; penicillin alone is reliably curative"
+   ],
+   "answer": 3,
+   "explain": "Nutritionally variant streptococci (*Abiotrophia*, *Granulicatella*) need thiol compounds or vitamin B6 to grow. Endocarditis due to them has more treatment failure and relapse, so gentamicin is added to penicillin. (A: Not recommended.) (B: Not recommended.) (C: Not recommended.) (E: Penicillin alone is reliable for nonenterococcal group D streptococci, not for these organisms.) Source: Ch 0153, Abiotrophia and Granulicatella species"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0156-listeria-monocytogenes-infections",
+ "name": "Listeria monocytogenes Infections (Harrison Ch 156)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 156: Listeria monocytogenes Infections.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "Main route of Listeria transmission?",
+   "back": "Foodborne (almost always)"
+  },
+  {
+   "front": "Major risk groups for invasive listeriosis?",
+   "back": "Pregnant women and neonates, older adults, immunocompromised persons"
+  },
+  {
+   "front": "Why is Listeria gastroenteritis rarely diagnosed?",
+   "back": "Not detected by routine stool cultures or rapid stool tests"
+  },
+  {
+   "front": "Listeria Gram stain and morphology?",
+   "back": "Short, nonsporulating, facultatively anaerobic gram-positive rod"
+  },
+  {
+   "front": "Listeria on blood agar?",
+   "back": "Small zones of β-hemolysis"
+  },
+  {
+   "front": "Listeria motility on light microscopy?",
+   "back": "Tumbling motility"
+  },
+  {
+   "front": "Gram-stain pitfall with Listeria?",
+   "back": "May look gram-variable or like cocci, diplococci or diphtheroids"
+  },
+  {
+   "front": "Key growth property making refrigerated foods risky?",
+   "back": "Grows at refrigerator temperature (as low as 4°C)"
+  },
+  {
+   "front": "Drug class that probably promotes Listeria survival in the gut?",
+   "back": "Proton pump inhibitors (raised gastric pH)"
+  },
+  {
+   "front": "Target organs after Listeria crosses the gut?",
+   "back": "Liver and spleen"
+  },
+  {
+   "front": "Barriers Listeria can cross?",
+   "back": "Blood-brain barrier and placenta"
+  },
+  {
+   "front": "Listeria internalins (InlA, InlB)?",
+   "back": "Invasion of normally nonphagocytic cells"
+  },
+  {
+   "front": "Listeriolysin O?",
+   "back": "Pore-forming cytolysin: escape from vacuole into cytosol"
+  },
+  {
+   "front": "ActA?",
+   "back": "Cell-to-cell spread, avoiding antibody and complement"
+  },
+  {
+   "front": "Metabolic condition linked to listeriosis?",
+   "back": "Iron overload (hemochromatosis)"
+  },
+  {
+   "front": "Immune defect underlying invasive listeriosis?",
+   "back": "Impaired cell-mediated immunity"
+  },
+  {
+   "front": "Key cytokines in Listeria innate immunity?",
+   "back": "Interferon γ and TNF-α"
+  },
+  {
+   "front": "Biologic drug class with a boxed warning for listeriosis?",
+   "back": "TNF-α inhibitors"
+  },
+  {
+   "front": "Case-fatality of invasive listeriosis (US)?",
+   "back": "18%; virtually all hospitalized"
+  },
+  {
+   "front": "Highest-risk food category for Listeria?",
+   "back": "Refrigerated ready-to-eat foods"
+  },
+  {
+   "front": "Classic Listeria food sources?",
+   "back": "Deli meats, hot dogs, soft cheese/raw milk, ice cream, raw produce (cantaloupe, sprouts, salad)"
+  },
+  {
+   "front": "Most patients with invasive listeriosis are?",
+   "back": "Older adults (risk rises each decade over 59)"
+  },
+  {
+   "front": "New listeriosis in a hospitalized patient — investigate?",
+   "back": "Hospital food as the source"
+  },
+  {
+   "front": "Listeria incubation: gastroenteritis vs invasive?",
+   "back": "<24 h vs ~11 days (longer in pregnancy)"
+  },
+  {
+   "front": "Listeria febrile gastroenteritis?",
+   "back": "Large inoculum; fever, diarrhea, headache; self-limited 1–3 days"
+  },
+  {
+   "front": "Most common invasive listeriosis manifestation?",
+   "back": "Bacteremia without a focus"
+  },
+  {
+   "front": "Second most common invasive manifestation?",
+   "back": "Neurolisteriosis (84% meningoencephalitis)"
+  },
+  {
+   "front": "Listeria CSF vs other bacterial meningitis?",
+   "back": "Less pleocytosis/neutrophils (WBC often <1000/µL); low glucose in only 30–40%"
+  },
+  {
+   "front": "Listeria CSF Gram stain?",
+   "back": "Often no organisms"
+  },
+  {
+   "front": "Listeria rhombencephalitis — who and how?",
+   "back": "Healthy older adults; biphasic fever/headache → asymmetric cranial nerve palsies, ataxia"
+  },
+  {
+   "front": "Feared complication of Listeria rhombencephalitis?",
+   "back": "Respiratory failure (nearly half)"
+  },
+  {
+   "front": "Best imaging for neurolisteriosis?",
+   "back": "MRI (superior to CT)"
+  },
+  {
+   "front": "Listeria brain abscess clues?",
+   "back": "Blood culture often positive; CSF may be normal; may mimic tumor"
+  },
+  {
+   "front": "Factors raising neurolisteriosis mortality?",
+   "back": "Positive blood culture, dexamethasone"
+  },
+  {
+   "front": "Listeriosis in pregnancy — maternal illness?",
+   "back": "Asymptomatic or mild flulike illness; most common in third trimester"
+  },
+  {
+   "front": "Listeriosis in pregnancy — fetal outcomes?",
+   "back": "Fetal loss (24%), prematurity (45%), neonatal infection; only ~5% normal course"
+  },
+  {
+   "front": "Granulomatosis infantiseptica?",
+   "back": "In utero Listeria: microabscesses/granulomas in skin, liver, spleen; usually fatal"
+  },
+  {
+   "front": "Early-onset neonatal listeriosis?",
+   "back": "Sepsis within 48 h, often premature; in utero acquisition"
+  },
+  {
+   "front": "Late-onset neonatal listeriosis?",
+   "back": "Meningitis at ~2 weeks in term infants; acquired at or after birth"
+  },
+  {
+   "front": "Pregnant woman with suspected listeriosis — test?",
+   "back": "Blood cultures (positive ~half the time)"
+  },
+  {
+   "front": "Diagnostic standard for listeriosis?",
+   "back": "Isolation from a sterile site (blood, CSF, amniotic fluid, placenta)"
+  },
+  {
+   "front": "Stool culture in invasive listeriosis?",
+   "back": "Not indicated"
+  },
+  {
+   "front": "First-line Listeria treatment?",
+   "back": "High-dose ampicillin or penicillin G ± gentamicin for synergy"
+  },
+  {
+   "front": "Listeria treatment if penicillin-allergic?",
+   "back": "Desensitization or TMP-SMX"
+  },
+  {
+   "front": "When to avoid TMP-SMX in pregnancy?",
+   "back": "First trimester (neural tube/cardiac defects); perinatal (kernicterus)"
+  },
+  {
+   "front": "Antibiotic class ineffective for Listeria?",
+   "back": "Cephalosporins"
+  },
+  {
+   "front": "Meropenem for Listeria?",
+   "back": "Treatment failures despite in vitro susceptibility"
+  },
+  {
+   "front": "Dexamethasone in neurolisteriosis?",
+   "back": "Avoid — reduced survival"
+  },
+  {
+   "front": "Minimum Listeria treatment: bacteremia / meningitis / endocarditis / abscess-encephalitis?",
+   "back": "2 wk / 3 wk / 4–6 wk / 6–8 wk"
+  },
+  {
+   "front": "Asymptomatic high-risk person ate recalled Listeria food?",
+   "back": "No testing or treatment"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 66-year-old man taking infliximab for Crohn's disease develops fever, headache and confusion. CSF shows 650 WBC/µL with mixed cells and a normal glucose; Gram stain shows no organisms. Blood cultures grow a short gram-positive rod with tumbling motility. Which immune defect best explains his susceptibility?",
+   "options": [
+    "Complement deficiency",
+    "Hypogammaglobulinemia",
+    "Impaired cell-mediated immunity",
+    "Asplenia",
+    "Neutropenia"
+   ],
+   "answer": 2,
+   "explain": "Invasive listeriosis is associated with impaired cell-mediated immunity. TNF-α inhibitors carry a boxed warning for listeriosis. (A: Complement deficiency is not the defect linked to Listeria; ActA spread avoids complement altogether.) (B: Antibody is not the main defense against this intracellular pathogen.) (D: Asplenia is not named as a Listeria risk factor.) (E: The chapter ties risk to cellular immunity, not neutrophil counts.) Source: Ch 0156, Immune response"
+  },
+  {
+   "q": "A 29-year-old woman at 32 weeks' gestation reports 2 days of fever, myalgias and headache. Last week she ate soft cheese made from unpasteurized milk. Examination is otherwise unremarkable. What is the most appropriate next step?",
+   "options": [
+    "Obtain blood cultures",
+    "Obtain a stool culture for Listeria",
+    "Reassure her; flulike illness in pregnancy is self-limited",
+    "Perform lumbar puncture before any other test",
+    "Start ceftriaxone empirically"
+   ],
+   "answer": 0,
+   "explain": "Pregnant women with suspected listeriosis should have blood cultures drawn (positive about half the time). Pregnant women are the highest-risk group and transmit infection to the fetus. (B: Stool culture is not indicated for invasive listeriosis.) (C: Maternal illness is mild, but fetal outcomes are poor, so reassurance alone is wrong.) (D: There are no neurologic signs; neurolisteriosis is rare in pregnant women without other risk factors.) (E: Cephalosporins are not effective against Listeria.) Source: Ch 0156, Diagnosis"
+  },
+  {
+   "q": "A 72-year-old previously healthy woman has 4 days of fever and headache, then develops right facial weakness, left sixth-nerve palsy and gait ataxia. CSF is only minimally abnormal. Which study is best to establish the diagnosis?",
+   "options": [
+    "Repeat lumbar puncture in 48 h",
+    "Noncontrast CT of the head",
+    "Electroencephalography",
+    "Stool culture on selective media",
+    "MRI of the brain"
+   ],
+   "answer": 4,
+   "explain": "This is the classic biphasic rhombencephalitis of otherwise healthy older adults. MRI is superior to CT for neurolisteriosis, including rhombencephalitis. (A: CSF is often only minimally abnormal, so repeat LP adds little.) (B: CT is inferior to MRI here.) (C: EEG does not image the brainstem.) (D: Stool culture is not indicated for invasive disease.) Source: Ch 0156, Clinical manifestations — Neurolisteriosis"
+  },
+  {
+   "q": "A 60-year-old renal transplant recipient has Listeria meningitis. He reports a severe rash with penicillin in the past, and desensitization is not feasible. Which antibiotic is the appropriate alternative?",
+   "options": [
+    "Ceftriaxone",
+    "Trimethoprim-sulfamethoxazole",
+    "Meropenem",
+    "Cefepime",
+    "Cefazolin"
+   ],
+   "answer": 1,
+   "explain": "Penicillin-allergic patients should be desensitized or treated with TMP-SMX (with susceptibility testing, as resistance occurs). (A: Cephalosporins are not effective.) (C: Meropenem treatment failures occur despite in vitro susceptibility.) (D: Cefepime is a cephalosporin.) (E: Cefazolin is a cephalosporin; cephalosporins are not effective.) Source: Ch 0156, Treatment"
+  },
+  {
+   "q": "A 78-year-old man is diagnosed with Listeria meningoencephalitis and started on high-dose ampicillin plus gentamicin. Dexamethasone had been given with the first antibiotic dose as part of empiric meningitis treatment. What is the appropriate management of dexamethasone?",
+   "options": [
+    "Continue for 4 days, as for pneumococcal meningitis",
+    "Continue until CSF cultures are sterile",
+    "Increase the dose to cover brainstem edema",
+    "Avoid it; it is associated with reduced survival in neurolisteriosis",
+    "Switch to an oral taper over 2 weeks"
+   ],
+   "answer": 3,
+   "explain": "In a 252-patient study, adjunctive dexamethasone was linked to significantly reduced survival in neurolisteriosis; the authors advise avoiding it. (A: That is pneumococcal practice, not applicable here.) (B: There is no basis for continuing it.) (C: Higher doses would compound the harm.) (E: A taper still exposes the patient to the drug.) Source: Ch 0156, Treatment"
+  },
+  {
+   "q": "A 70-year-old woman with Listeria bacteremia and no focal source is clinically improving on ampicillin. What is the typical minimum duration of therapy?",
+   "options": [
+    "2 weeks",
+    "3 weeks",
+    "1 week",
+    "6–8 weeks",
+    "4–6 weeks"
+   ],
+   "answer": 0,
+   "explain": "Typical minimum duration: 2 weeks for bacteremia. (B: 3 weeks is for meningitis.) (C: Shorter than the stated minimum.) (D: 6–8 weeks is for brain abscess or encephalitis.) (E: 4–6 weeks is for endocarditis.) Source: Ch 0156, Treatment"
+  },
+  {
+   "q": "A 34-year-old woman in her first trimester is diagnosed with Listeria bacteremia. She is allergic to penicillin. Why should trimethoprim-sulfamethoxazole be avoided at this stage of pregnancy?",
+   "options": [
+    "It causes kernicterus",
+    "It is inactive against Listeria",
+    "It is the cause of most treatment failures",
+    "It does not cross the placenta",
+    "It is associated with neural tube and cardiovascular defects"
+   ],
+   "answer": 4,
+   "explain": "TMP-SMX in the first trimester is associated with neural tube and cardiovascular defects. (A: Kernicterus is the reason to avoid it in the perinatal period, not the first trimester.) (B: TMP-SMX is the alternative to penicillin for Listeria.) (C: Treatment failures are reported with meropenem.) (D: Not the reason given.) Source: Ch 0156, Treatment"
+  },
+  {
+   "q": "A neonate born at 34 weeks is septic within 24 hours of birth. The mother had a febrile illness the week before delivery. Blood cultures grow Listeria monocytogenes. Which mechanism of acquisition is most likely?",
+   "options": [
+    "Contaminated hospital formula",
+    "Passage through the birth canal",
+    "In utero (transplacental) infection",
+    "Contaminated mineral oil in the nursery",
+    "Breast milk"
+   ],
+   "answer": 2,
+   "explain": "Early-onset sepsis (within 48 h, often premature) is thought to result from in utero infection. (A: Not described as a mechanism.) (B: Acquisition at birth is linked to late-onset meningitis at ~2 weeks.) (D: Mineral oil caused a nosocomial outbreak, but this early, premature presentation after maternal fever fits in utero infection.) (E: Not described as a mechanism.) Source: Ch 0156, Clinical manifestations — Pregnant women and neonates"
+  },
+  {
+   "q": "A 68-year-old woman with lymphoma calls because she ate deli turkey that has just been recalled for Listeria contamination. She feels well. What is the appropriate management?",
+   "options": [
+    "Start oral amoxicillin for 2 weeks",
+    "No testing or treatment; return if symptoms develop",
+    "Obtain blood cultures now",
+    "Obtain a stool culture on selective medium",
+    "Give a single dose of trimethoprim-sulfamethoxazole"
+   ],
+   "answer": 1,
+   "explain": "Testing and treatment are not indicated for an asymptomatic person who ate a recalled product, even with risk factors. (A: Empiric antibiotics are not indicated.) (C: Blood cultures are for suspected disease.) (D: Stool culture is not used to evaluate individuals.) (E: Not recommended.) Source: Ch 0156, Prevention"
+  },
+  {
+   "q": "A 70-year-old man is started on ceftriaxone, vancomycin and dexamethasone for presumed bacterial meningitis. Blood cultures later grow gram-positive rods identified as Listeria monocytogenes. Which change to antibiotics is required?",
+   "options": [
+    "Continue ceftriaxone and vancomycin unchanged",
+    "Switch to cefepime",
+    "Switch to meropenem",
+    "Add high-dose ampicillin",
+    "Add a macrolide"
+   ],
+   "answer": 3,
+   "explain": "Cephalosporins are not effective against Listeria; high-dose ampicillin (or penicillin G) is first line. (A: Ceftriaxone does not cover Listeria.) (B: Cefepime is also a cephalosporin.) (C: Meropenem has treatment failures despite in vitro susceptibility.) (E: Macrolides have in vitro activity only, with limited clinical data.) Source: Ch 0156, Treatment"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0157-tetanus",
+ "name": "Tetanus (Harrison Ch 157)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 157: Tetanus.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "Tetanus: two core clinical features?",
+   "back": "Skeletal muscle spasms + autonomic nervous system disturbance"
+  },
+  {
+   "front": "Clostridium tetani: microbiology?",
+   "back": "Anaerobic, gram-positive, spore-forming rod; spores resist boiling and many disinfectants"
+  },
+  {
+   "front": "Tetanus occurs in whom?",
+   "back": "Those lacking immunity: unvaccinated or incompletely vaccinated"
+  },
+  {
+   "front": "Most common entry site in adult tetanus?",
+   "back": "Superficial limb abrasions (20–30% have no clear wound)"
+  },
+  {
+   "front": "Entry injuries linked to more severe tetanus?",
+   "back": "Deep injuries or infections: open fractures, drug injection"
+  },
+  {
+   "front": "Main cause of neonatal tetanus?",
+   "back": "Home delivery with unhygienic umbilical cord cutting and poor cord care"
+  },
+  {
+   "front": "WHO definition of neonatal tetanus?",
+   "back": "Normal sucking/crying in first 2 days, then loses this between days 3–28, with rigidity and spasms"
+  },
+  {
+   "front": "WHO definition of maternal tetanus?",
+   "back": "Tetanus during pregnancy or within 6 weeks after its end"
+  },
+  {
+   "front": "US tetanus risk factors besides poor vaccination?",
+   "back": "Diabetes, IV drug use"
+  },
+  {
+   "front": "Tetanus toxin structure?",
+   "back": "150-kDa protein cleaved into heavy (100 kDa) and light (50 kDa) chains joined by disulfide bond"
+  },
+  {
+   "front": "How does tetanus toxin reach the CNS?",
+   "back": "Heavy chain binds α-motor nerve terminals → retrograde axonal transport to motor neuron"
+  },
+  {
+   "front": "Tetanus toxin light chain target?",
+   "back": "Zinc endopeptidase cleaving VAMP2 (synaptobrevin)"
+  },
+  {
+   "front": "Which neurons does tetanus toxin silence?",
+   "back": "GABA-ergic presynaptic inhibitory interneurons → unregulated motor (and autonomic) activity"
+  },
+  {
+   "front": "Cause of cardiovascular complications in severe tetanus?",
+   "back": "High circulating catecholamines (autonomic overactivity)"
+  },
+  {
+   "front": "Four clinical forms of tetanus?",
+   "back": "Generalized, localized, cephalic, neonatal"
+  },
+  {
+   "front": "Most common form of tetanus?",
+   "back": "Generalized: rigidity and generalized spasms"
+  },
+  {
+   "front": "Cephalic tetanus danger?",
+   "back": "Cranial nerve involvement → pharyngeal/laryngeal spasm → aspiration, airway obstruction, respiratory failure"
+  },
+  {
+   "front": "Neonatal tetanus presentation?",
+   "back": "Inability to suck, poor feeding, generalized spasms"
+  },
+  {
+   "front": "Most common initial symptom of tetanus?",
+   "back": "Trismus (lockjaw)"
+  },
+  {
+   "front": "Most common cause of death in tetanus without respiratory support?",
+   "back": "Laryngeal spasm → respiratory failure or apnea"
+  },
+  {
+   "front": "When does autonomic dysfunction occur in tetanus?",
+   "back": "Second week of severe tetanus; cardiovascular death becomes the main risk"
+  },
+  {
+   "front": "Signs of autonomic disturbance in tetanus?",
+   "back": "Fluctuating HR and BP, GI stasis, sweating, increased tracheal secretions"
+  },
+  {
+   "front": "Ablett grade IV tetanus?",
+   "back": "Grade III (severe) plus autonomic dysfunction"
+  },
+  {
+   "front": "Ablett grade III features?",
+   "back": "Severe trismus, generalized rigidity, prolonged spasms, severe dysphagia, apneic spells, pulse >120, RR >40"
+  },
+  {
+   "front": "How is tetanus diagnosed?",
+   "back": "Clinically; confirmatory tests limited"
+  },
+  {
+   "front": "Does a positive wound culture for C. tetani confirm tetanus?",
+   "back": "No"
+  },
+  {
+   "front": "Antitetanus IgG >0.1 IU/mL (pre-antitoxin) means?",
+   "back": "Protective level; argues against tetanus"
+  },
+  {
+   "front": "Mimics of generalized tetanus?",
+   "back": "Strychnine poisoning, dystonic reaction to antidopaminergic drugs, stiff person syndrome, NMS, somatic symptom disorder"
+  },
+  {
+   "front": "Tetanus abdominal rigidity vs peritonitis?",
+   "back": "Tetanus rigidity is continuous; must be distinguished from acute abdomen"
+  },
+  {
+   "front": "Differential of neonatal tetanus?",
+   "back": "Hypocalcemia, meningoencephalitis"
+  },
+  {
+   "front": "Tetanus wound management?",
+   "back": "Find, clean and debride the wound, several hours after antitoxin"
+  },
+  {
+   "front": "Preferred antibiotic for tetanus?",
+   "back": "Metronidazole (7 days)"
+  },
+  {
+   "front": "Why is penicillin not first choice in tetanus?",
+   "back": "May worsen spasms (binds GABA receptor); linked to higher mortality in one study"
+  },
+  {
+   "front": "Preferred tetanus antitoxin?",
+   "back": "Human tetanus immunoglobulin (HTIG), single IM dose; fewer anaphylactoid reactions"
+  },
+  {
+   "front": "Equine antitoxin requirement?",
+   "back": "Hypersensitivity testing before IM dose"
+  },
+  {
+   "front": "Intrathecal HTIG in tetanus?",
+   "back": "No added benefit"
+  },
+  {
+   "front": "First-line spasm control in tetanus?",
+   "back": "Benzodiazepines (high doses tolerated); midazolam can be given continuously"
+  },
+  {
+   "front": "High-dose diazepam adverse effects?",
+   "back": "Hyperosmolarity, lactic acidosis; thrombophlebitis from injection"
+  },
+  {
+   "front": "Spasms uncontrolled by sedatives?",
+   "back": "Nondepolarizing neuromuscular blockers + mechanical ventilation (often weeks)"
+  },
+  {
+   "front": "Preferred airway in severe tetanus?",
+   "back": "Early tracheostomy (intubation difficult)"
+  },
+  {
+   "front": "Environment for tetanus patients?",
+   "back": "Calm and quiet: light and noise trigger spasms"
+  },
+  {
+   "front": "First agent for tetanus hypertension/tachycardia?",
+   "back": "Magnesium sulfate (plasma 2–4 mmol/L); then short-acting β-blockers or calcium antagonists"
+  },
+  {
+   "front": "Tetanus hypotension with bradycardia?",
+   "back": "Vasopressors (parasympathetic predominance)"
+  },
+  {
+   "front": "Typical recovery time from tetanus?",
+   "back": "4–6 weeks"
+  },
+  {
+   "front": "Vaccination after recovering from tetanus?",
+   "back": "Full primary course: infection does not confer immunity"
+  },
+  {
+   "front": "Prognostic periods in tetanus?",
+   "back": "Incubation period and period of onset: shorter = worse"
+  },
+  {
+   "front": "Tetanus Severity Score cutoff predicting death?",
+   "back": "≥8 (sensitivity 66%, specificity 91%)"
+  },
+  {
+   "front": "Wound: when to give passive immunization (TIG)?",
+   "back": "Vaccination incomplete or unknown, or last booster >10 years ago"
+  },
+  {
+   "front": "CDC tetanus schedule after childhood series?",
+   "back": "Booster at 11–12 years, then every 10 years"
+  },
+  {
+   "front": "Unvaccinated pregnant woman: WHO tetanus vaccination?",
+   "back": "≥2 doses 4 weeks apart, second ≥2 weeks before delivery; 5 doses give long-term immunity"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 45-year-old unvaccinated farmer develops jaw stiffness 8 days after a garden abrasion, followed by neck rigidity and painful generalized spasms. What is the molecular mechanism of his spasms?",
+   "options": [
+    "Toxin blocks acetylcholine release at the neuromuscular junction",
+    "Toxin binds and activates postsynaptic glutamate receptors",
+    "Toxin light chain cleaves synaptobrevin (VAMP2) in inhibitory interneurons, blocking inhibitory transmitter release",
+    "Toxin destroys anterior horn motor neurons",
+    "Antibodies block GABA receptors on motor neurons"
+   ],
+   "answer": 2,
+   "explain": "The light chain, a zinc-dependent endopeptidase, cleaves VAMP2 (synaptobrevin) in GABA-ergic presynaptic inhibitory interneurons. Inhibitory release is blocked, leaving motor activity unregulated. (A: The toxin is transported into the CNS and acts on inhibitory interneuron terminals, not on neuromuscular transmission.) (B: The toxin acts presynaptically on inhibitory transmitter release.) (D: Neurons are not destroyed; recovery occurs over weeks.) (E: Tetanus is toxin-mediated, not antibody-mediated.) Source: Ch 0157, Pathogenesis"
+  },
+  {
+   "q": "A 38-year-old man with generalized tetanus after a puncture wound has had his wound debrided and human tetanus immunoglobulin given. Which antibiotic is preferred?",
+   "options": [
+    "Metronidazole",
+    "Penicillin G",
+    "Vancomycin",
+    "Ceftriaxone",
+    "Clindamycin"
+   ],
+   "answer": 0,
+   "explain": "Metronidazole (400 mg rectally or 500 mg IV q6h for 7 days) is preferred. (B: Penicillin is an alternative, not first choice; it may worsen spasms by binding GABA receptors and was linked to higher mortality in one study.) (C: Not named as tetanus therapy in the chapter.) (D: Not named as tetanus therapy in the chapter.) (E: Not named as tetanus therapy in the chapter.) Source: Ch 0157, Treatment"
+  },
+  {
+   "q": "A 50-year-old woman in a well-resourced hospital is diagnosed with tetanus. Which antitoxin regimen is preferred?",
+   "options": [
+    "Equine antitoxin intrathecally",
+    "Equine antitoxin IM without hypersensitivity testing",
+    "Human tetanus immunoglobulin IM plus intrathecal human tetanus immunoglobulin",
+    "Tetanus toxoid vaccine alone",
+    "A single IM dose of human tetanus immunoglobulin"
+   ],
+   "answer": 4,
+   "explain": "HTIG is the preparation of choice (fewer anaphylactoid reactions), given as a single IM dose. (A: Equine antitoxin is given IM, and intrathecal antitoxin showed no benefit.) (B: Equine antitoxin requires hypersensitivity testing first.) (C: Additional intrathecal HTIG showed no benefit.) (D: The vaccine does not neutralize circulating toxin.) Source: Ch 0157, Treatment"
+  },
+  {
+   "q": "In the second week of severe tetanus, a ventilated patient has swings between BP 190/110 mmHg with HR 140/min and periods of hypotension, with profuse sweating. What is the recommended first agent for the hypertension and tachycardia?",
+   "options": [
+    "Penicillin G",
+    "Intravenous magnesium sulfate",
+    "Long-acting oral β-blocker",
+    "Increasing the HTIG dose",
+    "Dantrolene"
+   ],
+   "answer": 1,
+   "explain": "Magnesium sulfate controls hypertension and tachycardia from autonomic dysfunction (target plasma 2–4 mmol/L). Short-acting β-blockers or calcium antagonists are added if needed. (A: Antibiotics don't treat autonomic dysfunction.) (C: Only short-acting β-blockers are recommended, with strict monitoring, and only after magnesium.) (D: Antitoxin neutralizes only unbound toxin.) (E: Not mentioned in the chapter.) Source: Ch 0157, Treatment"
+  },
+  {
+   "q": "A 60-year-old man steps on a rusty nail and has a dirty puncture wound. His last tetanus booster was 12 years ago. Besides wound care, what is indicated?",
+   "options": [
+    "No immunization; his primary series protects him",
+    "Oral metronidazole for 7 days only",
+    "Serum antitetanus IgG level before deciding",
+    "Passive immunization with tetanus immunoglobulin",
+    "Wound culture for Clostridium tetani"
+   ],
+   "answer": 3,
+   "explain": "Passive immunization is indicated if vaccination is incomplete or unknown, or the last booster was more than 10 years ago. (A: Protection requires boosters every 10 years.) (B: Antibiotics alone are not prophylaxis here.) (C: IgG levels are used diagnostically, not to decide wound prophylaxis.) (E: A positive culture doesn't confirm tetanus and doesn't guide prophylaxis.) Source: Ch 0157, Prevention"
+  },
+  {
+   "q": "What is the most common cause of death in tetanus when immediate respiratory support is not available?",
+   "options": [
+    "Laryngeal spasm causing respiratory failure or apnea",
+    "Rhabdomyolysis with renal failure",
+    "Hyperthermia",
+    "Hypoglycemia",
+    "Toxin-induced myocarditis"
+   ],
+   "answer": 0,
+   "explain": "Laryngeal spasm causes respiratory failure or apnea and is the most common cause of death without immediate respiratory support. (B: Not described in the chapter.) (C: Fever raises the severity score but is not the leading cause of death.) (D: Not described in the chapter.) (E: Cardiovascular death from autonomic disturbance is a second-week risk, not the most common cause overall.) Source: Ch 0157, Clinical Manifestations"
+  },
+  {
+   "q": "A neonate born at home sucked and cried normally for the first 2 days. On day 7 he stops feeding and becomes rigid with spasms. The mother was never vaccinated. What is the most likely portal of entry?",
+   "options": [
+    "Transplacental transfer of toxin",
+    "Aspiration of amniotic fluid",
+    "Contaminated breast milk",
+    "Maternal vaginal colonization during birth",
+    "The umbilical stump after unhygienic cord cutting"
+   ],
+   "answer": 4,
+   "explain": "Unhygienic umbilical cord cutting and poor cord care after home delivery are the main causes of neonatal tetanus. The history matches the WHO definition: normal for the first 2 days, then lost ability to suck and spasms between days 3 and 28. (A: Tetanus requires local infection producing toxin, not transplacental transfer.) (B: Not described in the chapter.) (C: Not described in the chapter.) (D: The entry site is the umbilical stump, not the birth canal.) Source: Ch 0157, Etiology"
+  },
+  {
+   "q": "A man with suspected tetanus has serum antitetanus IgG drawn before antitoxin. The level is 0.5 IU/mL. How should this be interpreted?",
+   "options": [
+    "Confirms tetanus",
+    "Indicates the need for intrathecal antitoxin",
+    "Protective level that does not support a diagnosis of tetanus",
+    "Excludes tetanus with certainty, so stop all treatment",
+    "Indicates recent toxin exposure"
+   ],
+   "answer": 2,
+   "explain": "Antitetanus IgG above 0.1 IU/mL, drawn before antitoxin, is deemed protective and does not support tetanus. (A: A protective level argues against tetanus.) (B: Intrathecal antitoxin has no benefit.) (D: Tetanus is a clinical diagnosis, and the level argues against it rather than excluding it.) (E: Antibody reflects immunity, not toxin exposure.) Source: Ch 0157, Diagnosis"
+  },
+  {
+   "q": "A patient with severe tetanus has dysphagia and laryngeal muscle hyperactivity and needs a secure airway. What is the best option?",
+   "options": [
+    "Noninvasive positive-pressure ventilation",
+    "Tracheostomy",
+    "Repeated orotracheal intubation attempts after spasms",
+    "Nasopharyngeal airway",
+    "High-flow nasal oxygen"
+   ],
+   "answer": 1,
+   "explain": "Dysphagia plus laryngeal hyperactivity make intubation difficult, so tracheostomy is the better option in severe tetanus. (A: Doesn't secure the airway against laryngeal spasm.) (C: Intubation is difficult; tracheostomy is preferred.) (D: Doesn't secure the airway against laryngeal spasm.) (E: Doesn't secure the airway against laryngeal spasm.) Source: Ch 0157, Treatment"
+  },
+  {
+   "q": "A 35-year-old man recovers from generalized tetanus after 5 weeks in the ICU. What should be done about immunization?",
+   "options": [
+    "Nothing; natural infection gives lifelong immunity",
+    "A single booster in 10 years",
+    "Check antitetanus IgG and vaccinate only if low",
+    "Give a full primary course of tetanus vaccination",
+    "Give tetanus immunoglobulin every 6 months"
+   ],
+   "answer": 3,
+   "explain": "Tetanus toxin is poorly immunogenic and natural infection gives inadequate immunity, so survivors need a full primary course. (A: Natural infection does not confer immunity.) (B: He needs a full primary course, not one booster.) (C: Vaccination is recommended regardless of levels.) (E: Immunoglobulin gives only short-term passive protection.) Source: Ch 0157, Treatment (complications and immunity)"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0158-botulism",
+ "name": "Botulism (Harrison Ch 158)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 158: Botulism.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "Classic botulism syndrome?",
+   "back": "Bilateral cranial nerve palsies, then symmetric descending flaccid paralysis; no sensory deficit, alert, afebrile"
+  },
+  {
+   "front": "Organism causing botulism?",
+   "back": "Clostridium botulinum: gram-positive, spore-forming, anaerobic rod (rarely C. butyricum, C. baratii)"
+  },
+  {
+   "front": "Serotypes causing human botulism?",
+   "back": "A, B, E, F"
+  },
+  {
+   "front": "How botulinum toxin causes paralysis?",
+   "back": "Cleaves SNARE proteins, blocking acetylcholine release at the neuromuscular junction"
+  },
+  {
+   "front": "Why botulinum paralysis lasts weeks to months?",
+   "back": "Toxin binding is irreversible; recovery needs nerve-ending regeneration"
+  },
+  {
+   "front": "Naturally occurring forms of botulism?",
+   "back": "Foodborne, infant, wound, adult intestinal colonization"
+  },
+  {
+   "front": "Foodborne botulism mechanism?",
+   "back": "Intoxication: ingestion of preformed toxin in food"
+  },
+  {
+   "front": "Most common source of US foodborne botulism?",
+   "back": "Home-canned vegetables, especially low-acid foods (green beans, corn, potatoes, beets)"
+  },
+  {
+   "front": "Other foodborne botulism sources?",
+   "back": "Foil-baked potatoes, garlic/herb-infused oils, Alaska native fermented fish/marine mammal foods, prison pruno"
+  },
+  {
+   "front": "GI symptoms in botulism?",
+   "back": "Nausea and vomiting may precede neurologic signs in foodborne cases; not in wound botulism"
+  },
+  {
+   "front": "Public health status of one foodborne botulism case?",
+   "back": "Public health emergency: may be first case of an outbreak"
+  },
+  {
+   "front": "Typical foodborne botulism incubation?",
+   "back": "1–2 days (range 6 h to >7 days)"
+  },
+  {
+   "front": "Most common form of botulism in the US?",
+   "back": "Infant botulism"
+  },
+  {
+   "front": "Infant botulism mechanism?",
+   "back": "Ingested spores colonize the intestine and produce toxin in situ"
+  },
+  {
+   "front": "Age and mean onset of infant botulism?",
+   "back": "≤1 year; mean onset 14 weeks"
+  },
+  {
+   "front": "Only food linked to infant botulism?",
+   "back": "Honey; avoid in infants ≤1 year (most cases likely from swallowed dust/soil)"
+  },
+  {
+   "front": "Infant botulism survival?",
+   "back": "Near 100%"
+  },
+  {
+   "front": "Second most common form in the US?",
+   "back": "Wound botulism"
+  },
+  {
+   "front": "Main risk group for wound botulism?",
+   "back": "People who inject drugs (96%), especially black tar heroin by skin popping"
+  },
+  {
+   "front": "Adult intestinal colonization botulism risk factors?",
+   "back": "Bowel anatomic abnormalities, GI surgery, prolonged antibiotics"
+  },
+  {
+   "front": "Iatrogenic botulism setting?",
+   "back": "Large therapeutic BoNT doses (e.g., spasticity) or unlicensed concentrated cosmetic products"
+  },
+  {
+   "front": "Usual first neurologic sign of botulism?",
+   "back": "Ptosis"
+  },
+  {
+   "front": "Cranial nerve findings in botulism?",
+   "back": "Diplopia/blurred vision, expressionless face, dysarthria, dysphagia, nasal regurgitation"
+  },
+  {
+   "front": "Autonomic features of botulism?",
+   "back": "Dry mouth, dilated pupils (20%), constipation (almost all), hemodynamic instability"
+  },
+  {
+   "front": "Order of limb weakness in botulism?",
+   "back": "Descending: neck, shoulders, arms, legs; proximal before distal"
+  },
+  {
+   "front": "Mental status in botulism?",
+   "back": "Fully conscious and oriented (93%); palsies can mimic altered consciousness"
+  },
+  {
+   "front": "Temperature in botulism?",
+   "back": "Afebrile (99%)"
+  },
+  {
+   "front": "Two causes of early death in botulism?",
+   "back": "Airway obstruction from pharyngeal paralysis; inadequate tidal volume from diaphragm weakness"
+  },
+  {
+   "front": "Why respiratory distress is missed in botulism?",
+   "back": "Expressionless, immobile patient looks placid"
+  },
+  {
+   "front": "Share of botulism patients needing ventilation?",
+   "back": "About two-thirds; most intubated within first 2 days"
+  },
+  {
+   "front": "Serotype with longest paralysis?",
+   "back": "Type A (faster progression, more ventilation)"
+  },
+  {
+   "front": "Common misdiagnosis of botulism ptosis/dysarthria/ataxia?",
+   "back": "Alcohol or drug intoxication"
+  },
+  {
+   "front": "When to give botulism antitoxin?",
+   "back": "On clinical diagnosis; do not wait for lab confirmation"
+  },
+  {
+   "front": "Who to call for suspected noninfant botulism (US)?",
+   "back": "State health department 24-h line → CDC consultant releases BAT"
+  },
+  {
+   "front": "Clue that strongly suggests botulism?",
+   "back": "Two or more patients with the same syndrome (outbreak)"
+  },
+  {
+   "front": "CSF protein: botulism vs Guillain-Barré?",
+   "back": "Botulism normal; GBS elevated (may lag—repeat LP)"
+  },
+  {
+   "front": "Paralysis direction: botulism vs GBS?",
+   "back": "Botulism descending; GBS ascending (95%)"
+  },
+  {
+   "front": "Miller Fisher variant features?",
+   "back": "Ophthalmoplegia, ataxia, areflexia; can mimic early botulism"
+  },
+  {
+   "front": "Why image the brain in suspected botulism?",
+   "back": "Excludes basilar stroke (imaging normal in botulism)"
+  },
+  {
+   "front": "EMG in botulism?",
+   "back": "NMJ blockade, normal axonal conduction, potentiation with rapid repetitive stimulation"
+  },
+  {
+   "front": "Lambert-Eaton vs botulism?",
+   "back": "LEMS: proximal limb weakness in advanced cancer"
+  },
+  {
+   "front": "Gold standard confirmation of botulism?",
+   "back": "Mouse bioassay for toxin (serum, stool, wound, food)"
+  },
+  {
+   "front": "Two components of botulism treatment?",
+   "back": "ICU supportive care with serial vital capacity; antitoxin as soon as possible"
+  },
+  {
+   "front": "What antitoxin does and doesn't do?",
+   "back": "Halts progression; does not reverse existing paralysis"
+  },
+  {
+   "front": "Antitoxin for adults/noninfants?",
+   "back": "Heptavalent equine BAT (types A–G); <2% serious reactions"
+  },
+  {
+   "front": "Antitoxin for infant botulism?",
+   "back": "BabyBIG (human-derived botulism immune globulin)"
+  },
+  {
+   "front": "Exposed but asymptomatic persons?",
+   "back": "No prophylaxis; observe and give antitoxin immediately if symptoms"
+  },
+  {
+   "front": "Botulism vaccine?",
+   "back": "None licensed"
+  },
+  {
+   "front": "Key home-canning prevention steps?",
+   "back": "Pressure canning; boil home-canned low-acid food; refrigerate infused oils; keep foil potatoes >140°F"
+  },
+  {
+   "front": "Recovery rate in noninfant US botulism?",
+   "back": ">95% with good supportive care"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 45-year-old woman develops drooping eyelids, double vision, slurred speech and difficulty swallowing 36 hours after eating home-canned green beans. She is afebrile, alert and oriented, with no sensory deficits, and her shoulder muscles are becoming weak. What is the most appropriate next step?",
+   "options": [
+    "Await mouse bioassay confirmation before giving any specific therapy",
+    "Perform an edrophonium (Tensilon) test and treat only if it is negative",
+    "Contact the state health department emergency line to obtain botulinum antitoxin immediately",
+    "Perform a lumbar puncture and wait for the CSF protein result before deciding on treatment",
+    "Request human-derived botulinum antitoxin (BabyBIG) from the Infant Botulism Treatment and Prevention Program"
+   ],
+   "answer": 2,
+   "explain": "Treatment relies on rapid clinical diagnosis without awaiting laboratory confirmation. A clinician suspecting noninfant botulism should immediately call the state health department's 24-h line, which arranges a consultant and BAT from the federal stockpile. (A: Laboratory confirmation may take ≥24 h; antitoxin should not wait for it.) (B: Borderline positive Tensilon tests occur in botulism; the test does not guide antitoxin.) (D: CSF is usually normal in botulism; treatment should not be delayed for it.) (E: BabyBIG is for infant botulism.) Source: Ch 0158, Clinical Diagnosis and Laboratory Confirmation"
+  },
+  {
+   "q": "A laboratory confirms that a patient's botulism is caused by serotype A toxin. Which protein does this toxin cleave to block acetylcholine release?",
+   "options": [
+    "SNAP-25",
+    "VAMP (synaptobrevin)",
+    "Syntaxin alone",
+    "Acetylcholinesterase",
+    "The nicotinic acetylcholine receptor"
+   ],
+   "answer": 0,
+   "explain": "Serotypes A and E cleave SNAP-25; B, D, F and G cleave VAMP; C cleaves SNAP-25 and syntaxin. (B: VAMP is cleaved by serotypes B, D, F and G.) (C: Syntaxin is cleaved (with SNAP-25) by serotype C.) (D: BoNTs cleave SNARE proteins, not acetylcholinesterase.) (E: BoNTs act presynaptically by blocking acetylcholine release.) Source: Ch 0158, Etiology (mechanism)"
+  },
+  {
+   "q": "A 4-month-old infant is brought in with constipation, ptosis, an expressionless face and progressive weakness. The parents had given the infant honey. Botulism is suspected. Which specific treatment is indicated?",
+   "options": [
+    "Equine heptavalent botulinum antitoxin (BAT)",
+    "No specific therapy; supportive care only",
+    "Botulinum toxoid vaccine",
+    "Human-derived botulinum antitoxin (BabyBIG)",
+    "Removal of honey from the diet with outpatient observation"
+   ],
+   "answer": 3,
+   "explain": "BabyBIG (human antibodies from hyperimmunized volunteers) is licensed for infant botulism due to types A and B and reduces illness duration and severity. (A: Equine BAT is used for noninfant botulism.) (B: A specific antitoxin exists for infants.) (C: No vaccine is licensed for botulism.) (E: Infant botulism needs specific treatment and consultation, not outpatient observation.) Source: Ch 0158, Treatment"
+  },
+  {
+   "q": "A 34-year-old man who injects black tar heroin subcutaneously (\"skin popping\") presents with ptosis, diplopia, dysarthria and symmetric descending arm weakness. He has had no nausea or vomiting and has eaten no home-preserved food. What is the most likely form of his illness?",
+   "options": [
+    "Foodborne botulism from ingestion of preformed toxin",
+    "Wound botulism from spores germinating in injected tissue",
+    "Adult intestinal colonization botulism",
+    "Iatrogenic botulism",
+    "Guillain-Barré syndrome triggered by injection drug use"
+   ],
+   "answer": 1,
+   "explain": "Wound botulism now mostly affects people who inject drugs, especially black tar heroin by subcutaneous or tissue injection. Gastrointestinal symptoms have not been reported in wound botulism. (A: There is no food exposure; nausea and vomiting may precede foodborne botulism.) (C: Adult intestinal colonization follows GI anatomic abnormalities, surgery or prolonged antibiotics.) (D: Iatrogenic botulism follows therapeutic BoNT injection.) (E: GBS usually causes ascending paralysis.) Source: Ch 0158, Epidemiology — Wound Botulism"
+  },
+  {
+   "q": "A patient has bilateral cranial nerve palsies and symmetric weakness. Which finding most supports botulism over Guillain-Barré syndrome?",
+   "options": [
+    "Markedly elevated CSF protein",
+    "Weakness that began in the feet and ascended",
+    "Recent Campylobacter jejuni diarrhea",
+    "Loss of sensation in the legs",
+    "Normal CSF protein with paralysis descending from the cranial nerves"
+   ],
+   "answer": 4,
+   "explain": "CSF protein is usually normal in botulism, and the paralysis descends from the cranial nerves. GBS is ascending in 95% of cases with elevated CSF protein. (A: Elevated CSF protein points to GBS.) (B: Ascending paralysis is typical of GBS.) (C: GBS follows Campylobacter jejuni infection.) (D: Botulism causes no sensory deficits.) Source: Ch 0158, Clinical Diagnosis and Laboratory Confirmation"
+  },
+  {
+   "q": "A man with foodborne botulism already has ptosis, facial palsy and bilateral arm weakness when equine botulinum antitoxin is given. What effect should the team expect from the antitoxin?",
+   "options": [
+    "It prevents further progression of paralysis but does not reverse existing paralysis",
+    "It reverses existing paralysis within hours",
+    "It works only if given within 6 hours of symptom onset",
+    "It removes the need for ICU monitoring",
+    "It reverses autonomic dysfunction but not motor weakness"
+   ],
+   "answer": 0,
+   "explain": "Antitoxin prevents progression of paralysis but does not reverse existing paralysis, which lasts weeks to months until nerve endings regenerate. (B: Existing paralysis is not reversed.) (C: Mortality benefit is greatest within 48 h; there is no 6-h cutoff.) (D: Meticulous monitoring and supportive care remain essential.) (E: Antitoxin does not reverse existing deficits of any kind.) Source: Ch 0158, Treatment"
+  },
+  {
+   "q": "Several people who ate potato salad at a church potluck are being evaluated for botulism. What is usually the first neurologic manifestation of botulism?",
+   "options": [
+    "Proximal leg weakness",
+    "Respiratory failure",
+    "Ptosis",
+    "Distal hand weakness",
+    "Paresthesias of the feet"
+   ],
+   "answer": 2,
+   "explain": "In all forms of botulism, the first neurologic manifestation usually is ptosis. (A: Limb weakness follows cranial nerve palsies.) (B: Respiratory failure is a later or complicating event.) (D: Proximal muscles are affected before distal.) (E: Paresthesias are reported only in some patients and are unexplained by toxin activity.) Source: Ch 0158, Clinical Manifestations"
+  },
+  {
+   "q": "Which form of botulism is the most common in the United States?",
+   "options": [
+    "Foodborne botulism",
+    "Wound botulism",
+    "Adult intestinal colonization",
+    "Infant botulism",
+    "Iatrogenic botulism"
+   ],
+   "answer": 3,
+   "explain": "Infant botulism is the most common form in the US (2172 cases, 2001–2019). (A: Foodborne is third most common in the US.) (B: Wound botulism is second most common.) (C: Fewer than 30 cases of adult intestinal colonization have been reported worldwide.) (E: Iatrogenic botulism is rare.) Source: Ch 0158, Epidemiology"
+  },
+  {
+   "q": "A woman hospitalized 1 day ago with foodborne botulism has dysarthria and dysphagia but normal limb strength. She lies still with an expressionless face and appears calm. What is the best management?",
+   "options": [
+    "Discharge her, because the absence of limb weakness indicates mild disease",
+    "Frequently monitor vital capacity and intubate immediately if needed",
+    "Reassure the team, because her calm appearance excludes respiratory distress",
+    "Delay ICU admission until the laboratory confirms botulism",
+    "Perform an edrophonium (Tensilon) test to decide on admission"
+   ],
+   "answer": 1,
+   "explain": "Respiratory compromise often occurs early, even without limb weakness (42% of those with respiratory symptoms at admission had none). Vital capacity should be monitored frequently and ventilation started immediately if needed. (A: Absence of limb weakness does not exclude respiratory failure.) (C: Expressionless, immobile patients look placid, which masks respiratory distress.) (D: Management should not wait for laboratory confirmation.) (E: The Tensilon test does not guide botulism management.) Source: Ch 0158, Clinical Manifestations; Treatment"
+  },
+  {
+   "q": "A family plans to make homemade garlic-infused olive oil. What advice best prevents foodborne botulism?",
+   "options": [
+    "Store it at room temperature in a tightly sealed jar",
+    "Refrigerate it and use it within 1 month",
+    "Have family members receive the botulinum toxoid vaccine",
+    "Take prophylactic botulinum antitoxin before eating it",
+    "Refrigerate it and discard any oil not used after 4 days"
+   ],
+   "answer": 4,
+   "explain": "Homemade oils infused with garlic or herbs should be refrigerated and discarded if not used after 4 days. (A: Room-temperature storage allows spore germination and toxin production.) (B: The recommended limit is 4 days, not 1 month.) (C: No vaccine is licensed for botulism.) (D: There is no prophylactic treatment for botulism.) Source: Ch 0158, Prevention"
+  },
+  {
+   "q": "What is the gold standard test for identifying and serotyping botulinum toxin in clinical or food specimens?",
+   "options": [
+    "Mouse bioassay",
+    "Real-time PCR for bont genes",
+    "Immune-based antigen assay",
+    "Blood culture",
+    "CSF analysis"
+   ],
+   "answer": 0,
+   "explain": "The mouse bioassay is the gold standard for identification and serotyping of BoNT. (B: PCR is a screening method; positive results must be confirmed.) (C: Immunoassays detect antigen, which may not be active toxin.) (D: Diagnosis rests on toxin in serum or stool, or organism from stool or wound.) (E: CSF is usually normal and does not confirm botulism.) Source: Ch 0158, Clinical Diagnosis and Laboratory Confirmation"
+  },
+  {
+   "q": "A dinner guest ate the same home-canned vegetables as a patient now hospitalized with botulism. The guest has no symptoms and a normal neurologic examination. What is the most appropriate management?",
+   "options": [
+    "Give equine botulinum antitoxin prophylactically now",
+    "Give the botulinum toxoid vaccine",
+    "Have a physician observe the guest closely and give antitoxin immediately if symptoms appear",
+    "Give BabyBIG",
+    "Reassure and discharge without follow-up"
+   ],
+   "answer": 2,
+   "explain": "There is no prophylactic treatment. Exposed persons should be evaluated and observed carefully, and treated with antitoxin immediately if symptoms appear. (A: Antitoxin is not given prophylactically.) (B: No vaccine is licensed.) (D: BabyBIG is for infant botulism.) (E: Exposed persons need careful observation.) Source: Ch 0158, Treatment"
+  },
+  {
+   "q": "In a botulism outbreak, patients have rapid progression, frequent need for mechanical ventilation and paralysis that lasts longer than usual. Which toxin serotype is most likely?",
+   "options": [
+    "Type B",
+    "Type A",
+    "Type E",
+    "Type F",
+    "Type G"
+   ],
+   "answer": 1,
+   "explain": "Type A is associated with more rapid progression, more respiratory compromise and ventilation, and longer paralysis. (A: Type B causes a milder, shorter syndrome.) (C: Type E is linked to a shorter incubation period.) (D: Type F progresses rapidly but recovers faster.) (E: Type G is not among the serotypes that cause human disease.) Source: Ch 0158, Clinical Manifestations"
+  },
+  {
+   "q": "Two members of the same household develop bilateral cranial nerve palsies and descending flaccid paralysis on the same day. Both are alert and afebrile. Which feature of this presentation most strongly favors botulism over its main alternatives?",
+   "options": [
+    "Paralysis that ascends from the legs",
+    "High fever at presentation",
+    "Decreased sensation in the feet",
+    "Two people affected at the same time",
+    "Elevated CSF protein"
+   ],
+   "answer": 3,
+   "explain": "Two or more patients with bilateral cranial palsies and descending flaccid paralysis is almost pathognomonic, because the other illnesses in the differential usually occur as sporadic cases (though large GBS outbreaks of unknown cause have been reported from Peru). (A: Ascending paralysis suggests GBS.) (B: Botulism patients are afebrile (99%).) (C: Botulism causes no sensory deficits.) (E: Elevated CSF protein suggests GBS.) Source: Ch 0158, Clinical Diagnosis and Laboratory Confirmation"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0160-meningococcal-infections",
+ "name": "Meningococcal Infections (Harrison Ch 160)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 160: Meningococcal Infections.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "N. meningitidis microbiology?",
+   "back": "Gram-negative aerobic diplococcus; humans only; oxidase/catalase +; ferments glucose and maltose"
+  },
+  {
+   "front": "Six capsular groups causing most invasive disease?",
+   "back": "A, B, C, X, Y, W"
+  },
+  {
+   "front": "Capsular group causing epidemics in the African meningitis belt?",
+   "back": "Group A (also W and X)"
+  },
+  {
+   "front": "Capsular group with hyperendemic outbreaks from single clones?",
+   "back": "Group B"
+  },
+  {
+   "front": "Capsular group linked to Hajj outbreaks and mass gatherings?",
+   "back": "Group W (ST11 clone)"
+  },
+  {
+   "front": "Predominant group in U.S. children <5 years?",
+   "back": "Group B (C, W, Y dominate in adolescents and adults)"
+  },
+  {
+   "front": "Two age peaks of meningococcal disease?",
+   "back": "First year of life (highest); 15–25 years"
+  },
+  {
+   "front": "Best-documented genetic risk factor?",
+   "back": "Complement deficiency (C5–9, properdin, factor D) or complement inhibitors (eculizumab): up to 600× risk, recurrent attacks"
+  },
+  {
+   "front": "Recurrent meningococcal disease (esp. non-B group): test?",
+   "back": "Total hemolytic complement activity"
+  },
+  {
+   "front": "Complement deficiency frequency: all cases vs uncommon groups?",
+   "back": "0.3% overall; 7–20% with W, X, Y, Z, E"
+  },
+  {
+   "front": "Risk to household/kissing contacts?",
+   "back": "Up to 1000× background; secondary case after up to 3% of sporadic cases"
+  },
+  {
+   "front": "Exposures that raise acquisition risk?",
+   "back": "Crowding (dorms, military, refugee camps, Hajj), bars/nightclubs, kissing"
+  },
+  {
+   "front": "Most important nasopharyngeal-damage risk factor?",
+   "back": "Tobacco smoking (OR 4.1) and passive smoke; also recent viral URI"
+  },
+  {
+   "front": "Key meningococcal virulence factor?",
+   "back": "Polysaccharide capsule (resists phagocytosis)"
+  },
+  {
+   "front": "Endotoxin signaling in meningococcemia?",
+   "back": "LPS binds CD14 + TLR4 → cytokine cascade; severity tracks endotoxin level"
+  },
+  {
+   "front": "Central pathologic process in meningococcemia?",
+   "back": "Endothelial injury: capillary leak, thrombosis, loss of vascular tone, myocardial dysfunction"
+  },
+  {
+   "front": "Mechanism of purpura fulminans?",
+   "back": "Tissue factor up; protein C/S, antithrombin, thrombomodulin down; fibrinolysis blocked by PAI-1"
+  },
+  {
+   "front": "Causes of shock in meningococcal septicemia?",
+   "back": "Hypovolemia from capillary leak + myocardial depression"
+  },
+  {
+   "front": "Frequency of nonblanching rash?",
+   "back": "Present in >80%, but often absent early"
+  },
+  {
+   "front": "Early meningococcal rash appearance?",
+   "back": "Often blanching (macular/urticarial) and viral-looking, becoming petechial/purpuric over hours"
+  },
+  {
+   "front": "Fever + petechiae in children: chance of meningococcal disease?",
+   "back": "<10% (most are viral)"
+  },
+  {
+   "front": "Non-meningococcal causes of petechial/purpuric rash?",
+   "back": "Enteroviruses, influenza, EBV, CMV, parvovirus, ITP, HSP, protein C/S deficiency, other bacterial sepsis"
+  },
+  {
+   "front": "Meningococcal meningitis in infants?",
+   "back": "Fever, irritability, bulging fontanelle; neck stiffness and photophobia often absent"
+  },
+  {
+   "front": "Usual cause of death in meningitis without septicemia?",
+   "back": "Raised ICP (reduced consciousness, relative bradycardia + hypertension, pupil changes)"
+  },
+  {
+   "front": "Early warning signs of meningococcal septicemia?",
+   "back": "Limb pain, pallor/mottling, cold hands and feet"
+  },
+  {
+   "front": "Hypotension in pediatric meningococcal shock?",
+   "back": "Late sign; children present with compensated shock (tachycardia, poor perfusion, normal BP)"
+  },
+  {
+   "front": "Poor prognostic features in meningococcal disease?",
+   "back": "Shock, coma, no meningism, T <38°C, leukopenia, thrombocytopenia, DIC, acidosis, low ESR/CRP"
+  },
+  {
+   "front": "Chronic meningococcemia?",
+   "back": "Recurrent fever, petechiae, arthritis, splenomegaly; bacteremia clears and recurs without treatment"
+  },
+  {
+   "front": "Postmeningococcal reactive disease?",
+   "back": "Immune complex rash, arthritis, iritis, serositis ~4–10 days after onset; NSAIDs, not more antibiotics"
+  },
+  {
+   "front": "Blood culture yield and medium to avoid?",
+   "back": "Up to 75%; avoid sodium polyanethol sulfonate"
+  },
+  {
+   "front": "Test after pre-hospital antibiotics?",
+   "back": "Whole-blood PCR (>40% more yield; positive for days after antibiotics)"
+  },
+  {
+   "front": "CSF Gram stain and culture sensitivity?",
+   "back": "Gram stain up to 80%; culture 90%"
+  },
+  {
+   "front": "Contraindications to LP in suspected meningococcal disease?",
+   "back": "Raised ICP, uncorrected shock, coagulopathy/thrombocytopenia, respiratory failure, local infection, seizures"
+  },
+  {
+   "front": "LP in meningococcal septicemia?",
+   "back": "Avoid: positioning may compromise circulation in shock"
+  },
+  {
+   "front": "Does a normal head CT exclude raised ICP?",
+   "back": "No; LP decision is clinical"
+  },
+  {
+   "front": "Leading cause of death in meningococcal disease?",
+   "back": "Hypovolemic shock (raised ICP occasionally)"
+  },
+  {
+   "front": "Shock persisting after 40 mL/kg fluid?",
+   "back": "High pulmonary edema risk: elective intubation"
+  },
+  {
+   "front": "Empiric antibiotic for suspected meningococcal disease?",
+   "back": "Third-generation cephalosporin (ceftriaxone or cefotaxime)"
+  },
+  {
+   "front": "When is penicillin appropriate?",
+   "back": "Once susceptibility is known"
+  },
+  {
+   "front": "Treatment duration for meningitis/septicemia?",
+   "back": "7 days conventional (3–5 days may suffice)"
+  },
+  {
+   "front": "Glucocorticoids in meningococcal disease?",
+   "back": "Meningitis: controversial (give before diagnosis confirmed); septicemia: only replacement dose for refractory shock"
+  },
+  {
+   "front": "Most common complication?",
+   "back": "Skin scarring after purpuric necrosis (10%)"
+  },
+  {
+   "front": "Amputation in meningococcal disease?",
+   "back": "1–2% of survivors; delay until demarcation (unless local infection)"
+  },
+  {
+   "front": "Why no group B polysaccharide vaccine?",
+   "back": "Its α-2,8-NANA is on fetal neural cells: seen as self"
+  },
+  {
+   "front": "Polysaccharide vs conjugate vaccine immunology?",
+   "back": "Polysaccharide: T-independent, no memory, poor <2 y, booster hyporesponsiveness; conjugate: T-dependent, memory"
+  },
+  {
+   "front": "ACIP MenACWY schedule?",
+   "back": "Age 11–12 with booster at 16; high-risk 2 months–55 years"
+  },
+  {
+   "front": "MenB vaccines in the U.S.?",
+   "back": "Ages 10–25 by shared decision-making (not routine); high-risk: 4CMenB 2 doses or MenB-fHBP 3 doses"
+  },
+  {
+   "front": "Who receives chemoprophylaxis?",
+   "back": "Household/intimate contacts and HCWs exposed to respiratory secretions; all at once, ASAP"
+  },
+  {
+   "front": "Chemoprophylaxis agents?",
+   "back": "Ceftriaxone single dose (97%; all ages and pregnancy); ciprofloxacin/ofloxacin (not in pregnancy); rifampin (fails 15–20%, 4 doses)"
+  },
+  {
+   "front": "Index patient treated with penicillin?",
+   "back": "Give a carriage-eradicating agent at the end of treatment"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 24-year-old man has his second episode of invasive meningococcal disease in 3 years; this time the isolate is capsular group Y. He is otherwise well. Which test should be done to look for an underlying predisposition?",
+   "options": [
+    "Serum immunoglobulin levels",
+    "Total hemolytic complement activity",
+    "HIV antigen/antibody test",
+    "Abdominal ultrasound for spleen size",
+    "Neutrophil oxidative burst test"
+   ],
+   "answer": 1,
+   "explain": "Recurrent meningococcal disease, particularly with non-B capsular groups, should prompt measurement of total hemolytic complement activity. Terminal complement (C5–9), properdin or factor D deficiency raises risk up to 600-fold, and 7–20% of patients with group W, X, Y, Z or E disease have a complement deficiency. (A: Hypogammaglobulinemia has only limited evidence of increased risk.) (C: HIV has only limited evidence; complement deficiency is the best-documented association.) (D: Hyposplenism has only limited evidence.) (E: Neutrophil function is not the recommended assessment.) Source: Ch 0160, Factors Associated with Disease Risk and Susceptibility"
+  },
+  {
+   "q": "A woman who is 28 weeks pregnant shares a household with her husband, who was admitted yesterday with meningococcal meningitis. She is well. Which is the most appropriate prophylaxis for her?",
+   "options": [
+    "Oral ciprofloxacin, single dose",
+    "No prophylaxis unless she develops symptoms",
+    "MenB vaccine alone, without antibiotics",
+    "Single-dose ceftriaxone injection",
+    "Oral penicillin for 7 days"
+   ],
+   "answer": 3,
+   "explain": "A single IM or IV dose of ceftriaxone is 97% effective in eradicating carriage and can be used at all ages and in pregnancy. (A: Ciprofloxacin and ofloxacin are not recommended in pregnancy.) (B: Household contacts have up to 1000-fold risk; prophylaxis should be given as soon as possible.) (C: Vaccination may be added to chemoprophylaxis, not substituted for it.) (E: Penicillin does not reliably clear colonization.) Source: Ch 0160, Management of Contacts"
+  },
+  {
+   "q": "A 19-year-old college student is admitted with meningococcal septicemia. Which of the following people should be offered antibiotic chemoprophylaxis?",
+   "options": [
+    "His girlfriend, whom he kissed the night before admission",
+    "The 120 students attending his lecture course",
+    "A ward nurse who gave him IV medications without exposure to respiratory secretions",
+    "All students and staff at the college",
+    "Co-workers at his part-time job in a store"
+   ],
+   "answer": 0,
+   "explain": "Prophylaxis is restricted to intimate and/or household (including kissing) contacts and to health care workers directly exposed to respiratory secretions. (B: Members of wider communities, such as schools or colleges, are usually not offered prophylaxis.) (C: Health care workers qualify only if directly exposed to respiratory secretions.) (D: Mass prophylaxis has limited supporting data and raises concerns about adverse events and resistance.) (E: Casual workplace contacts are not close contacts.) Source: Ch 0160, Management of Contacts"
+  },
+  {
+   "q": "A 15-year-old girl is recovering from meningococcal meningitis on day 6 of IV ceftriaxone; she had been afebrile for 3 days. She develops new fever, a maculopapular rash and a painful swollen knee. She looks well. What is the most appropriate management?",
+   "options": [
+    "Extend ceftriaxone to a 21-day course",
+    "Switch to vancomycin plus meropenem",
+    "Nonsteroidal anti-inflammatory drugs until spontaneous resolution",
+    "Repeat lumbar puncture to exclude relapse",
+    "High-dose IV methylprednisolone"
+   ],
+   "answer": 2,
+   "explain": "Postmeningococcal reactive disease is an immune-complex illness ~4–10 days after onset, with fever, rash, arthritis, iritis or serositis. It resolves spontaneously and is treated with NSAIDs. (A: Recognizing the syndrome avoids unnecessarily prolonged antibiotics.) (B: This is not treatment failure or relapse.) (D: The features resolve without sequelae; the new fever and arthritis do not indicate relapse.) (E: NSAIDs are the treatment described.) Source: Ch 0160, Postmeningococcal Reactive Disease"
+  },
+  {
+   "q": "A 4-year-old boy has had fever and vomiting for 8 hours and now has a spreading purpuric rash, cold hands and feet, heart rate 170/min, capillary refill 5 s and normal blood pressure. What is the most appropriate immediate management?",
+   "options": [
+    "Lumbar puncture before antibiotics to secure the diagnosis",
+    "CT of the head, then lumbar puncture, then antibiotics",
+    "Observe until blood culture results are available",
+    "Lumbar puncture, then IV penicillin",
+    "Fluid resuscitation and IV ceftriaxone, deferring lumbar puncture"
+   ],
+   "answer": 4,
+   "explain": "This is meningococcal septicemia with compensated shock (tachycardia, poor perfusion, normal BP; hypotension is a late sign in children). Uncorrected shock is a contraindication to LP, which should generally be avoided in septicemia. Treat with fluids and an empiric third-generation cephalosporin. (A: Positioning for LP may critically compromise circulation in hypovolemic shock.) (B: A normal CT does not exclude raised ICP, and delaying antibiotics worsens outcome.) (C: The disease can progress to death within hours.) (D: LP is contraindicated, and empiric therapy is a third-generation cephalosporin to cover penicillin-resistant bacteria.) Source: Ch 0160, Diagnosis; Treatment"
+  },
+  {
+   "q": "A 7-year-old girl with meningococcal septicemia remains tachycardic with poor peripheral perfusion after 40 mL/kg of fluid resuscitation. What is the most appropriate next step?",
+   "options": [
+    "A further 40 mL/kg bolus without airway intervention",
+    "Elective endotracheal intubation",
+    "Activated protein C infusion",
+    "High-dose dexamethasone",
+    "Anti-endotoxin monoclonal antibody (HA1A)"
+   ],
+   "answer": 1,
+   "explain": "If shock persists after volume resuscitation at 40 mL/kg, the risk of pulmonary edema is high, and elective intubation is recommended to improve oxygenation and reduce the work of breathing. (A: Further fluid without airway protection risks pulmonary edema and respiratory failure.) (C: Activated protein C showed no benefit in pediatric sepsis and risked bleeding.) (D: Therapeutic-dose glucocorticoids are not recommended in meningococcal septicemia.) (E: HA1A failed to show benefit.) Source: Ch 0160, Treatment: Meningococcal Infections"
+  },
+  {
+   "q": "Among children presenting with fever and a petechial rash, what proportion are found to have meningococcal disease?",
+   "options": [
+    "<10%",
+    "~25%",
+    "~50%",
+    "~75%",
+    ">90%"
+   ],
+   "answer": 0,
+   "explain": "Fewer than 10% of children (and in some settings <1% of patients) with fever and petechial rash have meningococcal disease; most have a viral infection. (B: Overestimates the proportion.) (C: Overestimates the proportion.) (D: Overestimates the proportion.) (E: Overestimates the proportion.) Source: Ch 0160, Rash"
+  },
+  {
+   "q": "What is the most common complication in survivors of meningococcal disease?",
+   "options": [
+    "Sensorineural hearing loss",
+    "Limb amputation",
+    "Permanent renal failure requiring dialysis",
+    "Scarring after necrosis of purpuric skin lesions",
+    "Epilepsy"
+   ],
+   "answer": 3,
+   "explain": "Scarring after necrosis of purpuric skin lesions (10% of cases) is the most common complication, sometimes needing skin grafts. (A: Hearing loss affects ~5%.) (B: Amputation is needed in 1–2% of survivors.) (C: Prerenal failure is common in shock, but permanent renal replacement is rarely needed.) (E: Neurologic complications occur in ~7%, fewer than skin scarring.) Source: Ch 0160, Complications"
+  },
+  {
+   "q": "Why is there no plain polysaccharide vaccine against capsular group B *N. meningitidis*?",
+   "options": [
+    "The group B capsule is too small to be recognized by B cells",
+    "Group B strains do not express a capsule",
+    "Its α-2,8-N-acetylneuraminic acid is expressed on fetal neural cells, so it is seen as \"self\"",
+    "Outer-membrane vesicles are more immunogenic than any capsule",
+    "Group B rarely causes invasive disease"
+   ],
+   "answer": 2,
+   "explain": "The group B capsule (α-2,8-N-acetylneuraminic acid) is expressed on fetal neural cells, so it is perceived as \"self\" and is not immunogenic. Group B vaccines are therefore based on subcapsular proteins. (A: Size is not the reason given.) (B: Group B strains are encapsulated; the capsule defines the group.) (D: OMV vaccines are strain-specific; they were developed because the capsule is not immunogenic.) (E: Group B is a major cause of disease, especially in infants.) Source: Ch 0160, Polysaccharide Vaccines"
+  },
+  {
+   "q": "Unlike plain polysaccharide vaccines, meningococcal conjugate vaccines protect infants and produce true booster responses. What is the mechanism?",
+   "options": [
+    "The polysaccharide cross-links B-cell receptors more strongly",
+    "Carrier-protein peptides are presented to T cells, giving a T cell–dependent response with memory B cells",
+    "The vaccine contains LPS, which acts as an adjuvant",
+    "They act mainly through splenic marginal-zone B cells",
+    "They induce antibodies against the meningococcal IgA1 protease"
+   ],
+   "answer": 1,
+   "explain": "Polysaccharide-specific B cells process the carrier protein and present its peptides to T cells on MHC class II. The T cell–dependent response produces memory B cells and booster responses, and overcomes polysaccharide-induced hyporesponsiveness. (A: BCR cross-linking is the T cell–independent mechanism of plain polysaccharides, which produces no memory.) (C: The conjugate contains a carrier protein, not LPS.) (D: Immature marginal-zone B cells explain why plain polysaccharides fail in infants.) (E: IgA1 protease is not a vaccine antigen.) Source: Ch 0160, Conjugate Vaccines"
+  },
+  {
+   "q": "A 17-year-old was given parenteral antibiotics by his family doctor for suspected meningococcal septicemia before transfer to hospital. Blood cultures taken in the emergency department are negative. Which test is most likely to confirm the diagnosis?",
+   "options": [
+    "CSF latex agglutination antigen test",
+    "Throat swab culture",
+    "Culture of a skin lesion scraping",
+    "Urinary antigen test",
+    "Real-time PCR of whole blood"
+   ],
+   "answer": 4,
+   "explain": "Pre-hospital antibiotics make most cases culture-negative. Whole-blood real-time PCR increases diagnostic yield by >40% and can remain positive for several days after antibiotics. (A: CSF latex agglutination is insensitive and should be replaced by molecular testing.) (B: Meningococci are normal nasopharyngeal flora, so a throat swab has limited diagnostic value.) (C: Skin lesion culture adds little to blood culture plus PCR.) (D: Urinary antigen testing is insensitive.) Source: Ch 0160, Diagnosis"
+  },
+  {
+   "q": "A healthy 16-year-old received a quadrivalent meningococcal conjugate vaccine (MenACWY) at age 11. According to ACIP, which meningococcal vaccine should be given now?",
+   "options": [
+    "A booster dose of MenACWY conjugate vaccine",
+    "No further meningococcal vaccine",
+    "A plain quadrivalent polysaccharide vaccine",
+    "A mandatory routine 3-dose 4CMenB series",
+    "Monovalent group A conjugate vaccine"
+   ],
+   "answer": 0,
+   "explain": "ACIP recommends MenACWY conjugate vaccine at 11–12 years with a booster at 16 years. (B: The booster at 16 is recommended because protection wanes.) (C: Plain polysaccharides have been superseded and boosters induce hyporesponsiveness.) (D: MenB vaccines are not routine in the United States; use is by shared decision-making (or for high-risk persons).) (E: Monovalent MenA was used in the African meningitis belt.) Source: Ch 0160, Conjugate Vaccines; Vaccines Based on Subcapsular Antigens"
+  },
+  {
+   "q": "A 30-year-old woman with meningococcal meningitis due to a penicillin-susceptible isolate is completing a 7-day course of IV benzylpenicillin. What else should be done before discharge?",
+   "options": [
+    "Nothing further; the course is complete",
+    "Repeat blood cultures to confirm clearance",
+    "Extend penicillin to 14 days",
+    "Give an agent that eradicates nasopharyngeal carriage",
+    "Take a throat swab and treat only if meningococci are grown"
+   ],
+   "answer": 3,
+   "explain": "If the index patient is treated with an antibiotic that does not reliably clear colonization (e.g., penicillin), a prophylactic agent should be given at the end of treatment to prevent relapse or onward transmission. (A: Penicillin may leave nasopharyngeal carriage.) (B: Cultures usually become sterile within 24 h; bloodstream clearance is not the issue.) (C: Longer penicillin does not address carriage; 7 days is the conventional course.) (E: Throat swab results do not guide this; the agent is given routinely.) Source: Ch 0160, Management of Contacts"
+  },
+  {
+   "q": "A 10-year-old boy is admitted with meningococcal septicemia. Which finding is associated with a poorer outcome?",
+   "options": [
+    "Marked neck stiffness",
+    "A high C-reactive protein level",
+    "Leukopenia",
+    "Temperature of 39.5°C",
+    "A rash that blanches on pressure"
+   ],
+   "answer": 2,
+   "explain": "Leukopenia predicts poor outcome, as do shock, coma, thrombocytopenia, absence of meningism, temperature <38°C and low ESR or CRP. (A: Absence of meningism, not its presence, predicts poor outcome.) (B: A low CRP is the poor prognostic sign.) (D: A relatively low temperature (<38°C) is associated with poor outcome.) (E: A blanching rash is not a listed poor prognostic factor.) Source: Ch 0160, Septicemia; Prognosis"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0161-gonococcal-infections",
+ "name": "Gonococcal Infections (Harrison Ch 161)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 161: Gonococcal Infections.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "Neisseria gonorrhoeae: Gram stain morphology?",
+   "back": "Gram-negative monococci and diplococci (intracellular in PMNs on smear)"
+  },
+  {
+   "front": "Sugar that distinguishes gonococci from meningococci?",
+   "back": "Gonococci use glucose but not maltose"
+  },
+  {
+   "front": "Gonorrhea age groups with the highest US rates?",
+   "back": "Women 15–24 and men 20–29 (>70% of cases)"
+  },
+  {
+   "front": "More efficient direction of gonorrhea transmission?",
+   "back": "Male → female (~50–80% per unprotected encounter)"
+  },
+  {
+   "front": "Why contact tracing matters in gonorrhea?",
+   "back": "Many infected people are asymptomatic and keep transmitting; core-group high-frequency transmitters sustain spread"
+  },
+  {
+   "front": "Porin serotype linked to DGI and its traits?",
+   "back": "PorB.1A: serum resistant, little local inflammation → often asymptomatic genital infection"
+  },
+  {
+   "front": "Why antibodies to Rmp (protein III) promote reinfection?",
+   "back": "They block bactericidal antibodies to porin and LOS"
+  },
+  {
+   "front": "Host deficiency predisposing to recurrent neisserial bacteremia?",
+   "back": "Terminal complement C5–C9 (membrane attack complex) deficiency"
+  },
+  {
+   "front": "Drug associated with DGI?",
+   "back": "Eculizumab (C5-blocking antibody)"
+  },
+  {
+   "front": "Antibiotics no longer reliable for gonorrhea?",
+   "back": "Penicillin, ampicillin, tetracycline; quinolones not first-line"
+  },
+  {
+   "front": "Mechanism of gonococcal quinolone resistance?",
+   "back": "DNA gyrase and topoisomerase IV alterations"
+  },
+  {
+   "front": "Principal determinant of gonococcal cephalosporin resistance?",
+   "back": "penA mutation → altered PBP2 (plus mtrR efflux, penB reduced influx)"
+  },
+  {
+   "front": "Why cefixime was removed as first-line?",
+   "back": "Rising MICs and poor levels, especially in the pharynx"
+  },
+  {
+   "front": "Incubation period of gonococcal urethritis in men?",
+   "back": "2–7 days"
+  },
+  {
+   "front": "Gonococcal urethritis symptoms in men?",
+   "back": "Dysuria and purulent discharge, usually without frequency or urgency"
+  },
+  {
+   "front": "Gonococcal vs chlamydial urethritis clinically?",
+   "back": "Gonococcal usually more severe, but often impossible to tell apart clinically"
+  },
+  {
+   "front": "Proportion of infected women who are symptomatic?",
+   "back": "About half"
+  },
+  {
+   "front": "Cervicitis with friable ectopy and swab-induced bleeding suggests?",
+   "back": "Chlamydia (more than gonorrhea)"
+  },
+  {
+   "front": "Gonococcal cervicitis with dyspareunia or lower abdominal pain?",
+   "back": "Consider and treat pelvic inflammatory disease"
+  },
+  {
+   "front": "Who gets gonococcal vaginitis?",
+   "back": "Anestrogenic women: prepubertal girls, postmenopausal women"
+  },
+  {
+   "front": "Pharyngeal gonorrhea features?",
+   "back": "Usually asymptomatic, coexists with genital infection, acquired by fellatio, rarely transmitted"
+  },
+  {
+   "front": "Adult gonococcal conjunctivitis: source and danger?",
+   "back": "Autoinoculation from genital site; corneal ulceration and perforation"
+  },
+  {
+   "front": "Gonorrhea in pregnancy: when is PID risk highest?",
+   "back": "First trimester"
+  },
+  {
+   "front": "Ophthalmia neonatorum onset?",
+   "back": "2–5 days after birth"
+  },
+  {
+   "front": "Role of erythromycin eye ointment at birth?",
+   "back": "Prevents ophthalmia neonatorum but does not treat it (treatment is systemic)"
+  },
+  {
+   "front": "Most common systemic gonococcal infection in newborns?",
+   "back": "Septic arthritis (onset 3–21 days, often polyarticular)"
+  },
+  {
+   "front": "Gonococcal infection in a child beyond the neonatal period implies?",
+   "back": "Possible sexual abuse; also evaluate for chlamydia, syphilis, HIV"
+  },
+  {
+   "front": "Most common gonococcal manifestation in children beyond infancy?",
+   "back": "Vulvovaginitis"
+  },
+  {
+   "front": "DGI bacteremic stage triad?",
+   "back": "Polyarthralgia + tenosynovitis + skin lesions (with fever, chills)"
+  },
+  {
+   "front": "DGI skin lesions?",
+   "back": "Papules and pustules with hemorrhagic component, 5–40 on extremities (~75%)"
+  },
+  {
+   "front": "DGI joint-localized stage?",
+   "back": "Suppurative arthritis of 1–2 joints: knees > wrists > ankles > elbows"
+  },
+  {
+   "front": "DGI vs reactive arthritis joint pattern?",
+   "back": "DGI spares the axial skeleton; reactive arthritis involves spine/SI, hips and feet more"
+  },
+  {
+   "front": "After more than one DGI episode?",
+   "back": "Screen total hemolytic complement activity"
+  },
+  {
+   "front": "Sensitivity of Gram stain for gonorrhea: men vs women?",
+   "back": "Highly sensitive in symptomatic male urethritis; only ~50% for cervicitis"
+  },
+  {
+   "front": "Why no presumptive diagnosis from a pharyngeal Gram stain?",
+   "back": "Commensal Neisseria colonize the pharynx"
+  },
+  {
+   "front": "Selective culture medium for gonococci?",
+   "back": "Modified Thayer-Martin"
+  },
+  {
+   "front": "NAAT advantages and main drawback?",
+   "back": "More sensitive than culture, urine and self-collected vaginal swabs OK; no isolate for susceptibility testing"
+  },
+  {
+   "front": "Gonorrhea screening in MSM?",
+   "back": "NAAT of rectum and pharynx; urine alone misses most cases"
+  },
+  {
+   "front": "Preferred gonococcal test in children?",
+   "back": "Standardized culture (legal implications); no cervical specimens in prepubertal girls"
+  },
+  {
+   "front": "Culture of synovial fluid in suspected DGI?",
+   "back": "Blood culture broth and chocolate agar (not selective medium); rarely positive in both blood and joint"
+  },
+  {
+   "front": "First-line treatment of uncomplicated gonorrhea (CDC 2021)?",
+   "back": "Ceftriaxone 500 mg IM single dose (+ doxycycline 100 mg bid × 7 d if chlamydia not excluded)"
+  },
+  {
+   "front": "Alternative if ceftriaxone unavailable?",
+   "back": "Gentamicin 240 mg IM + azithromycin 2 g PO (or cefixime 800 mg PO)"
+  },
+  {
+   "front": "Most reliable drug for pharyngeal gonorrhea?",
+   "back": "Ceftriaxone (spectinomycin and gentamicin less effective)"
+  },
+  {
+   "front": "Test of cure for gonorrhea: who and when?",
+   "back": "Pharyngeal infection, 7–14 days after treatment; not needed for genital/rectal"
+  },
+  {
+   "front": "Retesting after treatment for gonorrhea?",
+   "back": "Retest everyone 3 months after treatment"
+  },
+  {
+   "front": "Gonococcal conjunctivitis in adults: treatment?",
+   "back": "Ceftriaxone 1 g IM single dose + saline lavage; slit-lamp exam"
+  },
+  {
+   "front": "DGI initial treatment and duration of parenteral therapy?",
+   "back": "Ceftriaxone 1 g IM/IV q24h until 24–48 h after improvement, then oral (e.g., cefixime) if susceptible"
+  },
+  {
+   "front": "Gonococcal meningitis vs endocarditis duration?",
+   "back": "Ceftriaxone 1–2 g IV: 10–14 days meningitis, ≥4 weeks endocarditis"
+  },
+  {
+   "front": "Which sex partners to treat?",
+   "back": "All partners within 60 days before symptoms or diagnosis (else the most recent partner), for gonorrhea and chlamydia"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 24-year-old man has had dysuria and a purulent urethral discharge for 2 days. Gram stain of the discharge shows neutrophils with gram-negative intracellular diplococci. NAAT for Chlamydia trachomatis is pending. What is the recommended treatment?",
+   "options": [
+    "Ciprofloxacin orally, single dose",
+    "Cefixime 400 mg orally twice daily for 7 days",
+    "Ceftriaxone 500 mg IM single dose plus doxycycline 100 mg orally twice daily for 7 days",
+    "Azithromycin 1 g orally, single dose",
+    "Penicillin G benzathine IM, single dose"
+   ],
+   "answer": 2,
+   "explain": "Ceftriaxone 500 mg IM as a single dose is first-line for uncomplicated gonorrhea. Doxycycline 100 mg twice daily for 7 days is added if chlamydial infection can't be excluded. (A: Quinolones are no longer recommended first-line because of widespread resistance.) (B: Cefixime 400 mg bid is the DGI continuation regimen; cefixime was removed as first-line for uncomplicated gonorrhea.) (D: Azithromycin is no longer part of the first-line regimen.) (E: Penicillin is no longer reliable and should not be used.) Source: Ch 0161, Treatment: Gonococcal Infections"
+  },
+  {
+   "q": "A 27-year-old woman is admitted with fever, migratory polyarthralgia, wrist tenosynovitis and hemorrhagic pustules on her fingers. Blood cultures grow Neisseria gonorrhoeae. She was treated for the same syndrome 2 years ago. What additional test is indicated?",
+   "options": [
+    "Total hemolytic complement activity",
+    "Serum immunoglobulin levels",
+    "HLA-B27 typing",
+    "Transesophageal echocardiography",
+    "Neutrophil oxidative burst testing"
+   ],
+   "answer": 0,
+   "explain": "Deficiency of terminal complement components (C5–C9) predisposes to neisserial bacteremia. Anyone with more than one episode of DGI should be screened with total hemolytic complement activity. (B: Humoral immunoglobulin deficiency is not the defect the chapter links to recurrent DGI.) (C: HLA-B27 relates to reactive arthritis, not recurrent gonococcal bacteremia.) (D: Endocarditis is rare; recurrence itself calls for complement testing.) (E: Not the evaluation recommended after recurrent DGI.) Source: Ch 0161, Disseminated gonococcal infection"
+  },
+  {
+   "q": "A 22-year-old woman is treated with ceftriaxone 500 mg IM for gonorrhea detected by NAAT at the cervix and pharynx. When should she have a test of cure?",
+   "options": [
+    "No test of cure is needed for any site",
+    "3–5 days after treatment, from the cervix",
+    "6 months after treatment, from the cervix",
+    "7–14 days after treatment, from the pharynx",
+    "Only if she becomes pregnant"
+   ],
+   "answer": 3,
+   "explain": "Pharyngeal infection needs a test of cure 7–14 days after treatment, whatever the regimen. Uncomplicated genital or rectal infection treated with ceftriaxone needs no test of cure. (A: True for genital or rectal sites only, not the pharynx.) (B: The early 3–5 day pharyngeal culture applies after spectinomycin.) (C: Retesting for reinfection is at 3 months, and it is not a test of cure.) (E: Pregnancy is not the trigger for test of cure.) Source: Ch 0161, Treatment: Gonococcal Infections"
+  },
+  {
+   "q": "A 3-day-old infant develops tense eyelid edema, chemosis and a thick purulent discharge from both eyes. He received 0.5% erythromycin ophthalmic ointment at birth. Gram stain shows gram-negative intracellular diplococci. What is the appropriate treatment?",
+   "options": [
+    "Repeat erythromycin ophthalmic ointment four times daily",
+    "Ceftriaxone 25–50 mg/kg IV single dose, not to exceed 125 mg",
+    "Silver nitrate 1% eye drops",
+    "Topical tetracycline ointment for 7 days",
+    "Observation, since prophylaxis was given"
+   ],
+   "answer": 1,
+   "explain": "Erythromycin ointment prevents ophthalmia neonatorum but does not treat it; treatment needs systemic antibiotics. Table 161-1: ceftriaxone 25–50 mg/kg IV single dose, not to exceed 125 mg. (A: Topical erythromycin is prophylactic only.) (C: Silver nitrate is a prophylactic agent and is no longer available in the US.) (D: Topical tetracycline is prophylactic, not treatment.) (E: Corneal ulceration can lead to blindness; treatment is urgent.) Source: Ch 0161, Gonorrhea in pregnant women, neonates, and children"
+  },
+  {
+   "q": "A 25-year-old woman has 3 days of fever, chills, pain in both wrists and the left knee, tenosynovitis over the dorsum of the hand, and about 10 small hemorrhagic pustules on her extremities. Her spine and sacroiliac joints are not involved. What is the most likely diagnosis?",
+   "options": [
+    "Reactive arthritis",
+    "Acute rheumatoid arthritis",
+    "Sarcoidosis",
+    "Erythema nodosum with arthritis",
+    "Disseminated gonococcal infection, bacteremic stage"
+   ],
+   "answer": 4,
+   "explain": "The bacteremic stage of DGI brings fever and chills, polyarthralgia (knees, elbows, distal joints) with tenosynovitis, and hemorrhagic papules or pustules (5–40, on the extremities). The axial skeleton is spared. (A: Reactive arthritis has a different joint distribution (more spine/SI, feet) and different skin and genital findings.) (B: Acute RA is in the differential but doesn't explain hemorrhagic pustules and tenosynovitis with fever.) (C: Sarcoidosis is in the differential but doesn't produce this pustular rash.) (D: Erythema nodosum causes nodules, not hemorrhagic pustules.) Source: Ch 0161, Disseminated gonococcal infection"
+  },
+  {
+   "q": "A 30-year-old man who has sex with men requests STI screening. He has receptive anal and oral sex and no symptoms. Which screening approach is most appropriate for gonorrhea?",
+   "options": [
+    "Urine NAAT alone",
+    "Urethral Gram stain",
+    "NAAT of rectal and pharyngeal specimens in addition to urine",
+    "Blood cultures",
+    "Pharyngeal Gram stain"
+   ],
+   "answer": 2,
+   "explain": "In MSM, the rectum and pharynx must be screened; urine alone misses the majority of cases. (A: Urine alone misses most infections in MSM.) (B: Urethral Gram stain is for symptomatic men with discharge.) (D: Blood cultures are for suspected DGI.) (E: Pharyngeal Gram stain is not diagnostic because commensal Neisseria are present.) Source: Ch 0161, Laboratory Diagnosis"
+  },
+  {
+   "q": "A 19-year-old woman is treated with ceftriaxone for uncomplicated cervical gonorrhea and her symptoms resolve. When should she be retested for gonorrhea?",
+   "options": [
+    "3 months after treatment",
+    "7 days after treatment",
+    "1 month after treatment",
+    "Only if symptoms recur",
+    "12 months after treatment"
+   ],
+   "answer": 0,
+   "explain": "Because reinfection within 6–12 months is common, anyone treated for gonorrhea should be retested 3 months after treatment. (B: A 7–14 day test of cure applies to pharyngeal infection.) (C: Not the recommended interval.) (D: Asymptomatic reinfection is common, so retesting is routine.) (E: Too late; reinfection often occurs within 6–12 months.) Source: Ch 0161, Treatment: Gonococcal Infections"
+  },
+  {
+   "q": "A 23-year-old man is diagnosed with gonococcal urethritis. His symptoms began 5 days ago. He had sex with one partner 3 weeks ago and with a different partner 4 months ago. Which partners should be evaluated and treated?",
+   "options": [
+    "Neither partner; only the index patient needs treatment",
+    "Only the partner from 4 months ago",
+    "Both partners",
+    "The partner from 3 weeks ago",
+    "Only partners who report symptoms"
+   ],
+   "answer": 3,
+   "explain": "Partners whose last contact was within 60 days before symptom onset or diagnosis should be evaluated and treated for gonorrhea and chlamydia. The partner from 4 months ago falls outside that window, and a more recent partner exists. (A: Partner treatment is essential to prevent reinfection and spread.) (B: Outside the 60-day window; the most-recent-partner rule applies only when all exposure was >60 days ago.) (C: Only the partner within 60 days qualifies.) (E: Many infected people are asymptomatic.) Source: Ch 0161, Prevention and Control"
+  },
+  {
+   "q": "A 6-year-old girl is brought in with purulent vaginal discharge and vulvar erythema. Gonococcal infection is suspected. Which diagnostic approach is preferred?",
+   "options": [
+    "Cervical swab NAAT",
+    "Standardized culture of vaginal, pharyngeal and anal specimens",
+    "Gram stain of the vaginal discharge alone",
+    "Urine NAAT alone",
+    "Serum antibody testing"
+   ],
+   "answer": 1,
+   "explain": "Because of legal implications, standardized culture is preferred in children. Culture the pharynx and anus, and the vagina in girls; cervical specimens are not recommended in prepubertal girls. (A: Cervical specimens are not recommended for prepubertal girls.) (C: Gram stain alone is insufficient; presumptive colonies must be confirmed by two methods.) (D: Two NAATs targeting different sequences can substitute for culture, but a single urine NAAT is not the preferred approach.) (E: Serology is not used to diagnose gonorrhea.) Source: Ch 0161, Laboratory Diagnosis"
+  },
+  {
+   "q": "A 21-year-old woman has mucopurulent discharge from the cervical os. Gram stain of the endocervical specimen shows many neutrophils but no intracellular diplococci. What is the best next step to diagnose gonorrhea?",
+   "options": [
+    "Conclude that gonorrhea is excluded",
+    "Repeat the Gram stain in 1 week",
+    "NAAT of the endocervical or self-collected vaginal swab",
+    "Blood cultures",
+    "Pharyngeal Gram stain"
+   ],
+   "answer": 2,
+   "explain": "Cervical Gram stain is only ~50% sensitive, so absence of diplococci doesn't exclude gonorrhea. Use culture or NAAT; self-collected vaginal swabs perform as well as clinician-collected samples. (A: A negative cervical Gram stain does not exclude infection.) (B: Repeating an insensitive test adds nothing.) (D: Blood cultures are for suspected DGI.) (E: Pharyngeal Gram stain is not diagnostic.) Source: Ch 0161, Laboratory Diagnosis"
+  },
+  {
+   "q": "A 26-year-old man develops a markedly swollen eyelid, severe chemosis and a profuse purulent discharge from the right eye. Gram stain shows gram-negative intracellular diplococci, and he has urethral discharge. What is the recommended treatment?",
+   "options": [
+    "Topical erythromycin ointment alone",
+    "Ceftriaxone 500 mg IM single dose without lavage",
+    "Oral ciprofloxacin for 7 days",
+    "Azithromycin 2 g orally, single dose",
+    "Ceftriaxone 1 g IM single dose plus saline lavage of the eye"
+   ],
+   "answer": 4,
+   "explain": "Adult gonococcal conjunctivitis is treated with ceftriaxone 1 g IM as a single dose plus a single saline lavage of the infected eye, with slit-lamp examination. (A: Topical therapy alone is not the recommended treatment.) (B: 500 mg is the uncomplicated mucosal dose; conjunctivitis uses 1 g with lavage.) (C: Quinolones are not recommended because of resistance.) (D: Azithromycin is not the recommended regimen.) Source: Ch 0161, Treatment: Gonococcal Infections"
+  },
+  {
+   "q": "A 34-year-old woman treated with eculizumab develops fever, tenosynovitis and pustular skin lesions, and blood cultures grow Neisseria gonorrhoeae. How does her treatment predispose her to this infection?",
+   "options": [
+    "It blocks formation of the membrane attack complex (C5–C9)",
+    "It depletes CD4+ T lymphocytes",
+    "It impairs neutrophil oxidative burst",
+    "It reduces mucosal IgA secretion",
+    "It blocks the classical pathway at C1"
+   ],
+   "answer": 0,
+   "explain": "Eculizumab blocks complement C5, so the membrane attack complex (C5–C9) can't form. Terminal complement deficiency predisposes to neisserial bacteremia, and eculizumab is associated with DGI. (B: Eculizumab does not act on CD4+ T cells.) (C: Not its mechanism.) (D: Gonococcal IgA1 protease affects IgA, but that is not how eculizumab predisposes to DGI.) (E: Eculizumab acts at C5, not C1.) Source: Ch 0161, Disseminated gonococcal infection"
+  },
+  {
+   "q": "A gonococcal isolate shows reduced susceptibility to ceftriaxone and cefixime. Which genetic change is the principal resistance determinant?",
+   "options": [
+    "Mutation in DNA gyrase",
+    "β-lactamase plasmid acquisition",
+    "Altered ribosomal binding target",
+    "Mutation in penA encoding an altered penicillin-binding protein 2",
+    "Loss of pili expression"
+   ],
+   "answer": 3,
+   "explain": "Mutations in penA, which encodes PBP2 (differing in up to 60–70 amino acids from wild type), are the principal determinant of reduced cephalosporin susceptibility. mtrR (efflux) and penB (reduced influx) contribute. (A: DNA gyrase and topoisomerase IV changes cause quinolone resistance.) (B: β-lactamase plasmids (PPNG) cause penicillin resistance.) (C: Ribosomal target changes cause azithromycin resistance.) (E: Loss of pili affects adherence and virulence, not cephalosporin resistance.) Source: Ch 0161, Gonococcal resistance to antimicrobial agents"
+  },
+  {
+   "q": "A 28-year-old woman has uncomplicated cervical gonorrhea, but ceftriaxone is not available. Chlamydial infection has been excluded. Which alternative regimen is recommended?",
+   "options": [
+    "Ciprofloxacin 500 mg orally, single dose",
+    "Gentamicin 240 mg IM single dose plus azithromycin 2 g orally single dose",
+    "Amoxicillin 3 g orally, single dose",
+    "Tetracycline orally for 7 days",
+    "Penicillin G procaine IM, single dose"
+   ],
+   "answer": 1,
+   "explain": "When ceftriaxone is unavailable, Table 161-1 lists gentamicin 240 mg IM plus azithromycin 2 g orally as an alternative. (A: Quinolones are not recommended because of resistance.) (C: Ampicillin-class drugs are no longer reliable.) (D: Tetracycline is no longer reliable.) (E: Penicillin should not be used.) Source: Ch 0161, Treatment: Gonococcal Infections"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0164-legionella-infections",
+ "name": "Legionella Infections (Harrison Ch 164)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 164: Legionella Infections.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "Two diseases of legionellosis?",
+   "back": "Legionella pneumonia (Legionnaires' disease) and Pontiac fever"
+  },
+  {
+   "front": "Legionella Gram stain and oxygen needs?",
+   "back": "Aerobic gram-negative bacteria"
+  },
+  {
+   "front": "Natural host in which Legionella replicates?",
+   "back": "Amoebae and other free-living protozoa (humans are accidental hosts)"
+  },
+  {
+   "front": "Human cells in which Legionella replicates?",
+   "back": "Alveolar macrophages and monocytes"
+  },
+  {
+   "front": "Species/serotype causing most Legionnaires' disease?",
+   "back": "L. pneumophila serotype 1 (>80% of cases)"
+  },
+  {
+   "front": "Legionella species that rivals L. pneumophila in Australia/New Zealand?",
+   "back": "L. longbeachae"
+  },
+  {
+   "front": "Legionella species more likely in immunosuppressed patients?",
+   "back": "Non-pneumophila species: L. micdadei, L. bozemanii, L. longbeachae"
+  },
+  {
+   "front": "Share of US waterborne outbreaks caused by Legionella?",
+   "back": "More than 50%"
+  },
+  {
+   "front": "Legionella share of community-acquired pneumonia when routinely tested?",
+   "back": "2–10%"
+  },
+  {
+   "front": "Season when legionellosis peaks?",
+   "back": "Summer and fall (warm, rainy, humid weather)"
+  },
+  {
+   "front": "Share of legionellosis cases due to outbreaks?",
+   "back": "Only ~5–10%; most cases are sporadic CAP"
+  },
+  {
+   "front": "Share of legionellosis cases with an identified source?",
+   "back": "Only ~10% (no source in ~90%)"
+  },
+  {
+   "front": "Source of most large community Legionella outbreaks?",
+   "back": "Cooling towers (spread aerosols widely)"
+  },
+  {
+   "front": "Most common home exposure sites for Legionella?",
+   "back": "Showerheads and sinks"
+  },
+  {
+   "front": "Why hot-water systems favor Legionella?",
+   "back": "Kept at temperatures that avoid scalding but suit Legionella growth"
+  },
+  {
+   "front": "Why water stagnation raises Legionella risk?",
+   "back": "Low disinfectant levels let the organism proliferate (seasonal hotels, reopened buildings, water-saving devices)"
+  },
+  {
+   "front": "Main lifestyle risk factor for Legionnaires' disease?",
+   "back": "Smoking (dose-dependent; cannabis too)"
+  },
+  {
+   "front": "Drug classes strongly linked to legionellosis?",
+   "back": "Glucocorticoids; TNF inhibitors; combination immunosuppression"
+  },
+  {
+   "front": "Host risk factors for Legionella pneumonia (Table 164-2)?",
+   "back": "Age >40, male, smoker, immunosuppression, neurologic disease, chronic lung disease, organ dysfunction"
+  },
+  {
+   "front": "Particle size needed to reach the alveoli?",
+   "back": "<10 μm"
+  },
+  {
+   "front": "Main route of Legionella transmission?",
+   "back": "Inhalation of contaminated water aerosols (aspiration secondary; not person-to-person)"
+  },
+  {
+   "front": "Attack rate: Legionella pneumonia vs Pontiac fever?",
+   "back": "~5% vs ~90%"
+  },
+  {
+   "front": "Incubation of Legionella pneumonia?",
+   "back": "~2–10 days (longer if immunosuppressed)"
+  },
+  {
+   "front": "Onset of Pontiac fever after exposure?",
+   "back": "24–48 h"
+  },
+  {
+   "front": "Legionella pneumonia is classed with which other atypical pathogens?",
+   "back": "Chlamydia pneumoniae, Mycoplasma pneumoniae"
+  },
+  {
+   "front": "Symptoms in pneumonia that suggest Legionella?",
+   "back": "Neurologic (confusion) or GI symptoms (diarrhea, nausea, vomiting)"
+  },
+  {
+   "front": "Typical lab findings in Legionella pneumonia?",
+   "back": "Hyponatremia, renal dysfunction, raised liver enzymes, thrombocytopenia, leukocytosis or leukopenia"
+  },
+  {
+   "front": "How immunosuppressed patients with Legionella may present?",
+   "back": "Without fever or lung findings on exam"
+  },
+  {
+   "front": "When to test a pneumonia patient for Legionella?",
+   "back": "Recent travel, known outbreak, hospital-onset pneumonia, severe CAP (respiratory failure, sepsis)"
+  },
+  {
+   "front": "CDC presumptive health care–associated Legionnaires' disease?",
+   "back": "Pneumonia after ≥10 days of continuous facility stay in the 14 days before onset"
+  },
+  {
+   "front": "When to start a health care Legionella investigation?",
+   "back": "≥1 presumptive case at any time, or ≥2 possible cases within 12 months"
+  },
+  {
+   "front": "Legionella pneumonia hospitalization, ICU and fatality rates?",
+   "back": "Hospitalization >90%; ICU 30–50%; fatality ~10%"
+  },
+  {
+   "front": "Defining feature of Pontiac fever?",
+   "back": "Flu-like illness (fever, myalgias, headache, vertigo) without pneumonia"
+  },
+  {
+   "front": "Pontiac fever treatment?",
+   "back": "Supportive care only; self-limited in 2–5 days"
+  },
+  {
+   "front": "Extrapulmonary Legionella infections?",
+   "back": "Cellulitis-like wound infection, culture-negative prosthetic valve endocarditis, myocarditis, pericarditis"
+  },
+  {
+   "front": "Chest imaging in Legionella pneumonia?",
+   "back": "Focal lower-lobe consolidation (nonspecific); CT ground-glass opacities"
+  },
+  {
+   "front": "Legionella imaging in immunocompromised hosts?",
+   "back": "Nodules ± cavitation mimicking fungal infection, or abscess; early progression on therapy"
+  },
+  {
+   "front": "Gold standard test for Legionella?",
+   "back": "Culture on buffered charcoal yeast extract (BCYE) agar; 3–5 days"
+  },
+  {
+   "front": "Why culture matters for Legionella?",
+   "back": "Needed for outbreak investigation (matching to environmental isolates) and serotyping"
+  },
+  {
+   "front": "Only modified-acid-fast-positive Legionella species?",
+   "back": "L. micdadei"
+  },
+  {
+   "front": "What Legionella urinary antigen detects?",
+   "back": "Only L. pneumophila serotype 1"
+  },
+  {
+   "front": "Urinary antigen sensitivity and specificity?",
+   "back": "Sensitivity ~70%; specificity very high"
+  },
+  {
+   "front": "Urinary antigen pitfalls?",
+   "back": "Misses non–serotype 1 and non-pneumophila species; negative early; positive for months; unusable in anuria"
+  },
+  {
+   "front": "Serologic confirmation of Legionnaires' disease?",
+   "back": "≥4-fold rise in titer to L. pneumophila serogroup 1"
+  },
+  {
+   "front": "Advantages of PCR for Legionella?",
+   "back": "More sensitive than culture; works during antibiotics (but no serotyping)"
+  },
+  {
+   "front": "First-line antibiotics for Legionella pneumonia?",
+   "back": "Macrolide (azithromycin preferred) or fluoroquinolone"
+  },
+  {
+   "front": "Why azithromycin is the preferred macrolide?",
+   "back": "Better tolerated, fewer drug interactions, higher intracellular levels"
+  },
+  {
+   "front": "Which Legionella patients need IV therapy?",
+   "back": "Severe disease, all inpatients until improving, and all immunosuppressed patients"
+  },
+  {
+   "front": "Duration of therapy for Legionella pneumonia?",
+   "back": "Until clinically stable and ≥5 days; longer if immunosuppressed or severe"
+  },
+  {
+   "front": "Effect of delayed antibiotics on Legionella mortality?",
+   "back": "About 3× higher mortality"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 68-year-old man who smokes two packs a day presents with fever, cough, confusion and diarrhea. Labs show sodium 126 mEq/L, platelets 98,000/µL and elevated transaminases. Chest x-ray shows right-lower-lobe consolidation. Which organism is most likely?",
+   "options": [
+    "Mycoplasma pneumoniae",
+    "Chlamydia pneumoniae",
+    "Legionella pneumophila",
+    "Streptococcus pneumoniae",
+    "Haemophilus influenzae"
+   ],
+   "answer": 2,
+   "explain": "Legionella causes an atypical pneumonia. Neurologic or GI symptoms, confusion, diarrhea, hyponatremia, thrombocytopenia and raised liver enzymes all point to it. Smoking is a strong, dose-dependent risk factor. (A: Mycoplasma is another atypical cause, but this lab pattern is the one Harrison ties to Legionella.) (B: Chlamydia pneumoniae is another atypical cause without this lab pattern.) (D: Pneumococcus is a classic bronchopneumonia; this chapter does not tie it to hyponatremia, liver enzymes and diarrhea.) (E: H. influenzae is not linked to this constellation.) Source: Ch 0164, Legionella Pneumonia"
+  },
+  {
+   "q": "A 55-year-old woman develops fever, dry cough and dyspnea 7 days after returning from a cruise. Chest x-ray shows a lower-lobe infiltrate. Which test is the fastest, simplest way to diagnose the most likely Legionella infection?",
+   "options": [
+    "Urinary antigen test",
+    "Paired acute and convalescent serology",
+    "Sputum culture on blood agar",
+    "Direct fluorescent antibody testing of sputum",
+    "Blood cultures"
+   ],
+   "answer": 0,
+   "explain": "Urinary antigen testing is widely available, easy to collect, rapid and highly specific. It detects L. pneumophila serotype 1, the most common cause. Travel is an indication to test. (B: Paired serology is useful for outbreaks but has limited sensitivity and needs weeks.) (C: Legionella does not grow on standard media. It needs BCYE agar and takes 3–5 days.) (D: DFA sensitivity is only 20–70%.) (E: Blood cultures are not the chapter's diagnostic test for Legionella.) Source: Ch 0164, Diagnosis — Urinary Antigen Testing"
+  },
+  {
+   "q": "A 60-year-old kidney transplant recipient on prednisone and tacrolimus has pneumonia. Legionella urinary antigen is negative. Bronchoalveolar lavage culture later grows Legionella. What best explains the negative urinary antigen?",
+   "options": [
+    "The test is falsely negative because of prednisone",
+    "Urinary antigen becomes positive only after 3 weeks of illness",
+    "The test is falsely negative because of tacrolimus-induced renal dysfunction",
+    "Urinary antigen sensitivity is reduced by prior macrolide therapy",
+    "The infecting organism is not L. pneumophila serotype 1"
+   ],
+   "answer": 4,
+   "explain": "Urinary antigen detects only L. pneumophila serotype 1. Immunosuppressed patients on combination regimens are more likely to have non-pneumophila or non–serotype 1 infection, which the test misses. (A: Glucocorticoids raise the risk of infection; they do not make the urinary antigen falsely negative.) (B: The test can be negative very early, but it does not need 3 weeks to turn positive.) (C: The test cannot be used in anuria; this patient is not described as anuric.) (D: The chapter says culture sensitivity falls after antibiotics, not urinary antigen sensitivity.) Source: Ch 0164, Epidemiology; Urinary Antigen Testing"
+  },
+  {
+   "q": "A Legionella species is isolated from a bronchoscopy specimen of a hematopoietic cell transplant recipient with a cavitating lung nodule. The isolate is modified-acid-fast positive. Which species is it?",
+   "options": [
+    "L. pneumophila serotype 1",
+    "L. micdadei",
+    "L. longbeachae",
+    "L. anisa",
+    "L. bozemanii"
+   ],
+   "answer": 1,
+   "explain": "L. micdadei is the only Legionella species that is also modified-acid-fast positive. Nodular, cavitating disease in immunosuppressed hosts fits Figure 164-5. (A: L. pneumophila is not modified-acid-fast positive.) (C: L. longbeachae is common in Australia and New Zealand, linked to soil and compost; it is not acid-fast.) (D: L. anisa is rarely pathogenic and is linked to Pontiac fever.) (E: L. bozemanii affects immunosuppressed hosts but is not acid-fast.) Source: Ch 0164, Diagnosis — Culture"
+  },
+  {
+   "q": "Three days after a company party at a hotel with a large indoor fountain, 40 of 45 guests develop fever, headache, myalgias, vertigo and nausea. Chest x-rays of those who seek care are normal. What is the appropriate management?",
+   "options": [
+    "Azithromycin for all symptomatic guests",
+    "Levofloxacin for all exposed guests",
+    "Hospital admission for IV antibiotics",
+    "Supportive care only",
+    "Urinary antigen screening of all asymptomatic guests"
+   ],
+   "answer": 3,
+   "explain": "Pontiac fever: a high attack rate (~90%), a flu-like illness with vertigo, onset within 1–3 days and no pneumonia. It is self-limited and needs only supportive care. (A: Pontiac fever needs no antibiotics.) (B: No antibiotics, and certainly not for exposed people without illness.) (C: Hospitalization is <1% in Pontiac fever.) (E: Urinary antigen testing is not recommended to screen asymptomatic people in outbreaks.) Source: Ch 0164, Pontiac Fever; Table 164-2"
+  },
+  {
+   "q": "Which culture medium is needed to grow Legionella from a respiratory specimen?",
+   "options": [
+    "Buffered charcoal yeast extract agar",
+    "Thayer-Martin agar",
+    "MacConkey agar",
+    "Löwenstein-Jensen medium",
+    "Sabouraud agar"
+   ],
+   "answer": 0,
+   "explain": "Legionella needs special nutrients such as cysteine and grows on buffered charcoal yeast extract (BCYE) agar over 3–5 days. (B: Thayer-Martin is not the medium the chapter names.) (C: MacConkey is not used for Legionella.) (D: Löwenstein-Jensen is not used for Legionella.) (E: Sabouraud is not used for Legionella.) Source: Ch 0164, Diagnosis — Culture"
+  },
+  {
+   "q": "A 72-year-old man is admitted to a medical ward for a hip fracture repair. On day 13 of an uninterrupted stay, he develops fever and cough, and Legionella pneumonia is confirmed. According to CDC guidance, what should happen next?",
+   "options": [
+    "No action unless a second case occurs within 12 months",
+    "Treat the patient; investigate only if he did not respond to therapy",
+    "Start a health care facility Legionella investigation now",
+    "Screen all ward patients with urinary antigen tests",
+    "Investigate only if the isolate is serotype 1"
+   ],
+   "answer": 2,
+   "explain": "Pneumonia after ≥10 days of continuous stay in the 14 days before onset is a presumptive health care–associated case. CDC recommends an investigation for even one presumptive case. (A: The \"two or more within 12 months\" rule applies to possible cases, not presumptive ones.) (B: Investigation does not depend on treatment response.) (D: Urinary antigen is not recommended to screen asymptomatic patients.) (E: Investigation is not limited to serotype 1.) Source: Ch 0164, Legionella Pneumonia (nosocomial definitions); Epidemiology"
+  },
+  {
+   "q": "Which mode of transmission is the main route for Legionella pneumonia?",
+   "options": [
+    "Person-to-person respiratory droplets",
+    "Inhalation of contaminated water aerosols",
+    "Drinking contaminated water",
+    "Contact with infected animals",
+    "Direct inoculation through skin wounds"
+   ],
+   "answer": 1,
+   "explain": "Most exposures come from inhaling small contaminated aerosol droplets (<10 μm) from showers, sinks, cooling towers, fountains and hot tubs. (A: Person-to-person spread is not a usual pathway; only a single presumptive case has been reported.) (C: Aspiration is a controversial secondary route. Drinking water is not described as the main route.) (D: Legionella is an environmental water organism; no animal source is described.) (E: Wound contamination with tap water causes rare skin infection, not pneumonia.) Source: Ch 0164, Transmission"
+  },
+  {
+   "q": "A 45-year-old woman with rheumatoid arthritis on a TNF inhibitor is admitted with Legionella pneumonia confirmed by urinary antigen. She is febrile but hemodynamically stable. How should she be treated initially?",
+   "options": [
+    "Oral azithromycin as an outpatient",
+    "Oral doxycycline",
+    "Supportive care only",
+    "IV levofloxacin or IV azithromycin",
+    "IV ceftriaxone alone"
+   ],
+   "answer": 3,
+   "explain": "All immunosuppressed patients count as moderate/severe and should start IV therapy if possible. First-line agents are a fluoroquinolone or a macrolide. (A: Oral outpatient therapy is for mild disease in immunocompetent patients.) (B: Doxycycline is a secondary agent with mixed results.) (C: Supportive care alone is for Pontiac fever, not pneumonia.) (E: Ceftriaxone is not among the Legionella agents in Table 164-3; therapy must target intracellular pathogens.) Source: Ch 0164, Treatment; Table 164-3"
+  },
+  {
+   "q": "A 50-year-old man is treated for Legionella pneumonia with azithromycin. Which statement explains why azithromycin is preferred over erythromycin?",
+   "options": [
+    "It is the only macrolide with activity against Legionella",
+    "It is bactericidal while erythromycin is bacteriostatic",
+    "It is the only macrolide available intravenously",
+    "Randomized trials show lower mortality with azithromycin",
+    "Better tolerability, fewer drug interactions and higher intracellular levels"
+   ],
+   "answer": 4,
+   "explain": "Azithromycin is preferred because it is easier to tolerate and has fewer drug–drug interactions. Azithromycin and clarithromycin also reach higher intracellular levels than erythromycin. (A: Erythromycin and clarithromycin are also effective.) (B: The chapter does not make a bactericidal vs bacteriostatic argument.) (C: Macrolides as a class come in IV and oral forms; Table 164-3 also lists IV clarithromycin.) (D: No randomized mortality data are cited.) Source: Ch 0164, Treatment"
+  },
+  {
+   "q": "What is the approximate attack rate of Legionella pneumonia among people exposed to a contaminated source?",
+   "options": [
+    "~5%",
+    "~25%",
+    "~50%",
+    "~75%",
+    "~90%"
+   ],
+   "answer": 0,
+   "explain": "Attack rates for pneumonia are only ~5%, because infection needs enough organisms, inhalable particles and a susceptible host. (B: Not a figure the chapter gives.) (C: Not a figure the chapter gives.) (D: Not a figure the chapter gives.) (E: ~90% is the attack rate for Pontiac fever.) Source: Ch 0164, Transmission; Table 164-2"
+  },
+  {
+   "q": "A 66-year-old man with Legionella pneumonia improves on levofloxacin and is clinically stable on day 4. He is immunocompetent. What is the minimum total duration of therapy suggested by CAP guidelines?",
+   "options": [
+    "3 days",
+    "4 days",
+    "5 days",
+    "14 days",
+    "21 days"
+   ],
+   "answer": 2,
+   "explain": "Duration is unknown. By analogy with CAP guidelines, treat until clinically stable and for a minimum of 5 days. Longer courses are for immunosuppressed patients or severe disease. (A: Below the CAP minimum.) (B: Below the minimum, even though he is stable on day 4.) (D: Prolonged courses are for immunosuppressed or severe cases.) (E: Excessive for an immunocompetent, stable patient.) Source: Ch 0164, Treatment"
+  },
+  {
+   "q": "Which finding most strongly favors Pontiac fever over Legionella pneumonia in a patient exposed to a contaminated hot tub?",
+   "options": [
+    "Diarrhea",
+    "Normal chest imaging",
+    "Fever with chills",
+    "Myalgias",
+    "Headache"
+   ],
+   "answer": 1,
+   "explain": "Pontiac fever is defined by the absence of pneumonia. Fever, myalgias, headache and diarrhea occur in both illnesses. (A: Diarrhea occurs in both, and is strongly associated with Legionella pneumonia.) (C: Fever and chills occur in both.) (D: Myalgias occur in both.) (E: Headache occurs in both.) Source: Ch 0164, Pontiac Fever; Table 164-2"
+  },
+  {
+   "q": "A hospital identifies a cluster of nosocomial Legionella pneumonia linked to the oncology unit's potable water. Which is the most important immediate step?",
+   "options": [
+    "Proactive quarterly water testing across the hospital",
+    "Install copper–silver ionization systems hospital-wide",
+    "Replace the oncology unit's plumbing",
+    "Limit water exposures for patients on the affected unit",
+    "Give azithromycin prophylaxis to all oncology patients"
+   ],
+   "answer": 3,
+   "explain": "Whatever the source, immediately limiting ongoing water exposures in the affected room, unit or floor is the crucial first step to prevent more cases. (A: Proactive testing is a prevention strategy and must be paired with a management plan; it is not the immediate response.) (B: Secondary disinfection is a longer-term control measure.) (C: Removing or replacing fixtures may be needed, but limiting exposure comes first.) (E: Antibiotic prophylaxis is not described.) Source: Ch 0164, Prevention"
+  }
+ ]
+},
+{
  "id": "harrison-ch0183-tuberculosis",
  "name": "Tuberculosis (Harrison Ch 183)",
  "blurb": "Step 2 CK review of Harrison's 22e Chapter 183: Tuberculosis.",

@@ -19,7 +19,7 @@
  *  - Non-GET requests (AI Studio's /api/generate, /api/extract-text POSTs)
  *    are left untouched — they only make sense online anyway.
  */
-const CACHE_NAME = 'rhythm-strip-f2a633fbf452';
+const CACHE_NAME = 'rhythm-strip-b9a2f2899128';
 
 self.addEventListener('install', function (event) {
   self.skipWaiting();
