@@ -45353,6 +45353,1470 @@ const HARRISON_TOPICS = [
  ]
 },
 {
+ "id": "harrison-ch0165-pertussis-and-other-bordetella-infections",
+ "name": "Pertussis and Other Bordetella Infections (Harrison Ch 165)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 165: Pertussis and Other Bordetella Infections.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "Organism causing pertussis?",
+   "back": "Bordetella pertussis: gram-negative pleomorphic aerobic bacillus; infects only humans"
+  },
+  {
+   "front": "B. parapertussis vs B. pertussis?",
+   "back": "Similar but milder illness; B. parapertussis does not express pertussis toxin"
+  },
+  {
+   "front": "Bordetella species found in up to 20% of pertussis-like illness by PCR?",
+   "back": "B. holmesii"
+  },
+  {
+   "front": "B. bronchiseptica?",
+   "back": "Animal pathogen (kennel cough in dogs); occasional human infection"
+  },
+  {
+   "front": "Most important B. pertussis virulence factor and action?",
+   "back": "Pertussis toxin: ADP-ribosylates G proteins; causes lymphocytosis; adhesin"
+  },
+  {
+   "front": "Main B. pertussis adhesins?",
+   "back": "Filamentous hemagglutinin and pertactin (plus pertussis toxin)"
+  },
+  {
+   "front": "Cause of lymphocytosis in pertussis?",
+   "back": "Toxin effect (pertussis toxin); no systemic dissemination"
+  },
+  {
+   "front": "Pertussis attack rate in unimmunized household contacts?",
+   "back": "80–100%"
+  },
+  {
+   "front": "Pertussis outbreak cycle?",
+   "back": "Every 3–5 years, despite immunization"
+  },
+  {
+   "front": "Peak pertussis incidence in highly immunized populations?",
+   "back": "Infants <1 year who have not completed the 3-dose series"
+  },
+  {
+   "front": "Who accounts for most pertussis deaths (US)?",
+   "back": "Infants <2 months (84%)"
+  },
+  {
+   "front": "Usual source of pertussis for high-risk infants?",
+   "back": "Adults (school-age children for most households)"
+  },
+  {
+   "front": "Share of adults with cough >2 weeks who have pertussis?",
+   "back": "12–30%"
+  },
+  {
+   "front": "Pertussis incubation period?",
+   "back": "7–10 days average"
+  },
+  {
+   "front": "Catarrhal phase?",
+   "back": "1–2 weeks of common-cold symptoms: coryza, lacrimation, mild cough, low-grade fever"
+  },
+  {
+   "front": "Paroxysmal phase?",
+   "back": "2–4 weeks: bursts of coughs, post-tussive vomiting, whoop, cyanosis; normal between attacks"
+  },
+  {
+   "front": "Convalescent phase?",
+   "back": "1–3 months; paroxysms may recur with viral infections for 6–12 months"
+  },
+  {
+   "front": "Mechanism of the whoop?",
+   "back": "Rapid inspiration against a closed glottis after a paroxysm"
+  },
+  {
+   "front": "Fever in pertussis?",
+   "back": "Uncommon; suggests bacterial superinfection"
+  },
+  {
+   "front": "Age group in which whoop is uncommon?",
+   "back": "Infants ≤6 months (also often absent in adults)"
+  },
+  {
+   "front": "Pertussis signs most specific in adults with prolonged cough?",
+   "back": "Whoop and post-tussive vomiting (uncommon but specific)"
+  },
+  {
+   "front": "Other suggestive adult pertussis features?",
+   "back": "Nocturnal cough, sweating between paroxysms, contact with prolonged cough"
+  },
+  {
+   "front": "Complications from raised intrathoracic pressure?",
+   "back": "Subconjunctival hemorrhage, hernias, pneumothorax, facial/truncal petechiae"
+  },
+  {
+   "front": "Pertussis complications in adolescents/adults?",
+   "back": "Rib fracture, cough syncope, urinary incontinence, carotid aneurysm"
+  },
+  {
+   "front": "Most common complication in hospitalized infants with pertussis?",
+   "back": "Apnea (~27%)"
+  },
+  {
+   "front": "Cause of seizures/encephalopathy in pertussis?",
+   "back": "Hypoxia from paroxysms or apnea"
+  },
+  {
+   "front": "Pneumonia type: infants vs older patients with pertussis?",
+   "back": "Infants: primary B. pertussis; older: secondary S. pneumoniae / H. influenzae"
+  },
+  {
+   "front": "Findings associated with fatal infant pertussis?",
+   "back": "Very high leukocytosis and pulmonary hypertension"
+  },
+  {
+   "front": "When to suspect pertussis?",
+   "back": "Cough not improving in 14 days, paroxysmal cough, post-tussive vomiting, or contact with confirmed case"
+  },
+  {
+   "front": "Lymphocytosis value by age in pertussis?",
+   "back": "Common and useful in young children; not in adolescents/adults"
+  },
+  {
+   "front": "Gold standard for pertussis diagnosis?",
+   "back": "Nasopharyngeal culture (100% specific; Bordet-Gengou or Regan-Lowe medium)"
+  },
+  {
+   "front": "Test that has largely replaced culture?",
+   "back": "PCR: more sensitive, faster"
+  },
+  {
+   "front": "Best specimen for pertussis testing?",
+   "back": "Nasopharyngeal aspirate (alternative Dacron/rayon NP swab); inoculate immediately"
+  },
+  {
+   "front": "How long cultures stay positive?",
+   "back": "~3 weeks untreated; negative within 5 days of antibiotics"
+  },
+  {
+   "front": "Preferred test for adults or symptoms >4 weeks?",
+   "back": "Serology (antibody to pertussis toxin)"
+  },
+  {
+   "front": "Noninfectious causes of prolonged adult cough?",
+   "back": "ACE inhibitors, reactive airway disease, GERD"
+  },
+  {
+   "front": "Purpose of antibiotics in pertussis?",
+   "back": "Eradicate nasopharyngeal carriage; course changes only if started early in catarrhal phase"
+  },
+  {
+   "front": "Drugs of choice for pertussis?",
+   "back": "Macrolides"
+  },
+  {
+   "front": "Preferred agent for infants <1 month?",
+   "back": "Azithromycin (erythromycin only if unavailable; clarithromycin not recommended)"
+  },
+  {
+   "front": "Adult azithromycin regimen for pertussis?",
+   "back": "500 mg day 1, then 250 mg/d days 2–5"
+  },
+  {
+   "front": "Alternative to macrolides and its age limit?",
+   "back": "TMP-SMX; contraindicated in infants <2 months"
+  },
+  {
+   "front": "Role of cough suppressants in pertussis?",
+   "back": "None; not effective"
+  },
+  {
+   "front": "Which pertussis patients to hospitalize?",
+   "back": "Most infants, and older children with severe disease"
+  },
+  {
+   "front": "Isolation for hospitalized pertussis?",
+   "back": "Droplet precautions: 5 days after starting macrolide, or 3 weeks if untreated"
+  },
+  {
+   "front": "Household chemoprophylaxis for pertussis?",
+   "back": "All household contacts regardless of vaccination, within 21 days of index cough onset"
+  },
+  {
+   "front": "Mainstay of pertussis prevention?",
+   "back": "Active immunization"
+  },
+  {
+   "front": "Uncommon whole-cell vaccine reactions?",
+   "back": "Febrile seizures, hypotonic-hyporesponsive episodes"
+  },
+  {
+   "front": "Components common to all acellular pertussis vaccines?",
+   "back": "Pertussis toxoid and filamentous hemagglutinin"
+  },
+  {
+   "front": "Durability of acellular pertussis vaccine immunity?",
+   "back": "Wanes within 2–4 years of the 5th/6th dose (whole-cell 10–12 years)"
+  },
+  {
+   "front": "Pertussis vaccination in pregnancy?",
+   "back": "Every pregnancy at 27–36 weeks (early in range); 90–93% effective for infants <2 months"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 4-year-old unvaccinated boy has had 3 weeks of spasmodic coughing in bursts of 5–10 coughs, followed by vomiting and an inspiratory whoop. He looks well between episodes. His absolute lymphocyte count is markedly elevated. Which feature of the infecting organism best explains the lymphocytosis?",
+   "options": [
+    "Tracheal cytotoxin damaging the respiratory epithelium",
+    "Pertussis toxin, which ADP-ribosylates G proteins and affects lymphocyte circulation",
+    "Systemic bacterial dissemination to lymphoid tissue",
+    "Lipooligosaccharide with endotoxin-like activity",
+    "Adenylate cyclase–hemolysin impairing phagocyte function"
+   ],
+   "answer": 1,
+   "explain": "Pertussis toxin is the most important virulence factor; its A protomer ADP-ribosylates G proteins, and it affects lymphocyte circulation. Systemic manifestations such as lymphocytosis result from toxin effects. (A: Tracheal cytotoxin causes local epithelial damage, not lymphocytosis.) (C: Systemic dissemination does not occur.) (D: Lipooligosaccharide has endotoxin-like properties; it is not the cause of lymphocytosis.) (E: Adenylate cyclase–hemolysin impairs phagocytes.) Source: Ch 0165, Microbiology; Pathogenesis"
+  },
+  {
+   "q": "A 38-year-old woman has had a cough for 3 weeks. It comes in severe fits, is worse at night, and she has sweating episodes between fits. She is afebrile and looks well between paroxysms. Her child's classmate was recently diagnosed with pertussis. Which additional finding, if it developed, would most suggest a bacterial superinfection?",
+   "options": [
+    "Post-tussive vomiting",
+    "Cough worse at night",
+    "Subconjunctival hemorrhage",
+    "High fever",
+    "Normal appearance between coughing fits"
+   ],
+   "answer": 3,
+   "explain": "Fever is uncommon in pertussis and suggests bacterial superinfection. (A: Post-tussive vomiting is a more specific sign of pertussis in adults.) (B: Nocturnal cough is suggestive of pertussis.) (C: Subconjunctival hemorrhage is a complication of raised intrathoracic pressure from coughing.) (E: Patients look normal between paroxysms.) Source: Ch 0165, Clinical Manifestations"
+  },
+  {
+   "q": "A 6-week-old infant presents with apneic spells and cyanosis. Her 15-year-old brother has had a prolonged cough. Nasopharyngeal PCR is positive for B. pertussis. Which antibiotic is preferred?",
+   "options": [
+    "Azithromycin",
+    "Clarithromycin",
+    "Trimethoprim-sulfamethoxazole",
+    "Erythromycin",
+    "Amoxicillin"
+   ],
+   "answer": 0,
+   "explain": "In infants <1 month azithromycin is the recommended agent; it is also a primary agent at 1–5 months. (B: Clarithromycin is not recommended under 1 month and is not the preferred choice here.) (C: TMP-SMX is contraindicated in infants <2 months.) (D: Erythromycin is not preferred in young infants (use only if azithromycin unavailable).) (E: Amoxicillin is not listed; macrolides are the drugs of choice.) Source: Ch 0165, Treatment (Table 165-2)"
+  },
+  {
+   "q": "A 45-year-old man has had a cough for 6 weeks that has not improved. Pertussis is suspected. Which test is most useful at this stage?",
+   "options": [
+    "Nasopharyngeal culture on Bordet-Gengou medium",
+    "Absolute lymphocyte count",
+    "Chest radiograph",
+    "Repeat nasopharyngeal PCR on an aspirate",
+    "Serology for antibody to pertussis toxin"
+   ],
+   "answer": 4,
+   "explain": "In adolescents, adults and those symptomatic >4 weeks, culture/PCR is difficult, and serology (especially antibody to pertussis toxin) is increasingly used. (A: Untreated cultures stay positive for a mean of ~3 weeks only; the window has passed.) (B: Lymphocytosis is common in young children, not adolescents and adults.) (C: Pneumonia is uncommon in adults and a radiograph does not diagnose pertussis.) (D: The window for culture- or PCR-proven diagnosis is small and mostly falls early in illness; serology is favored after >4 weeks.) Source: Ch 0165, Diagnosis"
+  },
+  {
+   "q": "A 7-year-old child is hospitalized with confirmed pertussis and started on azithromycin. How long should droplet precautions continue?",
+   "options": [
+    "Until the cough resolves",
+    "24 hours after starting azithromycin",
+    "5 days after starting azithromycin",
+    "3 weeks after starting azithromycin",
+    "Until PCR becomes negative"
+   ],
+   "answer": 2,
+   "explain": "Isolation continues for 5 days after starting macrolide therapy (3 weeks if untreated). (A: Cough lasts weeks to months; isolation is not tied to cough resolution.) (B: 24 hours is too short.) (D: 3 weeks applies to untreated patients.) (E: PCR positivity outlasts culture positivity and its duration is unknown.) Source: Ch 0165, Treatment — Infection Control Measures"
+  },
+  {
+   "q": "A 3-year-old is diagnosed with pertussis. Her household includes a fully vaccinated 8-year-old sibling, the father, and the mother, who is 30 weeks pregnant. The index child's cough began 10 days ago. What is the appropriate management of the household contacts?",
+   "options": [
+    "Macrolide chemoprophylaxis for all household contacts regardless of vaccination status",
+    "Chemoprophylaxis only for the pregnant mother",
+    "Chemoprophylaxis only for contacts who develop a cough",
+    "No chemoprophylaxis, because more than 7 days have passed since cough onset",
+    "Chemoprophylaxis only for unvaccinated contacts"
+   ],
+   "answer": 0,
+   "explain": "Chemoprophylaxis is recommended for household contacts regardless of immunization status, started within 21 days of cough onset in the index case; it is especially important with high-risk members such as pregnant women. (B: All household contacts, not only the high-risk member.) (C: Prophylaxis is given before symptoms.) (D: The window is 21 days, not 7.) (E: Vaccination status does not change the recommendation.) Source: Ch 0165, Chemoprophylaxis"
+  },
+  {
+   "q": "A 34-year-old woman at 28 weeks' gestation in her second pregnancy received Tdap during her first pregnancy 2 years ago. What is the appropriate recommendation regarding pertussis vaccination now?",
+   "options": [
+    "No vaccine; her prior dose protects the newborn",
+    "Vaccinate the infant at birth instead",
+    "Give Tdap now, during this pregnancy",
+    "Give Tdap only after delivery",
+    "Give whole-cell pertussis vaccine now"
+   ],
+   "answer": 2,
+   "explain": "Pertussis immunization is recommended at 27–36 weeks of every pregnancy to boost passive antibody transfer; it is 90–93% effective in protecting infants <2 months. (A: Vaccination is recommended in every pregnancy.) (B: The primary infant series starts at 2 months; maternal vaccination protects before then.) (D: Postpartum vaccination misses passive transfer to the fetus.) (E: Adults receive the adult-formulation acellular vaccine.) Source: Ch 0165, Immunization"
+  },
+  {
+   "q": "A 3-week-old infant hospitalized with severe pertussis dies despite intensive care. Which finding is most characteristically associated with fatal pertussis in young infants?",
+   "options": [
+    "Bacterial meningitis",
+    "Secondary S. pneumoniae pneumonia",
+    "Disseminated B. pertussis bacteremia",
+    "Encephalopathy caused directly by a bacterial neurotoxin",
+    "Very high leukocytosis with pulmonary hypertension"
+   ],
+   "answer": 4,
+   "explain": "Deaths among young infants are frequently associated with very high leukocytosis and pulmonary hypertension. (A: Meningitis is not a described complication; neurologic events are attributed to hypoxia.) (B: Secondary S. pneumoniae pneumonia is typical of older children and adults; infant pneumonia is usually primary B. pertussis.) (C: Systemic dissemination does not occur.) (D: Neurologic events are thought to result from hypoxia (paroxysms or apnea), not specific bacterial products.) Source: Ch 0165, Pathogenesis"
+  },
+  {
+   "q": "A 9-year-old with pertussis receives a 5-day course of azithromycin begun in the third week of illness. His parents ask what effect the antibiotic will have. Which statement is correct?",
+   "options": [
+    "It will shorten the paroxysmal phase substantially",
+    "It will eradicate the organism from the nasopharynx but is unlikely to change the clinical course",
+    "It will prevent the convalescent phase",
+    "It is unnecessary because the organism has already cleared",
+    "It will prevent recrudescence of cough with later viral infections"
+   ],
+   "answer": 1,
+   "explain": "Antibiotics eradicate nasopharyngeal B. pertussis but do not substantially alter the clinical course unless given early in the catarrhal phase. (A: Late treatment does not shorten the paroxysmal phase.) (C: The convalescent phase still follows.) (D: Untreated cultures remain positive for a mean of 3 weeks; treatment still clears carriage and limits spread.) (E: Recrudescence with intercurrent viral infections occurs for 6–12 months regardless.) Source: Ch 0165, Treatment — Antibiotics; Clinical Manifestations"
+  },
+  {
+   "q": "A 16-year-old adolescent who completed all childhood pertussis vaccines with acellular vaccine develops laboratory-confirmed pertussis. Which explanation is most consistent with the chapter?",
+   "options": [
+    "Acellular vaccines contain no pertussis toxoid",
+    "Infection with B. bronchiseptica from the family dog",
+    "Primary vaccine failure from a macrolide-resistant strain",
+    "Rapid waning of immunity after acellular vaccine, within 2–4 years of the last dose",
+    "Lifelong immunity applies only after natural infection"
+   ],
+   "answer": 3,
+   "explain": "Waning is more rapid after acellular vaccines, within 2–4 years after the fifth or sixth dose; cohorts given acellular vaccine in infancy were most affected in recent outbreaks. (A: All acellular vaccines contain pertussis toxoid and filamentous hemagglutinin.) (B: B. bronchiseptica causes only occasional human infection, and the case is laboratory-confirmed pertussis.) (C: Macrolide resistance is rare and unrelated to vaccine protection.) (E: Immunity after natural infection is not lifelong either.) Source: Ch 0165, Immunity; Epidemiology"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0168-helicobacter-pylori-infections",
+ "name": "Helicobacter pylori Infections (Harrison Ch 168)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 168: Helicobacter pylori Infections.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "Share of world population colonized by H. pylori?",
+   "back": "~40%; lifelong unless eradicated"
+  },
+  {
+   "front": "Three main diseases H. pylori is the main risk factor for?",
+   "back": "Peptic ulcer, (noncardia) gastric adenocarcinoma, gastric MALT lymphoma"
+  },
+  {
+   "front": "H. pylori organism features?",
+   "back": "Gram-negative spiral flagellated bacillus; microaerophilic; lives in gastric mucus"
+  },
+  {
+   "front": "H. pylori acid-resistance mechanism?",
+   "back": "Urease: hydrolyzes urea to buffering ammonia"
+  },
+  {
+   "front": "When is H. pylori usually acquired?",
+   "back": "In childhood; acquisition or loss in adulthood is uncommon"
+  },
+  {
+   "front": "Main risk factors for H. pylori infection?",
+   "back": "Childhood crowding and social deprivation"
+  },
+  {
+   "front": "Only important reservoir of H. pylori?",
+   "back": "Humans"
+  },
+  {
+   "front": "Histologic response to H. pylori colonization?",
+   "back": "Chronic superficial gastritis (mononuclear + neutrophil infiltrate)"
+  },
+  {
+   "front": "Share of colonized people who develop disease?",
+   "back": "~10–15% (ulcer, adenocarcinoma, lymphoma)"
+  },
+  {
+   "front": "cag island function?",
+   "back": "Type IV secretion system injecting CagA into epithelial cells"
+  },
+  {
+   "front": "cag-positive strains increase risk of?",
+   "back": "Peptic ulcer and gastric adenocarcinoma"
+  },
+  {
+   "front": "VacA?",
+   "back": "Vacuolating cytotoxin forming membrane pores; active forms ↑ ulcer and cancer risk"
+  },
+  {
+   "front": "Host IL-1 polymorphism (↑ IL-1) with H. pylori increases risk of?",
+   "back": "Gastric adenocarcinoma"
+  },
+  {
+   "front": "Environmental cofactors increasing H. pylori disease risk?",
+   "back": "Smoking (ulcer, cancer); high-salt/preserved foods (cancer)"
+  },
+  {
+   "front": "Gastritis pattern linked to duodenal ulcer?",
+   "back": "Antral-predominant (high acid)"
+  },
+  {
+   "front": "Gastritis pattern linked to gastric ulcer and cancer?",
+   "back": "Pan- or corpus-predominant (hypochlorhydria)"
+  },
+  {
+   "front": "Why duodenal ulcer patients aren't at high gastric cancer risk?",
+   "back": "Antral-predominant gastritis spares the acid-secreting corpus"
+  },
+  {
+   "front": "Mechanism of H. pylori duodenal ulcer?",
+   "back": "↓ antral D cells → ↓ somatostatin → ↑ gastrin → ↑ acid → duodenal gastric metaplasia colonized and ulcerated"
+  },
+  {
+   "front": "Usual site of gastric ulcers?",
+   "back": "Junction of antral and corpus mucosa"
+  },
+  {
+   "front": "Intestinal-type gastric cancer sequence?",
+   "back": "Gastritis → atrophy → metaplasia → dysplasia → cancer"
+  },
+  {
+   "front": "MALT lymphoma responders to eradication usually lack?",
+   "back": "t(11;18)(q21;q21)"
+  },
+  {
+   "front": "Share of duodenal vs gastric ulcers due to H. pylori?",
+   "back": "~70% duodenal; ~50% gastric"
+  },
+  {
+   "front": "Main cause of gastric ulcers in many developed countries now?",
+   "back": "Aspirin/NSAIDs"
+  },
+  {
+   "front": "Effect of eradication on ulcer relapse?",
+   "back": "Virtually abolishes long-term relapse"
+  },
+  {
+   "front": "Conditions inversely associated with H. pylori (esp. cagA+)?",
+   "back": "GERD, Barrett's, esophageal and gastric cardia adenocarcinoma"
+  },
+  {
+   "front": "Proposed protective mechanism against esophageal disease?",
+   "back": "H. pylori–induced hypochlorhydria"
+  },
+  {
+   "front": "Should GERD concerns stop H. pylori treatment?",
+   "back": "No, if a clear indication exists"
+  },
+  {
+   "front": "Non-GI hematologic conditions linked to H. pylori?",
+   "back": "Iron deficiency; ITP (platelets improve after treatment)"
+  },
+  {
+   "front": "Eradication benefit in functional dyspepsia?",
+   "back": "Symptom resolution up to 15% more than placebo; small subgroup benefits"
+  },
+  {
+   "front": "Most convenient biopsy-based H. pylori test?",
+   "back": "Biopsy urease test (urea + pH indicator color change)"
+  },
+  {
+   "front": "Biopsy test giving susceptibility data?",
+   "back": "Culture"
+  },
+  {
+   "front": "Histology for H. pylori needs?",
+   "back": "Special stains (modified Giemsa, silver, immunostain)"
+  },
+  {
+   "front": "Noninvasive tests useful after treatment?",
+   "back": "13C urea breath test, stool antigen test"
+  },
+  {
+   "front": "Test that cannot confirm cure?",
+   "back": "Serology (titers fall too slowly, >14 weeks)"
+  },
+  {
+   "front": "Test least affected by recent PPIs/antibiotics?",
+   "back": "Serology"
+  },
+  {
+   "front": "Stool antigen test particular niche?",
+   "back": "Children; cheap and convenient"
+  },
+  {
+   "front": "When to test for cure?",
+   "back": "≥4 weeks after treatment; ≥4 weeks off antibiotics/bismuth; ≥2 weeks off PPI"
+  },
+  {
+   "front": "Why test too early after treatment?",
+   "back": "False negatives from suppressed bacterial load"
+  },
+  {
+   "front": "Extra follow-up after gastric (not duodenal) ulcer?",
+   "back": "Repeat endoscopy to confirm healing and exclude carcinoma"
+  },
+  {
+   "front": "Dyspepsia: who needs endoscopy?",
+   "back": "Older patients or alarm symptoms (e.g., weight loss)"
+  },
+  {
+   "front": "Young dyspeptic patient, no alarm features, prevalence >20%?",
+   "back": "Noninvasive test and treat"
+  },
+  {
+   "front": "Young dyspeptic patient, prevalence <20%?",
+   "back": "Short PPI course; test and treat if no response or relapse"
+  },
+  {
+   "front": "Clear-cut indications for eradication?",
+   "back": "H. pylori–related duodenal/gastric ulcer (active or not); low-grade gastric MALT lymphoma"
+  },
+  {
+   "front": "MALT lymphoma with negative H. pylori tests?",
+   "back": "Still give eradication (up to 70% respond; tests can be falsely negative)"
+  },
+  {
+   "front": "Is population screening for H. pylori recommended?",
+   "back": "No (unknown cancer benefit, side effects, resistance, anxiety, GERD)"
+  },
+  {
+   "front": "Basic structure of H. pylori regimens?",
+   "back": "PPI + 2–3 antimicrobials for 10–14 days; monotherapy fails"
+  },
+  {
+   "front": "First-line regimen in most countries?",
+   "back": "Bismuth quadruple: PPI + bismuth + tetracycline + metronidazole, 14 days"
+  },
+  {
+   "front": "When are PPI + clarithromycin triple regimens appropriate?",
+   "back": "Only where clarithromycin resistance <20% (mainly northern Europe)"
+  },
+  {
+   "front": "Two most important factors for eradication success?",
+   "back": "Adherence; drugs the strain isn't resistant to"
+  },
+  {
+   "front": "Antibiotics to avoid after any prior exposure?",
+   "back": "Clarithromycin, fluoroquinolones; amoxicillin/tetracycline resistance is rare"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 28-year-old man has an H. pylori–positive duodenal ulcer. Gastric biopsies show antral-predominant gastritis with a relatively spared corpus. Which mechanism best explains how gastric colonization leads to his duodenal ulcer?",
+   "options": [
+    "Increased somatostatin release from antral D cells",
+    "Corpus-predominant gastritis causing hypochlorhydria",
+    "Loss of antral D cells, reduced somatostatin, hypergastrinemia and increased acid secretion",
+    "Systemic spread of the organism to the duodenal wall",
+    "Colonization of normal duodenal mucosa without gastric metaplasia"
+   ],
+   "answer": 2,
+   "explain": "Antral inflammation reduces somatostatin-producing D cells. Less somatostatin means more gastrin, so meal-stimulated acid output from the spared corpus rises, leading to duodenal gastric metaplasia, colonization and ulceration. (A: Somatostatin falls, not rises, because D cells are lost.) (B: Corpus-predominant gastritis with hypochlorhydria is linked with gastric ulcer and adenocarcinoma.) (D: The organism's distribution is mucosal, not systemic.) (E: H. pylori colonizes gastric metaplasia in the duodenum, which is induced by excess acid.) Source: Ch 0168, Pathogenesis of Duodenal Ulceration"
+  },
+  {
+   "q": "A 41-year-old woman completed a 14-day eradication regimen for an H. pylori–positive duodenal ulcer 1 week ago and feels well. She is not taking any medications. What is the best way to confirm eradication?",
+   "options": [
+    "Urea breath test at least 4 weeks after finishing treatment, with no antibiotics, bismuth or PPI in the meantime",
+    "Serum H. pylori IgG serology now",
+    "Urea breath test now",
+    "Repeat upper endoscopy with biopsy urease testing now",
+    "No testing; resolution of symptoms confirms cure"
+   ],
+   "answer": 0,
+   "explain": "Urea breath and stool antigen tests depend on bacterial load. They can be falsely negative <4 weeks after treatment, within 4 weeks of antibiotics or bismuth, or within 2 weeks of stopping a PPI. (B: Serology is not used to monitor cure; titers fall too slowly (>14 weeks).) (C: Testing within 4 weeks of treatment can be falsely negative.) (D: Biopsy tests share the same early false-negative problem, and noninvasive tests are preferred after duodenal ulcer.) (E: The algorithm calls for a breath or stool test after treatment to confirm success.) Source: Ch 0168, Use of Tests to Assess Treatment Success"
+  },
+  {
+   "q": "A 63-year-old man has 3 months of new epigastric discomfort and an unintentional 6-kg weight loss. Which is the most appropriate next step?",
+   "options": [
+    "A short trial of PPI therapy",
+    "Noninvasive stool antigen testing, with eradication if positive",
+    "Serum H. pylori IgG serology",
+    "Upper GI endoscopy with biopsy-based H. pylori testing",
+    "Empirical bismuth quadruple therapy"
+   ],
+   "answer": 3,
+   "explain": "Older patients and those with alarm symptoms such as weight loss need endoscopy to exclude malignancy, with H. pylori testing at the same time. (A: A PPI trial is for young patients without alarm symptoms in low-prevalence areas.) (B: Noninvasive test-and-treat is for young patients without alarm symptoms.) (C: Serology does not exclude malignancy, and many commercial kits are inaccurate.) (E: Treatment follows a positive test; empirical therapy does not exclude cancer.) Source: Ch 0168, Treatment — Indications"
+  },
+  {
+   "q": "A 24-year-old woman has 2 months of dyspepsia with no weight loss, bleeding or other alarm features. She lives in an area where H. pylori prevalence is about 40%. What is the most appropriate management?",
+   "options": [
+    "Upper GI endoscopy with gastric biopsies",
+    "Noninvasive H. pylori testing, with eradication if positive",
+    "A short course of PPI therapy alone",
+    "Serum IgG serology to monitor treatment response",
+    "Reassurance without testing or treatment"
+   ],
+   "answer": 1,
+   "explain": "For young dyspeptic patients without alarm symptoms where community prevalence is >20%, guidelines recommend noninvasive testing and eradication if positive. (A: Endoscopy is usually unnecessary in young patients without alarm symptoms.) (C: A PPI course alone is used where prevalence is below ~20%.) (D: Serology cannot be used to monitor treatment success.) (E: Guidelines recommend test-and-treat in this setting.) Source: Ch 0168, Treatment — Indications"
+  },
+  {
+   "q": "A 66-year-old man is diagnosed with low-grade gastric B-cell MALT lymphoma confined to the superficial mucosa. Urea breath test and biopsy urease test for H. pylori are both negative. What is the most appropriate initial treatment?",
+   "options": [
+    "Immediate systemic chemotherapy",
+    "Immediate radiotherapy",
+    "Observation alone, since H. pylori is not detected",
+    "Repeat H. pylori testing and give eradication therapy only if positive",
+    "H. pylori eradication therapy"
+   ],
+   "answer": 4,
+   "explain": "Up to 70% of low-grade gastric MALT lymphomas respond to eradication, so it should be used in all cases, even when H. pylori is not detected, because tests can be falsely negative. (A: Chemotherapy is for tumors not confined to the superficial mucosa or not responding; the time for eradication does not compromise it.) (B: Radiotherapy, like chemotherapy, is reserved for tumors needing additional treatment.) (C: Negative tests do not exclude H. pylori, and eradication is indicated regardless.) (D: Eradication is indicated whether or not H. pylori is detected.) Source: Ch 0168, Treatment — Indications"
+  },
+  {
+   "q": "A 52-year-old man in a region with high macrolide resistance has an H. pylori–positive gastric ulcer. He took clarithromycin for pneumonia 6 years ago and has never received a fluoroquinolone. Which is the most appropriate first-line regimen?",
+   "options": [
+    "PPI + bismuth + tetracycline + metronidazole for 14 days",
+    "PPI + clarithromycin + amoxicillin for 14 days",
+    "PPI + clarithromycin + metronidazole for 14 days",
+    "PPI + amoxicillin + levofloxacin for 10 days",
+    "Clarithromycin alone for 14 days"
+   ],
+   "answer": 0,
+   "explain": "Clarithromycin should be avoided after any prior exposure, even remote. Bismuth quadruple therapy (OBTM) is a recommended first-line regimen in most countries. (B: Contains clarithromycin despite prior exposure; also limited to areas with clarithromycin resistance <20%.) (C: Same problem as B.) (D: The levofloxacin regimen is used as second- or third-line treatment.) (E: Monotherapy is not usually successful.) Source: Ch 0168, Regimens"
+  },
+  {
+   "q": "A 47-year-old woman with a duodenal ulcer took 14 days of PPI, bismuth, tetracycline and metronidazole. A urea breath test 6 weeks later, off all PPIs and antibiotics, is positive. She has never taken a fluoroquinolone. What is the most appropriate next step?",
+   "options": [
+    "Repeat the same bismuth quadruple regimen",
+    "Serum IgG serology to confirm persistent infection",
+    "Empirical second-line treatment with PPI + amoxicillin + levofloxacin",
+    "Endoscopy with H. pylori culture and susceptibility testing before any further treatment",
+    "No further treatment, because her ulcer has healed"
+   ],
+   "answer": 2,
+   "explain": "After first-line failure, the usual approach is empirical re-treatment with a different regimen. PPI + amoxicillin + levofloxacin is second-line in many countries where quadruple therapy is first-line. (A: Re-treatment uses another drug regimen.) (B: Serology cannot assess treatment success; the breath test already shows persistence.) (D: Endoscopy with culture is the ideal third-line approach.) (E: Documented ulcer disease is a clear indication for eradication to prevent relapse.) Source: Ch 0168, Regimens; Figure 168-2"
+  },
+  {
+   "q": "A physician prescribes a 14-day bismuth quadruple regimen to a 35-year-old man with an H. pylori–positive duodenal ulcer. Which measure most improves the chance of successful eradication?",
+   "options": [
+    "Shortening the course to 7 days to improve tolerance",
+    "Using a lower PPI dose to reduce side effects",
+    "Checking serum IgG serology before starting",
+    "Giving written instructions and explaining expected minor side effects",
+    "Advising him to skip doses whenever minor side effects occur"
+   ],
+   "answer": 3,
+   "explain": "Adherence and absence of resistance are the two most important factors. Written instructions and explanation of minor side effects improve compliance. (A: Regimens are given for 10–14 days.) (B: High-dose PPI increases effectiveness.) (C: Serology does not affect eradication success.) (E: Minor lapses in compliance commonly cause failure and acquired resistance.) Source: Ch 0168, Regimens"
+  },
+  {
+   "q": "A 58-year-old man has long-standing H. pylori colonization. Gastric biopsies show corpus-predominant gastritis with extensive atrophy, and gastric acid output is low despite high gastrin. Which condition is he at greatest risk of developing?",
+   "options": [
+    "Duodenal ulcer",
+    "Gastric adenocarcinoma",
+    "Esophageal adenocarcinoma",
+    "Gastroesophageal reflux disease",
+    "Barrett's esophagus"
+   ],
+   "answer": 1,
+   "explain": "Pan- or corpus-predominant gastritis with atrophy and hypochlorhydria is linked with gastric ulcer and adenocarcinoma. (A: Duodenal ulcer is linked with antral-predominant gastritis and increased acid.) (C: H. pylori colonization is inversely related to esophageal adenocarcinoma.) (D: H. pylori–induced hypochlorhydria probably protects against GERD.) (E: H. pylori colonization is inversely associated with Barrett's esophagus.) Source: Ch 0168, Distribution of Gastritis and Differential Disease Risk"
+  },
+  {
+   "q": "A 44-year-old woman needs her H. pylori status determined for an initial diagnosis. She takes omeprazole daily for severe reflux and cannot stop it. Which test result is least affected by her current PPI use?",
+   "options": [
+    "Urea breath test",
+    "Stool antigen test",
+    "Biopsy urease test",
+    "Gastric biopsy culture",
+    "Serum H. pylori IgG serology"
+   ],
+   "answer": 4,
+   "explain": "Serology is not affected by recent antibiotics or PPIs to the same extent as breath and stool tests. (A: The breath test depends on bacterial load and is unreliable within 2 weeks of PPI use.) (B: The stool antigen test has the same limitation.) (C: Biopsy-based tests are also load-dependent and affected by PPIs.) (D: Culture is biopsy-based and similarly affected; it is also insensitive.) Source: Ch 0168, Table 168-1; Use of Tests to Assess Treatment Success"
+  },
+  {
+   "q": "A researcher compares H. pylori status in patients with different upper GI diseases. In which condition is H. pylori colonization, especially with cagA+ strains, inversely associated with disease?",
+   "options": [
+    "Esophageal adenocarcinoma",
+    "Noncardia gastric adenocarcinoma",
+    "Gastric MALT lymphoma",
+    "Duodenal ulcer",
+    "Gastric ulcer"
+   ],
+   "answer": 0,
+   "explain": "H. pylori, especially cagA+ strains, is inversely associated with GERD, Barrett's esophagus and adenocarcinoma of the esophagus and gastric cardia, probably through hypochlorhydria. (B: H. pylori is a risk factor for noncardia gastric adenocarcinoma.) (C: H. pylori is a risk factor for gastric MALT lymphoma.) (D: About 70% of duodenal ulcers are H. pylori–related.) (E: About 50% of gastric ulcers are H. pylori–related.) Source: Ch 0168, Protection Against Peptic Esophageal Disease"
+  },
+  {
+   "q": "Several H. pylori–colonized patients ask whether eradication will help another condition they have. For which condition have studies of H. pylori treatment consistently described improvement?",
+   "options": [
+    "Ischemic heart disease",
+    "Childhood-onset asthma",
+    "Gastroesophageal reflux disease",
+    "Idiopathic thrombocytopenic purpura",
+    "Established gastric adenocarcinoma"
+   ],
+   "answer": 3,
+   "explain": "Studies of H. pylori treatment in ITP have consistently described improvement or normalization of platelet counts. (A: Associations with ischemic heart disease are controversial and considered noncausal by most authorities.) (B: Childhood asthma is inversely associated with cagA+ H. pylori; eradication is not a treatment.) (C: GERD may improve, worsen or stay the same after treatment.) (E: Eradication is of no benefit in treating gastric adenocarcinoma.) Source: Ch 0168, Other Pathologies"
+  },
+  {
+   "q": "During endoscopy, a gastric biopsy is placed in a gel containing urea and a pH indicator, and the color changes within minutes. What causes the color change?",
+   "options": [
+    "Acid production by the organism lowering pH",
+    "Release of 13C-labeled carbon dioxide",
+    "Urease hydrolysis of urea generating ammonia and raising pH",
+    "Catalase activity of the organism",
+    "Binding of monoclonal antibodies to H. pylori antigens"
+   ],
+   "answer": 2,
+   "explain": "In the biopsy urease test, H. pylori urease hydrolyzes urea to ammonia, raising pH and changing the indicator color. (A: The organism buffers acid with ammonia; it does not lower pH.) (B: Labeled carbon dioxide is detected in the urea breath test.) (D: Catalase is one of the tests confirming a cultured isolate, not the basis of the urease test.) (E: Monoclonal antibodies are the basis of the stool antigen test.) Source: Ch 0168, Endoscopy-Based Tests"
+  },
+  {
+   "q": "A 60-year-old woman is treated for an H. pylori–positive gastric ulcer. Which follow-up step is specifically required after a gastric ulcer but not routinely after a duodenal ulcer?",
+   "options": [
+    "Serum IgG serology 4 weeks after treatment",
+    "Repeat endoscopy to confirm healing and exclude gastric carcinoma",
+    "No follow-up beyond symptom review",
+    "Urea breath test at least 4 weeks after treatment",
+    "Urea breath test 1 week after treatment"
+   ],
+   "answer": 1,
+   "explain": "After gastric ulceration, endoscopy is repeated to ensure healing and to exclude gastric carcinoma by further biopsy. (A: Serology is not used to monitor treatment success.) (C: Gastric ulcer specifically requires endoscopic follow-up.) (D: A breath or stool test after treatment is used after both ulcer types to confirm eradication.) (E: Testing within 4 weeks of treatment may give false negatives.) Source: Ch 0168, Use of Tests to Assess Treatment Success; Figure 168-2"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0171-salmonellosis",
+ "name": "Salmonellosis (Harrison Ch 171)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 171: Salmonellosis.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "Salmonella causing enteric (typhoid) fever and their host?",
+   "back": "S. Typhi and S. Paratyphi A, B, C; humans are the only host"
+  },
+  {
+   "front": "Nontyphoidal Salmonella (NTS): reservoir and usual illness?",
+   "back": "Many animals; mostly gastroenteritis (sometimes bacteremia, focal infection)"
+  },
+  {
+   "front": "Salmonella lab features?",
+   "back": "Gram-negative bacilli, oxidase negative, motile, H2S+ (except S. Typhi), rarely lactose fermenters"
+  },
+  {
+   "front": "Conditions raising Salmonella susceptibility?",
+   "back": "Low gastric acid (infancy, acid suppression, achlorhydria) or damaged gut (IBD, chemo, GI surgery, antibiotics)"
+  },
+  {
+   "front": "How S. Typhi crosses the gut and spreads?",
+   "back": "Via M cells of Peyer's patches; survives in macrophages; spreads to liver, spleen, nodes, marrow"
+  },
+  {
+   "front": "Gut inflammation: enteric fever vs NTS gastroenteritis?",
+   "back": "Enteric fever: mononuclear; NTS: neutrophilic (inflammatory diarrhea)"
+  },
+  {
+   "front": "Highest-incidence region for typhoid?",
+   "back": "Indian subcontinent (Pakistan, Bangladesh, Nepal, India)"
+  },
+  {
+   "front": "Most US typhoid cases are…?",
+   "back": "Travel-associated (78%), mainly to South Asia visiting friends/family; rarely vaccinated"
+  },
+  {
+   "front": "XDR S. Typhi: origin and resistance?",
+   "back": "Pakistan (Sindh, 2016), H58 clone; plasmid ESBL (ceftriaxone resistance) plus MDR"
+  },
+  {
+   "front": "MDR S. Typhi definition?",
+   "back": "Resistance to chloramphenicol, ampicillin, trimethoprim"
+  },
+  {
+   "front": "Typhoid incubation period?",
+   "back": "Mean 10–14 days (range 5–21)"
+  },
+  {
+   "front": "Most consistent feature of enteric fever?",
+   "back": "Prolonged high fever (>75%); abdominal pain only 30–40%"
+  },
+  {
+   "front": "Commonest symptom besides fever in enteric fever?",
+   "back": "Headache (~80%)"
+  },
+  {
+   "front": "Diarrhea vs constipation in typhoid?",
+   "back": "Diarrhea more common (22–28% vs 13–16%)"
+  },
+  {
+   "front": "Rose spots?",
+   "back": "Faint salmon blanching macules on trunk/chest, end of week 1, ~30%; culture-positive on biopsy"
+  },
+  {
+   "front": "Pulse finding in typhoid?",
+   "back": "Relative bradycardia at peak fever (<50%)"
+  },
+  {
+   "front": "Timing and cause of typhoid GI bleeding/perforation?",
+   "back": "Weeks 3–4; necrosis of ileocecal Peyer's patches"
+  },
+  {
+   "front": "Management of typhoid ileal perforation?",
+   "back": "Fluids, surgery, broaden antibiotics for polymicrobial peritonitis"
+  },
+  {
+   "front": "Typhoid neuropsychiatric features?",
+   "back": "Muttering delirium, coma vigil, picking at bedclothes; also meningitis, GBS"
+  },
+  {
+   "front": "Typhoid relapse rate and timing?",
+   "back": "Up to 10%, 2–3 weeks after fever resolves; same strain"
+  },
+  {
+   "front": "Chronic typhoid carrier definition?",
+   "back": "Shedding in stool or urine >1 year (2–5%)"
+  },
+  {
+   "front": "Chronic typhoid carriage risk factors?",
+   "back": "Women, infants, gallstones/biliary disease, S. haematobium bladder infection"
+  },
+  {
+   "front": "Cancer linked to chronic typhoid carriage?",
+   "back": "Gallbladder cancer"
+  },
+  {
+   "front": "Lab clue to typhoid?",
+   "back": "Leukopenia/neutropenia (15–25%); definitive diagnosis is culture"
+  },
+  {
+   "front": "Blood culture yield in typhoid?",
+   "back": "~40–60%"
+  },
+  {
+   "front": "Most sensitive single culture in typhoid?",
+   "back": "Bone marrow (~80%), unaffected by up to 5 days of antibiotics"
+  },
+  {
+   "front": "Role of rapid typhoid antibody tests?",
+   "back": "Moderate sensitivity/specificity; cannot replace blood culture"
+  },
+  {
+   "front": "Typhoid mortality untreated vs treated?",
+   "back": "10–30% untreated; <1% with prompt appropriate antibiotics"
+  },
+  {
+   "front": "Avoid which empiric drug for typhoid from South Asia?",
+   "back": "Fluoroquinolones (decreased ciprofloxacin susceptibility common)"
+  },
+  {
+   "front": "Oral drug for uncomplicated typhoid incl. FQ-resistant/ESBL strains?",
+   "back": "Azithromycin"
+  },
+  {
+   "front": "Empiric typhoid therapy after travel to Pakistan (XDR concern)?",
+   "back": "Carbapenem (e.g., meropenem) or azithromycin"
+  },
+  {
+   "front": "When to hospitalize for typhoid?",
+   "back": "Persistent vomiting, diarrhea or abdominal distension → IV therapy"
+  },
+  {
+   "front": "Adjunct for severe typhoid with shock or obtundation?",
+   "back": "Dexamethasone"
+  },
+  {
+   "front": "Treatment of FQ-susceptible chronic typhoid carrier?",
+   "back": "4 weeks oral ciprofloxacin (~80% eradication); surgery if stones/anatomic lesion"
+  },
+  {
+   "front": "Typhoid vaccines and minimum ages?",
+   "back": "Oral live Ty21a ≥6 y; Vi polysaccharide IM ≥2 y; conjugate (TCV) works <2 y"
+  },
+  {
+   "front": "Typhoid vaccine for a 1-week trip to South Asia?",
+   "back": "Yes, recommended even for trips <2 weeks; adjunct to food/water care"
+  },
+  {
+   "front": "Paratyphoid or NTS vaccine?",
+   "back": "None licensed"
+  },
+  {
+   "front": "Main NTS food sources?",
+   "back": "Eggs, poultry, undercooked meat, dairy, contaminated produce"
+  },
+  {
+   "front": "Pet sources of NTS?",
+   "back": "Reptiles and amphibians (turtles, iguanas, snakes), baby chicks/ducklings, rodents, hedgehogs"
+  },
+  {
+   "front": "Preventing S. Enteritidis from eggs?",
+   "back": "Cook eggs until yolk is solid; pasteurize egg products"
+  },
+  {
+   "front": "NTS gastroenteritis onset and course?",
+   "back": "6–48 h; fever, cramps, nonbloody diarrhea; resolves in 3–7 days"
+  },
+  {
+   "front": "Antibiotics for uncomplicated NTS gastroenteritis?",
+   "back": "No: no benefit; prolong carriage, raise relapse; give fluids"
+  },
+  {
+   "front": "Who gets preemptive antibiotics for NTS gastroenteritis?",
+   "back": "Neonates (≤3 mo), age >50 with atherosclerosis, immunosuppressed, valve/endovascular or major joint disease"
+  },
+  {
+   "front": "Suspect endovascular NTS infection when?",
+   "back": "High-grade/persistent bacteremia, esp. with aortic aneurysm, atherosclerosis, graft, valve disease"
+  },
+  {
+   "front": "Classic NTS arteritis presentation?",
+   "back": "Elderly patient, prolonged fever and back/chest/abdominal pain after gastroenteritis"
+  },
+  {
+   "front": "Treatment of NTS endocarditis or arteritis?",
+   "back": "6 weeks IV β-lactam plus early surgical resection of infected aneurysm"
+  },
+  {
+   "front": "NTS osteomyelitis host?",
+   "back": "Sickle cell disease/hemoglobinopathies"
+  },
+  {
+   "front": "Invasive NTS in sub-Saharan Africa?",
+   "back": "S. Typhimurium ST313; febrile illness without diarrhea; children <5 with malaria, HIV, malnutrition, sickle cell"
+  },
+  {
+   "front": "NTS meningitis groups?",
+   "back": "Infants 1–4 months and adults with HIV"
+  },
+  {
+   "front": "Arthritis after NTS gastroenteritis?",
+   "back": "Reactive arthritis, especially HLA-B27"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 24-year-old man returns from visiting family in India with 10 days of fever to 40°C, headache and anorexia. He has relative bradycardia and faint salmon-colored macules on his trunk. He took an oral antibiotic for 3 days before presenting, and two sets of blood cultures are negative. Which test is most likely to confirm the diagnosis?",
+   "options": [
+    "Repeat stool culture",
+    "Rapid antibody test (Tubex)",
+    "Bone marrow culture",
+    "Buffy-coat blood culture",
+    "Serum liver enzymes"
+   ],
+   "answer": 2,
+   "explain": "Bone marrow culture is ~80% sensitive and, unlike blood culture, its yield is not reduced by up to 5 days of prior antibiotics. (A: Stool culture is often negative early and becomes positive mainly in the third week.) (B: Rapid antibody tests have ~70–80% sensitivity and cannot replace culture.) (D: Buffy-coat culture shortens time to isolation but does not increase sensitivity.) (E: Liver enzyme elevation is nonspecific; only culture is diagnostic.) Source: Ch 0171, Enteric Fever — Diagnosis"
+  },
+  {
+   "q": "A 30-year-old woman develops high fever and abdominal pain 2 weeks after returning from Karachi, Pakistan. Enteric fever is suspected and she is admitted. Which empirical antibiotic is most appropriate while cultures are pending?",
+   "options": [
+    "Meropenem",
+    "Ciprofloxacin",
+    "Ceftriaxone",
+    "Amoxicillin",
+    "Trimethoprim-sulfamethoxazole"
+   ],
+   "answer": 0,
+   "explain": "With concern for ceftriaxone-resistant (XDR, ESBL) S. Typhi from Pakistan, treat empirically with a carbapenem (or azithromycin). (B: Fluoroquinolones should not be used empirically for infections acquired on the Indian subcontinent (DSC strains).) (C: XDR S. Typhi carries plasmid ESBL resistance, so ceftriaxone may fail.) (D: MDR strains are resistant to ampicillin.) (E: MDR strains are resistant to trimethoprim.) Source: Ch 0171, Treatment: Enteric (Typhoid) Fever"
+  },
+  {
+   "q": "A 19-year-old man hospitalized with culture-proven typhoid fever, now in his fourth week of illness, develops sudden severe abdominal pain, a rigid abdomen and hypotension. Upright radiograph shows free air under the diaphragm. What is the most appropriate management?",
+   "options": [
+    "Switch to oral azithromycin",
+    "Dexamethasone alone",
+    "Observation with serial abdominal examinations",
+    "Stool culture to confirm the organism",
+    "Fluid resuscitation, surgery and broadened antibiotics for polymicrobial peritonitis"
+   ],
+   "answer": 4,
+   "explain": "Intestinal perforation is life-threatening and needs immediate fluid resuscitation, surgical intervention and broadened coverage for polymicrobial peritonitis. (A: Changing the typhoid antibiotic does not address perforation or peritonitis.) (B: Dexamethasone is for severe enteric fever with shock and obtundation, not a substitute for surgery.) (C: Perforation requires immediate surgery, not observation.) (D: The diagnosis is already culture-proven; delay is dangerous.) Source: Ch 0171, Enteric Fever — Clinical Course"
+  },
+  {
+   "q": "A 46-year-old woman who works as a cook has had Salmonella Typhi in her stool for more than a year after typhoid fever. Ultrasound shows gallstones. The strain is fluoroquinolone-susceptible. Which approach is most likely to eradicate carriage?",
+   "options": [
+    "Four weeks of oral ciprofloxacin alone",
+    "Four weeks of oral ciprofloxacin plus surgical correction (cholecystectomy)",
+    "Oral Ty21a vaccine",
+    "Five days of oral azithromycin",
+    "No treatment, as carriage resolves spontaneously"
+   ],
+   "answer": 1,
+   "explain": "Ciprofloxacin for 4 weeks eradicates ~80% of FQ-susceptible carriage, but with an anatomic abnormality such as gallstones, eradication often requires antibiotics plus surgical correction. (A: Antibiotics alone often fail when gallstones are present.) (C: Vaccines prevent infection; they do not treat carriage.) (D: Carriage eradication requires a 4-week course.) (E: Chronic carriage persists >1 year and should be treated, especially in food handlers.) Source: Ch 0171, Treatment: Enteric (Typhoid) Fever"
+  },
+  {
+   "q": "A 22-year-old man with typhoid fever is admitted in shock and is obtunded. Parenteral antibiotics have been started. Which adjunctive therapy is supported for this presentation?",
+   "options": [
+    "Glucocorticoids continued for 2 weeks",
+    "Withholding antibiotics until susceptibilities return",
+    "Discharge on oral cefixime",
+    "Dexamethasone",
+    "Typhoid vaccination"
+   ],
+   "answer": 3,
+   "explain": "In critically ill patients with shock and obtundation, dexamethasone lowered mortality (10% vs 55%); severe enteric fever is one of the few indications for steroids in acute bacterial infection. (A: Steroid treatment beyond 48 h may increase relapse.) (B: Prompt antibiotics reduce mortality to <1%; untreated mortality is 10–30%.) (C: Patients with severe disease need hospitalization and parenteral therapy; cefixime also carries more clinical failure.) (E: Vaccination does not treat active infection.) Source: Ch 0171, Treatment: Enteric (Typhoid) Fever"
+  },
+  {
+   "q": "A healthy 28-year-old woman develops nausea, cramps, fever of 38.5°C and loose nonbloody stools 24 hours after eating undercooked eggs. Stool culture grows Salmonella Enteritidis. She is tolerating oral fluids. What is the most appropriate management?",
+   "options": [
+    "Oral fluid and electrolyte replacement without antibiotics",
+    "Ciprofloxacin for 5 days",
+    "A 48–72-hour preemptive antibiotic course",
+    "Admission for IV ceftriaxone",
+    "Typhoid vaccination of household contacts"
+   ],
+   "answer": 0,
+   "explain": "Uncomplicated NTS gastroenteritis is self-limited; antibiotics do not shorten illness and increase relapse and carriage. Treat dehydration with fluids and electrolytes. (B: Antibiotics are not used routinely and prolong carriage.) (C: Preemptive therapy is reserved for those at increased risk of invasive infection.) (D: She is healthy and tolerating fluids; admission and IV therapy are not needed.) (E: Typhoid vaccine does not prevent NTS; there is no NTS vaccine.) Source: Ch 0171, Treatment: Nontyphoidal Salmonellosis"
+  },
+  {
+   "q": "A 74-year-old man with known atherosclerotic disease and an abdominal aortic aneurysm had diarrhea 3 weeks ago. He now has persistent fever and back pain. Three of three blood culture sets grow nontyphoidal Salmonella. What is the most likely diagnosis?",
+   "options": [
+    "Reactive arthritis",
+    "Uncomplicated low-grade bacteremia",
+    "Infected aneurysm (arteritis)",
+    "Chronic carriage",
+    "Typhoid relapse"
+   ],
+   "answer": 2,
+   "explain": "Arteritis is suspected in elderly patients with prolonged fever and back, chest or abdominal pain after gastroenteritis; high-grade bacteremia (>50% of ≥3 sets) suggests endovascular infection, especially with an aneurysm. (A: Reactive arthritis follows gastroenteritis (HLA-B27) and does not cause high-grade bacteremia.) (B: More than 50% of cultures positive defines high-grade bacteremia.) (D: Chronic carriage is asymptomatic stool shedding.) (E: Typhoid relapse involves S. Typhi, not nontyphoidal Salmonella.) Source: Ch 0171, Bacteremia and Endovascular Infections"
+  },
+  {
+   "q": "In the patient in question 7, CT confirms an infected aortic aneurysm. What is the recommended treatment?",
+   "options": [
+    "Seven to 14 days of IV antibiotics",
+    "Six weeks of an IV β-lactam plus early surgical resection",
+    "A 2- to 4-week antibiotic course",
+    "A 48–72-hour preemptive course",
+    "Five days of oral azithromycin"
+   ],
+   "answer": 1,
+   "explain": "NTS endocarditis or arteritis needs 6 weeks of an IV β-lactam (ceftriaxone or ampicillin), and early surgical resection of infected aneurysms is recommended. (A: Seven to 14 days is for low-grade bacteremia.) (C: Two to 4 weeks is for extraintestinal nonvascular infection.) (D: A 48–72-h course is preemptive therapy for at-risk gastroenteritis.) (E: Five days of azithromycin is a regimen for enteric fever.) Source: Ch 0171, Treatment: Nontyphoidal Salmonellosis"
+  },
+  {
+   "q": "A 9-year-old boy with sickle cell disease has osteomyelitis of the femur, and bone biopsy grows nontyphoidal Salmonella. Which statement about management is correct?",
+   "options": [
+    "No antibiotics are needed because Salmonella infection is self-limited",
+    "A 48–72-hour course is sufficient",
+    "He should receive an NTS vaccine",
+    "Prolonged antibiotic treatment is recommended to reduce relapse and chronic osteomyelitis",
+    "Five days of oral azithromycin is adequate"
+   ],
+   "answer": 3,
+   "explain": "Salmonella osteomyelitis (often in sickle cell disease) needs prolonged antibiotic treatment to reduce the risk of relapse and chronic osteomyelitis. (A: Self-limited course applies to uncomplicated gastroenteritis, not osteomyelitis.) (B: A 48–72-h course is preemptive therapy for gastroenteritis.) (C: No vaccine against NTS is available.) (E: A short azithromycin course is an enteric fever regimen and too short for osteomyelitis.) Source: Ch 0171, Localized Infections"
+  },
+  {
+   "q": "A 5-week-old infant has diarrhea and fever, and stool culture grows nontyphoidal Salmonella. She is feeding and well hydrated. What is the most appropriate management?",
+   "options": [
+    "Oral rehydration only, because antibiotics prolong carriage",
+    "Repeat stool cultures until negative before deciding",
+    "Oral Ty21a vaccine",
+    "Discharge, since fever usually resolves within 72 hours",
+    "Preemptive antibiotic therapy"
+   ],
+   "answer": 4,
+   "explain": "Neonates (probably up to 3 months of age) are at increased risk of invasive NTS infection and should be considered for preemptive antibiotics. (A: Withholding antibiotics applies to uncomplicated gastroenteritis in low-risk hosts.) (B: Stool cultures stay positive for 4–5 weeks; waiting delays needed treatment.) (C: Ty21a's minimum age is 6 years, and it targets S. Typhi, not NTS.) (D: Neonates are especially susceptible to invasion and may need hospitalization.) Source: Ch 0171, Treatment: Nontyphoidal Salmonellosis"
+  },
+  {
+   "q": "A healthy 30-year-old plans a 10-day trip to Pakistan and asks about typhoid vaccination. Which statement is correct?",
+   "options": [
+    "Vaccination is recommended even for trips under 2 weeks, but food and water precautions are still needed",
+    "Oral Ty21a is a single dose with a booster every 2 years",
+    "The vaccine also protects against paratyphoid fever",
+    "Typhoid vaccination is required for international travel",
+    "Vi CPS is an oral live attenuated vaccine"
+   ],
+   "answer": 0,
+   "explain": "Typhoid vaccine is recommended for travel to high-risk areas such as southern Asia and should be considered even for trips <2 weeks; it is an adjunct to, not a substitute for, food and water precautions. (B: Ty21a is given on days 1, 3, 5 and 7, with the full series repeated every 5 years.) (C: There is no licensed paratyphoid vaccine.) (D: Typhoid vaccine is not required for international travel.) (E: Vi CPS is a parenteral polysaccharide vaccine; Ty21a is the oral live vaccine.) Source: Ch 0171, Prevention and Control"
+  },
+  {
+   "q": "A gram-negative bacillus is isolated from the blood of a febrile traveler. It is oxidase-negative, motile, does not ferment lactose and does not produce H2S. Which organism is most likely?",
+   "options": [
+    "Salmonella Enteritidis",
+    "Salmonella Typhimurium",
+    "Salmonella Typhi",
+    "Salmonella Gallinarum-Pullorum",
+    "Salmonella Choleraesuis"
+   ],
+   "answer": 2,
+   "explain": "All salmonellae except S. Typhi produce H2S; S. Typhi is motile, oxidase-negative and (like most salmonellae) does not ferment lactose. (A: S. Enteritidis produces H2S.) (B: S. Typhimurium produces H2S.) (D: S. Gallinarum-Pullorum is the only nonmotile salmonella.) (E: S. Choleraesuis produces H2S.) Source: Ch 0171, Etiology"
+  },
+  {
+   "q": "A 36-year-old man with advanced HIV infection has nontyphoidal Salmonella bacteremia. What treatment course is recommended?",
+   "options": [
+    "No antibiotics; give fluids only",
+    "One to 2 weeks of IV therapy followed by 4 weeks of an oral fluoroquinolone",
+    "A 48–72-hour preemptive course",
+    "Six weeks of an IV β-lactam",
+    "A single dose of ceftriaxone"
+   ],
+   "answer": 1,
+   "explain": "Patients with HIV/AIDS and NTS bacteremia should receive 1–2 weeks of IV therapy followed by 4 weeks of an oral fluoroquinolone; relapse calls for long-term suppression. (A: Bacteremia in HIV needs antibiotics.) (C: A 48–72-h course is preemptive therapy for at-risk gastroenteritis.) (D: Six weeks of an IV β-lactam is for endocarditis or arteritis.) (E: A single dose is not a recommended regimen.) Source: Ch 0171, Treatment: Nontyphoidal Salmonellosis"
+  },
+  {
+   "q": "Stool from a patient with nontyphoidal Salmonella gastroenteritis shows abundant neutrophils. Which mechanism best explains this finding?",
+   "options": [
+    "Mononuclear infiltration of Peyer's patches",
+    "Survival within macrophages and spread to reticuloendothelial organs",
+    "Biofilm formation on gallstones",
+    "IL-8–driven neutrophil infiltration of small- and large-bowel mucosa",
+    "Expression of the Vi capsular antigen"
+   ],
+   "answer": 3,
+   "explain": "NTS gastroenteritis features massive PMN infiltration of small and large bowel driven by IL-8, causing inflammatory diarrhea. (A: Mononuclear infiltration of the small bowel characterizes enteric fever.) (B: Macrophage survival and reticuloendothelial spread describe typhoidal salmonellae.) (C: Gallstone biofilms explain chronic carriage.) (E: The Vi antigen is restricted to S. Typhi and S. Paratyphi C.) Source: Ch 0171, Pathogenesis"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0177-bartonella-infections-including-cat-scratch-disease",
+ "name": "Bartonella Infections, Including Cat-Scratch Disease (Harrison Ch 177)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 177: Bartonella Infections, Including Cat-Scratch Disease.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "Bartonella microbiology?",
+   "back": "Fastidious, facultative intracellular, slow-growing gram-negative bacteria"
+  },
+  {
+   "front": "Three most common human Bartonella species?",
+   "back": "B. henselae, B. quintana, B. bacilliformis"
+  },
+  {
+   "front": "Bartonella species with a human reservoir (not zoonotic)?",
+   "back": "B. quintana and B. bacilliformis"
+  },
+  {
+   "front": "B. henselae: reservoir and main diseases?",
+   "back": "Cats (esp. kittens); cat-scratch disease, bacillary angiomatosis/peliosis, endocarditis"
+  },
+  {
+   "front": "B. quintana: vector and main diseases?",
+   "back": "Human body louse; trench fever, chronic bacteremia, endocarditis, bacillary angiomatosis"
+  },
+  {
+   "front": "B. bacilliformis: vector and disease?",
+   "back": "Sandfly (Lutzomyia verrucarum); Carrión's disease (Oroya fever, verruga peruana)"
+  },
+  {
+   "front": "Role of cat fleas in B. henselae?",
+   "back": "Cat-to-cat transmission; flea feces may be inoculated into humans by scratch or bite"
+  },
+  {
+   "front": "Principal cause of cat-scratch disease?",
+   "back": "Bartonella henselae"
+  },
+  {
+   "front": "CSD person-to-person transmission?",
+   "back": "Does not occur"
+  },
+  {
+   "front": "CSD node histology?",
+   "back": "Necrotizing granulomatous lymphadenitis: stellate granulomas, microabscesses"
+  },
+  {
+   "front": "Share of CSD that is typical?",
+   "back": "85–90%"
+  },
+  {
+   "front": "CSD primary inoculation lesion?",
+   "back": "Small (0.3–1 cm) painless red papule/pustule, days to 2 weeks after contact"
+  },
+  {
+   "front": "Timing of CSD lymphadenopathy?",
+   "back": "1–3 weeks or more after cat contact"
+  },
+  {
+   "front": "Most common CSD node sites?",
+   "back": "Axillary/epitrochlear > head/neck > inguinal/femoral"
+  },
+  {
+   "front": "CSD node character?",
+   "back": "Enlarged, usually painful; suppurates in ~10%"
+  },
+  {
+   "front": "CSD constitutional symptoms?",
+   "back": "~50% low-grade fever, malaise, anorexia; some night sweats/weight loss mimicking lymphoma"
+  },
+  {
+   "front": "Parinaud's oculoglandular syndrome?",
+   "back": "Conjunctivitis with ipsilateral preauricular lymphadenitis (atypical CSD)"
+  },
+  {
+   "front": "CSD neuroretinitis findings?",
+   "back": "Unilateral visual deterioration; papilledema with stellate macular exudates (macular star)"
+  },
+  {
+   "front": "Atypical CSD manifestations (10–15%)?",
+   "back": "Parinaud's, neuroretinitis, hepatosplenic, encephalitis, FUO, osteomyelitis, arthralgia, erythema nodosum"
+  },
+  {
+   "front": "CSD in patients >60 years?",
+   "back": "Lymphadenopathy more often absent; encephalitis and FUO more common"
+  },
+  {
+   "front": "CSD-associated FUO?",
+   "back": "Severe, mimics malignancy; hepatosplenic lesions, abdominal/mediastinal nodes, multifocal osteomyelitis"
+  },
+  {
+   "front": "Most commonly used test for CSD?",
+   "back": "Serology (IFA/EIA), often IgG alone; seroconversion may take weeks"
+  },
+  {
+   "front": "Share of CSD patients seronegative?",
+   "back": "10–20%"
+  },
+  {
+   "front": "Best test for seronegative CSD?",
+   "back": "PCR of pus aspirated from node or primary lesion"
+  },
+  {
+   "front": "CSD: when to exclude malignancy?",
+   "back": "Seronegative, nodes not regressing, or persistent constitutional symptoms"
+  },
+  {
+   "front": "Typical CSD treatment?",
+   "back": "Antibiotics not routinely indicated; consider azithromycin for extensive lymphadenopathy"
+  },
+  {
+   "front": "How to drain a suppurative CSD node?",
+   "back": "Large-bore needle aspiration, not incision and drainage (chronic draining tracts)"
+  },
+  {
+   "front": "Severe CSD neuroretinitis treatment?",
+   "back": "Doxycycline + rifampin 4–6 weeks; consider systemic glucocorticoids"
+  },
+  {
+   "front": "CSD in immunocompromised patients?",
+   "back": "Systemic antibiotics recommended"
+  },
+  {
+   "front": "Trench fever fever pattern?",
+   "back": "Periodic fever lasting 4–5 days, recurring at ~5-day intervals"
+  },
+  {
+   "front": "Urban trench fever population and risk factors?",
+   "back": "Homeless people; alcoholism, body louse infestation"
+  },
+  {
+   "front": "B. quintana bacteremia features in homeless people?",
+   "back": "Asymptomatic to fever, headache, severe leg pain, thrombocytopenia; may cause endocarditis"
+  },
+  {
+   "front": "Definitive diagnosis of trench fever?",
+   "back": "Blood culture isolation of B. quintana"
+  },
+  {
+   "front": "B. quintana bacteremia treatment?",
+   "back": "Gentamicin + doxycycline; treat even mild cases to prevent endocarditis"
+  },
+  {
+   "front": "Most common causes of culture-negative endocarditis?",
+   "back": "Coxiella burnetii and Bartonella species"
+  },
+  {
+   "front": "B. quintana vs B. henselae endocarditis host?",
+   "back": "B. quintana: homeless, lice, often normal valves; B. henselae: cats, preexisting valve disease"
+  },
+  {
+   "front": "Bartonella endocarditis serology?",
+   "back": "High-titer IgG ≥1:800; cannot distinguish species; cross-reacts with Coxiella and Chlamydia"
+  },
+  {
+   "front": "Bartonella endocarditis species identification?",
+   "back": "PCR and sequencing of valve tissue"
+  },
+  {
+   "front": "Empiric regimen for suspected Bartonella endocarditis?",
+   "back": "Gentamicin + doxycycline + ceftriaxone (ceftriaxone for HACEK); stop ceftriaxone when confirmed"
+  },
+  {
+   "front": "Only antibiotics bactericidal against Bartonella?",
+   "back": "Aminoglycosides; include ≥2 weeks in endocarditis"
+  },
+  {
+   "front": "Bacillary angiomatosis: host and organisms?",
+   "back": "Severely immunocompromised (HIV, CD4 <100); B. henselae or B. quintana"
+  },
+  {
+   "front": "BA lesion distribution by species?",
+   "back": "Hepatosplenic (peliosis): B. henselae only; subcutaneous and lytic bone: more often B. quintana"
+  },
+  {
+   "front": "Bacillary angiomatosis skin and bone findings?",
+   "back": "Painless tan/red/purple papules, nodules, plaques; painful lytic long-bone lesions"
+  },
+  {
+   "front": "Bacillary angiomatosis diagnosis and stain?",
+   "back": "Histology; Warthin-Starry silver stain shows bacillary clusters; DDx Kaposi's sarcoma"
+  },
+  {
+   "front": "BA/peliosis treatment and prevention in HIV?",
+   "back": "Doxycycline or macrolide 3 months (BA), 4 months (peliosis); suppress until CD4 >200"
+  },
+  {
+   "front": "Carrión's disease phases?",
+   "back": "Oroya fever (acute bacteremic, hemolytic) then verruga peruana (late eruptive skin lesions)"
+  },
+  {
+   "front": "Oroya fever presentation?",
+   "back": "Andes traveler: acute severe hemolytic anemia, jaundice, hepatomegaly; intraerythrocytic bacilli on Giemsa film"
+  },
+  {
+   "front": "Common secondary infection in Oroya fever?",
+   "back": "Salmonella (typhi and non-typhi); suspect when fever persists or recurs"
+  },
+  {
+   "front": "Verruga peruana?",
+   "back": "Red hemangioma-like vascular skin lesions weeks–months after Oroya fever; persist up to 1 year"
+  },
+  {
+   "front": "Oroya fever mortality?",
+   "back": "Up to 40% untreated, ~10% treated; anasarca and petechiae predict poor outcome"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 24-year-old woman adopted a kitten 1 month ago. She noticed a small painless papule on her hand, and 2 weeks later a tender axillary lymph node (3 cm, not fluctuant). She has mild malaise and is otherwise well. Bartonella serology is positive. What is the most appropriate management?",
+   "options": [
+    "Incision and drainage of the node",
+    "Immediate excisional lymph node biopsy",
+    "Supportive care; antibiotics are not routinely indicated",
+    "Doxycycline plus rifampin for 4–6 weeks",
+    "Gentamicin plus doxycycline"
+   ],
+   "answer": 2,
+   "explain": "Typical cat-scratch disease is self-limited; antibiotics are not routinely indicated. Azithromycin is considered only for extensive lymphadenopathy. (A: Incision and drainage causes chronic draining tracts; suppurative nodes are aspirated, and this node is not suppurative.) (B: Biopsy is reserved for seronegative patients whose nodes fail to regress or whose constitutional symptoms persist.) (D: Doxycycline plus rifampin is for severe neuroretinitis and other atypical disease.) (E: Gentamicin plus doxycycline treats B. quintana bacteremia and trench fever.) Source: Ch 0177, Cat-Scratch Disease — Treatment"
+  },
+  {
+   "q": "A 10-year-old boy with serologically confirmed cat-scratch disease develops a tense, fluctuant, painful epitrochlear node. What is the preferred way to manage the suppurative node?",
+   "options": [
+    "Large-bore needle aspiration",
+    "Incision and drainage",
+    "Doxycycline plus rifampin for 4–6 weeks without drainage",
+    "Gentamicin plus doxycycline",
+    "Erythromycin for 3 months"
+   ],
+   "answer": 0,
+   "explain": "Suppurative nodes should be drained by large-bore needle aspiration, not by incision and drainage. (B: Incision and drainage is avoided because it leads to chronic draining tracts.) (C: Doxycycline plus rifampin is for severe neuroretinitis and other atypical manifestations, and does not drain the node.) (D: Gentamicin plus doxycycline is the B. quintana bacteremia regimen.) (E: Prolonged erythromycin treats bacillary angiomatosis.) Source: Ch 0177, Cat-Scratch Disease — Treatment"
+  },
+  {
+   "q": "A 30-year-old man has a primary papule on his forearm and tender axillary lymphadenopathy 3 weeks after being scratched by a cat. Acute and convalescent Bartonella serologies are negative. The node becomes fluctuant and is aspirated. Which test on the aspirated pus is best for rapid, definitive diagnosis?",
+   "options": [
+    "Bartonella IgM serology",
+    "Bacterial culture of the aspirate",
+    "Warthin-Starry silver stain",
+    "Polymerase chain reaction (PCR)",
+    "Cytology"
+   ],
+   "answer": 3,
+   "explain": "PCR of pus aspirated from a lymph node or the primary lesion is highly sensitive and specific, and is particularly useful for rapid, definitive diagnosis in seronegative patients. (A: CSD serodiagnosis is often based on IgG alone, without IgM, so a negative IgM does not exclude it.) (B: Culture has low sensitivity.) (C: Warthin-Starry staining has low sensitivity.) (E: Cytology has low specificity.) Source: Ch 0177, Cat-Scratch Disease — Diagnosis"
+  },
+  {
+   "q": "A 28-year-old woman with a new kitten has deteriorating vision in the left eye. Fundoscopy shows papilledema with stellate macular exudates. Which organism is the most likely cause?",
+   "options": [
+    "Bartonella quintana",
+    "Bartonella henselae",
+    "Bartonella bacilliformis",
+    "Coxiella burnetii",
+    "Bartonella vinsonii subsp. berkhoffii"
+   ],
+   "answer": 1,
+   "explain": "Neuroretinitis (unilateral visual loss, papilledema, macular star) is an atypical manifestation of cat-scratch disease, whose principal agent is B. henselae, carried by cats and kittens. (A: B. quintana causes trench fever, chronic bacteremia and endocarditis; it is louse-borne with a human reservoir.) (C: B. bacilliformis causes Carrión's disease in the Andes.) (D: C. burnetii is a cause of culture-negative endocarditis, not cat-scratch disease.) (E: B. vinsonii subsp. berkhoffii causes endocarditis and is associated with dogs.) Source: Ch 0177, Cat-Scratch Disease — Clinical Manifestations"
+  },
+  {
+   "q": "Compared with younger patients, which presentation of cat-scratch disease is more common in patients older than 60 years?",
+   "options": [
+    "Suppurative axillary lymphadenitis",
+    "Transmission to other household members",
+    "Painful epitrochlear lymphadenopathy with a primary papule",
+    "Arthritis and arthralgia",
+    "Encephalitis and fever of unknown origin without lymphadenopathy"
+   ],
+   "answer": 4,
+   "explain": "In patients >60 years, lymphadenopathy is more often absent, while encephalitis and FUO are more common than in younger patients. (A: Lymphadenopathy is less often present in the elderly.) (B: Person-to-person transmission does not occur.) (C: The typical nodal presentation is less common in the elderly.) (D: CSD arthritis and arthralgia mostly affect women >20 years; it is not described as more common in the elderly.) Source: Ch 0177, Cat-Scratch Disease — Clinical Manifestations"
+  },
+  {
+   "q": "A 45-year-old man has had cervical lymphadenopathy for 3 months after cat contact. Acute and convalescent Bartonella serologies are negative, the nodes have not regressed, and he has persistent night sweats and weight loss. What is the most appropriate next step?",
+   "options": [
+    "Azithromycin for 5 days",
+    "Reassurance, since node shrinkage in cat-scratch disease can take months",
+    "Lymph node biopsy",
+    "Repeat Bartonella serology in 6 weeks",
+    "Incision and drainage of the largest node"
+   ],
+   "answer": 2,
+   "explain": "When acute and convalescent sera are negative, nodes fail to regress and constitutional symptoms persist, malignancy must be ruled out. When data are less supportive of CSD, lymph node biopsy (rather than fine-needle aspiration) is preferred. (A: Azithromycin is considered only for extensive lymphadenopathy in clinically typical CSD.) (B: Slow regression is typical of CSD, but persistent constitutional symptoms with negative serology require excluding malignancy.) (D: Paired sera are already negative; delaying risks missing malignancy.) (E: Incision and drainage causes chronic draining tracts and does not provide a diagnosis.) Source: Ch 0177, Approach to the Patient: Cat-Scratch Disease"
+  },
+  {
+   "q": "A 52-year-old homeless man with alcohol use disorder and body louse infestation has recurrent fevers lasting about 4–5 days, recurring every 5 days, with headache, severe leg pain and thrombocytopenia. Blood cultures grow a slow-growing gram-negative organism after prolonged incubation. Which organism is most likely?",
+   "options": [
+    "Bartonella quintana",
+    "Bartonella henselae",
+    "Bartonella bacilliformis",
+    "Coxiella burnetii",
+    "Bartonella elizabethae"
+   ],
+   "answer": 0,
+   "explain": "Homelessness, alcoholism and body lice with periodic (5-day) fever, leg pain and thrombocytopenia describe B. quintana bacteremia (\"urban trench fever\"). Definitive diagnosis is by blood culture. (B: B. henselae is acquired from cats and causes cat-scratch disease.) (C: B. bacilliformis is transmitted by sandflies in the Andes.) (D: C. burnetii is a cause of culture-negative endocarditis and is not the louse-borne trench fever agent.) (E: B. elizabethae causes endocarditis and is associated with rats and dogs.) Source: Ch 0177, Trench Fever and Chronic Bacteremia"
+  },
+  {
+   "q": "A homeless man with body lice has mildly symptomatic Bartonella quintana bacteremia. Echocardiography shows no vegetations. What is the most appropriate treatment?",
+   "options": [
+    "No treatment, since the illness is mild and self-limited",
+    "Azithromycin for 5 days",
+    "Erythromycin for 3 months",
+    "Gentamicin plus doxycycline",
+    "Chloramphenicol plus a β-lactam"
+   ],
+   "answer": 3,
+   "explain": "Gentamicin plus doxycycline was superior to placebo in eradicating B. quintana bacteremia in homeless people. Bacteremia should be treated even in mild cases to prevent endocarditis. (A: Even mild bacteremia is treated to prevent endocarditis.) (B: Azithromycin for 5 days is the option for extensive lymphadenopathy in typical CSD.) (C: Prolonged erythromycin treats bacillary angiomatosis.) (E: Chloramphenicol plus a β-lactam treats Oroya fever.) Source: Ch 0177, Treatment: B. quintana Bacteremia"
+  },
+  {
+   "q": "A 55-year-old homeless man has culture-negative aortic valve endocarditis. Bartonella IgG titer is 1:1600. He is started on gentamicin, doxycycline and ceftriaxone while awaiting confirmation. Which statement about this regimen is correct?",
+   "options": [
+    "Ceftriaxone is the agent that is bactericidal against Bartonella",
+    "Ceftriaxone mainly covers other causes of culture-negative endocarditis, such as HACEK organisms, and is stopped once Bartonella is confirmed",
+    "Gentamicin can be stopped after 5 days once the patient defervesces",
+    "Doxycycline is given for 2 weeks",
+    "If gentamicin is contraindicated, erythromycin is added to doxycycline"
+   ],
+   "answer": 1,
+   "explain": "Empirical therapy for suspected Bartonella endocarditis is gentamicin, doxycycline and ceftriaxone. Ceftriaxone's main role is to treat other causes of culture-negative endocarditis, including HACEK organisms, and it is stopped once Bartonella is confirmed. (A: Aminoglycosides are the only antibiotics known to be bactericidal against Bartonella.) (C: The aminoglycoside should be included for ≥2 weeks.) (D: Doxycycline is given for 6 weeks.) (E: If gentamicin is contraindicated, rifampin is added to doxycycline.) Source: Ch 0177, Treatment: Bartonella Endocarditis"
+  },
+  {
+   "q": "A 60-year-old cat owner with preexisting valve disease has culture-negative endocarditis and a high-titer IgG to Bartonella henselae. His valve is resected. How is the infecting Bartonella species best identified?",
+   "options": [
+    "Routine immunofluorescence serology against B. henselae and B. quintana",
+    "Standard blood cultures, which are positive in most cases",
+    "PCR and DNA sequencing of the valve tissue",
+    "Giemsa-stained blood film for intraerythrocytic bacilli",
+    "Blood cultures incubated for 5 days"
+   ],
+   "answer": 2,
+   "explain": "Species-level identification is usually done by PCR and DNA sequencing of valve tissue (infrequently blood). (A: Because of cross-antigenicity, routine serology does not distinguish B. quintana from B. henselae.) (B: Blood cultures are positive in only ~25% of cases, mostly B. quintana and rarely B. henselae.) (D: Intraerythrocytic bacilli on Giemsa film are a finding in Carrión's disease (B. bacilliformis).) (E: Cultures require special techniques and prolonged incubation of up to 6 weeks.) Source: Ch 0177, Bartonella Endocarditis — Diagnosis"
+  },
+  {
+   "q": "A 38-year-old man with HIV (CD4 count 40/μL) who is homeless with body lice has several painless purple skin papules, fever and a painful lytic lesion of the tibia. Biopsy of a skin lesion confirms bacillary angiomatosis. What is the most appropriate treatment?",
+   "options": [
+    "Azithromycin 500 mg on day 1, then 250 mg daily for 4 days",
+    "Chloramphenicol plus a β-lactam",
+    "Gentamicin plus doxycycline plus ceftriaxone",
+    "No antibiotics; the lesions are self-limited",
+    "Doxycycline for 3 months, then suppressive therapy until CD4 count is >200/μL"
+   ],
+   "answer": 4,
+   "explain": "Bacillary angiomatosis is treated with prolonged doxycycline or a macrolide (3 months). In HIV-infected patients, suppressive therapy continues until the CD4 count is >200/μL. (A: Short-course azithromycin is the option for extensive lymphadenopathy in typical CSD.) (B: Chloramphenicol plus a β-lactam treats Oroya fever.) (C: This is the empirical regimen for suspected Bartonella endocarditis.) (D: Systemic antibiotics are recommended in immunocompromised patients; prolonged therapy is recommended for bacillary angiomatosis.) Source: Ch 0177, Bacillary Angiomatosis and Peliosis — Treatment and Prevention"
+  },
+  {
+   "q": "A 41-year-old man with advanced HIV (CD4 count 30/μL) who owns several cats has fever and abdominal pain. CT shows multiple hypodense hepatic lesions, and liver biopsy shows small blood-filled cystic spaces partly lined by endothelial cells. Which organism is responsible?",
+   "options": [
+    "Bartonella henselae",
+    "Bartonella quintana",
+    "Bartonella bacilliformis",
+    "Bartonella clarridgeiae",
+    "Coxiella burnetii"
+   ],
+   "answer": 0,
+   "explain": "Bacillary peliosis (blood-filled cystic lesions mainly in the liver) is caused by B. henselae; hepatosplenic lesions are caused only by B. henselae. Cat contact increases the risk. (B: B. quintana causes cutaneous, subcutaneous and lytic bone lesions, but not hepatosplenic disease.) (C: B. bacilliformis causes Carrión's disease.) (D: B. clarridgeiae is only possibly associated with cat-scratch disease.) (E: C. burnetii is a cause of culture-negative endocarditis.) Source: Ch 0177, Bacillary Angiomatosis and Peliosis — Definition and Etiology"
+  },
+  {
+   "q": "A 25-year-old traveler returns from an Andean valley in Peru with fever, jaundice, hepatomegaly and severe hemolytic anemia with marked reticulocytosis. A Giemsa-stained blood film shows intraerythrocytic bacilli. He defervesces on antibiotics, but fever recurs 5 days later. Which complication should be specifically suspected?",
+   "options": [
+    "Cat-scratch disease",
+    "Verruga peruana",
+    "Trench fever",
+    "Secondary Salmonella infection",
+    "Bacillary angiomatosis"
+   ],
+   "answer": 3,
+   "explain": "This is Oroya fever (B. bacilliformis). Secondary Salmonella infection (typhi and non-typhi) is common and should be suspected when fever persists or recurs after defervescence. (A: Cat-scratch disease is caused by B. henselae from cats.) (B: Verruga peruana is the late eruptive cutaneous phase, appearing weeks to months later as vascular skin lesions.) (C: Trench fever is caused by louse-borne B. quintana.) (E: Bacillary angiomatosis occurs in severely immunocompromised patients.) Source: Ch 0177, Carrión's Disease — Clinical Manifestations"
+  },
+  {
+   "q": "A 36-year-old man with HIV (CD4 count 60/μL) has several friable violaceous skin papules. Biopsy shows lobular proliferation of small blood vessels lined by enlarged endothelial cells with a neutrophil-predominant infiltrate; Warthin-Starry stain shows clusters of bacilli. He has not traveled. What is the diagnosis?",
+   "options": [
+    "Kaposi's sarcoma",
+    "Bacillary angiomatosis",
+    "Pyogenic granuloma",
+    "Verruga peruana",
+    "Bacillary peliosis"
+   ],
+   "answer": 1,
+   "explain": "Bacillary angiomatosis shows lobular proliferation of small blood vessels lined by enlarged endothelial cells with a neutrophil-predominant mixed infiltrate; Warthin-Starry staining reveals clusters of bacilli. (A: Kaposi's sarcoma is in the differential, but bacilli on Warthin-Starry stain indicate bacillary angiomatosis.) (C: Pyogenic granuloma is in the differential but does not show bacilli clusters.) (D: Verruga peruana is caused by B. bacilliformis in the Andes; he has not traveled.) (E: Bacillary peliosis involves blood-filled cystic lesions, primarily in the liver.) Source: Ch 0177, Bacillary Angiomatosis and Peliosis — Pathology"
+  }
+ ]
+},
+{
  "id": "harrison-ch0183-tuberculosis",
  "name": "Tuberculosis (Harrison Ch 183)",
  "blurb": "Step 2 CK review of Harrison's 22e Chapter 183: Tuberculosis.",
@@ -46551,6 +48015,762 @@ const HARRISON_TOPICS = [
  ]
 },
 {
+ "id": "harrison-ch0192-rickettsial-diseases",
+ "name": "Rickettsial Diseases (Harrison Ch 192)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 192: Rickettsial Diseases.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "Rickettsiae: organism type?",
+   "back": "Small obligately intracellular gram-negative coccobacilli; mostly tick/mite/flea/louse-borne"
+  },
+  {
+   "front": "Lab clues common to rickettsial infections?",
+   "back": "Thrombocytopenia, normal or low WBC, raised aminotransferases, hyponatremia"
+  },
+  {
+   "front": "Empirical drug of choice for most rickettsial infections?",
+   "back": "Doxycycline"
+  },
+  {
+   "front": "Only rickettsial agent causing chronic illness?",
+   "back": "Coxiella burnetii (Q fever)"
+  },
+  {
+   "front": "Agent causing recrudescent typhus (Brill-Zinsser)?",
+   "back": "Rickettsia prowazekii, reactivating years after epidemic typhus"
+  },
+  {
+   "front": "Rickettsiae with highest case-fatality (in order)?",
+   "back": "R. rickettsii (RMSF) > R. prowazekii > O. tsutsugamushi > R. conorii > R. typhi"
+  },
+  {
+   "front": "Basic mechanism of injury in RMSF?",
+   "back": "Endothelial infection → increased vascular permeability (edema, hypovolemia); not occlusive thrombosis"
+  },
+  {
+   "front": "RMSF vectors in the US?",
+   "back": "Dermacentor variabilis (American dog tick, east), D. andersoni (Rocky Mountain wood tick, west), Rhipicephalus sanguineus (Arizona)"
+  },
+  {
+   "front": "Highest US prevalence of RMSF?",
+   "back": "South-central and southeastern states; tick season April–September"
+  },
+  {
+   "front": "Main reason for RMSF deaths in antibiotic era (~3–5%)?",
+   "back": "Delayed diagnosis and treatment"
+  },
+  {
+   "front": "Tick feeding time needed to transmit R. rickettsii?",
+   "back": "≥6 hours"
+  },
+  {
+   "front": "RMSF rash progression?",
+   "back": "Macules on wrists and ankles → extremities and trunk → petechiae; palms/soles late or never"
+  },
+  {
+   "front": "RMSF rash frequency early?",
+   "back": "14% on day 1, 49% in first 3 days; absent in ~10%"
+  },
+  {
+   "front": "Classic RMSF triad in first 3 days?",
+   "back": "Fever, rash, tick exposure: present in only 3%"
+  },
+  {
+   "front": "Share of RMSF patients recalling a tick bite?",
+   "back": "Only 60%"
+  },
+  {
+   "front": "Cause of hyponatremia in RMSF?",
+   "back": "Appropriate ADH secretion for hypovolemia (56%)"
+  },
+  {
+   "front": "Main determinants of RMSF outcome?",
+   "back": "Respiratory failure (noncardiogenic pulmonary edema) and CNS involvement (encephalitis)"
+  },
+  {
+   "front": "Fulminant RMSF (death within 5 days) risk group?",
+   "back": "Black men with G6PD deficiency"
+  },
+  {
+   "front": "Only useful acute diagnostic test for RMSF?",
+   "back": "Immunohistology/PCR of skin biopsy of a rash lesion (70% sens, 100% spec)"
+  },
+  {
+   "front": "RMSF serology at presentation?",
+   "back": "Usually negative (titer appears 7–10 days); never delay treatment"
+  },
+  {
+   "front": "Blood PCR in RMSF?",
+   "back": "Not adequately sensitive"
+  },
+  {
+   "front": "RMSF drug of choice in children?",
+   "back": "Doxycycline; up to five courses with minimal dental-staining risk"
+  },
+  {
+   "front": "RMSF: drugs with no role or harm?",
+   "back": "β-lactams, erythromycin, aminoglycosides no role; sulfa drugs worse than no treatment"
+  },
+  {
+   "front": "Doxycycline duration for rickettsioses?",
+   "back": "Until afebrile and improving, usually 3–5 days after defervescence"
+  },
+  {
+   "front": "Doxycycline prophylaxis after a tick bite for RMSF?",
+   "back": "No proven role; prevention is tick avoidance"
+  },
+  {
+   "front": "Tâche noire?",
+   "back": "Inoculation eschar of Mediterranean spotted fever (R. conorii), appearing before fever"
+  },
+  {
+   "front": "Severe MSF (50% mortality) risk factors?",
+   "back": "Diabetes, alcoholism, heart failure"
+  },
+  {
+   "front": "Most frequently imported rickettsiosis?",
+   "back": "African tick-bite fever (R. africae): multiple eschars, lymphadenopathy, sparse/vesicular rash"
+  },
+  {
+   "front": "Rickettsialpox: organism, vector, place?",
+   "back": "R. akari; house mouse mite; mainly New York City"
+  },
+  {
+   "front": "Rickettsialpox lesions?",
+   "back": "Painless black eschar with halo, then papulovesicular rash that crusts and heals without scarring"
+  },
+  {
+   "front": "Epidemic typhus transmission?",
+   "back": "Body louse feces autoinoculated by scratching; also flying squirrels (US)"
+  },
+  {
+   "front": "Epidemic typhus setting?",
+   "back": "Wars, disasters, refugee camps; poor hygiene, cold areas"
+  },
+  {
+   "front": "Epidemic typhus rash?",
+   "back": "Starts upper trunk ~day 5, generalizes, sparing face, palms and soles"
+  },
+  {
+   "front": "Murine typhus: organism and transmission?",
+   "back": "R. typhi; flea feces (rats/Oriental rat flea; opossum–cat flea in Texas, S. California)"
+  },
+  {
+   "front": "Murine typhus rash?",
+   "back": "In ~half; faint, axilla/inner arm, trunk > extremities, rarely palms/soles"
+  },
+  {
+   "front": "Factor worsening murine typhus?",
+   "back": "Sulfonamide treatment (also older age, underlying disease)"
+  },
+  {
+   "front": "Scrub typhus: organism, vector, region?",
+   "back": "Orientia tsutsugamushi; chiggers in scrub, wet season; Asia, N. Australia, Pacific/Indian Ocean islands"
+  },
+  {
+   "front": "Severe scrub typhus treatment?",
+   "back": "Doxycycline + azithromycin (better than either alone)"
+  },
+  {
+   "front": "HME: organism, vector, cell infected?",
+   "back": "Ehrlichia chaffeensis; Lone Star tick (A. americanum); monocytes/macrophages"
+  },
+  {
+   "front": "HGA: organism, vector, cell infected?",
+   "back": "Anaplasma phagocytophilum; Ixodes tick (Lyme areas); neutrophils"
+  },
+  {
+   "front": "Typical labs of HME/HGA?",
+   "back": "Leukopenia, thrombocytopenia, raised aminotransferases; rash uncommon"
+  },
+  {
+   "front": "Morulae on smear: HME vs HGA?",
+   "back": "HME <10% (monocytes); HGA 20–75% (neutrophils)"
+  },
+  {
+   "front": "Best acute test for ehrlichiosis/anaplasmosis?",
+   "back": "Blood PCR before doxycycline"
+  },
+  {
+   "front": "Rash in HGA usually means?",
+   "back": "Co-infection with Borrelia (erythema migrans)"
+  },
+  {
+   "front": "Ehrlichiosis/anaplasmosis alternative when doxycycline contraindicated?",
+   "back": "Rifampin (HGA: pregnancy, children)"
+  },
+  {
+   "front": "Q fever transmission?",
+   "back": "Inhaled aerosols from parturient sheep, goats, cattle (placenta, fluids); 1–10 organisms suffice"
+  },
+  {
+   "front": "Acute Q fever presentations?",
+   "back": "Flu-like with severe retro-orbital headache; pneumonia or hepatitis (varies by region)"
+  },
+  {
+   "front": "Q fever serology: acute vs chronic?",
+   "back": "Acute: fourfold rise phase II IgG; chronic: high phase I IgG ± positive PCR"
+  },
+  {
+   "front": "Chronic Q fever: forms and risk factors?",
+   "back": "Culture-negative endocarditis, infected aneurysm/vascular graft; valvulopathy, prosthesis, aneurysm, immunocompromise"
+  },
+  {
+   "front": "Q fever treatment: acute / pregnancy / chronic?",
+   "back": "Doxycycline 14 d / TMP-SMX through pregnancy / doxycycline + hydroxychloroquine 18 mo (24 mo if prosthetic)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "An 8-year-old boy in North Carolina is brought in during June with 3 days of fever, severe headache, myalgia and vomiting. He went camping in the woods 6 days ago. There is no rash. Platelets are 98,000/µL and sodium is 131 mEq/L. Which is the most appropriate next step?",
+   "options": [
+    "Amoxicillin, and reassess in 48 hours",
+    "Send spotted fever serology and treat only if positive",
+    "Start doxycycline now",
+    "Start trimethoprim-sulfamethoxazole to avoid tooth staining",
+    "Start azithromycin to avoid tooth staining"
+   ],
+   "answer": 2,
+   "explain": "Rocky Mountain spotted fever is suspected: tick-season exposure, fever, headache, thrombocytopenia and hyponatremia, and the rash is often absent early. Start doxycycline (the drug of choice for children and adults) immediately. Up to five courses carry minimal risk of dental staining in children. (A: β-Lactam antibiotics have no role in treating RMSF.) (B: Serology is usually negative at presentation; treatment should not be delayed while awaiting it.) (D: Sulfa-containing drugs are associated with worse outcomes than no treatment at all.) (E: There is little clinical experience with azithromycin in RMSF, and it is not recommended.) Source: Ch 0192, Rocky Mountain Spotted Fever — Treatment"
+  },
+  {
+   "q": "A 40-year-old man has fever, headache and a maculopapular rash that began on his wrists and ankles 2 days ago, after a tick bite in Oklahoma. Rocky Mountain spotted fever is suspected. Which test is most useful for confirming the diagnosis during the acute illness?",
+   "options": [
+    "Immunohistologic staining (or PCR) of a punch biopsy of a rash lesion",
+    "PCR for Rickettsia rickettsii DNA in peripheral blood",
+    "IgM antibody to spotted fever group rickettsiae",
+    "Indirect immunofluorescence IgG titer on the presenting serum sample",
+    "Blood culture"
+   ],
+   "answer": 0,
+   "explain": "Immunohistologic examination of a rash biopsy is the only test proven useful during acute RMSF (3-mm punch: 70% sensitive, 100% specific). PCR on the biopsy is likely even more sensitive. (B: Blood PCR is not adequately sensitive, because few organisms circulate.) (C: IgM is no more sensitive early and is subject to nonspecific cross-reactivity.) (D: A reactive IFA titer does not appear until 7–10 days after onset; a positive titer in the first 5–6 days reflects pre-existing antibody.) (E: Culture of rickettsiae needs cell culture and is seldom undertaken because of technical difficulty and biohazard.) Source: Ch 0192, Rocky Mountain Spotted Fever — Diagnosis"
+  },
+  {
+   "q": "A 30-year-old Black man presents in July with fever and confusion 3 days after onset of illness. He deteriorates and dies on day 5, and autopsy confirms Rocky Mountain spotted fever. Which host factor is most associated with this fulminant course?",
+   "options": [
+    "Asplenia",
+    "Diabetes mellitus",
+    "Alcoholism",
+    "HIV infection",
+    "Glucose-6-phosphate dehydrogenase deficiency"
+   ],
+   "answer": 4,
+   "explain": "Fulminant RMSF, fatal within 5 days of onset, is seen most often in Black men with G6PD deficiency. (A: Asplenia is listed among conditions raising the risk of death in HME, not fulminant RMSF.) (B: Diabetes is linked to the severe form of Mediterranean spotted fever.) (C: Alcoholism is linked to the severe form of Mediterranean spotted fever.) (D: HIV is listed among conditions raising the risk of death in HME.) Source: Ch 0192, Rocky Mountain Spotted Fever — Clinical Manifestations"
+  },
+  {
+   "q": "A 52-year-old woman returns from a safari in rural South Africa with fever, headache and tender regional lymphadenopathy. She has three black crusted lesions surrounded by erythema on her legs and a sparse vesicular rash. Which organism is the most likely cause?",
+   "options": [
+    "Rickettsia rickettsii",
+    "Rickettsia africae",
+    "Rickettsia typhi",
+    "Orientia tsutsugamushi",
+    "Rickettsia prowazekii"
+   ],
+   "answer": 1,
+   "explain": "African tick-bite fever (R. africae) occurs in rural sub-Saharan Africa. Its Amblyomma ticks feed in groups, so multiple eschars, regional lymphadenopathy and a sparse or vesicular rash are typical. It is the rickettsiosis most often imported into Europe and North America. (A: R. rickettsii occurs in the Americas, and eschars occur in <1% of RMSF.) (C: Murine typhus (R. typhi) does not cause an eschar.) (D: Scrub typhus occurs in Asia, Australia and the Pacific and Indian Ocean islands.) (E: Louse-borne typhus (R. prowazekii) does not cause an eschar.) Source: Ch 0192, Mediterranean Spotted Fever, African Tick-Bite Fever"
+  },
+  {
+   "q": "A 34-year-old man living in a New York City apartment building has a 1.5-cm painless black crusted lesion with an erythematous halo on his thigh, with an enlarged regional lymph node. Four days after fever began, he developed a papulovesicular rash whose lesions crust over. Which vector transmitted this infection?",
+   "options": [
+    "The human body louse",
+    "The Oriental rat flea",
+    "The American dog tick",
+    "The house mouse mite",
+    "A larval trombiculid mite (chigger)"
+   ],
+   "answer": 3,
+   "explain": "This is rickettsialpox (R. akari), seen mainly in New York City and transmitted by the mite of the house mouse (Liponyssoides sanguineus). A painless black eschar with a halo and regional nodes precedes fever, then a rash of papules, vesicles and crusts. (A: The body louse transmits epidemic typhus (R. prowazekii).) (B: The Oriental rat flea transmits murine typhus (R. typhi).) (C: The American dog tick transmits RMSF.) (E: Chiggers transmit scrub typhus in Asia and the Pacific.) Source: Ch 0192, Rickettsialpox"
+  },
+  {
+   "q": "A 45-year-old man in south Texas, who feeds stray cats and opossums behind his house, has 5 days of fever, headache and a dry cough. A faint macular rash is found only on careful inspection of the axillae and inner arms; the palms and soles are spared. Platelets are low and aminotransferases mildly raised. Which organism is most likely?",
+   "options": [
+    "Rickettsia typhi",
+    "Rickettsia prowazekii",
+    "Rickettsia rickettsii",
+    "Ehrlichia chaffeensis",
+    "Coxiella burnetii"
+   ],
+   "answer": 0,
+   "explain": "Murine typhus (R. typhi) occurs mainly in Texas and southern California, where an opossum–cat flea cycle is suspected; animal exposure is reported in ~40%. The rash is often faint, best seen in the axilla or inner arm, involves the trunk more than the extremities, and rarely involves the palms or soles. Cough is common. (B: R. prowazekii is louse-borne and associated with wars, disasters and refugee camps.) (C: The RMSF rash starts on the wrists and ankles and can involve the palms and soles.) (D: HME follows a Lone Star tick bite; rash is present in only 6% at presentation.) (E: Q fever follows exposure to parturient livestock aerosols.) Source: Ch 0192, Murine Typhus"
+  },
+  {
+   "q": "A 74-year-old man who lives in a louse-free country develops fever, headache and a truncal rash. As a young man he survived louse-borne typhus during wartime. Which diagnosis best explains his current illness?",
+   "options": [
+    "Murine typhus",
+    "Scrub typhus",
+    "Brill-Zinsser disease",
+    "Chronic Q fever",
+    "Rocky Mountain spotted fever"
+   ],
+   "answer": 2,
+   "explain": "Brill-Zinsser disease is recrudescent typhus occurring years after acute epidemic typhus. Latent R. prowazekii reactivates, probably as immunity wanes, causing sporadic cases in louse-free populations. (A: Murine typhus is a new flea-borne infection, not a reactivation.) (B: Scrub typhus requires chigger exposure in endemic Asian and Pacific regions.) (D: Chronic Q fever follows C. burnetii infection and usually presents as endocarditis or vascular infection.) (E: RMSF is a new tick-borne infection; R. prowazekii is the species that causes recrudescent illness.) Source: Ch 0192, Overview; Epidemic Typhus — Brill-Zinsser Disease"
+  },
+  {
+   "q": "A 66-year-old man in Arkansas has fever, headache and myalgia 10 days after removing a Lone Star tick. There is no rash. WBC is 2,800/µL, platelets 76,000/µL and ALT 140 U/L. No inclusions are seen on the blood smear. Doxycycline is started. Which test, drawn before the first dose, best confirms the diagnosis during the active illness?",
+   "options": [
+    "Repeat peripheral blood smear for morulae",
+    "PCR for Ehrlichia chaffeensis nucleic acid in blood",
+    "A single acute-phase E. chaffeensis IgG titer",
+    "Punch biopsy of the skin for immunohistochemistry",
+    "Serology for Anaplasma phagocytophilum"
+   ],
+   "answer": 1,
+   "explain": "During active HME, PCR of E. chaffeensis nucleic acid in blood obtained before doxycycline confirms the diagnosis. (A: Morulae are seen in <10% of peripheral blood smears in HME.) (C: Serodiagnosis is retrospective and needs a fourfold rise to ≥128 in paired sera ~3 weeks apart.) (D: Skin biopsy immunohistology is the acute test for RMSF rash lesions; rash is uncommon in HME.) (E: HME and HGA need separate specific diagnostic tests.) Source: Ch 0192, Human Monocytotropic Ehrlichiosis — Diagnosis"
+  },
+  {
+   "q": "A 70-year-old man in Wisconsin has had fever, headache and malaise for 5 days in June after hiking. He has thrombocytopenia, leukopenia and raised aminotransferases. A blood smear shows vacuoles filled with organisms inside neutrophils. Which organism is most likely?",
+   "options": [
+    "Ehrlichia chaffeensis",
+    "Rickettsia rickettsii",
+    "Coxiella burnetii",
+    "Anaplasma phagocytophilum",
+    "Orientia tsutsugamushi"
+   ],
+   "answer": 3,
+   "explain": "Human granulocytotropic anaplasmosis: Ixodes tick exposure in the upper Midwest, peak May–July, cytopenias, raised aminotransferases and neutrophil morulae (seen in 20–75%). A. phagocytophilum infects neutrophils. (A: E. chaffeensis infects mononuclear phagocytes and is mainly in the south-central and southeastern US.) (B: R. rickettsii infects endothelial cells and does not form neutrophil morulae.) (C: C. burnetii is acquired by inhaling aerosols from infected livestock.) (E: O. tsutsugamushi is transmitted by chiggers in Asia, Australia and the Pacific and Indian Ocean islands.) Source: Ch 0192, Ehrlichioses and Anaplasmoses; Human Granulocytotropic Anaplasmosis"
+  },
+  {
+   "q": "A 28-year-old woman who is 16 weeks pregnant works on a sheep farm during lambing season. She has fever, severe retro-orbital headache, extreme fatigue and a lobar opacity on chest radiograph. Paired sera show a fourfold rise in Coxiella burnetii phase II IgG. Which treatment is recommended?",
+   "options": [
+    "Doxycycline for 14 days",
+    "No treatment, since acute Q fever is self-limited",
+    "Doxycycline plus hydroxychloroquine for 18 months",
+    "A fluoroquinolone for 14 days",
+    "Trimethoprim-sulfamethoxazole for the remainder of the pregnancy"
+   ],
+   "answer": 4,
+   "explain": "When Q fever is diagnosed during pregnancy, TMP-SMX is recommended for the duration of the pregnancy. (A: Doxycycline for 14 days is the usual regimen for acute Q fever outside pregnancy.) (B: Acute Q fever in pregnancy carries high rates of premature birth, abortion and neonatal death, and treatment is recommended.) (C: Doxycycline plus hydroxychloroquine is the regimen for chronic Q fever.) (D: Quinolones are effective in acute Q fever, but the chapter's recommendation in pregnancy is TMP-SMX.) Source: Ch 0192, Q Fever — Treatment"
+  },
+  {
+   "q": "A 68-year-old man with a prosthetic aortic valve has 14 months of low-grade fever, night sweats and weight loss. Blood cultures are repeatedly negative. C. burnetii phase I IgG is 1:4096 and blood PCR for C. burnetii is positive. Which regimen is recommended?",
+   "options": [
+    "Doxycycline plus hydroxychloroquine for a minimum of 24 months",
+    "Doxycycline plus hydroxychloroquine for a minimum of 18 months",
+    "Doxycycline for 14 days",
+    "Trimethoprim-sulfamethoxazole for 12 months",
+    "No antibiotics; repeat serology in 6 months"
+   ],
+   "answer": 0,
+   "explain": "This is proven chronic Q fever (positive blood PCR without acute infection) with prosthetic valve endocarditis. The favored regimen is doxycycline plus hydroxychloroquine. The minimum duration is 24 months with a prosthetic valve or vascular prosthesis. (B: 18 months is the minimum for native valve endocarditis and infection without prosthetic material.) (C: 14 days of doxycycline is treatment for acute Q fever.) (D: TMP-SMX is the regimen recommended for Q fever in pregnancy.) (E: Withholding antibiotics applies only to possible chronic Q fever (raised phase I IgG without symptoms or a focus).) Source: Ch 0192, Q Fever — Treatment"
+  },
+  {
+   "q": "A 39-year-old goat farmer was treated for acute Q fever 8 months ago. He now reports persistent disabling fatigue, headaches and myalgia. Examination is normal, phase I IgG is below 1:1024 and there is no focus of infection on evaluation. Which management is most appropriate?",
+   "options": [
+    "Long-term doxycycline",
+    "Doxycycline plus hydroxychloroquine for 18 months",
+    "Cognitive behavioral therapy, without antibiotics",
+    "Trimethoprim-sulfamethoxazole for 3 months",
+    "Doxycycline plus a quinolone for 18 months"
+   ],
+   "answer": 2,
+   "explain": "Q fever fatigue syndrome follows acute Q fever in up to 20%. In a randomized trial, long-term doxycycline did not reduce fatigue compared with placebo, so antibiotics should not be prescribed. Cognitive behavioral therapy reduced fatigue in the short term. (A: Long-term doxycycline was no better than placebo.) (B: Doxycycline plus hydroxychloroquine treats chronic Q fever, which is not present here.) (D: TMP-SMX is used for Q fever in pregnancy.) (E: Doxycycline plus a quinolone is an alternative for chronic Q fever.) Source: Ch 0192, Q Fever — Q Fever Fatigue Syndrome"
+  },
+  {
+   "q": "A 25-year-old traveler returns from rural Thailand, where he trekked through scrub in the wet season. He has fever, a black eschar in the groin with regional lymphadenopathy, and over 2 days develops confusion and bilateral interstitial opacities. Which treatment is most appropriate?",
+   "options": [
+    "Doxycycline alone",
+    "Doxycycline plus azithromycin",
+    "Azithromycin alone",
+    "Chloramphenicol alone",
+    "Doxycycline plus hydroxychloroquine"
+   ],
+   "answer": 1,
+   "explain": "This is severe scrub typhus: chigger exposure in scrub during the wet season, an eschar, lymphadenopathy, encephalitis and interstitial pneumonia. In severe disease, doxycycline plus azithromycin is beneficial compared with monotherapy with either agent. (A: Doxycycline alone is less effective than the combination in severe disease.) (C: Azithromycin alone is less effective than the combination in severe disease.) (D: Chloramphenicol is a monotherapy option, and some Thai cases respond poorly to it.) (E: Doxycycline plus hydroxychloroquine is the regimen for chronic Q fever.) Source: Ch 0192, Scrub Typhus — Diagnosis and Treatment"
+  },
+  {
+   "q": "A 58-year-old man with diabetes and alcohol use disorder returns from southern Europe. A black eschar appeared at a tick-bite site before he became febrile, followed by high fever and a generalized maculopapular rash. He is becoming hypotensive. Which organism is the most likely cause?",
+   "options": [
+    "Rickettsia africae",
+    "Rickettsia akari",
+    "Rickettsia rickettsii",
+    "Rickettsia conorii",
+    "Rickettsia typhi"
+   ],
+   "answer": 3,
+   "explain": "Mediterranean spotted fever (R. conorii) occurs in southern Europe, Africa and Asia. It causes high fever, rash and an inoculation eschar (tâche noire) that appears before fever. A severe form (mortality 50%) occurs in patients with diabetes, alcoholism or heart failure. (A: R. africae occurs in sub-Saharan Africa and the West Indies.) (B: R. akari (rickettsialpox) is transmitted by mouse mites, mainly in New York City.) (C: R. rickettsii occurs in the Americas, and eschars occur in <1% of cases.) (E: R. typhi (murine typhus) is flea-borne and causes no eschar.) Source: Ch 0192, Mediterranean Spotted Fever"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0194-chlamydial-infections",
+ "name": "Chlamydial Infections (Harrison Ch 194)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 194: Chlamydial Infections.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "Key structural features of chlamydiae?",
+   "back": "Obligate intracellular gram-negative bacteria; lack peptidoglycan; use host ATP"
+  },
+  {
+   "front": "Infectious vs replicating chlamydial forms?",
+   "back": "Elementary body = infectious, extracellular; reticulate body = replicating, noninfectious"
+  },
+  {
+   "front": "C. trachomatis serovars and their diseases?",
+   "back": "A, B, Ba, C: trachoma; D–K: oculogenital; L1–L3: LGV"
+  },
+  {
+   "front": "When does serovar typing matter clinically?",
+   "back": "Suspected LGV: needs longer treatment"
+  },
+  {
+   "front": "Incubation of genital chlamydia?",
+   "back": "1–3 weeks"
+  },
+  {
+   "front": "Mechanism of chlamydial tissue damage?",
+   "back": "Mostly immunopathology (heat-shock protein sensitization) → mucosal scarring"
+  },
+  {
+   "front": "Most prevalent bacterial STI / most reported US infection?",
+   "back": "C. trachomatis"
+  },
+  {
+   "front": "Proportion of chlamydial genital infections that are asymptomatic?",
+   "back": "Up to 80–90% of women, >50% of men"
+  },
+  {
+   "front": "CDC chlamydia screening of women?",
+   "back": "Annually all sexually active women <25, and older women at increased risk"
+  },
+  {
+   "front": "Chlamydia screening in pregnancy?",
+   "back": "Women <25 (or at risk) at first prenatal visit; retest in third trimester if still at risk"
+  },
+  {
+   "front": "Test of cure for chlamydia: when?",
+   "back": "Only in pregnancy, 4 weeks after treatment"
+  },
+  {
+   "front": "Rescreening after treated chlamydia?",
+   "back": "All previously infected persons at 3 months"
+  },
+  {
+   "front": "Why not NAAT test of cure before 3 weeks?",
+   "back": "Residual nucleic acid gives false positives up to 3 weeks"
+  },
+  {
+   "front": "Chlamydia screening in MSM?",
+   "back": "At least annually at exposed anatomic sites"
+  },
+  {
+   "front": "Preferred NAAT specimen: women vs men?",
+   "back": "Women: vaginal swab (self- or clinician-collected); men: first-catch urine"
+  },
+  {
+   "front": "Diagnostic test of choice for C. trachomatis?",
+   "back": "NAAT"
+  },
+  {
+   "front": "Role of serology in chlamydia?",
+   "back": "LGV and neonatal pneumonia only; never for uncomplicated genital infection or screening"
+  },
+  {
+   "front": "Most common cause of NGU?",
+   "back": "C. trachomatis (30–50%); most others M. genitalium"
+  },
+  {
+   "front": "Postgonococcal urethritis?",
+   "back": "NGU 2–3 weeks after gonorrhea treated with drugs lacking antichlamydial activity (penicillin, cephalosporins)"
+  },
+  {
+   "front": "Typical chlamydial urethral discharge?",
+   "back": "Whitish, mucoid (vs frankly purulent gonorrhea); cannot reliably distinguish clinically"
+  },
+  {
+   "front": "Presumptive NGU on Gram stain?",
+   "back": "≥2 WBC/HPF (≥5 low-prevalence) with no gram-negative intracellular diplococci"
+  },
+  {
+   "front": "Main cause of acute epididymitis in men <35?",
+   "back": "C. trachomatis (50–70%); older men: gram-negative bacteria/instrumentation"
+  },
+  {
+   "front": "Young man, acute unilateral testicular pain, no urethritis?",
+   "back": "Exclude testicular torsion promptly (imaging or surgery)"
+  },
+  {
+   "front": "Reactive arthritis tetrad?",
+   "back": "Conjunctivitis, urethritis/cervicitis, arthritis, mucocutaneous lesions"
+  },
+  {
+   "front": "Timing in chlamydial reactive arthritis?",
+   "back": "NGU first (80%) within 14 days of exposure; arthritis ~4 weeks later"
+  },
+  {
+   "front": "Joints and skin in reactive arthritis?",
+   "back": "Knees, ankles, feet; sacroiliitis 2/3; keratoderma blenorrhagicum, circinate balanitis"
+  },
+  {
+   "front": "Genetic association of reactive arthritis?",
+   "back": "HLA-B27"
+  },
+  {
+   "front": "LGV proctitis features?",
+   "back": "MSM (often HIV+): bloody mucopurulent discharge, tenesmus, ulcerative proctocolitis"
+  },
+  {
+   "front": "LGV proctitis histology mimics?",
+   "back": "Crohn's disease (granulomas, giant cells)"
+  },
+  {
+   "front": "Mucopurulent cervicitis findings?",
+   "back": "Mucopurulent endocervical discharge; friable ectopy bleeding easily with swab"
+  },
+  {
+   "front": "Chlamydial vs gonococcal PID?",
+   "back": "Chlamydial milder, less adnexal tenderness; 'subclinical' PID still causes tubal damage"
+  },
+  {
+   "front": "Sequelae of chlamydial PID?",
+   "back": "Tubal factor infertility, ectopic pregnancy, chronic pelvic pain"
+  },
+  {
+   "front": "Fitz-Hugh–Curtis syndrome?",
+   "back": "Perihepatitis: young woman with RUQ pain, fever, nausea; now more often chlamydial than gonococcal"
+  },
+  {
+   "front": "Chlamydial urethral syndrome in women?",
+   "back": "Dysuria/frequency with sterile pyuria; clues: cervicitis, >7–10 days, no hematuria, no suprapubic tenderness"
+  },
+  {
+   "front": "Risk to infants exposed in birth canal?",
+   "back": "Conjunctivitis 20–30%; pneumonia 10–15%"
+  },
+  {
+   "front": "Does neonatal ocular prophylaxis prevent chlamydial conjunctivitis?",
+   "back": "No; prevention is screening/treating pregnant women"
+  },
+  {
+   "front": "Neonatal chlamydial conjunctivitis onset?",
+   "back": "5–19 days after birth; profuse mucopurulent discharge"
+  },
+  {
+   "front": "Chlamydial infant pneumonia?",
+   "back": "Subacute, afebrile, age 1–3 months; 20–30% of pneumonia <6 months"
+  },
+  {
+   "front": "Treatment of neonatal chlamydial conjunctivitis/pneumonia?",
+   "back": "Oral erythromycin 50 mg/kg/day in 4 doses × 2 weeks; treat both parents"
+  },
+  {
+   "front": "LGV primary lesion and inguinal syndrome?",
+   "back": "Painless papule/ulcer healing quickly → painful unilateral buboes 2–6 weeks later, fluctuant, fistulas"
+  },
+  {
+   "front": "C. pneumoniae pneumonia: features, diagnosis, inactive drugs?",
+   "back": "Mycoplasma-like mild atypical pneumonia in young adults; PCR of respiratory secretions; beta-lactams and TMP-SMX inactive"
+  },
+  {
+   "front": "Late complications of anorectal LGV?",
+   "back": "Fistulas, perirectal abscess, rectal stricture, genital elephantiasis (esthiomene in women)"
+  },
+  {
+   "front": "First-line treatment of uncomplicated chlamydia?",
+   "back": "Doxycycline 100 mg bid × 7 days (better than azithromycin, esp. rectal)"
+  },
+  {
+   "front": "Chlamydia treatment in pregnancy?",
+   "back": "Azithromycin 1 g single dose or amoxicillin 500 mg tid × 7 days; no fluoroquinolones"
+  },
+  {
+   "front": "Treatment duration: complicated chlamydia vs LGV?",
+   "back": "PID/epididymitis 2 weeks; LGV 3 weeks"
+  },
+  {
+   "front": "Chlamydia treatment failure usually means?",
+   "back": "Nonadherence or reinfection (resistance not seen)"
+  },
+  {
+   "front": "Doxycycline PEP for chlamydia?",
+   "back": "200 mg single dose within 24–72 h of condomless sex (MSM, transgender women): ~70–80% reduction"
+  },
+  {
+   "front": "Trachoma progression?",
+   "back": "Follicular conjunctivitis → scarring → entropion/trichiasis → corneal opacity, blindness"
+  },
+  {
+   "front": "Adult inclusion conjunctivitis?",
+   "back": "Unilateral follicular conjunctivitis + preauricular node in sexually active adult; azithro or doxy, treat partners"
+  },
+  {
+   "front": "Psittacosis features and treatment?",
+   "back": "Bird exposure; atypical pneumonia, severe headache, splenomegaly; doxycycline 10–21 days"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 22-year-old sexually active woman comes for a routine visit. She has no symptoms and has never been tested for sexually transmitted infections. Which chlamydia screening approach is recommended?",
+   "options": [
+    "No testing unless she develops discharge or dysuria",
+    "Serum chlamydial antibody testing",
+    "Annual NAAT on a vaginal swab",
+    "Cervical culture every 3 years",
+    "Testing only if a partner reports urethral symptoms"
+   ],
+   "answer": 2,
+   "explain": "The CDC recommends annual screening of all sexually active women <25 years, and vaginal swabs (self- or clinician-collected) are the preferred NAAT specimen for screening women. (A: Up to 80–90% of infected women are asymptomatic, so symptom-based testing misses most infections.) (B: Serology is never recommended for screening asymptomatic individuals.) (D: Culture has been replaced by NAATs, and screening is annual.) (E: Most infections are asymptomatic in both sexes, so partner symptoms cannot guide testing.) Source: Ch 0194, C. trachomatis — Epidemiology; Choice of Specimen"
+  },
+  {
+   "q": "A 25-year-old man was treated for gonococcal urethritis with a single dose of a cephalosporin alone. Three weeks later he has a whitish mucoid urethral discharge and dysuria. Gram stain shows leukocytes and no gram-negative intracellular diplococci. Which organism is most likely responsible?",
+   "options": [
+    "Chlamydia trachomatis",
+    "Herpes simplex virus",
+    "Haemophilus species",
+    "Trichomonas vaginalis",
+    "Adenovirus"
+   ],
+   "answer": 0,
+   "explain": "Postgonococcal urethritis is NGU developing 2–3 weeks after gonorrhea is treated with agents lacking antichlamydial activity, such as penicillins or cephalosporins; C. trachomatis is its most common cause. (B: HSV causes only some cases of NGU.) (C: Haemophilus species are a minor cause of NGU.) (D: T. vaginalis causes only some cases of NGU.) (E: Adenovirus is a minor cause of NGU.) Source: Ch 0194, Nongonococcal and Postgonococcal Urethritis"
+  },
+  {
+   "q": "A 24-year-old man has 2 days of unilateral scrotal pain, swelling and tenderness with fever and a mucoid urethral discharge. Torsion has been excluded, and urine NAAT is positive for C. trachomatis. What is the appropriate antibiotic course?",
+   "options": [
+    "Azithromycin 1 g orally as a single dose",
+    "Doxycycline 100 mg twice daily for 7 days",
+    "Doxycycline 100 mg twice daily for 3 weeks",
+    "A 2-week course of antichlamydial therapy",
+    "No antibiotics; refer for elective urology review"
+   ],
+   "answer": 3,
+   "explain": "Epididymitis is a complicated chlamydial infection, for which a 2-week course is recommended. C. trachomatis causes 50–70% of acute epididymitis in sexually active men <35. (A: Single-dose azithromycin is an alternative for uncomplicated infection.) (B: The 7-day course is for uncomplicated infection.) (C: A 3-week course is the traditional treatment for LGV.) (E: Epididymitis may be treated with oral antibiotics as an outpatient or require parenteral therapy; it is not left untreated.) Source: Ch 0194, Epididymitis; Treatment: C. trachomatis Genital Infections"
+  },
+  {
+   "q": "A 17-year-old boy has sudden, severe left testicular pain that began 4 hours ago. He has no urethral discharge or dysuria. What is the most important next step?",
+   "options": [
+    "Empiric oral doxycycline for presumed chlamydial epididymitis",
+    "Prompt imaging or surgical exploration to exclude testicular torsion",
+    "First-void urine NAAT and review in 1 week",
+    "Serum microimmunofluorescence titers for C. trachomatis",
+    "Azithromycin 1 g for the patient and his partner"
+   ],
+   "answer": 1,
+   "explain": "In a teenager or young adult with acute unilateral testicular pain without urethritis, testicular torsion should be excluded promptly by imaging or surgical exploration. (A: Chlamydial epididymitis usually accompanies urethritis; torsion must be excluded first.) (C: Waiting a week for test results delays exclusion of torsion.) (D: Serology has no role in genital chlamydial infection.) (E: Treating for an STI does not address possible torsion.) Source: Ch 0194, Epididymitis"
+  },
+  {
+   "q": "A 23-year-old woman at her first prenatal visit at 10 weeks' gestation has a positive vaginal NAAT for C. trachomatis. Which treatment is appropriate?",
+   "options": [
+    "Levofloxacin 500 mg daily for 7 days",
+    "Ceftriaxone as a single dose",
+    "Benzathine penicillin as a single dose",
+    "Defer treatment until after delivery",
+    "Amoxicillin 500 mg three times daily for 7 days"
+   ],
+   "answer": 4,
+   "explain": "Amoxicillin 500 mg three times daily for 7 days is an alternative for pregnant women (single-dose azithromycin is another option). (A: Fluoroquinolones are contraindicated in pregnancy.) (B: Cephalosporins lack antimicrobial activity against chlamydiae.) (C: Single-dose penicillin lacks antimicrobial activity against chlamydiae.) (D: Untreated infection can be transmitted to the infant at delivery (conjunctivitis 20–30%, pneumonia 10–15%).) Source: Ch 0194, Treatment: C. trachomatis Genital Infections; Infection in Pregnancy"
+  },
+  {
+   "q": "The woman in the previous question completes treatment. What follow-up testing is recommended?",
+   "options": [
+    "NAAT 4 weeks after treatment",
+    "NAAT 1 week after treatment",
+    "No further testing, because test of cure is never recommended",
+    "Serologic testing at delivery",
+    "Repeat screening only at her next annual visit after delivery"
+   ],
+   "answer": 0,
+   "explain": "In pregnancy, a test of cure is recommended 4 weeks after treatment. (B: Residual nucleic acid can give a positive NAAT for up to 3 weeks after cure, so NAAT should not be used for test of cure before 3 weeks.) (C: Test of cure is not routinely recommended, except in pregnancy.) (D: Serology is never recommended for uncomplicated genital infection.) (E: Previously infected persons should be rescreened at 3 months, and women who remain at risk should be retested in the third trimester.) Source: Ch 0194, U.S. Epidemiology; Other Diagnostic Issues"
+  },
+  {
+   "q": "A 7-day-old infant has profuse mucopurulent discharge from both eyes. He received standard ocular prophylaxis at birth. His mother had no prenatal care. Conjunctival testing is positive for C. trachomatis. What is the most appropriate management?",
+   "options": [
+    "Topical erythromycin ointment alone",
+    "No treatment, because ocular prophylaxis was given",
+    "Oral erythromycin for 2 weeks, with evaluation of both parents",
+    "A single dose of ceftriaxone",
+    "Topical tetracycline ointment for 6 weeks"
+   ],
+   "answer": 2,
+   "explain": "Systemic erythromycin (50 mg/kg per day in four divided doses for 2 weeks) is recommended for ophthalmia neonatorum due to C. trachomatis. Efficacy is ~80%, so follow-up is needed, and both parents should be examined and treated. (A: Systemic treatment is the recommended therapy for neonatal chlamydial conjunctivitis.) (B: The agents used to prevent gonococcal eye infection are not effective against chlamydial conjunctivitis.) (D: Cephalosporins lack activity against chlamydiae.) (E: Topical tetracycline for 6 weeks is an alternative for adult inclusion conjunctivitis, not neonatal infection.) Source: Ch 0194, Infection in Pregnancy and the Neonatal Period; Neonates and Infants"
+  },
+  {
+   "q": "A 7-week-old infant has had a cough and tachypnea for 10 days. He is afebrile. His mother had an untreated genital infection during pregnancy, and he had a sticky eye discharge in his second week of life. Which organism is most likely responsible for his pneumonia?",
+   "options": [
+    "Chlamydia psittaci",
+    "Chlamydia pneumoniae",
+    "Neisseria gonorrhoeae",
+    "C. trachomatis serovars D–K",
+    "C. trachomatis serovars L1–L3"
+   ],
+   "answer": 3,
+   "explain": "Oculogenital serovars D–K are transmitted from mother to baby at birth. C. trachomatis causes 20–30% of pneumonia in infants <6 months, typically a subacute, afebrile pneumonia at 1–3 months, often after neonatal conjunctivitis. (A: C. psittaci is a zoonosis acquired from birds.) (B: Primary C. pneumoniae infection occurs mainly in school-aged children.) (C: N. gonorrhoeae is listed only as a cause of neonatal conjunctivitis, not this infant pneumonia.) (E: LGV serovars cause invasive sexually transmitted disease (buboes, proctocolitis).) Source: Ch 0194, Infection in Pregnancy and the Neonatal Period; Table 194-1"
+  },
+  {
+   "q": "A 28-year-old man who has sex with men and has HIV infection has anorectal pain, tenesmus and a bloody mucopurulent rectal discharge. Sigmoidoscopy shows ulcerative proctocolitis, and biopsy shows granulomas with giant cells and crypt abscesses. Rectal NAAT is positive for C. trachomatis, and serovar typing identifies L2b. What is the appropriate treatment?",
+   "options": [
+    "Doxycycline 100 mg twice daily for 7 days",
+    "Doxycycline 100 mg twice daily for 3 weeks",
+    "Azithromycin 1 g orally as a single dose",
+    "Ceftriaxone as a single dose",
+    "Mesalamine for presumed Crohn's disease"
+   ],
+   "answer": 1,
+   "explain": "This is LGV proctocolitis (serovar L2b in MSM). LGV requires a longer course; the traditional regimen is doxycycline 100 mg twice daily for 3 weeks. (A: The 7-day course is for uncomplicated infection with non-LGV serovars.) (C: Single-dose azithromycin is for uncomplicated infection; for LGV azithromycin is given weekly for 3 weeks.) (D: Cephalosporins lack activity against chlamydiae.) (E: LGV proctitis can mimic Crohn's disease histologically (granulomas, giant cells), but the positive NAAT identifies LGV.) Source: Ch 0194, Proctitis; Lymphogranuloma Venereum; Treatment"
+  },
+  {
+   "q": "A 22-year-old man has painful, matted, fluctuant left inguinal lymph nodes 3 weeks after condomless intercourse. He recalls a small painless genital papule that healed within days. He has fever and headache. Which C. trachomatis serovars cause this syndrome?",
+   "options": [
+    "L1, L2 and L3",
+    "A, B, Ba and C",
+    "D through K",
+    "Serovar B alone",
+    "Serovar F alone"
+   ],
+   "answer": 0,
+   "explain": "The inguinal syndrome of LGV (painful, unilateral, matted suppurative nodes 2–6 weeks after exposure, after a transient painless primary lesion) is caused by serovars L1–L3. (B: Serovars A, B, Ba and C cause ocular trachoma.) (C: Serovars D–K cause oculogenital infection, not the invasive lymphoid LGV syndrome.) (D: Serovar B is a trachoma serovar.) (E: Serovar F is an oculogenital serovar.) Source: Ch 0194, Etiologic Agents; Lymphogranuloma Venereum"
+  },
+  {
+   "q": "A 21-year-old sexually active woman has right-upper-quadrant pain, fever and nausea. Pelvic examination shows mucopurulent cervical discharge. Laparoscopy later shows extensive tubal scarring and adhesions. Current evidence links this perihepatitis most commonly with which organism?",
+   "options": [
+    "Neisseria gonorrhoeae",
+    "Chlamydia pneumoniae",
+    "C. trachomatis trachoma serovars A–C",
+    "Chlamydia psittaci",
+    "C. trachomatis oculogenital serovars"
+   ],
+   "answer": 4,
+   "explain": "Fitz-Hugh–Curtis perihepatitis was first described with gonococcal PID, but chlamydial infection is now more commonly associated with it; C. trachomatis evidence is found in three-fourths of cases. (A: Gonorrhea was the original association, but chlamydia is now the more common one.) (B: C. pneumoniae causes respiratory infection.) (C: Trachoma serovars cause ocular disease.) (D: C. psittaci is a bird-acquired zoonosis.) Source: Ch 0194, Perihepatitis"
+  },
+  {
+   "q": "A 26-year-old man has a 4-day history of a red right eye. Examination shows follicular conjunctivitis and a tender preauricular lymph node. He has a new sexual partner, and urethral NAAT is positive for C. trachomatis. What is the most appropriate treatment?",
+   "options": [
+    "Ceftriaxone as a single dose",
+    "Topical glucocorticoid drops",
+    "Azithromycin 1 g orally as a single dose, with treatment of his sexual partner",
+    "No treatment, because the illness is self-limited within a week",
+    "Oral erythromycin 50 mg/kg per day for 2 weeks"
+   ],
+   "answer": 2,
+   "explain": "Adult inclusion conjunctivitis responds to the regimens for uncomplicated genital infection: azithromycin 1 g once or doxycycline for 7 days. All sexual partners must be treated to prevent ocular reinfection. (A: Cephalosporins lack activity against chlamydiae.) (B: Prolonged topical glucocorticoids are associated with conjunctival scarring and eyelid distortion.) (D: Untreated, the infection may persist for 6 weeks to 2 years.) (E: Oral erythromycin 50 mg/kg per day is the neonatal regimen.) Source: Ch 0194, Trachoma — Clinical Manifestations; Treatment: Trachoma"
+  },
+  {
+   "q": "A 45-year-old woman who keeps pet parrots has 5 days of fever, chills, severe headache, myalgias and a dry cough. She has splenomegaly, and chest x-ray shows a patchy infiltrate. Serology later shows a fourfold rise in chlamydial antibody titer. What is the most appropriate management?",
+   "options": [
+    "Erythromycin 500 mg four times daily",
+    "Ceftriaxone",
+    "Respiratory isolation and prophylaxis of household contacts",
+    "Doxycycline 100 mg twice daily for 10–21 days",
+    "Azithromycin 1 g as a single dose"
+   ],
+   "answer": 3,
+   "explain": "Psittacosis (bird exposure, fever, severe headache, splenomegaly, atypical pneumonia) is treated with doxycycline 100 mg twice daily for 10–21 days. (A: Erythromycin appears inferior to other agents in animal models.) (B: Cephalosporins lack activity against chlamydiae.) (C: Person-to-person transmission has never been demonstrated.) (E: The azithromycin alternative is 250–500 mg daily for 7 days, not a single dose.) Source: Ch 0194, Psittacosis; Treatment: Psittacosis"
+  },
+  {
+   "q": "A 21-year-old college student has 10 days of sore throat followed by fever, a nonproductive cough and malaise. Chest auscultation is nearly normal, the white cell count is normal, and chest x-ray shows a small segmental infiltrate. C. pneumoniae infection is suspected. What is the preferred diagnostic test?",
+   "options": [
+    "A single high IgG antibody titer",
+    "PCR of respiratory secretions",
+    "Complement fixation test",
+    "Culture in HEp-2 cells",
+    "Enzyme immunoassay for antibody to chlamydial LPS"
+   ],
+   "answer": 1,
+   "explain": "PCR amplification of respiratory secretions is the preferred method for diagnosing C. pneumoniae. (A: A single high IgG titer has poor specificity; acute diagnosis requires a fourfold rise in paired sera.) (C: Complement fixation identifies chlamydiae only to the genus level and is not recommended.) (D: The organism is very difficult to grow, and most laboratories cannot culture chlamydiae.) (E: EIAs for LPS identify chlamydiae only to the genus level and are not recommended.) Source: Ch 0194, C. pneumoniae — Diagnosis"
+  }
+ ]
+},
+{
  "id": "harrison-ch0197-herpes-simplex-virus-infections",
  "name": "Herpes Simplex Virus Infections (Harrison Ch 197)",
  "blurb": "Step 2 CK review of Harrison's 22e Chapter 197: Herpes Simplex Virus Infections.",
@@ -47183,6 +49403,714 @@ const HARRISON_TOPICS = [
    ],
    "answer": 3,
    "explain": "For adults >50, the recombinant subunit zoster vaccine (glycoprotein E + AS01B) is preferred. Two doses gave 97% efficacy against zoster, and it reduces postherpetic neuralgia. (A: The live varicella vaccine is for seronegative people.) (B: VZIG is postexposure prophylaxis.) (C: Daily acyclovir isn't a prevention strategy here.) (E: Natural infection doesn't prevent zoster.) Source: Ch 0198, Prevention"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0199-epstein-barr-virus-infections-including-infectious-mononucleosis",
+ "name": "Epstein-Barr Virus Infections, Including Infectious Mononucleosis (Harrison Ch 199)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 199: Epstein-Barr Virus Infections, Including Infectious Mononucleosis.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "Classic tetrad of infectious mononucleosis?",
+   "back": "Fever, sore throat, lymphadenopathy, atypical lymphocytosis"
+  },
+  {
+   "front": "EBV transmission?",
+   "back": "Oral secretions (saliva, kissing); also blood transfusion and bone marrow transplant"
+  },
+  {
+   "front": "Why IM is rare where hygiene is poor?",
+   "back": "EBV infects early in childhood, when infection is asymptomatic or mild"
+  },
+  {
+   "front": "Share of adults EBV-seropositive?",
+   "back": ">90%"
+  },
+  {
+   "front": "EBV receptor on B cells?",
+   "back": "CD21 (C3d complement receptor); HLA class II co-receptor"
+  },
+  {
+   "front": "Body reservoir of EBV?",
+   "back": "Memory B cells"
+  },
+  {
+   "front": "Effect of acyclovir on EBV shedding?",
+   "back": "Stops oropharyngeal shedding, but virus persists in B cells"
+  },
+  {
+   "front": "T-cell change during IM?",
+   "back": "Inverted CD4/CD8 ratio; large clonal CD8+ expansion"
+  },
+  {
+   "front": "Main arm of immunity controlling EBV?",
+   "back": "Cellular (T and NK cells) more than humoral"
+  },
+  {
+   "front": "EBV latent protein mimicking CD40 in tumors?",
+   "back": "LMP-1 (TNF-receptor family mimic)"
+  },
+  {
+   "front": "Share of adolescent EBV infections presenting as IM?",
+   "back": "~75%"
+  },
+  {
+   "front": "IM presentation in the elderly?",
+   "back": "Nonspecific prolonged fever, fatigue, myalgia; pharyngitis, adenopathy, splenomegaly, atypical lymphs rare"
+  },
+  {
+   "front": "IM incubation period?",
+   "back": "~4–6 weeks"
+  },
+  {
+   "front": "Most frequent signs of IM?",
+   "back": "Lymphadenopathy 95%, fever 93%, pharyngitis 82%, splenomegaly 51%"
+  },
+  {
+   "front": "Typical IM lymph nodes?",
+   "back": "Posterior cervical; tender, symmetric, not fixed"
+  },
+  {
+   "front": "When splenomegaly peaks in IM?",
+   "back": "Weeks 2–3"
+  },
+  {
+   "front": "Amoxicillin rash in IM: meaning?",
+   "back": "Does not predict future penicillin reactions"
+  },
+  {
+   "front": "Duration of IM symptoms?",
+   "back": "2–4 weeks; ~10% have fatigue ≥6 months"
+  },
+  {
+   "front": "Atypical lymphocytes in IM?",
+   "back": ">10%; mostly CD8+ T cells"
+  },
+  {
+   "front": "LFTs in IM?",
+   "back": "Abnormal in >90% (mild transaminases/ALP); bilirubin up in ~40%"
+  },
+  {
+   "front": "Main causes of death in IM?",
+   "back": "CNS complications, splenic rupture, upper-airway obstruction, bacterial superinfection"
+  },
+  {
+   "front": "Most common neurologic complications of EBV?",
+   "back": "Meningitis and encephalitis (cerebellar ataxia); also CN VII palsy, GBS, transverse myelitis"
+  },
+  {
+   "front": "Hemolytic anemia in IM?",
+   "back": "~2%; Coombs-positive, cold agglutinins against the i antigen"
+  },
+  {
+   "front": "Splenic rupture in IM: frequency and clues?",
+   "back": "<0.5%, more in males; abdominal pain, referred shoulder pain, shock"
+  },
+  {
+   "front": "Infection to watch for after IM sore throat resolves?",
+   "back": "Streptococcal pharyngitis (~10%)"
+  },
+  {
+   "front": "X-linked lymphoproliferative disease?",
+   "back": "Boys; fatal lymphoproliferation after EBV (most die of acute IM); SAP (SH2D1A)"
+  },
+  {
+   "front": "Oral hairy leukoplakia?",
+   "back": "White corrugated lateral-tongue plaques with EBV DNA; early sign of HIV"
+  },
+  {
+   "front": "Is EBV a cause of chronic fatigue syndrome?",
+   "back": "No; antibody titers similar to healthy carriers, no raised EBV DNA"
+  },
+  {
+   "front": "Chronic active EBV definition?",
+   "back": ">3 months illness, high blood EBV DNA in T/NK cells, high titers, organ involvement"
+  },
+  {
+   "front": "EBV share of Burkitt's lymphoma?",
+   "back": "~90% in Africa, ~15% in the US"
+  },
+  {
+   "front": "Why malaria promotes African Burkitt's?",
+   "back": "Impairs EBV immunity, expands B cells → c-myc translocation more likely"
+  },
+  {
+   "front": "EBV tumor uniformly associated in southern China?",
+   "back": "Anaplastic nasopharyngeal carcinoma"
+  },
+  {
+   "front": "Markers for nasopharyngeal carcinoma?",
+   "back": "IgA antibodies to EBV; plasma EBV DNA (early detection, prognosis)"
+  },
+  {
+   "front": "Most common EBV-associated malignancy worldwide?",
+   "back": "Gastric carcinoma"
+  },
+  {
+   "front": "Hodgkin subtype most linked to EBV?",
+   "back": "Mixed cellularity (EBV in Reed-Sternberg cells)"
+  },
+  {
+   "front": "CNS lymphoma in AIDS and EBV?",
+   "back": "Virtually all EBV-associated; EBV DNA in CSF by PCR"
+  },
+  {
+   "front": "EBV and multiple sclerosis?",
+   "back": "MS risk 32-fold higher after primary EBV infection"
+  },
+  {
+   "front": "Heterophile titer diagnostic of acute EBV?",
+   "back": "≥40 with compatible symptoms and atypical lymphocytes"
+  },
+  {
+   "front": "Heterophile sensitivity by week?",
+   "back": "40% in week 1, 80–90% in week 3; repeat if early negative"
+  },
+  {
+   "front": "Who often lacks heterophile antibodies?",
+   "back": "Children <5, elderly, atypical presentations"
+  },
+  {
+   "front": "Monospot sensitivity/specificity and false positives?",
+   "back": "~75%/~90%; CTD, lymphoma, viral hepatitis, malaria"
+  },
+  {
+   "front": "Best test for acute EBV if heterophile negative?",
+   "back": "IgM to viral capsid antigen (VCA), elevated first 2–3 months"
+  },
+  {
+   "front": "Meaning of VCA IgG?",
+   "back": "Lifelong; past exposure"
+  },
+  {
+   "front": "Anti-EBNA timing?",
+   "back": "Appears late (3–6 weeks), lifelong; seroconversion = acute infection"
+  },
+  {
+   "front": "Why EBV culture doesn't diagnose IM?",
+   "back": "EBV persists lifelong in oropharynx and B cells"
+  },
+  {
+   "front": "Most common cause of heterophile-negative mono?",
+   "back": "CMV (5–10% of IM; older age, longer fever)"
+  },
+  {
+   "front": "Mono-like illness clues to acute HIV?",
+   "back": "Diffuse rash, oral/genital ulcers, aseptic meningitis"
+  },
+  {
+   "front": "Indications for steroids in IM?",
+   "back": "Airway obstruction from tonsils, autoimmune hemolysis, HLH, severe thrombocytopenia (not uncomplicated IM)"
+  },
+  {
+   "front": "Antiviral role in EBV?",
+   "back": "Acyclovir no benefit in IM; effective for oral hairy leukoplakia"
+  },
+  {
+   "front": "Management of posttransplant EBV lymphoproliferative disease?",
+   "back": "Reduce immunosuppression; rituximab; EBV-specific T cells (antivirals ineffective)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 19-year-old college student has 4 days of fever, exudative pharyngitis and tender posterior cervical lymphadenopathy. The blood smear shows 18% atypical lymphocytes. A monospot test is negative. Which test is most useful to establish acute EBV infection?",
+   "options": [
+    "IgG antibody to viral capsid antigen",
+    "Viral culture of throat washings",
+    "IgM antibody to viral capsid antigen",
+    "Antibody to early antigen restricted (EA-R)",
+    "A single anti-EBNA antibody titer drawn today"
+   ],
+   "answer": 2,
+   "explain": "IgM to VCA is most useful for acute IM because it is elevated only during the first 2–3 months. EBV-specific serology is used for suspected acute EBV without heterophile antibodies. (A: VCA IgG persists for life; it shows past exposure, not acute infection.) (B: Culture is not helpful because EBV persists in the oropharynx lifelong.) (D: EA-R antibodies are not useful for diagnosis.) (E: Anti-EBNA appears late (3–6 weeks after onset), so it would be negative on day 4.) Source: Ch 0199, Serologic Testing"
+  },
+  {
+   "q": "A 20-year-old college football player is diagnosed with infectious mononucleosis. He is afebrile and asks when he can return to contact practice. Which advice is most appropriate?",
+   "options": [
+    "Avoid excessive physical activity during the first month of illness",
+    "Take a course of prednisone, then return once the sore throat resolves",
+    "Start acyclovir, which allows return once oropharyngeal shedding stops",
+    "Remain isolated from teammates until the heterophile test turns negative",
+    "Undergo elective splenectomy before returning to contact sport"
+   ],
+   "answer": 0,
+   "explain": "Excessive physical activity should be avoided during the first month to reduce the risk of splenic rupture. (B: Glucocorticoids are not indicated for uncomplicated IM and may predispose to bacterial superinfection.) (C: Acyclovir has no significant clinical impact on IM; the virus persists in B cells.) (D: Isolation of IM patients is unnecessary.) (E: Splenectomy is the frequent consequence of rupture, not a preventive measure.) Source: Ch 0199, Treatment"
+  },
+  {
+   "q": "A 17-year-old girl with sore throat is given amoxicillin. Two days later a macular rash appears; a heterophile test is positive. Which statement about the rash is correct?",
+   "options": [
+    "She should be permanently labeled penicillin-allergic",
+    "It indicates coexisting acute HIV infection",
+    "It is an indication for glucocorticoid therapy",
+    "It confirms streptococcal coinfection",
+    "It does not predict future adverse reactions to penicillins"
+   ],
+   "answer": 4,
+   "explain": "Penicillin-associated rashes in IM are not predictive of future adverse reactions to penicillins. (A: Because the rash is not predictive, a permanent allergy label is not warranted.) (B: A diffuse rash with ulcers suggests acute HIV, but this patient is heterophile-positive with a typical IM picture.) (C: Rash is not among the glucocorticoid indications.) (D: Streptococcal pharyngitis does not explain a rash after amoxicillin in heterophile-positive IM.) Source: Ch 0199, Signs and Symptoms"
+  },
+  {
+   "q": "A 16-year-old boy with heterophile-positive infectious mononucleosis has massive tonsillar enlargement, drooling and early inspiratory stridor. Which therapy is indicated?",
+   "options": [
+    "Acyclovir",
+    "Glucocorticoids",
+    "Rituximab",
+    "Isolation and observation",
+    "Analgesia and rest only"
+   ],
+   "answer": 1,
+   "explain": "Glucocorticoids are used to prevent airway obstruction in patients with severe tonsillar hypertrophy. (A: Acyclovir has no significant clinical impact on IM.) (C: Rituximab is used for EBV lymphoproliferative disease, not IM airway compromise.) (D: Isolation is unnecessary and does not address the airway.) (E: Supportive care alone is for uncomplicated IM; impending obstruction is a steroid indication.) Source: Ch 0199, Treatment"
+  },
+  {
+   "q": "A 45-year-old woman has 3 weeks of fever and fatigue, mild sore throat and 15% atypical lymphocytes. Repeated heterophile tests are negative. She has no rash, ulcers, animal exposure or new medications. What is the most common cause of this heterophile-negative mononucleosis syndrome?",
+   "options": [
+    "Toxoplasmosis",
+    "Acute HIV infection",
+    "Human herpesvirus 6",
+    "Cytomegalovirus",
+    "Streptococcal pharyngitis"
+   ],
+   "answer": 3,
+   "explain": "CMV causes 5–10% of IM and is the most common cause of heterophile-negative mononucleosis; it presents at an older age with longer fever. (A: Toxoplasmosis is less common and suggested by cat or raw-meat exposure.) (B: Acute HIV is suggested by diffuse rash, oral/genital ulcers or aseptic meningitis.) (C: HHV-6 is a less common cause.) (E: Streptococcal pharyngitis lacks atypical lymphocytes.) Source: Ch 0199, Differential Diagnosis"
+  },
+  {
+   "q": "A 50-year-old kidney transplant recipient on cyclosporine develops fever and generalized lymphadenopathy. Biopsy shows a polyclonal B-cell proliferation containing EBV, and blood EBV DNA is high. What is the first therapeutic step when possible?",
+   "options": [
+    "Reduce immunosuppression",
+    "Start high-dose acyclovir",
+    "Repeat heterophile antibody testing",
+    "Culture blood for EBV",
+    "Isolate the patient"
+   ],
+   "answer": 0,
+   "explain": "Posttransplant EBV lymphoproliferative disease generally does not respond to antivirals; therapy should be directed toward reducing immunosuppression when possible. (B: Antiviral therapy is generally ineffective.) (C: Heterophile testing is for diagnosing IM, not managing lymphoproliferative disease.) (D: Culture is not helpful since EBV persists in B cells lifelong.) (E: Isolation is unnecessary for EBV.) Source: Ch 0199, Treatment"
+  },
+  {
+   "q": "A 34-year-old man with untreated HIV infection has raised, white, corrugated plaques on the lateral surfaces of the tongue that contain EBV DNA. Which treatment has been effective for this lesion?",
+   "options": [
+    "Rituximab",
+    "Glucocorticoids",
+    "Acyclovir",
+    "Donor lymphocyte infusion",
+    "No therapy has been effective"
+   ],
+   "answer": 2,
+   "explain": "Acyclovir has been effective for oral hairy leukoplakia, although relapses are common. (A: Rituximab is used for EBV lymphoproliferative disease.) (B: Glucocorticoids are used for complications of IM such as airway obstruction or hemolysis.) (D: Donor lymphocyte infusion is for EBV lymphoproliferative disease after stem cell transplant.) (E: Acyclovir has been effective.) Source: Ch 0199, Treatment"
+  },
+  {
+   "q": "A previously healthy 6-year-old boy who had handled routine childhood infections normally dies of fulminant infectious mononucleosis. His maternal uncle died of a similar illness in childhood. What is the most likely diagnosis?",
+   "options": [
+    "Chronic active EBV infection",
+    "Chronic fatigue syndrome",
+    "Posttransplant lymphoproliferative disease",
+    "Burkitt's lymphoma",
+    "X-linked lymphoproliferative disease"
+   ],
+   "answer": 4,
+   "explain": "X-linked lymphoproliferative disease is a recessive disorder of young boys who respond normally to other childhood infections but develop fatal lymphoproliferation after EBV; most die of acute IM. (A: Chronic active EBV is an illness lasting >3 months with organ involvement.) (B: Chronic fatigue syndrome is not caused by persistent EBV and is not fatal IM.) (C: Posttransplant disease requires immunosuppression.) (D: Burkitt's lymphoma is a tumor, not fulminant IM.) Source: Ch 0199, EBV-Associated Diseases Other Than IM"
+  },
+  {
+   "q": "A 3-year-old with fever, cervical lymphadenopathy and atypical lymphocytes has a negative heterophile test; EBV-specific serology later confirms primary EBV infection. Why was the heterophile test negative?",
+   "options": [
+    "Children with fever and adenopathy usually have CMV rather than EBV",
+    "Heterophile antibodies are usually not detectable in children younger than 5",
+    "Heterophile antibodies bind EBV proteins that young children do not express",
+    "EBV rarely infects children before adolescence",
+    "Heterophile antibodies appear only 3 months after symptom onset"
+   ],
+   "answer": 1,
+   "explain": "Heterophile antibodies usually are not detectable in children <5 years, the elderly, or atypical presentations. (A: EBV-specific serology confirmed EBV; CMV is not implied.) (C: The heterophile antibody does not interact with EBV proteins.) (D: EBV infection is most common in early childhood.) (E: Heterophile tests are positive in 40% in week 1 and usually stay positive for 3 months.) Source: Ch 0199, Serologic Testing"
+  },
+  {
+   "q": "A 48-year-old man from southern China has nasal obstruction and a firm upper neck mass. Biopsy confirms anaplastic nasopharyngeal carcinoma. Which EBV measurement is useful for early detection and correlates with survival after treatment?",
+   "options": [
+    "Heterophile antibody titer",
+    "IgM antibody to viral capsid antigen",
+    "Antibody to early antigen restricted (EA-R)",
+    "Plasma EBV DNA",
+    "Culture of throat washings for EBV"
+   ],
+   "answer": 3,
+   "explain": "Plasma EBV DNA is useful for early detection of nasopharyngeal carcinoma; high pretreatment levels or detectable DNA after radiation correlate with lower survival. (A: Heterophile antibodies are used to diagnose IM.) (B: VCA IgM marks acute primary infection.) (C: EA-R antibodies are elevated in African Burkitt's lymphoma and chronic active EBV and are not diagnostic.) (E: Culture is not helpful since EBV persists lifelong in the oropharynx.) Source: Ch 0199, EBV-Associated Diseases Other Than IM"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0200-cytomegalovirus-and-human-herpesvirus-types-6-7-and-8",
+ "name": "Cytomegalovirus and Human Herpesvirus Types 6, 7, and 8 (Harrison Ch 200)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 200: Cytomegalovirus and Human Herpesvirus Types 6, 7, and 8.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "CMV virus family?",
+   "back": "β-herpesvirus (dsDNA); latent lifelong infection"
+  },
+  {
+   "front": "Histologic hallmark of CMV?",
+   "back": "Enlarged cells with eccentric intranuclear inclusion and halo: 'owl's eye'"
+  },
+  {
+   "front": "How CMV is transmitted?",
+   "back": "Repeated intimate contact: saliva, urine, breast milk, sexual secretions; transfusion; transplant"
+  },
+  {
+   "front": "Blood products that reduce transfusion CMV?",
+   "back": "Leukocyte-reduced or CMV-seronegative blood"
+  },
+  {
+   "front": "When CMV reactivates?",
+   "back": "Impaired T-cell immunity: transplant, lymphoid neoplasm, HIV, critical illness"
+  },
+  {
+   "front": "Congenital CMV disease relates mainly to?",
+   "back": "Primary maternal infection during pregnancy"
+  },
+  {
+   "front": "Most common features of symptomatic congenital CMV?",
+   "back": "Petechiae, hepatosplenomegaly, jaundice"
+  },
+  {
+   "front": "Other congenital CMV findings?",
+   "back": "Microcephaly ± cerebral calcifications, IUGR, chorioretinitis, 'blueberry muffin' rash, sensorineural deficits"
+  },
+  {
+   "front": "Congenital CMV labs?",
+   "back": "Raised ALT, thrombocytopenia, conjugated hyperbilirubinemia, hemolysis, raised CSF protein"
+  },
+  {
+   "front": "Outcome of asymptomatic congenital CMV?",
+   "back": "7–11% develop sensorineural hearing loss over 5 years"
+  },
+  {
+   "front": "Treatment of symptomatic congenital CMV?",
+   "back": "Ganciclovir then valganciclovir; 6 months better than 6 weeks for hearing/development"
+  },
+  {
+   "front": "Perinatal CMV in premature infants?",
+   "back": "Protracted interstitial pneumonitis"
+  },
+  {
+   "front": "Most common CMV syndrome in immunocompetent adults?",
+   "back": "Heterophile-negative mononucleosis (sexually active young adults)"
+  },
+  {
+   "front": "CMV vs EBV mononucleosis clinically?",
+   "back": "CMV: prolonged fever, splenomegaly; exudative pharyngitis and cervical adenopathy rare"
+  },
+  {
+   "front": "Characteristic lab in CMV mononucleosis?",
+   "back": "Relative lymphocytosis with >10% atypical lymphocytes (activated CD8+ T cells)"
+  },
+  {
+   "front": "Most common viral pathogen after organ transplant?",
+   "back": "CMV"
+  },
+  {
+   "front": "Peak CMV risk after organ transplant (no prophylaxis)?",
+   "back": "1–4 months"
+  },
+  {
+   "front": "Highest-risk CMV serostatus in organ transplant?",
+   "back": "Donor seropositive, recipient seronegative (D+/R−)"
+  },
+  {
+   "front": "Transplant drugs increasing CMV disease?",
+   "back": "Antilymphocyte antibodies (antithymocyte globulin, alemtuzumab); rejection treatment"
+  },
+  {
+   "front": "CMV and the transplanted organ?",
+   "back": "Graft is targeted: hepatitis after liver, pneumonitis after lung transplant"
+  },
+  {
+   "front": "CMV 'syndrome' in transplant recipients?",
+   "back": "Fever, malaise, leukopenia, thrombocytopenia, LFT abnormalities"
+  },
+  {
+   "front": "Most common CMV manifestation in organ transplant?",
+   "back": "Colitis"
+  },
+  {
+   "front": "HSCT CMV risk period and factors?",
+   "back": "First 100 days; allogeneic graft, acute GVHD, older age, seropositive recipient"
+  },
+  {
+   "front": "CD4 count for CMV retinitis in HIV?",
+   "back": "<50/μL"
+  },
+  {
+   "front": "CMV retinitis fundus appearance?",
+   "back": "White granular necrosis spreading centrifugally, hemorrhages, vessel sheathing"
+  },
+  {
+   "front": "Retinitis flare weeks after starting ART?",
+   "back": "Immune reconstitution inflammatory syndrome (IRIS)"
+  },
+  {
+   "front": "CMV neurologic disease in immunocompromised?",
+   "back": "Ventriculoencephalitis, dementia (HIV); reversible progressive polyradiculopathy"
+  },
+  {
+   "front": "Preferred test for active CMV infection?",
+   "back": "Quantitative PCR (QNAT) of blood, or pp65 antigenemia"
+  },
+  {
+   "front": "Pitfall in CMV GI disease diagnosis?",
+   "back": "Blood PCR/antigenemia can be negative"
+  },
+  {
+   "front": "Why urine/saliva CMV doesn't prove acute infection?",
+   "back": "Shedding persists for months to years"
+  },
+  {
+   "front": "Role of CMV serology?",
+   "back": "Predicts transplant risk; not for acute disease in immunocompromised (IgM false-positive with RF)"
+  },
+  {
+   "front": "Two CMV prevention strategies in transplant?",
+   "back": "Universal prophylaxis (3–6 months) or preemptive therapy (weekly viremia monitoring)"
+  },
+  {
+   "front": "Why preemptive therapy common after HSCT?",
+   "back": "Ganciclovir/valganciclovir prophylaxis suppresses the marrow; letermovir for high-risk prophylaxis"
+  },
+  {
+   "front": "CMV prevention in HIV?",
+   "back": "ART to keep CD4 >100/μL; primary prophylaxis not recommended"
+  },
+  {
+   "front": "Acyclovir/valacyclovir and CMV?",
+   "back": "High-dose prophylaxis may help in renal transplant; not effective for active disease"
+  },
+  {
+   "front": "Ganciclovir mechanism?",
+   "back": "Phosphorylated by viral UL97 kinase; triphosphate inhibits CMV DNA polymerase"
+  },
+  {
+   "front": "Valganciclovir?",
+   "back": "Oral ganciclovir prodrug; as effective as IV ganciclovir for induction and prevention"
+  },
+  {
+   "front": "Main toxicity of ganciclovir/valganciclovir?",
+   "back": "Neutropenia (~one-quarter of patients)"
+  },
+  {
+   "front": "Usual mutation in ganciclovir-resistant CMV?",
+   "back": "UL97 (less often UL54); more likely after >3 months of therapy"
+  },
+  {
+   "front": "Why foscarnet works on ganciclovir-resistant CMV?",
+   "back": "Inhibits DNA polymerase without needing phosphorylation"
+  },
+  {
+   "front": "Foscarnet toxicities?",
+   "back": "Renal dysfunction, hypomagnesemia, hypokalemia, hypocalcemia, genital ulcers, paresthesia; saline load"
+  },
+  {
+   "front": "Cidofovir toxicity and mitigation?",
+   "back": "Proximal tubular nephrotoxicity; saline hydration and probenecid"
+  },
+  {
+   "front": "Maribavir vs letermovir roles?",
+   "back": "Maribavir: resistant/refractory CMV. Letermovir: prophylaxis only (rapid resistance in active infection)"
+  },
+  {
+   "front": "HHV-6 disease in infants?",
+   "back": "Fever, fussiness, diarrhea; minority exanthem subitum (fever then rash); 10–20% of febrile seizures without rash"
+  },
+  {
+   "front": "Inherited chromosomally integrated HHV-6?",
+   "back": "~1% of people; HHV-6 in every cell; always HHV-6 PCR positive"
+  },
+  {
+   "front": "HHV-6 limbic encephalitis after HSCT?",
+   "back": "Memory loss, confusion, seizures, hyponatremia, abnormal EEG/MRI"
+  },
+  {
+   "front": "HHV-7 childhood manifestations?",
+   "back": "Fever and seizures (acquired later than HHV-6)"
+  },
+  {
+   "front": "Diseases caused by HHV-8?",
+   "back": "Kaposi's sarcoma, primary effusion lymphoma, multicentric Castleman disease"
+  },
+  {
+   "front": "KS in a kidney transplant recipient?",
+   "back": "Switch to sirolimus (halts dermal KS, maintains immunosuppression)"
+  },
+  {
+   "front": "Treatment of HHV-8 multicentric Castleman disease?",
+   "back": "Rituximab ± chemotherapy (>90% 5-year survival)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A newborn has petechiae, hepatosplenomegaly, jaundice and microcephaly with cerebral calcifications. Urine testing confirms congenital CMV infection. Which treatment approach is supported for this symptomatic neonate?",
+   "options": [
+    "High-dose acyclovir",
+    "Ganciclovir followed by a 6-week course of valganciclovir",
+    "Ganciclovir followed by a 6-month course of valganciclovir",
+    "Foscarnet as first-line therapy",
+    "CMV immune globulin alone"
+   ],
+   "answer": 2,
+   "explain": "Table 200-1 recommends ganciclovir followed by valganciclovir for symptomatic neonates. Prolonged (6-month) valganciclovir improved hearing and development compared with 6 weeks. (A: Acyclovir and valacyclovir are not effective for active CMV disease.) (B: The 6-week course was inferior to 6 months for hearing and development.) (D: Foscarnet is used mainly for ganciclovir-resistant virus and is more toxic.) (E: CMV immune globulin has conflicting results and is used much less often.) Source: Ch 0200, Treatment"
+  },
+  {
+   "q": "A 23-year-old sexually active woman has had high fevers, profound fatigue and myalgias for 3 weeks. She has splenomegaly but no pharyngeal exudate or cervical lymphadenopathy. A heterophile antibody test is negative, and CMV mononucleosis is suspected. Which laboratory finding is characteristic of this illness?",
+   "options": [
+    "Relative lymphocytosis with >10% atypical lymphocytes",
+    "A positive heterophile antibody test on repeat testing",
+    "Marked jaundice as the dominant liver abnormality",
+    "Atypical lymphocytes that are predominantly B cells",
+    "Absence of autoantibodies such as rheumatoid factor"
+   ],
+   "answer": 0,
+   "explain": "The characteristic abnormality of CMV mononucleosis is relative lymphocytosis with >10% atypical lymphocytes. (B: CMV mononucleosis is heterophile negative.) (C: Aminotransferases and ALP rise moderately, but significant jaundice is uncommon.) (D: The atypical lymphocytes are mainly activated CD8+ T cells.) (E: Transient rheumatoid factors, cryoglobulins, cold agglutinins and ANA are common.) Source: Ch 0200, CMV Mononucleosis"
+  },
+  {
+   "q": "Five kidney transplant recipients receive identical immunosuppression. Which donor/recipient CMV serostatus carries the highest risk of clinically significant CMV disease?",
+   "options": [
+    "Donor seronegative, recipient seronegative",
+    "Donor seronegative, recipient seropositive",
+    "Donor seropositive, recipient seropositive",
+    "Risk is the same for every combination with a seropositive recipient",
+    "Donor seropositive, recipient seronegative"
+   ],
+   "answer": 4,
+   "explain": "Serologic mismatch (donor seropositive, recipient seronegative) is a key risk factor. Primary infection causes more disease and higher viral loads than reactivation. (A: With neither donor nor recipient seropositive, there is no latent virus in the graft or the recipient.) (B: Reactivation in a seropositive recipient is common but less likely than primary infection to be clinically significant.) (C: A seropositive recipient can be reinfected with a donor strain, but this is still not primary infection.) (D: Risk differs; primary infection in a seronegative recipient carries the most risk.) Source: Ch 0200, CMV Infection in the Immunocompromised Host"
+  },
+  {
+   "q": "Three months after liver transplantation, a man develops fever, malaise and leukopenia. CMV syndrome is suspected. Which test best establishes active CMV infection?",
+   "options": [
+    "CMV IgG serology",
+    "Quantitative CMV PCR (QNAT) of blood",
+    "Urine culture for CMV",
+    "CMV IgM serology",
+    "Heterophile antibody test"
+   ],
+   "answer": 1,
+   "explain": "Viremia detected by quantitative PCR (or antigenemia) is the best predictor of acute infection; QNAT is the most common method. (A: IgG may not rise for up to 4 weeks, and serology is not recommended to diagnose acute disease in immunocompromised patients.) (C: Urinary shedding can continue for months or years and does not prove acute infection.) (D: IgM can be falsely positive with rheumatoid factor; serology is not recommended here.) (E: CMV mononucleosis is heterophile negative, so the test does not diagnose CMV.) Source: Ch 0200, Diagnosis"
+  },
+  {
+   "q": "A kidney transplant recipient has diarrhea and hematochezia. Colonoscopy shows colonic ulcers. Blood CMV quantitative PCR and pp65 antigenemia are both negative. How should these blood results be interpreted?",
+   "options": [
+    "CMV colitis is excluded",
+    "They indicate UL97-mediated ganciclovir resistance",
+    "CMV IgM serology should be used instead to diagnose acute disease",
+    "They do not exclude CMV gastrointestinal disease",
+    "A positive urine CMV culture would confirm acute colitis"
+   ],
+   "answer": 3,
+   "explain": "Blood antigenemia and viral load can be negative in intestinal CMV disease, so negative results do not exclude it. (A: Negative blood tests do not exclude GI disease.) (B: Resistance arises in patients with ongoing viral replication on antivirals; it does not explain negative blood tests.) (C: Serology is not recommended for diagnosing acute disease in immunocompromised patients.) (E: Urinary shedding can persist for months and does not prove acute infection.) Source: Ch 0200, Clinical Manifestations (gastrointestinal)"
+  },
+  {
+   "q": "A man with HIV and a CD4 count of 35/μL reports blurred vision. Fundoscopy shows white, granular areas of retinal necrosis with hemorrhages and vessel sheathing. CMV retinitis is diagnosed. Which treatment is most appropriate?",
+   "options": [
+    "Induction with IV ganciclovir or oral valganciclovir",
+    "High-dose acyclovir",
+    "Letermovir",
+    "Maribavir as first-line therapy",
+    "CMV immune globulin alone"
+   ],
+   "answer": 0,
+   "explain": "Ganciclovir or valganciclovir induction for 14–21 days treats CMV disease; response rates are 70–90% for retinitis in persons with HIV. (B: Acyclovir and valacyclovir are not effective for active CMV disease.) (C: Letermovir is for prophylaxis; resistance develops rapidly when it is used for active infection.) (D: Maribavir is used for resistant or refractory infection.) (E: CMV immune globulin alone has conflicting results.) Source: Ch 0200, Treatment"
+  },
+  {
+   "q": "A man with HIV was treated for CMV retinitis. Three weeks after starting antiretroviral therapy, his CD4 count is rising and his HIV viral load is falling, but the retinitis flares. He has received antivirals for CMV for only 3 weeks. What is the most likely explanation?",
+   "options": [
+    "Ganciclovir resistance from a UL97 mutation",
+    "Kaposi's sarcoma of the retina",
+    "Immune reconstitution inflammatory syndrome",
+    "Candida retinitis",
+    "Failure of antiretroviral therapy"
+   ],
+   "answer": 2,
+   "explain": "In the first weeks after starting antiretroviral therapy, CMV retinitis can flare as an immune reconstitution inflammatory syndrome. (A: Resistance is more common after >3 months of antiviral exposure.) (B: The retinitis was already diagnosed as CMV; Kaposi's sarcoma is a skin and visceral tumor of HHV-8.) (D: Candidiasis is in the differential of retinitis, but the timing after ART in known CMV retinitis points to IRIS.) (E: A rising CD4 count and falling viral load show ART is working.) Source: Ch 0200, CMV Infection in the Immunocompromised Host"
+  },
+  {
+   "q": "An allogeneic HSCT recipient with ganciclovir-resistant CMV is switched to a drug given by infusion pump. Over 2 weeks he develops renal dysfunction, hypomagnesemia, hypocalcemia, perioral paresthesia and genital ulcers. Which drug was he given?",
+   "options": [
+    "Ganciclovir",
+    "Foscarnet",
+    "Cidofovir",
+    "Valganciclovir",
+    "Letermovir"
+   ],
+   "answer": 1,
+   "explain": "Foscarnet needs no phosphorylation, so it works against most ganciclovir-resistant virus. It requires an infusion pump and causes renal dysfunction, hypomagnesemia, hypokalemia, hypocalcemia, genital ulcers and paresthesia. (A: Ganciclovir would not work against ganciclovir-resistant virus; its main toxicity is neutropenia.) (C: Cidofovir causes proximal tubular nephrotoxicity; the electrolyte losses and genital ulcers point to foscarnet.) (D: Valganciclovir is the oral prodrug of ganciclovir.) (E: Letermovir is used for prophylaxis, not active resistant infection.) Source: Ch 0200, Treatment"
+  },
+  {
+   "q": "An HSCT recipient has received ganciclovir for more than 3 months. His CMV viral load is now rising despite therapy, and genotyping is sent. Which mutation most likely explains the resistance?",
+   "options": [
+    "UL54",
+    "UL56",
+    "UL27",
+    "UL97",
+    "UL83"
+   ],
+   "answer": 3,
+   "explain": "Ganciclovir resistance, more common after >3 months of exposure, is usually due to UL97 mutations. (A: UL54 mutations are a less common cause.) (B: UL56 mutations follow letermovir exposure.) (C: UL27 mutations follow maribavir exposure.) (E: UL83 encodes pp65, a vaccine antigen, not a resistance gene.) Source: Ch 0200, Treatment"
+  },
+  {
+   "q": "A CMV-seropositive adult is undergoing high-risk allogeneic HSCT. The team wants CMV prophylaxis rather than preemptive therapy. Which agent provides excellent prophylaxis in higher-risk HSCT recipients?",
+   "options": [
+    "Valganciclovir",
+    "High-dose acyclovir",
+    "Foscarnet",
+    "Maribavir",
+    "Letermovir"
+   ],
+   "answer": 4,
+   "explain": "Letermovir provides excellent prophylaxis in higher-risk HSCT recipients. (A: Ganciclovir/valganciclovir prophylaxis suppresses the bone marrow, which is why preemptive therapy is more common after HSCT.) (B: High-dose acyclovir prophylaxis is described for renal transplant recipients.) (C: Foscarnet is a treatment agent with considerable toxicity.) (D: Maribavir is for resistant or refractory infection.) Source: Ch 0200, Prevention"
+  },
+  {
+   "q": "A CMV-seropositive man is newly diagnosed with HIV. His CD4 count is 40/μL and he has no CMV end-organ disease. What is the best strategy to prevent CMV end-organ disease?",
+   "options": [
+    "Antiretroviral therapy to keep CD4 counts above 100/μL",
+    "High-dose acyclovir prophylaxis",
+    "Monthly CMV IgG serology",
+    "CMV immune globulin infusions",
+    "Letermovir prophylaxis"
+   ],
+   "answer": 0,
+   "explain": "For persons with HIV, CMV end-organ disease is best prevented by antiretroviral therapy that keeps CD4 counts above 100/μL. (B: High-dose acyclovir prophylaxis is described for renal transplant recipients.) (C: Serology predicts risk but does not prevent disease.) (D: CMV immune globulin has conflicting results and is used much less often.) (E: Letermovir prophylaxis is described for HSCT and organ transplant recipients.) Source: Ch 0200, Prevention"
+  },
+  {
+   "q": "A 13-month-old has 3 days of high fever. As the fever resolves, a rash appears. He is otherwise well, and his parents report an older sibling at home. Which virus most likely causes this exanthem subitum?",
+   "options": [
+    "Cytomegalovirus",
+    "Epstein-Barr virus",
+    "Human herpesvirus 6",
+    "Human herpesvirus 7",
+    "Herpes simplex virus"
+   ],
+   "answer": 2,
+   "explain": "HHV-6 is acquired in infancy (peak 9–21 months), often from older siblings. A minority develop exanthem subitum: fever followed by rash. (A: Perinatal CMV causes pneumonitis, hepatitis or no symptoms.) (B: EBV is not described here as a cause of exanthem subitum.) (D: HHV-7 is acquired later than HHV-6 and mainly causes fever and seizures.) (E: HSV is mentioned in this chapter only in differentials of congenital infection and retinitis.) Source: Ch 0200, HHV-6 and HHV-7"
+  },
+  {
+   "q": "A healthy 30-year-old woman has an incidental positive HHV-6 PCR on several samples over 2 years. She has no symptoms, and the positivity never clears. What is the most likely explanation?",
+   "options": [
+    "Smoldering HHV-6 encephalitis",
+    "Inherited chromosomally integrated HHV-6",
+    "Laboratory contamination",
+    "Reactivation triggered by glucocorticoids",
+    "Ongoing salivary shedding after roseola"
+   ],
+   "answer": 1,
+   "explain": "About 1% of people carry inherited chromosomally integrated HHV-6 in every nucleated cell and are always HHV-6 NAT positive. (A: HHV-6 encephalitis occurs in immunocompromised hosts with neurologic signs.) (C: Positivity on several samples over years points to the genome, not contamination.) (D: She takes no glucocorticoids and is healthy.) (E: Lifelong positive tests in every sample are explained by integration.) Source: Ch 0200, HHV-6 and HHV-7"
+  },
+  {
+   "q": "A kidney transplant recipient on calcineurin-inhibitor-based immunosuppression develops violaceous skin plaques. Biopsy shows Kaposi's sarcoma. Which change in management is supported to halt progression while maintaining immunosuppression?",
+   "options": [
+    "Add oral valganciclovir",
+    "Add IV ganciclovir",
+    "Start rituximab",
+    "Switch to sirolimus",
+    "Add foscarnet"
+   ],
+   "answer": 3,
+   "explain": "Sirolimus inhibits progression of dermal Kaposi's sarcoma in kidney transplant recipients while providing effective immunosuppression. (A: Valganciclovir reduces HHV-8 replication, but clinical benefit has not been shown.) (B: Ganciclovir is active in vitro only; no clinical benefit is proven.) (C: Rituximab is used for HHV-8 multicentric Castleman disease.) (E: Foscarnet is active in vitro only; no clinical benefit is proven.) Source: Ch 0200, HHV-8"
   }
  ]
 },
