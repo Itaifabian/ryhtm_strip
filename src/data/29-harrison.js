@@ -53863,6 +53863,2178 @@ const HARRISON_TOPICS = [
  ]
 },
 {
+ "id": "harrison-ch0222-candidiasis",
+ "name": "Candidiasis (Harrison Ch 222)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 222: Candidiasis.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "Share of candidemia now due to non-albicans species?",
+   "back": "About half; species differ in drug susceptibility"
+  },
+  {
+   "front": "Three modern drivers of Candida infection?",
+   "back": "Antibacterial agents, indwelling IV catheters, cytotoxic/immunosuppressive therapy"
+  },
+  {
+   "front": "Candida rank among US hospital bloodstream isolates?",
+   "back": "Among the four most common (most common in one point-prevalence study)"
+  },
+  {
+   "front": "Usual portal of Candida into the blood?",
+   "back": "GI mucosa after antibacterial overgrowth and mucosal breach; less often skin via central lines"
+  },
+  {
+   "front": "Candida species causing severe infection without forming hyphae?",
+   "back": "C. glabrata and C. auris"
+  },
+  {
+   "front": "Main host defense against disseminated candidiasis?",
+   "back": "Neutrophils (innate immunity); macrophages also"
+  },
+  {
+   "front": "Main host defense against mucocutaneous candidiasis?",
+   "back": "IL-17 (type-17) lymphoid cells"
+  },
+  {
+   "front": "Key risk factors for disseminated candidiasis?",
+   "back": "Antibiotics, central lines, TPN, neutropenia, abdominal surgery, chemo, transplant drugs, burns, low birth weight"
+  },
+  {
+   "front": "Thrush appearance?",
+   "back": "White, adherent, painless patches on mouth/tongue/esophagus"
+  },
+  {
+   "front": "Thrush in a young, otherwise healthy person?",
+   "back": "Test for HIV"
+  },
+  {
+   "front": "Main risk for vulvovaginal candidiasis (not HIV)?",
+   "back": "Antibiotics, especially β-lactams"
+  },
+  {
+   "front": "Immune defects in some recurrent vulvovaginal candidiasis?",
+   "back": "Dectin-1 (CLEC7A) or CARD9 deficiency"
+  },
+  {
+   "front": "Significance of macronodular skin lesions in candidemia?",
+   "back": "Hematogenous spread with high probability of multi-organ involvement"
+  },
+  {
+   "front": "How to biopsy a suspected Candida skin nodule?",
+   "back": "Send for both histopathology and culture"
+  },
+  {
+   "front": "Chronic mucocutaneous candidiasis (CMC) defect?",
+   "back": "Failed type-17 cytokine response (IL-17RA/RC, ACT1, most often STAT1 gain of function)"
+  },
+  {
+   "front": "APECED gene and key endocrine features?",
+   "back": "AIRE; hypoparathyroidism, adrenal insufficiency, other autoimmune endocrinopathies"
+  },
+  {
+   "front": "Why CMC rarely disseminates?",
+   "back": "Neutrophil function is intact"
+  },
+  {
+   "front": "Organs seeded in non-neutropenic vs neutropenic candidemia?",
+   "back": "Non-neutropenic: brain, chorioretina, heart, kidneys; neutropenic: liver and spleen"
+  },
+  {
+   "front": "Exam required for every patient with candidemia?",
+   "back": "Ophthalmologic (dilated eye) exam"
+  },
+  {
+   "front": "Frequency and meaning of eye lesions in candidemia?",
+   "back": "Up to 15–20%; ~90% probability of deep-organ abscesses; may prolong therapy"
+  },
+  {
+   "front": "Stains showing Candida in tissue?",
+   "back": "KOH wet mount, Gram, PAS, methenamine silver (H&E negative doesn't exclude)"
+  },
+  {
+   "front": "Main value of β-glucan test in candidiasis?",
+   "back": "Negative predictive value (~90%)"
+  },
+  {
+   "front": "Candida in sputum?",
+   "back": "Almost never pneumonia; does not warrant treatment by itself"
+  },
+  {
+   "front": "Can any test separate benign catheter candidemia from dissemination?",
+   "back": "No validated test; so treat all candidemia"
+  },
+  {
+   "front": "Treat every positive Candida blood culture?",
+   "back": "Yes, with a systemic antifungal"
+  },
+  {
+   "front": "Catheter management in candidemia?",
+   "back": "Remove or replace intravascular catheter whenever feasible"
+  },
+  {
+   "front": "Consult that improves candidemia outcomes?",
+   "back": "Infectious disease consultation"
+  },
+  {
+   "front": "First-choice drug for candidemia?",
+   "back": "Echinocandin (caspofungin, micafungin, anidulafungin, rezafungin)"
+  },
+  {
+   "front": "Step-down after echinocandin for candidemia?",
+   "back": "Fluconazole if stable, susceptible strain, no dissemination"
+  },
+  {
+   "front": "Initial therapy if unstable or neutropenic with candidemia?",
+   "back": "Echinocandin"
+  },
+  {
+   "front": "Duration of candidemia therapy?",
+   "back": "2 weeks after last positive blood culture and symptom resolution"
+  },
+  {
+   "front": "Candida species less sensitive to fluconazole?",
+   "back": "C. glabrata and C. krusei (more sensitive to polyenes, echinocandins)"
+  },
+  {
+   "front": "C. parapsilosis and echinocandins?",
+   "back": "Higher in vitro MICs, but clinically insignificant"
+  },
+  {
+   "front": "Once-weekly echinocandin?",
+   "back": "Rezafungin"
+  },
+  {
+   "front": "Voriconazole adverse effects?",
+   "back": "Visual hallucinations, phototoxicity, fluorosis, many drug interactions"
+  },
+  {
+   "front": "Thrush and esophageal candidiasis treatment?",
+   "back": "Oral fluconazole"
+  },
+  {
+   "front": "Uncomplicated vulvovaginal candidiasis treatment?",
+   "back": "Single oral fluconazole 150 mg or topical azole"
+  },
+  {
+   "front": "Candiduria with a bladder catheter?",
+   "back": "Often colonization; treat if severely ill—oral fluconazole for C. albicans"
+  },
+  {
+   "front": "Candida endocarditis treatment?",
+   "back": "Valve removal + antifungal, then chronic suppressive fluconazole"
+  },
+  {
+   "front": "Candida endophthalmitis threatening the macula?",
+   "back": "IV polyene + flucytosine; consider partial vitrectomy"
+  },
+  {
+   "front": "Why echinocandins are weak for eye infection?",
+   "back": "Poor ocular penetration"
+  },
+  {
+   "front": "Candida meningitis treatment?",
+   "back": "Polyene + flucytosine"
+  },
+  {
+   "front": "Candida meningoencephalitis in an immunocompetent host?",
+   "back": "Suspect CARD9 deficiency → genetic testing"
+  },
+  {
+   "front": "Infected prosthetic joint with Candida?",
+   "back": "Remove hardware + long-term antifungal"
+  },
+  {
+   "front": "C. auris: why a public health threat?",
+   "back": "Hospital outbreaks, persists on surfaces/skin, misidentified, multidrug resistant, high mortality"
+  },
+  {
+   "front": "C. auris risk factors?",
+   "back": "Central lines/invasive devices, nursing home residence, surgery, long stays"
+  },
+  {
+   "front": "How to identify C. auris reliably?",
+   "back": "MALDI-TOF with updated library or molecular methods; refer to reference lab"
+  },
+  {
+   "front": "First-line drug for invasive C. auris?",
+   "back": "Echinocandin (fluconazole resistance nearly universal)"
+  },
+  {
+   "front": "C. auris colonization without infection?",
+   "back": "Do not treat with antifungals; maintain infection control"
+  },
+  {
+   "front": "Who gets antifungal prophylaxis?",
+   "back": "Allogeneic HSCT, high-risk liver transplant, some neutropenic patients; not routine ICU"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 24-year-old man who is otherwise healthy has white, adherent, painless patches on his tongue and buccal mucosa. Scrapings show budding yeasts and pseudohyphae. He takes no medications and has had no recent antibiotics. Besides treating the thrush, what is the most appropriate next step?",
+   "options": [
+    "Long-term fluconazole prophylaxis",
+    "HIV testing",
+    "Serum β-glucan to exclude disseminated candidiasis",
+    "Genetic testing for an AIRE mutation",
+    "IV echinocandin therapy"
+   ],
+   "answer": 1,
+   "explain": "Thrush in a young, otherwise healthy-appearing person should prompt an investigation for underlying HIV infection. (A: In HIV, prophylaxis for oropharyngeal candidiasis is not recommended unless recurrences are frequent; it is not an initial step.) (C: β-glucan is used for invasive candidiasis (mainly its negative predictive value), not for thrush.) (D: AIRE mutations cause APECED, with chronic mucocutaneous candidiasis from infancy or childhood and endocrine disease.) (E: Thrush is treated with fluconazole tablets; echinocandins are alternatives for esophageal disease.) Source: Ch 0222, Mucocutaneous Candidiasis; Prophylaxis"
+  },
+  {
+   "q": "A 66-year-old man in the ICU after abdominal surgery is receiving parenteral nutrition through a central venous catheter. One of two blood cultures grows C. albicans. He is hemodynamically stable and has no neutropenia. What is the most appropriate management?",
+   "options": [
+    "Repeat blood cultures and treat only if they are positive again",
+    "Remove the catheter without antifungal therapy",
+    "Start amphotericin B deoxycholate",
+    "Start an echinocandin and remove or replace the catheter",
+    "Send a β-glucan test and treat only if it is positive"
+   ],
+   "answer": 3,
+   "explain": "All patients with candidemia receive a systemic antifungal; an echinocandin is first choice, and an intravascular catheter should be removed or replaced whenever feasible. (A: Benign candidemia cannot be distinguished from deep-organ infection, so every candidemia is treated.) (B: Catheter removal is added to, not substituted for, antifungal therapy.) (C: Amphotericin B deoxycholate has mostly been replaced by less toxic agents.) (E: No validated test distinguishes inconsequential seeding from dissemination; β-glucan is mainly useful for its negative predictive value.) Source: Ch 0222, Treatment: Candidemia and Suspected Hematogenously Disseminated Candidiasis"
+  },
+  {
+   "q": "A 58-year-old woman is being treated for C. tropicalis candidemia. She has no visual symptoms. Which evaluation is recommended for every patient with candidemia?",
+   "options": [
+    "Ophthalmologic examination",
+    "Sputum culture for Candida",
+    "Biopsy of normal-appearing skin",
+    "Hematoxylin-eosin–stained tissue biopsy to exclude organ infection",
+    "Serum β-glucan to confirm the diagnosis"
+   ],
+   "answer": 0,
+   "explain": "An ocular examination is indicated for every patient with candidemia, whether or not there are ocular symptoms, because eye involvement occurs in up to 15–20%. (B: Candida in sputum almost never indicates pulmonary candidiasis.) (C: Skin biopsy is for macronodular lesions, not normal skin.) (D: Absence of organisms on H&E does not reliably exclude Candida infection.) (E: β-glucan's main value is its negative predictive value; the diagnosis here is already made by blood culture.) Source: Ch 0222, Deeply Invasive Candidiasis; Treatment"
+  },
+  {
+   "q": "A 52-year-old man with candidemia was started on an echinocandin. The isolate is C. albicans, susceptible to fluconazole. He is stable, cultures have cleared and there is no evidence of hematogenous dissemination. What is the most appropriate change?",
+   "options": [
+    "Continue the echinocandin for 6 weeks",
+    "Add flucytosine",
+    "Switch to fluconazole",
+    "Switch to isavuconazole",
+    "Stop antifungal therapy now that cultures are negative"
+   ],
+   "answer": 2,
+   "explain": "In stable patients, many centers switch from the initial echinocandin to fluconazole once a sensitive strain is identified and there is no hematogenous dissemination. (A: Therapy runs 2 weeks after the last positive culture; 6 weeks of echinocandin is not needed.) (B: Flucytosine is combined with a polyene for endophthalmitis and meningitis.) (D: Isavuconazole is not recommended for Candida.) (E: Treatment continues for 2 weeks after the last positive blood culture.) Source: Ch 0222, Treatment"
+  },
+  {
+   "q": "A 45-year-old woman with catheter-related C. albicans candidemia had her catheter removed. Blood cultures became negative on day 3, symptoms resolved, and an eye examination is normal. How long should antifungal therapy continue?",
+   "options": [
+    "5 days in total",
+    "Until the catheter is removed",
+    "6 weeks in total",
+    "Lifelong suppressive fluconazole",
+    "2 weeks after the last positive blood culture and resolution of symptoms"
+   ],
+   "answer": 4,
+   "explain": "The recommended duration is 2 weeks beyond the last positive blood culture and resolution of signs and symptoms. (A: Shorter than the recommended duration.) (B: Catheter removal is a separate measure; it does not define treatment length.) (C: Longer courses apply to complications such as eye lesions, not uncomplicated candidemia.) (D: Chronic suppressive fluconazole is used after Candida endocarditis.) Source: Ch 0222, Table 222-4 footnote"
+  },
+  {
+   "q": "A 60-year-old man with C. albicans candidemia has a dilated eye examination showing an expanding, off-white chorioretinal lesion extending into the vitreous and threatening the macula. What is the most appropriate management?",
+   "options": [
+    "Continue an echinocandin alone, without other changes",
+    "Ophthalmology consultation, IV polyene plus flucytosine, and consideration of partial vitrectomy",
+    "Step down to oral fluconazole and stop 2 weeks after the last positive culture",
+    "Observe the lesion, since it is composed of inflammatory cells",
+    "No change, because eye findings do not alter candidemia management"
+   ],
+   "answer": 1,
+   "explain": "Endophthalmitis needs ophthalmologic consultation; for expanding or macula-threatening lesions, an IV polyene plus flucytosine has been the regimen of choice, and partial vitrectomy can debulk infection and preserve sight. (A: Echinocandins have low penetration into ocular tissue.) (C: An eye lesion signals ~90% probability of deep-organ abscesses and may prompt therapy beyond 2 weeks.) (D: Such lesions may progress to extensive vitreal inflammation and loss of the eye.) (E: Eye lesions do change management, including treatment length.) Source: Ch 0222, Treatment — Hematogenous Candida Endophthalmitis"
+  },
+  {
+   "q": "A 70-year-old woman with a prosthetic aortic valve has persistent C. albicans candidemia, and echocardiography shows a valvular vegetation. What is the most appropriate treatment?",
+   "options": [
+    "Valve removal with systemic antifungal therapy, then chronic suppressive oral fluconazole",
+    "Echinocandin for 2 weeks without surgery",
+    "Lifelong fluconazole without surgery",
+    "Lipid amphotericin B alone for 6 weeks without surgery",
+    "Switch to isavuconazole"
+   ],
+   "answer": 0,
+   "explain": "Removal of the infected valve and long-term antifungal therapy, followed by chronic suppressive oral azole (usually fluconazole) for months or years, is appropriate for Candida endocarditis. (B: Valve removal is part of treatment, and therapy is long term.) (C: Suppressive fluconazole follows valve removal; it does not replace it.) (D: Antifungal therapy alone omits valve removal.) (E: Isavuconazole is not recommended for Candida.) Source: Ch 0222, Treatment — Candida Endocarditis"
+  },
+  {
+   "q": "A 72-year-old man on mechanical ventilation for COPD exacerbation has C. albicans in a sputum culture. He has no candidemia, no neutropenia and no new infiltrate attributable to fungus. What is the most appropriate management?",
+   "options": [
+    "Oral fluconazole",
+    "IV echinocandin",
+    "Lipid amphotericin B",
+    "No antifungal therapy for this finding alone",
+    "Fluconazole prophylaxis for all patients in the ICU"
+   ],
+   "answer": 3,
+   "explain": "Recovery of Candida from sputum is almost never indicative of pulmonary candidiasis and does not by itself warrant antifungal treatment. (A: No treatment is indicated for sputum Candida alone.) (B: No treatment is indicated for sputum Candida alone.) (C: No treatment is indicated for sputum Candida alone.) (E: Prophylaxis for nearly all ICU patients is not, and should not be, common practice.) Source: Ch 0222, Treatment; Prophylaxis"
+  },
+  {
+   "q": "A 27-year-old woman with no known immune deficiency develops Candida meningoencephalitis. Which test should be done to look for an underlying cause?",
+   "options": [
+    "STAT1 gain-of-function testing",
+    "AIRE gene testing",
+    "CARD9 genetic testing",
+    "Dectin-1 (CLEC7A) testing",
+    "IL-17RA mutation testing"
+   ],
+   "answer": 2,
+   "explain": "Candida meningoencephalitis in an otherwise immunocompetent person should raise suspicion of CARD9 deficiency and prompt genetic testing. (A: STAT1 gain-of-function mutations cause chronic mucocutaneous candidiasis.) (B: AIRE mutations cause APECED (CMC with endocrinopathies).) (D: Dectin-1 deficiency is linked to recurrent vulvovaginal candidiasis.) (E: IL-17RA mutations cause chronic mucocutaneous candidiasis.) Source: Ch 0222, Treatment — Candida Meningitis"
+  },
+  {
+   "q": "A 14-year-old girl has had persistent Candida infection of the mouth, nails and skin since infancy despite repeated antifungal courses. She also has hypoparathyroidism and adrenal insufficiency. Which diagnosis is most likely?",
+   "options": [
+    "HIV infection",
+    "Autoimmune polyendocrinopathy–candidiasis–ectodermal dystrophy (APECED)",
+    "CARD9 deficiency",
+    "Chronic neutropenia",
+    "Dectin-1 deficiency"
+   ],
+   "answer": 1,
+   "explain": "Chronic mucocutaneous candidiasis from infancy with hypoparathyroidism and adrenal insufficiency fits APECED, caused by AIRE mutations. (A: HIV causes thrush but not this endocrinopathy pattern from infancy.) (C: CARD9 deficiency is linked to CNS candidiasis.) (D: CMC patients have intact neutrophil function and rarely get disseminated disease.) (E: Dectin-1 deficiency is linked to recurrent vulvovaginal candidiasis.) Source: Ch 0222, Chronic Mucocutaneous Candidiasis"
+  },
+  {
+   "q": "A 74-year-old nursing home resident with a central venous catheter has candidemia. The lab initially reports C. haemulonii; the isolate grows at 42°C and forms no germ tubes, and the reference laboratory confirms C. auris. Susceptibility results are pending. What is the most appropriate initial therapy?",
+   "options": [
+    "Fluconazole",
+    "Posaconazole",
+    "Amphotericin B deoxycholate",
+    "No antifungal, since this is likely colonization",
+    "An echinocandin"
+   ],
+   "answer": 4,
+   "explain": "Because of high azole resistance, echinocandins are recommended as first-line therapy for C. auris infection. (A: Almost all C. auris strains have elevated fluconazole MICs (93% resistant in a CDC study).) (B: Posaconazole is approved for prophylaxis in neutropenic patients.) (C: Amphotericin B deoxycholate is the initial choice for infants <2 months; in adults, liposomal amphotericin is considered after echinocandin resistance.) (D: This is a bloodstream infection, which is treated; only colonization is left untreated.) Source: Ch 0222, Treatment — C. auris"
+  },
+  {
+   "q": "A 68-year-old man admitted from a nursing home with a known C. auris outbreak has a positive C. auris skin screening swab. He has no signs of infection and blood cultures are negative. What is the most appropriate management?",
+   "options": [
+    "No antifungal therapy; contact or enhanced barrier precautions",
+    "A 2-week course of an echinocandin",
+    "Fluconazole to decolonize the skin",
+    "Stop precautions after one negative swab",
+    "Transfer him without informing the receiving facility"
+   ],
+   "answer": 0,
+   "explain": "The CDC discourages antifungal treatment of C. auris colonization without invasive or bloodstream infection; infection control (contact or enhanced barrier precautions) is maintained. (B: Antifungals are not used for colonization alone.) (C: Antifungals are not used for colonization, and nearly all strains are fluconazole-resistant.) (D: C. auris persists on skin despite decolonization efforts, and patients may remain colonized.) (E: Facilities should communicate with other facilities when a patient is transferred.) Source: Ch 0222, C. auris Epidemiology and Treatment"
+  },
+  {
+   "q": "An 81-year-old woman in the ICU with septic shock has an indwelling urinary catheter, and her urine grows C. albicans. No other source is found. Which antifungal approach is most commonly used?",
+   "options": [
+    "Amphotericin B bladder washout",
+    "No treatment under any circumstances, since candiduria is colonization",
+    "An echinocandin, which is preferred because of high urinary excretion",
+    "Oral fluconazole",
+    "Treatment only after kidney biopsy confirms infection"
+   ],
+   "answer": 3,
+   "explain": "Candiduria with a bladder catheter may be colonization, but the threshold to treat is lower in severely ill patients; for C. albicans, most clinicians use oral fluconazole. (A: Amphotericin B bladder washout was more common in the past.) (B: Severely ill patients are often treated because colonization cannot be distinguished from infection.) (C: Echinocandins are poorly excreted into urine; they are an option mainly for non-albicans isolates.) (E: Colonization and infection cannot be distinguished, and biopsy is not the approach described.) Source: Ch 0222, Treatment — Candiduria"
+  },
+  {
+   "q": "For which patient is fluconazole prophylaxis given in most centers?",
+   "options": [
+    "Every patient in a general medical ICU",
+    "A patient with HIV after one episode of thrush",
+    "A recipient of allogeneic hematopoietic stem cell transplantation",
+    "A ventilated patient with Candida in sputum",
+    "Any patient receiving broad-spectrum antibiotics"
+   ],
+   "answer": 2,
+   "explain": "Most centers give fluconazole prophylaxis to recipients of allogeneic hematopoietic stem cell transplantation. (A: Prophylaxis for nearly all ICU patients is not common practice (low incidence, poor cost–benefit, resistance).) (B: In HIV, prophylaxis is not recommended unless recurrences are frequent.) (D: Candida in sputum does not warrant treatment.) (E: Widespread prophylaxis raises resistance concerns and is not recommended.) Source: Ch 0222, Prophylaxis"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0223-aspergillosis",
+ "name": "Aspergillosis (Harrison Ch 223)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 223: Aspergillosis.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "Aspergillus species causing most invasive, chronic and allergic disease?",
+   "back": "A. fumigatus"
+  },
+  {
+   "front": "Aspergillus species with more sinus, skin and keratitis cases?",
+   "back": "A. flavus"
+  },
+  {
+   "front": "Aspergillus species causing invasive disease mainly in chronic granulomatous disease?",
+   "back": "A. nidulans"
+  },
+  {
+   "front": "Aspergillus species not covered by amphotericin B?",
+   "back": "A. terreus and A. nidulans"
+  },
+  {
+   "front": "Aspergillus species resistant to isavuconazole?",
+   "back": "A. niger"
+  },
+  {
+   "front": "Aspergillus morphology in tissue?",
+   "back": "Hyaline, narrow, septate hyphae branching at 45°"
+  },
+  {
+   "front": "Exposures causing aspergillosis in healthy people?",
+   "back": "Intense exposure: construction, moldy hay/bark, composting"
+  },
+  {
+   "front": "Hospital measure protecting high-risk patients from Aspergillus?",
+   "back": "HEPA filtration"
+  },
+  {
+   "front": "Three main risk factors for invasive aspergillosis?",
+   "back": "Profound neutropenia, glucocorticoids, underlying respiratory disease"
+  },
+  {
+   "front": "Newer immune drugs raising invasive aspergillosis risk?",
+   "back": "Infliximab, ibrutinib (ibrutinib especially cerebral)"
+  },
+  {
+   "front": "ICU viral infections linked to invasive aspergillosis?",
+   "back": "Severe influenza (8–25%), severe COVID-19 (~10%)"
+  },
+  {
+   "front": "Most common site of invasive aspergillosis?",
+   "back": "Lungs (>80%)"
+  },
+  {
+   "front": "Pitfall with fever in invasive aspergillosis on steroids?",
+   "back": "Fever may respond to steroids while disease progresses"
+  },
+  {
+   "front": "Keys to early diagnosis of invasive aspergillosis in leukemia?",
+   "back": "High suspicion, serum antigen screening, urgent chest CT"
+  },
+  {
+   "front": "Diagnosing invasive aspergillosis in ventilated patients?",
+   "back": "Antigen on bronchoalveolar/tracheobronchial lavage fluid (imaging nonspecific)"
+  },
+  {
+   "front": "CT halo sign?",
+   "back": "Ground glass around a nodule from hemorrhagic infarction; early in neutropenia, good prognosis"
+  },
+  {
+   "front": "Caveat to the halo sign in COVID-19?",
+   "back": "COVID-19 itself causes halo nodules; needs supporting evidence"
+  },
+  {
+   "front": "Galactomannan: respiratory vs serum?",
+   "back": "Respiratory more sensitive; serum turns positive days before clinical signs"
+  },
+  {
+   "front": "What lowers galactomannan sensitivity?",
+   "back": "Antifungal therapy"
+  },
+  {
+   "front": "Culture yield in invasive aspergillosis?",
+   "back": "Only 10–30%; needs fungal media"
+  },
+  {
+   "front": "Blood cultures in disseminated aspergillosis?",
+   "back": "Almost always negative"
+  },
+  {
+   "front": "Most common site of aspergillosis dissemination?",
+   "back": "Brain"
+  },
+  {
+   "front": "Best imaging for cerebral aspergillosis?",
+   "back": "MRI"
+  },
+  {
+   "front": "Typical Aspergillus endocarditis?",
+   "back": "Prosthetic valve, culture-negative, large vegetations"
+  },
+  {
+   "front": "Skin lesion of disseminated aspergillosis?",
+   "back": "Purplish nontender area progressing to necrotic eschar"
+  },
+  {
+   "front": "Invasive Aspergillus sinusitis: host and nasal finding?",
+   "back": "Leukemia/HSCT; pale, dusky or necrotic nasal tissue on endoscopy"
+  },
+  {
+   "front": "Hallmark of chronic cavitary pulmonary aspergillosis?",
+   "back": "Expanding cavities over months–years with weight loss and fatigue; prior lung disease"
+  },
+  {
+   "front": "Common misdiagnosis of chronic cavitary aspergillosis?",
+   "back": "Tuberculosis"
+  },
+  {
+   "front": "Key test for chronic pulmonary aspergillosis?",
+   "back": "Aspergillus IgG antibody (~90%) plus characteristic imaging"
+  },
+  {
+   "front": "Most serious complication of chronic cavitary aspergillosis?",
+   "back": "Life-threatening hemoptysis"
+  },
+  {
+   "front": "End stage of untreated chronic cavitary aspergillosis?",
+   "back": "Chronic fibrosing pulmonary aspergillosis (destroyed lung)"
+  },
+  {
+   "front": "Aspergillus nodule mimics?",
+   "back": "Lung cancer (PET-avid nodule)"
+  },
+  {
+   "front": "Maxillary sinus fungal ball: cause and cure?",
+   "back": "Prior upper-jaw root canal; surgical removal is curative"
+  },
+  {
+   "front": "Chronic invasive Aspergillus sinusitis classic syndrome?",
+   "back": "Orbital apex syndrome (blindness, proptosis)"
+  },
+  {
+   "front": "ABPA occurs in which patients?",
+   "back": "Asthma and cystic fibrosis"
+  },
+  {
+   "front": "ABPA clinical clues?",
+   "back": "Mucous plugs, brown sputum casts, eosinophilia, bronchiectasis"
+  },
+  {
+   "front": "ABPA diagnostic test?",
+   "back": "Aspergillus-specific IgE (or skin-prick) plus total IgE usually >1000 IU/mL"
+  },
+  {
+   "front": "SAFS vs ABPA?",
+   "back": "SAFS: severe asthma with fungal sensitization, total IgE <1000, no ABPA criteria"
+  },
+  {
+   "front": "Allergic fungal sinusitis histology?",
+   "back": "Eosinophils and Charcot-Leyden crystals"
+  },
+  {
+   "front": "Treatment of Aspergillus keratitis?",
+   "back": "Natamycin 5% eye drops, often with surgery"
+  },
+  {
+   "front": "First-line drugs for invasive aspergillosis?",
+   "back": "Voriconazole, isavuconazole or posaconazole (IV initially)"
+  },
+  {
+   "front": "Second-line drugs for invasive aspergillosis?",
+   "back": "Echinocandins (caspofungin, micafungin), lipid AmB"
+  },
+  {
+   "front": "Why monitor voriconazole/itraconazole levels?",
+   "back": "Highly variable concentrations; plus check drug interactions"
+  },
+  {
+   "front": "Azole that has no Aspergillus activity?",
+   "back": "Fluconazole"
+  },
+  {
+   "front": "Preferred prophylaxis in high-risk AML?",
+   "back": "Posaconazole tablets"
+  },
+  {
+   "front": "Positive Aspergillus culture during azole therapy?",
+   "back": "Do susceptibility testing (azole resistance)"
+  },
+  {
+   "front": "Treatment of chronic cavitary pulmonary aspergillosis?",
+   "back": "Oral voriconazole or itraconazole for ≥12 months; avoid steroids without antifungal"
+  },
+  {
+   "front": "Treatment of a single aspergilloma?",
+   "back": "Surgical resection"
+  },
+  {
+   "front": "Hemoptysis in chronic pulmonary aspergillosis?",
+   "back": "Bronchial artery embolization"
+  },
+  {
+   "front": "ABPA long-term therapy?",
+   "back": "Itraconazole to cut steroid exposure; short steroids for exacerbations"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 54-year-old man receiving induction chemotherapy for acute myeloid leukemia has been profoundly neutropenic for 12 days. He develops fever and mild cough despite broad-spectrum antibiotics. Chest CT shows a nodule surrounded by a rim of ground-glass opacity. What does this finding most likely represent?",
+   "options": [
+    "Pulmonary edema from fluid overload",
+    "A late, poor-prognosis sign of cavitation",
+    "Hemorrhagic infarction around an early invasive aspergillosis lesion",
+    "Bacterial pneumonia unlikely to involve a fungus",
+    "An aspergilloma within a pre-existing cavity"
+   ],
+   "answer": 2,
+   "explain": "The halo sign is localized ground glass representing hemorrhagic infarction around a nodule. It appears early (for ~7 days) in neutropenic invasive aspergillosis and is a good prognostic feature. (A: The halo sign reflects hemorrhagic infarction, not fluid overload.) (B: The halo sign is early and signals a good prognosis.) (D: In a neutropenic patient this is a characteristic sign of invasive aspergillosis.) (E: An aspergilloma lies in a cavity and is a form of chronic, not acute neutropenic, disease.) Source: Ch 0223, Diagnosis"
+  },
+  {
+   "q": "A 48-year-old woman with a history of treated pulmonary tuberculosis has 8 months of fatigue, weight loss and productive cough. CT shows expanding upper-lobe cavities with thick, irregular walls and pleural thickening. Repeated sputum smears and cultures for mycobacteria are negative. Which test best supports the likely diagnosis?",
+   "options": [
+    "Serum Aspergillus IgG antibody",
+    "Blood culture on fungal media",
+    "Serum total IgE",
+    "Urine Histoplasma antigen",
+    "Tuberculin skin test"
+   ],
+   "answer": 0,
+   "explain": "Chronic cavitary pulmonary aspergillosis follows treated TB in ~6–13% and mimics it. Aspergillus IgG is positive in ~90% and, with characteristic imaging, is sufficient for diagnosis. (B: Blood cultures are negative in aspergillosis.) (C: Total IgE is the key test for allergic disease (ABPA), not chronic cavitary disease.) (D: Histoplasma antigen does not test for Aspergillus.) (E: Mycobacterial studies are already negative; the picture fits chronic aspergillosis.) Source: Ch 0223, Chronic Pulmonary Aspergillosis; Diagnosis"
+  },
+  {
+   "q": "A 60-year-old man is diagnosed with invasive pulmonary aspergillosis after allogeneic stem cell transplantation. Which agent is a preferred primary treatment?",
+   "options": [
+    "Fluconazole",
+    "Caspofungin",
+    "Amphotericin B deoxycholate",
+    "Voriconazole",
+    "Flucytosine"
+   ],
+   "answer": 3,
+   "explain": "Voriconazole, isavuconazole and posaconazole are the preferred agents for invasive aspergillosis. (A: Fluconazole has no activity against Aspergillus.) (B: Caspofungin is a second-line agent.) (C: AmB is second-line; azoles have a ~20% higher response rate as primary therapy.) (E: Flucytosine is not listed as active against Aspergillus.) Source: Ch 0223, Treatment"
+  },
+  {
+   "q": "A 22-year-old woman with cystic fibrosis has episodes of wheeze, consolidation and coughing fits, and coughs up thick brown sputum casts. Eosinophils are raised. CT shows central bronchiectasis and hyperattenuated mucus in the airways. Which result confirms the most likely diagnosis?",
+   "options": [
+    "Aspergillus IgG positive with total IgE 200 IU/mL",
+    "Aspergillus-specific IgE positive with total IgE 2400 IU/mL",
+    "Serum galactomannan positive",
+    "Blood culture growing A. fumigatus",
+    "Lung biopsy showing hyphae invading blood vessels"
+   ],
+   "answer": 1,
+   "explain": "ABPA is confirmed by Aspergillus-specific IgE (or positive skin-prick test) plus raised total IgE, usually >1000 IU/mL. Hyperattenuated mucus is highly specific. (A: Total IgE <1000 with IgG positivity does not meet ABPA's cardinal test.) (C: Galactomannan supports invasive disease.) (D: Blood cultures are negative in aspergillosis.) (E: Vascular invasion is a feature of invasive, not allergic, disease.) Source: Ch 0223, Allergic Bronchopulmonary Aspergillosis"
+  },
+  {
+   "q": "A 66-year-old man is being considered for antifungal prophylaxis during induction chemotherapy for acute myeloid leukemia. His team proposes fluconazole. Why is this inadequate to prevent aspergillosis?",
+   "options": [
+    "Fluconazole is poorly absorbed orally",
+    "Fluconazole causes unacceptable nephrotoxicity",
+    "Fluconazole interacts with cytarabine",
+    "Fluconazole is active only against A. niger",
+    "Fluconazole has no activity against Aspergillus species"
+   ],
+   "answer": 4,
+   "explain": "Fluconazole is commonly used for prophylaxis but has no activity against Aspergillus. Posaconazole tablets are more effective. (A: Absorption is not the stated problem.) (B: Nephrotoxicity is not the reason given.) (C: The cited interaction is with azoles and vincristine/cyclophosphamide, not the reason here.) (D: Fluconazole has no activity against any Aspergillus species.) Source: Ch 0223, Prophylaxis"
+  },
+  {
+   "q": "A 72-year-old man with chronic cavitary pulmonary aspergillosis on long-term voriconazole develops sudden massive hemoptysis. He is stabilized. Which intervention is preferred to control the bleeding?",
+   "options": [
+    "Bronchial artery embolization",
+    "Lobectomy of the affected cavities",
+    "Start systemic glucocorticoids",
+    "Switch to intravenous amphotericin B",
+    "Intracavitary instillation of fluconazole"
+   ],
+   "answer": 0,
+   "explain": "Bronchial artery embolization is preferred for problematic hemoptysis in chronic cavitary aspergillosis. (B: Surgery in chronic cavitary disease is problematic and often causes serious complications.) (C: Glucocorticoids accelerate chronic pulmonary aspergillosis.) (D: Changing antifungal does not control acute bleeding.) (E: Fluconazole has no Aspergillus activity.) Source: Ch 0223, Treatment (surgery)"
+  },
+  {
+   "q": "A 45-year-old woman with chronic cavitary pulmonary aspergillosis has a COPD-like exacerbation, and her physician plans a prolonged course of oral prednisone. She is not taking antifungal therapy. What is the main concern?",
+   "options": [
+    "Steroids will raise her Aspergillus IgG titer falsely",
+    "Steroids will convert the disease to ABPA",
+    "Steroids accelerate chronic pulmonary aspergillosis and raise mortality without antifungal cover",
+    "Steroids will make her sputum culture negative",
+    "Steroids have no effect on chronic aspergillosis"
+   ],
+   "answer": 2,
+   "explain": "Glucocorticoids accelerate chronic pulmonary aspergillosis and should be avoided unless covered by antifungal therapy; mortality rises by 240%. (A: The chapter does not link steroids to false IgG rises.) (B: Steroids do not convert chronic disease to ABPA.) (D: Culture effects are not the concern raised.) (E: Steroids worsen chronic aspergillosis.) Source: Ch 0223, Risk Factors; Treatment"
+  },
+  {
+   "q": "A 58-year-old man in the ICU with severe influenza is ventilated and deteriorating. Chest imaging shows nonspecific bilateral consolidation. Invasive aspergillosis is suspected. Which test is most important for diagnosis?",
+   "options": [
+    "Blood culture",
+    "Sputum bacterial agar culture",
+    "Repeat chest radiograph in 48 hours",
+    "Aspergillus antigen on bronchoalveolar lavage fluid",
+    "Serum total IgE"
+   ],
+   "answer": 3,
+   "explain": "In ventilated patients radiology is not distinctive, so Aspergillus antigen on lavage fluid is necessary; respiratory antigen is more sensitive than serum. (A: Blood cultures are almost always negative.) (B: Bacterial agar is less sensitive than fungal media, and culture is positive in only 10–30%.) (C: Waiting wastes the narrow diagnostic window.) (E: Total IgE is used for allergic disease.) Source: Ch 0223, Clinical Features; Diagnosis"
+  },
+  {
+   "q": "A 50-year-old woman who had an upper-jaw root canal procedure years ago has chronic unilateral maxillary sinus symptoms. CT shows an opacified maxillary sinus with focal hyperattenuation, and MRI shows a decreased T2 signal. There is no bone destruction. What is the appropriate treatment?",
+   "options": [
+    "Lifelong oral voriconazole",
+    "Surgical removal of the fungal ball",
+    "Systemic glucocorticoids",
+    "Intravenous amphotericin B",
+    "Repeated courses of antibacterial antibiotics"
+   ],
+   "answer": 1,
+   "explain": "A maxillary fungal ball follows upper-jaw root canal work; CT hyperattenuation and low T2 signal are typical. Removal is curative and no invasion is present. (A: Antifungals are not needed; surgery cures it.) (C: Steroids are used for allergic fungal sinusitis.) (D: There is no invasive disease.) (E: This is not bacterial sinusitis (which has increased T2 signal).) Source: Ch 0223, Chronic Aspergillus Sinusitis"
+  },
+  {
+   "q": "A 61-year-old man with relapsed leukemia on high-dose glucocorticoids develops headache, seizures and a decline in mental status. He has known invasive pulmonary aspergillosis. Which investigation is most useful immediately?",
+   "options": [
+    "MRI of the brain",
+    "Unenhanced CT of the brain",
+    "Blood cultures",
+    "Lumbar puncture for fungal culture",
+    "Electroencephalography"
+   ],
+   "answer": 0,
+   "explain": "MRI is the most useful immediate investigation for cerebral aspergillosis. (B: Unenhanced CT is usually nonspecific.) (C: Blood cultures are almost always negative.) (D: Lumbar puncture is not named as the key test.) (E: EEG does not identify the lesions.) Source: Ch 0223, Cerebral Aspergillosis"
+  },
+  {
+   "q": "A 63-year-old woman with chronic pulmonary aspergillosis has been on voriconazole for 6 months. Her symptoms are worsening, and a sputum culture grows A. fumigatus. What is the next step?",
+   "options": [
+    "Stop antifungals; the culture reflects colonization",
+    "Add fluconazole",
+    "Perform antifungal susceptibility testing",
+    "Start glucocorticoids",
+    "Switch to caspofungin as long-term oral therapy"
+   ],
+   "answer": 2,
+   "explain": "Azole resistance can develop during long-term therapy; a positive culture during treatment is an indication for susceptibility testing. (A: A positive culture during therapy with worsening disease should not be dismissed.) (B: Fluconazole has no activity against Aspergillus.) (D: Glucocorticoids accelerate chronic disease.) (E: Caspofungin is given IV; oral therapy is used for chronic disease.) Source: Ch 0223, Treatment"
+  },
+  {
+   "q": "A 44-year-old man with leukemia and prolonged neutropenia develops fever, nasal blockage, facial discomfort and bloody nasal discharge. Which examination finding most supports invasive Aspergillus sinusitis?",
+   "options": [
+    "Clear watery rhinorrhea",
+    "Nasal polyps with eosinophilic mucus",
+    "Bilateral sinus opacification on CT, identical to bacterial sinusitis",
+    "Pale, dusky or necrotic-looking nasal tissue on endoscopy",
+    "Hyperattenuated maxillary concretion with no invasion"
+   ],
+   "answer": 3,
+   "explain": "Nasal endoscopy in invasive Aspergillus sinusitis shows pale, dusky or necrotic tissue. (A: Not a described feature.) (B: Polyps and eosinophilic mucus fit allergic fungal rhinosinusitis.) (C: CT cannot distinguish early invasive from bacterial sinusitis, so it does not support the diagnosis.) (E: This describes a noninvasive maxillary fungal ball.) Source: Ch 0223, Invasive Sinusitis"
+  },
+  {
+   "q": "A 39-year-old man with severe asthma is sensitized to Aspergillus and Alternaria on skin-prick testing. He does not meet criteria for ABPA, and his total IgE is 450 IU/mL. Which diagnosis best fits?",
+   "options": [
+    "Chronic cavitary pulmonary aspergillosis",
+    "Severe asthma with fungal sensitization (SAFS)",
+    "Aspergillus nodule",
+    "Invasive tracheobronchitis",
+    "Allergic fungal rhinosinusitis"
+   ],
+   "answer": 1,
+   "explain": "SAFS describes severe asthma with fungal sensitization not meeting ABPA criteria, with total IgE <1000 IU/mL. (A: Requires cavities and IgG positivity.) (C: A nodule is a chronic pulmonary form, not an asthma phenotype.) (D: Tracheobronchitis affects transplant or ventilated patients.) (E: Rhinosinusitis is sinus disease.) Source: Ch 0223, Severe Asthma with Fungal Sensitization"
+  },
+  {
+   "q": "A patient with neutropenia has invasive aspergillosis caused by A. terreus. Which drug should be avoided because it is not active against this species?",
+   "options": [
+    "Voriconazole",
+    "Posaconazole",
+    "Isavuconazole",
+    "Caspofungin",
+    "Amphotericin B"
+   ],
+   "answer": 4,
+   "explain": "AmB is not active against A. terreus or A. nidulans. (A: Voriconazole is a preferred agent.) (B: Posaconazole is a preferred agent.) (C: Isavuconazole is preferred; A. niger, not A. terreus, is resistant to it.) (D: Caspofungin is a second-line agent with no stated A. terreus gap.) Source: Ch 0223, Treatment"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0225-superficial-fungal-infections",
+ "name": "Superficial Fungal Infections (Harrison Ch 225)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 225: Superficial Fungal Infections.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "Where do superficial fungal infections live?",
+   "back": "Superficial skin layers, hair follicles and nails; no deeper invasion"
+  },
+  {
+   "front": "Malassezia: organism type and niche?",
+   "back": "Lipophilic yeasts; normal flora of sebaceous areas (back, chest, scalp, face)"
+  },
+  {
+   "front": "Three skin diseases caused by Malassezia?",
+   "back": "Tinea (pityriasis) versicolor, folliculitis, seborrheic dermatitis"
+  },
+  {
+   "front": "Tinea versicolor appearance?",
+   "back": "Flat round scaly hypo- or hyperpigmented patches on neck, chest, upper arms"
+  },
+  {
+   "front": "Tinea versicolor vs vitiligo?",
+   "back": "Vitiligo is not scaly"
+  },
+  {
+   "front": "Seborrheic dermatitis distribution?",
+   "back": "Eyebrows, moustache, nasolabial folds, scalp (dandruff)"
+  },
+  {
+   "front": "Seborrheic dermatitis is severe in which patients?",
+   "back": "AIDS"
+  },
+  {
+   "front": "Who gets Malassezia fungemia?",
+   "back": "Premature neonates on parenteral lipid nutrition"
+  },
+  {
+   "front": "KOH appearance of Malassezia?",
+   "back": "Budding bottle-shaped yeasts plus short septate hyphae"
+  },
+  {
+   "front": "Culture requirement for disseminated Malassezia?",
+   "back": "Add sterile olive oil to the medium"
+  },
+  {
+   "front": "Topical treatment of Malassezia skin infection?",
+   "back": "Selenium sulfide or ketoconazole shampoo/cream, terbinafine cream, ~2 weeks"
+  },
+  {
+   "front": "Malassezia fungemia management?",
+   "back": "AmB or azole, remove central catheter, stop lipid infusions"
+  },
+  {
+   "front": "Malassezia skin infection prognosis?",
+   "back": "Benign and self-limited, but recurrences common"
+  },
+  {
+   "front": "Three dermatophyte genera?",
+   "back": "Trichophyton, Microsporum, Epidermophyton"
+  },
+  {
+   "front": "Why tinea lesions are ring-shaped?",
+   "back": "Centrifugal outward fungal growth in the stratum corneum"
+  },
+  {
+   "front": "What causes dermatophyte symptoms?",
+   "back": "Inflammatory reaction to fungal antigens, not tissue invasion"
+  },
+  {
+   "front": "Dermatophyte transmission routes?",
+   "back": "Person to person, fomites (hairbrushes, wet floors), cats/dogs, soil"
+  },
+  {
+   "front": "Tinea capitis age and finding?",
+   "back": "Ages 3–7; scaly patches with hairs broken just above skin; alopecia"
+  },
+  {
+   "front": "Tinea corporis appearance?",
+   "back": "Well-demarcated annular pruritic scaly lesions with central clearing"
+  },
+  {
+   "front": "Tinea corporis differential?",
+   "back": "Contact dermatitis, eczema, psoriasis"
+  },
+  {
+   "front": "Tinea cruris features?",
+   "back": "Almost only men; scaly-bordered pruritic perineal rash without satellite lesions"
+  },
+  {
+   "front": "Tinea cruris differential?",
+   "back": "Intertriginous candidiasis, erythrasma, psoriasis"
+  },
+  {
+   "front": "Where does tinea pedis start?",
+   "back": "Toe web spaces (peeling, maceration, itch)"
+  },
+  {
+   "front": "Serious complication of tinea pedis?",
+   "back": "Lower-leg cellulitis: strep/staph enter through toe-web fissures"
+  },
+  {
+   "front": "Onychomycosis features?",
+   "back": "Toenails > fingernails; thick, discolored, crumbling nail; onycholysis"
+  },
+  {
+   "front": "Onychomycosis risk factors?",
+   "back": "Tinea pedis, older age, diabetes, vascular disease, nail trauma"
+  },
+  {
+   "front": "Onychomycosis mimic and clue?",
+   "back": "Psoriasis; usually has associated skin lesions"
+  },
+  {
+   "front": "Confirming a doubtful dermatophyte diagnosis?",
+   "back": "KOH prep of scrapings from lesion edge, looking for hyphae"
+  },
+  {
+   "front": "When to culture a dermatophyte infection?",
+   "back": "Suspected outbreak or no response to therapy"
+  },
+  {
+   "front": "First-line treatment of tinea of the skin?",
+   "back": "Topical azole or terbinafine (keep tinea cruris dry)"
+  },
+  {
+   "front": "Preferred oral agent for extensive tinea?",
+   "back": "Terbinafine (fewer drug interactions than itraconazole)"
+  },
+  {
+   "front": "Onychomycosis response to topical therapy?",
+   "back": "Generally poor; needs systemic terbinafine or itraconazole"
+  },
+  {
+   "front": "Oral onychomycosis therapy and monitoring?",
+   "back": "Terbinafine 3 months (slightly superior to itraconazole); monitor for hepatotoxicity"
+  },
+  {
+   "front": "Itraconazole caution in onychomycosis?",
+   "back": "Drug interactions, hepatotoxicity; caution in heart failure"
+  },
+  {
+   "front": "Onychomycosis relapse rate?",
+   "back": "25–30%"
+  },
+  {
+   "front": "Itraconazole capsule vs solution absorption?",
+   "back": "Capsules need food and acid; solution on empty stomach"
+  },
+  {
+   "front": "Most common cause of mucocutaneous candidiasis?",
+   "back": "Candida albicans"
+  },
+  {
+   "front": "C. auris key features?",
+   "back": "Multidrug-resistant; colonizes skin, environment, devices; nosocomial outbreaks"
+  },
+  {
+   "front": "Oral thrush risk factors?",
+   "back": "IL-17 defects (inherited or drug), AIDS, APS-1"
+  },
+  {
+   "front": "VVC risk factors?",
+   "back": "Antibiotics, diabetes, pregnancy"
+  },
+  {
+   "front": "Inborn error behind chronic mucocutaneous candidiasis?",
+   "back": "Mainly STAT1 gain-of-function"
+  },
+  {
+   "front": "Thrush vs leukoplakia at the bedside?",
+   "back": "Thrush plaques scrape off; biopsy if unclear"
+  },
+  {
+   "front": "Treatment of mild vs severe thrush?",
+   "back": "Mild: nystatin or clotrimazole troches; moderate/severe or esophageal: systemic azole"
+  },
+  {
+   "front": "Sporotrichosis exposure history?",
+   "back": "Gardening/landscaping (sphagnum moss, soil, plants) or cat scratches"
+  },
+  {
+   "front": "Lymphocutaneous sporotrichosis presentation?",
+   "back": "Painless ulcerating papule, then similar nodules along proximal lymphatics"
+  },
+  {
+   "front": "Differential of lymphocutaneous sporotrichosis?",
+   "back": "Nocardia, tularemia, M. marinum, leishmaniasis"
+  },
+  {
+   "front": "Sporotrichosis pulmonary and osteoarticular hosts?",
+   "back": "Pulmonary: COPD; osteoarticular: middle-aged men with alcohol use"
+  },
+  {
+   "front": "Drug of choice for lymphocutaneous sporotrichosis?",
+   "back": "Itraconazole until 2–4 weeks after lesions resolve (~3–6 months)"
+  },
+  {
+   "front": "Disseminated or CNS sporotrichosis treatment?",
+   "back": "Lipid amphotericin B first, then itraconazole"
+  },
+  {
+   "front": "Eumycetoma vs chromoblastomycosis?",
+   "back": "Mycetoma: swelling, sinus tracts, grains, bone spread. Chromo: verrucous lesions, muriform cells; treat both with surgery + antifungals"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 24-year-old man has several flat, round, lighter-colored patches on his upper chest and neck that became noticeable after a summer at the beach. They are mildly itchy. Gentle scraping produces fine scale. What is the most likely diagnosis?",
+   "options": [
+    "Vitiligo",
+    "Tinea corporis",
+    "Tinea versicolor",
+    "Seborrheic dermatitis",
+    "Chromoblastomycosis"
+   ],
+   "answer": 2,
+   "explain": "Tinea versicolor (Malassezia) causes flat, round, scaly hypo- or hyperpigmented patches on the neck, chest or upper arms; usually asymptomatic but can itch. (A: Vitiligo can be mistaken for tinea versicolor but is not scaly.) (B: Tinea corporis is annular with central clearing, not flat pigment-altered patches.) (D: Seborrheic dermatitis affects eyebrows, moustache, nasolabial folds and scalp.) (E: Chromoblastomycosis is a nodular or verrucous lower-limb infection after traumatic inoculation.) Source: Ch 0225, Malassezia — Clinical Manifestations"
+  },
+  {
+   "q": "A 41-year-old man with long-standing tinea pedis presents with fever and a red, warm, tender swelling of the lower leg. Macerated fissures are present between his toes. What is the most likely mechanism of the leg infection?",
+   "options": [
+    "Streptococci or staphylococci entering through fissures between the toes",
+    "Dermatophyte hyphae invading the subcutaneous tissue",
+    "Hematogenous spread of Malassezia",
+    "Lymphatic spread of Sporothrix from the foot",
+    "Inflammatory reaction to dermatophyte antigens alone, without bacterial infection"
+   ],
+   "answer": 0,
+   "explain": "Tinea pedis has been implicated in lower-extremity cellulitis because streptococci and staphylococci gain entry through fissures between the toes. (B: Dermatophytes live in keratinized structures and do not invade deeper tissues.) (C: Malassezia fungemia occurs almost only in premature neonates on lipid nutrition.) (D: Sporotrichosis follows traumatic inoculation and spreads along lymphatics from that site; it is not a complication of tinea pedis.) (E: Dermatophyte symptoms come from inflammation to antigens, but fever with leg cellulitis reflects bacterial entry.) Source: Ch 0225, Dermatophytes — Clinical Manifestations"
+  },
+  {
+   "q": "A 45-year-old landscaper notices a painless papule on his index finger that ulcerates. Over the next 3 weeks similar nodules appear one after another up the forearm along a line. He works daily with sphagnum moss. Which drug is first-line therapy?",
+   "options": [
+    "Voriconazole",
+    "Fluconazole",
+    "Topical terbinafine cream",
+    "Lipid amphotericin B",
+    "Itraconazole"
+   ],
+   "answer": 4,
+   "explain": "Itraconazole is the drug of choice for cutaneous and lymphocutaneous sporotrichosis, continued 2–4 weeks after lesions resolve. (A: Voriconazole is ineffective for sporotrichosis.) (B: Fluconazole is less effective.) (C: Topical terbinafine is used for Malassezia and dermatophyte skin infections, not sporotrichosis.) (D: Lipid AmB is reserved for severe pulmonary and disseminated (including CNS) disease.) Source: Ch 0225, Sporotrichosis — Treatment"
+  },
+  {
+   "q": "A 63-year-old man with diabetes has thickened, yellow, crumbling toenails with separation of the nail plate from the bed. KOH examination of nail material shows hyphae. He wants treatment. Which statement about therapy is correct?",
+   "options": [
+    "Topical azole creams applied for 2 weeks usually cure the infection",
+    "Oral terbinafine for 3 months is appropriate, with monitoring for hepatotoxicity",
+    "Oral fluconazole for 5–7 days is the standard course",
+    "Relapse after successful treatment is rare",
+    "Itraconazole is preferred because it has fewer drug interactions than terbinafine"
+   ],
+   "answer": 1,
+   "explain": "Oral terbinafine 250 mg/day for 3 months is slightly superior to itraconazole for onychomycosis; hepatotoxicity should be monitored. (A: Onychomycosis generally does not respond to topical therapy.) (C: Fluconazole for 5–7 days is the course for extensive Malassezia disease.) (D: Relapse follows treatment in 25–30% of cases.) (E: Terbinafine, not itraconazole, has fewer drug interactions.) Source: Ch 0225, Dermatophytes — Treatment; Table 225-1"
+  },
+  {
+   "q": "A premature neonate in the NICU, receiving parenteral nutrition with lipid emulsion through a central venous catheter, develops fever. Blood cultures grow a yeast only when sterile olive oil is added to the medium. Besides antifungal therapy, which step is most important?",
+   "options": [
+    "Switch the lipid emulsion to a higher concentration",
+    "Begin topical selenium sulfide to the trunk",
+    "Add a mild topical steroid",
+    "Remove the central catheter and stop the lipid infusions",
+    "Observe without treatment, because the organism is normal skin flora"
+   ],
+   "answer": 3,
+   "explain": "Malassezia fungemia occurs almost always in premature neonates on parenteral lipids and is treated with AmB or an azole, prompt removal of central catheters and discontinuation of lipid infusions. (A: The organisms are lipophilic; lipid infusions should be stopped, not intensified.) (B: Selenium sulfide is a topical treatment for skin infection, not fungemia.) (C: Mild topical steroids are sometimes used for seborrheic dermatitis, not fungemia.) (E: Fungemia requires treatment, even though Malassezia is part of normal skin flora.) Source: Ch 0225, Malassezia — Treatment and Prognosis"
+  },
+  {
+   "q": "A 34-year-old man has an itchy rash in the groin. It is erythematous with a discrete scaly border and no satellite lesions. Which is the most likely diagnosis?",
+   "options": [
+    "Tinea cruris",
+    "Intertriginous candidiasis",
+    "Tinea versicolor",
+    "Seborrheic dermatitis",
+    "Eumycetoma"
+   ],
+   "answer": 0,
+   "explain": "Tinea cruris, seen almost only in men, is an erythematous pruritic perineal rash with a discrete scaly border and no satellite lesions. (B: Intertriginous candidiasis is in the differential; the absence of satellite lesions is listed as a feature of tinea cruris.) (C: Tinea versicolor affects the neck, chest and upper arms.) (D: Seborrheic dermatitis affects the face and scalp.) (E: Eumycetoma causes swelling, sinus tracts and grains, usually on the lower extremities.) Source: Ch 0225, Dermatophytes — Clinical Manifestations"
+  },
+  {
+   "q": "A 52-year-old farmer from Sudan has had a swollen, deformed foot for several years. Multiple draining sinus tracts discharge small grains, and radiographs show bone involvement. What is required to confirm that the cause is a fungus?",
+   "options": [
+    "Clinical findings of swelling, sinus tracts and grains alone",
+    "A KOH preparation of skin scrapings from the lesion edge",
+    "Histopathologic examination and culture to distinguish a mold from an actinomycete",
+    "PCR of the rRNA internal transcribed spacer as the first and only test",
+    "Response to a trial of topical terbinafine"
+   ],
+   "answer": 2,
+   "explain": "Swelling, sinus tracts and grains allow a tentative clinical diagnosis of mycetoma, but histopathology and culture are needed to confirm a mold rather than an actinomycete, since only ~50% of mycetomas are fungal. (A: Clinical findings give only a tentative diagnosis.) (B: KOH of lesion-edge scrapings is used for dermatophyte infections.) (D: PCR (28S or ITS) may assist identification only in culture-negative cases.) (E: Eumycetoma needs surgery plus long-term systemic antifungals; topical response is not a diagnostic test.) Source: Ch 0225, Eumycetoma and Chromoblastomycosis — Diagnosis"
+  },
+  {
+   "q": "A 6-year-old girl has a well-demarcated scaly patch on her scalp with hairs broken off just above the skin surface and patchy hair loss. Which organism group is most likely responsible?",
+   "options": [
+    "Malassezia species",
+    "Candida albicans",
+    "Sporothrix schenckii",
+    "Dematiaceous molds such as Fonsecaea",
+    "Dermatophytes such as Trichophyton or Microsporum"
+   ],
+   "answer": 4,
+   "explain": "Tinea capitis (dermatophytes: Trichophyton, Microsporum, Epidermophyton) is most common at ages 3–7 and causes scaly patches with hairs broken off above the skin and alopecia. (A: Malassezia causes seborrheic dermatitis (dandruff) of the scalp, not broken hairs with alopecia.) (B: Skin candidiasis is uncommon and mostly seen in chronic mucocutaneous candidiasis.) (C: Sporothrix causes nodules after traumatic inoculation.) (D: Dematiaceous molds cause chromoblastomycosis on the lower extremities.) Source: Ch 0225, Dermatophytes — Clinical Manifestations"
+  },
+  {
+   "q": "A 29-year-old man with AIDS has white oral plaques that come off with gentle scraping. He also has odynophagia, and endoscopy confirms esophageal involvement. What is the most appropriate treatment?",
+   "options": [
+    "Nystatin suspension alone",
+    "A systemic azole",
+    "Clotrimazole troches alone",
+    "Selenium sulfide",
+    "Observation, because yeast seen on the surface usually means colonization only"
+   ],
+   "answer": 1,
+   "explain": "Moderate or severe thrush, or esophageal involvement, should be treated with systemic, primarily azole, therapy. (A: Nystatin suspension is for mild oral thrush.) (C: Clotrimazole troches are for mild oral thrush.) (D: Selenium sulfide is for Malassezia skin infection.) (E: Symptomatic thrush with esophageal involvement in AIDS needs treatment; surface yeast as colonization refers to biopsy findings without invasion.) Source: Ch 0225, Mucocutaneous Candida Infections — Treatment"
+  },
+  {
+   "q": "A 50-year-old man from rural Latin America has slowly enlarging, painless, warty plaques on his lower leg that have grown over several years without involving the underlying bone. Biopsy shows thick-walled, multiseptated pigmented cells (\"sclerotic bodies\"). Which treatment approach is recommended?",
+   "options": [
+    "Short-course oral fluconazole for 5–7 days",
+    "Itraconazole alone, as for sporotrichosis, for 2–4 weeks after lesions resolve",
+    "Saturated solution of potassium iodide",
+    "Surgical excision combined with antifungal therapy",
+    "Observation, because the lesions do not extend to adjacent structures"
+   ],
+   "answer": 3,
+   "explain": "Chromoblastomycosis (muriform cells/sclerotic bodies) is treated with surgical excision of lesions plus antifungal therapy (itraconazole, terbinafine or flucytosine); surgery is a mainstay and works best before extensive spread. (A: Short-course fluconazole is for extensive Malassezia disease.) (B: Itraconazole until 2–4 weeks after resolution is the sporotrichosis regimen; chromoblastomycosis needs surgery and long-term therapy.) (C: SSKI is an alternative for lymphocutaneous sporotrichosis.) (E: Lack of spread to adjacent structures does not mean no treatment; complications include superinfection, lymphedema and rarely squamous cell carcinoma.) Source: Ch 0225, Eumycetoma and Chromoblastomycosis — Treatment"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0227-pneumocystis-infections",
+ "name": "Pneumocystis Infections (Harrison Ch 227)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 227: Pneumocystis Infections.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "What kind of organism is Pneumocystis jirovecii?",
+   "back": "A fungus (once thought a protozoan); cannot be cultured"
+  },
+  {
+   "front": "Who gets Pneumocystis pneumonia (PCP)?",
+   "back": "Immunocompromised: HIV, transplant, hematologic malignancy, high-dose steroids, some monoclonal antibodies"
+  },
+  {
+   "front": "Is P. carinii the human pathogen?",
+   "back": "No: P. carinii is the rat species; humans get P. jirovecii only from other humans"
+  },
+  {
+   "front": "PCP transmission route?",
+   "back": "Respiratory, person to person; primary infection or reinfection, not only reactivation"
+  },
+  {
+   "front": "Isolation for active PCP?",
+   "back": "Separate from other immunosuppressed patients with at least droplet precautions"
+  },
+  {
+   "front": "Key immune cell in PCP defense?",
+   "back": "CD4+ T cells"
+  },
+  {
+   "front": "CD4 count at which most HIV-associated PCP occurs?",
+   "back": "≥80% at <200/μL; most at <100/μL"
+  },
+  {
+   "front": "Does CD4 >200/μL protect non-HIV immunosuppressed patients?",
+   "back": "No; CD4 is less predictive outside HIV"
+  },
+  {
+   "front": "Immunosuppressive drugs predisposing to PCP?",
+   "back": "Glucocorticoids, fludarabine, temozolomide, temsirolimus, rituximab, alemtuzumab, TNF-α inhibitors"
+  },
+  {
+   "front": "Most common cause of PCP in many health systems now?",
+   "back": "Non-HIV immunosuppression"
+  },
+  {
+   "front": "Typical PCP symptoms?",
+   "back": "Dyspnea first, then fever, nonproductive cough, progressive breathlessness"
+  },
+  {
+   "front": "PCP course: HIV vs other immunosuppression?",
+   "back": "HIV often indolent (days–months); others more acute (days to respiratory failure)"
+  },
+  {
+   "front": "Early sign of PCP with a normal chest exam?",
+   "back": "Oxygen desaturation at rest or with exertion"
+  },
+  {
+   "front": "LDH in PCP?",
+   "back": "Often elevated, but neither sensitive nor specific"
+  },
+  {
+   "front": "Classic chest radiograph in PCP?",
+   "back": "Diffuse bilateral symmetric perihilar interstitial infiltrates (may be normal early)"
+  },
+  {
+   "front": "HRCT finding in PCP?",
+   "back": "Diffuse ground-glass opacities, often before the CXR is abnormal"
+  },
+  {
+   "front": "What does a normal chest CT mean for suspected PCP?",
+   "back": "Essentially rules it out"
+  },
+  {
+   "front": "Characteristic PCP complications on imaging, esp. in HIV?",
+   "back": "Pneumatoceles and pneumothorax"
+  },
+  {
+   "front": "Untreated PCP outcome?",
+   "back": "Invariably fatal"
+  },
+  {
+   "front": "Extrapulmonary Pneumocystis found: next step?",
+   "back": "Look for a concurrent infection or neoplasm (extrapulmonary PCP is rare)"
+  },
+  {
+   "front": "Stains used to diagnose PCP?",
+   "back": "Methenamine silver, toluidine blue O, Giemsa, immunofluorescent antibody"
+  },
+  {
+   "front": "Most common PCP diagnostic sample and its accuracy?",
+   "back": "Bronchoalveolar lavage: almost 100% sensitive and specific"
+  },
+  {
+   "front": "Induced sputum for PCP?",
+   "back": "Sensitivity 55–90%, depends on patient, sample and center"
+  },
+  {
+   "front": "Main limitation of respiratory PCR for PCP?",
+   "back": "Can't separate colonization from disease; best for ruling out if negative"
+  },
+  {
+   "front": "β-D-glucan in PCP?",
+   "back": "Often elevated but not perfectly sensitive or specific"
+  },
+  {
+   "front": "PCP mortality risk factors?",
+   "back": "Age, degree of immunosuppression, preexisting lung disease, mechanical ventilation, pneumothorax"
+  },
+  {
+   "front": "Why PCP patients worsen early on therapy without steroids?",
+   "back": "Inflammation from dying organisms"
+  },
+  {
+   "front": "When to reevaluate a PCP patient on treatment?",
+   "back": "Worsening after 3–4 days or no improvement by 7–10 days"
+  },
+  {
+   "front": "Differential for PCP not improving on therapy?",
+   "back": "Other infection, treatment failure, HF, PE, pulmonary hypertension, drug toxicity, neoplasm"
+  },
+  {
+   "front": "Treatment of choice for PCP?",
+   "back": "TMP-SMX, IV or PO"
+  },
+  {
+   "front": "PCP treatment duration?",
+   "back": "14 days for non-HIV mild disease; 21 days for all others"
+  },
+  {
+   "front": "TMP-SMX adverse effects?",
+   "back": "Cytopenias, hepatitis, rash, fever, hyperkalemia, raised creatinine, anaphylaxis"
+  },
+  {
+   "front": "Which patients have high TMP-SMX hypersensitivity?",
+   "back": "People with HIV"
+  },
+  {
+   "front": "PCP alternatives if TMP-SMX fails or isn't tolerated?",
+   "back": "IV pentamidine or clindamycin plus primaquine"
+  },
+  {
+   "front": "IV pentamidine administration rule?",
+   "back": "Infuse over ≥60 min to avoid lethal hypotension"
+  },
+  {
+   "front": "IV pentamidine toxicities?",
+   "back": "Renal dysfunction, hypoglycemia then hyperglycemia, neutropenia, torsades, pancreatitis, hypocalcemia"
+  },
+  {
+   "front": "Primaquine risks?",
+   "back": "Hemolysis in G6PD deficiency, methemoglobinemia; oral only"
+  },
+  {
+   "front": "Atovaquone role in PCP treatment?",
+   "back": "Mild disease only; oral, needs a high-fat meal"
+  },
+  {
+   "front": "Echinocandins for PCP?",
+   "back": "Never as monotherapy (act on cysts only)"
+  },
+  {
+   "front": "Indication for adjunctive steroids in PCP?",
+   "back": "Moderate–severe disease: room-air PaO2 <70 mmHg or A–a gradient ≥35 mmHg"
+  },
+  {
+   "front": "When to start PCP steroids?",
+   "back": "With PCP therapy, even if diagnosis only suspected"
+  },
+  {
+   "front": "When to start ART in HIV patients with PCP?",
+   "back": "Within the first 2 weeks of PCP therapy in most cases"
+  },
+  {
+   "front": "Best way to prevent PCP?",
+   "back": "Remove the cause of immunosuppression (stop drugs, treat HIV)"
+  },
+  {
+   "front": "PCP prophylaxis indication in HIV?",
+   "back": "CD4 <200/μL"
+  },
+  {
+   "front": "Steroid threshold for PCP prophylaxis?",
+   "back": ">20 mg prednisone daily for 30 days, or steroids with other immunosuppressants"
+  },
+  {
+   "front": "Other drugs warranting PCP prophylaxis?",
+   "back": "TNF inhibitors, antithymocyte globulin, rituximab, alemtuzumab"
+  },
+  {
+   "front": "First-choice PCP prophylaxis?",
+   "back": "TMP-SMX, 1 SS or DS tablet daily"
+  },
+  {
+   "front": "Non-life-threatening TMP-SMX allergy and prophylaxis?",
+   "back": "Rechallenge or gradual dose escalation"
+  },
+  {
+   "front": "Why dapsone is limited after TMP-SMX reactions?",
+   "back": "Cross-reacts with sulfonamides; also hemolysis in G6PD deficiency"
+  },
+  {
+   "front": "Weakness of aerosolized pentamidine prophylaxis?",
+   "back": "Less effective; may miss poorly ventilated lung; bronchospasm"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 38-year-old man with untreated HIV infection and a CD4+ count of 40/μL has had 3 weeks of mild exercise intolerance and chest tightness. He is afebrile. His oxygen saturation is 97% at rest and falls to 89% on walking. Chest examination and posterior–anterior chest radiograph are normal. What is the most appropriate next step?",
+   "options": [
+    "Repeat the chest radiograph in 3 months",
+    "Check serum LDH; if normal, Pneumocystis pneumonia is excluded",
+    "High-resolution chest CT",
+    "Gram stain of expectorated sputum",
+    "Throat swab for Pneumocystis staining"
+   ],
+   "answer": 2,
+   "explain": "High-resolution CT shows diffuse ground-glass opacities in virtually all patients with PCP, often before the chest radiograph becomes abnormal; a normal CT essentially rules PCP out. (A: Untreated PCP is invariably fatal, and the chest radiograph may stay normal in mild disease.) (B: A normal LDH does not rule out PCP.) (D: Expectorated sputum has very low sensitivity for Pneumocystis.) (E: Throat swabs have very low sensitivity.) Source: Ch 0227, Radiographic Findings; Diagnosis"
+  },
+  {
+   "q": "A 62-year-old woman receiving chemotherapy for lymphoma has fever, nonproductive cough and hypoxemia. CT shows diffuse ground-glass opacities. Pneumocystis pneumonia is suspected. Which test best establishes the diagnosis?",
+   "options": [
+    "Bronchoalveolar lavage with methenamine silver or immunofluorescent staining",
+    "Culture of bronchoalveolar lavage fluid on fungal media",
+    "Expectorated sputum examination",
+    "Serum Pneumocystis PCR",
+    "Serum (1→3)-β-D-glucan"
+   ],
+   "answer": 0,
+   "explain": "Demonstrating organisms in BAL fluid with specific stains (methenamine silver, Giemsa, toluidine blue O or immunofluorescent antibody) is almost 100% sensitive and specific. (B: Human Pneumocystis has never been successfully cultured.) (C: Expectorated sputum has very low sensitivity.) (D: Serum PCR is not yet useful for establishing or excluding PCP.) (E: β-D-glucan is frequently elevated but not perfectly sensitive or highly specific.) Source: Ch 0227, Diagnosis"
+  },
+  {
+   "q": "A 33-year-old woman with newly diagnosed HIV infection has fever, dry cough and dyspnea. Induced sputum shows Pneumocystis. Room-air arterial PO2 is 62 mmHg. Trimethoprim-sulfamethoxazole (TMP-SMX) is started. What else should be started now?",
+   "options": [
+    "IV pentamidine added to TMP-SMX",
+    "Nothing; TMP-SMX alone is sufficient",
+    "An echinocandin",
+    "Glucocorticoids, but only once bronchoscopy confirms the diagnosis",
+    "Prednisone"
+   ],
+   "answer": 4,
+   "explain": "Glucocorticoids improve survival in people with HIV and moderate to severe PCP (room-air PO2 <70 mmHg or A–a gradient ≥35 mmHg) and should be started with PCP therapy. (A: Pentamidine is an alternative for intolerance or failure of TMP-SMX, not an initial add-on.) (B: Glucocorticoids are the standard of care for moderate to severe PCP in HIV.) (C: The role of echinocandins is uncertain, and they act only on the cyst form.) (D: Glucocorticoids should be started with therapy even if the diagnosis is only suspected.) Source: Ch 0227, Treatment"
+  },
+  {
+   "q": "A 45-year-old man with Pneumocystis pneumonia who could not tolerate TMP-SMX was switched to IV pentamidine. Ten days later he becomes sweaty, confused and tremulous. Which adverse effect of this drug most likely explains his symptoms?",
+   "options": [
+    "Methemoglobinemia",
+    "Hypoglycemia",
+    "Hemolysis from G6PD deficiency",
+    "Hypercalcemia",
+    "Bronchospasm"
+   ],
+   "answer": 1,
+   "explain": "IV pentamidine can cause life-threatening hypoglycemia days or weeks after the first infusion, later followed by hyperglycemia. (A: Methemoglobinemia is a toxicity of primaquine.) (C: Hemolysis in G6PD deficiency is a toxicity of primaquine and dapsone.) (D: Pentamidine causes hypocalcemia, not hypercalcemia.) (E: Bronchospasm is a side effect of aerosolized pentamidine used for prophylaxis.) Source: Ch 0227, Treatment; Table 227-1"
+  },
+  {
+   "q": "A 50-year-old man with HIV infection and known G6PD deficiency has severe Pneumocystis pneumonia and is intubated. He developed a severe reaction to TMP-SMX and cannot absorb oral medications. Which treatment is most appropriate?",
+   "options": [
+    "IV clindamycin plus primaquine",
+    "Atovaquone",
+    "Echinocandin monotherapy",
+    "IV pentamidine infused over at least 60 minutes",
+    "Monthly aerosolized pentamidine"
+   ],
+   "answer": 3,
+   "explain": "IV pentamidine is an option when TMP-SMX cannot be used; it must be infused over at least 60 minutes to avoid potentially lethal hypotension. (A: Primaquine is oral only and causes hemolysis in G6PD deficiency.) (B: Atovaquone is oral and suited only to mild disease.) (C: Echinocandins should never be used as single-drug therapy for PCP.) (E: Aerosolized pentamidine is a prophylactic regimen, not treatment of severe PCP.) Source: Ch 0227, Treatment"
+  },
+  {
+   "q": "A 57-year-old woman with granulomatosis with polyangiitis is starting prednisone 60 mg daily, planned for at least 2 months, together with rituximab. Her CD4+ count is 450/μL. She has no drug allergies. What is the most appropriate approach to Pneumocystis prevention?",
+   "options": [
+    "TMP-SMX one tablet daily",
+    "No prophylaxis, because her CD4+ count is above 200/μL",
+    "Monthly aerosolized pentamidine",
+    "Daily dapsone",
+    "Atovaquone"
+   ],
+   "answer": 0,
+   "explain": "Prophylaxis should be strongly considered for patients taking more than 20 mg prednisone daily for 30 days or glucocorticoids with other immunosuppressants such as rituximab; TMP-SMX is the most effective prophylactic drug. (B: Outside HIV, a CD4+ count above 200/μL is not a reliable marker of protection.) (C: Aerosolized pentamidine is less effective than TMP-SMX.) (D: Dapsone is an alternative for patients who cannot tolerate TMP-SMX.) (E: Atovaquone is an alternative for patients who cannot tolerate TMP-SMX.) Source: Ch 0227, Prevention"
+  },
+  {
+   "q": "A 54-year-old HIV-negative man receiving rituximab has mild Pneumocystis pneumonia confirmed by bronchoalveolar lavage. He is started on TMP-SMX. What is the recommended duration of treatment?",
+   "options": [
+    "7 days",
+    "10 days",
+    "14 days",
+    "21 days",
+    "28 days"
+   ],
+   "answer": 2,
+   "explain": "TMP-SMX is given for 14 days to non-HIV-infected patients with mild disease and for 21 days to all other patients. (A: Seven days is shorter than the recommended course.) (B: Ten days is shorter than the recommended course.) (D: Twenty-one days is the course for patients with HIV or with more than mild disease.) (E: Twenty-eight days is not a recommended PCP treatment course.) Source: Ch 0227, Treatment; Table 227-1"
+  },
+  {
+   "q": "A 66-year-old kidney transplant recipient with Pneumocystis pneumonia has received TMP-SMX and glucocorticoids for 8 days. His fever and hypoxemia have not improved. What is the most appropriate next step?",
+   "options": [
+    "Switch to oral atovaquone",
+    "Stop the glucocorticoids",
+    "Replace TMP-SMX with an echinocandin alone",
+    "Continue the same regimen for 4 more weeks without further evaluation",
+    "Reevaluate for another infection, treatment failure, or a noninfectious cause such as heart failure or pulmonary embolism"
+   ],
+   "answer": 4,
+   "explain": "Patients who have not improved after 7–10 days should be reevaluated for missed or new infections, treatment failure, or noninfectious causes such as heart failure, pulmonary emboli, pulmonary hypertension, drug toxicity or neoplasm. (A: Atovaquone is an option only for mild disease.) (B: Glucocorticoids reduce the inflammation from dying organisms; stopping them is not the evaluation needed.) (C: Echinocandins should never be used as single-drug therapy.) (D: Lack of improvement at 7–10 days calls for reevaluation, not continuation unchanged.) Source: Ch 0227, Course and Prognosis"
+  },
+  {
+   "q": "A 70-year-old man with idiopathic pulmonary fibrosis has an acute exacerbation. Bronchoalveolar lavage staining is negative for Pneumocystis, but Pneumocystis PCR detects a low level of DNA. How should the PCR result be interpreted?",
+   "options": [
+    "It confirms Pneumocystis pneumonia, and a full treatment course is needed",
+    "It may reflect colonization, because PCR cannot reliably distinguish colonization from pneumonia",
+    "It rules out Pneumocystis pneumonia",
+    "It should be confirmed by culturing Pneumocystis from the lavage fluid",
+    "It indicates sulfonamide-resistant Pneumocystis"
+   ],
+   "answer": 1,
+   "explain": "PCR is so sensitive that it cannot distinguish colonization (low levels of DNA with lung disease from another cause) from Pneumocystis pneumonia; there is no convincing threshold. (A: A positive PCR does not definitively attribute disease to Pneumocystis.) (C: A positive PCR does not rule PCP out; a negative PCR is more useful for that.) (D: Human Pneumocystis cannot be cultured.) (E: Resistance cannot be measured, and the relevance of sulfa-resistance mutations is uncertain.) Source: Ch 0227, Diagnosis"
+  },
+  {
+   "q": "A 41-year-old woman with HIV infection has a CD4+ count of 150/μL and is starting antiretroviral therapy. Two years ago she had Stevens-Johnson syndrome while taking TMP-SMX. Her gastrointestinal function is normal. Which Pneumocystis prophylaxis is most appropriate?",
+   "options": [
+    "TMP-SMX using a gradual dose-escalation protocol",
+    "Daily dapsone",
+    "No prophylaxis, because her CD4+ count is above 100/μL",
+    "Atovaquone taken with a fatty meal",
+    "Weekly dapsone plus pyrimethamine plus leucovorin"
+   ],
+   "answer": 3,
+   "explain": "Atovaquone is effective and well tolerated for prophylaxis when the patient can absorb an oral drug taken with a fatty meal. (A: Rechallenge or dose escalation is for non-life-threatening hypersensitivity.) (B: Dapsone cross-reacts with sulfonamides and is rarely useful after a life-threatening TMP-SMX reaction.) (C: In HIV, a CD4+ count below 200/μL is an indication for prophylaxis.) (E: This regimen contains dapsone, which cross-reacts with sulfonamides.) Source: Ch 0227, Prevention; Table 227-2"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0231-malaria",
+ "name": "Malaria (Harrison Ch 231)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 231: Malaria.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "Species causing almost all malaria deaths?",
+   "back": "Plasmodium falciparum"
+  },
+  {
+   "front": "Malaria species that relapse, and why?",
+   "back": "P. vivax and P. ovale: dormant liver hypnozoites"
+  },
+  {
+   "front": "Malaria species with a 72-h cycle?",
+   "back": "P. malariae (quartan)"
+  },
+  {
+   "front": "Malaria species with a 24-h cycle and where?",
+   "back": "P. knowlesi (macaque parasite), Southeast Asia, esp. Borneo; can reach dangerous densities fast"
+  },
+  {
+   "front": "Smear features of P. falciparum?",
+   "back": "Usually only ring forms; banana-shaped gametocytes; can infect RBCs of all ages"
+  },
+  {
+   "front": "Smear features of P. vivax?",
+   "back": "Enlarged RBCs with Schüffner's dots; large irregular trophozoites"
+  },
+  {
+   "front": "Smear features of P. ovale?",
+   "back": "Enlarged oval RBCs with tufted ends; Schüffner's (James's) dots"
+  },
+  {
+   "front": "Smear features of P. malariae?",
+   "back": "Band/rectangular trophozoites"
+  },
+  {
+   "front": "Why West Africans resist P. vivax?",
+   "back": "Duffy-negative RBCs (Duffy antigen needed for vivax invasion)"
+  },
+  {
+   "front": "Why only rings circulate in falciparum malaria?",
+   "back": "Mature forms sequester (PfEMP1 cytoadherence, rosetting) in vital organs; smear underestimates burden"
+  },
+  {
+   "front": "Placental sequestration ligand in falciparum?",
+   "back": "VAR2CSA binding chondroitin sulfate A"
+  },
+  {
+   "front": "Sickle trait and falciparum malaria?",
+   "back": "HbAS: ~6-fold lower risk of dying from severe malaria"
+  },
+  {
+   "front": "Premunition?",
+   "back": "Immunity from repeated infection that prevents disease/high parasitemia but not infection; wanes after leaving endemic area"
+  },
+  {
+   "front": "Malaria with a rash or a normal platelet count?",
+   "back": "Malaria causes no rash; thrombocytopenia is usual, so a normal count questions the diagnosis"
+  },
+  {
+   "front": "Generalized seizures in malaria suggest…?",
+   "back": "Falciparum malaria; may herald cerebral malaria"
+  },
+  {
+   "front": "First test for fever in a traveler from a malarious area?",
+   "back": "Thick and thin blood smears immediately"
+  },
+  {
+   "front": "Thick vs thin smear roles?",
+   "back": "Thick: sensitive detection; thin: species identification and parasite count/staging"
+  },
+  {
+   "front": "Negative smear but malaria still suspected?",
+   "back": "Repeat thick films 1 and 2 days later"
+  },
+  {
+   "front": "PfHRP2 rapid test limits?",
+   "back": "Falciparum only; positive for weeks; doesn't quantify; missed with HRP2/3 deletions"
+  },
+  {
+   "front": "Role of serology or PCR in acute malaria?",
+   "back": "Serology none; PCR too sensitive for primary diagnosis in endemic areas"
+  },
+  {
+   "front": "Gametocytes persisting after falciparum treatment mean?",
+   "back": "Nothing—not resistance; mature falciparum gametocytes resist most drugs"
+  },
+  {
+   "front": "Mortality of treated uncomplicated falciparum malaria?",
+   "back": "<0.1%"
+  },
+  {
+   "front": "Cerebral malaria definition?",
+   "back": "Unarousable coma (GCS <11; Blantyre <3 in children), coma >30 min after seizure"
+  },
+  {
+   "front": "Cerebral malaria exam?",
+   "back": "Diffuse symmetric encephalopathy, no meningism; retinal whitening/hemorrhages"
+  },
+  {
+   "front": "Severe malaria hyperparasitemia threshold?",
+   "back": ">5% in nonimmune patients (>10% in anyone)"
+  },
+  {
+   "front": "Severe malarial anemia criterion?",
+   "back": "Hb <5 g/dL (Hct <15%) with parasitemia >10,000/μL"
+  },
+  {
+   "front": "Other severe malaria criteria?",
+   "back": "Acidosis, glucose <40, creatinine >3, pulmonary edema, shock, bleeding, >2 seizures/24 h, prostration, jaundice with organ dysfunction"
+  },
+  {
+   "front": "Best biochemical prognostic markers in severe malaria?",
+   "back": "Plasma bicarbonate or lactate"
+  },
+  {
+   "front": "Poor-prognosis smear findings in severe malaria?",
+   "back": ">20% pigmented (mature) parasites or >5% neutrophils with pigment"
+  },
+  {
+   "front": "Why hypoglycemia in severe malaria, and who?",
+   "back": "Failed gluconeogenesis + consumption, worsened by quinine (insulin release); children, pregnant women"
+  },
+  {
+   "front": "Deep breathing in an anemic child with malaria is usually…?",
+   "back": "Metabolic acidosis, not heart failure"
+  },
+  {
+   "front": "Complications commoner in adults than children?",
+   "back": "Renal failure, jaundice, pulmonary edema"
+  },
+  {
+   "front": "Complications commoner in children?",
+   "back": "Convulsions, coma, hypoglycemia, acidosis, severe anemia"
+  },
+  {
+   "front": "Noncardiogenic pulmonary edema in malaria?",
+   "back": "Adults; >80% mortality; may occur days into therapy; worsened by IV fluid"
+  },
+  {
+   "front": "Blackwater fever?",
+   "back": "Massive hemolysis with hemoglobinuria in falciparum malaria"
+  },
+  {
+   "front": "Drug of choice for severe malaria (incl. pregnancy)?",
+   "back": "IV (or IM) artesunate; quinine only if unavailable"
+  },
+  {
+   "front": "Adjuncts to avoid in severe malaria?",
+   "back": "High-dose steroids, mannitol, heparin, fluid/albumin boluses, high-dose phenobarbital"
+  },
+  {
+   "front": "Antibiotics in severe malaria?",
+   "back": "Children in endemic areas (cover nontyphoidal Salmonella); adults with >20% parasitemia"
+  },
+  {
+   "front": "Follow-on after IV artesunate?",
+   "back": "Full 3-day oral ACT; avoid mefloquine (post-malaria neurologic syndrome)"
+  },
+  {
+   "front": "Treatment of uncomplicated falciparum or knowlesi malaria?",
+   "back": "Artemisinin combination therapy (ACT) for 3 days"
+  },
+  {
+   "front": "ACT preferred in first trimester?",
+   "back": "Artemether-lumefantrine"
+  },
+  {
+   "front": "Treatment of uncomplicated vivax, ovale, malariae?",
+   "back": "Chloroquine (if sensitive) or ACT"
+  },
+  {
+   "front": "Species unknown in a sick traveler?",
+   "back": "Treat as falciparum"
+  },
+  {
+   "front": "Radical cure for vivax/ovale?",
+   "back": "Primaquine 14 days after G6PD testing (or single-dose tafenoquine if quantitative G6PD >70%)"
+  },
+  {
+   "front": "Vivax in pregnancy—relapse prevention?",
+   "back": "No primaquine; weekly chloroquine until after delivery, then radical cure"
+  },
+  {
+   "front": "Transfusion-acquired vivax—need primaquine?",
+   "back": "No: no liver stage, so no relapse"
+  },
+  {
+   "front": "Quartan malarial nephropathy?",
+   "back": "P. malariae immune-complex GN → nephrotic syndrome in children"
+  },
+  {
+   "front": "Prophylaxis that stops 1 week after leaving, and why?",
+   "back": "Atovaquone-proguanil (and primaquine): act on liver stage"
+  },
+  {
+   "front": "Prophylaxis for pregnant traveler to resistant area?",
+   "back": "Mefloquine (2nd/3rd trimester considered safe)"
+  },
+  {
+   "front": "Mefloquine prophylaxis contraindications?",
+   "back": "Depression, anxiety, psychosis or other major psychiatric disorder, seizures; caution conduction defects"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 34-year-old man returned 10 days ago from a 3-week business trip to Nigeria. He has had fever, headache, myalgia and fatigue for 2 days. He is alert, with a temperature of 39.4°C and no rash or neck stiffness. Platelets are 98,000/μL. What is the most appropriate next step?",
+   "options": [
+    "Send malaria serology and treat if positive",
+    "Start empirical doxycycline for rickettsial infection",
+    "Examine thick and thin blood smears immediately",
+    "Reassure him that a viral illness is most likely and arrange review in 1 week",
+    "Perform a lumbar puncture"
+   ],
+   "answer": 2,
+   "explain": "Fever in a patient from a malarious area calls for immediate thick and thin smears; malaria is not a clinical diagnosis. (A: Serology has no place in diagnosing acute malaria.) (B: Empirical rickettsial treatment skips the essential test; the chapter says to examine smears immediately.) (D: Early symptoms mimic a minor viral illness, which is why the smear cannot wait.) (E: Malaria does not cause meningism, and he has no neck stiffness.) Source: Ch 0231, Clinical Features; Diagnosis of Malaria"
+  },
+  {
+   "q": "A 27-year-old woman who returned from Ghana is drowsy and has a generalized seizure in the emergency department. Thin smear shows P. falciparum with 8% parasitized erythrocytes. Glucose is 52 mg/dL and creatinine 1.4 mg/dL. What is the most appropriate antimalarial treatment?",
+   "options": [
+    "IV artesunate",
+    "Oral artemether-lumefantrine",
+    "Oral chloroquine",
+    "Oral atovaquone-proguanil",
+    "Oral mefloquine"
+   ],
+   "answer": 0,
+   "explain": "Coma or seizures and parasitemia >5% in a nonimmune patient mean severe malaria, which needs immediate parenteral treatment; IV artesunate is the drug of choice. (B: Oral ACT is for uncomplicated malaria; severe malaria needs parenteral therapy.) (C: Very few areas now have chloroquine-sensitive P. falciparum.) (D: Atovaquone-proguanil is an oral option for uncomplicated malaria only.) (E: Mefloquine has no parenteral form and is avoided after severe malaria (post-malaria neurologic syndrome).) Source: Ch 0231, Treatment — Severe Malaria"
+  },
+  {
+   "q": "A 6-year-old boy in a rural area of high malaria transmission is admitted with fever, prostration and deep, labored breathing. His hemoglobin is 3.6 g/dL and the smear shows heavy P. falciparum parasitemia. Parenteral artesunate is started. Which additional measure is indicated immediately?",
+   "options": [
+    "A 20-mL/kg fluid bolus followed by maintenance fluids",
+    "High-dose dexamethasone",
+    "IV furosemide for anemic congestive heart failure",
+    "Blood transfusion",
+    "Mannitol infusion"
+   ],
+   "answer": 3,
+   "explain": "Children with very severe anemia (Hb <4 g/dL) and acidotic breathing need immediate blood transfusion. (A: Fluid boluses are potentially dangerous in severe malaria.) (B: High-dose glucocorticoids are ineffective or harmful.) (C: Labored breathing in anemic children is usually metabolic acidosis, not \"anemic congestive cardiac failure\".) (E: Mannitol is among the adjuncts shown to be ineffective or harmful.) Source: Ch 0231, Malaria in Children; Treatment"
+  },
+  {
+   "q": "A 45-year-old man is treated with IV artesunate for severe falciparum malaria with 15% parasitemia. Parasites clear and he improves, but 2 weeks later his hemoglobin has fallen from 11 to 7.5 g/dL. Smears are negative. What is the most likely explanation?",
+   "options": [
+    "Recrudescence because of artemisinin resistance",
+    "Delayed hemolysis of once-parasitized \"pitted\" erythrocytes",
+    "Relapse from dormant liver hypnozoites",
+    "Quartan malarial nephropathy",
+    "Bone marrow aplasia caused by artesunate"
+   ],
+   "answer": 1,
+   "explain": "Sudden hemolysis can follow many days after artesunate treatment of hyperparasitemia in nonimmune patients, from synchronous loss of once-parasitized \"pitted\" RBCs. (A: Smears are negative, so there is no recrudescence.) (C: Falciparum has no hypnozoites and does not relapse.) (D: Quartan nephropathy is a P. malariae nephrotic syndrome, not anemia.) (E: Artemisinins reduce reticulocyte counts but do not cause anemia through aplasia; delayed anemia after hyperparasitemia is the described effect.) Source: Ch 0231, Hematologic Abnormalities; Table 231-7"
+  },
+  {
+   "q": "A 30-year-old woman who returned from India 3 months ago has fever and chills that recur every 48 hours. The thin smear shows enlarged red cells containing large irregular trophozoites and Schüffner's dots. Quantitative G6PD activity is normal. In addition to chloroquine, which drug should she receive?",
+   "options": [
+    "Doxycycline for 7 days",
+    "Mefloquine as a single dose",
+    "Clindamycin for 7 days",
+    "Single-dose primaquine 0.25 mg/kg as a gametocytocide",
+    "Primaquine daily for 14 days"
+   ],
+   "answer": 4,
+   "explain": "Enlarged RBCs with Schüffner's dots indicate P. vivax; radical cure of hypnozoites requires primaquine for 14 days once G6PD deficiency is excluded. (A: Doxycycline is a partner drug for falciparum treatment and does not kill liver stages.) (B: Mefloquine acts on blood stages like quinine, not on hypnozoites.) (C: Clindamycin is a partner drug for falciparum treatment, not radical cure.) (D: The single low dose of primaquine is a falciparum gametocytocide, not radical cure.) Source: Ch 0231, Table 231-1; Uncomplicated Malaria — radical treatment"
+  },
+  {
+   "q": "A 55-year-old man with severe falciparum malaria is being treated with IV quinine because artesunate is unavailable. On day 2 he becomes more confused and less responsive than before, with no new focal signs. What should be checked first?",
+   "options": [
+    "Serum sodium",
+    "Head CT",
+    "Blood glucose",
+    "Repeat parasite count",
+    "Serum quinine level"
+   ],
+   "answer": 2,
+   "explain": "Hypoglycemia is common in severe malaria, is worsened by quinine (which stimulates insulin secretion), and its neurologic effects cannot be distinguished from cerebral malaria. Glucose should be checked and treated immediately. (A: Hyponatremia occurs in severe malaria, but quinine-associated hypoglycemia is the urgent, treatable cause highlighted.) (B: Focal signs are absent; cerebral malaria is a diffuse encephalopathy, and hypoglycemia must be excluded first.) (D: Parasite counts are monitored every 6–12 h but do not address an acute deterioration from hypoglycemia.) (E: Quinine levels are not the first check; the chapter stresses regular glucose monitoring, particularly with quinine.) Source: Ch 0231, Hypoglycemia; Management of Complications"
+  },
+  {
+   "q": "A 25-year-old woman who is 9 weeks pregnant has uncomplicated P. falciparum malaria acquired in Kenya. She can take oral medications. Which treatment is preferred?",
+   "options": [
+    "Artemether-lumefantrine",
+    "Primaquine",
+    "Doxycycline plus quinine",
+    "Chloroquine",
+    "Atovaquone-proguanil"
+   ],
+   "answer": 0,
+   "explain": "ACTs are safe in all trimesters, and WHO recommends artemether-lumefantrine preferentially in the first trimester. (B: Primaquine should not be given in pregnancy.) (C: Doxycycline should not be given to pregnant women.) (D: Very few areas have chloroquine-sensitive P. falciparum.) (E: There are insufficient safety data for atovaquone-proguanil in pregnancy.) Source: Ch 0231, Uncomplicated Malaria; Table 231-6"
+  },
+  {
+   "q": "A 40-year-old woman is treated with an ACT for falciparum malaria. Asexual parasites clear by day 3 and she is afebrile, but on day 7 her smear shows banana-shaped gametocytes. What is the appropriate management?",
+   "options": [
+    "Start a different ACT for treatment failure",
+    "Begin IV artesunate",
+    "Add primaquine for 14 days to eradicate hypnozoites",
+    "No further antimalarial treatment is needed for this finding",
+    "Repeat the original ACT course"
+   ],
+   "answer": 3,
+   "explain": "Mature P. falciparum gametocytes are not affected by most antimalarials; their persistence after a full course does not indicate resistance or a need to re-treat. (A: Treatment failure is defined by persistent asexual parasitemia at 7 days, which she does not have.) (B: She is well, with no criteria for severe malaria.) (C: Falciparum has no hypnozoites; 14-day primaquine is radical cure for vivax and ovale.) (E: Re-treatment is not needed for gametocytes alone.) Source: Ch 0231, Rapid Diagnostic Tests; Table 231-5 footnote"
+  },
+  {
+   "q": "A 28-year-old man had malaria-like fever in Uganda and took an unknown antimalarial bought locally. He is now back home and severely ill with confusion and jaundice. The blood smear is negative, but a PfHRP2 rapid test is strongly positive. How should this be interpreted?",
+   "options": [
+    "The test is falsely positive because he has no parasitemia",
+    "Falciparum malaria is the likely cause of his illness",
+    "The result indicates P. vivax infection",
+    "The test confirms that the drug he took was effective",
+    "Malaria serology is needed before treatment"
+   ],
+   "answer": 1,
+   "explain": "PfHRP2 stays positive for weeks; in a sick patient who has already taken antimalarials and cleared peripheral parasitemia, a positive test indicates falciparum malaria even with a negative smear. (A: Prolonged positivity helps diagnosis in this exact setting.) (C: PfHRP2 is specific for P. falciparum.) (D: Persistent antigen does not indicate cure.) (E: Serology has no place in diagnosing acute malaria.) Source: Ch 0231, Rapid Diagnostic Tests; Table 231-5"
+  },
+  {
+   "q": "A 60-year-old man is treated for severe falciparum malaria with acute kidney injury. On day 3 of IV artesunate, after receiving 6 L of IV fluid, he develops tachypnea and an oxygen saturation of 86% on room air. Chest radiograph shows bilateral infiltrates and echocardiography shows normal ventricular function. What is the most likely diagnosis?",
+   "options": [
+    "Cardiogenic pulmonary edema from artesunate cardiotoxicity",
+    "Pneumocystis pneumonia",
+    "Noncardiogenic pulmonary edema (ARDS) of severe malaria",
+    "Pulmonary embolism",
+    "Pleural effusion from hypoalbuminemia"
+   ],
+   "answer": 2,
+   "explain": "Adults with severe falciparum malaria can develop noncardiogenic pulmonary edema even after several days of therapy; it is readily precipitated by vigorous IV fluids and carries >80% mortality. (A: Ventricular function is normal; the chapter lists no artesunate cardiotoxicity.) (B: Nothing suggests immunosuppression; the timing and fluid load fit malarial ARDS.) (D: Bilateral infiltrates after heavy fluid loading fit the malaria syndrome described.) (E: The infiltrates are parenchymal; the chapter describes increased pulmonary capillary permeability.) Source: Ch 0231, Noncardiogenic Pulmonary Edema; Management of Complications"
+  },
+  {
+   "q": "A 35-year-old woman with a history of major depression is planning a 2-week trip to rural Mozambique. She asks for malaria prophylaxis that she can stop soon after returning. Which agent is most appropriate?",
+   "options": [
+    "Atovaquone-proguanil",
+    "Mefloquine",
+    "Chloroquine",
+    "Amodiaquine weekly",
+    "Sulfadoxine-pyrimethamine weekly"
+   ],
+   "answer": 0,
+   "explain": "Atovaquone-proguanil is effective against resistant falciparum, and because it acts on liver stages it can be stopped 7 days after leaving. (B: Mefloquine is contraindicated with active or recent depression.) (C: Chloroquine can no longer be relied on for falciparum (only Central America west/north of the Panama Canal and the Caribbean).) (D: Weekly amodiaquine carries a high risk of agranulocytosis and hepatotoxicity.) (E: Weekly SP is not recommended because of severe skin reactions.) Source: Ch 0231, Chemoprophylaxis; Table 231-8"
+  },
+  {
+   "q": "A 50-year-old man presents with fever after a trip to Borneo, where he hiked through forest home to macaques. The smear shows high-density parasites resembling P. malariae band forms in later stages. He is clinically stable and taking oral medications. What is the appropriate treatment?",
+   "options": [
+    "Chloroquine alone",
+    "Primaquine for 14 days",
+    "Doxycycline alone",
+    "An artemisinin-based combination therapy",
+    "Observation, since this species does not cause severe disease"
+   ],
+   "answer": 3,
+   "explain": "P. knowlesi (Borneo, macaque host) can reach dangerous densities because of its 24-h cycle and should be treated with an ACT. (A: Chloroquine is for sensitive vivax, ovale and malariae; ACT is recommended for knowlesi.) (B: P. knowlesi does not relapse, so primaquine radical cure is not needed.) (C: Doxycycline has weak antimalarial activity and should not be used alone.) (E: P. knowlesi can cause severe disease (AKI, respiratory distress, shock).) Source: Ch 0231, Uncomplicated Malaria; Table 231-1"
+  },
+  {
+   "q": "A 7-year-old girl from a malaria-endemic area of Nigeria has fever and coma. Her smear shows P. falciparum. In addition to parenteral artesunate, what is recommended from the outset?",
+   "options": [
+    "Prophylactic high-dose phenobarbital",
+    "Broad-spectrum antibiotics active against nontyphoidal Salmonella",
+    "IV albumin boluses",
+    "Anti-TNF antibody",
+    "Heparin infusion"
+   ],
+   "answer": 1,
+   "explain": "In endemic areas severe malaria cannot be reliably distinguished from sepsis in children, so broad-spectrum antibiotics covering nontyphoidal Salmonella are given from the outset. (A: High-dose phenobarbital is among adjuncts shown to be harmful (risk of respiratory arrest without ventilatory support).) (C: Albumin boluses are ineffective or harmful.) (D: Anti-TNF antibody proved ineffective or harmful.) (E: Heparin is among the adjuncts that should not be used.) Source: Ch 0231, Management of Complications — Sepsis"
+  },
+  {
+   "q": "A 24-year-old woman developed P. vivax malaria after receiving a blood transfusion in a nonendemic country. She is treated with chloroquine and recovers. What further treatment is needed to prevent relapse?",
+   "options": [
+    "Primaquine for 14 days",
+    "Single-dose tafenoquine",
+    "Weekly chloroquine for 6 months",
+    "Mefloquine prophylaxis for 4 weeks",
+    "None, because transfusion-acquired infection has no liver stage"
+   ],
+   "answer": 4,
+   "explain": "Transfusion malaria has no preerythrocytic stage, so there are no relapses and primaquine is not needed. (A: Primaquine radical cure targets liver hypnozoites, which are absent here.) (B: Tafenoquine is also a radical cure drug for hypnozoites.) (C: Suppressive chloroquine is used in pregnancy until radical cure can be given, not after transfusion malaria.) (D: Mefloquine is a prophylactic drug for travelers.) Source: Ch 0231, Transfusion Malaria"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0235-toxoplasma-infections",
+ "name": "Toxoplasma Infections (Harrison Ch 235)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 235: Toxoplasma Infections.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "Definitive host of Toxoplasma gondii?",
+   "back": "Cat (sexual cycle in feline intestine; oocysts shed in feces)"
+  },
+  {
+   "front": "Two forms of T. gondii that infect humans?",
+   "back": "Tissue cysts with bradyzoites (undercooked meat) and sporulated oocysts (cat feces in soil, food, water)"
+  },
+  {
+   "front": "Rapidly dividing tissue-damaging form of Toxoplasma?",
+   "back": "Tachyzoite (infects any nucleated cell)"
+  },
+  {
+   "front": "Where do Toxoplasma tissue cysts persist?",
+   "back": "CNS and muscle (also retina)"
+  },
+  {
+   "front": "Why change a cat litter box daily?",
+   "back": "Freshly shed oocysts need 2–3 days to sporulate and become infectious"
+  },
+  {
+   "front": "Main route of human Toxoplasma infection?",
+   "back": "Oral: undercooked meat, contaminated soil/water/produce, raw shellfish"
+  },
+  {
+   "front": "Nonoral routes of Toxoplasma transmission?",
+   "back": "Transplanted organ from seropositive donor, blood transfusion, lab accidents, transplacental"
+  },
+  {
+   "front": "Proportion of maternal infections transmitted to the fetus?",
+   "back": "About one-third"
+  },
+  {
+   "front": "First-trimester maternal toxoplasmosis: transmission and severity?",
+   "back": "Lowest transmission (~15%) but most severe fetal disease"
+  },
+  {
+   "front": "Third-trimester maternal toxoplasmosis: transmission and severity?",
+   "back": "Highest transmission (65%) but infant usually asymptomatic at birth"
+  },
+  {
+   "front": "Congenital risk if mother infected ≥6 months before conception?",
+   "back": "Essentially none; avoid pregnancy for 6 months after acute infection"
+  },
+  {
+   "front": "Is a woman seropositive before pregnancy at risk of congenital transmission?",
+   "back": "Usually protected (rare transmission if immunocompromised)"
+  },
+  {
+   "front": "Who gets primary Toxoplasma prophylaxis in HIV?",
+   "back": "Toxoplasma IgG-seropositive with CD4+ <100/μL"
+  },
+  {
+   "front": "CD4 count at which toxoplasmic encephalitis develops in AIDS?",
+   "back": "<100/μL"
+  },
+  {
+   "front": "Mechanism of toxoplasmic encephalitis in AIDS?",
+   "back": "Reactivation of latent cysts (>95%)"
+  },
+  {
+   "front": "Most common manifestation of acute toxoplasmosis in immunocompetent people?",
+   "back": "Cervical lymphadenopathy (nontender, discrete)"
+  },
+  {
+   "front": "Preferred primary Toxoplasma prophylaxis in HIV?",
+   "back": "TMP-SMX one DS tablet daily (also covers Pneumocystis)"
+  },
+  {
+   "front": "Toxoplasma prophylaxis if TMP-SMX intolerant?",
+   "back": "Dapsone-pyrimethamine (atovaquone ± pyrimethamine also possible)"
+  },
+  {
+   "front": "Suspected toxoplasmic lymphadenopathy: serology or biopsy first?",
+   "back": "Serology before node biopsy"
+  },
+  {
+   "front": "Treatment for immunocompetent toxoplasmic lymphadenopathy?",
+   "back": "None unless persistent, severe symptoms"
+  },
+  {
+   "front": "Toxoplasma genotypes linked to severe disease in immunocompetent people?",
+   "back": "South/Central American strains: recurrent ocular disease, pneumonitis, sepsis"
+  },
+  {
+   "front": "Most common cause of posterior uveitis in immunocompetent people?",
+   "back": "Toxoplasma gondii"
+  },
+  {
+   "front": "Share of chorioretinitis due to Toxoplasma (US/Europe)?",
+   "back": "~35%"
+  },
+  {
+   "front": "Fundus appearance of active ocular toxoplasmosis?",
+   "back": "Yellow-white cotton-like patches with indistinct margins near the posterior pole"
+  },
+  {
+   "front": "Treatment of ocular toxoplasmosis?",
+   "back": "6 weeks pyrimethamine + sulfadiazine or clindamycin, ± prednisone (ophthalmologist-supervised)"
+  },
+  {
+   "front": "Which ocular toxoplasmosis lesions warrant treatment?",
+   "back": "Severe lesions or those near the fovea or optic disc"
+  },
+  {
+   "front": "Preventing frequent ocular toxoplasmosis flares?",
+   "back": "Prolonged TMP-SMX"
+  },
+  {
+   "front": "Common presenting features of toxoplasmic encephalitis?",
+   "back": "Altered mental status (75%), focal deficits (60%), headache, seizures, fever"
+  },
+  {
+   "front": "Brain sites typical of toxoplasmic encephalitis?",
+   "back": "Basal ganglia, corticomedullary junction, brainstem, pituitary"
+  },
+  {
+   "front": "When to stop primary Toxoplasma prophylaxis in HIV?",
+   "back": "On ART with CD4+ >200/μL for 3 months"
+  },
+  {
+   "front": "Endocrine effect of pituitary toxoplasmosis?",
+   "back": "Panhypopituitarism; hyponatremia from SIADH"
+  },
+  {
+   "front": "Imaging in toxoplasmic encephalitis?",
+   "back": "Multiple ring-enhancing lesions <2 cm, both hemispheres; MRI more sensitive than CT"
+  },
+  {
+   "front": "Single brain lesion on MRI in AIDS favors?",
+   "back": "Primary CNS lymphoma (warrants biopsy)"
+  },
+  {
+   "front": "Serology in AIDS with toxoplasmic encephalitis?",
+   "back": "IgG positive (>97%); IgM usually absent; titers don't track activity"
+  },
+  {
+   "front": "When to test HIV patients for Toxoplasma IgG?",
+   "back": "At HIV diagnosis"
+  },
+  {
+   "front": "Approach to presumed toxoplasmic encephalitis in AIDS?",
+   "back": "Empiric anti-Toxoplasma trial; >90% improve by day 7"
+  },
+  {
+   "front": "No improvement by day 7 of empiric TE therapy?",
+   "back": "Stereotactic brain biopsy (consider lymphoma)"
+  },
+  {
+   "front": "CSF PCR clues to other AIDS brain lesions?",
+   "back": "JC virus → PML; EBV → primary CNS lymphoma"
+  },
+  {
+   "front": "Toxoplasma pulmonary infection in AIDS mimics?",
+   "back": "Pneumocystis pneumonia"
+  },
+  {
+   "front": "Treatment of toxoplasmic encephalitis?",
+   "back": "Pyrimethamine + sulfadiazine + leucovorin, ≥6 weeks"
+  },
+  {
+   "front": "Purpose of leucovorin with pyrimethamine?",
+   "back": "Prevents bone marrow (hematologic) toxicity"
+  },
+  {
+   "front": "TE treatment if sulfa intolerant?",
+   "back": "Substitute clindamycin for sulfadiazine"
+  },
+  {
+   "front": "Acute infection on serology?",
+   "back": "IgG and IgM together (IgA also favors acute)"
+  },
+  {
+   "front": "Positive IgG, negative IgM means?",
+   "back": "Distant (past) infection"
+  },
+  {
+   "front": "Why a positive IgM may not mean acute infection?",
+   "back": "IgM can persist >1 year"
+  },
+  {
+   "front": "Test to date Toxoplasma infection in pregnancy?",
+   "back": "IgG avidity (rises with time)"
+  },
+  {
+   "front": "Diagnosing fetal toxoplasmosis?",
+   "back": "PCR of amniotic fluid"
+  },
+  {
+   "front": "Treatment of acute toxoplasmosis early in pregnancy?",
+   "back": "Spiramycin"
+  },
+  {
+   "front": "Treatment after seroconversion >18 weeks or documented fetal infection?",
+   "back": "Pyrimethamine + sulfadiazine + folinic acid"
+  },
+  {
+   "front": "Treatment of congenitally infected neonates?",
+   "back": "Pyrimethamine + sulfadiazine + folinic acid for 1 year"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 27-year-old woman has a primary Toxoplasma infection diagnosed at 10 weeks of gestation. Compared with maternal infection acquired in the third trimester, how does first-trimester infection affect the fetus?",
+   "options": [
+    "Higher rate of transmission, with milder disease in the infected infant",
+    "Higher rate of transmission, with more severe disease in the infected infant",
+    "Lower rate of transmission (~15%), but more severe disease in the infected infant",
+    "No risk of transmission, because the placenta is not yet permeable",
+    "The same rate of transmission, with milder disease in the infected infant"
+   ],
+   "answer": 2,
+   "explain": "First-trimester maternal infection has the lowest rate of transplacental infection (~15%), but the disease in the neonate is most severe. (A: Higher transmission describes third-trimester infection, where infants are usually asymptomatic.) (B: Transmission is highest in the third trimester, when disease is mildest, not the first.) (D: First-trimester infection does transmit (~15%); essentially no risk applies only to infection ≥6 months before conception.) (E: Transmission rises with gestational age while severity falls.) Source: Ch 0235, Etiology — Transplacental Transmission"
+  },
+  {
+   "q": "A 24-year-old woman has had 3 weeks of fatigue and several nontender, discrete cervical lymph nodes. She is not pregnant and has no immune deficiency. Toxoplasma IgG and IgM are both positive. Her symptoms are mild and improving. What is the most appropriate management?",
+   "options": [
+    "No specific antiparasitic therapy",
+    "Pyrimethamine plus sulfadiazine plus leucovorin for 6 weeks",
+    "Excisional lymph node biopsy to confirm the diagnosis",
+    "Long-term TMP-SMX to prevent recurrence",
+    "Spiramycin"
+   ],
+   "answer": 0,
+   "explain": "Immunocompetent adults with lymphadenopathy only do not need specific therapy unless they have persistent, severe symptoms. (B: Pyrimethamine-sulfadiazine-leucovorin is the regimen for immunocompromised patients and toxoplasmic encephalitis.) (C: Serologic screening should precede node biopsy, and serology here already shows acute infection.) (D: Prolonged TMP-SMX is used to prevent frequent ocular flares, not for lymphadenopathy.) (E: Spiramycin is used for acute toxoplasmosis early in pregnancy.) Source: Ch 0235, Treatment — Infection in Immunocompetent Patients"
+  },
+  {
+   "q": "A 38-year-old man with untreated HIV infection and a CD4+ count of 40/μL has 1 week of confusion, headache and right-sided weakness. MRI shows multiple contrast-enhancing lesions in both basal ganglia and at the corticomedullary junction. Serum Toxoplasma IgG is positive. What is the most appropriate next step?",
+   "options": [
+    "Immediate stereotactic brain biopsy before any treatment",
+    "Serum Toxoplasma IgM to confirm active infection",
+    "Repeat Toxoplasma IgG titer to assess disease activity",
+    "Empiric pyrimethamine plus sulfadiazine plus leucovorin",
+    "TMP-SMX one double-strength tablet daily"
+   ],
+   "answer": 3,
+   "explain": "Clinical picture, positive IgG and typical multiple enhancing lesions support presumptive toxoplasmic encephalitis; an empiric therapeutic trial is used, with leucovorin to prevent marrow toxicity. (A: Biopsy is reserved for patients who fail to improve by day 7 or have a single lesion favoring lymphoma.) (B: IgM is usually not detectable in AIDS patients with toxoplasmic encephalitis.) (C: IgG titers do not correlate with active infection in AIDS.) (E: One double-strength TMP-SMX tablet daily is the primary prophylaxis dose, not treatment of encephalitis.) Source: Ch 0235, Diagnosis — The Immunocompromised Host"
+  },
+  {
+   "q": "The patient in question 3 receives pyrimethamine, sulfadiazine and leucovorin with good adherence. On day 7 his confusion and weakness are worse. What is the most appropriate next step?",
+   "options": [
+    "Continue the same regimen and repeat MRI in 6 months",
+    "Stereotactic brain biopsy",
+    "Add spiramycin",
+    "Replace sulfadiazine with clindamycin",
+    "Stop therapy and observe"
+   ],
+   "answer": 1,
+   "explain": "More than 90% of treated patients improve by day 7; patients who fail to respond (or have lymphoma) worsen by day 7 and require brain biopsy, now done stereotactically. (A: Radiologic response can lag, but clinical worsening at day 7 calls for biopsy rather than waiting.) (C: Spiramycin is used in early pregnancy, not for encephalitis.) (D: Clindamycin replaces sulfadiazine for sulfa intolerance, not for treatment failure.) (E: Toxoplasmosis is rapidly fatal if untreated in immunocompromised patients.) Source: Ch 0235, Diagnosis — The Immunocompromised Host"
+  },
+  {
+   "q": "A 29-year-old man is newly diagnosed with HIV infection. His CD4+ count is 70/μL and Toxoplasma IgG is positive. He has no neurologic symptoms and a normal examination. Which regimen should be started to prevent toxoplasmic encephalitis?",
+   "options": [
+    "Azithromycin alone",
+    "Aerosolized pentamidine",
+    "No prophylaxis until the CD4+ count falls below 50/μL",
+    "Pyrimethamine plus sulfadiazine plus leucovorin for 6 weeks",
+    "TMP-SMX one double-strength tablet daily"
+   ],
+   "answer": 4,
+   "explain": "Seropositive AIDS patients with CD4+ <100/μL should receive prophylaxis; the daily double-strength TMP-SMX dose used for Pneumocystis prophylaxis is effective. (A: Azithromycin monotherapy is probably insufficient as prophylaxis.) (B: Aerosolized pentamidine monotherapy is probably insufficient.) (C: The threshold for prophylaxis is CD4+ <100/μL.) (D: Pyrimethamine-sulfadiazine-leucovorin for 6 weeks treats established encephalitis.) Source: Ch 0235, Treatment — Primary Prophylaxis in AIDS"
+  },
+  {
+   "q": "A 41-year-old woman with HIV infection has been taking TMP-SMX as primary prophylaxis against toxoplasmosis. She has never had toxoplasmic encephalitis. On ART, her CD4+ count has been above 200/μL for the past 3 months. What should be done with her Toxoplasma prophylaxis?",
+   "options": [
+    "Continue it for life",
+    "Continue it until her CD4+ count exceeds 500/μL",
+    "Discontinue it",
+    "Continue it until her Toxoplasma IgG becomes negative",
+    "Switch to dapsone-pyrimethamine"
+   ],
+   "answer": 2,
+   "explain": "Primary prophylaxis can be discontinued in patients who have responded to ART with a CD4+ count >200/μL for 3 months. (A: Lifelong prophylaxis is not needed once the immune system recovers.) (B: The stopping threshold is CD4+ >200/μL, not 500/μL.) (D: IgG persists for life, so it cannot guide prophylaxis.) (E: Dapsone-pyrimethamine is the alternative for TMP-SMX intolerance, not a step after immune recovery.) Source: Ch 0235, Treatment — Discontinuing Primary Prophylaxis"
+  },
+  {
+   "q": "A 30-year-old woman at 12 weeks of gestation has newly positive Toxoplasma IgG and IgM with low IgG avidity, consistent with acute infection. Fetal infection has not been documented, and she wishes to continue the pregnancy. Which treatment do most experts use?",
+   "options": [
+    "Spiramycin",
+    "Pyrimethamine plus sulfadiazine plus folinic acid",
+    "No treatment, because treatment does not change infant outcomes",
+    "TMP-SMX one double-strength tablet daily",
+    "Clindamycin alone"
+   ],
+   "answer": 0,
+   "explain": "Most experts use spiramycin for acute toxoplasmosis early in pregnancy. (B: Pyrimethamine-sulfadiazine-folinic acid is used after seroconversion beyond 18 weeks or with documented fetal infection.) (C: Treatment during pregnancy decreases the severity of infection.) (D: Daily TMP-SMX is prophylaxis for seropositive AIDS patients.) (E: Clindamycin is a substitute for sulfadiazine in combination regimens, not a pregnancy treatment.) Source: Ch 0235, Treatment — Congenital Infection"
+  },
+  {
+   "q": "A pregnant woman has serologic evidence of acute toxoplasmosis acquired during pregnancy. Which test is now used to determine whether the fetus is infected?",
+   "options": [
+    "Fetal blood sampling",
+    "Maternal IgG avidity",
+    "Maternal IgM titer",
+    "PCR of amniotic fluid",
+    "Cord blood IgM at delivery"
+   ],
+   "answer": 3,
+   "explain": "PCR analysis of amniotic fluid has replaced fetal blood sampling for diagnosing fetal infection. (A: Fetal blood sampling has been replaced by amniotic fluid PCR.) (B: Avidity helps date the mother's infection, not whether the fetus is infected.) (C: Maternal IgM can persist >1 year and does not show fetal infection.) (E: Newborn IgM counts only after the first week of life, to exclude placental leak, and this is a prenatal question.) Source: Ch 0235, Diagnosis — Congenital Infection"
+  },
+  {
+   "q": "A 26-year-old man who grew up in Brazil has 1 week of blurred vision and photophobia in his left eye. Fundoscopy shows a yellow-white, cotton-like lesion with indistinct margins adjacent to the optic disc, and an old pigmented scar nearby. Toxoplasma IgG is positive. What is the most appropriate management?",
+   "options": [
+    "Observation only, since ocular disease is self-limited",
+    "Pyrimethamine plus sulfadiazine or clindamycin for 6 weeks, supervised by an ophthalmologist",
+    "Spiramycin",
+    "Prednisone alone",
+    "Repeat serology in 3 weeks before deciding on treatment"
+   ],
+   "answer": 1,
+   "explain": "Ocular toxoplasmosis is treated for 6 weeks with pyrimethamine plus sulfadiazine or clindamycin, sometimes with prednisone, under an ophthalmologist; treatment is considered for lesions near the fovea or optic disc. Recurrences are more common after infection acquired in South America. (A: Ocular disease can be self-limited, but lesions near the optic disc warrant therapy.) (C: Spiramycin is used in early pregnancy.) (D: Prednisone is sometimes added to antiparasitic therapy, not used alone.) (E: A positive IgG with a typical lesion establishes the diagnosis; serum titer may not correlate with lesion activity.) Source: Ch 0235, Diagnosis — Ocular Toxoplasmosis; Treatment"
+  },
+  {
+   "q": "A 45-year-old man with AIDS and a CD4+ count of 30/μL has new focal seizures. Toxoplasma IgG is positive. Which finding most increases the likelihood of primary CNS lymphoma rather than toxoplasmic encephalitis?",
+   "options": [
+    "Multiple lesions in the basal ganglia on MRI",
+    "Positive serum Toxoplasma IgG",
+    "A single lesion on MRI",
+    "Ring enhancement of the lesions",
+    "Clinical improvement by day 3 of anti-Toxoplasma therapy"
+   ],
+   "answer": 2,
+   "explain": "A single lesion on MRI increases the likelihood of primary CNS lymphoma (solitary lesions are four times more likely than in toxoplasmic encephalitis) and strengthens the case for biopsy. (A: Multiple lesions in the basal ganglia and corticomedullary junction are typical of toxoplasmic encephalitis.) (B: More than 97% of AIDS patients with toxoplasmic encephalitis are IgG positive.) (D: Ring enhancement occurs in both; 50% of CNS lymphomas are ring-enhancing.) (E: Improvement by day 3 occurs in >50% of treated toxoplasmic encephalitis.) Source: Ch 0235, Diagnosis — The Immunocompromised Host"
+  },
+  {
+   "q": "A woman seroconverted to Toxoplasma during her pregnancy. Her newborn has a normal physical examination. Which finding establishes congenital infection?",
+   "options": [
+    "Positive Toxoplasma IgG in the newborn at birth",
+    "A normal newborn examination, which excludes infection",
+    "Positive IgM in the newborn on the first day of life",
+    "Negative IgG in the newborn at birth, which excludes infection",
+    "Positive IgM in the newborn after the first week of life"
+   ],
+   "answer": 4,
+   "explain": "An increase in IgM beyond the first week of life (which excludes placental leak) indicates congenital infection; persistence of IgG also supports it. (A: IgG at birth may be maternal; persistence over time is required.) (B: Up to 25% of infected newborns have normal routine examinations.) (C: IgM in the first week may reflect placental leak.) (D: Up to 25% of infected newborns may be seronegative.) Source: Ch 0235, Diagnosis — Congenital Infection"
+  },
+  {
+   "q": "A 28-year-old pregnant woman who is Toxoplasma-seronegative owns an indoor cat. What is the most appropriate advice about the cat?",
+   "options": [
+    "Have a nonpregnant person change the litter box daily",
+    "Give the cat away for the rest of the pregnancy",
+    "Have the cat tested for toxoplasmosis",
+    "Change the litter box weekly rather than daily",
+    "Feed the cat a raw-meat diet"
+   ],
+   "answer": 0,
+   "explain": "The litter box should be changed daily, preferably by a nonpregnant, HIV-negative person; freshly excreted oocysts have not sporulated and are not yet infectious. (B: Patients need not be advised to part with their cats.) (C: Testing the cat for toxoplasmosis is not needed.) (D: Weekly changes allow oocysts to sporulate and become infectious.) (E: Cats should be fed commercial or well-cooked food, not raw or undercooked meat.) Source: Ch 0235, Prevention"
+  },
+  {
+   "q": "A heart transplant program is reviewing the risk of transmitted toxoplasmosis. Which donor–recipient pairing carries the highest risk of Toxoplasma transmission with the organ?",
+   "options": [
+    "Seronegative donor to seronegative recipient",
+    "Seronegative donor to seropositive recipient",
+    "Seropositive donor to seropositive recipient",
+    "Seropositive donor to seronegative recipient",
+    "The risk is the same regardless of serostatus"
+   ],
+   "answer": 3,
+   "explain": "T. gondii can be transmitted from a seropositive donor to a seronegative recipient in a transplanted heart, heart–lung, kidney, liver or pancreas. (A: A seronegative donor carries no latent cysts to transmit.) (B: A seronegative donor carries no latent cysts; the seropositive recipient is at risk of reactivation rather than donor transmission.) (C: Organ transmission is described from a seropositive donor to a seronegative recipient; a seropositive recipient's risk is reactivation of their own latent infection.) (E: Risk depends on donor and recipient serostatus, which is why both are screened before transplant.) Source: Ch 0235, Etiology — Transmission via Blood or Organs"
+  },
+  {
+   "q": "A 35-year-old man with AIDS has completed 6 weeks of pyrimethamine, sulfadiazine and leucovorin for toxoplasmic encephalitis and is clinically well. He has just started ART, and his CD4+ count is 90/μL. What is the most appropriate next step?",
+   "options": [
+    "Stop all anti-Toxoplasma therapy now that treatment is complete",
+    "Continue pyrimethamine plus sulfadiazine plus leucovorin as maintenance until CD4+ >200/μL for at least 6 months on ART",
+    "TMP-SMX only until the CD4+ count exceeds 100/μL for 3 months",
+    "Continue maintenance therapy until Toxoplasma IgG becomes negative",
+    "Switch to azithromycin alone"
+   ],
+   "answer": 1,
+   "explain": "After initial therapy, maintenance (secondary prophylaxis) with pyrimethamine-sulfadiazine-leucovorin continues until immune reconstitution; it can be stopped when the CD4+ count is >200/μL for at least 6 months on ART and the patient is asymptomatic. (A: Patients who complete initial therapy need indefinite maintenance until immune reconstitution.) (C: The criteria for stopping secondary prophylaxis are CD4+ >200/μL for at least 6 months, not >100/μL for 3 months.) (D: IgG persists for life and does not guide maintenance.) (E: Azithromycin monotherapy is probably insufficient even as primary prophylaxis.) Source: Ch 0235, Treatment — Discontinuing Secondary Prophylaxis"
+  }
+ ]
+},
+{
  "id": "harrison-ch0247-electrocardiography",
  "name": "Electrocardiography (Harrison Ch 247)",
  "blurb": "Step 2 CK review of Harrison's 22e Chapter 247: Electrocardiography.",
@@ -54125,6 +56297,762 @@ const HARRISON_TOPICS = [
    ],
    "answer": 4,
    "explain": "Intracranial bleeds, particularly subarachnoid hemorrhage, can cause marked QT prolongation with deep, wide T-wave inversions (the \"CVA T-wave\" pattern). (A: STEMI causes ST elevation in a coronary distribution.) (B: Hyperkalemia causes peaked T waves.) (C: Pericarditis causes diffuse ST elevation.) (D: Digoxin shortens the QT.) Source: Ch 0247, Metabolic Factors and Drug Effects; Fig 247-15"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0248-noninvasive-cardiac-imaging-echocardiography-nuclear-cardiology-and-mr-ct-imaging",
+ "name": "Noninvasive Cardiac Imaging: Echocardiography, Nuclear Cardiology, and MR/CT Imaging (Harrison Ch 248)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 248: Noninvasive Cardiac Imaging: Echocardiography, Nuclear Cardiology, and MR/CT Imaging.",
+ "chapter": "Cardiology",
+ "flashcards": [
+  {
+   "front": "First-line imaging test for cardiac structure, function, valves and pericardium?",
+   "back": "Transthoracic echocardiography"
+  },
+  {
+   "front": "TEE is the test of choice for…?",
+   "back": "Small lesions: vegetations (esp. prosthetic valves), LA appendage thrombus, congenital defects"
+  },
+  {
+   "front": "Best test to detect a PFO after cryptogenic stroke?",
+   "back": "Agitated saline bubble study with Valsalva or sniff (color Doppler usually misses it)"
+  },
+  {
+   "front": "Hallmark of ischemia on stress echo?",
+   "back": "New regional wall motion abnormality / reduced systolic wall thickening"
+  },
+  {
+   "front": "What lowers stress echo specificity?",
+   "back": "Wall motion abnormality already present at rest"
+  },
+  {
+   "front": "First imaging test for suspected endocarditis with a mechanical valve?",
+   "back": "Transesophageal echo"
+  },
+  {
+   "front": "Effect of submaximal exercise on stress test?",
+   "back": "Lowers sensitivity"
+  },
+  {
+   "front": "Most common pharmacologic stress agents for perfusion imaging?",
+   "back": "Vasodilators: adenosine, dipyridamole, regadenoson"
+  },
+  {
+   "front": "When use dobutamine instead of a vasodilator?",
+   "back": "Chronic lung disease (vasodilator contraindicated); usual agent for stress echo"
+  },
+  {
+   "front": "Reversible vs fixed perfusion defect?",
+   "back": "Reversible = ischemia; fixed = prior infarction (scar)"
+  },
+  {
+   "front": "Annual event rate after normal SPECT or PET?",
+   "back": "<1% major adverse cardiac events per year"
+  },
+  {
+   "front": "Normal Tc-99m rest scan injected during chest pain means?",
+   "back": "Ischemia effectively excluded (high NPV)"
+  },
+  {
+   "front": "Key SPECT limitation in multivessel disease?",
+   "back": "Shows only most severe stenosis; misses balanced ischemia"
+  },
+  {
+   "front": "PET advantage that unmasks balanced ischemia?",
+   "back": "Absolute blood flow and coronary flow reserve (normal >2.0)"
+  },
+  {
+   "front": "Myocardial viability on PET: mismatch vs match?",
+   "back": "Mismatch (↓ perfusion, preserved FDG) = viable; match = scar"
+  },
+  {
+   "front": "Bone tracer (Tc-99m PYP) uptake in heart indicates?",
+   "back": "Transthyretin (ATTR) cardiac amyloidosis (vs AL)"
+  },
+  {
+   "front": "FDG-PET cardiac uses?",
+   "back": "Viability, sarcoidosis/inflammation, device/graft/prosthetic valve infection"
+  },
+  {
+   "front": "Agatston calcium score categories?",
+   "back": "0–10 minimal; 10–100 mild; 100–400 moderate; >400 severe"
+  },
+  {
+   "front": "Does a calcium score of 0 exclude obstructive CAD in a symptomatic patient?",
+   "back": "No: young patients can have noncalcified plaque"
+  },
+  {
+   "front": "Definition of chemotherapy cardiotoxicity?",
+   "back": "LVEF drop >5% to <55% with HF symptoms, or >10% to <55% if asymptomatic"
+  },
+  {
+   "front": "Coronary CTA sensitivity and key strength?",
+   "back": "~99%; normal CTA excludes obstructive CAD (high NPV)"
+  },
+  {
+   "front": "When does coronary CTA specificity fall?",
+   "back": "Heavy calcium (score >400): blooming artifact"
+  },
+  {
+   "front": "Main limitation of coronary CTA?",
+   "back": "Cannot show which plaque is flow-limiting; abnormal result often needs stress test"
+  },
+  {
+   "front": "CTA in prior stents or CABG?",
+   "back": "Poor for stents (<3 mm) and calcified native vessels; go to invasive angiography if anatomy needed"
+  },
+  {
+   "front": "Does normal pericardial thickness exclude constriction?",
+   "back": "No: ~1 in 5 with severe constriction have no thickening"
+  },
+  {
+   "front": "Best noninvasive test for RV size and function?",
+   "back": "Cardiac MRI"
+  },
+  {
+   "front": "LGE in a coronary distribution starting subendocardially?",
+   "back": "Myocardial infarction (nearly pathognomonic)"
+  },
+  {
+   "front": "LGE epicardial/mid-wall, patchy, sparing endocardium?",
+   "back": "Myocarditis"
+  },
+  {
+   "front": "CMR in cardiac amyloidosis?",
+   "back": "Diffuse circumferential subendocardial LGE incl. atria; dark blood pool"
+  },
+  {
+   "front": "CMR sequence for myocardial iron overload?",
+   "back": "T2* imaging"
+  },
+  {
+   "front": "Normal and low-normal LVEF?",
+   "back": "≥55% normal; 50–55% low-normal"
+  },
+  {
+   "front": "Concentric LVH causes?",
+   "back": "Aortic stenosis, hypertension (pressure overload)"
+  },
+  {
+   "front": "Echo index of LV filling pressure?",
+   "back": "E/e′"
+  },
+  {
+   "front": "Mitral deceleration time <150 ms means?",
+   "back": "Restrictive filling, severe diastolic dysfunction"
+  },
+  {
+   "front": "McConnell sign?",
+   "back": "Mid RV free wall dyskinesis with preserved apex and base: highly specific for acute PE"
+  },
+  {
+   "front": "RV dilatation without lung disease — suspect?",
+   "back": "Intracardiac shunt (ASD or VSD)"
+  },
+  {
+   "front": "Gadolinium: who is at risk of nephrogenic systemic fibrosis?",
+   "back": "Older linear (group I) agents with eGFR <30 or dialysis; macrocyclic agents are safe"
+  },
+  {
+   "front": "Patients at highest risk of iodinated contrast nephropathy?",
+   "back": "GFR <60, especially older diabetics: screen and hydrate"
+  },
+  {
+   "front": "Who should have exercise ECG (no imaging) first for suspected CAD?",
+   "back": "Can exercise and has a normal or near-normal resting ECG"
+  },
+  {
+   "front": "Who needs stress imaging rather than plain ETT?",
+   "back": "Can't exercise adequately or abnormal resting ECG (LBBB, LVH with strain)"
+  },
+  {
+   "front": "Low-risk atypical chest pain: best anatomic test?",
+   "back": "Coronary CTA: normal result ends further testing"
+  },
+  {
+   "front": "ISCHEMIA trial message?",
+   "back": "Medical therapy ≈ early invasive even with moderate–severe ischemia"
+  },
+  {
+   "front": "Coronary CTA in ED vs usual care?",
+   "back": "Shorter stay; more catheterizations and revascularizations"
+  },
+  {
+   "front": "Aortic stenosis: valve area for severe and critical?",
+   "back": "<1.0 cm² severe; <0.6 cm² critical"
+  },
+  {
+   "front": "AS peak velocity/gradient for at least moderate disease?",
+   "back": "≥3 m/s (~36 mmHg), often >4 m/s (~64 mmHg)"
+  },
+  {
+   "front": "Low-flow, low-gradient AS with LV dysfunction — next test?",
+   "back": "Dobutamine echocardiography"
+  },
+  {
+   "front": "Aortic regurgitation: echo thresholds favoring surgery?",
+   "back": "LV end-systolic diameter >5.5 cm or EF below normal"
+  },
+  {
+   "front": "Why EF 55% is worrisome in severe MR?",
+   "back": "Regurgitant volume inflates EF; may hide systolic dysfunction"
+  },
+  {
+   "front": "New severe systolic murmur after MI — test and causes?",
+   "back": "Echo: papillary muscle rupture (severe MR) or VSD"
+  },
+  {
+   "front": "Echo signs of tamponade?",
+   "back": "RV free-wall diastolic collapse; respiratory variation of Doppler inflow"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 68-year-old man has 2 months of exertional chest pressure relieved by rest. He has hypertension and walks several miles daily. His resting ECG shows left bundle branch block. He has no known coronary artery disease. Which initial test is most appropriate?",
+   "options": [
+    "Exercise ECG treadmill test without imaging",
+    "Coronary artery calcium score",
+    "Exercise stress imaging (stress echocardiography or myocardial perfusion imaging)",
+    "No testing, since symptoms are stable",
+    "Direct referral for invasive coronary angiography"
+   ],
+   "answer": 2,
+   "explain": "An imaging strategy is the recommended first step for patients with an abnormal resting ECG such as left bundle branch block. (A: Exercise ECG alone is suited to patients with a normal or near-normal resting ECG who can exercise.) (B: Calcium scores are not specific for obstructive CAD and should not be the basis for referral decisions.) (D: Symptomatic patients without known CAD have a class I recommendation for stress imaging or coronary CTA.) (E: Direct referral to invasive angiography is the anatomic route preferred in patients with prior revascularization, not the first step here.) Source: Ch 0248, Coronary Artery Disease — Selecting a Testing Strategy"
+  },
+  {
+   "q": "A 66-year-old woman with severe chronic obstructive pulmonary disease and audible wheezing needs evaluation for suspected coronary artery disease. She cannot walk more than a few steps because of dyspnea. Which stress test is most appropriate?",
+   "options": [
+    "Dobutamine stress echocardiography",
+    "Adenosine SPECT myocardial perfusion imaging",
+    "Regadenoson rubidium-82 PET",
+    "Treadmill exercise ECG",
+    "Dipyridamole SPECT myocardial perfusion imaging"
+   ],
+   "answer": 0,
+   "explain": "Dobutamine is used as an alternative to vasodilator stress in patients with chronic pulmonary disease, in whom vasodilators may be contraindicated, and is the usual pharmacologic agent for stress echocardiography. (B: Adenosine is a coronary vasodilator, which may be contraindicated in chronic pulmonary disease.) (C: Regadenoson is also a vasodilator.) (D: She cannot exercise; submaximal effort lowers test sensitivity.) (E: Dipyridamole is a vasodilator.) Source: Ch 0248, Radionuclide Imaging — Protocols for Stress Myocardial Perfusion Imaging"
+  },
+  {
+   "q": "A 38-year-old woman with no cardiac risk factors has intermittent atypical chest discomfort and a low pretest probability of coronary artery disease. Coronary CT angiography shows normal coronary arteries with no plaque. What is the most appropriate next step regarding coronary artery disease?",
+   "options": [
+    "Stress SPECT myocardial perfusion imaging to confirm the result",
+    "Invasive coronary angiography",
+    "Coronary artery calcium scoring",
+    "No further testing for obstructive coronary artery disease",
+    "Repeat coronary CT angiography in 1 year"
+   ],
+   "answer": 3,
+   "explain": "With its very high negative predictive value, a normal coronary CTA effectively excludes obstructive CAD and abolishes the need for further investigation, especially in low-risk patients with atypical chest pain. (A: A normal CTA makes confirmatory stress testing unnecessary.) (B: There is no obstructive disease to evaluate invasively.) (C: The CTA already shows no plaque; calcium scoring adds nothing.) (E: \"Routine\" follow-up scans in asymptomatic individuals should be avoided.) Source: Ch 0248, Cardiac CT; Selecting a Testing Strategy"
+  },
+  {
+   "q": "An 82-year-old woman with diabetes has exertional chest pain. Stress SPECT imaging shows only a small reversible lateral defect. Invasive angiography later shows severe left main and circumflex stenoses. Which test would have been most likely to reveal the full extent of myocardium at risk?",
+   "options": [
+    "Repeat SPECT using thallium-201",
+    "PET perfusion imaging with quantitative myocardial blood flow and coronary flow reserve",
+    "Coronary artery calcium score",
+    "Resting transthoracic echocardiography",
+    "Exercise ECG treadmill test"
+   ],
+   "answer": 1,
+   "explain": "SPECT often uncovers only the territory of the most severe stenosis and underestimates multivessel disease. PET measurement of myocardial blood flow and coronary flow reserve uncovers balanced or diffuse ischemia. (A: Thallium-201 is rarely used now because of higher radiation and does not provide absolute flow.) (C: The calcium score measures anatomic atherosclerosis, not ischemia, and is not specific for obstructive CAD.) (D: Ischemia is shown by new wall motion abnormalities during stress, not on a resting study.) (E: Submaximal exercise lowers sensitivity; exercise ECG does not quantify ischemic territory.) Source: Ch 0248, Stress Radionuclide Imaging"
+  },
+  {
+   "q": "A 61-year-old man with ischemic cardiomyopathy and a large anterior infarct is being considered for revascularization. Rubidium-82 PET shows a large, severe anterior perfusion defect. FDG-PET shows preserved glucose uptake in the same region. How should the anterior wall be interpreted?",
+   "options": [
+    "Nonviable transmural scar",
+    "Normal myocardium with an imaging artifact",
+    "Myocardial iron overload",
+    "Constrictive pericardial physiology",
+    "Viable myocardium (perfusion–metabolism mismatch)"
+   ],
+   "answer": 4,
+   "explain": "Reduced perfusion with preserved FDG uptake (perfusion–metabolism mismatch) indicates viable myocardium. (A: Concordant reduction in perfusion and metabolism (a match) indicates nonviable scar.) (B: The perfusion defect is large and severe, not an artifact of normal myocardium.) (C: Iron overload is assessed with T2* CMR, not FDG-PET.) (D: Constriction is a pericardial disorder assessed by echo Doppler, CT and CMR.) Source: Ch 0248, Myocardial Infarction and Heart Failure (Fig. 248-26)"
+  },
+  {
+   "q": "A 22-year-old woman has acute chest pain and an elevated troponin after a viral illness. Invasive angiography shows normal coronary arteries. Cardiac MRI shows multiple patchy foci of late gadolinium enhancement in the epicardial and mid-wall layers of the lateral wall, sparing the endocardium. What is the most likely diagnosis?",
+   "options": [
+    "Acute myocarditis",
+    "Acute myocardial infarction",
+    "Cardiac amyloidosis",
+    "Hypertrophic cardiomyopathy",
+    "Iron-overload cardiomyopathy"
+   ],
+   "answer": 0,
+   "explain": "Epicardial and mid-wall LGE that spares the endocardium, in a noncoronary pattern, distinguishes myocarditis from infarction. (B: Infarction LGE starts in the subendocardium and follows a coronary territory.) (C: Amyloidosis shows diffuse circumferential subendocardial LGE, including the atria.) (D: Hypertrophic cardiomyopathy shows intense LGE in markedly hypertrophied segments.) (E: Iron overload is identified by T2* imaging of myocardial iron.) Source: Ch 0248, Myocardial Infarction and Heart Failure (Figs. 248-16, 248-27)"
+  },
+  {
+   "q": "A 71-year-old man has heart failure with preserved ejection fraction, atrial fibrillation and prior bilateral carpal tunnel surgery. Echocardiography shows increased left ventricular wall thickness, and strain imaging shows reduced basal strain with apical sparing. Which test best identifies transthyretin cardiac amyloidosis noninvasively?",
+   "options": [
+    "FDG-PET",
+    "Coronary CT angiography",
+    "Technetium-99m pyrophosphate bone scintigraphy",
+    "Iodine-123 MIBG imaging",
+    "Rubidium-82 PET perfusion imaging"
+   ],
+   "answer": 2,
+   "explain": "Bone-seeking technetium-99m tracers such as pyrophosphate diagnose transthyretin cardiac amyloidosis with high accuracy: ATTR shows intense uptake compared with AL amyloidosis. (A: FDG-PET is used for viability, inflammation such as sarcoidosis, and infection.) (B: Coronary CTA assesses coronary anatomy.) (D: MIBG images cardiac sympathetic innervation.) (E: Rubidium-82 PET assesses myocardial perfusion.) Source: Ch 0248, Radiopharmaceuticals (Table 248-1); Role of Imaging in New-Onset Heart Failure"
+  },
+  {
+   "q": "A 49-year-old woman receiving cancer chemotherapy has no cardiac symptoms. Her baseline LVEF was 62%. A surveillance echocardiogram now shows an LVEF of 50%. How should this be classified?",
+   "options": [
+    "Not cardiotoxicity, because heart failure symptoms are required",
+    "Not cardiotoxicity, because an LVEF of 50% is still normal",
+    "Cardiotoxicity only if the LVEF falls below 40%",
+    "Cardiotoxicity, because LVEF fell more than 10% to below 55%",
+    "Cannot be classified until cardiac MRI is performed"
+   ],
+   "answer": 3,
+   "explain": "Cardiotoxicity is a >10% drop in LVEF to <55% in an asymptomatic patient (or >5% to <55% with heart failure symptoms). A fall from 62% to 50% meets the definition. (A: Symptoms are not required when the drop exceeds 10% to below 55%.) (B: The definition uses an absolute threshold of <55%, not the 50% low-normal boundary.) (C: No 40% threshold is part of the definition.) (E: Echocardiography now plays a major role in diagnosing and monitoring cardiotoxicity.) Source: Ch 0248, Assessing Cardiac Function in Patients Undergoing Cancer Treatment"
+  },
+  {
+   "q": "A 76-year-old man has exertional dyspnea. Echocardiography shows a heavily calcified aortic valve with a calculated valve area of 0.8 cm², a low transvalvular gradient and an LVEF of 30%. Which test best distinguishes true severe aortic stenosis from a valve that is behaving stenotic because of low flow?",
+   "options": [
+    "None; refer for valve replacement based on the valve area alone",
+    "Dobutamine stress echocardiography",
+    "Coronary artery calcium scoring",
+    "FDG-PET",
+    "Repeat transthoracic echocardiography in 12 months"
+   ],
+   "answer": 1,
+   "explain": "In low-flow, low-gradient aortic stenosis, provocative testing such as dobutamine echocardiography shows whether the valve can open further or is truly stenotic. (A: Valve areas or gradients alone should not determine surgery, and gradients are underestimated with severe LV dysfunction.) (C: Calcium scoring evaluates coronary atherosclerosis, not valve stenosis.) (D: FDG-PET evaluates viability, inflammation and infection.) (E: Waiting does not answer whether the valve can open further; provocative testing is what makes that distinction.) Source: Ch 0248, Valvular Heart Disease — Assessment of Aortic Stenosis"
+  },
+  {
+   "q": "A 64-year-old man is hospitalized with an anterior myocardial infarction treated with reperfusion. On day 4 he develops hypotension and a new loud holosystolic murmur. Which imaging test is most appropriate first?",
+   "options": [
+    "Transthoracic echocardiography",
+    "Cardiac MRI with late gadolinium enhancement",
+    "Stress SPECT myocardial perfusion imaging",
+    "Coronary CT angiography",
+    "FDG-PET"
+   ],
+   "answer": 0,
+   "explain": "Echocardiography is the best method for suspected mechanical complications after MI. A new severe systolic murmur suggests severe mitral regurgitation from papillary muscle dysfunction/rupture or a ventricular septal defect. (B: CMR LGE is best for the presence and extent of infarct, not for urgent mechanical complications.) (C: Stress perfusion imaging assesses ischemia, not mechanical complications.) (D: Coronary CTA assesses coronary anatomy, not valve or septal rupture.) (E: FDG-PET assesses viability and inflammation.) Source: Ch 0248, Myocardial Infarction and Heart Failure — Role of Imaging after Myocardial Infarction"
+  },
+  {
+   "q": "A 58-year-old woman with metastatic lung cancer has dyspnea, hypotension and pulsus paradoxus. Echocardiography shows a circumferential pericardial effusion. Which echocardiographic finding most supports tamponade physiology?",
+   "options": [
+    "Concentric left ventricular hypertrophy",
+    "A thickened, calcified pericardium",
+    "Diastolic collapse of the right ventricular free wall",
+    "Mid right ventricular free-wall dyskinesis with preserved apex",
+    "Mitral deceleration time below 150 ms"
+   ],
+   "answer": 2,
+   "explain": "Diastolic collapse of the right ventricular free wall indicates pericardial pressure exceeding RV filling pressure, a key echo sign of tamponade. (A: Concentric hypertrophy reflects pressure overload such as aortic stenosis or hypertension.) (B: Pericardial thickening and calcification point to constriction.) (D: Mid RV free-wall dyskinesis with preserved apex and base is the McConnell sign of acute pulmonary embolism.) (E: A deceleration time <150 ms indicates restrictive LV filling.) Source: Ch 0248, Pericardial Disease"
+  },
+  {
+   "q": "A 44-year-old man has an ischemic stroke with no cause found after initial evaluation. Transthoracic echocardiography with color flow Doppler of the interatrial septum is normal. Which test is best to assess for a patent foramen ovale?",
+   "options": [
+    "Repeat transthoracic color flow Doppler",
+    "Cardiac MRI with late gadolinium enhancement",
+    "Coronary CT angiography",
+    "Technetium-99m sestamibi SPECT",
+    "Agitated saline (bubble) study with Valsalva or sniff maneuver"
+   ],
+   "answer": 4,
+   "explain": "Because the PFO flap is closed for much of the cardiac cycle, color Doppler usually misses it. Agitated saline with maneuvers that raise right atrial pressure (Valsalva or sniff) is the best test. (A: Color flow Doppler will usually not reveal a PFO.) (B: LGE detects infarction, fibrosis and infiltration, not interatrial shunts.) (C: Coronary CTA evaluates coronary arteries.) (D: Sestamibi SPECT evaluates myocardial perfusion.) Source: Ch 0248, Evaluation of Common Congenital Abnormalities in the Adult"
+  },
+  {
+   "q": "A 59-year-old man on hemodialysis needs cardiac MRI to evaluate a new cardiomyopathy. Which approach to contrast is most appropriate?",
+   "options": [
+    "Avoid gadolinium entirely; CMR is contraindicated",
+    "Use an older linear (group I) gadolinium agent",
+    "Perform the study with iodinated contrast instead",
+    "Use a macrocyclic (group II) gadolinium agent",
+    "Switch to coronary CT angiography because iodinated contrast is safer in kidney disease"
+   ],
+   "answer": 3,
+   "explain": "Group II macrocyclic gadolinium agents have an excellent safety profile across chronic kidney disease and are considered safe in severe renal dysfunction or dialysis. (A: CMR is not contraindicated; group II agents are safe in dialysis patients.) (B: Group I linear agents in dialysis or eGFR <30 carry the risk of nephrogenic systemic fibrosis.) (C: CMR uses gadolinium-based agents, not iodinated contrast.) (E: The risk of contrast-induced nephropathy with iodinated contrast increases with GFR <60.) Source: Ch 0248, Contrast Agents"
+  },
+  {
+   "q": "A 70-year-old man with prior coronary artery bypass grafting and later stenting has recurrent exertional chest pain. His resting ECG shows old Q waves and ST-T abnormalities. Which test is preferred to evaluate him?",
+   "options": [
+    "Coronary CT angiography",
+    "Stress imaging (stress perfusion or stress echocardiography)",
+    "Exercise ECG treadmill test without imaging",
+    "Coronary artery calcium score",
+    "No testing; continue current therapy"
+   ],
+   "answer": 1,
+   "explain": "In symptomatic patients with established CAD, stress imaging is preferred: resting ECG abnormalities limit exercise ECG, and imaging localizes and quantifies ischemia to guide targeted revascularization. (A: Coronary CTA is limited after revascularization (stent blooming artifact, heavily calcified native vessels).) (C: Exercise ECG has several limitations after MI and CABG, including resting ECG abnormalities.) (D: The calcium score measures the anatomic extent of atherosclerosis; it cannot localize or quantify ischemia.) (E: He has recurrent symptoms that need evaluation.) Source: Ch 0248, Selecting a Testing Strategy in Patients with Known CAD"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0251-the-bradyarrhythmias-disorders-of-the-sinoatrial-node",
+ "name": "The Bradyarrhythmias: Disorders of the Sinoatrial Node (Harrison Ch 251)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 251: The Bradyarrhythmias: Disorders of the Sinoatrial Node.",
+ "chapter": "Cardiology",
+ "flashcards": [
+  {
+   "front": "Typical symptoms of sinus node dysfunction?",
+   "back": "Fatigue, exercise intolerance, dyspnea; syncope from slow rates or pauses"
+  },
+  {
+   "front": "Only reliable long-term therapy for irreversible symptomatic SND?",
+   "back": "Permanent pacemaker"
+  },
+  {
+   "front": "Location of the SA node?",
+   "back": "Sulcus terminalis at the right atrium–SVC junction (epicardial)"
+  },
+  {
+   "front": "Blood supply of the SA node?",
+   "back": "SA nodal artery: RCA in 55–60%, left circumflex in 40–45%"
+  },
+  {
+   "front": "Normal resting sinus rate?",
+   "back": "60–100 beats/min"
+  },
+  {
+   "front": "Dominant autonomic tone on the SA node at rest?",
+   "back": "Parasympathetic"
+  },
+  {
+   "front": "Intrinsic heart rate (autonomic blockade)?",
+   "back": "~100–110 beats/min; falls 5–6/min per decade"
+  },
+  {
+   "front": "Intrinsic heart rate formula and test?",
+   "back": "118.1 – (0.57 × age); IV propranolol plus atropine"
+  },
+  {
+   "front": "Currents of SA node phase 4 depolarization?",
+   "back": "If (funny current) plus T- and L-type calcium currents"
+  },
+  {
+   "front": "SA node phase 0 upstroke current?",
+   "back": "Calcium (fast sodium channels absent)"
+  },
+  {
+   "front": "Why the SA node is the normal pacemaker?",
+   "back": "Fastest phase 4 depolarization"
+  },
+  {
+   "front": "Key principle for deciding bradycardia is pathologic?",
+   "back": "Correlation of symptoms with slow rates or pauses"
+  },
+  {
+   "front": "Best tests to correlate symptoms with bradycardia?",
+   "back": "Holter/mobile telemetry, event or implantable monitors, wearables"
+  },
+  {
+   "front": "Why standard Bruce treadmill may miss chronotropic incompetence?",
+   "back": "Subtle submaximal rate problems show better with gradual protocols"
+  },
+  {
+   "front": "Medical reversible causes of sinus bradycardia?",
+   "back": "Hypothyroidism, sleep apnea, hypoxia, hypothermia, raised ICP, Lyme, myocarditis, vagal reflexes"
+  },
+  {
+   "front": "Common drugs causing sinus bradycardia?",
+   "back": "Beta blockers, nondihydropyridine CCBs, digoxin, antiarrhythmics (amiodarone, sotalol), ivabradine, clonidine"
+  },
+  {
+   "front": "Neuropsychiatric drugs causing sinus bradycardia?",
+   "back": "Donepezil, lithium, opioids, TCAs, SSRIs, phenothiazines, phenytoin"
+  },
+  {
+   "front": "Marked bradycardia and long pauses only during sleep — suspect?",
+   "back": "Sleep apnea (high vagal tone)"
+  },
+  {
+   "front": "Asymptomatic sleep-related bradycardia and pauses — pace?",
+   "back": "No; typically not an indication"
+  },
+  {
+   "front": "When to get a TTE in SND?",
+   "back": "Suspected structural heart disease"
+  },
+  {
+   "front": "Advanced imaging in SND is for…?",
+   "back": "Suspected amyloidosis, infiltrative cardiomyopathy, myocarditis"
+  },
+  {
+   "front": "Role of EP study in SND?",
+   "back": "Rarely used; abnormal SNRT/SACT alone is not a pacing indication; never for asymptomatic bradycardia"
+  },
+  {
+   "front": "Sinus arrest vs SA exit block?",
+   "back": "Arrest: no impulse formed; exit block: impulse fails to reach atrium"
+  },
+  {
+   "front": "ECG of SA Wenckebach (Mobitz I exit block)?",
+   "back": "Progressive P-P shortening before a pause; pause <2× last P-P"
+  },
+  {
+   "front": "ECG of Mobitz II SA exit block?",
+   "back": "Pause exactly twice the preceding P-P (or abrupt halving of rate)"
+  },
+  {
+   "front": "Does typing SA exit block by EPS change management?",
+   "back": "No"
+  },
+  {
+   "front": "Tachy-brady syndrome?",
+   "back": "Atrial tachyarrhythmia (usually AF) alternating with bradycardia or offset pauses"
+  },
+  {
+   "front": "Why tachy-brady syndrome often needs a pacemaker?",
+   "back": "Rate-control drugs for the tachycardia worsen the bradycardia"
+  },
+  {
+   "front": "Non-pacing option for tachy-brady pauses?",
+   "back": "Control the tachyarrhythmia (antiarrhythmics or catheter ablation)"
+  },
+  {
+   "front": "Chronotropic incompetence definition?",
+   "back": "Inability to raise heart rate to meet demand; e.g., <85% of (220 – age)"
+  },
+  {
+   "front": "How to detect CI missed on a stress test?",
+   "back": "Ambulatory heart rate monitoring with a symptom diary"
+  },
+  {
+   "front": "Most common age group for SND and why?",
+   "back": "Older adults; age-related SA node fibrosis and pacemaker cell loss"
+  },
+  {
+   "front": "Sinus bradycardia in which MI location?",
+   "back": "Inferior or posterior MI (RCA); usually transient"
+  },
+  {
+   "front": "Factors worsening bradycardia in inferior MI?",
+   "back": "Vagal tone (Bezold-Jarisch reflex), morphine, beta blockers"
+  },
+  {
+   "front": "Pacing in carotid sinus hypersensitivity?",
+   "back": "Helps recurrent syncope with predominant cardioinhibitory component"
+  },
+  {
+   "front": "First step in symptomatic SND management?",
+   "back": "Remove reversible causes (drugs, MI, electrolytes, hypothyroidism)"
+  },
+  {
+   "front": "Bradycardic drug is essential with no alternative?",
+   "back": "Permanent pacemaker is indicated (Class I)"
+  },
+  {
+   "front": "Normal resting rate after heart transplant?",
+   "back": "90–110 beats/min (denervated); lower rates may be CI"
+  },
+  {
+   "front": "SA nodal artery injury after cardiac surgery — rhythm and support?",
+   "back": "Sinus arrest with junctional rhythm; temporary pacing or beta-1 agonists"
+  },
+  {
+   "front": "Bradycardia after spinal cord injury: triggers and drug option?",
+   "back": "Suctioning, turning; theophylline/aminophylline (atropine mixed results)"
+  },
+  {
+   "front": "Temporary drug to raise rate when pacemaker must wait (e.g., infection)?",
+   "back": "Theophylline or terbutaline"
+  },
+  {
+   "front": "Uncertain symptom–bradycardia link — diagnostic trial?",
+   "back": "Oral theophylline (Class IIb)"
+  },
+  {
+   "front": "Heart rate below which pacing is mandatory?",
+   "back": "None established; athletes may rest <40/min"
+  },
+  {
+   "front": "Class I pacing indications in SND?",
+   "back": "Documented symptomatic bradycardia, essential drug-induced SND, symptomatic CI"
+  },
+  {
+   "front": "Class IIb pacing indication in SND?",
+   "back": "Mildly symptomatic with rate consistently <40/min"
+  },
+  {
+   "front": "Pacing not indicated in SND when…?",
+   "back": "Asymptomatic, or bradycardia from nonessential drugs"
+  },
+  {
+   "front": "Meaning of DDDR?",
+   "back": "Dual-chamber pacing and sensing, inhibited/triggered, rate responsive"
+  },
+  {
+   "front": "Pacemaker feature essential for CI?",
+   "back": "Rate response (R)"
+  },
+  {
+   "front": "Why most older SND patients get dual-chamber pacemakers?",
+   "back": "Sinus node fibrosis often accompanies AV node disease"
+  },
+  {
+   "front": "Twiddler's syndrome?",
+   "back": "Generator rotation winds leads → dislodgment, failure to sense or pace"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 72-year-old man reports months of fatigue and exertional dyspnea. His resting ECG shows sinus rhythm at 58 beats/min. He has no symptoms at the time of the ECG. Which test is most useful next to establish whether his symptoms are caused by bradycardia?",
+   "options": [
+    "Electrophysiology study with sinus node recovery time",
+    "Coronary angiography",
+    "Ambulatory ECG monitoring with a symptom diary",
+    "Repeat resting 12-lead ECG in 1 week",
+    "Cardiac MRI"
+   ],
+   "answer": 2,
+   "explain": "Correlating symptoms with heart rate is central to diagnosing SND; ambulatory monitoring (Holter, mobile telemetry) with a diary addresses the limits of the resting ECG. (A: EPS is rarely used for sinus node function; abnormal SNRT alone does not indicate pacing.) (B: Coronary angiography does not correlate symptoms with rhythm.) (D: A resting ECG often misses symptom correlation.) (E: Advanced imaging is for suspected infiltrative disease or myocarditis, not symptom correlation.) Source: Ch 0251, Diagnosis of SA Nodal Disease"
+  },
+  {
+   "q": "A 58-year-old obese man has a 7-day monitor for palpitations. It shows sinus rates of 35–40 beats/min and pauses of up to 4 seconds, all between 1 and 5 a.m. While awake his rates are 65–85 beats/min and he has no daytime symptoms. His wife reports loud snoring. What is the most appropriate next step?",
+   "options": [
+    "Evaluate for sleep apnea",
+    "Implant a dual-chamber pacemaker",
+    "Start oral theophylline",
+    "Electrophysiology study",
+    "Implant a single-chamber atrial pacemaker"
+   ],
+   "answer": 0,
+   "explain": "Marked bradycardia and long pauses during sleep should raise suspicion of sleep apnea, a common reversible cause. (B: Asymptomatic sleep-related bradycardia and pauses are typically not an indication for pacing.) (C: Theophylline is used only rarely, mainly as a diagnostic trial in symptomatic patients.) (D: There is no indication for EPS in asymptomatic sinus bradycardia.) (E: Pacing is not indicated for asymptomatic pauses from high vagal tone during sleep.) Source: Ch 0251, Diagnosis of SA Nodal Disease"
+  },
+  {
+   "q": "A 66-year-old woman has dizziness and fatigue with a heart rate of 42 beats/min. She takes metoprolol for hypertension, and her blood pressure is well controlled. She has no coronary disease, heart failure or arrhythmia history. What is the most appropriate initial management?",
+   "options": [
+    "Permanent dual-chamber pacemaker",
+    "Temporary transvenous pacing",
+    "Add oral theophylline",
+    "Stop or reduce metoprolol and reassess",
+    "Electrophysiology study"
+   ],
+   "answer": 3,
+   "explain": "Removing reversible causes is the initial strategy; if stopping or reducing the medication is an option, it should be tried first. (A: A pacemaker is indicated only if the bradycardic drug is essential with no alternative.) (B: Temporary pacing is not needed when a reversible cause can be removed.) (C: Drugs to raise heart rate are very rarely used.) (E: EPS is rarely used and does not address a reversible cause.) Source: Ch 0251, Treatment"
+  },
+  {
+   "q": "A 75-year-old man has paroxysmal atrial fibrillation with rapid rates. When AF terminates, monitoring records a 7-second pause with presyncope. Rate control with beta blockers has made his slow rates and pauses worse. Which statement best describes his condition and management?",
+   "options": [
+    "Neurally mediated syncope; pacing is not helpful",
+    "Tachy-brady syndrome; pacemaker implantation is often considered",
+    "Mobitz II SA exit block; electrophysiology study is required first",
+    "Chronotropic incompetence; a rate-responsive device alone is needed",
+    "Physiologic high vagal tone; no treatment is needed"
+   ],
+   "answer": 1,
+   "explain": "Tachy-brady syndrome combines rapid rates (most often AF) with bradycardia or offset pauses; rate-control drugs worsen the bradycardia, so a pacemaker is often considered. (A: The pause follows AF termination, the pattern of tachy-brady syndrome.) (C: Mobitz II SA block shows a pause exactly twice the P-P interval, not a post-AF pause.) (D: CI is failure to raise heart rate with demand, not post-tachycardia pauses.) (E: Symptomatic pauses with presyncope are not physiologic vagal tone.) Source: Ch 0251, SA Nodal Dysfunction Subtypes"
+  },
+  {
+   "q": "A 64-year-old man has an ECG with sinus rhythm at a regular P-P interval of 1000 ms. A P wave is suddenly missing, and the pause measures exactly 2000 ms before sinus rhythm resumes at the same rate. What is the most likely mechanism?",
+   "options": [
+    "Sinus arrest from failure of impulse formation",
+    "Mobitz I (Wenckebach) SA exit block",
+    "Atrial fibrillation with offset pause",
+    "Junctional escape rhythm",
+    "Mobitz II SA exit block"
+   ],
+   "answer": 4,
+   "explain": "In Mobitz II SA exit block the pause is exactly twice the preceding P-P interval. (A: Sinus arrest is failure of impulse formation; the text distinguishes it from exit block, whose doubled interval reflects a blocked impulse.) (B: Mobitz I shows progressive P-P shortening and a pause less than twice the last cycle.) (C: There is no atrial fibrillation before the pause.) (D: Sinus rhythm resumes at the same rate; no junctional rhythm is described.) Source: Ch 0251, Sinus Node Exit Block"
+  },
+  {
+   "q": "A 70-year-old woman has 3 weeks of fatigue. Her ECG shows grouped beating: the P-P intervals shorten progressively and are followed by a pause that is less than twice the last P-P interval. What is the most likely diagnosis?",
+   "options": [
+    "Mobitz I (Wenckebach) SA exit block",
+    "Mobitz II SA exit block",
+    "Complete SA exit block",
+    "Atrial flutter with variable block",
+    "Sinus arrhythmia from normal respiration"
+   ],
+   "answer": 0,
+   "explain": "SA Wenckebach shows progressive shortening of P-P intervals before a pause shorter than twice the last cycle, with grouped beating. (B: Mobitz II gives a pause exactly twice the P-P interval.) (C: Complete SA block means no sinus impulses reach the atrium.) (D: The rhythm is described by P-P intervals of sinus origin, not flutter.) (E: The pattern of progressive shortening ending in a pause is that of SA Wenckebach.) Source: Ch 0251, Sinus Node Exit Block"
+  },
+  {
+   "q": "A 62-year-old man reports breathlessness and fatigue on exertion that limit daily activities. Echocardiography and resting ECG are normal. On treadmill testing his peak heart rate reaches only 60% of age-predicted maximum, and symptoms appear as his rate plateaus. What is the most appropriate treatment?",
+   "options": [
+    "Single-chamber ventricular pacemaker without rate response",
+    "Oral theophylline long term",
+    "Pacemaker with rate-responsive programming",
+    "Beta blocker to improve exercise tolerance",
+    "No treatment, since resting heart rate is normal"
+   ],
+   "answer": 2,
+   "explain": "Symptomatic chronotropic incompetence is a Class I pacing indication, and rate response is essential for treating CI. (A: Without rate response the device cannot mimic the rise in heart rate with exertion.) (B: Theophylline is used rarely and only temporarily or diagnostically.) (D: Beta blockers slow the sinus node and are a reversible cause of SND.) (E: CI can be present despite a normal resting rate and causes severe exercise intolerance.) Source: Ch 0251, Chronotropic Incompetence; Permanent Pacemaker Implantation"
+  },
+  {
+   "q": "A 59-year-old man presents with an acute inferior ST-elevation myocardial infarction from right coronary artery occlusion. Two hours after receiving morphine, his heart rate is 44 beats/min with sinus bradycardia. Which statement about this bradycardia is most accurate?",
+   "options": [
+    "It indicates permanent SA node infarction requiring a pacemaker",
+    "It is caused by left anterior descending artery occlusion",
+    "It is unrelated to morphine or vagal tone",
+    "It is usually transient, and vagal tone and morphine can worsen it",
+    "It is best treated with a beta blocker"
+   ],
+   "answer": 3,
+   "explain": "Sinus bradycardia is common in inferior/posterior MI, usually involves the right coronary artery, is most often transient, and is worsened by vagal tone (Bezold-Jarisch reflex) and drugs such as morphine and beta blockers. (A: Even with infarction, the effect on SA node function is most often transient.) (B: SA nodal ischemia typically involves the right coronary artery.) (C: Morphine and vagal tone are named as aggravating factors.) (E: Beta blockers can exacerbate the bradycardia.) Source: Ch 0251, SA Nodal Ischemia and Infarction"
+  },
+  {
+   "q": "A 34-year-old man had a heart transplant 2 months ago. He feels well and has a resting heart rate of 68 beats/min with sinus rhythm. He reports fatigue with exertion. How should his heart rate be interpreted?",
+   "options": [
+    "Normal, since 68 beats/min is within 60–100",
+    "Possibly chronotropic incompetence, since denervated hearts normally rest at 90–110 beats/min",
+    "Sinus tachycardia from denervation",
+    "Excess parasympathetic tone on the donor heart",
+    "Evidence of Mobitz II SA exit block"
+   ],
+   "answer": 1,
+   "explain": "After heart transplant, the denervated heart normally rests at 90–110 beats/min, so a rate normal in others may represent CI. (A: The usual 60–100 range does not apply to a denervated heart.) (C: A rate of 68 is not tachycardia.) (D: The transplanted heart is denervated, so it lacks parasympathetic control.) (E: No pause or doubled P-P interval is described.) Source: Ch 0251, Treatment (heart transplantation)"
+  },
+  {
+   "q": "A 28-year-old woman with a C5 spinal cord injury in the ICU has repeated episodes of sinus bradycardia and pauses during tracheal suctioning and turning. Atropine has given only partial benefit. Which drug can sometimes be effective by blocking adenosine?",
+   "options": [
+    "Theophylline or aminophylline",
+    "Metoprolol",
+    "Digoxin",
+    "Ivabradine",
+    "Diltiazem"
+   ],
+   "answer": 0,
+   "explain": "In spinal cord injury bradycardia, adenosine blockade with theophylline or aminophylline can sometimes succeed; atropine and inotropes have mixed success. (B: Beta blockers cause sinus bradycardia.) (C: Digoxin is a common cause of bradycardia.) (D: Ivabradine is listed among drugs causing SND.) (E: Nondihydropyridine calcium channel blockers cause sinus bradycardia.) Source: Ch 0251, Treatment (spinal cord injury)"
+  },
+  {
+   "q": "A 68-year-old woman has symptomatic sinus bradycardia at 38 beats/min. She has heart failure with reduced ejection fraction and requires a beta blocker, and her cardiologist considers it essential with no reasonable alternative. Reversible causes have been excluded. What is the most appropriate management?",
+   "options": [
+    "Stop the beta blocker permanently",
+    "Start oral terbutaline long term",
+    "Electrophysiology study to measure SA conduction time",
+    "Observation, since drug-induced bradycardia is never an indication for pacing",
+    "Permanent pacemaker"
+   ],
+   "answer": 4,
+   "explain": "Symptomatic SND from essential long-term drug therapy with no alternative is a Class I pacing indication. (A: The drug is essential, so stopping it is not the chosen option.) (B: Drugs to raise heart rate are used only temporarily, e.g., when pacing must be delayed.) (C: Abnormal SACT alone is not an indication for pacing, and EPS adds nothing here.) (D: Pacing is not indicated only when bradycardia is from nonessential drugs.) Source: Ch 0251, Permanent Pacemaker Implantation"
+  },
+  {
+   "q": "A 26-year-old competitive cyclist has a resting heart rate of 38 beats/min on a preparticipation ECG. He has no symptoms and exercises without limitation. What is the most appropriate management?",
+   "options": [
+    "Permanent pacemaker, since his rate is below 40 beats/min",
+    "Electrophysiology study",
+    "Reassurance; no pacing is indicated",
+    "Oral theophylline",
+    "Single-chamber atrial pacemaker"
+   ],
+   "answer": 2,
+   "explain": "There is no heart rate below which pacing is required; athletes can rest below 40 beats/min, and asymptomatic sinus bradycardia does not warrant pacing. (A: No heart rate cutoff alone indicates pacing.) (B: There is no indication for EPS in asymptomatic sinus bradycardia.) (D: Drugs to raise heart rate are not used in asymptomatic bradycardia.) (E: Pacing is not indicated without symptoms.) Source: Ch 0251, Permanent Pacemaker Implantation"
+  },
+  {
+   "q": "A 79-year-old woman with symptomatic sinus node dysfunction is scheduled for a permanent pacemaker. Her current AV conduction is normal. Why do most older patients with SND receive a dual-chamber device rather than an atrial-only device?",
+   "options": [
+    "Atrial leads cannot be placed transvenously",
+    "Leadless pacemakers cannot be placed in the atrium",
+    "Dual-chamber devices have no lead complications",
+    "Sinus node fibrosis is often accompanied by AV node disease",
+    "Single-chamber atrial pacing worsens chronotropic incompetence"
+   ],
+   "answer": 3,
+   "explain": "Sinus node fibrosis is associated with AV node fibrosis, and many SND patients develop AV node disease, so older patients usually get a dual-chamber device with backup ventricular pacing. (A: Leads are routinely placed transvenously through the subclavian veins.) (B: Leadless pacemakers can be placed in the right atrium and right ventricle.) (C: Transvenous leads are the least reliable component of pacing systems.) (E: Atrial pacing is an option in younger patients with pure SND; it is not described as worsening CI.) Source: Ch 0251, Permanent Pacemaker Implantation"
+  },
+  {
+   "q": "A 74-year-old man had a pacemaker placed 6 months ago. He admits he often turns the device in its pocket. He now has dizziness, and device interrogation shows failure to pace and sense; chest radiograph shows leads coiled around the generator. What is this complication?",
+   "options": [
+    "Generator erosion through the skin",
+    "Twiddler's syndrome",
+    "Pocket hematoma",
+    "Phrenic nerve stimulation",
+    "Cardiac perforation"
+   ],
+   "answer": 1,
+   "explain": "Twiddler's syndrome is rotation of the generator in its pocket, winding the leads and causing dislodgment with failure to sense or pace. (A: Erosion is a chronic complication, but it does not wind the leads around the generator.) (C: A hematoma is an acute complication and does not coil leads.) (D: Phrenic nerve stimulation causes diaphragmatic stimulation, not lead coiling.) (E: Perforation is an acute implantation complication and does not explain coiled leads.) Source: Ch 0251, Complications Related to Pacemaker Implantation"
   }
  ]
 },
