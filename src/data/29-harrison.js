@@ -50115,6 +50115,1470 @@ const HARRISON_TOPICS = [
  ]
 },
 {
+ "id": "harrison-ch0202-parvovirus-infections",
+ "name": "Parvovirus Infections (Harrison Ch 202)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 202: Parvovirus Infections.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "Parvovirus B19 genome and envelope?",
+   "back": "Linear single-stranded DNA; nonenveloped"
+  },
+  {
+   "front": "Cell targeted by parvovirus B19?",
+   "back": "Erythroid progenitors in bone marrow"
+  },
+  {
+   "front": "Cellular receptor needed for B19 infection?",
+   "back": "Blood group P antigen (globoside); P-negative people are resistant"
+  },
+  {
+   "front": "Main route of B19 transmission?",
+   "back": "Respiratory, before rash or arthralgia appears"
+  },
+  {
+   "front": "Other B19 transmission route?",
+   "back": "Transfusion, especially pooled blood products"
+  },
+  {
+   "front": "Setting and season of fifth disease outbreaks?",
+   "back": "Schools and day care; winter and spring"
+  },
+  {
+   "front": "Household/school attack rate of B19?",
+   "back": "Approaches 50%"
+  },
+  {
+   "front": "B19 seroprevalence by age 15?",
+   "back": "~50% (up to 80% in elderly)"
+  },
+  {
+   "front": "Why patients with hemolysis or immunocompromise pose infection-control risk?",
+   "back": "Extremely high B19 viral loads → transmission to staff and family"
+  },
+  {
+   "front": "Effect of B19 on erythropoiesis?",
+   "back": "Cytotoxic arrest of red cell production (reticulocytopenia)"
+  },
+  {
+   "front": "B19 outcome with normal marrow?",
+   "back": "Transient arrest; minimal hemoglobin drop"
+  },
+  {
+   "front": "B19 outcome with increased erythropoiesis (hemolysis)?",
+   "back": "Transient aplastic crisis: severe anemia"
+  },
+  {
+   "front": "B19 outcome without neutralizing antibodies?",
+   "back": "Chronic anemia / pure red cell aplasia"
+  },
+  {
+   "front": "Mechanism of B19 rash and arthritis?",
+   "back": "Immune-mediated, 2–3 weeks after infection as IgM peaks"
+  },
+  {
+   "front": "Other names for erythema infectiosum?",
+   "back": "Fifth disease; slapped-cheek disease"
+  },
+  {
+   "front": "Classic fifth disease rash progression?",
+   "back": "Slapped-cheek facial rash, then lacy reticular rash on trunk and limbs"
+  },
+  {
+   "front": "Fifth disease rash recurring with exercise or sun — infectious? school?",
+   "back": "Not infectious; may attend school"
+  },
+  {
+   "front": "Typical adult B19 presentation?",
+   "back": "Symmetric arthralgia (no slapped cheek), ± macular rash"
+  },
+  {
+   "front": "B19 arthropathy: frequency and sex?",
+   "back": "~50% of adults; more common in women"
+  },
+  {
+   "front": "Joints in B19 polyarthropathy?",
+   "back": "Symmetric small joints of hands; sometimes wrists, knees, ankles"
+  },
+  {
+   "front": "Rheumatologic mimic of B19 arthropathy?",
+   "back": "Rheumatoid arthritis (RF often positive)"
+  },
+  {
+   "front": "B19 arthropathy course?",
+   "back": "Resolves in weeks; may recur for months"
+  },
+  {
+   "front": "Predominant cause of transient aplastic crisis?",
+   "back": "Parvovirus B19"
+  },
+  {
+   "front": "Patients at risk of B19 transient aplastic crisis?",
+   "back": "Sickle cell and other hemoglobinopathies, hereditary hemolysis, enzymopathies, AIHA"
+  },
+  {
+   "front": "Presentation of B19 aplastic crisis?",
+   "back": "Febrile, ill; severe acute anemia with low reticulocyte count"
+  },
+  {
+   "front": "Marrow hallmark of B19 infection?",
+   "back": "Giant pronormoblasts; absent erythroid precursors"
+  },
+  {
+   "front": "Sickle cell patient, acute anemia, reticulocytopenia — need marrow?",
+   "back": "No; diagnostic of B19 TAC without marrow"
+  },
+  {
+   "front": "Treatment of B19 transient aplastic crisis?",
+   "back": "Red cell transfusions (repeated)"
+  },
+  {
+   "front": "Immunity after B19 aplastic crisis?",
+   "back": "Lifelong"
+  },
+  {
+   "front": "Hosts at risk of chronic B19 pure red cell aplasia?",
+   "back": "AIDS, transplant, ALL/lymphoproliferative disease, congenital immunodeficiency"
+  },
+  {
+   "front": "Lab picture of B19 PRCA?",
+   "back": "Reticulocytopenic anemia, absent/low IgG, very high B19 DNA"
+  },
+  {
+   "front": "Why B19 PRCA is easy to miss?",
+   "back": "No rash or arthralgia (immune-mediated features absent)"
+  },
+  {
+   "front": "Treatment of chronic B19 anemia in immunocompromised?",
+   "back": "IVIG (repeated); pause chemotherapy if possible"
+  },
+  {
+   "front": "Is IVIG useful for fifth disease or B19 arthritis?",
+   "back": "No; immune-mediated and self-limited"
+  },
+  {
+   "front": "Fetal complication of maternal B19?",
+   "back": "Hydrops fetalis (nonimmune) and fetal loss"
+  },
+  {
+   "front": "Share of nonimmune hydrops caused by B19?",
+   "back": "10–20%"
+  },
+  {
+   "front": "Gestational window with highest B19 fetal risk?",
+   "back": "Maternal infection before week 20 (~9% excess fetal loss)"
+  },
+  {
+   "front": "Is B19 teratogenic?",
+   "back": "No"
+  },
+  {
+   "front": "Seronegative pregnant woman exposed to B19?",
+   "back": "Test for infection; if positive, monitor regularly through pregnancy"
+  },
+  {
+   "front": "Treatment of B19 fetal hydrops?",
+   "back": "Intrauterine red cell transfusion (selected cases)"
+  },
+  {
+   "front": "B19 diagnosis in immunocompetent host?",
+   "back": "Serology: B19 IgM (acute), IgG (immunity)"
+  },
+  {
+   "front": "Duration of B19 IgM?",
+   "back": "~3 months or longer"
+  },
+  {
+   "front": "Best B19 test in pregnancy, TAC or chronic anemia?",
+   "back": "PCR for B19 DNA (serum or amniotic fluid), quantitative"
+  },
+  {
+   "front": "Why B19 PCR must be quantitative?",
+   "back": "Low-level DNA persists months to years after infection"
+  },
+  {
+   "front": "Can B19 DNA in tissue prove causation?",
+   "back": "No; DNA persists in healthy tissues for life"
+  },
+  {
+   "front": "Antiviral or vaccine for B19?",
+   "back": "Neither approved"
+  },
+  {
+   "front": "Human bocavirus 1 illness?",
+   "back": "Respiratory infection (cold, bronchiolitis, pneumonia, wheeze) in children ~6 mo–5 y"
+  },
+  {
+   "front": "Pitfall in diagnosing bocavirus by PCR?",
+   "back": "DNA persists in airways for weeks–months; codetection common"
+  },
+  {
+   "front": "Use of adeno-associated viruses?",
+   "back": "Gene therapy vectors (latent, apathogenic, need helper virus)"
+  },
+  {
+   "front": "Parvovirus 4 transmission?",
+   "back": "Parenteral (injection drug users, hemophiliacs, pooled plasma)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 6-year-old boy has bright red cheeks that appeared suddenly, followed 2 days later by a lacy, reticular rash on his arms and trunk. He is afebrile and well. The rash fades but returns after he plays outside in the sun. His mother asks whether he must stay home from school. What is the most appropriate advice?",
+   "options": [
+    "Keep him home until the rash has fully resolved",
+    "Keep him home until a B19 IgM test is negative",
+    "He may attend school, since he is no longer infectious",
+    "Keep him home for 7 days after the last recurrence of rash",
+    "He may attend school only after a course of IVIG"
+   ],
+   "answer": 2,
+   "explain": "By the time the rash of erythema infectiosum appears, the child is no longer infectious and can go to school. The rash may recur for weeks with exercise or sunbathing. (A: Transmission occurs before the onset of rash, so exclusion during the rash is not needed.) (B: The child is no longer infectious; IgM may remain detectable for ~3 months.) (D: Recurrences of rash with sun or exercise do not mean infectiousness.) (E: IVIG is not beneficial for immune-mediated erythema infectiosum.) Source: Ch 0202, Erythema Infectiosum"
+  },
+  {
+   "q": "A 34-year-old kindergarten teacher has 10 days of symmetric pain and stiffness in the small joints of both hands and both wrists. She had a faint rash on her trunk a week earlier. Rheumatoid factor is positive. Which test best establishes the likely diagnosis?",
+   "options": [
+    "Parvovirus B19 IgM",
+    "Repeat rheumatoid factor in 2 weeks",
+    "PCR for B19 DNA in synovial fluid",
+    "Parvovirus B19 IgG alone",
+    "Bone marrow aspirate"
+   ],
+   "answer": 0,
+   "explain": "B19 polyarthropathy affects ~50% of infected adults, more often women, with symmetric small-joint arthralgia; it can mimic RA, and RF can be positive. Diagnosis in immunocompetent people is by antibody; IgM is positive within 3 months of onset. (B: Rheumatoid factor is often detectable in B19 arthropathy, so repeating it does not distinguish B19 from RA.) (C: B19 DNA is found in synovium of healthy people, so it does not prove causation.) (D: IgG persists for life and marks immunity; alone it does not show acute infection.) (E: Marrow examination is not needed for B19 arthropathy in a healthy adult.) Source: Ch 0202, Polyarthropathy Syndrome; Diagnosis"
+  },
+  {
+   "q": "A 12-year-old girl with sickle cell disease has 3 days of fever, headache and fatigue. Her hemoglobin is 4.1 g/dL (baseline 8.0 g/dL) and her reticulocyte count is 0.2%. Her younger brother had a slapped-cheek rash last week. What is the most appropriate next step?",
+   "options": [
+    "Bone marrow examination to confirm the diagnosis",
+    "IVIG 400 mg/kg daily",
+    "Hydroxyurea dose increase",
+    "Start cidofovir",
+    "Red cell transfusion"
+   ],
+   "answer": 4,
+   "explain": "B19 causes transient aplastic crisis in patients with hemoglobinopathies; it frequently requires repeated blood transfusions. (A: In a sickle cell patient with acute worsening anemia, reticulocytopenia is diagnostic without marrow examination.) (B: IVIG is used for chronic B19 infection in immunocompromised patients, not routine TAC.) (C: Hydroxyurea inhibits B19 only in vitro; it is not a TAC treatment.) (D: No antiviral is available for patient use; cidofovir activity is in vitro only.) Source: Ch 0202, Transient Aplastic Crisis; Treatment"
+  },
+  {
+   "q": "A 40-year-old man with advanced HIV has 4 months of progressive fatigue. Hemoglobin is 6.2 g/dL with a reticulocyte count of 0.1%; white cells and platelets are normal. He has had no rash or joint pain. Bone marrow shows scattered giant pronormoblasts. Serum B19 IgG is negative and quantitative B19 PCR shows a very high viral load. What is the most appropriate treatment?",
+   "options": [
+    "Repeated red cell transfusion alone, since the infection is self-limited",
+    "Intravenous immunoglobulin",
+    "Cidofovir",
+    "Hydroxyurea",
+    "Observation until IgG appears"
+   ],
+   "answer": 1,
+   "explain": "Chronic B19 infection (PRCA) in immunocompromised patients who cannot make neutralizing antibodies is cured or ameliorated by commercial immunoglobulin. (A: PRCA in the immunocompromised does not resolve on its own; that describes TAC.) (C: Cidofovir inhibits B19 only in vitro; no antiviral is available for patient use.) (D: Hydroxyurea inhibits B19 only in vitro.) (E: These patients cannot mount a neutralizing response, which is why the infection becomes chronic.) Source: Ch 0202, Pure Red Cell Aplasia; Treatment"
+  },
+  {
+   "q": "A 25-year-old woman at 14 weeks' gestation reports that her 5-year-old son was diagnosed with fifth disease 3 days ago. She feels well. Her B19 IgG and IgM are negative. Two weeks later, repeat testing shows positive IgM and IgG. What is the most appropriate management?",
+   "options": [
+    "Recommend termination of pregnancy because B19 is teratogenic",
+    "Give IVIG to prevent fetal infection",
+    "Reassure her that fetal risk is negligible before 20 weeks",
+    "Monitor the fetus regularly for the rest of the pregnancy",
+    "Give a B19 vaccine to boost immunity"
+   ],
+   "answer": 3,
+   "explain": "Exposed seronegative pregnant women should be tested, and if positive, monitored regularly throughout pregnancy for hydrops. (A: B19 does not appear to be teratogenic, and most fetal infections resolve.) (B: The chapter does not list IVIG for preventing fetal infection; IVIG is for chronic infection in the immunocompromised.) (C: Risk is highest when the mother is infected before week 20 (~9% excess fetal loss).) (E: No B19 vaccine has been approved.) Source: Ch 0202, Hydrops Fetalis; Prevention"
+  },
+  {
+   "q": "A fetus at 22 weeks' gestation has gross edema and ascites on ultrasound, with Doppler evidence of severe fetal anemia. The mother had a B19 infection confirmed 5 weeks earlier. What intervention can prevent fetal loss in some such cases?",
+   "options": [
+    "Intrauterine red cell transfusion",
+    "Maternal cidofovir",
+    "Maternal IVIG",
+    "Maternal hydroxyurea",
+    "Maternal B19 vaccination"
+   ],
+   "answer": 0,
+   "explain": "Intrauterine blood transfusion can prevent fetal loss in some cases of fetal hydrops, after weighing the risks. (B: No antiviral is available for patient use.) (C: The chapter does not list maternal IVIG for hydrops.) (D: Hydroxyurea inhibits B19 only in vitro.) (E: No B19 vaccine has been approved.) Source: Ch 0202, Treatment"
+  },
+  {
+   "q": "Which individuals are naturally resistant to parvovirus B19 infection?",
+   "options": [
+    "Those lacking Duffy antigen",
+    "Those with sickle cell trait",
+    "Those lacking blood group P antigen",
+    "Those with blood group O",
+    "Those lacking the Rh(D) antigen"
+   ],
+   "answer": 2,
+   "explain": "The blood group P antigen (globoside) is needed for B19 infection; individuals lacking it are naturally resistant. (A: The chapter names only P antigen as the receptor-related resistance factor.) (B: Hemoglobinopathies increase risk of transient aplastic crisis rather than protecting.) (D: The chapter names only P antigen.) (E: The chapter names only P antigen.) Source: Ch 0202, Pathogenesis"
+  },
+  {
+   "q": "A 3-year-old girl has 4 days of fever, cough, wheezing and diarrhea and is diagnosed with bronchiolitis. A qualitative respiratory PCR panel detects human bocavirus 1 together with another respiratory virus. She had a respiratory illness 6 weeks ago. Why is the significance of the bocavirus result uncertain?",
+   "options": [
+    "Bocavirus causes only enteric infection",
+    "Bocavirus is a contaminant of PCR reagents",
+    "Bocavirus infects only adults",
+    "Bocavirus never causes lower respiratory infection",
+    "Bocavirus DNA can persist in the airways for weeks to months after an earlier infection"
+   ],
+   "answer": 4,
+   "explain": "HBoV1 DNA often remains detectable in the airways for weeks or months after acute infection, so qualitative PCR can lead to incorrect etiologic conclusions and codetections. (A: HBoV1 causes upper and lower respiratory infections; HBoV2–4 are the mainly enteric ones.) (B: The chapter attributes uncertainty to viral persistence, not contamination.) (C: HBoV1 infects young children (0.5–5 years).) (D: HBoV1 causes bronchiolitis and pneumonia.) Source: Ch 0202, Human Bocaparvoviruses"
+  },
+  {
+   "q": "A 9-year-old boy with hereditary spherocytosis presented 3 days ago with fever and profound anemia with reticulocytopenia. B19 PCR on serum is strongly positive. What outcome is expected after recovery?",
+   "options": [
+    "Chronic pure red cell aplasia",
+    "Recurrent aplastic crises with each B19 epidemic",
+    "Development of B19-associated arthropathy in adulthood",
+    "Lifelong immunity to B19",
+    "Persistent high-level viremia"
+   ],
+   "answer": 3,
+   "explain": "Transient aplastic crisis resolves as cytopathic infection ends, and lifelong immunity follows. (A: Chronic PRCA occurs in immunocompromised patients unable to make neutralizing antibodies.) (B: Lifelong immunity follows TAC.) (C: The chapter does not link TAC to later arthropathy.) (E: Viral load falls rapidly after the peak.) Source: Ch 0202, Transient Aplastic Crisis"
+  },
+  {
+   "q": "A 7-year-old girl developed a slapped-cheek rash and lacy rash on her limbs 4 days ago and now feels well. Her mother asks about treatment. What is the most appropriate response?",
+   "options": [
+    "Start oral acyclovir",
+    "Supportive care only; IVIG is not beneficial",
+    "IVIG to shorten the rash",
+    "Hydroxyurea to inhibit viral replication",
+    "A single dose of B19 vaccine"
+   ],
+   "answer": 1,
+   "explain": "Treatment of B19 infection is mostly symptomatic; IVIG is not beneficial for immune-mediated erythema infectiosum, which is self-limited. (A: No antiviral drug against B19 is available for patient use.) (C: IVIG is not beneficial for erythema infectiosum.) (D: Hydroxyurea inhibits B19 only in vitro.) (E: No B19 vaccine has been approved.) Source: Ch 0202, Treatment; Prevention"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0203-human-papillomavirus-infections",
+ "name": "Human Papillomavirus Infections (Harrison Ch 203)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 203: Human Papillomavirus Infections.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "HPV virus structure?",
+   "back": "Nonenveloped, icosahedral, double-stranded DNA virus"
+  },
+  {
+   "front": "HPV oncoproteins and their targets?",
+   "back": "E6 degrades p53; E7 degrades Rb"
+  },
+  {
+   "front": "HPV protein used in vaccines?",
+   "back": "L1 major capsid protein, as virus-like particles (no DNA, noninfectious)"
+  },
+  {
+   "front": "Low-risk HPV types and disease?",
+   "back": "HPV 6 and 11: genital warts (and some low-grade cervical lesions)"
+  },
+  {
+   "front": "Main high-risk HPV types?",
+   "back": "HPV 16 and 18"
+  },
+  {
+   "front": "HPV type causing plantar warts?",
+   "back": "HPV 1 (does not infect genital epithelium)"
+  },
+  {
+   "front": "Cell HPV infects?",
+   "back": "Basal keratinocytes exposed by microtrauma"
+  },
+  {
+   "front": "Why the antibody response to HPV is incomplete?",
+   "back": "No viremic phase"
+  },
+  {
+   "front": "Immune arm controlling HPV progression?",
+   "back": "Cell-mediated immunity, especially CD4+ T cells"
+  },
+  {
+   "front": "HPV routes of transmission?",
+   "back": "Vaginal or anal intercourse, oral sex, probably genital touching"
+  },
+  {
+   "front": "Strongest risk factor for acquiring HPV?",
+   "back": "Number of lifetime sexual partners"
+  },
+  {
+   "front": "Usual time to HPV clearance?",
+   "back": "Most infections undetectable by 6–9 months"
+  },
+  {
+   "front": "Share of cervical cancers caused by HPV?",
+   "back": "Nearly 100%"
+  },
+  {
+   "front": "Most significant risk factor for cervical cancer?",
+   "back": "Persistent infection with oncogenic HPV"
+  },
+  {
+   "front": "Interval from HPV infection to cervical cancer?",
+   "back": "May exceed 20 years"
+  },
+  {
+   "front": "Share of HPV-infected women who develop cervical cancer?",
+   "back": "~3–5%, even without screening"
+  },
+  {
+   "front": "Cofactors for HPV persistence and cervical cancer?",
+   "back": "Immunosuppression, smoking, hormonal changes, chlamydia, nutritional deficits"
+  },
+  {
+   "front": "Single most virulent HPV type?",
+   "back": "HPV 16 (≥50% of cervical cancers)"
+  },
+  {
+   "front": "Share of anal cancer due to HPV 16/18?",
+   "back": "Nearly 90%"
+  },
+  {
+   "front": "HPV-related oropharyngeal cancer: type and group most affected?",
+   "back": "Mainly HPV 16; greatest rise in white men 40–50 (tonsil, base of tongue)"
+  },
+  {
+   "front": "Effect of HIV on HPV disease?",
+   "back": "More and more treatment-resistant warts; more CIN and cervical/anal cancer"
+  },
+  {
+   "front": "CD4 count and cervical cancer in HIV?",
+   "back": "Lower CD4 count → higher risk"
+  },
+  {
+   "front": "Has ART lowered cervical or anal cancer incidence in HIV?",
+   "back": "No significant change"
+  },
+  {
+   "front": "Anal cancer incidence in HIV-positive MSM?",
+   "back": "Up to 130/100,000 vs 5/100,000 in HIV-negative MSM"
+  },
+  {
+   "front": "Appearance of genital warts?",
+   "back": "Soft sessile growths, smooth or with finger-like projections; often grouped"
+  },
+  {
+   "front": "Why biopsy vulvar or vaginal warty lesions?",
+   "back": "Clinical exam cannot reliably exclude malignancy"
+  },
+  {
+   "front": "Typical cervical HPV lesion site?",
+   "back": "Near the transformation zone (cervix may look normal)"
+  },
+  {
+   "front": "Early cervical cancer appearance?",
+   "back": "Eroded lesion that bleeds easily"
+  },
+  {
+   "front": "Common anal cancer presentations?",
+   "back": "Rectal bleeding, pain or mass sensation; 20% asymptomatic"
+  },
+  {
+   "front": "Role of condoms against HPV?",
+   "back": "Partially protective at best; not a substitute for vaccination or screening"
+  },
+  {
+   "front": "Vaccine types in nine-valent HPV vaccine?",
+   "back": "6, 11, 16, 18, 31, 33, 45, 52, 58"
+  },
+  {
+   "front": "Nine-valent HPV doses if started at age 9–14?",
+   "back": "Two doses (0 and 6 months)"
+  },
+  {
+   "front": "Who needs 3 HPV vaccine doses?",
+   "back": "Those starting at ≥15 years and the immunocompromised (incl. HIV)"
+  },
+  {
+   "front": "Routine HPV vaccination age (ACIP)?",
+   "back": "11–12 years (can start at 9)"
+  },
+  {
+   "front": "HPV catch-up vaccination age limit?",
+   "back": "Through age 26"
+  },
+  {
+   "front": "HPV vaccination at age 27–45?",
+   "back": "Not routine; shared clinical decision-making"
+  },
+  {
+   "front": "HPV vaccine age licensure limit?",
+   "back": "Not licensed above 45 years"
+  },
+  {
+   "front": "Test before HPV vaccination?",
+   "back": "None; no prevaccination testing (antibody tests can't show immunity)"
+  },
+  {
+   "front": "Does HPV vaccine treat existing infection or lesions?",
+   "back": "No; prophylactic only, best before sexual exposure"
+  },
+  {
+   "front": "Cervical screening after HPV vaccination?",
+   "back": "Continue age-based screening"
+  },
+  {
+   "front": "Adverse events noted more with Gardasil in VAERS?",
+   "back": "Syncope and venous thrombosis"
+  },
+  {
+   "front": "Cervical screening start age?",
+   "back": "21, regardless of sexual debut"
+  },
+  {
+   "front": "Screening for women 21–29?",
+   "back": "Pap every 3 years; no HPV co-testing"
+  },
+  {
+   "front": "Screening for women 30–65?",
+   "back": "Pap every 3 years, or every 5 years with negative HPV co-test"
+  },
+  {
+   "front": "Primary HPV test positive for HPV 16 or 18?",
+   "back": "Colposcopy"
+  },
+  {
+   "front": "HPV testing of partners of women with HPV?",
+   "back": "Not recommended"
+  },
+  {
+   "front": "Cervical screening in women with HIV (≤30)?",
+   "back": "Start within 1 year of diagnosis; Pap yearly until 3 negative, then every 3 years; no co-testing"
+  },
+  {
+   "front": "Most effective, cheapest, safest therapy for penile/vulvar warts?",
+   "back": "Cryotherapy"
+  },
+  {
+   "front": "Patient-applied wart therapy and where not to use it?",
+   "back": "Imiquimod; not for vaginal, cervical or anal lesions"
+  },
+  {
+   "front": "Workup of perianal warts?",
+   "back": "Anoscopy and/or sigmoidoscopy; biopsy suspicious lesions"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Which HPV protein drives malignant transformation by targeting p53 for degradation?",
+   "options": [
+    "E7",
+    "L1",
+    "E6",
+    "L2",
+    "E2"
+   ],
+   "answer": 2,
+   "explain": "E6 targets p53 for degradation; E6 and E7 are responsible for malignant transformation. (A: E7 targets Rb, not p53.) (B: L1 is the major capsid protein.) (D: L2 is the minor capsid protein.) (E: A T-cell response to E2 is associated with nonprogression; E2 does not degrade p53.) Source: Ch 0203, Overview"
+  },
+  {
+   "q": "A 12-year-old girl comes for a well visit. She has never received an HPV vaccine and is not sexually active. She is healthy. Which HPV vaccination plan is recommended?",
+   "options": [
+    "Nine-valent vaccine, two doses at 0 and 6 months",
+    "Nine-valent vaccine, three doses at 0, 2 and 6 months",
+    "HPV antibody testing first, then vaccinate if seronegative",
+    "Defer vaccination until she becomes sexually active",
+    "A single dose of nine-valent vaccine"
+   ],
+   "answer": 0,
+   "explain": "The nine-valent vaccine is given as two doses (0 and 6 months) to those starting from age 9 to the fifteenth birthday; ACIP recommends vaccination at 11–12. (B: Three doses are for those starting at ≥15 years or with immunocompromising conditions.) (C: No prevaccination testing is recommended.) (D: The vaccine should be given before sexual exposure, since it does not affect existing infection.) (E: Single-dose vaccination is a WHO option but is not recommended in the United States.) Source: Ch 0203, Prevention — HPV Vaccines"
+  },
+  {
+   "q": "A healthy 19-year-old man who has never been vaccinated against HPV asks about the vaccine. He has had two sexual partners. Which plan is recommended?",
+   "options": [
+    "No vaccination, since he is past the routine age",
+    "Nine-valent vaccine, two doses at 0 and 6 months",
+    "HPV DNA testing first, then vaccinate only if negative",
+    "Nine-valent vaccine, three doses at 0, 2 and 6 months",
+    "Shared clinical decision-making about whether to vaccinate"
+   ],
+   "answer": 3,
+   "explain": "Persons starting the series on or after the fifteenth birthday need three doses (0, 2, 6 months); catch-up is recommended through age 26. (A: Catch-up vaccination is recommended through age 26.) (B: Two doses apply only when the series starts before age 15.) (C: No prevaccination testing is recommended.) (E: Shared clinical decision-making applies to ages 27–45.) Source: Ch 0203, Recommendations for HPV Vaccination"
+  },
+  {
+   "q": "A 38-year-old woman who was never vaccinated against HPV is starting a new relationship and asks whether she should get the HPV vaccine. What is the recommended approach?",
+   "options": [
+    "Routine catch-up vaccination, as for all adults who are not adequately vaccinated",
+    "Shared clinical decision-making about vaccination",
+    "Advise that HPV vaccine is not licensed at her age",
+    "Check HPV antibodies to determine whether she is already immune",
+    "Advise that the vaccine is unsafe in adults over 26"
+   ],
+   "answer": 1,
+   "explain": "For adults 27–45 years who are not adequately vaccinated, ACIP recommends shared clinical decision-making; a new sex partner is a risk factor for new HPV infection. (A: Catch-up vaccination is routine only through age 26.) (C: The nine-valent vaccine is approved through age 45.) (D: Antibody testing cannot determine whether a person is immune or susceptible.) (E: HPV vaccination is safe for adults 27–45.) Source: Ch 0203, Shared Clinical Decision-Making for Adults 27–45 Years of Age"
+  },
+  {
+   "q": "A 23-year-old woman who completed the HPV vaccine series at age 12 has a normal first Pap smear. She asks how she should be screened from now on. Which plan is recommended?",
+   "options": [
+    "Pap smear with HPV co-testing every 5 years",
+    "Add HPV DNA co-testing to her next Pap smear",
+    "Pap smear every year",
+    "No further cervical screening because she is vaccinated",
+    "Pap smear every 3 years without HPV co-testing"
+   ],
+   "answer": 4,
+   "explain": "Women 21–29 should have a Pap smear every 3 years if results are normal; co-testing is not recommended in this age group. Screening continues regardless of vaccination. (A: Co-testing every 5 years applies to women 30–65.) (B: HPV co-testing is not recommended at 21–29, because HPV DNA is common and does not correlate with high-grade disease.) (C: Annual Pap smears are the schedule for women with HIV until three are negative.) (D: Screening should continue according to age-based guidelines regardless of HPV vaccination.) Source: Ch 0203, Screening for HPV-Associated Cancer"
+  },
+  {
+   "q": "A 34-year-old woman has a normal Pap smear and a negative HPV DNA co-test. When should her next cervical cancer screening be done?",
+   "options": [
+    "In 1 year",
+    "In 3 years",
+    "In 5 years",
+    "No further screening is needed",
+    "Colposcopy now"
+   ],
+   "answer": 2,
+   "explain": "For women 30–65, the interval can be extended to every 5 years when HPV co-testing is performed and negative. (A: Annual testing is the initial schedule for women with HIV.) (B: Every 3 years is the interval when HPV testing is not performed.) (D: Screening continues through age 65.) (E: Colposcopy is indicated for a positive HPV 16 or 18 result, not for negative results.) Source: Ch 0203, Screening for HPV-Associated Cancer"
+  },
+  {
+   "q": "A 28-year-old woman has primary HPV DNA testing of a cervical specimen, which is positive for HPV type 16. What is the next step?",
+   "options": [
+    "Colposcopy",
+    "Cervical cytology to decide on colposcopy",
+    "HPV testing of her male partner",
+    "HPV vaccination to treat the infection",
+    "Reassurance, since most infections clear within 6–9 months"
+   ],
+   "answer": 0,
+   "explain": "A positive HPV 16 or 18 result on primary HPV testing has a high enough positive predictive value that colposcopy should be performed. (B: Cytology is the next step when high-risk types other than 16 or 18 are detected.) (C: HPV testing is not recommended for partners of women with HPV.) (D: HPV vaccines are prophylactic and have no role in treatment.) (E: HPV 16/18 positivity calls for colposcopy, not reassurance.) Source: Ch 0203, Screening for HPV-Associated Cancer"
+  },
+  {
+   "q": "A 26-year-old woman is newly diagnosed with HIV infection. Her first Pap smear, done at diagnosis, is normal. Which cervical screening plan is recommended?",
+   "options": [
+    "Pap smear with HPV DNA co-testing now",
+    "Pap smear every 3 years from now on",
+    "Delay screening until she is 30 years old",
+    "Repeat Pap smear annually until three are negative, then every 3 years",
+    "Primary HPV DNA testing instead of cytology"
+   ],
+   "answer": 3,
+   "explain": "In women with HIV, screening begins within 1 year of diagnosis; if the first Pap is normal, repeat annually until three are negative, then every 3 years. (A: For women with HIV ≤30 years, HPV co-testing is not recommended.) (B: The 3-year interval begins only after three negative annual Pap smears.) (C: Screening should begin within 1 year of HIV diagnosis.) (E: Cytology is the preferred method for women with HIV ≤30 years.) Source: Ch 0203, Screening for HPV-Associated Cancer"
+  },
+  {
+   "q": "A 27-year-old man has several 3-mm soft, grouped warts on the penile shaft. He wants the treatment that is safest, least expensive and most effective. Which treatment is preferred?",
+   "options": [
+    "Intralesional interferon α",
+    "Cryotherapy",
+    "Trichloroacetic acid",
+    "Laser therapy",
+    "Podophyllotoxin"
+   ],
+   "answer": 1,
+   "explain": "For genital warts of the penis or vulva, cryotherapy is the safest, least expensive and most effective modality. (A: Interferon is very expensive with frequent, moderately severe side effects; it is reserved for severe refractory cases.) (C: Trichloroacetic acid is not recommended.) (D: Laser therapy is very expensive.) (E: Podophyllotoxin is occasionally used, but other modalities are as or more effective and better tolerated.) Source: Ch 0203, Treatment — Recommendations for Treatment"
+  },
+  {
+   "q": "A 35-year-old man has multiple perianal warts. Before choosing treatment, which evaluation should be performed?",
+   "options": [
+    "HPV serum antibody testing",
+    "HPV DNA typing of a wart",
+    "Anoscopy and/or sigmoidoscopy, with biopsy of suspicious lesions",
+    "No evaluation; proceed directly to cryotherapy",
+    "Trial of intralesional interferon α"
+   ],
+   "answer": 2,
+   "explain": "Patients with perianal lesions should have anoscopy and/or sigmoidoscopy, and suspicious lesions should be biopsied to rule out malignancy. (A: Antibody testing cannot determine HPV immunity or guide wart management.) (B: HPV testing is not recommended for conditions other than cervical cancer.) (D: Anoscopy and/or sigmoidoscopy should be performed before treating perianal lesions.) (E: Interferon is reserved for severe cases that fail cheaper treatment.) Source: Ch 0203, Treatment — Recommendations for Treatment"
+  },
+  {
+   "q": "A 42-year-old man who has sex with men has had HIV infection for 15 years and has been on effective antiretroviral therapy for 10 years. Which statement about his risk of anal cancer is correct?",
+   "options": [
+    "His risk is far higher than that of HIV-negative MSM, and ART has not reduced anal cancer incidence",
+    "ART has substantially reduced anal cancer incidence in people like him",
+    "The USPSTF recommends routine anal cancer screening for him",
+    "Most anal cancers are caused by HPV types 6 and 11",
+    "Anal cancer almost always causes symptoms by the time it is diagnosed"
+   ],
+   "answer": 0,
+   "explain": "Anal cancer incidence in HIV-positive MSM has been as high as 130 per 100,000 vs 5 per 100,000 in HIV-negative MSM, and ART has not changed the incidence of anal cancer or high-grade anal neoplasia. (B: ART has not had an impact on anal cancer incidence.) (C: No anal cancer screening guidelines are endorsed by the USPSTF.) (D: HPV 16 and 18 cause nearly 90% of anal cancers.) (E: About 20% of patients with anal cancer have no specific symptoms at diagnosis.) Source: Ch 0203, The Effects of HIV on HPV-Associated Disease"
+  },
+  {
+   "q": "A 45-year-old white man who has never smoked is diagnosed with squamous cell carcinoma of the tonsil. Which statement about HPV-related oropharyngeal cancer is correct?",
+   "options": [
+    "It is mainly caused by HPV types 6 and 11",
+    "Its incidence is rising fastest in women",
+    "Established screening guidelines exist for it",
+    "It is mainly caused by HPV 16 and has risen most in white men aged 40–50",
+    "Its US incidence remains well below that of cervical cancer"
+   ],
+   "answer": 3,
+   "explain": "At least 65% of oropharyngeal SCCs are HPV-related, primarily HPV 16, and the greatest increase is in white men aged 40–50. (A: HPV 6 and 11 cause genital warts.) (B: Rates in women have remained relatively stable.) (C: There are no established screening guidelines for HPV-associated head and neck cancers.) (E: HPV-associated head and neck cancers overtook cervical cancer in US incidence as of 2020.) Source: Ch 0203, The Natural History of HPV-Associated Malignancy; Screening"
+  },
+  {
+   "q": "How do the licensed HPV vaccines protect against infection?",
+   "options": [
+    "Cell-mediated immunity to the E6 and E7 oncoproteins",
+    "Neutralizing antibodies to L1 virus-like particles",
+    "Replication of a live attenuated HPV strain",
+    "Inactivated whole virions containing viral DNA",
+    "Antibodies to the L2 minor capsid protein"
+   ],
+   "answer": 1,
+   "explain": "The vaccines use L1 virus-like particles; their immunogenicity relies on conformational neutralizing antibodies to capsid epitopes. (A: Vaccines targeting E6/E7 cell-mediated responses are therapeutic candidates and are not available.) (C: The vaccines are not live; VLPs contain no genetic material.) (D: VLPs contain no viral DNA and cannot transmit infection.) (E: The vaccines are built from the L1 major capsid protein.) Source: Ch 0203, Prevention — HPV Vaccines"
+  },
+  {
+   "q": "A 25-year-old woman's vulvar genital warts resolve after three weekly sessions of cryotherapy. She asks what this means for her and her partner. Which counseling statement is correct?",
+   "options": [
+    "Treatment has eliminated HPV from the surrounding tissue",
+    "Her partner should have HPV DNA testing",
+    "Starting the HPV vaccine now will clear her infection",
+    "Consistent condom use will fully prevent transmission",
+    "Latent HPV may persist in normal-appearing skin, and recurrence is common"
+   ],
+   "answer": 4,
+   "explain": "Even after warts resolve, latent HPV may persist in normal-appearing skin or mucosa, and all wart treatments carry high recurrence rates. (A: No treatment has been shown to eliminate HPV from tissue adjacent to treated lesions.) (B: HPV testing is not recommended for partners of women with HPV.) (C: HPV vaccines do not treat established infection.) (D: Condoms are partially effective at best.) Source: Ch 0203, Treatment; Counseling Patients Regarding HPV Disease"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0204-common-viral-respiratory-infections-other-than-covid-19",
+ "name": "Common Viral Respiratory Infections, Other Than COVID-19 (Harrison Ch 204)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 204: Common Viral Respiratory Infections, Other Than COVID-19.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "Why respiratory viruses reinfect throughout life?",
+   "back": "No high-grade viremia → incomplete/waning immunity (systemic viruses like measles give lifelong immunity)"
+  },
+  {
+   "front": "Most common causes of serious lower respiratory viral disease in healthy people?",
+   "back": "Influenza, RSV, hMPV (also PIV, adenovirus)"
+  },
+  {
+   "front": "Most common cause of the common cold?",
+   "back": "Rhinovirus (≥50% of colds)"
+  },
+  {
+   "front": "Bronchiolitis: definition and typical patient?",
+   "back": "Wheezing/expiratory air trapping from bronchiolar infection with URI signs; winter, infants and young children"
+  },
+  {
+   "front": "Croup: definition?",
+   "back": "Laryngotracheitis: inspiratory difficulty with barky cough (larynx, trachea, bronchi)"
+  },
+  {
+   "front": "Acute bronchitis definition and cause?",
+   "back": "Cough <3 weeks without clinical/radiographic pneumonia; mainly viral"
+  },
+  {
+   "front": "Virus most often recovered by BAL in immunosuppressed patients with pneumonia?",
+   "back": "CMV"
+  },
+  {
+   "front": "Hosts at highest risk of severe viral respiratory infection?",
+   "back": "HSCT/solid organ transplant, chemotherapy leukopenia, advanced HIV; also frail elderly, COPD"
+  },
+  {
+   "front": "Classic influenza syndrome?",
+   "back": "Fever, myalgias, fatigue, sore throat, headache, cough"
+  },
+  {
+   "front": "Bacterial superinfection after influenza?",
+   "back": "Staphylococcal and streptococcal pneumonia (up to ~10%)"
+  },
+  {
+   "front": "Influenza genome?",
+   "back": "Single-stranded, segmented, negative-sense RNA"
+  },
+  {
+   "front": "Which influenza type is most virulent and which is almost human-only?",
+   "back": "Type A most virulent; type B almost exclusively human"
+  },
+  {
+   "front": "Current seasonal influenza strains?",
+   "back": "A/H1N1, A/H3N2, B/Victoria"
+  },
+  {
+   "front": "Why pigs matter in influenza emergence?",
+   "back": "Have avian and human receptors → reassortment"
+  },
+  {
+   "front": "Antigenic drift vs shift?",
+   "back": "Drift: HA/NA point mutations → yearly new vaccine; shift: reassortment of segments → pandemics"
+  },
+  {
+   "front": "Avian influenza strains with pandemic concern?",
+   "back": "H5N1 (poultry; US dairy cattle 2024) and H7N9 (China)"
+  },
+  {
+   "front": "Oseltamivir: class, route, main toxicity?",
+   "back": "Neuraminidase inhibitor (A and B), oral twice daily; GI upset"
+  },
+  {
+   "front": "Zanamivir caution?",
+   "back": "Inhaled powder can cause bronchospasm in asthma/COPD"
+  },
+  {
+   "front": "Peramivir use?",
+   "back": "Single IV dose for patients who cannot take oral or inhaled drugs"
+  },
+  {
+   "front": "Baloxavir mechanism and use?",
+   "back": "Cap-dependent endonuclease inhibitor; uncomplicated flu within 2 days, age ≥12; also postexposure"
+  },
+  {
+   "front": "Why amantadine/rimantadine aren't used?",
+   "back": "M2 blockers (influenza A only) with widespread resistance"
+  },
+  {
+   "front": "When are influenza antivirals most effective?",
+   "back": "When given early in illness"
+  },
+  {
+   "front": "RSV seasonality and impact?",
+   "back": "Oct/Nov–March epidemics; leading cause of hospitalization in infants and elderly"
+  },
+  {
+   "front": "RSV reinfection in healthy adults?",
+   "back": "Common; usually mild upper respiratory disease"
+  },
+  {
+   "front": "Groups with severe RSV lower tract disease?",
+   "back": "Infants, frail institutionalized elderly, immunocompromised (esp. HSCT)"
+  },
+  {
+   "front": "RSV and chronic airway disease?",
+   "back": "Linked to later asthma; causes asthma and COPD exacerbations"
+  },
+  {
+   "front": "Aerosolized ribavirin for RSV?",
+   "back": "Licensed for severe pediatric RSV but efficacy uncertain; rarely used"
+  },
+  {
+   "front": "RSV vaccines for older adults?",
+   "back": "Recombinant F protein: single dose ≥60 by shared decision (Arexvy also 50–59 at high risk)"
+  },
+  {
+   "front": "Maternal RSV vaccination?",
+   "back": "Abrysvo single dose at 32–36 weeks of pregnancy → passive antibody to infant"
+  },
+  {
+   "front": "Nirsevimab?",
+   "back": "Long-acting anti-RSV antibody for all infants <8 months entering first RSV season (and some high-risk in second)"
+  },
+  {
+   "front": "Palivizumab?",
+   "back": "Anti-F monoclonal to prevent RSV hospitalization in high-risk infants"
+  },
+  {
+   "front": "hMPV vs RSV?",
+   "back": "Similar illness (cough, coryza, wheeze); about half as much severe lower tract disease"
+  },
+  {
+   "front": "Parainfluenza: severe serotype and childhood syndrome?",
+   "back": "hPIV3 most severe; primary infection causes croup"
+  },
+  {
+   "front": "Measles transmission?",
+   "back": "Most contagious respiratory virus; small-particle aerosols plus contact"
+  },
+  {
+   "front": "Measles classic prodrome and sign?",
+   "back": "≥3 days high fever + cough, coryza, conjunctivitis; Koplik spots; then maculopapular rash"
+  },
+  {
+   "front": "Rhinovirus and sinuses?",
+   "back": "Most adults have radiographic sinusitis during a cold that resolves without therapy (rhinosinusitis)"
+  },
+  {
+   "front": "Rhinovirus lower airway role?",
+   "back": "Wheezing and asthma exacerbations; rhinovirus C → pneumonia, COPD exacerbation"
+  },
+  {
+   "front": "Pitfall of respiratory RT-PCR?",
+   "back": "Stays positive for weeks after infection and in asymptomatic people; contamination risk"
+  },
+  {
+   "front": "Herpangina?",
+   "back": "Coxsackievirus: palatal/tonsillar-fossa vesicles or ulcers with fever, painful swallowing; summer, children"
+  },
+  {
+   "front": "Enterovirus D68?",
+   "back": "Wheezing and acute flaccid myelitis in children"
+  },
+  {
+   "front": "Epidemic pleurodynia?",
+   "back": "Echovirus: sharp chest pain and fever"
+  },
+  {
+   "front": "Adenovirus classic syndrome?",
+   "back": "Pharyngoconjunctival fever"
+  },
+  {
+   "front": "Adenovirus in military recruits and prevention?",
+   "back": "Acute respiratory disease (types 4 and 7); live oral vaccine tablets"
+  },
+  {
+   "front": "Treatment of severe adenovirus in immunocompromised?",
+   "back": "IV cidofovir (risk: nephrotoxicity)"
+  },
+  {
+   "front": "MERS-CoV?",
+   "back": "Middle East; camels (from bats); ~35% mortality"
+  },
+  {
+   "front": "Hantavirus pulmonary syndrome (US)?",
+   "back": "Sin Nombre virus, Four Corners; flu-like illness, abdominal pain → respiratory failure; ~1/3 die"
+  },
+  {
+   "front": "Nipah and Hendra viruses?",
+   "back": "Fruit-bat henipaviruses (pigs/horses intermediate); flu-like → encephalitis; ~50% mortality"
+  },
+  {
+   "front": "Mainstay of treatment for viral respiratory infection?",
+   "back": "Supportive: oxygen, ventilation if needed, fluids"
+  },
+  {
+   "front": "Antibiotics in uncomplicated viral respiratory infection?",
+   "back": "No benefit in otherwise healthy patients"
+  },
+  {
+   "front": "Precautions for measles, VZV, SARS-CoV?",
+   "back": "Airborne: fit-tested N95, negative-pressure room (≥6 air exchanges/h)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 9-month-old boy is brought in during January with 2 days of rhinorrhea and cough, followed by increased work of breathing. Examination shows prolonged expiration and diffuse wheezing. Which syndrome does he have?",
+   "options": [
+    "Croup",
+    "Acute bronchitis",
+    "Bronchiolitis",
+    "Laryngitis",
+    "Pharyngoconjunctival fever"
+   ],
+   "answer": 2,
+   "explain": "Bronchiolitis is an acute wheezing illness with upper respiratory signs, seen mainly in winter in infants and young children; air trapping causes expiratory difficulty. (A: Croup causes inspiratory difficulty with a barky cough.) (B: Acute bronchitis is a cough illness of <3 weeks without wheezing as its defining feature.) (D: Laryngitis presents with hoarseness or dysphonia.) (E: Pharyngoconjunctival fever is an adenovirus syndrome of pharynx and conjunctiva.) Source: Ch 0204, Disease Syndromes; Clinical Manifestations"
+  },
+  {
+   "q": "A 72-year-old woman develops fever, myalgias and cough during an influenza outbreak. On day 6 she improves, then worsens again with high fever and a new lobar infiltrate. Which complication is most likely?",
+   "options": [
+    "Secondary staphylococcal or streptococcal bacterial pneumonia",
+    "Reactivation of herpes simplex virus pneumonia",
+    "Co-infection with a second respiratory virus causing more severe disease",
+    "Acute flaccid myelitis",
+    "Hantavirus pulmonary syndrome"
+   ],
+   "answer": 0,
+   "explain": "Influenza pneumonia has an unusually high rate of bacterial superinfection, with staphylococcal and streptococcal pneumonia in up to 10% in some series. (B: HSV reactivation pneumonia is a problem of immunocompromised hosts.) (C: There is little evidence that viral co-infections cause more severe disease.) (D: Acute flaccid myelitis is linked to enterovirus D68 in children.) (E: Hantavirus pulmonary syndrome follows a different exposure and is not a complication of influenza.) Source: Ch 0204, Orthomyxoviridae: Influenza Viruses"
+  },
+  {
+   "q": "A 58-year-old man with moderate persistent asthma has laboratory-confirmed influenza A with symptom onset 24 hours ago. Which influenza antiviral carries a specific risk of bronchospasm in a patient like him?",
+   "options": [
+    "Oseltamivir",
+    "Baloxavir marboxil",
+    "Peramivir",
+    "Zanamivir",
+    "Rimantadine"
+   ],
+   "answer": 3,
+   "explain": "Inhaled zanamivir powder may cause bronchospasm in patients with asthma or COPD. (A: Oral oseltamivir is effective for uncomplicated influenza and mainly causes GI upset.) (B: Baloxavir is approved for uncomplicated influenza within 2 days of onset in people ≥12.) (C: Peramivir is effective in uncomplicated influenza (given IV); it does not carry the inhalation bronchospasm risk.) (E: Rimantadine is an M2 blocker abandoned because of widespread resistance, not because of bronchospasm.) Source: Ch 0204, Treatment — Influenza"
+  },
+  {
+   "q": "A hospital is choosing an antiviral for influenza. Which drug blocks viral cap-dependent endonuclease activity (\"cap snatching\")?",
+   "options": [
+    "Oseltamivir",
+    "Baloxavir marboxil",
+    "Amantadine",
+    "Zanamivir",
+    "Ribavirin"
+   ],
+   "answer": 1,
+   "explain": "Baloxavir acid inhibits the cap-dependent endonuclease used to \"snatch\" host mRNA caps. (A: Oseltamivir is a neuraminidase inhibitor.) (C: Amantadine blocks the M2 ion channel.) (D: Zanamivir is a neuraminidase inhibitor.) (E: Ribavirin is a nucleoside analogue that inhibits RNA replication.) Source: Ch 0204, Treatment — Influenza"
+  },
+  {
+   "q": "A resident asks why amantadine and rimantadine are no longer used for influenza A. Which explanation is correct?",
+   "options": [
+    "They act only on influenza B",
+    "They inhibit neuraminidase and cause bronchospasm",
+    "They inhibit the viral cap-dependent endonuclease",
+    "They are active only when given more than 5 days after symptom onset",
+    "Widespread resistance occurs among circulating influenza A viruses"
+   ],
+   "answer": 4,
+   "explain": "The adamantanes block the influenza A M2 ion channel, but widespread resistance occurred in circulating influenza A viruses. (A: They act on influenza A, not B.) (B: Neuraminidase inhibition and bronchospasm describe zanamivir.) (C: Cap-dependent endonuclease inhibition is the mechanism of baloxavir.) (D: Antivirals in general work only when given early.) Source: Ch 0204, Treatment — Influenza"
+  },
+  {
+   "q": "A 64-year-old woman asks about vaccines before winter. She has no lung or heart disease. Which statement about RSV vaccination for her is correct?",
+   "options": [
+    "A single dose of a recombinant RSV F-protein vaccine is an option after shared decision-making",
+    "RSV vaccines are licensed only for infants",
+    "Annual RSV vaccination is required because of antigenic drift",
+    "RSV vaccines are live attenuated intranasal vaccines",
+    "No RSV vaccine is available, so palivizumab is given instead"
+   ],
+   "answer": 0,
+   "explain": "The CDC recommends a single dose of either recombinant F-protein RSV vaccine for adults ≥60 who decide with their clinician that vaccination is right for them. (B: RSV vaccines are licensed for older adults (and maternal use).) (C: Yearly revaccination for drift applies to influenza vaccines.) (D: The RSV vaccines are recombinant subunit protein vaccines.) (E: RSV vaccines are available; palivizumab is for high-risk infants.) Source: Ch 0204, Prevention — Vaccines"
+  },
+  {
+   "q": "A healthy woman at 34 weeks of gestation in October asks how to protect her baby against RSV. Which measure is described in the chapter for this purpose?",
+   "options": [
+    "Live attenuated intranasal influenza vaccine",
+    "Aerosolized ribavirin after delivery",
+    "A single dose of the Abrysvo RSV vaccine during pregnancy",
+    "Oral adenovirus type 4 and 7 vaccine",
+    "Monthly oseltamivir prophylaxis for the infant"
+   ],
+   "answer": 2,
+   "explain": "Abrysvo given as a single dose at 32–36 weeks of pregnancy transfers antibody to the fetus and protects young infants. (A: LAIV is an influenza vaccine.) (B: Aerosolized ribavirin is a treatment of uncertain efficacy, not prevention.) (D: Oral adenovirus vaccine is for US military personnel.) (E: Oseltamivir is an influenza drug.) Source: Ch 0204, Prevention — Vaccines"
+  },
+  {
+   "q": "A 3-year-old with fever and a barking cough has inspiratory stridor. Which virus is the classic cause of this syndrome on primary infection in children?",
+   "options": [
+    "Rhinovirus C",
+    "Enterovirus D68",
+    "Human bocavirus",
+    "Human parainfluenza virus",
+    "Polyomavirus BK"
+   ],
+   "answer": 3,
+   "explain": "Primary parainfluenza infection in children manifests as laryngotracheitis (croup). (A: Rhinovirus C is linked to pneumonia and COPD exacerbations.) (B: Enterovirus D68 is linked to wheezing and acute flaccid myelitis.) (C: Human bocavirus is found in children with lower tract disease and in healthy subjects; it is not the classic croup virus.) (E: BK virus causes mild respiratory illness and kidney disease in transplant recipients.) Source: Ch 0204, Human Parainfluenza Viruses"
+  },
+  {
+   "q": "A 19-year-old military recruit in basic training develops fever, sore throat and cough; several others in his barracks are ill. Vaccination had been suspended because of supply lapses. Which agent is most likely?",
+   "options": [
+    "Human metapneumovirus",
+    "Adenovirus types 4 and 7",
+    "Rhinovirus",
+    "Influenza B/Yamagata",
+    "MERS coronavirus"
+   ],
+   "answer": 1,
+   "explain": "Acute respiratory disease in crowded military recruits is most often due to adenovirus types 4 and 7, and recurs when vaccination lapses. (A: hMPV mainly causes serious disease in young children, frail elderly and immunocompromised patients; recruit epidemics are adenoviral.) (C: Rhinovirus causes common colds and has no military vaccine.) (D: B/Yamagata has not been detected since the COVID-19 pandemic.) (E: MERS-CoV is acquired in the Middle East via camels.) Source: Ch 0204, Adenoviridae"
+  },
+  {
+   "q": "A 45-year-old man with a 5-day cold has facial fullness, and CT shows mucosal thickening of the maxillary sinuses. He has no fever and is improving. What is the best interpretation?",
+   "options": [
+    "Viral rhinosinusitis, which typically resolves without therapy",
+    "Bacterial sinusitis requiring antibiotics in all cases",
+    "Acute bronchitis",
+    "Evidence of a second virus co-infection",
+    "An indication for intravenous cidofovir"
+   ],
+   "answer": 0,
+   "explain": "Most adults have radiographic sinusitis during a common cold that resolves without therapy; the disease is best termed rhinosinusitis. (B: Antibiotics do not improve uncomplicated viral respiratory infections.) (C: Acute bronchitis is a cough illness of the lower airways, not sinus involvement.) (D: Sinus findings are part of the rhinovirus cold itself, not evidence of co-infection.) (E: Cidofovir is for severe adenovirus disease in immunocompromised patients.) Source: Ch 0204, Rhinoviruses"
+  },
+  {
+   "q": "A 30-year-old man has fever, cough, coryza and conjunctivitis for 4 days, then develops a diffuse maculopapular rash. Small white lesions are seen on the buccal mucosa. Which precautions are required in hospital?",
+   "options": [
+    "Standard precautions only",
+    "Contact precautions only",
+    "Airborne precautions with a fit-tested N95 respirator and a negative-pressure room",
+    "Droplet precautions with a surgical mask within 3–6 ft",
+    "Contact plus droplet precautions, as for most respiratory viruses"
+   ],
+   "answer": 2,
+   "explain": "Measles is a classic airborne virus (with VZV and SARS-CoV): fit-tested N95 and an airborne-infection isolation (negative-pressure) room are needed. (A: Standard precautions alone do not stop small-particle aerosol spread.) (B: Contact precautions suffice for most respiratory viruses, not measles.) (D: Droplet precautions cover large droplets traveling ~3 ft; measles spreads by small-particle aerosols.) (E: Contact and droplet precautions suffice for most respiratory viruses, but measles spreads across rooms by small-particle aerosols.) Source: Ch 0204, Measles Virus; Airborne Precautions"
+  },
+  {
+   "q": "A 6-year-old has fever, throat pain and painful swallowing in July. Examination shows small vesicles and ulcers on the soft palate and tonsillar fossae. Which agent is most likely?",
+   "options": [
+    "Herpes simplex virus type 2",
+    "Epstein-Barr virus",
+    "Respiratory syncytial virus",
+    "Adenovirus species F",
+    "Coxsackievirus"
+   ],
+   "answer": 4,
+   "explain": "Coxsackievirus pharyngitis characteristically causes herpangina: palatal and tonsillar-fossa vesicles or ulcers with fever and painful swallowing, in young children in summer. (A: >90% of oral HSV infections are HSV-1, and HSV causes ulcerative stomatitis rather than this pattern.) (B: EBV causes exudative pharyngitis with tonsillar swelling.) (C: RSV causes bronchiolitis in children.) (D: Adenovirus species F (types 40, 41) causes gastroenteritis.) Source: Ch 0204, Enteroviruses"
+  },
+  {
+   "q": "A 40-year-old man from New Mexico develops fever and myalgias, then abdominal pain and rapidly worsening dyspnea requiring intubation. He had cleaned out a rodent-infested shed. Which diagnosis is most likely?",
+   "options": [
+    "MERS coronavirus infection",
+    "Hantavirus pulmonary syndrome (Sin Nombre virus)",
+    "Nipah virus infection",
+    "Human metapneumovirus pneumonia",
+    "SARS coronavirus infection"
+   ],
+   "answer": 1,
+   "explain": "Sin Nombre hantavirus (Four Corners region) causes HPS: an influenza-like illness with common abdominal pain progressing to respiratory failure; about one-third die. (A: MERS-CoV is acquired in the Middle East through camels.) (C: Nipah virus occurs in Malaysia, Bangladesh and India and progresses to encephalitis.) (D: hMPV causes cough, coryza and wheezing, especially in children, frail elderly and immunocompromised.) (E: SARS-CoV caused the 2002–2003 epidemic.) Source: Ch 0204, Bunyaviridae: Hantavirus"
+  },
+  {
+   "q": "A 2-month-old infant was born in September. Her parents ask about preventing RSV in her first season. Which product is indicated for all infants in this situation?",
+   "options": [
+    "Palivizumab, which is limited to high-risk infants",
+    "Aerosolized ribavirin prophylaxis",
+    "Oral adenovirus vaccine",
+    "Nirsevimab",
+    "Live attenuated RSV vaccine"
+   ],
+   "answer": 3,
+   "explain": "Nirsevimab, a long-acting anti-RSV antibody, is approved for all infants <8 months born during or entering their first RSV season. (A: Palivizumab is licensed for high-risk infants; nirsevimab is approved for all infants in this age group.) (B: Ribavirin is a treatment of uncertain efficacy, not prophylaxis.) (C: Oral adenovirus vaccine is for US military personnel.) (E: The RSV vaccines in the chapter are recombinant F-protein vaccines for adults and pregnant women.) Source: Ch 0204, Passive Protection with Immunotherapy"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0205-sars-cov-2-and-covid-19",
+ "name": "SARS-CoV-2 and COVID-19 (Harrison Ch 205)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 205: SARS-CoV-2 and COVID-19.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "SARS-CoV-2 virus type?",
+   "back": "Enveloped, positive-sense single-stranded RNA betacoronavirus"
+  },
+  {
+   "front": "SARS-CoV-2 cell receptor and priming protease?",
+   "back": "Spike RBD binds ACE2; primed by TMPRSS2"
+  },
+  {
+   "front": "Why SARS-CoV-2 variants arise often?",
+   "back": "Error-prone RNA-dependent RNA polymerase"
+  },
+  {
+   "front": "What variants can change?",
+   "back": "Transmissibility, severity, immune escape, drug and test performance"
+  },
+  {
+   "front": "Main SARS-CoV-2 transmission route?",
+   "back": "Respiratory droplets at close range onto mucous membranes"
+  },
+  {
+   "front": "Long-distance airborne spread of SARS-CoV-2?",
+   "back": "Unlikely (short-range small-particle spread may occur)"
+  },
+  {
+   "front": "Peak R0 of SARS-CoV-2 vs influenza?",
+   "back": "~6 vs 1–2"
+  },
+  {
+   "front": "High-transmission settings for COVID-19?",
+   "back": "Nursing homes, prisons, cruise ships, airplanes, crowded indoor events; health care/dental workers"
+  },
+  {
+   "front": "Principal risk factor for severe COVID-19?",
+   "back": "Advanced age (>80% of deaths over 65)"
+  },
+  {
+   "front": "Other demographic risk factors for severe COVID-19?",
+   "back": "Male sex, rising BMI, pregnancy, smoking, substance use disorder"
+  },
+  {
+   "front": "High-risk comorbidities for severe COVID-19?",
+   "back": "Chronic lung, cancer/transplant, immunodeficiency, sickle cell, heart disease, diabetes, cirrhosis, Down syndrome, OSA"
+  },
+  {
+   "front": "MIS-C features?",
+   "back": "Persistent fever, multiorgan involvement, raised inflammatory markers after COVID"
+  },
+  {
+   "front": "Highest-risk group for MIS-C (US)?",
+   "back": "Black and Latino children aged 3–12"
+  },
+  {
+   "front": "Share of SARS-CoV-2 infections that are asymptomatic?",
+   "back": "Up to ~one-third; they can still transmit"
+  },
+  {
+   "front": "Mild COVID-19 definition?",
+   "back": "Symptomatic without pneumonia"
+  },
+  {
+   "front": "Severe COVID-19 criteria?",
+   "back": "Pneumonia with dyspnea, >50% lung involvement and/or SpO2 ≤94%"
+  },
+  {
+   "front": "Critical COVID-19?",
+   "back": "Respiratory failure needing ventilation, multiorgan failure or shock"
+  },
+  {
+   "front": "COVID-19 incubation period?",
+   "back": "Usually 4–5 days; nearly always ≤14 days"
+  },
+  {
+   "front": "Distinctive COVID-19 symptom?",
+   "back": "Sudden anosmia/dysgeusia"
+  },
+  {
+   "front": "Long COVID definition?",
+   "back": "Symptoms ≥3 months after infection (fatigue, cognitive deficits, dyspnea, chest pain)"
+  },
+  {
+   "front": "Effect of vaccination on long COVID?",
+   "back": "Vaccinated people appear less likely to develop it"
+  },
+  {
+   "front": "When to test for COVID-19?",
+   "back": "With respiratory symptoms, or ≥5 days after exposure if asymptomatic"
+  },
+  {
+   "front": "Antigen vs molecular COVID test?",
+   "back": "Antigen: rapid/home, less accurate (esp. asymptomatic). NAAT/RT-PCR: more sensitive, lab-based"
+  },
+  {
+   "front": "Typical labs in severe COVID-19?",
+   "back": "Lymphopenia, thrombocytopenia, high IL-6, ferritin, CRP, LDH, D-dimer, troponin"
+  },
+  {
+   "front": "Chest X-ray pattern in COVID-19?",
+   "back": "Bilateral lower-zone ground-glass opacities/consolidation; can be normal despite hypoxia"
+  },
+  {
+   "front": "Role of chest CT in COVID-19?",
+   "back": "Management of lung disease, not primary diagnosis"
+  },
+  {
+   "front": "Major complication of severe COVID-19?",
+   "back": "ARDS"
+  },
+  {
+   "front": "Common thrombotic complications of severe COVID-19?",
+   "back": "VTE (PE, DVT); also arterial (stroke, limb ischemia) and DIC"
+  },
+  {
+   "front": "Antibiotics in COVID-19?",
+   "back": "Not routine (bacterial co-infection uncommon); de-escalate if no evidence of infection"
+  },
+  {
+   "front": "Preferred antipyretic in COVID-19?",
+   "back": "Acetaminophen (avoid or minimize NSAIDs)"
+  },
+  {
+   "front": "Chronic meds to continue in COVID-19?",
+   "back": "Aspirin (unless bleeding risk), statins, ACE inhibitors/ARBs"
+  },
+  {
+   "front": "VTE prevention in hospitalized COVID-19?",
+   "back": "Anticoagulation for all hospitalized patients"
+  },
+  {
+   "front": "Antiviral vs anti-inflammatory timing in COVID-19?",
+   "back": "Antivirals early (viral phase); anti-inflammatories later (inflammatory phase)"
+  },
+  {
+   "front": "Treat asymptomatic SARS-CoV-2 infection?",
+   "back": "No COVID-specific therapy"
+  },
+  {
+   "front": "Who should get outpatient COVID antivirals?",
+   "back": "Unvaccinated >50, all ≥65, multiple risk factors, immunocompromised (symptomatic)"
+  },
+  {
+   "front": "Principal outpatient COVID antiviral and timing?",
+   "back": "Nirmatrelvir-ritonavir within 5 days of symptom onset"
+  },
+  {
+   "front": "Two cautions with nirmatrelvir-ritonavir?",
+   "back": "Drug–drug interactions (ritonavir); renal dose adjustment, avoid in severe renal dysfunction"
+  },
+  {
+   "front": "COVID rebound?",
+   "back": "Return of viral shedding ± mild symptoms after improvement; extends isolation"
+  },
+  {
+   "front": "Outpatient alternative needing IV for 3 days?",
+   "back": "Remdesivir (RNA polymerase inhibitor)"
+  },
+  {
+   "front": "Molnupiravir limitation?",
+   "back": "Mutagenic; boxed warning limits use with pregnancy potential"
+  },
+  {
+   "front": "Why COVID monoclonal antibodies lost authorization?",
+   "back": "New variants escaped them"
+  },
+  {
+   "front": "NIH hospitalization criteria for COVID-19?",
+   "back": "SpO2 <94% on room air, RR >30, PaO2/FiO2 <300, infiltrates >50%"
+  },
+  {
+   "front": "Hospitalized COVID-19 on low-flow oxygen: treatment?",
+   "back": "Remdesivir + low-dose dexamethasone"
+  },
+  {
+   "front": "Rising O2 need despite remdesivir + dexamethasone with high inflammatory markers?",
+   "back": "Add baricitinib or tocilizumab"
+  },
+  {
+   "front": "Tocilizumab mechanism?",
+   "back": "Monoclonal antibody against IL-6 receptor"
+  },
+  {
+   "front": "Monitoring on high-dose steroids for COVID-19?",
+   "back": "Hyperglycemia and co-infection"
+  },
+  {
+   "front": "Pemivibart use?",
+   "back": "IV pre-exposure prophylaxis for moderate–severe immunocompromised people unlikely to respond to vaccines"
+  },
+  {
+   "front": "Why Janssen adenoviral COVID vaccine was withdrawn?",
+   "back": "Thrombosis with thrombocytopenia syndrome (TTS)"
+  },
+  {
+   "front": "COVID vaccines and minimum ages?",
+   "back": "mRNA ≥6 months; protein subunit (Novavax) ≥12 years"
+  },
+  {
+   "front": "Primary goal of COVID vaccination; why boosters?",
+   "back": "Prevent severe disease/death; immunity wanes and variants escape → updated vaccines"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 71-year-old vaccinated man with hypertension develops fever, cough and myalgias. A home antigen test is positive on day 2 of symptoms. He is not hypoxic and his creatinine is normal. He takes several cardiovascular drugs. What is the most appropriate management?",
+   "options": [
+    "Nirmatrelvir-ritonavir after a review of his medications for drug interactions",
+    "Supportive care only, because he is vaccinated",
+    "Empirical oral antibiotics for possible bacterial pneumonia",
+    "Oral dexamethasone for 10 days",
+    "Tocilizumab infusion"
+   ],
+   "answer": 0,
+   "explain": "He is ≥65, so treatment is recommended regardless of vaccination status. Nirmatrelvir-ritonavir is the principal outpatient antiviral, started within 5 days of symptom onset after reviewing all medications for interactions. (B: Many experts treat all symptomatic adults ≥65 regardless of vaccination status.) (C: Antibiotics are not recommended for routine treatment of COVID-19, because bacterial complications are unusual.) (D: Corticosteroids are used in outpatients only for an acute COPD or asthma exacerbation. He has neither, and he needs no oxygen.) (E: Tocilizumab is for hospitalized patients with escalating oxygen needs and high inflammatory markers.) Source: Ch 0205, Outpatient Management"
+  },
+  {
+   "q": "A 45-year-old woman learns that a coworker with whom she shared an office tested positive for COVID-19. She has no symptoms. When is testing recommended for her?",
+   "options": [
+    "Immediately, and not again if negative",
+    "Only if she develops fever above 39°C",
+    "5 days or more after the exposure",
+    "14 days after the exposure",
+    "Testing is not recommended for asymptomatic people"
+   ],
+   "answer": 2,
+   "explain": "Testing is recommended during respiratory symptoms, or 5 days or later after exposure without symptoms. (A: Testing too early after exposure is not the recommended timing.) (B: Any respiratory symptoms, not a fever threshold, are a reason to test.) (D: 14 days was the early-pandemic quarantine length, not the testing time.) (E: Asymptomatic exposed people are tested ≥5 days after exposure.) Source: Ch 0205, Diagnosis of COVID-19"
+  },
+  {
+   "q": "A 58-year-old man is admitted with COVID-19 pneumonia. His SpO2 is 91% on room air, and he is started on 2 L/min oxygen by nasal cannula. Which treatment combination is recommended?",
+   "options": [
+    "Nirmatrelvir-ritonavir alone",
+    "Remdesivir plus low-dose dexamethasone",
+    "Tocilizumab plus baricitinib",
+    "Convalescent plasma alone",
+    "Broad-spectrum antibiotics alone"
+   ],
+   "answer": 1,
+   "explain": "Patients on low-flow supplemental oxygen are usually treated with remdesivir (antiviral) and low-dose dexamethasone (anti-inflammatory). (A: Nirmatrelvir-ritonavir is the principal outpatient antiviral; in hospital the antiviral named is remdesivir.) (C: Baricitinib or tocilizumab are added only if oxygen needs escalate with high inflammatory markers. They are given as alternatives (\"or\"), not together.) (D: Convalescent plasma has low, variable neutralizing titers, and its authorizations were for outpatients.) (E: Antibiotics are not routinely indicated; they do not treat the viral or inflammatory disease.) Source: Ch 0205, Management in Hospital"
+  },
+  {
+   "q": "A 62-year-old man hospitalized with COVID-19 has received remdesivir and dexamethasone. Over the first 3 days his oxygen requirement keeps rising, and his CRP and ferritin are markedly elevated. Which addition is recommended?",
+   "options": [
+    "A second course of remdesivir",
+    "Molnupiravir",
+    "Convalescent plasma",
+    "Baricitinib",
+    "Increase to high-dose NSAIDs"
+   ],
+   "answer": 3,
+   "explain": "If the oxygen requirement escalates in the first 4 days despite remdesivir and dexamethasone, with high inflammatory markers, add baricitinib or tocilizumab. (A: The chapter does not recommend repeating remdesivir.) (B: Molnupiravir is an outpatient option when other treatments are not feasible.) (C: Convalescent plasma has moderately low neutralizing-antibody titers, which limits its effectiveness and reproducibility; it is not the recommended escalation.) (E: Most experts suggest avoiding NSAIDs or limiting them to lower doses.) Source: Ch 0205, Management in Hospital"
+  },
+  {
+   "q": "A 4-year-old Latino boy is admitted with 5 days of persistent fever, rash, abdominal pain, diarrhea and reduced cardiac function. CRP and ferritin are markedly elevated. He had COVID-19 one month ago. What is the most likely diagnosis?",
+   "options": [
+    "Long COVID",
+    "Bacterial superinfection of COVID-19",
+    "Acute COVID-19 pneumonia",
+    "Thrombosis with thrombocytopenia syndrome",
+    "Multisystem inflammatory syndrome in children (MIS-C)"
+   ],
+   "answer": 4,
+   "explain": "MIS-C is persistent fever with multiorgan involvement (GI, skin, cardiac and others) and raised inflammatory markers after COVID-19. Black and Latino children aged 3–12 years are at highest risk in the US. (A: Long COVID lasts ≥3 months and is not defined by an acute febrile inflammatory multiorgan illness.) (B: Bacterial superinfection usually presents as bacteremia or respiratory infection, not this syndrome.) (C: The infection was a month ago, and the picture is multisystem rather than pneumonia.) (D: TTS was linked to the adenoviral vector vaccine, not to infection.) Source: Ch 0205, Epidemiology"
+  },
+  {
+   "q": "A 34-year-old woman with symptomatic COVID-19 is being considered for an oral antiviral. She is trying to conceive. Which outpatient antiviral is limited in this situation by a boxed warning?",
+   "options": [
+    "Molnupiravir",
+    "Nirmatrelvir-ritonavir",
+    "Remdesivir",
+    "Pemivibart",
+    "Tixagevimab-cilgavimab"
+   ],
+   "answer": 0,
+   "explain": "Molnupiravir carries a boxed warning about its mutagenic properties, which limits its use in patients who could become pregnant. (B: The cautions for nirmatrelvir-ritonavir are drug interactions and renal function.) (C: Remdesivir's drawback is that it needs IV doses over 3 days.) (D: Pemivibart is IV pre-exposure prophylaxis for immunocompromised people, not treatment.) (E: Tixagevimab-cilgavimab was a long-acting antibody for prevention; its EUA ended in 2023.) Source: Ch 0205, Outpatient Management"
+  },
+  {
+   "q": "A 66-year-old woman with COVID-19 has a respiratory rate of 34/min, SpO2 93% on room air and patchy infiltrates involving about one-third of both lungs. Which finding meets NIH criteria for hospitalization?",
+   "options": [
+    "Her age over 65 alone",
+    "The extent of lung infiltrates",
+    "Her respiratory rate",
+    "Her fever",
+    "A positive antigen test"
+   ],
+   "answer": 2,
+   "explain": "NIH criteria for hospitalization: SpO2 <94% on room air, respiratory rate >30/min, PaO2/FiO2 <300 mmHg, or infiltrates >50% of lung fields. A rate of 34/min meets a criterion. (A: Age raises the risk of severe disease but is not a hospitalization criterion by itself.) (B: About one-third of the lungs is below the >50% threshold.) (D: Fever is not among the criteria.) (E: A positive test confirms infection; it does not indicate admission.) Source: Ch 0205, Indications for Hospitalization"
+  },
+  {
+   "q": "A 52-year-old man with COVID-19 has a fever of 38.9°C and myalgias. He asks which antipyretic to use. Which is preferred?",
+   "options": [
+    "Ibuprofen",
+    "Acetaminophen",
+    "Naproxen",
+    "High-dose aspirin",
+    "Prednisone"
+   ],
+   "answer": 1,
+   "explain": "Fever should be controlled preferably with acetaminophen. (A: Questions have been raised about NSAIDs and worse outcomes; experts suggest avoiding them or using low doses.) (C: Naproxen is an NSAID; same reasoning as A.) (D: Aspirin is continued at usual doses if already taken, not used at high dose as an antipyretic.) (E: Steroids are not antipyretics for COVID-19. They are for hospitalized patients on oxygen or for COPD/asthma exacerbations.) Source: Ch 0205, General Medical Management"
+  },
+  {
+   "q": "A 48-year-old hospitalized man with COVID-19 pneumonia has no signs of bacterial infection. Which statement about antibiotics is correct?",
+   "options": [
+    "All hospitalized COVID-19 patients need broad-spectrum antibiotics",
+    "Antibiotics shorten the course of viral pneumonia",
+    "Azithromycin should be given routinely",
+    "Antibiotics are not routinely indicated because bacterial co-infection is uncommon",
+    "Antibiotics prevent long COVID"
+   ],
+   "answer": 3,
+   "explain": "Bacterial infection is an uncommon complication of COVID-19, so antibiotics are not generally indicated. Empirical regimens are considered only when the diagnosis is uncertain, then de-escalated if there is no evidence of bacterial infection. (A: There are insufficient data to recommend empirical broad-spectrum antibiotics without another indication.) (B: Antibiotics do not act on the virus.) (C: Antibiotics are not recommended for routine treatment.) (E: The chapter links vaccination, not antibiotics, to less long COVID.) Source: Ch 0205, General Medical Management; Treatment of Complications"
+  },
+  {
+   "q": "A 76-year-old man hospitalized with COVID-19 takes aspirin, atorvastatin and lisinopril at home. He has no bleeding risk. What should be done with these medications?",
+   "options": [
+    "Continue all three",
+    "Stop lisinopril, because ACE inhibitors worsen COVID-19",
+    "Stop atorvastatin during the acute illness",
+    "Stop all three until recovery",
+    "Replace lisinopril with a calcium-channel blocker"
+   ],
+   "answer": 0,
+   "explain": "Common chronic medications should generally be continued: aspirin (unless there is a clear bleeding risk), statins, and ACE inhibitors or ARBs. (B: Experts agree ACE inhibitors and ARBs should usually be continued.) (C: Statins are continued.) (D: All three are continued.) (E: There is no recommendation to switch antihypertensive class.) Source: Ch 0205, Management in Hospital"
+  },
+  {
+   "q": "A 57-year-old man is admitted with COVID-19 pneumonia and needs 2 L/min oxygen. He has no history of venous thromboembolism and is not bleeding. In addition to his COVID-specific therapy, what should be started?",
+   "options": [
+    "Nothing further; thrombosis is rare in COVID-19",
+    "Aspirin only",
+    "Anticoagulation to prevent venous thromboembolism",
+    "An inferior vena cava filter",
+    "Thrombolysis"
+   ],
+   "answer": 2,
+   "explain": "Thromboembolic complications are common, so all hospitalized patients with COVID-19 should receive anticoagulation to prevent venous thromboembolism. (A: Thromboembolism, mostly VTE, is common in severe disease.) (B: Aspirin is continued if already taken; it is not the recommended VTE prevention.) (D: The chapter does not recommend IVC filters.) (E: There is no established clot; thrombolysis is not prevention.) Source: Ch 0205, General Medical Management; Management in Hospital"
+  },
+  {
+   "q": "A 40-year-old woman with a positive SARS-CoV-2 NAAT has a chest radiograph showing bilateral lower-zone ground-glass opacities. A colleague suggests chest CT to confirm COVID-19 instead of testing in future cases. What is the correct role of chest CT?",
+   "options": [
+    "First-line diagnostic test for COVID-19",
+    "Mainly for medical management of respiratory disease, not primary diagnosis",
+    "Required before starting any antiviral",
+    "Never useful in COVID-19",
+    "Screening of asymptomatic exposed contacts"
+   ],
+   "answer": 1,
+   "explain": "Chest CT may be more sensitive than radiographs but should be used mainly for medical management of respiratory disease, not as a primary diagnostic tool. (A: Diagnosis rests on antigen or molecular (NAAT) testing.) (C: Antivirals are started on clinical grounds and a positive test; CT is not required.) (D: CT findings can be read systematically as typical, indeterminate or atypical, so it has a role.) (E: CT is not a primary diagnostic or screening tool; exposed contacts are tested with antigen or molecular tests ≥5 days after exposure.) Source: Ch 0205, Diagnosis of COVID-19"
+  },
+  {
+   "q": "A 49-year-old woman had COVID-19 four months ago. She still has fatigue, difficulty concentrating and exertional dyspnea, with normal investigations. What is the most likely diagnosis?",
+   "options": [
+    "Acute COVID-19 rebound",
+    "MIS-A",
+    "Chronic bacterial pneumonia",
+    "Thrombosis with thrombocytopenia syndrome",
+    "Long COVID"
+   ],
+   "answer": 4,
+   "explain": "Long COVID is a chronic condition after SARS-CoV-2 infection lasting at least 3 months. Common symptoms are fatigue, cognitive deficits, cough, dyspnea and chest pain. (A: Rebound is a return of viral shedding shortly after initial improvement, usually after antiviral treatment; it is not months later.) (B: MIS-A is a rare multisystem inflammatory syndrome with persistent fever and raised inflammatory markers.) (C: Normal investigations and the time course do not fit bacterial pneumonia.) (D: TTS was linked to the adenoviral vector vaccine.) Source: Ch 0205, Clinical Course"
+  },
+  {
+   "q": "Shortly after receiving one COVID-19 vaccine, a patient developed cerebral venous thrombosis with a low platelet count. This complication led to withdrawal of that vaccine's authorization in the United States. Which type of vaccine was it?",
+   "options": [
+    "mRNA vaccine (Pfizer-BioNTech)",
+    "mRNA vaccine (Moderna)",
+    "Protein subunit vaccine (Novavax)",
+    "Adenoviral vector vaccine (Janssen)",
+    "Bivalent BA.4/BA.5 mRNA booster"
+   ],
+   "answer": 3,
+   "explain": "The adenoviral vector vaccine's EUA was withdrawn in June 2023 because of its association with thrombosis with thrombocytopenia syndrome (TTS). (A: Pfizer-BioNTech mRNA vaccines remain available to everyone ≥6 months.) (B: Moderna mRNA vaccines remain available to everyone ≥6 months.) (C: The protein subunit vaccine remains available to everyone ≥12 years.) (E: Bivalent mRNA boosters were replaced by updated monovalent vaccines to match variants, not withdrawn for TTS.) Source: Ch 0205, Prevention by Immunoprophylaxis"
+  }
+ ]
+},
+{
  "id": "harrison-ch0206-influenza",
  "name": "Influenza (Harrison Ch 206)",
  "blurb": "Step 2 CK review of Harrison's 22e Chapter 206: Influenza.",
@@ -50979,6 +52443,1422 @@ const HARRISON_TOPICS = [
    ],
    "answer": 2,
    "explain": "After cabotegravir-LA PrEP, an INSTI resistance genotype should be done. If ART starts before the result, use boosted darunavir plus tenofovir and emtricitabine. (A: INSTI resistance may be present after cabotegravir exposure.) (B: INSTI resistance may be present after cabotegravir exposure.) (D: Cabotegravir monotherapy isn't treatment.) (E: Two NRTIs alone are a PrEP regimen, not treatment.) Source: Ch 0208, Table 208-24"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0211-measles",
+ "name": "Measles (Harrison Ch 211)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 211: Measles.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "Measles virus classification?",
+   "back": "Morbillivirus (Paramyxoviridae); nonsegmented single-stranded negative-sense RNA"
+  },
+  {
+   "front": "Why old measles vaccines still protect worldwide?",
+   "back": "Virus is antigenically monotypic (stable surface proteins)"
+  },
+  {
+   "front": "Why measles vaccine needs a cold chain?",
+   "back": "Virus inactivated by heat and light; reconstituted vaccine loses potency within an hour"
+  },
+  {
+   "front": "Secondary attack rate of measles in susceptible contacts?",
+   "back": ">90%"
+  },
+  {
+   "front": "Proportion susceptible that still permits measles outbreaks?",
+   "back": "<10%"
+  },
+  {
+   "front": "Measles animal reservoir or latent carrier state?",
+   "back": "None; maintained only by chains of acute infection"
+  },
+  {
+   "front": "When infants lose maternal measles antibody?",
+   "back": "Generally before 6–9 months"
+  },
+  {
+   "front": "Measles infectious period?",
+   "back": "Several days before through several days after rash onset"
+  },
+  {
+   "front": "Why isolation controls measles poorly?",
+   "back": "Patients are infectious before the disease is recognizable"
+  },
+  {
+   "front": "Measles transmission routes?",
+   "back": "Respiratory droplets; airborne aerosols in enclosed spaces; direct contact; poor fomite survival"
+  },
+  {
+   "front": "Measles incubation period?",
+   "back": "~10 days to fever, ~14 days to rash"
+  },
+  {
+   "front": "Evidence of health care worker measles immunity?",
+   "back": "Two documented vaccine doses or measles IgG"
+  },
+  {
+   "front": "Measles prodrome?",
+   "back": "Fever, malaise, then cough, coryza, conjunctivitis worsening over 4 days"
+  },
+  {
+   "front": "Koplik's spots?",
+   "back": "Pathognomonic bluish-white ~1 mm dots with red halo on buccal mucosa opposite lower molars"
+  },
+  {
+   "front": "Timing of Koplik's spots?",
+   "back": "~2 days before rash; fade as rash appears"
+  },
+  {
+   "front": "Measles rash onset site and spread?",
+   "back": "Behind ears, neck, hairline → face, trunk, arms → legs/feet by day 2; becomes confluent"
+  },
+  {
+   "front": "How the measles rash fades?",
+   "back": "Same order it appeared, from day 3–4; may desquamate"
+  },
+  {
+   "front": "Why measles rash may be absent?",
+   "back": "Rash is from cellular immune response; absent with impaired cellular immunity"
+  },
+  {
+   "front": "Measles without rash in T-cell deficiency—risk?",
+   "back": "High fatality; giant cell pneumonitis"
+  },
+  {
+   "front": "Agammaglobulinemia vs T-cell defect in measles?",
+   "back": "Agammaglobulinemia recovers fully; severe T-cell defects → severe/fatal disease"
+  },
+  {
+   "front": "Post-measles immunosuppression consequences?",
+   "back": "Secondary pneumonia/diarrhea, suppressed TST, TB reactivation, loss of prior antibody memory"
+  },
+  {
+   "front": "Effect of measles on tuberculin skin test?",
+   "back": "Suppressed delayed-type hypersensitivity (false negative)"
+  },
+  {
+   "front": "Rubella vs measles?",
+   "back": "Rubella milder, no cough, posterior auricular/suboccipital nodes"
+  },
+  {
+   "front": "Roseola vs measles?",
+   "back": "Roseola rash appears after fever subsides"
+  },
+  {
+   "front": "Mononucleosis vs measles blood count?",
+   "back": "Mono: atypical lymphocytosis; measles: leukopenia"
+  },
+  {
+   "front": "CDC clinical case definition of measles?",
+   "back": "Maculopapular rash ≥3 days + fever ≥38.3°C + cough, coryza or conjunctivitis"
+  },
+  {
+   "front": "Most common lab test for measles?",
+   "back": "Serology: measles IgM (or ≥4-fold IgG rise)"
+  },
+  {
+   "front": "Cause of false-negative measles IgM?",
+   "back": "Specimen drawn too early (IgM may appear only 4–5+ days after rash)"
+  },
+  {
+   "front": "Test distinguishing wild-type from vaccine measles?",
+   "back": "RT-PCR with genotyping"
+  },
+  {
+   "front": "When is lab confirmation of measles unnecessary?",
+   "back": "Large outbreak with epidemiologic link to confirmed case"
+  },
+  {
+   "front": "Specific antiviral for measles?",
+   "back": "None; supportive care (ribavirin unproven)"
+  },
+  {
+   "front": "Treatment that reduces measles mortality?",
+   "back": "Vitamin A for all children with measles"
+  },
+  {
+   "front": "WHO vitamin A dose for measles, child ≥12 months?",
+   "back": "200,000 IU orally daily for 2 days"
+  },
+  {
+   "front": "Vitamin A dose for measles, <12 months?",
+   "back": "6–11 mo 100,000 IU; <6 mo 50,000 IU, daily for 2 days"
+  },
+  {
+   "front": "When to give a third vitamin A dose?",
+   "back": "2–6 weeks later if vitamin A deficiency"
+  },
+  {
+   "front": "Most common measles complications?",
+   "back": "Secondary bacterial otitis media and bronchopneumonia"
+  },
+  {
+   "front": "Clue to bacterial superinfection in measles?",
+   "back": "Fever recurs or fails to subside with the rash"
+  },
+  {
+   "front": "Airway complication of measles in young children?",
+   "back": "Croup (laryngotracheobronchitis)"
+  },
+  {
+   "front": "Post-measles encephalomyelitis?",
+   "back": "Autoimmune demyelination within 2 weeks of rash; ~1/1000; older children/adults"
+  },
+  {
+   "front": "Measles inclusion body encephalitis?",
+   "back": "Persistent virus in defective cellular immunity; months later; fatal"
+  },
+  {
+   "front": "SSPE?",
+   "back": "Persistent measles virus; seizures and progressive decline; death 5–15 y later; infection <2 y old"
+  },
+  {
+   "front": "Measles case-fatality in developed vs African endemic settings?",
+   "back": "0.01–0.1% vs 5–10% (up to 20–30% in refugee camps)"
+  },
+  {
+   "front": "Immunoglobulin timing after measles exposure?",
+   "back": "Within 72 h usually prevents; up to 6 days modifies disease"
+  },
+  {
+   "front": "Who gets immunoglobulin after measles exposure?",
+   "back": "Susceptible infants <1 y, immunocompromised, pregnant women; all unimmunized household children"
+  },
+  {
+   "front": "Immunoglobulin route for exposed pregnant or immunocompromised?",
+   "back": "IV immunoglobulin"
+  },
+  {
+   "front": "Measles seroconversion by age at first dose?",
+   "back": "~85% at 9 months; ~95% at 12 months"
+  },
+  {
+   "front": "Mild illness at time of measles vaccination?",
+   "back": "Not a reason to withhold vaccine"
+  },
+  {
+   "front": "Measles vaccine in HIV?",
+   "back": "Recommended unless severely immunocompromised"
+  },
+  {
+   "front": "Measles vaccine contraindication?",
+   "back": "Severe cellular immune deficiency (vaccine-virus pneumonitis/CNS infection)"
+  },
+  {
+   "front": "MMR adverse effects and autism?",
+   "back": "Fever 5–15%, rash ~5%, thrombocytopenia 1/40,000; no autism link (paper retracted)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "An unvaccinated 5-year-old has had 3 days of fever, cough, runny nose and red eyes. On examination there are tiny bluish-white dots with surrounding erythema on the buccal mucosa opposite the lower molars. There is no rash yet. What is the most likely diagnosis?",
+   "options": [
+    "Rubella",
+    "Roseola (exanthem subitum)",
+    "Measles",
+    "Kawasaki disease",
+    "Scarlet fever"
+   ],
+   "answer": 2,
+   "explain": "Fever, cough, coryza and conjunctivitis with Koplik's spots (bluish-white dots with erythema opposite the lower molars) is measles; Koplik's spots are pathognomonic and appear ~2 days before the rash. (A: Rubella is milder, without cough, and has posterior auricular or suboccipital lymphadenopathy.) (B: In roseola the rash appears after the fever subsides; Koplik's spots are specific to measles.) (D: Kawasaki disease is in the differential of fever and rash, but Koplik's spots are pathognomonic of measles.) (E: Scarlet fever is in the differential, but Koplik's spots are pathognomonic of measles.) Source: Ch 0211, Clinical Manifestations"
+  },
+  {
+   "q": "A 24-year-old unvaccinated traveler returning from an area with circulating measles has fever, cough, conjunctivitis and a maculopapular rash that began 1 day ago. Serum measles IgM drawn today is negative. What is the most appropriate interpretation and next step?",
+   "options": [
+    "The result may be falsely negative because it was drawn too early; repeat IgM testing several days after rash onset",
+    "Measles is excluded; discontinue isolation precautions",
+    "Send a single measles IgG level; a positive result confirms acute measles",
+    "Start ribavirin, since a negative IgM indicates severe disease",
+    "Repeat IgM testing in 3 months to allow the antibody to peak"
+   ],
+   "answer": 0,
+   "explain": "Measles IgM may not be detectable until 4–5 days or more after rash onset, so an early specimen can be falsely negative; retest later. (B: An early negative IgM does not exclude measles, and precautions against nosocomial spread are needed.) (C: Serologic diagnosis needs IgM or a fourfold rise in IgG between acute and convalescent sera, not a single IgG.) (D: Ribavirin's benefit is unproven, and a negative IgM does not indicate severity.) (E: IgM usually falls to undetectable levels within 4–8 weeks of rash onset, so testing at 3 months would miss it.) Source: Ch 0211, Diagnosis"
+  },
+  {
+   "q": "A previously healthy 2-year-old in the United States is diagnosed with measles. He is well hydrated and has no signs of bacterial infection. Besides supportive care, which treatment is recommended?",
+   "options": [
+    "Vitamin A 50,000 IU as a single dose",
+    "Vitamin A 100,000 IU daily for 2 days",
+    "No vitamin A, because vitamin A deficiency is not a recognized problem in the United States",
+    "Vitamin A 200,000 IU daily for 2 consecutive days",
+    "Vitamin A 200,000 IU once, repeated weekly until the rash resolves"
+   ],
+   "answer": 3,
+   "explain": "WHO recommends 200,000 IU of oral vitamin A once daily for 2 consecutive days for all children with measles aged ≥12 months. (A: 50,000 IU daily is the dose for children <6 months, and it is given for 2 days.) (B: 100,000 IU daily is the dose for children 6–11 months.) (C: Many US children with measles have low vitamin A levels and more measles-associated morbidity; it is recommended for all children with measles.) (E: The regimen is 2 consecutive days; a third dose 2–6 weeks later is only for evidence of vitamin A deficiency.) Source: Ch 0211, Treatment"
+  },
+  {
+   "q": "A 3-year-old with measles had fever that began to settle as the rash appeared. On day 5 of the rash the fever returns, and she has ear pain with a bulging, red tympanic membrane. What is the most appropriate management?",
+   "options": [
+    "Ribavirin",
+    "Prompt antibiotic treatment",
+    "No treatment, because the fever is part of the measles course",
+    "Measles immunoglobulin",
+    "Vitamin A alone, withholding antibiotics"
+   ],
+   "answer": 1,
+   "explain": "Recurrence of fever after it begins to settle suggests secondary bacterial infection; otitis media is among the most common, and prompt antibiotics are indicated. (A: Ribavirin has unproven benefit and is not treatment for bacterial otitis.) (C: Recurrent fever or fever that fails to subside with the rash suggests bacterial superinfection, not the measles course.) (D: Immunoglobulin is post-exposure prophylaxis, not treatment of complications.) (E: Vitamin A is given to all children with measles, but clinical bacterial infection needs prompt antibiotics.) Source: Ch 0211, Complications"
+  },
+  {
+   "q": "An unvaccinated 19-year-old develops fever, seizures and confusion 10 days after the onset of a measles rash. MRI shows periventricular demyelination, and measles virus is not detected in brain tissue. What is the mechanism of this complication?",
+   "options": [
+    "Persistent measles virus replication in the brain",
+    "Secondary bacterial infection of the central nervous system",
+    "Infection with attenuated vaccine virus",
+    "Reactivation of latent tuberculosis",
+    "An autoimmune response triggered by measles virus infection"
+   ],
+   "answer": 4,
+   "explain": "Post-measles encephalomyelitis occurs within 2 weeks of rash, mainly in older children and adults; periventricular demyelination, anti-myelin basic protein responses and absence of virus in the brain point to an autoimmune process. (A: Persistent viral infection causes MIBE and SSPE, which occur months to years later.) (B: Secondary bacterial infections in measles mainly involve the respiratory tract (otitis media, bronchopneumonia).) (C: Vaccine-virus disease occurs in vaccinated persons with severe cellular immune deficiency; this patient was unvaccinated.) (D: TB reactivation can follow measles but does not explain demyelination within 2 weeks of rash.) Source: Ch 0211, Complications"
+  },
+  {
+   "q": "A 12-year-old who had measles at 1 year of age in a refugee camp now has 6 months of declining school performance and seizures, with steady worsening of cognitive and motor function. What is the most likely diagnosis?",
+   "options": [
+    "Subacute sclerosing panencephalitis",
+    "Post-measles encephalomyelitis",
+    "Measles inclusion body encephalitis",
+    "Reactivation of latent tuberculosis",
+    "Measles reinfection"
+   ],
+   "answer": 0,
+   "explain": "SSPE is caused by persistent measles virus, most often after infection at <2 years of age, and causes seizures with progressive cognitive and motor decline, leading to death 5–15 years after infection. (B: Post-measles encephalomyelitis occurs within 2 weeks of the rash.) (C: MIBE affects people with defective cellular immunity and occurs months after infection.) (D: TB reactivation follows measles during the post-measles immunosuppression of weeks to months, not years later with progressive cognitive decline.) (E: Immunity after natural measles infection is generally lifelong.) Source: Ch 0211, Complications"
+  },
+  {
+   "q": "A 4-month-old infant born at 30 weeks' gestation lives with an older brother who was diagnosed with measles today. The infant was exposed 2 days ago. What is the most appropriate step for the infant?",
+   "options": [
+    "Give measles vaccine now",
+    "No intervention, because maternal antibody protects infants under 6 months",
+    "Give immunoglobulin now",
+    "Give ribavirin as prophylaxis",
+    "Observe and give immunoglobulin only if a rash develops"
+   ],
+   "answer": 2,
+   "explain": "Immunoglobulin given shortly after exposure (within 72 h usually prevents infection) is recommended for susceptible household contacts at risk of severe measles, including children <1 year; all unimmunized children in the household should receive it. (A: The recommended age of first vaccination is 6–15 months.) (B: Infants <6 months are usually protected by maternal antibody, except premature infants.) (D: Ribavirin's benefit has not been demonstrated, and it is not a prophylactic agent in the chapter.) (E: Immunoglobulin works when given shortly after exposure (within 72 h, and up to 6 days); waiting for rash loses that window.) Source: Ch 0211, Passive Immunization"
+  },
+  {
+   "q": "A 30-year-old woman who is 20 weeks pregnant has no evidence of measles immunity. She was exposed to a coworker with measles 2 days ago. What is recommended?",
+   "options": [
+    "No action, since measles is mild in adults",
+    "Intramuscular immunoglobulin 0.5 mL/kg",
+    "Ribavirin prophylaxis",
+    "Intravenous immunoglobulin 400 mg/kg",
+    "Vitamin A 200,000 IU daily for 2 days"
+   ],
+   "answer": 3,
+   "explain": "Pregnant women are at risk of severe measles and are recommended immunoglobulin; immunocompromised and pregnant persons should receive 400 mg/kg intravenously. (A: Pregnant women are a priority group for post-exposure immunoglobulin because of the risk of severe measles.) (B: The intramuscular dose is the standard regimen, but immunocompromised and pregnant persons should receive the IV dose.) (C: Ribavirin's clinical benefit has not been demonstrated in trials.) (E: Vitamin A is treatment for children with measles, not post-exposure prophylaxis.) Source: Ch 0211, Passive Immunization"
+  },
+  {
+   "q": "A 6-year-old receiving chemotherapy for leukemia, with severely impaired T-cell function, develops fever, cough and progressive pneumonia 2 weeks after his sister had measles. He never develops a rash. Respiratory secretions show multinucleated giant cells. What best explains the absence of rash?",
+   "options": [
+    "Lack of antibody production",
+    "Impaired cellular immune response",
+    "The illness is rubella rather than measles",
+    "Secondary bacterial pneumonia",
+    "Koplik's spots replace the rash in immunocompromised patients"
+   ],
+   "answer": 1,
+   "explain": "The measles rash is a consequence of the cellular immune response, so it may not develop with impaired cellular immunity; these patients have high case-fatality and often giant cell pneumonitis. (A: Children with agammaglobulinemia recover fully from measles; the rash reflects cellular, not antibody, immunity.) (C: Rubella is a milder illness without cough; giant cells point to measles.) (D: Giant cells in respiratory secretions indicate measles virus replication (giant cell pneumonitis).) (E: Koplik's spots precede the rash and fade as it appears; they do not replace it.) Source: Ch 0211, Clinical Manifestations"
+  },
+  {
+   "q": "A 4-year-old is evaluated as a household contact of an adult with active tuberculosis. She recovered from measles 3 weeks ago. Her tuberculin skin test shows 0 mm of induration. What is the best interpretation?",
+   "options": [
+    "The result may be falsely negative because measles suppresses delayed-type hypersensitivity",
+    "The result reliably excludes tuberculosis infection",
+    "The result indicates a permanent T-cell deficiency that contraindicates future live vaccines",
+    "The result suggests that the measles diagnosis was wrong",
+    "The result reflects lifelong anergy after measles"
+   ],
+   "answer": 0,
+   "explain": "After measles, delayed-type hypersensitivity to recall antigens such as tuberculin is suppressed for at least several weeks to months, so a negative TST may be falsely negative. (B: Suppressed DTH after measles makes a negative TST unreliable.) (C: Post-measles immunosuppression is transient (weeks to months), not a permanent deficiency.) (D: Suppressed tuberculin responses are an expected effect of measles.) (E: The suppression persists for weeks to months, not lifelong.) Source: Ch 0211, Immune Responses"
+  },
+  {
+   "q": "A 20-year-old has a mild illness with low-grade fever and a maculopapular rash. He has no cough, coryza or conjunctivitis. Examination shows tender posterior auricular and suboccipital lymph nodes. What is the most likely diagnosis?",
+   "options": [
+    "Measles",
+    "Roseola",
+    "Infectious mononucleosis",
+    "Kawasaki disease",
+    "Rubella"
+   ],
+   "answer": 4,
+   "explain": "Rubella is a milder illness without cough and with distinctive posterior auricular or suboccipital lymphadenopathy. (A: Measles has a prodrome of cough, coryza and conjunctivitis.) (B: In roseola the rash appears after fever has subsided.) (C: Infectious mononucleosis is marked by atypical lymphocytosis.) (D: Kawasaki disease is in the differential, but posterior auricular and suboccipital nodes without cough are characteristic of rubella.) Source: Ch 0211, Differential Diagnosis"
+  },
+  {
+   "q": "A hospital is reviewing staff after a child with measles was seen in its emergency department. Which finding documents that a health care worker is immune to measles?",
+   "options": [
+    "One documented dose of measles vaccine",
+    "A history of caring for patients with measles without becoming ill",
+    "Two documented doses of measles vaccine or detectable measles IgG",
+    "A negative measles IgM",
+    "A negative tuberculin skin test"
+   ],
+   "answer": 2,
+   "explain": "Health care worker immunity is documented by proof of two doses of measles vaccine or detection of measles IgG. (A: The chapter specifies two doses.) (B: A history of exposure without illness is not documentation of immunity.) (D: IgM is a marker of acute primary infection, not of immunity.) (E: A tuberculin skin test measures response to tuberculin, not measles immunity.) Source: Ch 0211, Epidemiology"
+  },
+  {
+   "q": "In many countries with low vaccine coverage and dense urban populations, the first routine measles vaccine dose is given at 9 months rather than 12 months. What is the main reason?",
+   "options": [
+    "Maternal antibody persists until about 15 months",
+    "Measles vaccine is ineffective after 12 months of age",
+    "Seroconversion is higher at 9 months than at 12 months",
+    "A substantial proportion of children acquire measles before 12 months in such settings",
+    "The vaccine virus is more stable in younger infants"
+   ],
+   "answer": 3,
+   "explain": "The age of first vaccination balances seroconversion against the chance of acquiring measles before that age; in dense, low-coverage settings cumulative incidence can reach 50% by 1 year, with many cases before 9 months. (A: Maternal antibody is generally lost before 6–9 months.) (B: Vaccination after 12 months is effective; seroconversion is ~95% at 12 months.) (C: Seroconversion is ~85% at 9 months, lower than ~95% at 12 months.) (E: Measles vaccines are inactivated by light and heat; stability does not depend on recipient age.) Source: Ch 0211, Active Immunization"
+  },
+  {
+   "q": "A 3-year-old with HIV who is not severely immunocompromised is due for measles vaccination. Today he has a mild cold with rhinorrhea and no fever. What is the most appropriate action?",
+   "options": [
+    "Withhold measles vaccine permanently because of HIV",
+    "Give measles vaccine today",
+    "Give immunoglobulin instead of vaccine",
+    "Delay vaccination until the cold resolves",
+    "Check measles IgM before deciding"
+   ],
+   "answer": 1,
+   "explain": "Routine measles vaccination is recommended for children with HIV unless severely immunocompromised, and concomitant common childhood illness is not a valid reason to withhold vaccination. (A: Measles vaccine is well tolerated and immunogenic in children with HIV and is withheld only if severely immunocompromised.) (C: Immunoglobulin is post-exposure prophylaxis for at-risk contacts, not a substitute for routine vaccination.) (D: Common childhood illness at the time of vaccination may reduce the response but is not a valid reason to withhold it.) (E: IgM is a marker of acute primary infection and is not needed before vaccination.) Source: Ch 0211, Active Immunization"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0214-rabies-and-other-rhabdovirus-infections",
+ "name": "Rabies and Other Rhabdovirus Infections (Harrison Ch 214)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 214: Rabies and Other Rhabdovirus Infections.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "Rabies virus family, genus and genome?",
+   "back": "Rhabdoviridae, Lyssavirus; nonsegmented negative-sense single-strand RNA"
+  },
+  {
+   "front": "Source of ~99% of human rabies worldwide?",
+   "back": "Dogs (endemic canine rabies, Asia and Africa)"
+  },
+  {
+   "front": "Source of most indigenously acquired US human rabies?",
+   "back": "Bat rabies virus variants (silver-haired/tricolored bats)"
+  },
+  {
+   "front": "Why US bat rabies often has no bite history?",
+   "back": "Small bat bites go unrecognized; virus adapted to replicate in skin"
+  },
+  {
+   "front": "US terrestrial wildlife rabies reservoirs?",
+   "back": "Raccoons (East Coast), skunks (Midwest, California), foxes (NM, AZ, Alaska)"
+  },
+  {
+   "front": "Commonest rabid domestic animal in the US?",
+   "back": "Cats"
+  },
+  {
+   "front": "Nonbite routes of rabies transmission?",
+   "back": "Lab or bat-cave aerosols; corneal and solid-organ transplants from undiagnosed donors"
+  },
+  {
+   "front": "Usual rabies incubation period?",
+   "back": "20–90 days (rarely days or >1 year)"
+  },
+  {
+   "front": "Where is rabies virus during most of incubation?",
+   "back": "At or near the inoculation site (binds nicotinic ACh receptors at NMJ)"
+  },
+  {
+   "front": "How rabies virus reaches the CNS?",
+   "back": "Retrograde fast axonal transport along peripheral nerves (not blood)"
+  },
+  {
+   "front": "How rabies virus reaches saliva?",
+   "back": "Centrifugal spread along nerves to salivary glands; replicates in acinar cells"
+  },
+  {
+   "front": "Most characteristic rabies pathology?",
+   "back": "Negri bodies: eosinophilic cytoplasmic neuronal inclusions (Purkinje cells, hippocampus)"
+  },
+  {
+   "front": "Are Negri bodies always present in rabies?",
+   "back": "No; minority of neurons and not in all cases"
+  },
+  {
+   "front": "Why rabies is fatal despite mild CNS pathology?",
+   "back": "Neuronal dysfunction, not neuronal death"
+  },
+  {
+   "front": "Earliest specific symptom of rabies?",
+   "back": "Paresthesia, pain or itch at the healed bite site (50–80%)"
+  },
+  {
+   "front": "Rabies prodrome duration and features?",
+   "back": "2–10 days: fever, malaise, nausea, vomiting, local wound-site symptoms"
+  },
+  {
+   "front": "Two forms of rabies and frequency?",
+   "back": "Encephalitic (furious) 80%; paralytic 20%"
+  },
+  {
+   "front": "Hallmark of encephalitic rabies?",
+   "back": "Hydrophobia (painful inspiratory/pharyngeal spasm on swallowing liquids)"
+  },
+  {
+   "front": "Aerophobia?",
+   "back": "Same spasms triggered by a draft of air"
+  },
+  {
+   "front": "Mental status pattern in encephalitic rabies?",
+   "back": "Hyperexcitable episodes alternating with complete lucidity"
+  },
+  {
+   "front": "Autonomic features of rabies?",
+   "back": "Hypersalivation, gooseflesh, arrhythmia, priapism"
+  },
+  {
+   "front": "Cause of 'foaming at the mouth' in rabies?",
+   "back": "Hypersalivation plus pharyngeal dysfunction"
+  },
+  {
+   "front": "Paralytic rabies features?",
+   "back": "Flaccid weakness starting in the bitten limb → quadriparesis, facial weakness, sphincter involvement; no hydrophobia"
+  },
+  {
+   "front": "Common misdiagnosis of paralytic rabies?",
+   "back": "Guillain-Barré syndrome"
+  },
+  {
+   "front": "Favor paralytic rabies over GBS?",
+   "back": "Fever, bladder dysfunction, normal sensory exam, CSF pleocytosis"
+  },
+  {
+   "front": "Late complications of rabies with ICU care?",
+   "back": "SIADH or DI, cardiac/respiratory failure, pulmonary edema, GI bleeding, multiorgan failure"
+  },
+  {
+   "front": "Typical CSF in rabies?",
+   "back": "Mild mononuclear pleocytosis, mildly raised protein"
+  },
+  {
+   "front": "CSF >1000 WBC/μL in suspected rabies?",
+   "back": "Unusual: look for an alternative diagnosis"
+  },
+  {
+   "front": "When to consider rabies?",
+   "back": "Acute atypical encephalitis or acute flaccid paralysis (incl. suspected GBS), even without bite history or hydrophobia"
+  },
+  {
+   "front": "Best skin biopsy site for rabies?",
+   "back": "Nape of the neck (nerves at hair follicle bases)"
+  },
+  {
+   "front": "Antemortem rabies specimens?",
+   "back": "Serum, CSF, fresh saliva, nuchal skin biopsy"
+  },
+  {
+   "front": "Rabies tests on saliva and skin?",
+   "back": "RT-PCR (saliva, skin); DFA (skin biopsy, brain)"
+  },
+  {
+   "front": "Diagnostic value of serum rabies neutralizing antibody?",
+   "back": "Diagnostic if never vaccinated; may appear late"
+  },
+  {
+   "front": "Significance of rabies antibody in CSF?",
+   "back": "Suggests rabies encephalitis regardless of vaccination status"
+  },
+  {
+   "front": "Do negative antemortem rabies tests exclude rabies?",
+   "back": "Never; repeat after an interval"
+  },
+  {
+   "front": "Treatment of established rabies?",
+   "back": "No proven therapy or antiviral; supportive/ICU or palliative care"
+  },
+  {
+   "front": "Prognosis of clinical rabies?",
+   "back": "Almost uniformly fatal; nearly all survivors had prior vaccine"
+  },
+  {
+   "front": "Bite by a healthy dog, cat or ferret?",
+   "back": "Confine and observe 10 days; PEP only if the animal becomes ill/tests positive"
+  },
+  {
+   "front": "Bite by wild animal (e.g., raccoon, skunk)?",
+   "back": "Euthanize and test brain by DFA; start PEP in high-risk exposure without waiting"
+  },
+  {
+   "front": "Biting animal escaped?",
+   "back": "Treat as rabid: give PEP unless public health advises otherwise"
+  },
+  {
+   "front": "Bat found in room of sleeping adult or child?",
+   "back": "PEP may be warranted (unrecognized bite can't be excluded)"
+  },
+  {
+   "front": "First step of rabies PEP?",
+   "back": "Immediate thorough washing with soap and water (plus debridement, tetanus)"
+  },
+  {
+   "front": "PEP for previously unvaccinated person?",
+   "back": "Wound care + human RIG + 4 vaccine doses (days 0, 3, 7, 14)"
+  },
+  {
+   "front": "How to give rabies immune globulin?",
+   "back": "20 IU/kg infiltrated into the bite site; remainder IM at a distant site"
+  },
+  {
+   "front": "RIG for mucous membrane exposure?",
+   "back": "Entire dose IM"
+  },
+  {
+   "front": "Latest time to give RIG?",
+   "back": "Up to day 7 after first vaccine dose; not after (may blunt response)"
+  },
+  {
+   "front": "Rabies vaccine injection site?",
+   "back": "Deltoid IM (thigh in children); never gluteal"
+  },
+  {
+   "front": "Who gets a 5th rabies vaccine dose (day 28)?",
+   "back": "Immunocompromised patients (check titers)"
+  },
+  {
+   "front": "Rabies PEP in pregnancy?",
+   "back": "Not contraindicated; give full PEP"
+  },
+  {
+   "front": "Exposure in a person with prior rabies vaccination?",
+   "back": "Wound care + vaccine on days 0 and 3; no RIG"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 45-year-old man was bitten on the hand by a stray dog while visiting a rural area of a country with endemic canine rabies 2 months ago. The wound healed and he received no treatment. He now has 3 days of fever, malaise and nausea. Which additional finding would most strongly suggest rabies at this stage?",
+   "options": [
+    "Headache",
+    "Vomiting",
+    "Pruritus and paresthesias at the healed bite site",
+    "Anorexia",
+    "Anxiety"
+   ],
+   "answer": 2,
+   "explain": "Paresthesias, pain or pruritus near the exposure site (50–80%) are the earliest specific neurologic symptoms and strongly suggest rabies; the wound has usually healed by then. (A: Headache is a nonspecific prodromal feature.) (B: Vomiting is a nonspecific prodromal feature.) (D: Anorexia is a nonspecific prodromal feature.) (E: Anxiety may occur in the prodrome but is not specific.) Source: Ch 0214, Clinical Manifestations — Prodromal Features"
+  },
+  {
+   "q": "A 38-year-old woman develops fever and weakness of the left arm 6 weeks after being bitten on that arm by a raccoon. Over 4 days the weakness spreads to all four limbs and the face. She has urinary retention. Sensory examination is normal. She has no hydrophobia and is lucid. CSF shows a mononuclear pleocytosis. Which diagnosis is most likely?",
+   "options": [
+    "Paralytic rabies",
+    "Guillain-Barré syndrome",
+    "Anti-NMDA receptor encephalitis",
+    "Herpes simplex encephalitis",
+    "Rabies hysteria"
+   ],
+   "answer": 0,
+   "explain": "Paralytic rabies (20%) causes early flaccid weakness starting in the bitten limb, spreading to quadriparesis and facial weakness, with sphincter involvement and without hydrophobia. Fever, bladder dysfunction, a normal sensory exam and CSF pleocytosis favor rabies over GBS. (B: GBS is the common misdiagnosis; fever, bladder dysfunction, normal sensation and CSF pleocytosis favor rabies.) (C: Anti-NMDA encephalitis causes behavioral change, autonomic instability, hypoventilation and seizures, not ascending flaccid paralysis from a bitten limb.) (D: HSV encephalitis presents differently from rabies and lacks bite-site onset of paralysis.) (E: Rabies hysteria has a shorter incubation, aggressive behavior and a long course with recovery.) Source: Ch 0214, Paralytic Rabies; Differential Diagnosis"
+  },
+  {
+   "q": "A 30-year-old woman in the United States is bitten on the calf by her neighbor's dog, which is healthy, behaving normally and can be confined. Which management is most appropriate?",
+   "options": [
+    "Rabies immune globulin and vaccine now",
+    "Euthanize the dog immediately and test its brain",
+    "Rabies vaccine without rabies immune globulin",
+    "Wash the wound thoroughly with soap and water and observe the dog for 10 days",
+    "Two-dose preexposure vaccine series on days 0 and 7"
+   ],
+   "answer": 3,
+   "explain": "Healthy dogs, cats or ferrets may be confined and observed for 10 days; PEP is unnecessary if the animal stays healthy. Wound care with soap and water should never be delayed. (A: PEP is not needed while a healthy dog is under observation in a US setting without endemic canine rabies.) (B: Immediate euthanasia is for animals other than dogs, cats or ferrets, or for an observed animal that develops signs.) (C: Vaccine is not indicated unless the animal becomes ill or tests positive.) (E: The 2-dose preexposure series is for people with occupational or recreational risk, not for PEP.) Source: Ch 0214, Postexposure Prophylaxis"
+  },
+  {
+   "q": "A 50-year-old veterinarian who completed rabies preexposure vaccination is bitten by a raccoon that then runs off. After thorough wound care, which prophylaxis is recommended?",
+   "options": [
+    "Rabies immune globulin plus four vaccine doses on days 0, 3, 7 and 14",
+    "Two vaccine doses on days 0 and 3, without rabies immune globulin",
+    "Rabies immune globulin alone",
+    "Five vaccine doses through day 28",
+    "No further prophylaxis, because he was previously vaccinated"
+   ],
+   "answer": 1,
+   "explain": "A previously immunized person who is exposed gets two booster doses on days 0 and 3; RIG should not be given to previously vaccinated persons. Wound care remains essential. (A: RIG plus four doses is for previously unvaccinated persons.) (C: RIG is not given to previously vaccinated persons, and it never replaces vaccine.) (D: A fifth dose on day 28 is only for immunocompromised patients receiving full PEP.) (E: Prior vaccination still requires boosters after an exposure.) Source: Ch 0214, Preexposure Rabies Vaccination"
+  },
+  {
+   "q": "Parents find a bat flying in the bedroom of their sleeping 3-year-old child. The child has no visible wound, and the bat escapes before it can be captured. Which statement best describes management?",
+   "options": [
+    "No action, because no bite was seen",
+    "Observe the child for 10 days and treat only if symptoms develop",
+    "Test the child's saliva by RT-PCR before deciding on prophylaxis",
+    "Wait for neurologic symptoms, then begin treatment",
+    "Rabies postexposure prophylaxis may be warranted because an unrecognized bite cannot be excluded"
+   ],
+   "answer": 4,
+   "explain": "PEP may be warranted (though controversial) when a small child or sleeping adult has been in the same space as a bat and an unrecognized bite cannot be reliably excluded. Bat bites may not be recognized. (A: Absence of a visible bite does not exclude exposure to bats, whose bites may go unrecognized.) (B: The 10-day observation applies to a healthy dog, cat or ferret, not to the exposed person.) (C: Antemortem tests are used to diagnose clinical rabies, not to decide on PEP.) (D: There is no effective treatment once rabies develops; prevention must start before symptoms.) Source: Ch 0214, Epidemiology; Postexposure Prophylaxis"
+  },
+  {
+   "q": "A 25-year-old previously unvaccinated man has a deep bite on the hand from a dog that escaped in an area with endemic canine rabies. Human rabies immune globulin (RIG) is available. How should the RIG be given?",
+   "options": [
+    "Infiltrate as much of the dose as anatomically feasible into the bite site and give any remainder IM at a distant site",
+    "Give the entire dose IM in the gluteal region",
+    "Mix with the first vaccine dose and inject into the deltoid with the same syringe",
+    "Give the entire dose intravenously",
+    "Withhold RIG until the 10-day observation period ends"
+   ],
+   "answer": 0,
+   "explain": "If anatomically feasible, the entire RIG dose should be infiltrated at the bite site, with any remainder given IM at a distant site. (B: Gluteal injection is avoided, and the full dose belongs at the bite site when feasible.) (C: Vaccine and RIG must never be given at the same site or with the same syringe.) (D: RIG is infiltrated into the wound and given IM, not IV.) (E: In high-risk exposures in canine-endemic areas, prophylaxis starts without waiting; RIG is given no later than 7 days after the first vaccine dose.) Source: Ch 0214, Postexposure Prophylaxis"
+  },
+  {
+   "q": "A 34-year-old woman bitten by a fox started the rabies vaccine series on day 0, but RIG was not available. RIG becomes available on day 9 of her vaccine course. What is the best course of action?",
+   "options": [
+    "Give the full dose of RIG now",
+    "Give a double dose of RIG now",
+    "Do not give RIG and complete the vaccine series",
+    "Restart the vaccine series together with RIG",
+    "Stop the vaccine series and give RIG alone"
+   ],
+   "answer": 2,
+   "explain": "RIG should be given no later than 7 days after the first vaccine dose. After day 7 endogenous antibodies are being produced and passive immunization may be counterproductive. (A: RIG after day 7 may interfere with the active response.) (B: A larger RIG dose would be more counterproductive.) (D: Restarting the series is not recommended; minor deviations from the schedule risk failure.) (E: Vaccine (active immunization) must be completed; RIG alone is not PEP.) Source: Ch 0214, Postexposure Prophylaxis"
+  },
+  {
+   "q": "A 27-year-old woman who is 20 weeks pregnant is bitten by a stray dog that runs away, in an area with endemic canine rabies. She has never been vaccinated against rabies. Which management is recommended?",
+   "options": [
+    "Defer all prophylaxis until after delivery",
+    "Vaccine only, because RIG is unsafe in pregnancy",
+    "RIG only, because the vaccine is contraindicated in pregnancy",
+    "Wound care, RIG and the full vaccine series",
+    "Wound care only, with observation for symptoms"
+   ],
+   "answer": 3,
+   "explain": "Pregnancy is not a contraindication to rabies immunization. A previously unvaccinated person with a high-risk exposure from an animal that escaped needs wound care, RIG and vaccine. (A: Rabies is almost uniformly fatal once symptomatic, so PEP cannot be deferred.) (B: The chapter states pregnancy is not a contraindication; RIG is indicated for unvaccinated persons.) (C: Vaccine is not contraindicated in pregnancy, and RIG alone is not adequate PEP.) (E: An escaped animal must be considered rabid; wound care alone is insufficient.) Source: Ch 0214, Postexposure Prophylaxis"
+  },
+  {
+   "q": "A 60-year-old man is in the ICU with progressive encephalitis 3 weeks after a bat exposure. He received two doses of rabies vaccine after the exposure before stopping. Rabies is suspected. Which antemortem test is most appropriate?",
+   "options": [
+    "Corneal impression smear",
+    "Skin biopsy from the nape of the neck for rabies virus RNA and antigen",
+    "CT of the head",
+    "Complete blood count",
+    "Serum neutralizing antibody titer as a stand-alone confirmation"
+   ],
+   "answer": 1,
+   "explain": "Skin biopsy from the hairy nape of the neck detects rabies virus antigen (DFA) and/or RNA (RT-PCR) in cutaneous nerves at the base of hair follicles. (A: Corneal impression smears have low yield and are generally not performed.) (C: CT is usually normal in rabies and serves to exclude other diagnoses.) (D: The CBC is usually normal in rabies.) (E: Serum neutralizing antibodies are diagnostic only in a previously unimmunized patient; he received vaccine.) Source: Ch 0214, Diagnosis"
+  },
+  {
+   "q": "A 42-year-old woman who received rabies preexposure vaccination years ago develops encephalitis with episodes of agitation alternating with lucid periods. Which finding most supports rabies encephalitis in her?",
+   "options": [
+    "Rabies virus neutralizing antibodies in the CSF",
+    "Rabies virus neutralizing antibodies in the serum",
+    "A normal CT scan of the head",
+    "Negative RT-PCR of a single saliva sample",
+    "A normal complete blood count"
+   ],
+   "answer": 0,
+   "explain": "Rabies virus–specific neutralizing antibodies in the CSF suggest rabies encephalitis regardless of immunization status. (B: Serum antibodies are diagnostic only in previously unimmunized patients; she was vaccinated.) (C: CT is usually normal in rabies but does not support the diagnosis.) (D: A negative antemortem test never excludes rabies, and it does not support the diagnosis.) (E: A normal CBC is nonspecific.) Source: Ch 0214, Diagnosis — Rabies Virus–Specific Antibodies"
+  },
+  {
+   "q": "A 33-year-old man presents with fever, confusion and seizures. He recalls handling a bat 2 months ago. CSF shows 2400 white cells/μL. How should the CSF finding be interpreted?",
+   "options": [
+    "It is typical of rabies encephalitis",
+    "It confirms rabies",
+    "It indicates the need for induced coma and ketamine",
+    "It predicts Negri bodies on brain biopsy",
+    "It is unusual for rabies and should prompt a search for an alternative diagnosis"
+   ],
+   "answer": 4,
+   "explain": "CSF in rabies usually shows a mild mononuclear pleocytosis; severe pleocytosis (>1000 cells/μL) is unusual and should prompt a search for an alternative diagnosis. (A: Rabies CSF typically shows only mild pleocytosis.) (B: Rabies is confirmed by rabies-specific tests (antibodies, RT-PCR, DFA), not CSF cell counts.) (C: Induced coma, antivirals and ketamine have failed in >60 patients; no antiviral therapy has shown efficacy.) (D: Negri bodies are not seen in all cases and are unrelated to CSF cell count.) Source: Ch 0214, Laboratory Investigations"
+  },
+  {
+   "q": "Rabies postexposure prophylaxis is effective when started during the early incubation period. Where is rabies virus thought to be during most of the incubation period?",
+   "options": [
+    "In the bloodstream",
+    "In the salivary glands",
+    "In the brain",
+    "At or near the site of inoculation",
+    "In the CSF"
+   ],
+   "answer": 3,
+   "explain": "During most of the incubation period, rabies virus is thought to remain at or close to the site of inoculation before spreading along peripheral nerves. (A: There is no well-documented hematogenous spread of rabies virus.) (B: Salivary glands are infected later, by centrifugal spread after CNS infection.) (C: The virus reaches the brain only after centripetal axonal transport, at the end of incubation.) (E: CSF involvement follows CNS infection, not the incubation period.) Source: Ch 0214, Pathogenesis"
+  },
+  {
+   "q": "A 29-year-old man receiving rabies postexposure vaccination develops pain and redness at the injection site, low-grade fever and myalgias after the second dose. Which management is most appropriate?",
+   "options": [
+    "Stop the vaccine series",
+    "Start a course of oral glucocorticoids and continue the series",
+    "Continue the series and use anti-inflammatory and antipyretic medication",
+    "Give the remaining doses in the gluteal muscle",
+    "Replace the remaining doses with rabies immune globulin"
+   ],
+   "answer": 2,
+   "explain": "Local and mild systemic reactions are common; anti-inflammatory and antipyretic medications may be used, but immunization should not be discontinued. (A: The risk of rabies must be weighed carefully; mild reactions are not a reason to stop.) (B: Glucocorticoids may interfere with active immunity and should be avoided during PEP unless essential.) (D: Gluteal injections may not reach muscle and have been associated with vaccine failures.) (E: RIG is passive immunization and does not replace the vaccine series.) Source: Ch 0214, Postexposure Prophylaxis"
+  },
+  {
+   "q": "A 41-year-old dairy farmer in the southwestern United States develops conjunctivitis followed by fever, chills, retrobulbar pain, myalgias and pharyngitis. He has small vesicles on the buccal mucosa and fingers. Several of his cattle have oral ulcers. He recovers fully in 5 days. Which diagnosis is most likely?",
+   "options": [
+    "Paralytic rabies",
+    "Vesicular stomatitis virus infection",
+    "Mokola virus infection",
+    "Anti-NMDA receptor encephalitis",
+    "Herpes simplex encephalitis"
+   ],
+   "answer": 1,
+   "explain": "Vesicular stomatitis virus, acquired from direct contact with infected cattle, causes early conjunctivitis then an influenza-like illness with small vesicles on the buccal mucosa or fingers, lasting 3–6 days with complete recovery. (A: Rabies is almost uniformly fatal; paralytic rabies causes progressive flaccid weakness.) (C: Mokola virus produces disease indistinguishable from rabies.) (D: Anti-NMDA encephalitis causes behavioral change, autonomic instability and seizures in young patients, not a self-limited vesicular illness.) (E: Encephalitis is very rare in vesicular stomatitis, and this patient has no encephalitis.) Source: Ch 0214, Vesicular Stomatitis Virus"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0218-histoplasmosis",
+ "name": "Histoplasmosis (Harrison Ch 218)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 218: Histoplasmosis.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "Organism causing histoplasmosis?",
+   "back": "Histoplasma capsulatum, a thermally dimorphic fungus"
+  },
+  {
+   "front": "Infectious form of Histoplasma?",
+   "back": "Mycelial microconidia (inhaled from soil)"
+  },
+  {
+   "front": "Histoplasma appearance in tissue?",
+   "back": "Small (2–5 μm) narrow-budding yeasts inside macrophages"
+  },
+  {
+   "front": "Most prevalent endemic mycosis in North America?",
+   "back": "Histoplasmosis"
+  },
+  {
+   "front": "Classic US endemic region for histoplasmosis?",
+   "back": "Ohio and Mississippi river valleys"
+  },
+  {
+   "front": "Soil feature favoring Histoplasma?",
+   "back": "Bird or bat droppings (humid, acidic soil)"
+  },
+  {
+   "front": "High-exposure activities for histoplasmosis?",
+   "back": "Spelunking, cleaning chicken coops, excavation, demolition/remodeling, cutting dead trees"
+  },
+  {
+   "front": "Histoplasmosis diagnosed in Europe is usually?",
+   "back": "Imported (emigrants from or travelers to endemic areas)"
+  },
+  {
+   "front": "Key cytokines controlling Histoplasma?",
+   "back": "IFN-γ (from T cells), IL-12, TNF-α"
+  },
+  {
+   "front": "When does cellular immunity to Histoplasma develop?",
+   "back": "~2 weeks after infection"
+  },
+  {
+   "front": "Healed histoplasmosis on imaging?",
+   "back": "Calcified lung nodules, mediastinal nodes, hepatosplenic calcifications"
+  },
+  {
+   "front": "Does inactive histoplasmosis reactivate like latent TB?",
+   "back": "No"
+  },
+  {
+   "front": "Share of endemic-area adults with past Histoplasma infection?",
+   "back": "Up to 75% (mostly asymptomatic)"
+  },
+  {
+   "front": "Onset of acute pulmonary histoplasmosis after exposure?",
+   "back": "1–4 weeks"
+  },
+  {
+   "front": "Heavy Histoplasma exposure presentation?",
+   "back": "Flulike illness: fever, chills, headache, myalgia, dry cough, dyspnea, chest pain"
+  },
+  {
+   "front": "CXR in acute pulmonary histoplasmosis?",
+   "back": "Pneumonitis with prominent hilar/mediastinal adenopathy; diffuse infiltrates if heavy exposure"
+  },
+  {
+   "front": "Rheumatologic features of acute histoplasmosis?",
+   "back": "Arthralgia/arthritis with erythema nodosum (5–10%); pericarditis"
+  },
+  {
+   "front": "Are erythema nodosum and pericarditis in histoplasmosis disseminated infection?",
+   "back": "No: inflammatory reactions to acute pulmonary infection"
+  },
+  {
+   "front": "Who gets progressive disseminated histoplasmosis (PDH)?",
+   "back": "Immunocompromised (~70%): AIDS CD4 <200, transplant, anti-TNF, methotrexate, extremes of age"
+  },
+  {
+   "front": "PDH in a previously healthy patient — workup?",
+   "back": "Consider genetic defects in IFN-γ/TNF-α pathways"
+  },
+  {
+   "front": "Common features of PDH?",
+   "back": "Fever, weight loss, hepatosplenomegaly, thrombocytopenia"
+  },
+  {
+   "front": "Other PDH manifestations?",
+   "back": "Oral ulcers, GI ulcers/bleeding, adrenal insufficiency, meningitis/brain lesions"
+  },
+  {
+   "front": "Chronic cavitary histoplasmosis host?",
+   "back": "Smokers with structural lung disease (bullous emphysema)"
+  },
+  {
+   "front": "Chronic cavitary histoplasmosis imaging?",
+   "back": "Upper-lobe infiltrates, cavitation, pleural thickening (mimics TB)"
+  },
+  {
+   "front": "Fibrosing mediastinitis manifestations?",
+   "back": "SVC syndrome, pulmonary vessel and airway obstruction; hemoptysis"
+  },
+  {
+   "front": "Fibrosing mediastinitis mortality?",
+   "back": "Up to one-third"
+  },
+  {
+   "front": "Do antifungals help fibrosing mediastinitis?",
+   "back": "No: it is fibrotic reaction to past infection"
+  },
+  {
+   "front": "Broncholithiasis?",
+   "back": "Calcified nodes erode into airway: hemoptysis and coughing up calcified material"
+  },
+  {
+   "front": "African histoplasmosis (var. duboisii) features?",
+   "back": "Frequent skin and bone involvement"
+  },
+  {
+   "front": "Gold-standard test for histoplasmosis and its drawback?",
+   "back": "Fungal culture; up to 1 month, often negative in mild disease"
+  },
+  {
+   "front": "Best culture sources in PDH?",
+   "back": "BAL fluid, bone marrow aspirate, blood"
+  },
+  {
+   "front": "Best rapid test for PDH?",
+   "back": "Histoplasma antigen in urine and serum (>95% sensitive)"
+  },
+  {
+   "front": "Antigen sensitivity in severe acute pulmonary histoplasmosis?",
+   "back": ">80% if both urine and serum tested"
+  },
+  {
+   "front": "Use of antigen levels during PDH treatment?",
+   "back": "Fall with effective therapy; rising levels predict relapse"
+  },
+  {
+   "front": "Histoplasma antigen cross-reactions?",
+   "back": "Blastomycosis, coccidioidomycosis, paracoccidioidomycosis, talaromycosis (rarely aspergillosis)"
+  },
+  {
+   "front": "Test most useful for chronic pulmonary histoplasmosis?",
+   "back": "Serology (ID, CF, EIA)"
+  },
+  {
+   "front": "Serology limitations in histoplasmosis?",
+   "back": "Insensitive early (~1 month) and in immunosuppressed; persists for years after past infection"
+  },
+  {
+   "front": "Who needs treatment for histoplasmosis?",
+   "back": "All PDH and chronic pulmonary; acute pulmonary if not improving by diagnosis (esp. diffuse infiltrates, hypoxemia)"
+  },
+  {
+   "front": "Mild acute pulmonary histoplasmosis in immunocompetent host?",
+   "back": "No treatment; usually resolves; treat if not improving within a month"
+  },
+  {
+   "front": "Treatment of mild–moderate acute pulmonary histoplasmosis needing therapy?",
+   "back": "Itraconazole for 6–12 weeks"
+  },
+  {
+   "front": "Initial treatment of severe histoplasmosis (PDH, ARDS)?",
+   "back": "Lipid (liposomal) amphotericin B, then itraconazole"
+  },
+  {
+   "front": "Duration of therapy for PDH and chronic pulmonary histoplasmosis?",
+   "back": "At least 12 months"
+  },
+  {
+   "front": "CNS histoplasmosis treatment?",
+   "back": "Liposomal AmB 4–6 weeks (high relapse risk), then itraconazole ≥12 months"
+  },
+  {
+   "front": "Itraconazole target blood level?",
+   "back": "2–5 μg/mL"
+  },
+  {
+   "front": "Key itraconazole interaction issue?",
+   "back": "Cleared by and inhibits CYP450: many transplant drug interactions"
+  },
+  {
+   "front": "Alternatives if itraconazole can't be used?",
+   "back": "Posaconazole or isavuconazole"
+  },
+  {
+   "front": "Why avoid fluconazole/voriconazole in histoplasmosis?",
+   "back": "Histoplasma can develop resistance; not preferred, esp. immunocompromised"
+  },
+  {
+   "front": "AIDS with PDH: role of ART?",
+   "back": "Improves outcome; recommended (risk of IRIS)"
+  },
+  {
+   "front": "Criteria to stop itraconazole maintenance in AIDS?",
+   "back": "≥1 yr therapy, antigen <2 ng/mL, CD4 ≥150/μL, viral load <50 copies/mL"
+  },
+  {
+   "front": "Rising antigen on itraconazole — what to check?",
+   "back": "Adherence, absorption (capsule with food), drug levels, interactions"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 34-year-old man from Ohio develops fever, chills, headache, myalgia, dry cough and chest pain 2 weeks after exploring caves with friends, several of whom have similar symptoms. Chest radiograph shows diffuse infiltrates with prominent hilar adenopathy. What is the most likely route of infection?",
+   "options": [
+    "Inhalation of microconidia from soil enriched with bat droppings",
+    "Person-to-person respiratory droplet spread among the group",
+    "Reactivation of latent infection acquired in childhood",
+    "Ingestion of yeasts in contaminated water",
+    "Inhalation of yeast forms shed by infected bats"
+   ],
+   "answer": 0,
+   "explain": "Infection follows inhalation of microconidia; soil enriched with bird or bat droppings supports Histoplasma, and spelunking is a high-exposure activity. (B: Infection comes from aerosolized microconidia from disturbed soil, not from other people.) (C: Unlike latent TB, inactive histoplasmosis does not reactivate.) (D: The chapter describes infection by inhalation of microconidia.) (E: Mycelia (microconidia) are the infectious form; yeasts form inside the host.) Source: Ch 0218, Epidemiology; Pathogenesis and Pathology"
+  },
+  {
+   "q": "A 58-year-old woman with rheumatoid arthritis on an anti-TNF agent presents with 3 weeks of fever, weight loss, oral ulcers, hepatosplenomegaly and thrombocytopenia. She lives in the Mississippi River valley. Which test offers the most rapid and sensitive diagnosis of the likely condition?",
+   "options": [
+    "Immunodiffusion and complement-fixation serology",
+    "Sputum fungal culture",
+    "Histoplasma antigen in urine and serum",
+    "Tuberculin skin test",
+    "Fungal stain of a peripheral blood smear"
+   ],
+   "answer": 2,
+   "explain": "Antigen detection is extremely useful in PDH, with >95% sensitivity when both urine and serum are tested. (A: ID and CF have reduced sensitivity in immunosuppressed patients and may take a month to turn positive.) (B: Cultures can take up to 1 month; in PDH the best culture yields are BAL, bone marrow and blood.) (D: The chapter does not use tuberculin testing for histoplasmosis.) (E: Yeasts are only occasionally seen in circulating phagocytes in severe PDH.) Source: Ch 0218, Diagnosis"
+  },
+  {
+   "q": "A 29-year-old healthy man has mild cough and low-grade fever 3 weeks after helping demolish an old barn in Kentucky. He is already improving. Chest radiograph shows a small focal infiltrate with hilar adenopathy, and Histoplasma serology is positive. What is the appropriate management?",
+   "options": [
+    "Itraconazole for 12 months",
+    "Liposomal amphotericin B for 2 weeks, then itraconazole",
+    "Fluconazole for 6–12 weeks",
+    "Itraconazole plus glucocorticoids",
+    "No antifungal therapy"
+   ],
+   "answer": 4,
+   "explain": "In most pulmonary histoplasmosis in immunocompetent hosts without heavy exposure, symptoms are mild and resolve without therapy; treatment is considered only if not improving within a month. (A: 12 months of itraconazole is for PDH and chronic pulmonary disease.) (B: Amphotericin B is for severe disease.) (C: Histoplasma may develop resistance to fluconazole; it is not preferred.) (D: Glucocorticoids appear only as an option with amphotericin B for severe acute pulmonary disease (ARDS).) Source: Ch 0218, Treatment"
+  },
+  {
+   "q": "A 61-year-old smoker with bullous emphysema from Indiana has 6 months of productive cough, night sweats, low-grade fever and weight loss. Chest radiograph shows right upper-lobe cavitation and pleural thickening. Sputum AFB smears and mycobacterial cultures are negative. Which test is especially useful to diagnose the most likely condition?",
+   "options": [
+    "Urine Histoplasma antigen alone",
+    "Histoplasma serology (immunodiffusion, complement fixation, EIA)",
+    "Bone marrow biopsy with fungal stain",
+    "Blood smear for intracellular yeasts",
+    "Lumbar puncture for CSF antigen"
+   ],
+   "answer": 1,
+   "explain": "Serologic tests are especially useful for diagnosing chronic pulmonary histoplasmosis, which mimics cavitary TB in smokers with emphysema. (A: Antigen detection is most useful for PDH and acute diffuse pulmonary disease; the chapter lists serology and sputum/BAL culture for chronic cavitary disease.) (C: Bone marrow stains and culture are for PDH.) (D: Yeasts on blood smear are seen only occasionally in severe PDH.) (E: CSF antigen is for suspected CNS histoplasmosis.) Source: Ch 0218, Diagnosis; Table 218-1"
+  },
+  {
+   "q": "A 40-year-old man with AIDS (CD4 count 40/μL) is hospitalized with progressive disseminated histoplasmosis, hypotension and hypoxemia. What is the most appropriate initial antifungal therapy?",
+   "options": [
+    "Oral itraconazole",
+    "Oral fluconazole",
+    "Oral voriconazole",
+    "Liposomal amphotericin B",
+    "Oral posaconazole"
+   ],
+   "answer": 3,
+   "explain": "Severe cases needing hospitalization receive a lipid formulation of amphotericin B first; liposomal AmB is more effective in AIDS with PDH. (A: Itraconazole follows amphotericin B in severe disease.) (B: Histoplasma may develop fluconazole resistance; not preferred in immunocompromised patients.) (C: Voriconazole is likewise not preferred because of resistance.) (E: Posaconazole is an alternative only for patients who cannot take itraconazole.) Source: Ch 0218, Treatment"
+  },
+  {
+   "q": "A 27-year-old woman develops fever, dry cough, bilateral hilar adenopathy, ankle arthritis and tender red nodules on her shins 3 weeks after cleaning a chicken coop in Missouri. What do her joint and skin findings represent?",
+   "options": [
+    "An inflammatory reaction to acute pulmonary infection",
+    "Hematogenous dissemination to joints and skin",
+    "Progressive disseminated histoplasmosis requiring amphotericin B",
+    "An adverse drug reaction to itraconazole",
+    "Chronic cavitary histoplasmosis"
+   ],
+   "answer": 0,
+   "explain": "Arthralgia/arthritis with erythema nodosum (5–10%) and pericarditis are inflammatory responses to acute pulmonary infection, not extrapulmonary spread. (B: The chapter states these are not due to extrapulmonary spread.) (C: PDH occurs mainly in immunocompromised hosts with fever, weight loss, hepatosplenomegaly and thrombocytopenia.) (D: She has not received itraconazole.) (E: Chronic cavitary disease affects smokers with structural lung disease and shows upper-lobe cavitation.) Source: Ch 0218, Clinical Manifestations"
+  },
+  {
+   "q": "A 45-year-old woman with past histoplasmosis develops progressive facial and arm swelling with distended neck veins. CT shows dense fibrous tissue encasing the mediastinal structures and compressing the superior vena cava. Which statement about her condition is correct?",
+   "options": [
+    "It responds well to 12 months of itraconazole",
+    "It represents active disseminated infection",
+    "It does not respond to antifungal therapy",
+    "It is a benign condition that is rarely fatal",
+    "It is diagnosed by rising urine antigen levels"
+   ],
+   "answer": 2,
+   "explain": "Fibrosing mediastinitis is a chronic fibrotic reaction to past mediastinal histoplasmosis, not active infection, and does not respond to antifungal therapy. (A: Antifungals are ineffective for fibrosing mediastinitis.) (B: It is a reaction to past infection, not active infection.) (D: It is fatal in up to one-third of cases.) (E: Antigen monitoring is used for PDH; fibrosing mediastinitis is not active infection.) Source: Ch 0218, Clinical Manifestations; Treatment"
+  },
+  {
+   "q": "A 52-year-old kidney transplant recipient on tacrolimus and mycophenolate is being treated for progressive disseminated histoplasmosis. After induction with amphotericin B he is switched to oral itraconazole. Which monitoring step is recommended?",
+   "options": [
+    "Weekly chest CT until cavities close",
+    "Serial immunodiffusion antibody titers to confirm cure",
+    "Switching to fluconazole once antigen is undetectable",
+    "Stopping therapy after 6 weeks if afebrile",
+    "Itraconazole blood levels with a target of 2–5 μg/mL"
+   ],
+   "answer": 4,
+   "explain": "Itraconazole blood levels should be monitored with a target of 2–5 μg/mL; itraconazole interacts with many transplant drugs via cytochrome P450. (A: The chapter recommends antigen and drug-level monitoring, not serial CT, for PDH.) (B: Antibodies persist for years and are less sensitive in transplant recipients; antigen levels are followed.) (C: Fluconazole is not preferred because of resistance, especially in immunocompromised patients.) (D: PDH requires at least 12 months of therapy.) Source: Ch 0218, Treatment"
+  },
+  {
+   "q": "A 38-year-old man with AIDS completed 14 months of itraconazole for disseminated histoplasmosis. He is on antiretroviral therapy with viral load <50 copies/mL and CD4 count 310/μL; Histoplasma antigen is <2 ng/mL and he has no signs of infection. What is the appropriate next step?",
+   "options": [
+    "Continue itraconazole lifelong",
+    "Stop itraconazole maintenance",
+    "Switch to fluconazole prophylaxis",
+    "Restart liposomal amphotericin B for 2 weeks",
+    "Stop antiretroviral therapy to reduce drug interactions"
+   ],
+   "answer": 1,
+   "explain": "Maintenance is not needed with immune recovery: ≥1 year of itraconazole, no active infection, antigen <2 ng/mL, CD4 ≥150/μL and viral load <50 copies/mL. (A: Lifelong maintenance is for persistently suppressed immunity.) (C: Fluconazole is not a preferred agent because of resistance.) (D: He has no active infection.) (E: ART improves outcome and is recommended.) Source: Ch 0218, Treatment"
+  },
+  {
+   "q": "A 47-year-old man with disseminated histoplasmosis has been on itraconazole for 4 months. His urine and serum Histoplasma antigen levels, which had fallen, are now rising. What does this finding most likely indicate?",
+   "options": [
+    "Expected fluctuation with no clinical significance",
+    "No significance, because antigen monitoring is needed only until symptoms resolve",
+    "Successful clearance of the organism",
+    "Treatment failure or relapse, prompting review of adherence, absorption and drug levels",
+    "No significance, because antigen levels are not useful for following disseminated disease"
+   ],
+   "answer": 3,
+   "explain": "Stable or rising antigen levels suggest treatment failure or relapse and should prompt review of intake (capsules with food), adherence, absorption, serum itraconazole levels and drug interactions. (A: Antigen levels predictably fall with effective therapy; rising levels predict relapse.) (B: Antigen should be monitored during and for at least 1 year after therapy for PDH.) (C: Clearance is reflected by falling antigen.) (E: Antigen levels can be used to follow disseminated disease, falling predictably with effective therapy.) Source: Ch 0218, Diagnosis; Treatment"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0221-cryptococcosis",
+ "name": "Cryptococcosis (Harrison Ch 221)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 221: Cryptococcosis.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "Host for C. neoformans vs C. gattii disease?",
+   "back": "C. neoformans: immunosuppressed; C. gattii: often immunocompetent (anti–GM-CSF autoantibodies)"
+  },
+  {
+   "front": "Environmental niche of C. neoformans?",
+   "back": "Soil contaminated with bird (pigeon) droppings"
+  },
+  {
+   "front": "Environmental niche of C. gattii?",
+   "back": "Trees such as eucalyptus (not bird feces)"
+  },
+  {
+   "front": "Where C. gattii outbreaks occur in North America?",
+   "back": "Vancouver (1999) spreading to the US Pacific Northwest"
+  },
+  {
+   "front": "Risk conditions for C. neoformans disease?",
+   "back": "Heme malignancy, solid-organ transplant, advanced liver disease, diabetes, glucocorticoids, HIV with CD4 <200/μL"
+  },
+  {
+   "front": "Where most cryptococcosis now occurs?",
+   "back": "Resource-limited regions (Africa, Asia) with limited ART; up to 1/3 of AIDS patients"
+  },
+  {
+   "front": "Route of cryptococcal infection?",
+   "back": "Inhalation (occasionally direct skin inoculation)"
+  },
+  {
+   "front": "Key cryptococcal virulence factors?",
+   "back": "Polysaccharide capsule, melanin, phospholipase and urease"
+  },
+  {
+   "front": "Role of the cryptococcal capsule?",
+   "back": "Antiphagocytic, impairs immunity; its polysaccharide is the antigen detected (CrAg)"
+  },
+  {
+   "front": "Two main clinical forms of cryptococcosis?",
+   "back": "Chronic meningoencephalitis and pneumonia"
+  },
+  {
+   "front": "When to suspect cryptococcosis?",
+   "back": "Chronic lung or CNS infection, esp. headache/neurologic symptoms in an immunosuppressed patient"
+  },
+  {
+   "front": "Cryptococcal vs bacterial meningitis presentation?",
+   "back": "Weeks of symptoms; meningismus may be absent"
+  },
+  {
+   "front": "Symptoms of cryptococcal meningoencephalitis?",
+   "back": "Headache, fever, lethargy, memory deficits, cranial nerve palsies, visual loss"
+  },
+  {
+   "front": "Unusual indolent presentation of cryptococcal CNS disease?",
+   "back": "Subacute dementia or depression"
+  },
+  {
+   "front": "Ocular catastrophe in cryptococcal meningitis?",
+   "back": "Sudden catastrophic vision loss"
+  },
+  {
+   "front": "Pulmonary cryptococcosis presentation?",
+   "back": "Cough, sputum, chest pain; fever uncommon; often incidental nodule/mass on CXR"
+  },
+  {
+   "front": "Lung lesion typical of C. gattii?",
+   "back": "Granulomatous mass (cryptococcoma)"
+  },
+  {
+   "front": "Skin lesion of disseminated cryptococcosis in severe immunosuppression?",
+   "back": "Umbilicated papules resembling molluscum contagiosum"
+  },
+  {
+   "front": "CSF tests for suspected cryptococcal meningitis?",
+   "back": "Opening pressure, cell count, protein, glucose, Gram stain, culture, cryptococcal antigen"
+  },
+  {
+   "front": "Typical CSF profile in cryptococcal meningitis?",
+   "back": "Mononuclear pleocytosis, raised protein; often high opening pressure"
+  },
+  {
+   "front": "Rapid CSF stain for Cryptococcus?",
+   "back": "India ink (encapsulated yeast); can miss low burden"
+  },
+  {
+   "front": "Most useful diagnostic test for cryptococcosis?",
+   "back": "Cryptococcal antigen (CrAg) in CSF/blood: sensitive, specific, point-of-care lateral flow"
+  },
+  {
+   "front": "Limitations of CrAg testing?",
+   "back": "Often negative in isolated pulmonary disease; limited use for monitoring therapy"
+  },
+  {
+   "front": "Diagnostic gold standard findings?",
+   "back": "Positive CSF or blood culture (cells/antigen in sterile site)"
+  },
+  {
+   "front": "Treatment of nonsevere pulmonary cryptococcosis, immunocompetent?",
+   "back": "Fluconazole 400 mg daily for 6–12 months"
+  },
+  {
+   "front": "Why treat pulmonary cryptococcosis in an immunocompetent host?",
+   "back": "Risk of dissemination; low-toxicity fluconazole available"
+  },
+  {
+   "front": "Step before calling cryptococcosis non-CNS?",
+   "back": "Lumbar puncture to exclude CNS infection"
+  },
+  {
+   "front": "Fluconazole adverse effects?",
+   "back": "Drug interactions, QT prolongation, liver dysfunction; renal dose adjustment"
+  },
+  {
+   "front": "Three treatment phases for CNS/severe cryptococcosis?",
+   "back": "Induction, consolidation, maintenance"
+  },
+  {
+   "front": "Induction regimen for cryptococcal meningitis?",
+   "back": "IV amphotericin B (lipid preferred) + oral flucytosine for ≥2 weeks"
+  },
+  {
+   "front": "Consolidation and maintenance for cryptococcal meningitis?",
+   "back": "Fluconazole for 8 weeks, then lower-dose fluconazole ≥1 year"
+  },
+  {
+   "front": "Main toxicity of flucytosine?",
+   "back": "Bone marrow suppression; adjust for renal function"
+  },
+  {
+   "front": "When to extend cryptococcal induction to 4–6 weeks?",
+   "back": "Poor response, neurologic complications, brain cryptococcomas, or patients without HIV"
+  },
+  {
+   "front": "Persistent yeast on stain or high CrAg with negative cultures?",
+   "back": "Not treatment failure"
+  },
+  {
+   "front": "All-oral induction when no amphotericin B (HIV)?",
+   "back": "High-dose fluconazole + flucytosine for 14 days"
+  },
+  {
+   "front": "Antifungal class ineffective against Cryptococcus?",
+   "back": "Echinocandins"
+  },
+  {
+   "front": "Refractory cryptococcosis despite therapy?",
+   "back": "Test isolate susceptibility (resistance can emerge)"
+  },
+  {
+   "front": "Management of raised ICP in cryptococcal meningitis?",
+   "back": "Repeated therapeutic lumbar punctures; shunt if needed"
+  },
+  {
+   "front": "Ineffective therapies for cryptococcal raised ICP?",
+   "back": "Mannitol, acetazolamide; steroids unless mass lesion with edema"
+  },
+  {
+   "front": "Prophylactic dexamethasone in HIV cryptococcal meningitis?",
+   "back": "Not recommended: reduced fungal clearance, higher mortality"
+  },
+  {
+   "front": "Cryptococcal IRIS?",
+   "back": "Inflammatory flare as immunity rebounds (ART, reduced transplant immunosuppression); mimics relapse"
+  },
+  {
+   "front": "When to start ART in HIV cryptococcal meningitis?",
+   "back": "4–6 weeks after starting antifungal therapy"
+  },
+  {
+   "front": "Serum CrAg screening in HIV?",
+   "back": "Asymptomatic patients with CD4 <100–200/μL"
+  },
+  {
+   "front": "Positive serum CrAg in asymptomatic HIV: next step?",
+   "back": "Evaluate for active disease including lumbar puncture"
+  },
+  {
+   "front": "Antigenemia without active disease in HIV?",
+   "back": "Preemptive high-dose fluconazole; start ART 2 weeks after antifungals"
+  },
+  {
+   "front": "Main prognostic factor in cryptococcosis?",
+   "back": "Extent and duration of the underlying immune deficit"
+  },
+  {
+   "front": "Poor CSF prognostic markers in cryptococcal meningitis?",
+   "back": "Positive India ink, high pressure, low glucose, pleocytosis <2/μL, CrAg ≥1:32"
+  },
+  {
+   "front": "Long-term complications of CNS cryptococcosis?",
+   "back": "Cranial nerve deficits, vision and hearing loss, cognitive impairment"
+  },
+  {
+   "front": "Primary prophylaxis for cryptococcosis?",
+   "back": "Fluconazole in HIV with CD4 <100/μL where CrAg testing unavailable; ART"
+  },
+  {
+   "front": "Cryptococcal vaccine?",
+   "back": "None available"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 34-year-old man with untreated HIV (CD4+ count 50/μL) has 3 weeks of headache, low-grade fever and forgetfulness. He has no neck stiffness. Lumbar puncture shows a raised opening pressure, mononuclear pleocytosis and raised protein. Which rapid test is both sensitive and specific for the likely diagnosis?",
+   "options": [
+    "India ink preparation of CSF",
+    "Gram stain of CSF",
+    "Cryptococcal antigen lateral flow assay on CSF",
+    "CSF PCR, with no further confirmation needed",
+    "Chest radiograph"
+   ],
+   "answer": 2,
+   "explain": "Cryptococcal antigen detection is both sensitive and specific, and point-of-care lateral flow assays give results in minutes. (A: India ink is rapid but may be negative with a low fungal burden or misread by inexperienced operators.) (B: Gram stain has the same limitations as India ink.) (D: PCR is effective, but positive or negative results should be confirmed with independent methods such as antigen testing and culture.) (E: Diagnosis requires cryptococcal cells or antigen in normally sterile tissue, not imaging.) Source: Ch 0221, Diagnosis"
+  },
+  {
+   "q": "A 52-year-old previously healthy man from the US Pacific Northwest has cough and chest pain. CT shows a large granulomatous lung mass, and biopsy grows Cryptococcus gattii. Which host factor is associated with this infection?",
+   "options": [
+    "Autoantibodies to granulocyte-macrophage colony-stimulating factor",
+    "HIV infection with a CD4+ count <200/μL",
+    "Exposure to soil contaminated with pigeon droppings",
+    "Hematologic malignancy",
+    "Long-term glucocorticoid therapy"
+   ],
+   "answer": 0,
+   "explain": "C. gattii disease often occurs in immunocompetent people and is associated with autoantibodies to GM-CSF. (B: Advanced HIV with CD4 <200/μL is a risk factor for C. neoformans.) (C: C. neoformans lives in soil contaminated with bird droppings. C. gattii is not found in bird feces.) (D: Hematologic malignancy is a risk factor for C. neoformans.) (E: Glucocorticoid therapy is a risk factor for C. neoformans.) Source: Ch 0221, Epidemiology"
+  },
+  {
+   "q": "A 45-year-old immunocompetent woman has a lung nodule found incidentally on a chest radiograph. Biopsy shows Cryptococcus. She has no symptoms, and lumbar puncture shows no evidence of cryptococcal infection. What is the recommended management?",
+   "options": [
+    "Observation, since pulmonary disease in immunocompetent hosts always resolves",
+    "Induction with amphotericin B plus flucytosine",
+    "Caspofungin for 6 weeks",
+    "Treat only if serum cryptococcal antigen is positive",
+    "Fluconazole 400 mg daily for 6–12 months"
+   ],
+   "answer": 4,
+   "explain": "Nonsevere pulmonary cryptococcosis in an immunocompetent person is treated with fluconazole 400 mg daily for 6–12 months. Cryptococcus tends to disseminate, and fluconazole has low toxicity. (A: Disease sometimes resolves without therapy, but treatment is still recommended because of the risk of dissemination.) (B: Amphotericin B plus flucytosine induction is for severe or CNS disease.) (C: Echinocandins are not effective against Cryptococcus.) (D: Cryptococcal antigen is often negative in pulmonary disease, so it cannot decide whether to treat.) Source: Ch 0221, Treatment"
+  },
+  {
+   "q": "A 58-year-old kidney transplant recipient has pulmonary nodules, and a skin papule biopsy shows Cryptococcus. He has mild headache but a normal neurologic examination. Which step is needed before his disease is classified as extrapulmonary without CNS involvement?",
+   "options": [
+    "Start fluconazole 400 mg daily without further testing",
+    "Lumbar puncture with CSF evaluation",
+    "Start caspofungin",
+    "Repeat chest radiograph in 3 months",
+    "Start interferon γ alone"
+   ],
+   "answer": 1,
+   "explain": "Disease should be called \"extrapulmonary without CNS involvement\" only after CSF evaluation shows no cryptococcal infection. (A: Fluconazole alone is appropriate only once CNS involvement has been excluded.) (C: Echinocandins are not effective against Cryptococcus.) (D: Cryptococcus tends to disseminate, so waiting is not appropriate.) (E: Interferon γ is an addition to antifungal therapy in HIV, not a treatment on its own.) Source: Ch 0221, Treatment"
+  },
+  {
+   "q": "A 30-year-old woman with HIV is on amphotericin B and flucytosine for cryptococcal meningitis. On day 4 she has worsening headache, blurred vision and a new sixth cranial nerve palsy. Repeat lumbar puncture shows a markedly raised opening pressure. Imaging shows no mass lesion. What is the most appropriate management of her intracranial pressure?",
+   "options": [
+    "Mannitol",
+    "Acetazolamide",
+    "Dexamethasone",
+    "Repeated therapeutic lumbar punctures",
+    "Addition of an echinocandin"
+   ],
+   "answer": 3,
+   "explain": "Raised intracranial pressure in cryptococcal meningitis is managed with repeated therapeutic lumbar punctures, and shunts if needed. (A: Mannitol is not effective.) (B: Acetazolamide is not effective.) (C: Glucocorticoids help only when raised pressure comes from a mass lesion with edema.) (E: Echinocandins are not effective against Cryptococcus.) Source: Ch 0221, Treatment"
+  },
+  {
+   "q": "A 29-year-old man is newly diagnosed with HIV and cryptococcal meningitis and has started induction antifungal therapy. When should antiretroviral therapy be started?",
+   "options": [
+    "4–6 weeks after starting antifungal therapy",
+    "Only after completing 1 year of fluconazole maintenance",
+    "2 weeks after starting antifungal therapy",
+    "Only after the CSF cryptococcal antigen becomes negative",
+    "Only once the CD4+ count rises above 200/μL without ART"
+   ],
+   "answer": 0,
+   "explain": "In symptomatic AIDS-related cryptococcosis, ART is started 4–6 weeks after antifungal therapy begins, because rebounding immunity can trigger IRIS. (B: One year is the minimum length of fluconazole maintenance, not the ART timing.) (C: Starting at 2 weeks is for preemptive therapy of antigenemia without active disease.) (D: Antigen can stay raised long after cultures clear and does not mean failure, so it is not used to time ART.) (E: ART is what raises the CD4 count, so waiting for that rise without ART is not the approach.) Source: Ch 0221, Treatment"
+  },
+  {
+   "q": "A 40-year-old woman with newly diagnosed HIV has a CD4+ count of 80/μL. She feels well, but routine serum cryptococcal antigen screening is positive. What is the next step?",
+   "options": [
+    "Fluconazole 100–200 mg daily as primary prophylaxis",
+    "Start ART today and recheck the antigen in 3 months",
+    "Lumbar puncture to evaluate for active disease",
+    "Amphotericin B plus flucytosine without further evaluation",
+    "No action, because screening is only for patients with symptoms"
+   ],
+   "answer": 2,
+   "explain": "A positive serum antigen screen in asymptomatic HIV should be followed by careful evaluation for active disease, including CSF analysis. (A: Primary prophylaxis is for settings where antigen testing is not available. This patient already has antigenemia.) (B: Even with antigenemia and no active disease, ART starts 2 weeks after antifungal therapy, after evaluation.) (D: Evaluation for active disease decides the regimen. Antigenemia without active disease is treated with preemptive fluconazole.) (E: Screening is recommended for asymptomatic people with HIV and a CD4 count of 100–200/μL or lower.) Source: Ch 0221, Treatment"
+  },
+  {
+   "q": "A 61-year-old man with chronic lymphocytic leukemia has cryptococcal meningitis. Which initial CSF finding indicates a poor prognosis?",
+   "options": [
+    "High CSF glucose",
+    "Cryptococcal antigen titer of 1:8",
+    "Negative India ink preparation",
+    "Presence of antibody to capsular polysaccharide",
+    "Leukocyte count <2/μL"
+   ],
+   "answer": 4,
+   "explain": "Low CSF pleocytosis (<2/μL) is a poor prognostic marker. (A: Low CSF glucose, not high, is a poor prognostic marker.) (B: The adverse threshold is an antigen level of 1:32 or higher.) (C: A positive initial India ink, which reflects a heavy fungal burden, predicts a poor prognosis.) (D: Absence of antibody to capsular polysaccharide is the poor prognostic marker.) Source: Ch 0221, Prognosis and Complications"
+  },
+  {
+   "q": "A 36-year-old man with HIV was treated for cryptococcal meningitis. ART was started 5 weeks later. Three weeks after that, he develops fever, headache and new cervical lymphadenopathy. CSF cultures are negative, and his CBC, liver tests and ECG are normal. What is the most likely explanation?",
+   "options": [
+    "Treatment failure, shown by yeast cells still visible on CSF stain",
+    "Immune reconstitution inflammatory syndrome",
+    "Flucytosine toxicity",
+    "Fluconazole-induced QT prolongation",
+    "Fluconazole-induced liver dysfunction"
+   ],
+   "answer": 1,
+   "explain": "IRIS occurs when immunity rebounds on ART after treated cryptococcosis. Fever, headache and lymphadenopathy are typical, and it can be hard to tell from relapse. (A: Yeast cells on CSF staining with negative cultures do not indicate treatment failure.) (C: Flucytosine causes bone marrow suppression, and the CBC is normal.) (D: QT prolongation would show on the ECG, which is normal, and would not cause fever or lymphadenopathy.) (E: The liver tests are normal.) Source: Ch 0221, Treatment"
+  },
+  {
+   "q": "A clinic in a resource-limited region cannot perform cryptococcal antigen testing. A 27-year-old woman with HIV has a CD4+ count of 60/μL. Besides ART, which measure is appropriate to prevent cryptococcosis?",
+   "options": [
+    "Cryptococcal vaccination",
+    "Echinocandin prophylaxis",
+    "Prophylactic dexamethasone",
+    "Fluconazole 100–200 mg daily",
+    "Interferon γ"
+   ],
+   "answer": 3,
+   "explain": "Primary prophylaxis with fluconazole 100–200 mg daily is an option for high-risk HIV patients (CD4 <100/μL) where antigen testing is not readily available. ART also acts as immunologic prophylaxis. (A: No vaccine is available for cryptococcosis.) (B: Echinocandins are not effective against Cryptococcus.) (C: Prophylactic dexamethasone is not recommended in HIV-associated cryptococcosis. It reduces fungal clearance and increases mortality.) (E: Interferon γ is added to antifungal therapy to increase CSF clearance. It is not prophylaxis.) Source: Ch 0221, Prevention"
   }
  ]
 },
