@@ -57339,6 +57339,244 @@ const HARRISON_TOPICS = [
  ]
 },
 {
+ "id": "harrison-ch0253-approach-to-supraventricular-arrhythmias",
+ "name": "Approach to Supraventricular Arrhythmias (Harrison Ch 253)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 253: Approach to Supraventricular Arrhythmias.",
+ "chapter": "Cardiology",
+ "flashcards": [
+  {
+   "front": "Definition of supraventricular tachycardia (SVT)?",
+   "back": "Arrhythmia originating above the ventricle (atria or AV junction) with rate >100/min"
+  },
+  {
+   "front": "Why is most SVT narrow-complex?",
+   "back": "Ventricles activated over the Purkinje system → QRS <120 ms, usually identical to sinus QRS"
+  },
+  {
+   "front": "Causes of wide-QRS SVT?",
+   "back": "Bundle branch block or ventricular activation over an accessory pathway; must distinguish from VT"
+  },
+  {
+   "front": "Three tachycardias making up PSVT?",
+   "back": "AV node reentry, AV reciprocating tachycardia (accessory pathway), atrial tachycardia"
+  },
+  {
+   "front": "Most common SVT overall?",
+   "back": "Physiologic sinus tachycardia (exercise, stress, stimulants, acute illness)"
+  },
+  {
+   "front": "Feature indicating an atrial tachycardia does not use the AV node?",
+   "back": "Tachycardia continues despite atrial beats that fail to conduct to the ventricles"
+  },
+  {
+   "front": "Inappropriate sinus tachycardia?",
+   "back": "Sinus-node-area tachycardia with no precipitating factor, due to dysfunctional autonomic regulation"
+  },
+  {
+   "front": "Common sites of focal atrial tachycardia?",
+   "back": "Valve annuli, pulmonary veins, coronary sinus musculature, superior vena cava"
+  },
+  {
+   "front": "ECG of atrial flutter?",
+   "back": "Organized sawtooth flutter waves, typically >200/min (macroreentry)"
+  },
+  {
+   "front": "Most common sustained arrhythmia in older adults?",
+   "back": "Atrial fibrillation (chaotic atrial activity, variable ventricular rate)"
+  },
+  {
+   "front": "Multifocal atrial tachycardia — ECG and setting?",
+   "back": "Multiple discrete P waves; acute exacerbations of pulmonary disease"
+  },
+  {
+   "front": "Most common paroxysmal sustained tachycardia in healthy young adults?",
+   "back": "AVNRT (more common in women); P waves at end of QRS or invisible"
+  },
+  {
+   "front": "Orthodromic AVRT — sinus rhythm ECG?",
+   "back": "Preexcitation present (WPW) or absent (concealed accessory pathway)"
+  },
+  {
+   "front": "Atrial fibrillation with preexcitation?",
+   "back": "Irregular wide or intermittently wide tachycardia; dangerously rapid rates >250/min"
+  },
+  {
+   "front": "Patients in whom SVT may cause cardiac arrest?",
+   "back": "WPW syndrome or severe heart disease such as hypertrophic cardiomyopathy"
+  },
+  {
+   "front": "Narrow-complex tachycardia, irregular atrial and ventricular rates?",
+   "back": "Atrial fibrillation or multifocal atrial tachycardia"
+  },
+  {
+   "front": "Regular SVT with more A's than V's (AV block)?",
+   "back": "Atrial flutter or atrial tachycardia (rarely AVNRT with 2:1 block below His)"
+  },
+  {
+   "front": "SVT that terminates with AV nodal blockade?",
+   "back": "AVNRT, AVRT, or adenosine-sensitive focal AT"
+  },
+  {
+   "front": "SVT that continues with AV block during adenosine?",
+   "back": "Atrial flutter or atrial tachycardia"
+  },
+  {
+   "front": "Does termination by adenosine exclude atrial tachycardia?",
+   "back": "No — some atrial tachycardias are adenosine-sensitive"
+  },
+  {
+   "front": "First step in diagnosing SVT?",
+   "back": "Consider sinus tachycardia; if present, treat the underlying cause"
+  },
+  {
+   "front": "SVT features warranting immediate therapy?",
+   "back": "Hypotension, impaired consciousness, angina, or heart failure"
+  },
+  {
+   "front": "Initial acute treatment of SVT?",
+   "back": "Vagal maneuvers or carotid sinus massage; then adenosine 6 or 12 mg"
+  },
+  {
+   "front": "Caution with carotid sinus massage?",
+   "back": "Avoid/use cautiously if carotid atherosclerosis (embolization risk)"
+  },
+  {
+   "front": "Evaluation of transient palpitations?",
+   "back": "Ambulatory ECG recording (including smartwatch/smartphone ECGs)"
+  },
+  {
+   "front": "Asymptomatic supraventricular arrhythmia on routine ECG — management?",
+   "back": "Most need no treatment or further evaluation"
+  },
+  {
+   "front": "When is an invasive EP study usually performed for SVT?",
+   "back": "At the time of intended catheter ablation (confirms mechanism, risk stratifies)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 26-year-old healthy woman has recurrent episodes of palpitations that start and stop abruptly. An ECG during an episode shows a regular narrow-complex tachycardia at 180/min, with no P waves visible. Her ECG in sinus rhythm is normal, with no preexcitation. Which arrhythmia is most likely?",
+   "options": [
+    "Multifocal atrial tachycardia",
+    "Atrial fibrillation",
+    "AV nodal reentry tachycardia",
+    "Inappropriate sinus tachycardia",
+    "Antidromic AV reciprocating tachycardia"
+   ],
+   "answer": 2,
+   "explain": "AVNRT is a paroxysmal regular tachycardia with P waves at the end of the QRS or not visible at all. It is the most common paroxysmal sustained tachycardia in healthy young adults and is more common in women. (A: MAT has multiple discrete P waves and occurs in acute pulmonary disease.) (B: AF is chaotic, with a variable (irregular) ventricular rate.) (D: Inappropriate sinus tachycardia arises from the sinus node area, with sinus P waves, and is not described as abrupt in onset and offset.) (E: Antidromic AVRT is a preexcited tachycardia with a wide QRS.) Source: Ch 0253, Table 253-1"
+  },
+  {
+   "q": "A 70-year-old man with an acute exacerbation of COPD has an irregular narrow-complex tachycardia. The ECG shows multiple discrete P waves of differing morphology. What is the diagnosis?",
+   "options": [
+    "Multifocal atrial tachycardia",
+    "Atrial flutter",
+    "AV nodal reentry tachycardia",
+    "Orthodromic AV reciprocating tachycardia",
+    "Accelerated junctional rhythm"
+   ],
+   "answer": 0,
+   "explain": "MAT shows multiple discrete P waves and is often seen during acute exacerbations of pulmonary insufficiency. (B: Flutter shows organized sawtooth waves.) (C: AVNRT is regular, with P waves at the end of the QRS or not visible.) (D: Orthodromic AVRT is a regular paroxysmal tachycardia similar to AVNRT.) (E: Accelerated junctional rhythm is regular, with P waves at the end of the QRS or not visible.) Source: Ch 0253, Table 253-1"
+  },
+  {
+   "q": "A 30-year-old man with Wolff-Parkinson-White syndrome presents with palpitations. The ECG shows an irregular tachycardia with wide and intermittently wide QRS complexes and rates exceeding 250/min. What is the most likely rhythm?",
+   "options": [
+    "Orthodromic AV reciprocating tachycardia",
+    "AV nodal reentry tachycardia",
+    "Sinus tachycardia with bundle branch block",
+    "Multifocal atrial tachycardia",
+    "Atrial fibrillation with preexcitation"
+   ],
+   "answer": 4,
+   "explain": "AF with preexcitation is an irregular, wide or intermittently wide tachycardia, sometimes with dangerously rapid rates above 250/min. (A: Orthodromic AVRT resembles AVNRT, a regular tachycardia over the normal conduction system.) (B: AVNRT is regular and usually narrow.) (C: Sinus tachycardia is regular.) (D: MAT occurs with pulmonary disease and is not described as preexcited.) Source: Ch 0253, Table 253-1 (Preexcited tachycardia)"
+  },
+  {
+   "q": "A regular narrow-complex tachycardia is treated with adenosine. During transient AV block, organized sawtooth atrial waves at about 300/min continue without interruption. Which diagnosis does this establish?",
+   "options": [
+    "AV nodal reentry tachycardia",
+    "Atrial flutter",
+    "Orthodromic AV reciprocating tachycardia",
+    "Sinus tachycardia",
+    "Fascicular ventricular tachycardia"
+   ],
+   "answer": 1,
+   "explain": "An atrial rhythm that persists despite AV block shows the AV node is not part of the circuit. Sawtooth flutter waves faster than 200/min indicate atrial flutter (macroreentry). (A: AVNRT depends on the AV node and terminates with AV nodal blockade.) (C: Orthodromic AVRT uses the AV node and terminates with blockade.) (D: Sinus tachycardia slows transiently and shows sinus P waves, not flutter waves.) (E: Fascicular VT falls in the \"no effect\" category and is a ventricular rhythm.) Source: Ch 0253, Fig. 253-2; Table 253-1"
+  },
+  {
+   "q": "A 45-year-old woman's regular narrow-complex tachycardia terminates abruptly after adenosine. Which statement about this response is correct?",
+   "options": [
+    "It confirms an accessory pathway",
+    "It excludes AV nodal reentry tachycardia",
+    "It confirms sinus tachycardia",
+    "It does not exclude focal atrial tachycardia",
+    "It establishes atrial flutter"
+   ],
+   "answer": 3,
+   "explain": "Some atrial tachycardias are adenosine-sensitive, so termination with adenosine does not exclude atrial tachycardia. (A: Termination also occurs with AVNRT, which needs no accessory pathway.) (B: AVNRT is the classic AV-nodal-dependent SVT that adenosine terminates.) (C: Sinus tachycardia slows with AV nodal blockade; it does not terminate abruptly.) (E: Flutter continues, with AV block revealing flutter waves.) Source: Ch 0253, Initial evaluation"
+  },
+  {
+   "q": "A 24-year-old student presents with palpitations during final exams. He has a regular narrow-complex tachycardia at 130/min, which slows gradually with carotid sinus massage and speeds up again afterward. What is the most appropriate management?",
+   "options": [
+    "Address the precipitating cause of what is most likely sinus tachycardia",
+    "Immediate electrical cardioversion",
+    "Urgent electrophysiology study",
+    "Catheter ablation",
+    "Adenosine 12 mg to terminate the tachycardia"
+   ],
+   "answer": 0,
+   "explain": "Sinus tachycardia slows with AV nodal blockade and is the most common SVT, often from physiologic stress. Consider it first; treatment is directed at the underlying cause. (B: Immediate therapy is reserved for hypotension, impaired consciousness, angina or heart failure.) (C: An EP study is occasional and is usually performed at the time of ablation.) (D: Ablation treats pathologic SVT, not sinus tachycardia.) (E: Adenosine terminates AV-nodal-dependent SVT; sinus tachycardia only slows.) Source: Ch 0253, Initial evaluation; Fig. 253-2"
+  },
+  {
+   "q": "A 78-year-old man with known carotid bruits presents with a stable regular narrow-complex tachycardia. Why should carotid sinus massage be used cautiously, if at all?",
+   "options": [
+    "It may convert the rhythm to atrial fibrillation",
+    "It is ineffective in older adults",
+    "Carotid plaque may embolize during the manipulation",
+    "It causes prolonged asystole in all patients with carotid disease",
+    "It is contraindicated in every narrow-complex tachycardia"
+   ],
+   "answer": 2,
+   "explain": "CSM should be used cautiously, if at all, when there is concern for carotid atherosclerosis, which may embolize during manipulation. (A: The chapter cites embolization, not AF induction, as the concern.) (B: Age itself is not given as a reason CSM fails.) (D: The chapter does not cite asystole as the reason.) (E: CSM is a standard first step for SVT in appropriate patients.) Source: Ch 0253, Initial evaluation"
+  },
+  {
+   "q": "A 35-year-old woman has brief, infrequent palpitations lasting a few minutes, and her ECGs in clinic are normal. What is the most appropriate next step to make the diagnosis?",
+   "options": [
+    "Exercise stress testing only",
+    "Empiric catheter ablation",
+    "Invasive electrophysiology study",
+    "Coronary angiography",
+    "Ambulatory ECG recording during symptoms"
+   ],
+   "answer": 4,
+   "explain": "Diagnosing SVT requires an ECG during symptoms. For transient arrhythmias, ambulatory ECG recording is warranted, including smartwatch or smartphone devices. (A: Exercise testing is for exercise-related symptoms.) (B: Ablation follows a diagnosis.) (C: An EP study is occasional and usually done at the time of ablation.) (D: The chapter does not include coronary angiography in the SVT workup.) Source: Ch 0253, Initial evaluation"
+  },
+  {
+   "q": "A patient's regular SVT has a ventricular rate of 150/min, and the ECG shows two P waves for every QRS complex. Which diagnosis is most likely?",
+   "options": [
+    "AV nodal reentry tachycardia with 1:1 conduction",
+    "Atrial tachycardia or atrial flutter with AV block",
+    "Orthodromic AV reciprocating tachycardia",
+    "Junctional tachycardia",
+    "Atrial fibrillation"
+   ],
+   "answer": 1,
+   "explain": "More A's than V's (AV block) points to atrial flutter or atrial tachycardia (rarely, AVNRT with 2:1 block below the His bundle). (A: 1:1 conduction would give equal A's and V's.) (C: Orthodromic AVRT needs 1:1 conduction through the ventricle and pathway.) (D: Junctional tachycardia appears with 1:1 or VA block (more V's than A's).) (E: AF has irregular atrial and ventricular rates without discrete P waves.) Source: Ch 0253, Fig. 253-1"
+  },
+  {
+   "q": "A 50-year-old man in the emergency department has a regular narrow-complex tachycardia at 190/min, with a blood pressure of 72/40 mmHg and confusion. Which statement about his management is correct?",
+   "options": [
+    "Sinus tachycardia must first be excluded with an exercise test",
+    "An ambulatory monitor should be arranged before treatment",
+    "Treatment can wait because most SVTs need no therapy",
+    "He needs immediate therapy to terminate the arrhythmia or slow the rate",
+    "Electrophysiology study should precede any treatment"
+   ],
+   "answer": 3,
+   "explain": "Arrhythmias causing hypotension, impaired consciousness, angina or heart failure warrant immediate therapy, guided by the type of arrhythmia. (A: Exercise testing is for assessing exertional symptoms, not unstable patients.) (B: Ambulatory monitoring is for transient arrhythmias.) (C: The no-treatment statement applies to asymptomatic arrhythmias.) (E: An EP study is not a prerequisite for acute treatment.) Source: Ch 0253, Initial evaluation"
+  }
+ ]
+},
+{
  "id": "harrison-ch0256-paroxysmal-supraventricular-tachycardias",
  "name": "Paroxysmal Supraventricular Tachycardias (Harrison Ch 256)",
  "blurb": "Step 2 CK review of Harrison's 22e Chapter 256: Paroxysmal Supraventricular Tachycardias.",
@@ -57609,6 +57847,248 @@ const HARRISON_TOPICS = [
    ],
    "answer": 4,
    "explain": "Abrupt loss of preexcitation at physiologic heart rates suggests a low-risk pathway, though not completely reliably. Gradual loss isn't reassuring. (A: Abrupt loss argues against a high-risk pathway.) (B: The test is interpretable.) (C: Gradual loss doesn't carry the same meaning.) (D: Exercise doesn't unmask antidromic tachycardia here.) Source: Ch 0256, Management of Patients with Accessory Pathways"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0257-common-atrial-flutter-and-macroreentrant-and-multifocal-atrial-tachycardias",
+ "name": "Common Atrial Flutter and Macroreentrant and Multifocal Atrial Tachycardias (Harrison Ch 257)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 257: Common Atrial Flutter and Macroreentrant and Multifocal Atrial Tachycardias.",
+ "chapter": "Cardiology",
+ "flashcards": [
+  {
+   "front": "Circuit of typical (common) atrial flutter?",
+   "back": "Macroreentry around the tricuspid annulus, through the cavotricuspid isthmus (CTI)"
+  },
+  {
+   "front": "Cavotricuspid isthmus location?",
+   "back": "Between the inferior vena cava and the tricuspid annulus (sub-Eustachian)"
+  },
+  {
+   "front": "Why typical flutter is called CTI-dependent?",
+   "back": "The circuit must cross the CTI, where catheter ablation can interrupt it"
+  },
+  {
+   "front": "ECG of counterclockwise typical flutter?",
+   "back": "Negative sawtooth flutter waves in II, III, aVF; positive in V1"
+  },
+  {
+   "front": "Reverse typical atrial flutter?",
+   "back": "Clockwise rotation; opposite flutter-wave vector in II, III, aVF and V1"
+  },
+  {
+   "front": "Typical atrial rate in flutter?",
+   "back": "240–300/min (slower with atrial disease or antiarrhythmic drugs)"
+  },
+  {
+   "front": "Regular narrow tachycardia at 140–150/min — think of?",
+   "back": "Atrial flutter with 2:1 AV block (flutter waves may hide in T waves)"
+  },
+  {
+   "front": "How to expose hidden flutter waves?",
+   "back": "Maneuvers that increase AV nodal block"
+  },
+  {
+   "front": "Conditions associated with typical flutter?",
+   "back": "Coexisting AF; atrial scar from aging or prior cardiac surgery"
+  },
+  {
+   "front": "AF patient on flecainide, propafenone or amiodarone develops flutter — why?",
+   "back": "The drugs slow atrial conduction velocity, promoting reentry"
+  },
+  {
+   "front": "Atypical atrial flutter?",
+   "back": "Macroreentrant AT not dependent on the CTI; either atrium; almost always scar-related"
+  },
+  {
+   "front": "Right atrial atypical flutter typically follows?",
+   "back": "Cardiac surgery with right atriotomy"
+  },
+  {
+   "front": "Left atrial / perimitral flutter typically follows?",
+   "back": "Extensive left atrial ablation for AF, or mitral valve surgery"
+  },
+  {
+   "front": "How to confirm the mechanism of atypical flutter vs focal AT?",
+   "back": "Electrophysiology study"
+  },
+  {
+   "front": "Anticoagulation decision in atrial flutter?",
+   "back": "Same as AF: CHA2DS2-VASc plus bleeding risk"
+  },
+  {
+   "front": "When can flutter be converted without prior anticoagulation?",
+   "back": "Electrical cardioversion for hemodynamic instability or severe symptoms"
+  },
+  {
+   "front": "Rate control in flutter vs AF?",
+   "back": "Same AV nodal blockers, but rate control is harder in flutter"
+  },
+  {
+   "front": "Antiarrhythmic drugs for flutter rhythm control and their weakness?",
+   "back": "Sotalol, dofetilide, disopyramide, ibutilide, amiodarone; >70% recur"
+  },
+  {
+   "front": "First-line therapy for typical atrial flutter?",
+   "back": "CTI catheter ablation (>95% success, low complications and recurrence)"
+  },
+  {
+   "front": "Main long-term problem after CTI ablation?",
+   "back": "Up to half develop atrial arrhythmias, most commonly AF"
+  },
+  {
+   "front": "Anticoagulation after successful CTI ablation?",
+   "back": "Known AF: per AF risk. No AF: consider if high TE risk, monitor off it if low risk"
+  },
+  {
+   "front": "Multifocal atrial tachycardia ECG?",
+   "back": "≥3 distinct P-wave morphologies, rate 100–150/min, irregular, isoelectric baseline between P waves"
+  },
+  {
+   "front": "MAT vs AF on ECG?",
+   "back": "MAT has distinct P waves with isoelectric intervals and a slower atrial rate"
+  },
+  {
+   "front": "Typical setting and mechanism of MAT?",
+   "back": "Chronic pulmonary disease or acute illness; triggered automaticity from multiple foci"
+  },
+  {
+   "front": "Primary treatment of MAT?",
+   "back": "Treat the underlying disease and correct metabolic abnormalities"
+  },
+  {
+   "front": "Role of cardioversion in MAT?",
+   "back": "Ineffective"
+  },
+  {
+   "front": "Rate-slowing drugs for MAT?",
+   "back": "Verapamil or diltiazem (beta blockers poorly tolerated in severe lung disease)"
+  },
+  {
+   "front": "Why avoid long-term amiodarone in MAT?",
+   "back": "Toxicity, particularly pulmonary fibrosis"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 74-year-old man has palpitations. His ECG shows negative sawtooth flutter waves in leads II, III and aVF and positive flutter waves in V1, with 4:1 AV conduction. Around which structure does the reentry circuit most likely revolve?",
+   "options": [
+    "The pulmonary veins",
+    "The mitral annulus",
+    "The tricuspid annulus, through the cavotricuspid isthmus",
+    "Multiple independent atrial foci",
+    "A right atriotomy scar"
+   ],
+   "answer": 2,
+   "explain": "Counterclockwise typical flutter circles the tricuspid annulus through the cavotricuspid isthmus. It gives negative sawtooth waves in II, III and aVF and positive waves in V1. (A: Pulmonary vein isolation is discussed as a treatment, not as the circuit of typical flutter.) (B: Perimitral flutter is an atypical left atrial flutter, with P-wave morphologies that differ from typical flutter.) (D: Multiple atrial foci are the mechanism of multifocal AT, not flutter.) (E: Right atriotomy scar causes atypical (non-CTI-dependent) flutter, not typical flutter.) Source: Ch 0257, Introduction (typical atrial flutter)"
+  },
+  {
+   "q": "A 68-year-old woman has a regular narrow-complex tachycardia at 150/min. Atrial flutter with 2:1 block is suspected, but the flutter waves cannot be separated from the T waves. Which step would most directly help confirm the diagnosis?",
+   "options": [
+    "A maneuver that increases AV nodal block",
+    "Immediate electrical cardioversion",
+    "Starting flecainide",
+    "Looking for at least three distinct P-wave morphologies",
+    "Calculating the CHA2DS2-VASc score"
+   ],
+   "answer": 0,
+   "explain": "Maneuvers that increase AV nodal block typically expose the flutter waves, allowing diagnosis. (B: Cardioversion is for hemodynamic instability or severe symptoms, not diagnosis.) (C: Flecainide can promote flutter in AF patients; it is not a diagnostic step.) (D: Three or more P-wave morphologies define multifocal AT, which is irregular.) (E: CHA2DS2-VASc guides anticoagulation, not diagnosis.) Source: Ch 0257, Introduction (typical atrial flutter)"
+  },
+  {
+   "q": "A 63-year-old man with atrial fibrillation was started on flecainide. He now has a regular tachycardia, and the ECG shows typical sawtooth flutter waves. Which mechanism best explains the change in his arrhythmia?",
+   "options": [
+    "Flecainide increased ectopic atrial triggers",
+    "Triggered automaticity from multiple atrial foci",
+    "Reentry around a surgical right atriotomy scar",
+    "Pulmonary fibrosis caused by the drug",
+    "Slowed atrial conduction velocity that promotes reentry"
+   ],
+   "answer": 4,
+   "explain": "Flecainide, propafenone and amiodarone slow atrial conduction velocity, which can promote reentry. So AF patients on them may present with flutter instead. (A: These drugs suppress ectopic atrial triggers rather than increase them.) (B: Triggered automaticity from multiple foci is the mechanism of multifocal AT.) (C: Atriotomy-related flutter follows cardiac surgery, which he has not had, and it is atypical.) (D: Pulmonary fibrosis is a toxicity of amiodarone, not a cause of flutter.) Source: Ch 0257, Introduction (association with AF and antiarrhythmic drugs)"
+  },
+  {
+   "q": "A 66-year-old man has symptomatic typical atrial flutter. He is anticoagulated according to his CHA2DS2-VASc score, his rate is now controlled and he is hemodynamically stable. Which strategy offers the best long-term rhythm control?",
+   "options": [
+    "Sotalol",
+    "Cavotricuspid isthmus catheter ablation",
+    "Digoxin",
+    "Electrical cardioversion",
+    "Long-term amiodarone"
+   ],
+   "answer": 1,
+   "explain": "Catheter ablation is first-line therapy for flutter, with >95% success and low complication and recurrence rates. (A: Antiarrhythmic drugs such as sotalol are an option, but >70% of patients recur.) (C: Digoxin is an AV nodal–blocking drug for rate control, not rhythm control.) (D: Fig. 257-4 places cardioversion for instability, poor response or severe symptoms; ablation is the first-line long-term strategy.) (E: Amiodarone also carries the >70% recurrence rate of drug therapy.) Source: Ch 0257, Atrial Flutter"
+  },
+  {
+   "q": "A 71-year-old woman arrives with atrial flutter at a ventricular rate of 150/min. She is hypotensive and confused. She is not on anticoagulation. What is the most appropriate next step?",
+   "options": [
+    "Start anticoagulation and delay any conversion",
+    "Ibutilide",
+    "Urgent cavotricuspid isthmus ablation",
+    "Electrical cardioversion",
+    "Rate control with digoxin"
+   ],
+   "answer": 3,
+   "explain": "Anticoagulation is crucial before conversion to sinus rhythm, except when electrical cardioversion is warranted for hemodynamic instability or severe symptoms. (A: Hemodynamic instability is the stated exception to anticoagulating before conversion.) (B: Antiarrhythmic drugs are considered once rate is controlled or the patient is stable.) (C: Ablation is the long-term first-line therapy, considered once the patient is stable.) (E: Rate control is often difficult in flutter, and instability calls for electrical cardioversion.) Source: Ch 0257, Atrial Flutter"
+  },
+  {
+   "q": "A 60-year-old man had successful cavotricuspid isthmus ablation for typical atrial flutter. Which arrhythmia is he most likely to develop during follow-up?",
+   "options": [
+    "Atrial fibrillation",
+    "Multifocal atrial tachycardia",
+    "Reverse typical atrial flutter",
+    "Left atrial perimitral flutter",
+    "Recurrent typical atrial flutter"
+   ],
+   "answer": 0,
+   "explain": "Up to half of patients go on to develop atrial arrhythmias after CTI ablation, and AF is the most common. (B: Multifocal AT is associated with chronic pulmonary disease and acute illness, not with prior flutter ablation.) (C: Reverse typical flutter is the clockwise form of CTI-dependent flutter. The chapter names AF as the most common later arrhythmia.) (D: Perimitral flutter is linked to extensive left atrial ablation or mitral valve surgery.) (E: CTI ablation has low recurrence rates.) Source: Ch 0257, Atrial Flutter"
+  },
+  {
+   "q": "A 65-year-old woman had extensive left atrial ablation for atrial fibrillation two years ago. She now has a regular atrial tachycardia that resembles flutter clinically, but its P-wave morphology differs from typical flutter. Which diagnosis is most likely?",
+   "options": [
+    "Counterclockwise cavotricuspid isthmus–dependent flutter",
+    "Reverse typical (clockwise) atrial flutter",
+    "Multifocal atrial tachycardia",
+    "Right atrial atypical flutter",
+    "Left atrial (perimitral) atypical flutter"
+   ],
+   "answer": 4,
+   "explain": "Left atrial and perimitral flutter are common after extensive left atrial ablation for AF or mitral valve surgery. They resemble common flutter clinically but have different P-wave morphologies. An electrophysiology study usually confirms the mechanism. (A: Counterclockwise CTI flutter has the typical sawtooth pattern, which differs here.) (B: Reverse typical flutter is still CTI-dependent and is not linked to prior left atrial ablation.) (C: Multifocal AT is an irregular rhythm with at least three P-wave morphologies.) (D: Right atrial atypical flutter typically follows a right atriotomy at cardiac surgery.) Source: Ch 0257, Introduction (atypical atrial flutter)"
+  },
+  {
+   "q": "A 76-year-old man with severe COPD is admitted with an exacerbation. Telemetry shows an irregular rhythm at 130/min with three distinct P-wave morphologies. His COPD is being treated and his metabolic abnormalities corrected. Which drug is most appropriate to slow his rate?",
+   "options": [
+    "None; use electrical cardioversion instead",
+    "A beta blocker",
+    "Diltiazem",
+    "Long-term amiodarone",
+    "None; refer for cavotricuspid isthmus ablation"
+   ],
+   "answer": 2,
+   "explain": "Calcium channel blockers such as verapamil or diltiazem may be used to slow the atrial and ventricular rate in MAT. (A: Electrical cardioversion is ineffective in MAT.) (B: Patients with severe pulmonary disease often tolerate beta blockers poorly.) (D: Long-term amiodarone is usually avoided because of toxicity, particularly pulmonary fibrosis.) (E: CTI ablation treats typical atrial flutter, not MAT.) Source: Ch 0257, Multifocal Atrial Tachycardia"
+  },
+  {
+   "q": "An irregular atrial rhythm is seen in an acutely ill patient with chronic lung disease. Which ECG feature favors multifocal atrial tachycardia over atrial fibrillation?",
+   "options": [
+    "A faster atrial rate",
+    "Distinct P waves separated by isoelectric intervals",
+    "Negative sawtooth waves in leads II, III and aVF",
+    "An atrial rate of 240–300/min",
+    "A regular ventricular rate of 140–150/min"
+   ],
+   "answer": 1,
+   "explain": "Unlike AF, MAT shows clear isoelectric intervals between distinct P waves. (A: The atrial rate in MAT tends to be slower than in AF.) (C: Negative sawtooth waves in the inferior leads are typical counterclockwise flutter.) (D: An atrial rate of 240–300/min is typical of atrial flutter. MAT runs at 100–150/min.) (E: A regular rate of 140–150/min suggests flutter with 2:1 block. MAT is irregular.) Source: Ch 0257, Multifocal Atrial Tachycardia"
+  },
+  {
+   "q": "A 58-year-old man with no history of atrial fibrillation had successful ablation of typical atrial flutter. His thromboembolic risk profile is low. Which plan follows the chapter's approach to postablation anticoagulation?",
+   "options": [
+    "Continue anticoagulation per the AF risk profile, as for known AF",
+    "Start sotalol to prevent recurrence and stop anticoagulation",
+    "Continue anticoagulation because his risk profile is high",
+    "Monitor off anticoagulation with clinical follow-up and arrhythmia monitoring",
+    "Perform pulmonary vein isolation before stopping anticoagulation"
+   ],
+   "answer": 3,
+   "explain": "Per Fig. 257-4, a patient without known AF and with a low-risk thromboembolic profile is monitored off anticoagulation, with clinical follow-up and arrhythmia monitoring. (A: Anticoagulation according to the AF risk profile applies to patients with known AF.) (B: Antiarrhythmic drugs have >70% recurrence, and drugs are not the basis of the anticoagulation decision.) (C: Anticoagulation is considered for a high-risk profile, but his profile is low risk.) (E: PVI was studied as first-line therapy for flutter, not as a step before stopping anticoagulation.) Source: Ch 0257, Atrial Flutter (Fig. 257-4)"
   }
  ]
 },
@@ -57931,6 +58411,1282 @@ const HARRISON_TOPICS = [
    ],
    "answer": 4,
    "explain": "Even if sinus rhythm appears maintained, anticoagulation follows the CHA₂DS₂-VASc profile, because asymptomatic AF episodes are common and periodic monitoring doesn't show low risk. Her score is 3. (A: Ablation doesn't justify stopping anticoagulation.) (B: Aspirin is inadequate.) (C: A negative monitor doesn't justify stopping anticoagulation.) (D: Dose reduction isn't based on rhythm.) Source: Ch 0258, Stroke Prevention; Rhythm Control"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0259-approach-to-ventricular-arrhythmias",
+ "name": "Approach to Ventricular Arrhythmias (Harrison Ch 259)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 259: Approach to Ventricular Arrhythmias.",
+ "chapter": "Cardiology",
+ "flashcards": [
+  {
+   "front": "Why is the QRS wide in ventricular arrhythmias?",
+   "back": "Activation spreads through ventricular myocardium more slowly than over the Purkinje system (QRS typically >0.12 s)"
+  },
+  {
+   "front": "Definition of ventricular tachycardia?",
+   "back": "≥3 consecutive ventricular beats at >100 beats/min (slower = idioventricular rhythm)"
+  },
+  {
+   "front": "Nonsustained vs sustained VT?",
+   "back": "Nonsustained: stops spontaneously within 30 s. Sustained: >30 s or requires active termination (IV drug, cardioversion, ATP, ICD shock)"
+  },
+  {
+   "front": "Monomorphic vs polymorphic VT?",
+   "back": "Monomorphic: same QRS beat to beat (same source). Polymorphic: continually changing QRS (changing activation sequence)"
+  },
+  {
+   "front": "Torsades de pointes?",
+   "back": "Polymorphic VT with congenital or acquired QT prolongation; waxing-waning QRS amplitude with shifting axis"
+  },
+  {
+   "front": "Most common cause of VF?",
+   "back": "Cardiac ischemia"
+  },
+  {
+   "front": "VT with LBBB-like pattern in V1 — origin?",
+   "back": "RV or septum"
+  },
+  {
+   "front": "VT with RBBB-like pattern in V1 — origin?",
+   "back": "LV free wall"
+  },
+  {
+   "front": "Inferior vs superior QRS axis in VT — origin?",
+   "back": "Inferior axis (dominant R in II, III, aVF): cranial/superior ventricle. Superior axis (dominant S): inferior wall"
+  },
+  {
+   "front": "ECG pattern of RV outflow tract VT?",
+   "back": "LBBB pattern with inferior axis (tall QRS in inferior leads)"
+  },
+  {
+   "front": "Ventricular flutter?",
+   "back": "Very rapid monomorphic VT with sinusoidal appearance (QRS and T indistinguishable)"
+  },
+  {
+   "front": "Causes of slow sinusoidal wide-QRS VT?",
+   "back": "Hyperkalemia; Na channel blocker toxicity (flecainide, propafenone, tricyclics); severe global ischemia"
+  },
+  {
+   "front": "Idiopathic ventricular arrhythmia?",
+   "back": "PVCs/VT with normal ECG, no structural heart disease, no genetic syndrome or sudden-death risk"
+  },
+  {
+   "front": "Pseudobradycardia?",
+   "back": "PVCs in bigeminy may not produce a palpable pulse, so pulse rate reads falsely low"
+  },
+  {
+   "front": "Syncope features worrying for VT?",
+   "back": "No prodrome, during exercise, abnormal ECG, or structural heart disease (hospitalize for evaluation if suspected)"
+  },
+  {
+   "front": "Sustained VT most likely to degenerate to VF?",
+   "back": "Rapid, polymorphic VT"
+  },
+  {
+   "front": "Three goals of evaluating a ventricular arrhythmia?",
+   "back": "Is it causing symptoms? Is there heart disease (sudden-death risk)? Likelihood and danger of recurrence?"
+  },
+  {
+   "front": "Main determinant of sudden-death risk with VAs?",
+   "back": "The cause of the arrhythmia and the underlying heart disease"
+  },
+  {
+   "front": "Initial management of sustained wide-complex tachycardia is guided by?",
+   "back": "Hemodynamic stability"
+  },
+  {
+   "front": "Drug effects in the history relevant to VAs?",
+   "back": "QT-prolonging drugs → polymorphic VT; adrenergic stimulants → PVCs"
+  },
+  {
+   "front": "Exam findings suggesting a genetic arrhythmia syndrome?",
+   "back": "Neuromuscular stigmata or dysmorphic features"
+  },
+  {
+   "front": "Sinus-rhythm ECG in benign idiopathic VAs?",
+   "back": "Usually completely normal; any abnormality warrants further evaluation"
+  },
+  {
+   "front": "Key resting-ECG clues to structural disease?",
+   "back": "Q waves (prior, possibly silent MI); ventricular hypertrophy (HCM or other disease)"
+  },
+  {
+   "front": "Genetic syndromes diagnosed mainly by ECG (no structural disease)?",
+   "back": "Long QT, Brugada, short QT syndromes"
+  },
+  {
+   "front": "First imaging test when structural disease is suspected?",
+   "back": "Transthoracic echocardiography"
+  },
+  {
+   "front": "What does gadolinium cardiac MRI add?",
+   "back": "Ventricular scar as delayed (late) hyperenhancement, usually present with sustained monomorphic VT"
+  },
+  {
+   "front": "Ventricular thickening on imaging in a VA patient suggests?",
+   "back": "Hypertrophic cardiomyopathy or infiltrative disease (e.g., amyloidosis)"
+  },
+  {
+   "front": "Treatment of VAs with structurally normal heart and normal ECG?",
+   "back": "Reassurance and removal of aggravating factors (caffeine, alcohol)"
+  },
+  {
+   "front": "What does an ICD do and not do?",
+   "back": "Terminates life-threatening VT/VF (prevents sudden death) but does not prevent the arrhythmia"
+  },
+  {
+   "front": "First-choice drug class for most VAs?",
+   "back": "β-Blockers (safety); best for exercise-induced and idiopathic VAs"
+  },
+  {
+   "front": "Calcium channel blockers in VAs?",
+   "back": "Diltiazem/verapamil effective for some idiopathic VTs; can worsen hypotension (negative inotropy, vasodilation)"
+  },
+  {
+   "front": "Why avoid long-term class I drugs in structural heart disease?",
+   "back": "Proarrhythmia and negative inotropy; increased mortality after MI"
+  },
+  {
+   "front": "Class I drug that blocks Ito (useful in Brugada)?",
+   "back": "Quinidine"
+  },
+  {
+   "front": "Sotalol/dofetilide mechanism?",
+   "back": "Block IKr → prolonged action potential/QT and refractory period (class III); sotalol is also a β-blocker"
+  },
+  {
+   "front": "Torsades risk with sotalol/dofetilide and contraindicating factors?",
+   "back": "3–5%; avoid with QT prolongation, other QT drugs, hypokalemia, significant bradycardia"
+  },
+  {
+   "front": "Sotalol/dofetilide elimination?",
+   "back": "Renal: adjust dose or avoid in renal insufficiency"
+  },
+  {
+   "front": "Most effective antiarrhythmic for suppressing VAs?",
+   "back": "Amiodarone (more effective than sotalol at reducing ICD shocks)"
+  },
+  {
+   "front": "Amiodarone noncardiac toxicities?",
+   "back": "Hyper/hypothyroidism (iodine), pneumonitis/fibrosis ~1%, photosensitivity, neuropathy, ocular; monitor thyroid, liver, lungs"
+  },
+  {
+   "front": "Peripheral IV amiodarone >24 h risk?",
+   "back": "Severe thrombophlebitis"
+  },
+  {
+   "front": "Why not use dronedarone for VAs?",
+   "back": "Poor efficacy and increased mortality in heart failure"
+  },
+  {
+   "front": "Antitachycardia pacing (ATP)?",
+   "back": "Burst pacing faster than the VT terminates monomorphic VT; shock if ATP fails or for rapid VT/VF"
+  },
+  {
+   "front": "Most common ICD complication?",
+   "back": "Inappropriate therapy for rapid SVT, lead-fracture noise or electromagnetic interference"
+  },
+  {
+   "front": "What to do after an ICD shock?",
+   "back": "Interrogate stored electrograms to confirm the arrhythmia and exclude inappropriate therapy; look for heart failure, electrolytes, ischemia"
+  },
+  {
+   "front": "Survival requirement for ICD implantation?",
+   "back": "Expected survival ≥1 year with acceptable functional capacity"
+  },
+  {
+   "front": "ICD exceptions despite guarded prognosis?",
+   "back": "Awaiting transplant outside hospital; LBBB QRS prolongation likely to improve with CRT/conduction-system pacing"
+  },
+  {
+   "front": "Wearable ICD (vest) use?",
+   "back": "Short term pending permanent decision, or when implant impossible (e.g., ongoing infection)"
+  },
+  {
+   "front": "Prognosis after appropriate ICD therapy for VT/VF?",
+   "back": "Predicts increased mortality and heart failure; repeated shocks often cause PTSD"
+  },
+  {
+   "front": "Catheter ablation target in scar-related VT?",
+   "back": "Low-voltage abnormal scar regions (often multiple circuits); epicardial origin needs pericardial puncture"
+  },
+  {
+   "front": "VT ablation outcomes: ischemic vs nonischemic, idiopathic?",
+   "back": "Better after prior MI than nonischemic CM; idiopathic focal VT/PVCs have highest success (mortality 0.5–3% in poor LV function)"
+  },
+  {
+   "front": "Option when drugs and ablation fail for post-MI VT?",
+   "back": "Surgical cryoablation, often with aneurysmectomy"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 35-year-old woman has runs of nonsustained ventricular tachycardia on Holter monitoring. The 12-lead ECG of the VT shows a left bundle branch block pattern with an inferior axis and tall QRS complexes in leads II, III and aVF. Her sinus-rhythm ECG and echocardiogram are normal. Where does the arrhythmia most likely originate?",
+   "options": [
+    "Right ventricular outflow tract",
+    "Left ventricular free wall",
+    "Inferior wall of the left ventricle",
+    "Diseased His-Purkinje system with a narrow QRS",
+    "Scar from a prior anterior myocardial infarction"
+   ],
+   "answer": 0,
+   "explain": "An LBBB-like pattern indicates RV or septal origin, and an inferior axis indicates a cranial origin. LBBB with inferior axis and tall inferior QRS is the RV outflow tract pattern (Fig. 259-2). (B: LV free-wall origin produces an RBBB-like pattern in V1.) (C: Inferior-wall origin produces a superior axis (dominant S in II, III, aVF).) (D: VAs are typically wide (>0.12 s); this VT is wide.) (E: Her ECG and echo are normal, with no evidence of prior infarction.) Source: Ch 0259, Types of VAs"
+  },
+  {
+   "q": "A 60-year-old man's radial pulse is 42/min, but the monitor shows a heart rate of 84/min. The ECG shows sinus beats alternating with unifocal premature ventricular contractions. What best explains the discrepancy?",
+   "options": [
+    "Complete heart block with a ventricular escape rhythm",
+    "The premature beats do not generate a palpable pulse wave",
+    "Accelerated idioventricular rhythm competing with the sinus node",
+    "Ventricular flutter alternating with sinus rhythm",
+    "Sinus bradycardia caused by β-blocker therapy"
+   ],
+   "answer": 1,
+   "explain": "In bigeminy, PVCs may not generate a separate pulse wave, so the pulse rate reads falsely low (pseudobradycardia). (A: The ECG shows sinus beats with PVCs, not an escape rhythm.) (C: Accelerated idioventricular rhythm is ≥3 consecutive ventricular beats, not alternating single PVCs.) (D: Ventricular flutter is very rapid sinusoidal VT.) (E: The ECG rate is 84/min, so there is no true bradycardia.) Source: Ch 0259, Clinical Manifestations"
+  },
+  {
+   "q": "A 58-year-old man on hemodialysis who missed two sessions presents with weakness. The ECG shows a relatively slow, regular, very wide-complex rhythm with a sinusoidal appearance. Which cause should be addressed first?",
+   "options": [
+    "Torsades de pointes from QT prolongation",
+    "Ventricular fibrillation from acute coronary occlusion",
+    "Hyperkalemia",
+    "Right ventricular outflow tract tachycardia",
+    "Inappropriate ICD therapy"
+   ],
+   "answer": 2,
+   "explain": "A relatively slow sinusoidal wide-QRS VT reflects slowed ventricular conduction; hyperkalemia is a listed cause, fitting missed dialysis. (A: Torsades is polymorphic VT with waxing-waning amplitude, not a slow sinusoidal rhythm.) (B: VF has no discrete QRS complexes.) (D: RVOT tachycardia has an LBBB/inferior-axis morphology in normal hearts.) (E: Inappropriate ICD therapy is not a rhythm and he has no ICD.) Source: Ch 0259, Types of VAs"
+  },
+  {
+   "q": "A 66-year-old woman is started on dofetilide. Two days later she has a run of polymorphic ventricular tachycardia with waxing and waning QRS amplitude. Which accompanying finding most likely contributed?",
+   "options": [
+    "Hyperthyroidism",
+    "Normal renal function",
+    "Concomitant amiodarone-induced photosensitivity",
+    "Hypokalemia",
+    "Sinus tachycardia"
+   ],
+   "answer": 3,
+   "explain": "Dofetilide and sotalol block IKr and cause torsades in 3–5%; they must be avoided with other torsades risk factors, including hypokalemia. (A: Hyperthyroidism is not listed as a torsades risk factor.) (B: Renal insufficiency, not normal function, raises risk (both drugs are renally excreted).) (C: Photosensitivity is a noncardiac amiodarone effect, not a torsades risk.) (E: Significant bradycardia, not tachycardia, is the listed risk factor.) Source: Ch 0259, Potassium Channel Blocking Agents"
+  },
+  {
+   "q": "A 54-year-old man with an ICD for ischemic cardiomyopathy reports a single shock while walking, preceded by brief lightheadedness. He now feels well and is hemodynamically stable. What is the most important next step?",
+   "options": [
+    "Start dronedarone",
+    "Refer for surgical cryoablation",
+    "Replace the ICD with a wearable vest",
+    "Deactivate the device to prevent further shocks",
+    "Interrogate the ICD to review the stored electrograms"
+   ],
+   "answer": 4,
+   "explain": "Stored electrograms must be reviewed after an ICD shock to determine the arrhythmia and exclude unnecessary therapy. (A: Dronedarone has poor efficacy for VAs and increases mortality in heart failure.) (B: Surgery is reserved for failure of drugs and ablation.) (C: The wearable vest is a short-term option pending a permanent device decision or when implantation is impossible.) (D: The ICD prevents sudden death; deactivating it removes the safety net.) Source: Ch 0259, Implantable Cardioverter-Defibrillators"
+  },
+  {
+   "q": "A 28-year-old man drinks 6 cups of coffee daily and notices occasional skipped beats. Examination, 12-lead ECG and echocardiogram are normal; a Holter shows isolated unifocal PVCs. What is the most appropriate management?",
+   "options": [
+    "Reassurance and reduction of caffeine",
+    "Implantable cardioverter-defibrillator",
+    "Long-term flecainide",
+    "Amiodarone",
+    "Catheter ablation"
+   ],
+   "answer": 0,
+   "explain": "With a structurally normal heart and normal ECG, reassurance and removal of aggravating factors such as caffeine may be all that is needed. (B: ICDs are for arrhythmias associated with sudden-death risk.) (C: Class I drugs are proarrhythmic; not warranted for benign asymptomatic PVCs.) (D: Amiodarone has major noncardiac toxicity; not warranted here.) (E: Ablation is for symptomatic arrhythmia needing suppression; reassurance comes first here.) Source: Ch 0259, Treatment Options for Ventricular Arrhythmias"
+  },
+  {
+   "q": "A 63-year-old man with a prior myocardial infarction is resuscitated from sustained monomorphic VT. Cardiac MRI with gadolinium is performed. Which finding is most expected?",
+   "options": [
+    "Normal myocardium without enhancement",
+    "Delayed hyperenhancement indicating scar",
+    "Diffuse symmetric septal thickening without scar",
+    "A sinusoidal pattern of contrast uptake",
+    "Isolated right ventricular dilation without scar"
+   ],
+   "answer": 1,
+   "explain": "Gadolinium MRI detects ventricular scar as delayed hyperenhancement, usually present in patients with sustained monomorphic VT. (A: Scar is usually present with sustained monomorphic VT after MI.) (C: Ventricular thickening suggests HCM or infiltrative disease, not post-infarct VT.) (D: \"Sinusoidal\" describes an ECG pattern of VT, not an MRI finding.) (E: The expected substrate is infarct scar.) Source: Ch 0259, Evaluation of the Patient with Arrhythmia Symptoms"
+  },
+  {
+   "q": "A 70-year-old man with prior myocardial infarction, reduced ejection fraction and an ICD has received several appropriate shocks for recurrent monomorphic VT. Which antiarrhythmic drug is most effective for reducing further ICD shocks?",
+   "options": [
+    "Dronedarone",
+    "Verapamil",
+    "Amiodarone",
+    "Mexiletine",
+    "Sotalol"
+   ],
+   "answer": 2,
+   "explain": "Amiodarone is the most effective drug for suppressing VAs and is more effective than sotalol in reducing ICD shocks. (A: Dronedarone has poor VA efficacy and increases mortality in heart failure.) (B: Nondihydropyridine CCBs help only some idiopathic VTs and can aggravate hypotension.) (D: Class I agents are generally avoided long term with structural heart disease.) (E: Sotalol has only a modest effect, less than amiodarone.) Source: Ch 0259, Amiodarone"
+  },
+  {
+   "q": "A 72-year-old woman starts long-term oral amiodarone for recurrent VT. Which monitoring plan is recommended?",
+   "options": [
+    "Renal function only, because amiodarone is renally excreted",
+    "QT interval only, because torsades is the main risk",
+    "Serum potassium only",
+    "Thyroid, liver and pulmonary assessment",
+    "No routine monitoring"
+   ],
+   "answer": 3,
+   "explain": "Systematic monitoring during chronic amiodarone includes thyroid, liver and pulmonary toxicity. (A: Renal excretion applies to sotalol and dofetilide.) (B: Torsades is rare with amiodarone; noncardiac toxicity is the major problem.) (C: Potassium monitoring alone misses the major noncardiac toxicities.) (E: Noncardiac toxicity causes discontinuation in at least a third of patients, so monitoring is recommended.) Source: Ch 0259, Amiodarone"
+  },
+  {
+   "q": "A 67-year-old man with a prior myocardial infarction and moderately reduced ventricular function has frequent symptomatic PVCs. Which drug should be avoided for long-term suppression?",
+   "options": [
+    "Metoprolol",
+    "Amiodarone",
+    "Sotalol with normal renal function and QT",
+    "Carvedilol",
+    "Flecainide"
+   ],
+   "answer": 4,
+   "explain": "Sodium channel blockers such as flecainide are proarrhythmic and negatively inotropic, with increased mortality after MI; long-term use is generally avoided with structural heart disease. (A: β-Blockers are first-choice therapy for most VAs because of their safety.) (B: Amiodarone is often used for VAs in patients with heart disease.) (C: Sotalol is usable when renal function and QT are normal.) (D: β-Blockers are safe first-line agents.) Source: Ch 0259, Sodium Channel–Blocking Agents"
+  },
+  {
+   "q": "A 74-year-old man with ischemic cardiomyopathy and nonsustained VT has metastatic pancreatic cancer with an expected survival of a few months. He asks about an ICD. What is the most appropriate response?",
+   "options": [
+    "An ICD is not recommended because expected survival is less than 1 year",
+    "An ICD is indicated because it will prevent his VT episodes",
+    "A subcutaneous ICD is preferred because it prevents arrhythmia recurrence",
+    "An ICD is indicated because he has structural heart disease",
+    "Implant an ICD and start dronedarone"
+   ],
+   "answer": 0,
+   "explain": "ICDs are recommended only when survival of at least a year with acceptable functional capacity is expected. (B: An ICD terminates VT/VF but does not prevent the arrhythmia.) (C: No ICD type prevents arrhythmia; the survival criterion still applies.) (D: Structural disease alone does not override the survival requirement.) (E: Dronedarone is not used for VAs, and an ICD is not indicated.) Source: Ch 0259, Implantable Cardioverter-Defibrillators"
+  },
+  {
+   "q": "A 59-year-old man with a prior cardiac arrest has his infected transvenous ICD system extracted. He needs protection from sudden death while the infection is treated before reimplantation. What is the best option?",
+   "options": [
+    "Long-term quinidine",
+    "Wearable ICD (vest)",
+    "Reassurance and avoidance of caffeine",
+    "Calcium channel blocker therapy",
+    "Surgical aneurysmectomy"
+   ],
+   "answer": 1,
+   "explain": "A wearable ICD vest is used short term when a permanent system cannot be implanted, such as during ongoing infection. (A: Quinidine does not provide a defibrillation safety net.) (C: Reassurance is for benign arrhythmias in normal hearts.) (D: CCBs help only some idiopathic VTs.) (E: Surgery is for recurrent VT after failure of drugs and ablation.) Source: Ch 0259, Implantable Cardioverter-Defibrillators"
+  },
+  {
+   "q": "A 68-year-old man with a large prior anterior infarction has incessant monomorphic VT despite amiodarone. What is the most appropriate next therapy?",
+   "options": [
+    "Add dronedarone",
+    "Replace amiodarone with verapamil",
+    "Catheter ablation targeting low-voltage scar regions",
+    "Increase the ICD shock frequency",
+    "Reassurance"
+   ],
+   "answer": 2,
+   "explain": "Ablation of scar-related VT targets abnormal low-voltage regions and can be lifesaving for very frequent or incessant VT; outcomes are better after infarction than in nonischemic disease. (A: Dronedarone has poor efficacy and increases mortality in heart failure.) (B: Verapamil is effective only for some idiopathic VTs and can aggravate hypotension.) (D: ICD shocks terminate but do not prevent VT, and repeated shocks cause PTSD.) (E: Incessant VT requires suppression.) Source: Ch 0259, Catheter Ablation for VT"
+  },
+  {
+   "q": "A 24-year-old runner has symptomatic PVCs that occur only during exercise. Her ECG and echocardiogram are normal and there is no family history of sudden death. Which drug class is first choice?",
+   "options": [
+    "Class I sodium channel blockers",
+    "Dofetilide",
+    "Dronedarone",
+    "β-Blockers",
+    "Amiodarone"
+   ],
+   "answer": 3,
+   "explain": "β-Blockers are the first choice for most VAs and are particularly useful for exercise-induced and idiopathic arrhythmias. (A: Class I drugs are proarrhythmic.) (B: Dofetilide causes torsades in 3–5%.) (C: Dronedarone has poor efficacy for VAs.) (E: Amiodarone's noncardiac toxicity makes it inappropriate as first choice here.) Source: Ch 0259, β-Adrenergic Blockers"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0260-premature-ventricular-contractions-nonsustained-ventricular-tachycardia-and-accelerated-idioventricular-rhythm",
+ "name": "Premature Ventricular Contractions, Nonsustained Ventricular Tachycardia, and Accelerated Idioventricular Rhythm (Harrison Ch 260)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 260: Premature Ventricular Contractions, Nonsustained Ventricular Tachycardia, and Accelerated Idioventricular Rhythm.",
+ "chapter": "Cardiology",
+ "flashcards": [
+  {
+   "front": "Usual management of asymptomatic PVCs/NSVT with a structurally normal heart and normal ECG?",
+   "back": "No specific treatment (usually benign)"
+  },
+  {
+   "front": "Mechanisms of PVCs?",
+   "back": "Enhanced automaticity, triggered automaticity, or localized reentry"
+  },
+  {
+   "front": "PVC QRS contour suggesting diseased myocardium vs normal myocardium?",
+   "back": "Broad notching/slurred deflections = diseased substrate; smooth contours with sharp deflections = relatively normal myocardium"
+  },
+  {
+   "front": "PVC with dominant S in V1 (LBBB-like) — origin?",
+   "back": "Right ventricle or interventricular septum"
+  },
+  {
+   "front": "PVC with dominant R in V1 (RBBB-like) — origin?",
+   "back": "Left ventricle"
+  },
+  {
+   "front": "PVC features that point toward structural heart disease?",
+   "back": "RBBB configuration; multifocal (multiple morphologies); greater frequency and complexity (couplets, NSVT)"
+  },
+  {
+   "front": "Typical idiopathic PVC/VT morphology and origin?",
+   "back": "LBBB-like with inferior axis, from the RV or LV outflow tract (also papillary muscles, fascicles)"
+  },
+  {
+   "front": "Features of benign idiopathic NSVT?",
+   "back": "Monomorphic, rate <200 beats/min"
+  },
+  {
+   "front": "NSVT red flags prompting evaluation for heart disease or a genetic sudden-death syndrome?",
+   "back": "Very rapid, polymorphic, or short-coupled (first beat before the peak of the T wave)"
+  },
+  {
+   "front": "PVCs/NSVT found during acute illness or hospitalization — what to look for and correct?",
+   "back": "Myocardial ischemia, ventricular dysfunction, electrolyte abnormalities (most commonly hypokalemia)"
+  },
+  {
+   "front": "Ventricular ectopy plus a family history of sudden death — evaluate for?",
+   "back": "Genetic syndromes: cardiomyopathy, long QT syndrome, ARVC"
+  },
+  {
+   "front": "ARVC vs Brugada findings in V1–V3?",
+   "back": "ARVC: T inversion with epsilon waves; Brugada: ST elevation in V1–V2"
+  },
+  {
+   "front": "Valve abnormalities associated with papillary-muscle PVCs and sudden death?",
+   "back": "Mitral valve prolapse and mitral annular disjunction"
+  },
+  {
+   "front": "Workup tests for ventricular ectopy and their roles?",
+   "back": "Echo (function, wall motion, valves); contrast cardiac MRI (also detects scar = VT substrate); exercise test if effort-related symptoms or CAD risk"
+  },
+  {
+   "front": "Stepwise treatment of symptomatic idiopathic PVCs?",
+   "back": "Reassurance and avoiding caffeine/alcohol → β-blocker or verapamil/diltiazem → antiarrhythmics (flecainide, propafenone, mexiletine, amiodarone) or catheter ablation"
+  },
+  {
+   "front": "Success rate of catheter ablation for idiopathic PVCs, and why it fails?",
+   "back": "~90%; fails if the arrhythmia cannot be provoked for mapping, or if its origin is near the coronaries or His-Purkinje system or deep in the myocardium"
+  },
+  {
+   "front": "Peri-MI PVCs/NSVT — what reduces VF risk?",
+   "back": "β-blockers and correction of hypokalemia and hypomagnesemia"
+  },
+  {
+   "front": "Routine lidocaine or amiodarone to suppress peri-MI PVCs or asymptomatic NSVT?",
+   "back": "Not indicated (no mortality benefit); use transiently only after an episode of sustained VT/VF"
+  },
+  {
+   "front": "Post-MI ectopy markers of depressed EF and increased mortality?",
+   "back": "Frequent PVCs (typically >10/h), couplets, NSVT; suppressing them does not improve mortality"
+  },
+  {
+   "front": "ICD criteria after MI (>40 days)?",
+   "back": "LVEF <30%, or LVEF <35% with NYHA II–III heart failure"
+  },
+  {
+   "front": "ICD criteria after MI (>5 days) with EP study?",
+   "back": "Reduced LVEF plus NSVT plus inducible sustained VT/VF"
+  },
+  {
+   "front": "ICD implanted routinely early after MI or revascularization?",
+   "back": "No reduction in total mortality"
+  },
+  {
+   "front": "Antiarrhythmics to avoid in structural heart disease, and why?",
+   "back": "Sodium-channel blockers (flecainide, propafenone, mexiletine, quinidine, disopyramide): proarrhythmia and negative inotropy"
+  },
+  {
+   "front": "Effect of amiodarone in heart failure with ectopy?",
+   "back": "Suppresses ectopy and reduces sudden death, but does not improve overall survival"
+  },
+  {
+   "front": "ICD in HF: indication and benefit?",
+   "back": "LVEF <35% with NYHA II–III; mortality falls from 36% to 29% over 5 years"
+  },
+  {
+   "front": "PVC burden needed to cause PVC-induced cardiomyopathy?",
+   "back": "PVCs ≥10–20% of total beats over 24 h"
+  },
+  {
+   "front": "Typical PVCs causing reversible cardiomyopathy, and treatment?",
+   "back": "Idiopathic, unifocal, from the outflow tracts or LV papillary muscles; target with ablation"
+  },
+  {
+   "front": "Significance of late gadolinium enhancement on MRI in frequent-PVC cardiomyopathy?",
+   "back": "Suggests an additional underlying cardiomyopathic process"
+  },
+  {
+   "front": "Definition of accelerated idioventricular rhythm?",
+   "back": "≥3 ventricular beats at a rate <100 beats/min"
+  },
+  {
+   "front": "Settings of AIVR, and management?",
+   "back": "Acute MI (during sinus bradycardia), cardiomyopathy, sleep apnea, sleep; treat the cause and bradycardia (atropine if AV dyssynchrony compromises hemodynamics); no antiarrhythmic if asymptomatic"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 70-year-old man admitted for pneumonia has a 6-beat run of asymptomatic monomorphic nonsustained ventricular tachycardia on telemetry. His serum potassium is 3.1 mEq/L. What is the most appropriate next step?",
+   "options": [
+    "Start oral amiodarone",
+    "Start a lidocaine infusion",
+    "Correct the hypokalemia and assess for ischemia and ventricular dysfunction",
+    "Refer for ICD implantation",
+    "Refer for catheter ablation"
+   ],
+   "answer": 2,
+   "explain": "PVCs and NSVT that appear during acute illness call for a search for aggravating causes and their correction. These are ischemia, ventricular dysfunction and electrolyte abnormalities, most commonly hypokalemia. Asymptomatic inpatient NSVT otherwise needs no specific treatment. (A: Antiarrhythmic suppression of asymptomatic NSVT has not improved mortality, and amiodarone's toxicity warrants caution.) (B: Routine lidocaine is not indicated to suppress PVCs or asymptomatic NSVT.) (D: ICDs are for patients at high risk of sudden death, such as those with LVEF <35% and NYHA II–III. Nothing here suggests that.) (E: Ablation is reserved for symptomatic idiopathic ectopy after drug failure, or for PVC-induced dysfunction.) Source: Ch 0260, PVCs and NSVT during acute illness"
+  },
+  {
+   "q": "A 28-year-old woman has palpitations. Her 12-lead ECG is normal apart from frequent monomorphic PVCs with a dominant S wave in V1 and positive QRS complexes in II, III and aVF. The echocardiogram is normal. Where do these PVCs most likely originate?",
+   "options": [
+    "Right ventricular outflow tract",
+    "Posteromedial papillary muscle of the left ventricle",
+    "Inferior (diaphragmatic) wall of the left ventricle",
+    "Left ventricular free wall scar",
+    "Fibrofatty right ventricular free wall in ARVC"
+   ],
+   "answer": 0,
+   "explain": "A dominant S in V1 (LBBB-like) means a right ventricular or septal origin. An inferior axis means a cranial origin. Idiopathic ectopy in a normal heart typically arises from the outflow tracts with an LBBB-like pattern and inferior axis. (B: Posteromedial papillary muscle PVCs have an RBBB pattern with a superior axis (Fig 260-2).) (C: A superior axis (negative in II, III, aVF) indicates inferior-wall depolarization; this axis is inferior.) (D: A left ventricular origin gives a dominant R in V1. Scar would also be expected to slur the QRS and is unlikely with a normal echo.) (E: ARVC shows T inversion and epsilon waves in V1–V3. Her ECG is otherwise normal.) Source: Ch 0260, PVCs and NSVT in patients without heart disease"
+  },
+  {
+   "q": "A 61-year-old man is on day 2 after an anterior ST-elevation MI. Telemetry shows frequent PVCs and brief runs of asymptomatic nonsustained VT. His potassium is 3.3 mEq/L and his magnesium is low. Which intervention reduces his risk of ventricular fibrillation?",
+   "options": [
+    "Routine lidocaine infusion",
+    "Routine intravenous amiodarone",
+    "Immediate ICD implantation",
+    "Oral flecainide",
+    "β-Blocker therapy with correction of hypokalemia and hypomagnesemia"
+   ],
+   "answer": 4,
+   "explain": "In the peri-infarct period, β-blockers and correction of hypokalemia and hypomagnesemia reduce the risk of VF. (A: Routine lidocaine does not reduce mortality and is not indicated to suppress PVCs or asymptomatic NSVT.) (B: Routine amiodarone likewise does not reduce mortality. It is used transiently only after an episode of sustained VT or VF.) (C: ICDs do not reduce total mortality when implanted routinely early after MI.) (D: Sodium-channel blockers such as flecainide are avoided in structural heart disease because of proarrhythmia and negative inotropy.) Source: Ch 0260, PVCs and NSVT associated with acute coronary syndromes"
+  },
+  {
+   "q": "A 66-year-old woman is seen 3 months after a large anterior MI. She is on optimal medical therapy. Her LVEF is 28%, and she has no heart failure symptoms (NYHA class I). Holter shows occasional PVCs. What is the most appropriate management?",
+   "options": [
+    "Amiodarone to suppress the PVCs",
+    "ICD implantation",
+    "Flecainide to suppress the PVCs",
+    "Observation, because an ICD requires NYHA class II–III symptoms",
+    "ICD only if Holter shows >10 PVCs/h"
+   ],
+   "answer": 1,
+   "explain": "An ICD reduces mortality in patients more than 40 days after MI with an LVEF <30%. Heart failure symptoms are not required in this group. (A: Suppressing post-MI ectopy with antiarrhythmics has not improved mortality.) (C: Flecainide is avoided in structural heart disease.) (D: The NYHA II–III requirement applies to the LVEF <35% criterion, not to an LVEF <30%.) (E: More than 10 PVCs/h is a marker of risk, not an ICD criterion.) Source: Ch 0260, PVCs and NSVT associated with acute coronary syndromes"
+  },
+  {
+   "q": "A 64-year-old man with ischemic cardiomyopathy (LVEF 30%) and an ICD has troublesome palpitations from frequent PVCs despite a β-blocker. Which antiarrhythmic drug is appropriate for him?",
+   "options": [
+    "Flecainide",
+    "Propafenone",
+    "Mexiletine",
+    "Amiodarone",
+    "Disopyramide"
+   ],
+   "answer": 3,
+   "explain": "In depressed ventricular function, amiodarone suppresses ventricular ectopy and reduces sudden death, although it does not improve overall survival. It is an option for symptomatic arrhythmias when the benefit outweighs its toxicity. (A, B, C, E: Flecainide, propafenone, mexiletine and disopyramide are sodium-channel blockers. They are avoided in structural heart disease because of proarrhythmia and negative inotropic effects.) Source: Ch 0260, PVCs and NSVT associated with depressed ventricular function and heart failure"
+  },
+  {
+   "q": "A 45-year-old man with progressive fatigue has an LVEF of 35%. Coronary angiography is normal, and MRI shows no late gadolinium enhancement. Holter shows unifocal PVCs that make up 25% of all beats over 24 h, and their morphology localizes to the left ventricular outflow tract. What is the most appropriate management?",
+   "options": [
+    "Catheter ablation of the PVC focus",
+    "Flecainide",
+    "Reassurance alone, because idiopathic PVCs are benign",
+    "Atropine to increase the sinus rate",
+    "Propafenone"
+   ],
+   "answer": 0,
+   "explain": "A PVC burden of at least 10–20% of beats can cause a reversible cardiomyopathy. The PVCs are often idiopathic and unifocal, from the outflow tracts or papillary muscles, where they can be targeted for ablation. (B: Flecainide is a sodium-channel blocker, avoided once ventricular function is depressed.) (C: Therapy is indicated when frequent PVCs are depressing ventricular function.) (D: Atropine raises the sinus rate in AIVR with loss of AV synchrony. It has no role here.) (E: Propafenone is a sodium-channel blocker, avoided in structural heart disease.) Source: Ch 0260, PVC-induced ventricular dysfunction"
+  },
+  {
+   "q": "A 58-year-old man is 6 hours into an inferior MI with sinus bradycardia at 50 beats/min. Telemetry shows a wide-complex rhythm at 75 beats/min that lasts several minutes. He is asymptomatic, and his blood pressure is normal. What is the most appropriate management?",
+   "options": [
+    "Lidocaine infusion",
+    "Intravenous amiodarone",
+    "ICD implantation",
+    "Urgent catheter ablation",
+    "No antiarrhythmic therapy; treat the underlying ischemia and bradycardia"
+   ],
+   "answer": 4,
+   "explain": "This is AIVR: 3 or more ventricular beats at a rate below 100/min. It is common in acute MI and emerges during sinus bradycardia. Treat the underlying cause and the bradycardia; asymptomatic AIVR needs no specific antiarrhythmic. (A, B: Antiarrhythmics are not needed for asymptomatic idioventricular rhythm.) (C: AIVR is not an ICD indication, and ICDs do not reduce mortality when implanted routinely early after MI.) (D: Ablation is for symptomatic idiopathic PVCs or PVC-induced dysfunction, not AIVR.) Source: Ch 0260, Accelerated idioventricular rhythms"
+  },
+  {
+   "q": "A 19-year-old man has exertional presyncope. Ambulatory monitoring shows a run of rapid polymorphic nonsustained VT whose first beat falls before the peak of the preceding T wave. What is the most appropriate interpretation?",
+   "options": [
+    "Benign idiopathic outflow-tract ectopy",
+    "Benign ectopy that needs only reassurance and avoidance of caffeine",
+    "Careful evaluation for underlying heart disease or a genetic sudden-death syndrome is needed",
+    "Accelerated idioventricular rhythm",
+    "Fascicular PVCs that respond to verapamil"
+   ],
+   "answer": 2,
+   "explain": "NSVT that is very rapid, polymorphic or short-coupled (first beat before the T-wave peak) is uncommon. It should prompt careful evaluation for underlying disease or a genetic sudden-death syndrome. (A: Benign idiopathic NSVT is usually monomorphic at rates below 200/min.) (B: Reassurance is appropriate only for benign idiopathic ectopy.) (D: AIVR runs at a rate below 100/min.) (E: Fascicular ectopy occurs in normal hearts. This polymorphic, short-coupled pattern is a red flag.) Source: Ch 0260, PVCs and NSVT in patients without heart disease"
+  },
+  {
+   "q": "A 24-year-old athlete with frequent PVCs has a brother who died suddenly. His ECG shows T-wave inversion in V1–V3 with small deflections just after the QRS complex (epsilon waves). Which diagnosis is most likely?",
+   "options": [
+    "Brugada syndrome",
+    "Arrhythmogenic right ventricular cardiomyopathy",
+    "Long QT syndrome",
+    "Hypertrophic cardiomyopathy",
+    "Mitral annular disjunction"
+   ],
+   "answer": 1,
+   "explain": "T inversion and delayed ventricular activation with epsilon waves in V1–V3 are typical of ARVC (Fig 260-1A). A family history of sudden death warrants evaluation for such genetic syndromes. (A: Brugada syndrome shows ST elevation in V1 and V2 (Fig 260-1B).) (C: Long QT syndrome is a repolarization abnormality, but epsilon waves are the ARVC finding.) (D: Hypertrophic cardiomyopathy has repolarization abnormalities, but epsilon waves are specific to the ARVC pattern shown.) (E: Mitral annular disjunction is a structural abnormality linked to papillary-muscle PVCs, not to an epsilon-wave ECG.) Source: Ch 0260, PVCs and NSVT in patients without heart disease"
+  },
+  {
+   "q": "A patient with frequent idiopathic PVCs and a normal LVEF asks when PVCs start to impair heart function. Depression of ventricular function rarely occurs unless PVCs make up at least what proportion of total beats over 24 h?",
+   "options": [
+    "1%",
+    "5%",
+    "More than 10 PVCs per hour",
+    "10–20%",
+    "50%"
+   ],
+   "answer": 3,
+   "explain": "Depression of ventricular function rarely occurs unless PVCs make up at least 10–20% of total beats over 24 h. Even then, only a minority develop a reversible cardiomyopathy. (A, B: Below the stated threshold.) (C: More than 10 PVCs/h is a post-MI marker of depressed function and mortality, not the PVC-cardiomyopathy threshold.) (E: Overstates the threshold.) Source: Ch 0260, PVC-induced ventricular dysfunction"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0261-sustained-ventricular-tachycardia",
+ "name": "Sustained Ventricular Tachycardia (Harrison Ch 261)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 261: Sustained Ventricular Tachycardia.",
+ "chapter": "Cardiology",
+ "flashcards": [
+  {
+   "front": "Definition of sustained monomorphic VT?",
+   "back": "Uniform wide-QRS ventricular rhythm lasting ≥30 s or requiring intervention (ATP or cardioversion) to terminate"
+  },
+  {
+   "front": "Usual substrate of monomorphic VT in structural heart disease?",
+   "back": "Scar-related reentry through patchy replacement fibrosis (infarct, fibrosis, inflammation, prior surgery)"
+  },
+  {
+   "front": "Wide-QRS tachycardia in a patient with known heart disease — most likely diagnosis?",
+   "back": "VT, regardless of QRS morphology"
+  },
+  {
+   "front": "Does hemodynamic stability help distinguish VT from SVT with aberrancy?",
+   "back": "No"
+  },
+  {
+   "front": "Most reliable ECG marker of VT?",
+   "back": "VA (AV) dissociation, provided atrial rate is slower than ventricular rate"
+  },
+  {
+   "front": "Does a P wave after every QRS exclude VT?",
+   "back": "No — 1:1 VA (retrograde) conduction can occur"
+  },
+  {
+   "front": "aVR finding relatively specific for VT?",
+   "back": "Monophasic R wave or Rs complex in aVR"
+  },
+  {
+   "front": "Precordial finding relatively specific for VT?",
+   "back": "Concordance of monophasic R or S waves from V1 to V6"
+  },
+  {
+   "front": "Narrower 'fusion' complexes during a wide-complex tachycardia prove?",
+   "back": "VA dissociation, i.e., the rhythm is VT"
+  },
+  {
+   "front": "Known BBB: tachycardia QRS identical to sinus QRS suggests?",
+   "back": "SVT (not absolutely reliable — bundle branch reentry VT can mimic native QRS)"
+  },
+  {
+   "front": "Signs of ventricular scar supporting scar-related VT?",
+   "back": "Pathologic Q waves, segmental wall motion abnormality, delayed gadolinium enhancement on MRI"
+  },
+  {
+   "front": "Non-cardiac mimic of VT on telemetry?",
+   "back": "Noise / movement artifact"
+  },
+  {
+   "front": "Wide-complex tachycardia with hypotension, altered consciousness or pulmonary edema — treatment?",
+   "back": "QRS-synchronous electrical cardioversion (sedate if conscious)"
+  },
+  {
+   "front": "Role of adenosine in stable wide-complex tachycardia?",
+   "back": "Reasonable trial; may unmask SVT with aberrancy"
+  },
+  {
+   "front": "When NOT to give adenosine for wide-complex tachycardia?",
+   "back": "Heart transplant, irregular rhythm, or unstable rhythm"
+  },
+  {
+   "front": "IV drug of choice for VT with structural heart disease?",
+   "back": "Amiodarone"
+  },
+  {
+   "front": "Troponin rise after sustained monomorphic VT usually means?",
+   "back": "Secondary injury from hypotension/ischemia during VT — acute MI rarely causes monomorphic VT"
+  },
+  {
+   "front": "Sustained VT with structural heart disease — key long-term therapy?",
+   "back": "ICD for secondary prevention of sudden death"
+  },
+  {
+   "front": "Typical patient with post-MI monomorphic VT?",
+   "back": "Remote large MI, presenting years later with remodeled ventricle and markedly depressed LVEF"
+  },
+  {
+   "front": "Recurrence of post-infarct VT within 2 years?",
+   "back": "Up to 70%"
+  },
+  {
+   "front": "Does revascularization prevent recurrent scar VT?",
+   "back": "Unlikely — scar reentry isn't ischemia-dependent (revascularize only for angina/other indications)"
+  },
+  {
+   "front": "ICD condition for secondary prevention in CAD?",
+   "back": "Reasonable expectation of ≥1 year survival with acceptable functional status"
+  },
+  {
+   "front": "ICD vs antiarrhythmics after sustained VT/arrest — benefit?",
+   "back": "Annual mortality 12.3% → 8.8%; arrhythmic death halved"
+  },
+  {
+   "front": "Do antiarrhythmic drugs improve survival without an ICD?",
+   "back": "No — they palliate symptoms and reduce ICD therapies only"
+  },
+  {
+   "front": "Why treat recurrent VT in a patient who already has an ICD?",
+   "back": "ICD shocks/ATP are adverse events — more HF, mortality, psychological stress"
+  },
+  {
+   "front": "VANISH trial result?",
+   "back": "Catheter ablation beat escalating antiarrhythmic drugs (esp. amiodarone) in post-MI VT with ICD"
+  },
+  {
+   "front": "Strongest indication for VT ablation in ischemic cardiomyopathy?",
+   "back": "Failure of or intolerance to antiarrhythmic drugs (also when long-term amiodarone is undesired)"
+  },
+  {
+   "front": "Typical MRI scar location in nonischemic cardiomyopathy VT?",
+   "back": "Intramural (midmyocardial septal stripe) or subepicardial, often near a valve annulus"
+  },
+  {
+   "front": "Nonischemic cardiomyopathies particularly associated with monomorphic VT?",
+   "back": "Cardiac sarcoidosis, Chagas' disease, Lamin A/C cardiomyopathy"
+  },
+  {
+   "front": "ICD indications in nonischemic cardiomyopathy (per chapter)?",
+   "back": "Sustained VT, syncope, or NYHA class II–III HF"
+  },
+  {
+   "front": "VT ablation in NICM vs ischemic — success and why?",
+   "back": "Lower — non-inducible VT and epicardial/intramural circuits"
+  },
+  {
+   "front": "ARVC genetics?",
+   "back": "Desmosomal protein mutations; ~50% familial autosomal dominant"
+  },
+  {
+   "front": "Recessive cardiocutaneous ARVC syndromes?",
+   "back": "Naxos disease (plakophilin-2/plakoglobin) and Carvajal syndrome (desmoplakin)"
+  },
+  {
+   "front": "ARVC VT morphology?",
+   "back": "Monomorphic VT with LBBB-like pattern in V1 (RV origin) — can resemble idiopathic RVOT VT"
+  },
+  {
+   "front": "ARVC sinus-rhythm ECG?",
+   "back": "Abnormal in >85%: T inversion V1–V3, QRS >110 ms V1–V3, prolonged S upstroke, epsilon wave"
+  },
+  {
+   "front": "ARVC management?",
+   "back": "ICD; β-blocker + exercise restriction for exercise-induced VT; ablation (often epicardial) helps ~70%"
+  },
+  {
+   "front": "Tetralogy of Fallot repair — VT mechanism?",
+   "back": "Reentry around surgical RV scar"
+  },
+  {
+   "front": "Risk factors for VT after TOF repair?",
+   "back": "Repair at age >5 y, high-grade ectopy, inducible VT, abnormal RV hemodynamics, sinus QRS >180 ms"
+  },
+  {
+   "front": "Bundle branch reentry VT circuit and ECG?",
+   "back": "Retrograde up left bundle, anterograde down right bundle → LBBB-pattern VT"
+  },
+  {
+   "front": "Cure for bundle branch reentry VT?",
+   "back": "Catheter ablation of the right bundle branch"
+  },
+  {
+   "front": "Idiopathic VT workup findings?",
+   "back": "Normal sinus ECG, no family history, normal function and no scar on echo/MRI"
+  },
+  {
+   "front": "ICD in isolated idiopathic VT?",
+   "back": "Not recommended — sudden death rare"
+  },
+  {
+   "front": "Repetitive monomorphic VT complication?",
+   "back": "Tachycardia-induced cardiomyopathy, reversible with arrhythmia suppression"
+  },
+  {
+   "front": "RVOT VT ECG?",
+   "back": "LBBB in V1, inferior axis (tall R in II, III, aVF), late precordial transition"
+  },
+  {
+   "front": "Outflow tract VT with prominent R in V1–V2 suggests?",
+   "back": "LV outflow tract / aortic root origin"
+  },
+  {
+   "front": "Key disease to exclude in outflow-tract-morphology VT?",
+   "back": "ARVC"
+  },
+  {
+   "front": "LV fascicular (Belhassen) VT ECG and features?",
+   "back": "RBBB-like, negative inferior leads (left axis); exercise-induced, men, benign"
+  },
+  {
+   "front": "Acute termination of LV fascicular VT?",
+   "back": "IV verapamil"
+  },
+  {
+   "front": "Drugs for symptomatic idiopathic VT?",
+   "back": "β-blockers, calcium channel blockers, sodium channel blockers (flecainide)"
+  },
+  {
+   "front": "Catheter ablation in idiopathic VT — success and best site?",
+   "back": "~80% overall; most favorable for RVOT origin"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 68-year-old man with a remote anterior MI has a regular wide-complex tachycardia at 170/min. He is alert, with a blood pressure of 118/76 mmHg. A resident argues the rhythm must be SVT with aberrancy because the patient is hemodynamically stable. Which statement is correct?",
+   "options": [
+    "Stability makes SVT with aberrancy the most likely diagnosis",
+    "In a patient with known heart disease, VT is the most likely diagnosis regardless of QRS morphology or stability",
+    "VT can be excluded if each QRS is followed by a P wave",
+    "A normal troponin excludes VT",
+    "Stability means VT is from an idiopathic focus"
+   ],
+   "answer": 1,
+   "explain": "With known heart disease, VT is the most likely cause of a wide-QRS tachycardia, independent of morphology. Hemodynamic stability does not help distinguish VT from SVT with aberrancy. (A: Stability does not distinguish VT from SVT.) (C: 1:1 VA conduction can occur in VT, so a P wave after every QRS does not exclude it.) (D: Biomarkers assess myocardial injury; they do not diagnose the rhythm.) (E: A prior MI makes scar-related reentry the likely mechanism, not idiopathic VT.) Source: Ch 0261, Diagnosis"
+  },
+  {
+   "q": "A 12-lead ECG of a regular wide-complex tachycardia shows occasional narrower complexes interspersed among the wide ones. What do these narrower complexes indicate?",
+   "options": [
+    "Intermittent aberrancy of an SVT",
+    "Telemetry movement artifact",
+    "Conduction over an accessory pathway",
+    "Fusion beats, which prove VA dissociation and therefore VT",
+    "Atrial fibrillation with variable conduction"
+   ],
+   "answer": 3,
+   "explain": "Narrower complexes within VT are fusion beats. They prove VA dissociation, confirming that the rhythm is VT (Fig. 261-2). (A: Fusion beats prove VT, not SVT with aberrancy.) (B: Artifact can mimic VT, but these are true fusion complexes.) (C: Accessory pathway conduction is a different cause of wide-QRS tachycardia.) (E: The rhythm is regular; AF prevents assessment of the VA relationship.) Source: Ch 0261, Treatment and Prognosis (Fig. 261-2)"
+  },
+  {
+   "q": "A patient has a stable, regular wide-complex tachycardia, and the diagnosis is uncertain. He underwent orthotopic heart transplantation 4 years ago. Which agent should be avoided?",
+   "options": [
+    "Adenosine",
+    "Intravenous amiodarone",
+    "Procedural sedation before synchronized cardioversion",
+    "Synchronized cardioversion",
+    "Cardiac biomarker testing"
+   ],
+   "answer": 0,
+   "explain": "Adenosine should not be used if the patient has a heart transplant (nor if the rhythm is irregular or unstable). (B: IV amiodarone is the drug of choice when heart disease is present.) (C: Sedation before cardioversion is recommended when the patient is conscious.) (D: Synchronized cardioversion is the ACLS treatment when the patient is unstable.) (E: Biomarkers are appropriate after sinus rhythm is restored.) Source: Ch 0261, Treatment and Prognosis"
+  },
+  {
+   "q": "A 72-year-old woman with ischemic cardiomyopathy presents with sustained VT at 190/min. Her blood pressure is 74/40 mmHg, she is confused, and crackles are heard at both lung bases. What is the most appropriate immediate step?",
+   "options": [
+    "Adenosine IV push",
+    "Oral β-blocker",
+    "QRS-synchronous electrical cardioversion",
+    "Urgent coronary angiography with revascularization",
+    "Observation on telemetry"
+   ],
+   "answer": 2,
+   "explain": "Hypotension, impaired consciousness or pulmonary edema calls for QRS-synchronous electrical cardioversion, ideally after sedation if the patient is conscious. (A: Adenosine is not used when the rhythm is unstable.) (B: Too slow and inappropriate for unstable VT.) (D: Acute MI rarely causes monomorphic VT; revascularization does not terminate the rhythm.) (E: Unstable VT requires immediate termination.) Source: Ch 0261, Treatment and Prognosis"
+  },
+  {
+   "q": "A 66-year-old man had an MI 9 years ago and now has an LVEF of 25%. He is admitted after a cardioversion for sustained monomorphic VT, and his troponin is mildly elevated. Coronary angiography shows chronic disease without an acute culprit lesion. What is the most likely explanation for the troponin rise?",
+   "options": [
+    "Acute MI precipitating the VT",
+    "Acute myocarditis",
+    "Laboratory error",
+    "Acute plaque rupture that requires revascularization to prevent VT recurrence",
+    "Myocardial injury from hypotension and ischemia across fixed coronary lesions during the VT"
+   ],
+   "answer": 4,
+   "explain": "Acute MI is rarely the cause of sustained monomorphic VT. Raised troponin or CK-MB usually reflects injury from hypotension and ischemia across fixed lesions during the VT. (A: Even with biomarker evidence of MI, preexisting scar should be suspected as the cause.) (B: Nothing in the presentation suggests myocarditis; the substrate is prior infarct scar.) (C: The chapter explains the rise physiologically.) (D: Scar reentry is not ischemia-dependent, so revascularization is unlikely to prevent recurrent VT; no acute culprit lesion was found.) Source: Ch 0261, Treatment and Prognosis"
+  },
+  {
+   "q": "The patient in Question 5 has a reasonable expectation of survival beyond 1 year with good functional status. Which therapy most directly reduces his risk of sudden death?",
+   "options": [
+    "Coronary revascularization alone",
+    "Implantable cardioverter-defibrillator",
+    "Oral amiodarone alone",
+    "Flecainide",
+    "IV verapamil"
+   ],
+   "answer": 1,
+   "explain": "An ICD is indicated for secondary prevention in post-MI sustained VT when survival of at least 1 year with acceptable function is expected. Compared with drugs, it reduces annual mortality from 12.3% to 8.8%. (A: Scar reentry is not ischemia-dependent, so revascularization is unlikely to prevent recurrence.) (C: Without an ICD, antiarrhythmic drugs do not improve survival.) (D: Flecainide is not typically recommended in structural heart disease.) (E: IV verapamil terminates fascicular VT, not post-infarct scar VT.) Source: Ch 0261, Coronary Artery Disease"
+  },
+  {
+   "q": "A 70-year-old man with prior MI and an ICD has received three appropriate ICD shocks for recurrent monomorphic VT despite treatment with a class III antiarrhythmic drug. Based on the VANISH trial, which strategy is favored?",
+   "options": [
+    "Catheter ablation",
+    "Escalation of amiodarone dose",
+    "Coronary bypass surgery to prevent VT recurrence",
+    "ICD reprogramming alone, with no other change",
+    "Discontinuation of all antiarrhythmic drugs without other therapy"
+   ],
+   "answer": 0,
+   "explain": "In VANISH, catheter ablation fared better than escalating antiarrhythmic drugs (particularly amiodarone) in prior-MI patients with an ICD and VT despite a class I/III drug. (B: This is the strategy that did worse in VANISH.) (C: Revascularization is unlikely to prevent recurrent scar VT.) (D: ICD therapies are adverse events (more heart failure, mortality and stress), so recurrent VT warrants drugs or ablation.) (E: Recurrent VT needs active suppression.) Source: Ch 0261, Coronary Artery Disease"
+  },
+  {
+   "q": "A 45-year-old woman with nonischemic cardiomyopathy and recurrent monomorphic VT has cardiac MRI. Which finding is most typical of the scar substrate in this condition?",
+   "options": [
+    "Transmural subendocardial enhancement in a coronary territory",
+    "Normal MRI without enhancement",
+    "Fibrofatty replacement confined to the RV free wall",
+    "Midmyocardial (intramural) septal or subepicardial late gadolinium enhancement",
+    "Apical LV aneurysm"
+   ],
+   "answer": 3,
+   "explain": "In NICM, scars on MRI are more often intramural (e.g., a midmyocardial septal stripe) or subepicardial than in prior MI, and are often near a valve annulus. (A: Infarct-pattern scar is typical of ischemic cardiomyopathy.) (B: Scar-related VT is expected to show delayed enhancement.) (C: RV fibrofatty replacement describes ARVC.) (E: Apical aneurysm scars are described in hypertrophic cardiomyopathy.) Source: Ch 0261, Nonischemic Dilated Cardiomyopathy"
+  },
+  {
+   "q": "A 28-year-old man has exercise-induced palpitations and syncope. His sinus-rhythm ECG shows T-wave inversions in V1–V3 and a small notch at the end of the QRS in V1. During symptoms he has monomorphic VT with an LBBB pattern. What is the most likely diagnosis?",
+   "options": [
+    "Idiopathic RV outflow tract VT",
+    "LV fascicular VT",
+    "Arrhythmogenic right ventricular cardiomyopathy",
+    "Bundle branch reentry VT",
+    "Ischemic cardiomyopathy"
+   ],
+   "answer": 2,
+   "explain": "ARVC presents in the 2nd–5th decades with LBBB-pattern VT. The sinus ECG is abnormal in more than 85%, with T inversion in V1–V3 and sometimes an epsilon wave. Exercise-induced VT is typical. (A: Idiopathic outflow tract VT has a normal sinus ECG.) (B: Fascicular VT has an RBBB-like pattern.) (D: Bundle branch reentry usually occurs with severe heart disease and resembles the sinus QRS.) (E: Nothing suggests prior infarction in a 28-year-old.) Source: Ch 0261, Arrhythmogenic Right Ventricular Cardiomyopathy"
+  },
+  {
+   "q": "A 34-year-old man had tetralogy of Fallot repaired via ventriculotomy at age 8. Which feature is a recognized risk factor for VT in this patient?",
+   "options": [
+    "Sinus-rhythm QRS duration of 120 ms",
+    "Inducible VT at electrophysiologic study",
+    "Repair before age 5 years",
+    "Absence of ventricular ectopy",
+    "Normal RV hemodynamics"
+   ],
+   "answer": 1,
+   "explain": "TOF VT risk factors are age >5 years at repair, high-grade ectopy, inducible VT at EP study, abnormal RV hemodynamics and sinus QRS >180 ms. (A: The QRS threshold is >180 ms.) (C: Risk is with repair after age 5.) (D: High-grade ectopy, not its absence, is the risk factor.) (E: Abnormal RV hemodynamics confer risk.) Source: Ch 0261, Adult Congenital Heart Disease"
+  },
+  {
+   "q": "A 63-year-old man with severe dilated cardiomyopathy has VT with an LBBB pattern that closely resembles his sinus-rhythm QRS. EP study shows a circuit that travels retrograde up the left bundle and anterograde down the right bundle. What is the definitive treatment of this VT?",
+   "options": [
+    "IV verapamil",
+    "Coronary revascularization",
+    "Flecainide",
+    "ICD without further therapy for this circuit",
+    "Catheter ablation of the right bundle branch"
+   ],
+   "answer": 4,
+   "explain": "Bundle branch reentry runs retrograde up the left bundle and anterograde down the right bundle, producing LBBB-pattern VT. Ablating the right bundle branch abolishes it. (A: IV verapamil terminates LV fascicular VT.) (B: Revascularization does not address a Purkinje reentry circuit.) (C: Flecainide is not typically recommended in structural heart disease.) (D: Catheter ablation abolishes this circuit and is the targeted therapy.) Source: Ch 0261, Bundle Branch Reentry VT"
+  },
+  {
+   "q": "A 24-year-old man has palpitations after exercise. ECG during symptoms shows monomorphic VT with an LBBB pattern in V1, tall R waves in II, III and aVF, and late precordial transition. Sinus ECG, family history and cardiac MRI are normal. Regarding an ICD, what is correct?",
+   "options": [
+    "An ICD is not recommended, because sudden death is rare in isolated idiopathic VT",
+    "An ICD is mandatory, because the VT is sustained",
+    "An ICD is indicated, because LBBB-morphology VT implies ARVC",
+    "An ICD should be placed before any catheter ablation",
+    "An ICD is indicated if the VT occurs after exercise"
+   ],
+   "answer": 0,
+   "explain": "This is idiopathic RVOT VT: LBBB in V1, inferior axis, normal sinus ECG and MRI. Sudden death is rare in isolated idiopathic VT, and an ICD is not recommended. (B: Sustained idiopathic VT does not itself mandate an ICD.) (C: ARVC must be excluded, but here the ECG and MRI are normal.) (D: Ablation is used for symptomatic VT when drugs fail; no ICD is needed first.) (E: Postexercise onset (sympathetic withdrawal) is a typical idiopathic VT trigger, not an ICD indication.) Source: Ch 0261, Idiopathic Monomorphic VT"
+  },
+  {
+   "q": "A 26-year-old man has exercise-induced sustained VT with an RBBB-like pattern and negative QRS complexes in the inferior leads. His echocardiogram and MRI are normal. Which drug is known to terminate this arrhythmia acutely?",
+   "options": [
+    "Catheter ablation of the right bundle branch",
+    "IV amiodarone",
+    "Flecainide",
+    "IV verapamil",
+    "Sotalol"
+   ],
+   "answer": 3,
+   "explain": "LV fascicular (Belhassen, verapamil-sensitive) VT has an RBBB-like pattern, is negative in the inferior leads and is often exercise-induced in men. IV verapamil terminates it. (A: Right bundle ablation abolishes bundle branch reentry VT, which occurs with severe structural disease.) (B: IV amiodarone is the drug of choice when heart disease is present; this heart is structurally normal.) (C: Flecainide is a chronic suppressive option for idiopathic VT, not the named acute terminator here.) (E: Sotalol is listed among drugs used to reduce arrhythmias in ARVC, not for acute termination of fascicular VT.) Source: Ch 0261, Idiopathic Monomorphic VT"
+  },
+  {
+   "q": "A 40-year-old woman has frequent idiopathic RVOT PVCs and nonsustained VT, and her LVEF has fallen to 35%. Cardiac MRI shows no fibrosis and her sinus ECG is normal. β-blockers have failed. Which statement about further management is correct?",
+   "options": [
+    "Flecainide is absolutely contraindicated because the LVEF is reduced",
+    "An ICD is the first-line treatment",
+    "Catheter ablation is reasonable, with highest efficacy for RVOT origin, and ventricular function may recover once the arrhythmia is suppressed",
+    "The cardiomyopathy is irreversible, so only heart failure therapy applies",
+    "Revascularization is indicated to prevent recurrence"
+   ],
+   "answer": 2,
+   "explain": "Frequent idiopathic arrhythmia can cause a tachycardia-induced cardiomyopathy that recovers after suppression. Ablation succeeds in about 80% overall and is most favorable for RVOT origin. It is recommended when drugs are ineffective. (A: Flecainide has been used successfully for tachycardia-induced cardiomyopathy when the ECG is normal and MRI shows no fibrosis.) (B: An ICD is not recommended in isolated idiopathic VT.) (D: The cardiomyopathy is reversible.) (E: There is no ischemic substrate.) Source: Ch 0261, Idiopathic Monomorphic VT"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0262-polymorphic-ventricular-tachycardia-and-ventricular-fibrillation",
+ "name": "Polymorphic Ventricular Tachycardia and Ventricular Fibrillation (Harrison Ch 262)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 262: Polymorphic Ventricular Tachycardia and Ventricular Fibrillation.",
+ "chapter": "Cardiology",
+ "flashcards": [
+  {
+   "front": "Polymorphic VT — ECG definition?",
+   "back": "Continuously changing QRS configuration beat to beat; usually degenerates to VF if sustained"
+  },
+  {
+   "front": "Most common cause of polymorphic VT to consider first?",
+   "back": "Acute MI / ischemia"
+  },
+  {
+   "front": "Polymorphic VT/VF in acute MI — frequency and peak timing?",
+   "back": "~10% of acute MIs; risk greatest in the first hour"
+  },
+  {
+   "front": "Management of polymorphic VT in acute MI after ACLS defibrillation?",
+   "back": "β-blockers, correct electrolytes, prompt reperfusion; recurrent episodes → check adequacy of reperfusion"
+  },
+  {
+   "front": "Prognosis of VF within first 48 h of MI?",
+   "back": "Higher in-hospital mortality, but survivors to discharge have no increased arrhythmic sudden death risk"
+  },
+  {
+   "front": "Long-term ICD indication after MI?",
+   "back": "Persistent severe LV dysfunction, LVEF <35%"
+  },
+  {
+   "front": "Classic initiation of torsades des pointes?",
+   "back": "Pause-dependent long–short sequence: PVC → pause → sinus beat with longer QT → PVC on its T wave starts VT"
+  },
+  {
+   "front": "Electrolyte causes of QT prolongation/torsades?",
+   "back": "Hypokalemia, hypomagnesemia, hypocalcemia"
+  },
+  {
+   "front": "Antiarrhythmics that prolong QT?",
+   "back": "Class IA (quinidine, disopyramide, procainamide); class III (sotalol, dofetilide, ibutilide, amiodarone, dronedarone, ranolazine)"
+  },
+  {
+   "front": "Non-cardiac drugs causing torsades?",
+   "back": "Macrolides, fluoroquinolones, TMP-SMX, pentamidine, chloroquine, azole antifungals, haloperidol/phenothiazines, methadone"
+  },
+  {
+   "front": "First-line acute treatment of torsades?",
+   "back": "IV magnesium sulfate 1–2 g"
+  },
+  {
+   "front": "Torsades recurring despite magnesium?",
+   "back": "Raise heart rate to 100–120/min with isoproterenol or pacing; correct K/Ca, bradycardia; stop offending drug"
+  },
+  {
+   "front": "Long-term advice after drug-induced torsades?",
+   "back": "Considered susceptible: avoid all QT-prolonging drugs"
+  },
+  {
+   "front": "Congenital LQTS QTc thresholds?",
+   "back": "QTc >440 ms men, >460 ms women"
+  },
+  {
+   "front": "LQTS-1: channel, gene, trigger?",
+   "back": "↓IKs (KCNQ1); events with exertion, esp. swimming"
+  },
+  {
+   "front": "LQTS-2: channel, gene, trigger?",
+   "back": "↓IKr (KCNH2); sudden auditory stimuli or emotional upset"
+  },
+  {
+   "front": "LQTS-3: channel, gene, trigger?",
+   "back": "Delayed INa inactivation (SCN5A); sudden death during sleep"
+  },
+  {
+   "front": "Treatment of LQTS-1/2?",
+   "back": "β-blockers, nonselective nadolol or propranolol favored; avoid QT-prolonging drugs"
+  },
+  {
+   "front": "High-risk markers in congenital LQTS?",
+   "back": "QTc >500 ms, female sex, prior syncope or cardiac arrest"
+  },
+  {
+   "front": "ICD in congenital LQTS?",
+   "back": "Recurrent syncope despite β-blockers or high-risk profile"
+  },
+  {
+   "front": "Short QT syndrome?",
+   "back": "QTc <360 (usually <300) ms; IKr gain of function; AF, polymorphic VT, sudden death"
+  },
+  {
+   "front": "Brugada ECG?",
+   "back": "Coved ST elevation >0.2 mV with negative T wave in >1 of V1–V3, no structural heart disease"
+  },
+  {
+   "front": "Brugada syndrome vs Brugada pattern?",
+   "back": "Syndrome = ECG + syncope/arrest from polymorphic VT; pattern = ECG in asymptomatic person"
+  },
+  {
+   "front": "Brugada — triggers and demographics?",
+   "back": "Arrest during sleep or with fever; males > females; AD, variable penetrance; SCN5A etc. ~25%"
+  },
+  {
+   "front": "Drugs that unmask Brugada ST elevation?",
+   "back": "Na⁺-channel blockers: flecainide, ajmaline, procainamide"
+  },
+  {
+   "front": "Brugada — ICD indication and what to avoid?",
+   "back": "ICD after unexplained syncope or resuscitated arrest; avoid cocaine, cannabis, Na⁺-channel antiepileptics/psychotropics"
+  },
+  {
+   "front": "Brugada with frequent VT episodes?",
+   "back": "Quinidine or catheter ablation of epicardial RV outflow tract"
+  },
+  {
+   "front": "Early repolarization syndrome?",
+   "back": "J-point elevation with terminal QRS notching in VF survivors; ICD after arrest; common benign variant otherwise"
+  },
+  {
+   "front": "CPVT genetics and ECG?",
+   "back": "Ryanodine receptor (or calsequestrin 2) → polymorphic or bidirectional VT, resembles digitalis toxicity"
+  },
+  {
+   "front": "CPVT presentation and treatment?",
+   "back": "Childhood exercise/emotion-induced syncope/arrest; β-blocker (nadolol/propranolol) ± ICD; verapamil, flecainide, left sympathetic denervation"
+  },
+  {
+   "front": "Why ICD is controversial in CPVT?",
+   "back": "Shock may trigger adrenergic surge and escalating VT"
+  },
+  {
+   "front": "HCM sudden death risk factors?",
+   "back": "Young age, NSVT, no BP rise with exercise, syncope within 6 mo, wall thickness >3 cm"
+  },
+  {
+   "front": "Genetic DCM with conduction disease + ventricular arrhythmias?",
+   "back": "Lamin A/C and SCN5A mutations"
+  },
+  {
+   "front": "Genetic DCM — ICD indications?",
+   "back": "Sustained VT, LVEF <35% with heart failure, malignant family history of sudden death"
+  },
+  {
+   "front": "VF — after successful resuscitation?",
+   "back": "Search for underlying heart disease; ICD often warranted if no transient reversible cause (e.g., acute MI)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 68-year-old woman on erythromycin for pneumonia has recurrent episodes of polymorphic VT with a twisting QRS axis. Her QTc is 560 ms. Between episodes she is in sinus rhythm with a stable blood pressure. What is the most appropriate initial drug therapy?",
+   "options": [
+    "IV procainamide",
+    "Oral sotalol",
+    "IV magnesium sulfate 1–2 g",
+    "IV ibutilide",
+    "IV amiodarone"
+   ],
+   "answer": 2,
+   "explain": "In acquired QT prolongation with torsades, IV magnesium sulfate 1–2 g usually suppresses recurrent episodes. The causative drug (erythromycin) should also be stopped. (A: Procainamide is a class IA drug that prolongs the QT (Table 262-1).) (B: Sotalol blocks repolarizing K⁺ currents and is a named cause of QT prolongation.) (D: Ibutilide is a class III QT-prolonging drug.) (E: Amiodarone is listed among the class III drugs that prolong the QT (Table 262-1).) Source: Ch 0262, Acquired Long QT Syndrome"
+  },
+  {
+   "q": "A 72-year-old man with hypokalemia and a long QT has recurrent torsades des pointes despite IV magnesium sulfate. His sinus rate is 48/min, and each episode starts after a pause. Which intervention is most likely to suppress further episodes while the cause is corrected?",
+   "options": [
+    "Temporary pacing to a rate of 100–120/min",
+    "IV β-blocker to slow the heart rate",
+    "IV sotalol",
+    "Catheter ablation of the right ventricular outflow tract",
+    "IV procainamide"
+   ],
+   "answer": 0,
+   "explain": "If magnesium alone is ineffective, raising the heart rate to 100–120/min with isoproterenol or pacing usually suppresses recurrences. This allows time to correct electrolytes and bradycardia and to remove causative drugs. (B: Bradycardia is itself a cause of QT prolongation; slowing the rate further is the opposite of the recommended maneuver.) (C: Sotalol is a QT-prolonging antiarrhythmic.) (D: RVOT ablation is used for recurrent VT in Brugada syndrome, not acquired long QT.) (E: Procainamide is a class IA QT-prolonging drug.) Source: Ch 0262, Acquired Long QT Syndrome"
+  },
+  {
+   "q": "A 14-year-old girl has syncope while swimming. Her ECG shows a QTc of 520 ms, and her structural evaluation is normal. Which gene is most likely mutated?",
+   "options": [
+    "KCNH2",
+    "SCN5A",
+    "Cardiac ryanodine receptor",
+    "Calsequestrin 2",
+    "KCNQ1"
+   ],
+   "answer": 4,
+   "explain": "LQTS-1 (reduced IKs from KCNQ1 mutations) causes events with exertion, particularly swimming. (A: KCNH2 (LQTS-2) events follow sudden auditory stimuli or emotional upset.) (B: SCN5A (LQTS-3) sudden death tends to occur during sleep.) (C: Ryanodine receptor mutations cause CPVT, which also presents with exertional events but without QT prolongation in the chapter's description.) (D: Calsequestrin 2 is the less common CPVT gene.) Source: Ch 0262, Congenital Long QT Syndrome"
+  },
+  {
+   "q": "A 25-year-old woman with a QTc of 490 ms has syncope when her alarm clock goes off. Genetic testing confirms long QT syndrome type 2. What is the preferred initial long-term therapy?",
+   "options": [
+    "Sotalol",
+    "Nadolol",
+    "Quinidine",
+    "Ajmaline",
+    "Catheter ablation of the epicardial right ventricular outflow tract"
+   ],
+   "answer": 1,
+   "explain": "In most LQTS-1 and LQTS-2 patients, adequate β-blocker therapy is sufficient protection. The nonselective agents nadolol and propranolol are favored. (A: Sotalol prolongs the QT; all LQTS patients must avoid QT-prolonging drugs.) (C: Quinidine is a class IA QT-prolonging drug, used instead for Brugada syndrome.) (D: Ajmaline is a sodium-channel blocker used to unmask Brugada ST elevation.) (E: Epicardial RVOT ablation is a Brugada syndrome treatment.) Source: Ch 0262, Congenital Long QT Syndrome"
+  },
+  {
+   "q": "A 38-year-old man was found to have coved ST elevation in V1–V2 during a febrile illness. On a repeat ECG while afebrile the ST elevation is minimal. Which drug can be given to unmask the characteristic ECG finding?",
+   "options": [
+    "Magnesium sulfate",
+    "Nadolol",
+    "Quinidine",
+    "Flecainide",
+    "Isoproterenol"
+   ],
+   "answer": 3,
+   "explain": "Brugada ST elevation waxes and wanes, becoming pronounced with fever. The sodium-channel blockers flecainide, ajmaline or procainamide can augment or unmask it. (A: Magnesium is the treatment for torsades in acquired long QT.) (B: Nadolol is a β-blocker for LQTS and CPVT.) (C: Quinidine is used to suppress frequent VT episodes in Brugada, not to unmask the ECG.) (E: Isoproterenol is used to increase the heart rate in torsades.) Source: Ch 0262, Brugada Syndrome"
+  },
+  {
+   "q": "A 60-year-old man has VF 40 minutes after the onset of an anterior STEMI. He is defibrillated and undergoes successful primary PCI. He has no further arrhythmias, and his LVEF is 55% at discharge. What is the most appropriate approach to sudden-death prevention?",
+   "options": [
+    "Standard post-MI care; no ICD is indicated",
+    "ICD implantation before discharge",
+    "Lifelong avoidance of all QT-prolonging drugs as his only specific measure",
+    "SCN5A genetic testing",
+    "Flecainide challenge to look for Brugada syndrome"
+   ],
+   "answer": 0,
+   "explain": "VF within the first 48 h of acute MI raises in-hospital mortality, but survivors to discharge are not at increased risk of arrhythmic sudden death. Long-term ICD therapy depends on residual LV function and is indicated for persistent LVEF <35%. (B: His LVEF is 55%, so the post-MI ICD criterion is not met.) (C: Lifelong avoidance of QT-prolonging drugs is advice for patients after drug-induced torsades or with LQTS.) (D: SCN5A testing relates to Brugada, LQTS-3 and genetic DCM, not ischemic VF.) (E: Acute MI is a common cause of polymorphic VT; a Brugada challenge is not indicated.) Source: Ch 0262, Polymorphic VT Associated with Acute MI/Ischemia"
+  },
+  {
+   "q": "A 9-year-old boy faints while playing soccer. An exercise test provokes VT with a beat-to-beat alternating QRS axis (bidirectional VT). His resting ECG, including the QTc, is normal, and his heart is structurally normal. What is the most likely diagnosis?",
+   "options": [
+    "Long QT syndrome type 1",
+    "Brugada syndrome",
+    "Catecholaminergic polymorphic VT",
+    "Short QT syndrome",
+    "Early repolarization syndrome"
+   ],
+   "answer": 2,
+   "explain": "CPVT presents in childhood with exercise- or emotion-induced syncope or arrest. The VT is polymorphic or bidirectional, resembling digitalis toxicity. (A: LQTS-1 also has exertional events but has QT prolongation, and it causes torsades rather than bidirectional VT.) (B: Brugada syndrome shows coved ST elevation in V1–V3, with events during sleep or fever.) (D: Short QT syndrome has a QTc <360 ms.) (E: Early repolarization syndrome shows J-point elevation with terminal QRS notching.) Source: Ch 0262, Catecholaminergic Polymorphic VT"
+  },
+  {
+   "q": "A patient with hypertrophic cardiomyopathy is being assessed for sudden-death risk. Which finding most clearly increases that risk?",
+   "options": [
+    "Age 62 years",
+    "A single syncopal episode 3 years ago",
+    "Maximal LV wall thickness of 2.2 cm",
+    "Prior surgical myectomy that relieved outflow obstruction",
+    "Failure of blood pressure to increase during exercise"
+   ],
+   "answer": 4,
+   "explain": "Risk factors for sudden death in HCM are: Why the other options are wrong: (young age;) (nonsustained VT;) (failure of blood pressure to increase during exercise;) (syncope within 6 months;) (wall thickness >3 cm;) (possibly the severity of outflow obstruction.) (A: Young age, not older age, is the risk factor.) (B: Only recent syncope (within 6 months) is listed.) (C: The wall-thickness threshold is >3 cm.) (D: Surgical myectomy is associated with a sudden death rate of <1%/yr.) Source: Ch 0262, Hypertrophic Cardiomyopathy"
+  },
+  {
+   "q": "A 10-year-old boy has a sibling with long QT syndrome type 1. He is genotype-positive for the familial mutation, but his QTc is normal and he has never had symptoms. Which recommendation applies to him?",
+   "options": [
+    "No restrictions are needed while his QTc is normal",
+    "Avoid QT-prolonging drugs",
+    "Prophylactic ICD implantation",
+    "Flecainide challenge",
+    "Quinidine therapy"
+   ],
+   "answer": 1,
+   "explain": "Avoiding QT-prolonging drugs is critical for all LQTS patients, including those who are genotype-positive with a normal QT interval. (A: The chapter explicitly extends drug avoidance to genotype-positive patients with a normal QT.) (C: An ICD is considered for recurrent syncope despite β-blockers or a high-risk profile.) (D: Flecainide challenge is used to unmask Brugada syndrome.) (E: Quinidine is a QT-prolonging class IA drug.) Source: Ch 0262, Congenital Long QT Syndrome"
+  },
+  {
+   "q": "A 52-year-old man is resuscitated from out-of-hospital VF. Coronary angiography shows no acute occlusion, and electrolytes and drug screens reveal no transient reversible cause. His evaluation shows underlying structural heart disease. What is the most appropriate therapy to reduce his future risk of sudden death?",
+   "options": [
+    "Reassurance, because the increased risk is limited to the first 48 hours",
+    "Isoproterenol infusion",
+    "Avoidance of QT-prolonging drugs as the sole measure",
+    "ICD implantation",
+    "IV magnesium sulfate"
+   ],
+   "answer": 3,
+   "explain": "After resuscitation from VF, underlying heart disease is evaluated. If no transient reversible cause such as acute MI is identified, an ICD is often warranted to reduce the risk of sudden death. (A: The first-48-hour benign long-term outlook applies to VF complicating acute MI, which was excluded here.) (B: Isoproterenol is an acute measure for pause-dependent torsades.) (C: Drug avoidance is the long-term measure after drug-induced torsades; it is not the sole therapy after unexplained VF.) (E: Magnesium suppresses torsades acutely; it does not prevent future sudden death.) Source: Ch 0262, Ventricular Fibrillation"
   }
  ]
 },
@@ -58587,6 +60343,630 @@ const HARRISON_TOPICS = [
    ],
    "answer": 1,
    "explain": "Anticoagulation in HFrEF is established for AF, prior thromboembolism or LV thrombus. In sinus rhythm without these, warfarin (WARCEF) and low-dose rivaroxaban gave no net benefit. Aspirin is supported in ischemic cardiomyopathy. (A: Not indicated in sinus rhythm without thrombus or prior embolism.) (C: Low-dose rivaroxaban gave no reduction in stroke or ischemic events.) (D: Not indicated in sinus rhythm without thrombus or prior embolism.) (E: Dual antiplatelet therapy isn't indicated.) Source: Ch 0265, Anticoagulation and Antiplatelet Therapy"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0266-classification-of-cardiomyopathy",
+ "name": "Classification of Cardiomyopathy (Harrison Ch 266)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 266: Classification of Cardiomyopathy.",
+ "chapter": "Cardiology",
+ "flashcards": [
+  {
+   "front": "Three traditional morphologic cardiomyopathy phenotypes?",
+   "back": "Hypertrophic (HCM), dilated (DCM), restrictive (RCM)"
+  },
+  {
+   "front": "EF and wall thickness in HCM?",
+   "back": "Wall ≥13–15 mm; EF normal or high (usually >0.60); LV cavity ≤ normal"
+  },
+  {
+   "front": "HCM septal thickness criteria by sex?",
+   "back": "≥15 mm in men, ≥13 mm in women; 13–14 mm may be diagnostic in relatives of a proband or gene-positive"
+  },
+  {
+   "front": "HCM mimics to exclude?",
+   "back": "Athlete's heart, severe chronic hypertension, aortic stenosis, storage diseases (Fabry/GLA, PRKAG2, Danon/LAMP2); amyloidosis in older patients"
+  },
+  {
+   "front": "Patterns of LVH in HCM?",
+   "back": "Asymmetric septal, inverse (sigmoid) septal, concentric, apical"
+  },
+  {
+   "front": "Fraction of HCM evolving to reduced EF?",
+   "back": "~5% (HCM-rEF), with more restrictive physiology"
+  },
+  {
+   "front": "DCM LVEF definition vs usual presentation?",
+   "back": "Defined LVEF ≤0.50; most present with LVEF ≤0.40"
+  },
+  {
+   "front": "DCM LVEF thresholds: HFrEF therapy and primary prevention ICD?",
+   "back": "≤0.40 → HF-low-EF therapies; persistent ≤0.30–0.35 → primary prevention ICD"
+  },
+  {
+   "front": "Reverse remodeling?",
+   "back": "DCM responding to therapy with higher EF and smaller ventricles (remission)"
+  },
+  {
+   "front": "What must be excluded before labelling DCM?",
+   "back": "Coronary artery disease/infarction and primary valve disease"
+  },
+  {
+   "front": "How is RCM defined?",
+   "back": "Functionally: moderate–severe diastolic dysfunction and/or elevated filling pressures; EF usually mildly reduced"
+  },
+  {
+   "front": "Typical RCM morphology and clinical picture?",
+   "back": "Marked atrial enlargement; right heart failure often dominates"
+  },
+  {
+   "front": "RCM with markedly thick walls suggests?",
+   "back": "Amyloidosis, inherited storage diseases, inborn metabolic diseases"
+  },
+  {
+   "front": "Common causes of RCM?",
+   "back": "Radiation, scleroderma-type connective tissue disease, doxorubicin and other drugs"
+  },
+  {
+   "front": "Least common cardiomyopathy phenotype?",
+   "back": "Restrictive cardiomyopathy"
+  },
+  {
+   "front": "ARVC (ACM-RV) features and diagnostic criteria?",
+   "back": "Life-threatening arrhythmias + abnormal RV structure/function; 2010 modified task force major/minor criteria"
+  },
+  {
+   "front": "ACM-LV hallmark and ICD implication?",
+   "back": "Ventricular tachyarrhythmias before severe LV dysfunction; primary prevention ICD considered even with LVEF >0.35"
+  },
+  {
+   "front": "Acquired diseases that can cause arrhythmogenic cardiomyopathy phenotypes?",
+   "back": "Sarcoidosis and Chagas' disease"
+  },
+  {
+   "front": "Cardiac sarcoidosis morphology (despite 'restrictive' label)?",
+   "back": "Regional wall motion abnormalities, DCM phenotype, or RV involvement mimicking ARVC"
+  },
+  {
+   "front": "LV noncompaction criterion and caveat?",
+   "back": "Noncompacted/compacted ratio >2.3; also occurs in normal hearts, pregnancy, athletes"
+  },
+  {
+   "front": "Two-hit model triggers of genetic cardiomyopathy?",
+   "back": "Infection, toxic exposure, pregnancy, tachycardia"
+  },
+  {
+   "front": "Presentations of cardiomyopathy besides dyspnea/fatigue?",
+   "back": "Arrhythmias; emboli from AF or apical LV thrombus; congestion"
+  },
+  {
+   "front": "Is 'congestive heart failure' a diagnosis?",
+   "back": "No — a nonspecific syndrome requiring search for etiology"
+  },
+  {
+   "front": "Key family history in cardiomyopathy evaluation?",
+   "back": "HF, cardiomyopathy, skeletal myopathy, conduction disease, tachyarrhythmias, sudden death"
+  },
+  {
+   "front": "Exposure history in cardiomyopathy?",
+   "back": "Alcohol, illicit drugs, chemotherapy, radiation"
+  },
+  {
+   "front": "Initial imaging vs MRI role in cardiomyopathy?",
+   "back": "Echo first; MRI for tissue characterization — LGE fibrosis, T1/T2 mapping for inflammation"
+  },
+  {
+   "front": "Infections to test for when suspected?",
+   "back": "Chagas (T. cruzi), Lyme and other tick-borne, toxoplasmosis, trichinosis"
+  },
+  {
+   "front": "When endomyocardial biopsy?",
+   "back": "Suspected specific diagnosis with therapeutic implications (include EM sample)"
+  },
+  {
+   "front": "When coronary angiography in new cardiomyopathy?",
+   "back": "Evidence of ischemia/infarction and candidate for intervention"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 45-year-old woman's echocardiogram shows a septal thickness of 14 mm, an LVEF of 0.65 and a normal-sized LV cavity. She has no hypertension, no aortic stenosis and is not an athlete. Her brother has known hypertrophic cardiomyopathy. How should this septal measurement be interpreted?",
+   "options": [
+    "It meets the HCM threshold for women and may be diagnostic in a relative of a known proband",
+    "It is below the HCM threshold, which is ≥15 mm in both sexes",
+    "It excludes HCM because the LVEF is above normal",
+    "It indicates dilated cardiomyopathy because the cavity is normal",
+    "It indicates restrictive cardiomyopathy because the wall is thickened"
+   ],
+   "answer": 0,
+   "explain": "HCM septal thickness is ≥15 mm in men and ≥13 mm in women, and 13–14 mm may be diagnostic in relatives of a proband with known HCM. EF is usually >0.60 with a normal or small cavity. (B: The threshold is sex-specific (≥13 mm in women).) (C: A normal or high EF is typical of HCM.) (D: DCM requires reduced EF and/or dilation.) (E: RCM is a functional diagnosis of diastolic dysfunction, usually with mildly reduced EF and marked atrial enlargement.) Source: Ch 0266, Table 266-1 — HCM"
+  },
+  {
+   "q": "A 52-year-old man has new dyspnea. Echocardiography shows a dilated LV with an LVEF of 0.38. Coronary disease and valve disease have been excluded. Which statement about this LVEF is correct?",
+   "options": [
+    "It is above the threshold for traditionally recommended heart-failure therapies",
+    "It is at the level at which traditionally recommended therapies for heart failure with low LVEF apply",
+    "It meets the threshold for a primary-prevention ICD",
+    "It is too high to diagnose dilated cardiomyopathy, which requires LVEF ≤0.30",
+    "It indicates HCM with reduced ejection fraction"
+   ],
+   "answer": 1,
+   "explain": "LVEF ≤0.40 is the threshold for traditionally recommended therapies for heart failure with low LVEF. (A: 0.38 is below 0.40.) (C: The primary-prevention ICD threshold is persistent LVEF ≤0.30–0.35.) (D: DCM is defined by LVEF ≤0.50.) (E: HCM-rEF arises in a thickened ventricle, not a dilated one.) Source: Ch 0266, Table 266-1 — DCM"
+  },
+  {
+   "q": "A 60-year-old woman treated with mediastinal radiation decades ago has progressive edema, ascites and dyspnea. Echocardiography shows marked biatrial enlargement, mildly reduced LVEF and severe diastolic dysfunction with elevated filling pressures. Which cardiomyopathy phenotype is most likely?",
+   "options": [
+    "Hypertrophic cardiomyopathy",
+    "Dilated cardiomyopathy",
+    "Restrictive cardiomyopathy",
+    "Arrhythmogenic cardiomyopathy, LV-dominant",
+    "Left ventricular noncompaction"
+   ],
+   "answer": 2,
+   "explain": "RCM is a functional diagnosis (moderate–severe diastolic dysfunction and/or elevated filling pressures), with mildly reduced EF, marked atrial enlargement, and right heart failure often dominating. Radiation is a common cause. (A: HCM has normal-to-high EF with LV hypertrophy.) (B: DCM shows a dilated LV with LVEF ≤0.50.) (D: ACM-LV is dominated by ventricular tachyarrhythmias.) (E: LVNC is a trabeculation trait, not a restrictive physiology.) Source: Ch 0266, Table 266-1 — RCM"
+  },
+  {
+   "q": "A 74-year-old man has asymmetric septal thickening of 17 mm on echocardiography. He has no family history of HCM. Aortic stenosis has been excluded. Per the classification table, which diagnosis must specifically be excluded in a patient of this age before labelling him with HCM?",
+   "options": [
+    "Chagas' disease",
+    "LV noncompaction",
+    "Dilated cardiomyopathy in remission",
+    "Amyloidosis",
+    "Tachycardia-induced cardiomyopathy"
+   ],
+   "answer": 3,
+   "explain": "In older patients, amyloidosis must be excluded; it can also cause asymmetric septal thickening. (A: Chagas' disease is listed as a cause of arrhythmogenic phenotypes, not an HCM mimic.) (B: LVNC is assessed by the noncompacted/compacted ratio, not septal thickness.) (C: DCM remission refers to improved EF in a previously dilated ventricle.) (E: Tachycardia is cited as a trigger for genetic cardiomyopathy, not as an HCM mimic.) Source: Ch 0266, Table 266-1 — HCM"
+  },
+  {
+   "q": "A 34-year-old man has recurrent sustained ventricular tachycardia. MRI shows mild LV dilation with late gadolinium enhancement, and the LVEF is 0.45. He has no heart failure symptoms. A pathogenic variant is found on a cardiomyopathy gene panel. Which statement about this LV-dominant arrhythmogenic cardiomyopathy is correct?",
+   "options": [
+    "ICD therapy is reserved for persistent LVEF ≤0.30–0.35",
+    "Diagnosis requires the 2010 RV task force criteria",
+    "Right heart failure typically dominates the clinical picture",
+    "Ejection fraction is typically normal or high",
+    "A primary-prevention ICD may be considered even when LVEF is >0.35"
+   ],
+   "answer": 4,
+   "explain": "In ACM-LV, ventricular tachyarrhythmias dominate without or before severe LV dysfunction, and a primary-prevention ICD is considered even when LVEF is >0.35. (A: That threshold applies to DCM; ACM-LV is the exception.) (B: The 2010 modified task force criteria apply to ACM-RV (ARVC).) (C: Dominant right heart failure is described for RCM.) (D: Normal or high EF describes HCM; ACM-LV morphology generally follows DCM criteria.) Source: Ch 0266, Table 266-1 — ACM-LV"
+  },
+  {
+   "q": "A 41-year-old woman from rural South America has ventricular arrhythmias and regional wall motion abnormalities. Which acquired condition named in the chapter can produce an arrhythmogenic cardiomyopathy phenotype?",
+   "options": [
+    "Chagas' disease",
+    "Anderson-Fabry disease",
+    "Danon disease",
+    "Doxorubicin exposure",
+    "PRKAG2 storage disease"
+   ],
+   "answer": 0,
+   "explain": "The protozoal myocarditis of Chagas' disease (and sarcoidosis) can cause phenotypes qualifying as ACM-RV or ACM-LV. (B: Anderson-Fabry is a storage disease that mimics HCM.) (C: Danon (LAMP2) disease mimics HCM.) (D: Doxorubicin is listed as a cause of RCM.) (E: PRKAG2 disease mimics HCM.) Source: Ch 0266, Definition and phenotypes"
+  },
+  {
+   "q": "A 28-year-old competitive athlete has trabeculations on echocardiography with a noncompacted/compacted ratio of 2.5. His LV size and function are otherwise normal, and he has no symptoms. How should this finding be interpreted?",
+   "options": [
+    "It establishes a primary cardiomyopathy requiring an ICD",
+    "It is a trait that can occur in normal and athletic hearts; its implications depend on the cardiomyopathy phenotype and genotype",
+    "It is diagnostic of restrictive cardiomyopathy",
+    "It is diagnostic of hypertrophic cardiomyopathy",
+    "It indicates arrhythmogenic right ventricular cardiomyopathy"
+   ],
+   "answer": 1,
+   "explain": "LVNC is a trait, often assessed by a noncompacted/compacted ratio >2.3. It occurs in normal hearts, pregnancy and with increased prevalence in athletes; its implications are determined by the cardiomyopathy phenotype and genotype. (A: The trait alone does not establish a cardiomyopathy.) (C: RCM requires diastolic dysfunction or elevated filling pressures.) (D: HCM requires increased wall thickness.) (E: ARVC requires the task force criteria with abnormal RV structure or function.) Source: Ch 0266, Table 266-1 — LVNC"
+  },
+  {
+   "q": "A 58-year-old woman presents with orthopnea and leg edema. Her referring note says \"diagnosis: congestive heart failure.\" How should this label be handled?",
+   "options": [
+    "Accept it as the etiology and start therapy without further workup",
+    "Replace it with ischemic cardiomyopathy by default",
+    "Treat it as a nonspecific syndrome requiring evaluation for its etiology",
+    "Confirm it by endomyocardial biopsy in all patients",
+    "Confirm it by genetic testing before any imaging"
+   ],
+   "answer": 2,
+   "explain": "\"Congestive heart failure\" should not be considered a diagnosis or etiology of cardiomyopathy but a nonspecific syndrome requiring thorough evaluation of possible etiologies. (A: The chapter says the label is not an etiology.) (B: Ischemic disease is only one possible cause; congestion also occurs with congenital, pulmonary hypertensive and valve disease.) (D: Biopsy is reserved for suspected specific diagnoses with therapeutic implications.) (E: Echocardiography remains the initial imaging; genetic testing is for when specific diagnoses are suspected.) Source: Ch 0266, Clinical Presentation and Evaluation"
+  },
+  {
+   "q": "A 39-year-old man has new dilated cardiomyopathy. Which imaging test is the initial modality to define cardiac morphology and function?",
+   "options": [
+    "Cardiac MRI with T1/T2 mapping",
+    "Coronary angiography",
+    "Endomyocardial biopsy",
+    "Echocardiography",
+    "Cardiac catheterization with hemodynamics"
+   ],
+   "answer": 3,
+   "explain": "Echocardiography remains the initial imaging modality to define morphology and function. (A: MRI adds tissue characterization (LGE, T1/T2 mapping) after initial imaging.) (B: Angiography is for patients with evidence of ischemia/infarction who are candidates for intervention.) (C: Biopsy is reserved for suspected specific diagnoses with therapeutic implications.) (E: Invasive hemodynamics are cited for assessing restrictive physiology, not as initial imaging.) Source: Ch 0266, Clinical Presentation and Evaluation"
+  },
+  {
+   "q": "A 30-year-old woman with a new cardiomyopathy has suspected myocarditis with a specific diagnosis that would change therapy. Which test is indicated in that setting, according to the initial evaluation table?",
+   "options": [
+    "Coronary angiography regardless of ischemia",
+    "Respiratory pathogen panel in the absence of an acute respiratory syndrome",
+    "Fasting glucose as the definitive test",
+    "Exercise testing to confirm restrictive physiology",
+    "Endomyocardial biopsy including a sample for electron microscopy"
+   ],
+   "answer": 4,
+   "explain": "Endomyocardial biopsy, including a sample for electron microscopy, is indicated when a specific diagnosis with therapeutic implications is suspected. (A: Angiography is reserved for evidence of ischemia/infarction in candidates for intervention.) (B: The respiratory pathogen panel is indicated during acute respiratory syndromes.) (C: Fasting glucose is a general initial test and does not establish a specific myocardial diagnosis.) (D: Restrictive physiology is assessed by echo or invasive hemodynamics, not exercise testing.) Source: Ch 0266, Table 266-2"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0268-acute-and-chronic-myocarditis",
+ "name": "Acute and Chronic Myocarditis (Harrison Ch 268)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 268: Acute and Chronic Myocarditis.",
+ "chapter": "Cardiology",
+ "flashcards": [
+  {
+   "front": "Acute myocarditis — symptom duration cutoff?",
+   "back": "<1 month (often only a few days)"
+  },
+  {
+   "front": "Proportion of inflammatory myocarditis patients with pathogenic cardiomyopathy gene variants?",
+   "back": "Almost 1 in 5"
+  },
+  {
+   "front": "Two infectious agents most associated with myocarditis?",
+   "back": "Viruses and Trypanosoma cruzi (Chagas' disease)"
+  },
+  {
+   "front": "Enteroviral protease A — myocyte target?",
+   "back": "Dystrophin (also induces apoptosis, impairs autophagy)"
+  },
+  {
+   "front": "Why avoid early immunosuppression in viral myocarditis (animal models)?",
+   "back": "Early immune response is crucial to recovery; immunosuppression increased viral replication and injury"
+  },
+  {
+   "front": "Viruses implicated in virally 'triggered' (immune-mediated) myocarditis?",
+   "back": "Adenovirus, influenza, COVID-19"
+  },
+  {
+   "front": "Midwall LGE on MRI in chronic cardiomyopathy — still proof of prior viral myocarditis?",
+   "back": "No — common in genetic cardiomyopathy too"
+  },
+  {
+   "front": "Typical patient with acute myocarditis?",
+   "back": "Man aged 30–45 (women tend to present >45), often after viral prodrome"
+  },
+  {
+   "front": "Most common symptom of acute myocarditis?",
+   "back": "Chest pain (>80%); fever in over half"
+  },
+  {
+   "front": "Proportion of acute myocarditis presenting with LVEF <0.50, ventricular arrhythmias or shock?",
+   "back": "About one-fourth"
+  },
+  {
+   "front": "Fulminant myocarditis — definition and frequency?",
+   "back": "Clinical shock (high-dose inotropes or mechanical support); ~3–9%"
+  },
+  {
+   "front": "Lab test to check routinely in acute myocarditis, and why?",
+   "back": "Eosinophil count — hypereosinophilia in most eosinophilic myocarditis"
+  },
+  {
+   "front": "Criteria for 'probable myocarditis'?",
+   "back": "≥1 new symptom + ≥1 of: elevated troponin, consistent ECG, decreased LVEF/wall motion abnormality on imaging"
+  },
+  {
+   "front": "Most common ECG finding in acute myocarditis?",
+   "back": "ST elevation suggesting infarction (also conduction block, tachyarrhythmias, nonspecific ST-T)"
+  },
+  {
+   "front": "First step when chest pain + ST changes + troponin suggest myocarditis vs MI?",
+   "back": "Coronary artery imaging"
+  },
+  {
+   "front": "Share of MINOCA later diagnosed as myocarditis?",
+   "back": "Up to one-third"
+  },
+  {
+   "front": "Noninvasive confirmation of acute myocarditis?",
+   "back": "Typical symptoms + elevated troponin + MRI showing myocardial edema and nonischemic (midwall LGE) injury, no other cause"
+  },
+  {
+   "front": "Indications for endomyocardial biopsy in acute myocarditis?",
+   "back": "Ventricular arrhythmias, conduction block, high eosinophils, or systemic autoimmune disease"
+  },
+  {
+   "front": "'Uncomplicated' acute myocarditis — definition and management?",
+   "back": "LVEF ≥0.50, no VAs, no shock (~3/4); diuretics + NSAIDs; excellent 5-year outcome"
+  },
+  {
+   "front": "Outcome of complicated acute myocarditis?",
+   "back": "~18% death or transplant within 5 years"
+  },
+  {
+   "front": "Routine immunosuppression for presumed viral myocarditis?",
+   "back": "No supporting data — not used; reduced LVEF gets HFrEF therapy"
+  },
+  {
+   "front": "Fulminant myocarditis — LVEF recovery?",
+   "back": "Near-normal LVEF in >50% despite early refractory shock"
+  },
+  {
+   "front": "Persistently low LVEF + rising/persistent troponin months after myocarditis — next?",
+   "back": "Cardiac MRI or endomyocardial biopsy for ongoing inflammation; reassess specific/noninfectious causes"
+  },
+  {
+   "front": "Immunosuppression for chronic nonspecific lymphocytic myocarditis?",
+   "back": "No convincing benefit"
+  },
+  {
+   "front": "Share of DCM with sufficient pathogenic gene variants?",
+   "back": "20–40%"
+  },
+  {
+   "front": "COVID-19 — myocarditis incidence and typical patient?",
+   "back": "~150/100,000 (15-fold rise); young men <40"
+  },
+  {
+   "front": "HIV cardiomyopathy contributors?",
+   "back": "HIV itself, CMV, hepatitis C, antiretroviral drugs (direct or hypersensitivity)"
+  },
+  {
+   "front": "Most common infective cause of cardiomyopathy?",
+   "back": "Chagas' disease (T. cruzi, reduviid bug)"
+  },
+  {
+   "front": "Chagas' — major driver of progression in indeterminate phase?",
+   "back": "Persistent parasitemia"
+  },
+  {
+   "front": "Cardiac features suggesting Chagas'?",
+   "back": "Sinus/AV node disease, RBBB, frequent atrial/ventricular arrhythmias, sudden death, thrombogenic dilated LV with aneurysms"
+  },
+  {
+   "front": "Chagas' diagnosis — acute vs chronic?",
+   "back": "Acute: PCR (most sensitive), trypomastigotes in blood; chronic: multiple serologies"
+  },
+  {
+   "front": "Antiparasitic agents for Chagas'?",
+   "back": "Nifurtimox or benznidazole"
+  },
+  {
+   "front": "Indeterminate-phase Chagas' — who should be treated?",
+   "back": "Children; premenopausal women; immunosuppressed (e.g., post-transplant); more often <50 y"
+  },
+  {
+   "front": "Benznidazole in chronic Chagas' heart failure?",
+   "back": "No benefit (large trial); standard HFrEF therapy + more anticoagulation and pacemaker-defibrillators"
+  },
+  {
+   "front": "Trichinellosis cardiac involvement?",
+   "back": "Rare HF from eosinophilic inflammation; myalgias, periorbital edema, eosinophilia; anthelminthics ± steroids"
+  },
+  {
+   "front": "Diphtheria — cardiac effect and first treatment?",
+   "back": "Toxin hits conduction system (leading cause of death); give antitoxin ASAP on suspicion, before antibiotics"
+  },
+  {
+   "front": "Lyme carditis course?",
+   "back": "Conduction disease resolving within 1–2 weeks of antibiotics; rarely chronic HF"
+  },
+  {
+   "front": "Most commonly diagnosed noninfective inflammatory myocarditis?",
+   "back": "Sarcoidosis"
+  },
+  {
+   "front": "New HF without CAD dominated by VT or conduction block — suspect?",
+   "back": "Cardiac sarcoidosis"
+  },
+  {
+   "front": "Bundle branch block pointing to sarcoid vs other cardiomyopathies?",
+   "back": "RBBB suggests sarcoid; LBBB more common in other cardiomyopathies"
+  },
+  {
+   "front": "Workup for cardiac sarcoidosis?",
+   "back": "Biopsy other organ; MRI LGE not fitting MI; chest CT nodes; FDG-PET for active lesions; biopsy active nodes to exclude cancer/TB/histo"
+  },
+  {
+   "front": "Why is cardiac biopsy often negative in sarcoid?",
+   "back": "Scattered granulomas are missed"
+  },
+  {
+   "front": "Cardiac sarcoid treatment?",
+   "back": "Glucocorticoids (≤30–40 mg/d) + early methotrexate/mycophenolate; TNF-α inhibitor third line; pacing + ICD devices"
+  },
+  {
+   "front": "Giant cell myocarditis — presentation and diagnosis?",
+   "back": "Rapidly progressive HF + tachyarrhythmias, older, autoimmune links; diffuse so biopsy usually diagnostic"
+  },
+  {
+   "front": "Giant cell myocarditis treatment?",
+   "back": "Steroids alone rarely work — combined immunosuppression (as for transplant rejection); shock → mechanical support/transplant"
+  },
+  {
+   "front": "Eosinophilic myocarditis — imaging clues and biggest cause?",
+   "back": "Apical thrombi, subendocardial fibrosis; drug hypersensitivity (up to 1/3; stop drug + steroids)"
+  },
+  {
+   "front": "Other causes of eosinophilic myocarditis?",
+   "back": "EGPA (~12%), hypereosinophilic syndrome (10–15%), chronic parasitic infection"
+  },
+  {
+   "front": "Loeffler endocarditis?",
+   "back": "Untreated eosinophilic myocarditis → thrombosis, valve disease, endomyocardial fibrosis → restrictive cardiomyopathy"
+  },
+  {
+   "front": "COVID-19 vaccine myocarditis — rate and highest-risk group?",
+   "back": "~1/100,000 doses (2–3/100,000 at 18–39); men <40, higher after repeat doses; most resolve without admission"
+  },
+  {
+   "front": "Checkpoint inhibitor myocarditis — management?",
+   "back": "Suspect immediately; troponin + ECG changes → CCU; don't delay for biopsy; rapid high-dose glucocorticoids"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 34-year-old man presents with 2 days of chest pain, 10 days after a flulike illness. His ECG shows ST elevation and his troponin is elevated. What is often the first step in the differential diagnosis?",
+   "options": [
+    "Endomyocardial biopsy",
+    "Viral titers to guide therapy",
+    "Coronary artery imaging",
+    "Empirical high-dose glucocorticoids",
+    "Anticardiac antibody assay"
+   ],
+   "answer": 2,
+   "explain": "Chest pain, ECG changes and elevated troponin are typical of both acute myocarditis and MI. The first step in the differential diagnosis is often coronary artery imaging. (A: Biopsy is reserved for ventricular arrhythmias, conduction block, eosinophilia or autoimmune features.) (B: Viral titers are not often helpful to guide initial therapy.) (D: There are no data supporting routine immunosuppression in presumed viral myocarditis.) (E: Anticardiac antibody assays are investigational and not in routine use.) Source: Ch 0268, Acute Myocarditis — Presentation and Diagnosis"
+  },
+  {
+   "q": "A 29-year-old man has acute myocarditis confirmed by troponin and cardiac MRI. His LVEF is 0.55, he has no ventricular arrhythmias and he is hemodynamically stable. Which management is most appropriate?",
+   "options": [
+    "Supportive care with diuretics and nonsteroidal analgesics for chest pain",
+    "High-dose glucocorticoids to prevent progression to cardiomyopathy",
+    "Combined immunosuppression as for transplant rejection",
+    "Endomyocardial biopsy before discharge",
+    "Mechanical circulatory support"
+   ],
+   "answer": 0,
+   "explain": "\"Uncomplicated\" myocarditis (LVEF ≥0.50, no ventricular arrhythmias, no shock) usually recovers spontaneously with only diuretics and nonsteroidal analgesics for chest pain. (B: No data support routine immunosuppression for presumed viral myocarditis.) (C: Combined immunosuppression is used for giant cell myocarditis.) (D: Biopsy is indicated for VAs, conduction block, eosinophilia or autoimmune features, none of which are present.) (E: Mechanical support is for fulminant myocarditis with shock.) Source: Ch 0268, Therapy and Outcomes"
+  },
+  {
+   "q": "A 40-year-old woman with clinically diagnosed acute myocarditis on MRI develops sustained ventricular tachycardia and new heart block. What is the most appropriate next diagnostic step?",
+   "options": [
+    "No further testing, as MRI is sufficient for diagnosis",
+    "Repeat respiratory viral panel",
+    "PCR for parvovirus B19 in serum",
+    "Endomyocardial biopsy",
+    "Viral genome analysis for chronic cardiomyopathy"
+   ],
+   "answer": 3,
+   "explain": "Even when MRI is sufficient for diagnosis, endomyocardial biopsy should be done when ventricular arrhythmias or conduction block suggest a cause with specific therapy and prognosis (e.g., sarcoidosis, giant cell myocarditis). (A: MRI suffices only in uncomplicated cases without these features.) (B: Viral panels confirm recent infection but do not identify the specific causes these features point to.) (C: Parvovirus B19 is found in normal hearts too; its significance is uncertain.) (E: Viral genome analysis is investigational and not in routine use.) Source: Ch 0268, Presentation and Diagnosis"
+  },
+  {
+   "q": "A 70-year-old unvaccinated man has a sore throat with a gray pharyngeal pseudomembrane and develops heart block. Gram stain shows gram-positive rods. Which step takes highest priority?",
+   "options": [
+    "Await toxin assay results before any treatment",
+    "Give specific antitoxin as soon as possible",
+    "Start antibiotics and give antitoxin only if culture is positive",
+    "Start high-dose glucocorticoids",
+    "Start doxycycline"
+   ],
+   "answer": 1,
+   "explain": "Clinical suspicion of diphtheria is enough to give the specific antitoxin as soon as possible. This takes higher priority than antibiotics. (A: Waiting for confirmation delays antitoxin, which should not wait.) (C: Antitoxin is given on suspicion, ahead of antibiotics.) (D: Glucocorticoids are not the treatment for diphtheria in the chapter.) (E: Doxycycline is used for tick-borne infections (RMSF, Q fever, ehrlichiosis).) Source: Ch 0268, Bacterial Infections"
+  },
+  {
+   "q": "A 52-year-old man from rural Bolivia has chronic heart failure from Chagas' cardiomyopathy with LVEF 0.25, RBBB and frequent ventricular ectopy. Which statement about his management is correct?",
+   "options": [
+    "Benznidazole improves survival in chronic Chagas' heart failure",
+    "Nifurtimox reliably restores normal LVEF",
+    "Immunosuppression with glucocorticoids is first-line therapy",
+    "Chagas' cardiomyopathy has better survival than other cardiomyopathies once heart failure is overt",
+    "Standard HFrEF therapy, with increased indications for anticoagulation and pacemaker-defibrillators"
+   ],
+   "answer": 4,
+   "explain": "In chronic Chagas' heart failure, general HFrEF therapy is used, with increased indications for anticoagulation and pacemaker-defibrillators. (A: A large multinational trial showed no benefit of benznidazole in chronic Chagas' heart failure.) (B: Improvement of LVEF is uncommon in Chagas' cardiomyopathy.) (C: Glucocorticoids are not the treatment of Chagas' disease in the chapter.) (D: Survival is lower than for other cardiomyopathies once overt heart failure develops.) Source: Ch 0268, Parasitic Myocarditis"
+  },
+  {
+   "q": "A 46-year-old woman presents with new heart failure, complete heart block and runs of ventricular tachycardia. Coronary angiography is normal. ECG shows right bundle branch block. Which diagnosis should be most strongly suspected?",
+   "options": [
+    "Enteroviral myocarditis",
+    "Idiopathic dilated cardiomyopathy",
+    "Cardiac sarcoidosis",
+    "Loeffler endocarditis",
+    "Diphtheritic myocarditis"
+   ],
+   "answer": 2,
+   "explain": "When VT or conduction block dominates new heart failure without CAD, suspect sarcoidosis. RBBB raises suspicion for sarcoid; LBBB is more common in other cardiomyopathies. (A: Enteroviruses rarely cause myocarditis in adults.) (B: Per the chapter, VT or conduction block dominating new heart failure without CAD should prompt high suspicion for sarcoidosis, and RBBB raises that suspicion, whereas LBBB is more common in other cardiomyopathies.) (D: Loeffler endocarditis presents as restrictive cardiomyopathy after eosinophilic myocarditis.) (E: Diphtheria presents with pharyngeal pseudomembrane, absent here.) Source: Ch 0268, Cardiac Sarcoidosis"
+  },
+  {
+   "q": "A 63-year-old man receiving combined immune checkpoint inhibitors for melanoma develops chest discomfort. His troponin and creatine phosphokinase are elevated, and the ECG shows new conduction block. Echocardiography shows near-normal ejection fraction. Which is most appropriate?",
+   "options": [
+    "Admit to the coronary care unit and start high-dose glucocorticoids rapidly",
+    "Delay treatment until endomyocardial biopsy confirms lymphocytic infiltration",
+    "Reassure, because the ejection fraction is not markedly reduced",
+    "Start nifurtimox",
+    "Start nonsteroidal analgesics and discharge"
+   ],
+   "answer": 0,
+   "explain": "Suspect checkpoint inhibitor myocarditis immediately. Admit to the CCU for elevated troponin with ECG changes, and start high-dose glucocorticoids rapidly. (B: Initial care should not be delayed for endomyocardial biopsy.) (C: The initial ejection fraction may not be markedly reduced, so a normal EF does not exclude it.) (D: Nifurtimox treats Chagas' disease.) (E: This is a potentially fatal emergency, not an outpatient condition.) Source: Ch 0268, Noninfective Inflammatory Myocarditis — Immune Checkpoint Inhibitors"
+  },
+  {
+   "q": "A 58-year-old woman with autoimmune thyroiditis develops rapidly progressive heart failure and ventricular tachycardia over 2 weeks. She is stable. Endomyocardial biopsy shows granulomatous lesions with extensive inflammatory infiltrate including eosinophils and giant cells. Which treatment is most appropriate?",
+   "options": [
+    "Glucocorticoids alone",
+    "Supportive care only, as spontaneous recovery is usual",
+    "Benznidazole",
+    "Glucocorticoids combined with other immunosuppression as used for severe transplant rejection",
+    "Antiparasitic therapy for presumed chronic parasitic infection"
+   ],
+   "answer": 3,
+   "explain": "Giant cell myocarditis rarely responds to glucocorticoids alone. Combined with other immunosuppression (as for severe transplant rejection), death or transplant has fallen in patients stable at presentation. (A: Glucocorticoid therapy alone is rarely effective.) (B: Giant cell myocarditis is rapidly progressive, not a spontaneously resolving form.) (C: Benznidazole is for Chagas' disease.) (E: Antiparasitic therapy applies to eosinophilia from chronic parasitic infection, not giant cell myocarditis.) Source: Ch 0268, Giant Cell Myocarditis"
+  },
+  {
+   "q": "A 60-year-old man on several long-term medications presents with heart failure. His eosinophil count is markedly elevated, and echocardiography shows an apical thrombus. Biopsy shows a high proportion of eosinophils. Drug hypersensitivity is suspected. What is the most appropriate treatment?",
+   "options": [
+    "Combined immunosuppression for giant cell myocarditis",
+    "Withdrawal of the suspected agent and acute glucocorticoids",
+    "Antiparasitic therapy",
+    "Nifurtimox",
+    "Immediate cardiac transplantation"
+   ],
+   "answer": 1,
+   "explain": "Hypersensitivity to chronic medications causes up to one-third of eosinophilic myocarditis. It is often cured by withdrawing the agent and giving acute steroids. (A: Combined immunosuppression is the approach for giant cell myocarditis.) (C: Antiparasitic therapy is for eosinophilia from chronic parasitic infection.) (D: Nifurtimox treats Chagas' disease.) (E: Drug hypersensitivity is often curable medically.) Source: Ch 0268, Eosinophilic Myocarditis"
+  },
+  {
+   "q": "A 25-year-old woman with fulminant myocarditis requires high-dose inotropes and temporary mechanical circulatory support. Her family asks about the likely long-term course if she survives the acute phase. What is the most accurate statement?",
+   "options": [
+    "Permanent severe LV dysfunction is expected in almost all survivors",
+    "Recovery requires routine immunosuppression",
+    "Transplant is needed in most survivors within 1 year",
+    "Recovery is rare without endomyocardial biopsy-guided therapy",
+    "More than half of patients recover to near-normal LVEF"
+   ],
+   "answer": 4,
+   "explain": "Fulminant myocarditis has early refractory cardiogenic shock but recovers to near-normal LVEF in more than 50% of patients. (A: Most recover near-normal function.) (B: There are no data supporting routine immunosuppression for presumed viral myocarditis.) (C: Recovery is the usual outcome, not transplant.) (D: Recovery occurs with supportive care and is not tied to biopsy.) Source: Ch 0268, Therapy and Outcomes"
+  },
+  {
+   "q": "A 30-year-old man from rural Central America presents with fever and acute myocarditis. Acute Chagas' disease is suspected. What is the most sensitive diagnostic test?",
+   "options": [
+    "Endomyocardial biopsy for granulomas",
+    "Single serologic test",
+    "PCR for Trypanosoma cruzi",
+    "Eosinophil count",
+    "Respiratory viral panel"
+   ],
+   "answer": 2,
+   "explain": "In acute Chagas' myocarditis, PCR is the most sensitive test. Trypomastigotes may also be seen in blood when parasite levels are high. (A: Granulomas suggest sarcoidosis or giant cell myocarditis, not Chagas'.) (B: Multiple serologic tests may be needed in the chronic phase with low parasite burden.) (D: Eosinophilia points to eosinophilic myocarditis.) (E: Respiratory viral panels confirm influenza or adenovirus.) Source: Ch 0268, Parasitic Myocarditis"
+  },
+  {
+   "q": "A 35-year-old man with migratory arthritis after a hiking trip in a Lyme-endemic area has new high-grade AV block. Lyme carditis is diagnosed. What is the expected course with antibiotic treatment?",
+   "options": [
+    "The conduction disease resolves within 1–2 weeks",
+    "Progression to chronic heart failure is common",
+    "Permanent pacing is required in most patients",
+    "The block does not respond to antibiotics, only to glucocorticoids",
+    "Doxycycline is ineffective, so antitoxin is required"
+   ],
+   "answer": 0,
+   "explain": "Lyme carditis most often presents with arthritis and conduction system disease that resolves within 1–2 weeks of antibiotics. It is only rarely implicated in chronic HF. (B: Chronic heart failure is rare.) (C: The conduction disease resolves with antibiotics.) (D: It responds to antibiotics.) (E: Antitoxin is for diphtheria.) Source: Ch 0268, Tick-Borne Infections"
+  },
+  {
+   "q": "A healthy man asks about his risk of myocarditis after a booster dose of COVID-19 vaccine. Which group is at highest risk of vaccine-associated myocarditis?",
+   "options": [
+    "Women over 60",
+    "Children under 12",
+    "Adults over 65 with coronary disease",
+    "Men under 40, with risk rising after repeat doses",
+    "Women of any age after the first dose"
+   ],
+   "answer": 3,
+   "explain": "Men under 40 are at highest risk of myocarditis from COVID-19 vaccines, and their risk rises after repeat doses. (A: Not identified as a high-risk group.) (B: The chapter identifies young adult men, not children, as the highest-risk group.) (C: Older age is not the risk group described.) (E: Men, not women, are at highest risk.) Source: Ch 0268, Vaccines"
+  },
+  {
+   "q": "A 48-year-old man with VT and suspected cardiac sarcoidosis has an FDG-PET scan showing glucose-avid mediastinal lymph nodes. No other organ biopsy has been done. What should be done before starting immunosuppression?",
+   "options": [
+    "Start glucocorticoids immediately, as PET is diagnostic",
+    "Biopsy the adenopathy to exclude malignancy or granulomatous infection such as TB or histoplasmosis",
+    "Rely on endomyocardial biopsy, which rarely misses sarcoid granulomas",
+    "Implant a device and defer any diagnosis",
+    "Start a TNF-α inhibitor as first-line therapy"
+   ],
+   "answer": 1,
+   "explain": "When metabolically active adenopathy is found, biopsy is often needed to exclude malignancy or chronic granulomatous infection (TB, histoplasmosis) before immunosuppression for sarcoidosis. (A: Active adenopathy on PET is not specific for sarcoid.) (C: Scattered sarcoid granulomas are commonly missed on cardiac biopsy.) (D: Devices are often indicated, but the diagnosis and treatment should not be deferred.) (E: TNF-α inhibitors are third-line; glucocorticoids come first.) Source: Ch 0268, Cardiac Sarcoidosis"
   }
  ]
 },
