@@ -60971,6 +60971,762 @@ const HARRISON_TOPICS = [
  ]
 },
 {
+ "id": "harrison-ch0269-dilated-cardiomyopathies",
+ "name": "Dilated Cardiomyopathies (Harrison Ch 269)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 269: Dilated Cardiomyopathies.",
+ "chapter": "Cardiology",
+ "flashcards": [
+  {
+   "front": "Definition of the dilated cardiomyopathy (DCM) phenotype?",
+   "back": "Decreased LV systolic function, typically with increased LV dimensions (dilation may be minimal)"
+  },
+  {
+   "front": "Valve lesion that commonly develops as DCM progresses?",
+   "back": "Mitral regurgitation (ventricular dilation distorts the valve apparatus); often moderate–severe by advanced HF"
+  },
+  {
+   "front": "Why does RV dysfunction usually develop late in DCM?",
+   "back": "Elevated afterload from secondary pulmonary hypertension and interaction with the failing LV"
+  },
+  {
+   "front": "Spontaneous recovery in recent-onset cardiomyopathy without CAD?",
+   "back": "Almost a third recover to normal ejection fraction"
+  },
+  {
+   "front": "Definition of HF with improved ejection fraction?",
+   "back": "Partial recovery to LVEF >0.40, common in chronic DCM on recommended therapy"
+  },
+  {
+   "front": "Treatment of DCM regardless of cause?",
+   "back": "Standard HFrEF therapy: neurohormonal modulation, CRT for LBBB, diuretics as needed"
+  },
+  {
+   "front": "Most common toxin causing chronic DCM?",
+   "back": "Alcohol (alcoholic cardiomyopathy remains a diagnosis of exclusion)"
+  },
+  {
+   "front": "Alcohol intake associated with cardiomyopathy?",
+   "back": "≥60–80 g ethanol daily for ≥5 years (~750 mL wine, 6 beers or half a pint of liquor); women at lower amounts; frequent bingeing may suffice"
+  },
+  {
+   "front": "Holiday heart?",
+   "back": "Atrial fibrillation early in alcoholic heart disease (also common in advanced stages)"
+  },
+  {
+   "front": "Key intervention and expected course in alcoholic cardiomyopathy?",
+   "back": "Abstinence (supervised withdrawal) plus GDMT: marked improvement within 3–6 months; grim prognosis if heavy drinking continues"
+  },
+  {
+   "front": "Genetic finding in ~10% of presumed alcoholic cardiomyopathy?",
+   "back": "TTN (and other DCM gene) mutations"
+  },
+  {
+   "front": "Cardiac pathology of cocaine/amphetamine cardiomyopathy?",
+   "back": "Microinfarcts from small-vessel ischemia (as with pheochromocytoma); thrombosis from endothelial dysfunction with cocaine"
+  },
+  {
+   "front": "Most common drugs implicated in toxic cardiomyopathy?",
+   "back": "Chemotherapy agents"
+  },
+  {
+   "front": "Anthracycline cardiotoxicity histology?",
+   "back": "Vacuolar degeneration and myofibrillar loss"
+  },
+  {
+   "front": "Risk factors for anthracycline cardiotoxicity?",
+   "back": "Older age, obesity, hypertension, diabetes, preexisting heart disease, higher doses/combinations, left chest irradiation"
+  },
+  {
+   "front": "How is anthracycline cardiomyopathy usually detected?",
+   "back": "Surveillance echocardiography during the first year after exposure"
+  },
+  {
+   "front": "Why can doxorubicin toxicity cause low output with only modest EF reduction?",
+   "back": "It does not cause marked LV dilation, so stroke volume stays low"
+  },
+  {
+   "front": "Agent that can prevent anthracycline cardiomyopathy, and its caveat?",
+   "back": "Dexrazoxane (intracellular iron chelator); no consensus on use because it might reduce anticancer efficacy"
+  },
+  {
+   "front": "Late risk in children given anthracyclines before puberty?",
+   "back": "Inadequate cardiac growth → refractory HF in their twenties"
+  },
+  {
+   "front": "Trastuzumab vs anthracycline cardiotoxicity?",
+   "back": "Trastuzumab (anti-HER2) is more often reversible but persists in ~1/3; highest risk when combined with anthracyclines"
+  },
+  {
+   "front": "Chemotherapies causing recurrent coronary spasm?",
+   "back": "5-Fluorouracil and cisplatin (some alkylating agents)"
+  },
+  {
+   "front": "Cardiovascular effects of VEGF inhibitors?",
+   "back": "Rising BP in most, hypertension and proteinuria (preeclampsia-like); peripheral edema/effusions from local factors, not high CVP"
+  },
+  {
+   "front": "Main cardiac risk of ibrutinib (BTK inhibitor)?",
+   "back": "Atrial and ventricular arrhythmias, plus HF"
+  },
+  {
+   "front": "More cardiotoxic proteasome inhibitor?",
+   "back": "Carfilzomib (vs bortezomib): hypertension, ischemia, thromboembolism, HF"
+  },
+  {
+   "front": "Cardiac toxicity of chloroquine/hydroxychloroquine?",
+   "back": "Reduced EF with restrictive or dilated phenotype, often with conduction block; lysosomal inclusion bodies on biopsy"
+  },
+  {
+   "front": "Non-cancer drugs causing cardiotoxicity with chronic use?",
+   "back": "TNF-α antagonists, carbamazepine, clozapine, lithium, HIV antiretrovirals"
+  },
+  {
+   "front": "Classic presentation and modern sources of cobalt cardiomyopathy?",
+   "back": "Polycythemia, hypothyroidism and goiter; industrial exposure and cobalt-alloy hip prostheses"
+  },
+  {
+   "front": "Timing of peripartum cardiomyopathy (PPCM)?",
+   "back": "Last trimester to 5–6 months postpartum, most often in the first weeks after delivery"
+  },
+  {
+   "front": "Risk factors for PPCM?",
+   "back": "Older maternal age, multiparity, twins, malnutrition, tocolytics, hypertensive disorders/preeclampsia (up to half); 4× risk in Black women"
+  },
+  {
+   "front": "Diagnostic criterion for PPCM?",
+   "back": "LVEF ≤0.45 near the end of pregnancy without another cardiac diagnosis"
+  },
+  {
+   "front": "When does pregnancy usually unmask pre-existing heart disease?",
+   "back": "By the second trimester, when the major circulatory changes have occurred"
+  },
+  {
+   "front": "Imaging caveat for cardiac MRI in suspected PPCM?",
+   "back": "Do not use gadolinium (echo usually suffices)"
+  },
+  {
+   "front": "Pregnancy complications to exclude in suspected PPCM?",
+   "back": "Pulmonary embolism and coronary artery dissection"
+  },
+  {
+   "front": "Antepartum PPCM drugs, and the class to avoid?",
+   "back": "Loop diuretics; digoxin/β-blockers for arrhythmias; hydralazine-nitrate for hypertension. Avoid RAS inhibitors (fetal harm)"
+  },
+  {
+   "front": "Breastfeeding-compatible PPCM drugs?",
+   "back": "Metoprolol tartrate, enalapril, spironolactone"
+  },
+  {
+   "front": "PPCM anticoagulation indication?",
+   "back": "LVEF <0.35 or marked dilation: usually for the first 6 weeks once obstetric bleeding has resolved"
+  },
+  {
+   "front": "PPCM with LVEF <0.35 — arrhythmia protection?",
+   "back": "Consider a wearable defibrillator"
+  },
+  {
+   "front": "PPCM recovery rate and poor-recovery predictors?",
+   "back": "LVEF ≥0.50 in 50–80% (often by 6 months); worse with LVEF <0.30, marked LV dilation, Black race, presentation >6 weeks postpartum, high BNP/troponin/sFLT1, TTN mutation"
+  },
+  {
+   "front": "Thyroid testing in cardiomyopathy?",
+   "back": "Routine — clinical signs may be masked; consider hyperthyroidism with new AF, VT or hard-to-control AF rate"
+  },
+  {
+   "front": "Most common cause of thyroid abnormalities in cardiac patients?",
+   "back": "Amiodarone (iodine content)"
+  },
+  {
+   "front": "How to replace thyroid hormone in hypothyroid HF?",
+   "back": "Very slow escalation, to avoid tachyarrhythmias and worsening HF"
+  },
+  {
+   "front": "Heart failure with very labile BP/HR, palpitations and postural hypotension?",
+   "back": "Pheochromocytoma: α-blockade, then surgical removal"
+  },
+  {
+   "front": "Renal artery stenosis cardiac picture?",
+   "back": "Modest EF depression with little dilation; labile symptoms with flash pulmonary edema"
+  },
+  {
+   "front": "Main cause of HF in diabetes mellitus?",
+   "back": "Epicardial coronary artery disease"
+  },
+  {
+   "front": "Obese patient with systolic dysfunction, no marked dilation, no other cause — key therapy?",
+   "back": "Effective weight reduction (often major EF improvement)"
+  },
+  {
+   "front": "Beriberi heart disease?",
+   "back": "Thiamine deficiency: vasodilated very-high-output HF, later low output; prompt recovery with thiamine"
+  },
+  {
+   "front": "Keshan disease?",
+   "back": "Selenium-deficiency cardiomyopathy"
+  },
+  {
+   "front": "Reversible HF after thyroid/parathyroid surgery or with malabsorption?",
+   "back": "Hypocalcemia: responds over days to weeks to vigorous calcium repletion"
+  },
+  {
+   "front": "Diagnosis and treatment of hemochromatosis cardiomyopathy?",
+   "back": "Transferrin saturation >60% (men) or >45–50% (women); MRI quantifies cardiac iron; phlebotomy early, deferoxamine/deferasirox if severe"
+  },
+  {
+   "front": "Takotsubo syndrome — typical patient, imaging and management?",
+   "back": "Older woman after intense stress; infarct-like ECG, LV dysfunction beyond one coronary territory, MRI edema without necrosis; nitrates, combined α/β-blockers, Mg for QT arrhythmias, IABP only without LVOT obstruction; recurrence 10%"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 48-year-old man who drinks about 8 beers daily for 15 years presents with dyspnea and edema. Echocardiography shows a dilated LV with severely reduced ejection fraction; coronary angiography is normal. He is started on guideline-directed medical therapy. Which additional measure offers the best chance of marked improvement in ventricular function?",
+   "options": [
+    "Complete abstinence from alcohol, with supervised withdrawal",
+    "Thiamine repletion alone, with continued moderate drinking",
+    "Early referral for cardiac transplantation",
+    "Endomyocardial biopsy to confirm alcoholic cardiomyopathy",
+    "Gradual reduction to 3 beers daily"
+   ],
+   "answer": 0,
+   "explain": "Alcoholic cardiomyopathy has a substantial reversible component. Even with severe disease, marked improvement can occur within 3–6 months of abstinence; withdrawal should be supervised. (B: Superimposed vitamin deficiencies are rarely implicated now, and prognosis is grim if heavy drinking continues.) (C: Marked improvement is possible with abstinence, so the course is not inexorable.) (D: Alcoholic cardiomyopathy is a diagnosis of exclusion; biopsy is not described as confirming it.) (E: The marked improvement described follows abstinence; continued drinking keeps up the toxic exposure.) Source: Ch 0269, Cardiotoxicity and Cardiomyopathy"
+  },
+  {
+   "q": "A 34-year-old woman at 36 weeks' gestation has new dyspnea, edema and BP 158/96 mmHg. Echocardiography shows LVEF 0.35 with no other cardiac diagnosis. In collaboration with maternal-fetal medicine, which agent is appropriate for her hypertension before delivery?",
+   "options": [
+    "Enalapril",
+    "Hydralazine/nitrate combination",
+    "Losartan",
+    "Spironolactone",
+    "Bromocriptine"
+   ],
+   "answer": 1,
+   "explain": "Before delivery, hydralazine/nitrate combinations can be used for hypertension; renin-angiotensin system inhibitors should not be given due to adverse fetal effects. (A: Enalapril is a RAS inhibitor, contraindicated before delivery; it is listed only as compatible with breastfeeding postpartum.) (C: Losartan is a RAS inhibitor, which should not be given before delivery.) (D: Spironolactone is listed for the stable postpartum period, not as the antepartum antihypertensive.) (E: Bromocriptine is under investigation in PPCM, not a treatment for hypertension.) Source: Ch 0269, Peripartum Cardiomyopathy"
+  },
+  {
+   "q": "A 29-year-old woman diagnosed with peripartum cardiomyopathy 2 weeks after delivery is now hemodynamically stable and wants to breastfeed. Which regimen has been shown to be compatible with breastfeeding?",
+   "options": [
+    "Sacubitril-valsartan, carvedilol and eplerenone",
+    "Lisinopril, bisoprolol and digoxin",
+    "Metoprolol tartrate, enalapril and spironolactone",
+    "Losartan, atenolol and amiloride",
+    "Ivabradine, nebivolol and hydralazine"
+   ],
+   "answer": 2,
+   "explain": "When the mother is stable postpartum, metoprolol tartrate, enalapril and spironolactone have been shown to be compatible with breastfeeding. (A: The chapter names only metoprolol tartrate, enalapril and spironolactone as breastfeeding-compatible.) (B: Digoxin is mentioned for arrhythmias before delivery, not as part of the breastfeeding-compatible regimen.) (D: None of these is named as breastfeeding-compatible in the chapter.) (E: Hydralazine is named only for antepartum hypertension.) Source: Ch 0269, Peripartum Cardiomyopathy"
+  },
+  {
+   "q": "A 52-year-old woman with breast cancer completed doxorubicin chemotherapy 4 months ago. She is asymptomatic. How is anthracycline-induced systolic dysfunction most often detected?",
+   "options": [
+    "Acute heart failure symptoms within hours of the first dose",
+    "Routine troponin measurement after each cycle",
+    "Endomyocardial biopsy showing vacuolar degeneration",
+    "Surveillance echocardiography during the first year after exposure",
+    "Progressive LV dilation on chest radiograph"
+   ],
+   "answer": 3,
+   "explain": "Anthracycline systolic dysfunction can occur acutely but more often is detected by surveillance echocardiography during the first year after exposure. (A: Acute HF soon after administration can occur but is the less common pattern.) (B: The chapter describes surveillance echocardiography, not troponin after each cycle, as the usual detection.) (C: Vacuolar degeneration is the histology, but biopsy is not how it is usually detected.) (E: Doxorubicin toxicity generally does not cause marked LV dilation.) Source: Ch 0269, Cardiotoxicity and Cardiomyopathy"
+  },
+  {
+   "q": "A 72-year-old woman develops chest pain and pulmonary edema after learning of her son's death. ECG shows ST elevation; coronary angiography shows no occlusion, and the LV shows apical ballooning with basal contraction. She becomes hypotensive with critically low cardiac output. When is an intra-aortic balloon pump appropriate?",
+   "options": [
+    "Always, as first-line therapy for takotsubo shock",
+    "Only after selective β-blockade has failed",
+    "Only if the ejection fraction is below 0.30",
+    "Never, because takotsubo resolves within hours",
+    "Only if there is no left ventricular outflow tract obstruction"
+   ],
+   "answer": 4,
+   "explain": "An intra-aortic balloon pump is occasionally used to improve critically low cardiac output in takotsubo, but only if there is no LV outflow tract obstruction. (A: It is used only occasionally, and no therapy has been proven beneficial.) (B: Combined α- and β-blockers rather than selective β-blockade are suggested if stable.) (C: The criterion given is absence of LVOT obstruction, not an EF threshold.) (D: Dysfunction resolves over days to weeks, and in-hospital complications resemble acute MI.) Source: Ch 0269, Takotsubo Syndrome or Cardiomyopathy"
+  },
+  {
+   "q": "A 31-year-old woman develops dyspnea and edema 10 days after delivering twins. Echocardiography shows LVEF 0.25 with marked LV dilation. Obstetric bleeding has stopped. Which additional therapy is usually prescribed?",
+   "options": [
+    "Anticoagulation for the first 6 weeks",
+    "Lifelong anticoagulation regardless of recovery",
+    "Immediate implantable cardioverter-defibrillator",
+    "Avoidance of all diuretics",
+    "Prohibition of breastfeeding"
+   ],
+   "answer": 0,
+   "explain": "PPCM with LVEF <0.35 or marked dilation carries increased LV thrombus and embolic risk, so anticoagulation is usually prescribed for the first 6 weeks once obstetric bleeding has resolved. (B: The chapter specifies the first 6 weeks, not lifelong therapy.) (C: For LVEF <0.35, a wearable defibrillator is considered reasonable; recovery often occurs within 6 months.) (D: Initial treatment includes loop diuretics to restore volume status.) (E: Breastfeeding is now generally encouraged if fluid balance can be maintained.) Source: Ch 0269, Peripartum Cardiomyopathy"
+  },
+  {
+   "q": "A 45-year-old man with new heart failure has a tremor, weight loss and atrial fibrillation with a ventricular rate that is hard to control. Which statement about thyroid disease in cardiomyopathy is correct?",
+   "options": [
+    "Hyperthyroidism commonly causes heart failure in an otherwise normal heart",
+    "Thyroid function tests are part of the routine evaluation of cardiomyopathy",
+    "Hyperthyroidism with heart failure can be titrated safely as an outpatient",
+    "Hypothyroidism should be corrected with rapid thyroid hormone loading",
+    "Thyroid testing is needed only when classic thyroid signs are present"
+   ],
+   "answer": 1,
+   "explain": "Clinical signs of thyroid disease may be masked, so thyroid function tests are part of the routine evaluation of cardiomyopathy; hyperthyroidism should be considered with AF whose rate is hard to control. (A: Thyroid disorders do not often cause HF in a normal heart, but commonly exacerbate it.) (C: Hyperthyroidism with HF merits very close supervision, often hospitalization, during antithyroid titration.) (D: Hypothyroidism should be treated with very slow escalation of thyroid supplements.) (E: Signs may be masked, so testing is routine.) Source: Ch 0269, Metabolic Causes of Cardiomyopathy"
+  },
+  {
+   "q": "A 40-year-old man with heart failure has very labile blood pressure and heart rate, episodic palpitations and postural hypotension. What is the most likely underlying cause?",
+   "options": [
+    "Alcoholic cardiomyopathy",
+    "Takotsubo syndrome",
+    "Pheochromocytoma",
+    "Hypothyroidism",
+    "Beriberi heart disease"
+   ],
+   "answer": 2,
+   "explain": "Pheochromocytoma should be considered with HF and very labile BP and heart rate, sometimes with episodic palpitations; postural hypotension is common. (A: Alcoholic cardiomyopathy is characterized by AF (\"holiday heart\"), not labile catecholamine-driven BP.) (B: Takotsubo is an acute stress-triggered syndrome with apical ballooning, not chronic labile BP.) (D: Hypothyroidism is not described with labile BP and palpitations; it needs slow hormone replacement.) (E: Beriberi presents as vasodilated high-output HF.) Source: Ch 0269, Metabolic Causes of Cardiomyopathy"
+  },
+  {
+   "q": "A 19-year-old who eats almost exclusively highly processed food presents with high-output heart failure: warm extremities, bounding pulses and edema. What is the most likely deficiency, and the expected response to treatment?",
+   "options": [
+    "Selenium; no recovery after repletion",
+    "Carnitine; restrictive physiology that persists",
+    "Calcium; recovery only after months",
+    "Thiamine; prompt recovery of cardiovascular function",
+    "Phosphate; worsening with repletion"
+   ],
+   "answer": 3,
+   "explain": "Beriberi heart disease from thiamine deficiency (reported in teenagers eating only highly processed food) is initially a vasodilated, very-high-output state; thiamine repletion leads to prompt recovery. (A: Selenium deficiency causes Keshan disease, not described as high-output HF.) (B: Carnitine defects cause dilated or restrictive disease, usually in children, not high-output HF.) (C: Hypocalcemia causes HF that responds over days to weeks to calcium repletion; it is not high output.) (E: Hypophosphatemia arises during refeeding; it is not described as worsening with repletion.) Source: Ch 0269, Metabolic Causes of Cardiomyopathy"
+  },
+  {
+   "q": "A 58-year-old man with heart failure has diabetes, arthralgias and skin bronzing. Transferrin saturation is 75%. Which test is principally used to diagnose cardiac iron overload?",
+   "options": [
+    "Endomyocardial biopsy with Prussian blue stain",
+    "Coronary angiography",
+    "Serum ferritin alone",
+    "Electron microscopy for intramitochondrial particles",
+    "Cardiac MRI"
+   ],
+   "answer": 4,
+   "explain": "Systemic iron overload is diagnosed by serum iron and transferrin saturation; cardiac iron overload is diagnosed principally by MRI, and biopsy is not usually needed. (A: Biopsy can be stained for iron but is not usually needed.) (B: Angiography does not assess myocardial iron.) (C: The chapter uses serum iron and transferrin saturation for systemic overload and MRI for cardiac iron.) (D: Intramitochondrial particles confirm cobalt toxicity, not iron overload.) Source: Ch 0269, Metabolic Causes of Cardiomyopathy"
+  },
+  {
+   "q": "A 61-year-old man with a cobalt-chromium hip prosthesis has heart failure, polycythemia, goiter and hypothyroidism. What is the most likely cause of his cardiomyopathy?",
+   "options": [
+    "Cobalt toxicity",
+    "Hemochromatosis",
+    "Lead poisoning",
+    "Selenium deficiency",
+    "Alcohol"
+   ],
+   "answer": 0,
+   "explain": "Cobalt cardiomyopathy usually presents with polycythemia, hypothyroidism and goiter; recent cases are attributed to industrial exposure and cobalt-alloy hip prostheses. (B: Hemochromatosis causes iron deposition, not polycythemia and goiter.) (C: Lead is a chronic cardiotoxin but is not linked to polycythemia, goiter or prostheses in the chapter.) (D: Selenium deficiency causes Keshan disease.) (E: Alcohol is not associated with polycythemia, goiter or hip prostheses.) Source: Ch 0269, Cardiotoxicity and Cardiomyopathy"
+  },
+  {
+   "q": "A 65-year-old woman with an HER2-positive breast cancer develops reduced LVEF during trastuzumab therapy. Which statement about trastuzumab cardiotoxicity is correct?",
+   "options": [
+    "It is irreversible in nearly all patients",
+    "It is more often reversible than anthracycline cardiotoxicity, but persists in about a third",
+    "It is lowest when combined with anthracyclines",
+    "It causes recurrent coronary spasm as its main mechanism",
+    "It requires a different treatment from other reduced-EF cardiomyopathy"
+   ],
+   "answer": 1,
+   "explain": "Trastuzumab cardiotoxicity is more often reversible than anthracycline toxicity but may persist in about a third of affected patients. (A: It is more often reversible than anthracycline toxicity.) (C: Cardiotoxicity is highest when anthracyclines are given with trastuzumab.) (D: Recurrent coronary spasm is described with 5-fluorouracil and cisplatin.) (E: Therapy is recommended as for other causes of reduced ejection fraction.) Source: Ch 0269, Cardiotoxicity and Cardiomyopathy"
+  },
+  {
+   "q": "A 55-year-old man with lupus treated long-term with hydroxychloroquine develops reduced ejection fraction and atrioventricular conduction block. What finding on biopsy would be expected?",
+   "options": [
+    "Noncaseating granulomas",
+    "Perinuclear iron deposition",
+    "Inclusion bodies from impaired lysosomal function",
+    "Microinfarcts from small-vessel ischemia",
+    "Dense intramitochondrial particles"
+   ],
+   "answer": 2,
+   "explain": "Chloroquine and hydroxychloroquine can decrease EF with a restrictive or dilated phenotype, often with conduction block; impaired lysosomal function causes inclusion bodies visible on biopsy. (A: Noncaseating granulomas suggest sarcoidosis, a different cause in Table 269-1.) (B: Perinuclear iron is the finding in hemochromatosis.) (D: Microinfarcts are the pathology of cocaine and catecholamine toxicity.) (E: Intramitochondrial particles confirm cobalt cardiomyopathy.) Source: Ch 0269, Cardiotoxicity and Cardiomyopathy"
+  },
+  {
+   "q": "A 50-year-old woman with recent-onset nonischemic DCM (LVEF 0.25) is started on neurohormonal therapy. She asks about her chance of recovery. Which statement is correct?",
+   "options": [
+    "Recovery never occurs once LVEF is below 0.30",
+    "Treatment should depend entirely on identifying the initial cause",
+    "Recovery to normal is limited to peripartum cardiomyopathy",
+    "Almost a third recover substantially to normal ejection fraction spontaneously",
+    "Right ventricular failure always precedes left ventricular recovery"
+   ],
+   "answer": 3,
+   "explain": "Almost a third of patients with recent-onset cardiomyopathy without CAD recover substantially to normal EF, and partial recovery to LVEF >0.40 is common on recommended therapy. (A: Spontaneous and partial recovery are common in recent-onset nonischemic cardiomyopathy; the chapter gives no EF below which recovery never occurs.) (B: Standard HFrEF therapy is recommended regardless of the initial cause.) (C: Recovery occurs in nonischemic recent-onset cardiomyopathy generally.) (E: RV dysfunction usually develops later, from secondary pulmonary hypertension.) Source: Ch 0269, Overview"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0270-amyloidosis-and-other-restrictive-cardiomyopathies",
+ "name": "Amyloidosis and Other Restrictive Cardiomyopathies (Harrison Ch 270)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 270: Amyloidosis and Other Restrictive Cardiomyopathies.",
+ "chapter": "Cardiology",
+ "flashcards": [
+  {
+   "front": "Dominant physiology of restrictive cardiomyopathy?",
+   "back": "Abnormal diastolic filling of a noncompliant ventricle; EF usually 30–50%; both atria enlarged; elevated biventricular filling pressures"
+  },
+  {
+   "front": "Typical presenting symptoms of RCM?",
+   "back": "Subtle exercise intolerance first, then predominantly right-sided congestion (edema, abdominal discomfort, ascites)"
+  },
+  {
+   "front": "JVP findings in RCM?",
+   "back": "Rapid Y descent; may rise on inspiration (Kussmaul sign)"
+  },
+  {
+   "front": "S3 or S4 more common in RCM in sinus rhythm?",
+   "back": "S4 (but atrial fibrillation is common)"
+  },
+  {
+   "front": "Main differential diagnosis of RCM?",
+   "back": "Constrictive pericarditis (both present with dominant right-sided failure)"
+  },
+  {
+   "front": "Most common cause of RCM?",
+   "back": "Amyloidosis (infiltrative)"
+  },
+  {
+   "front": "Storage (within-myocyte) causes of RCM?",
+   "back": "Hemochromatosis, Fabry's disease, glycogen storage disease (II, III), inherited metabolic defects"
+  },
+  {
+   "front": "Most common acquired fibrotic causes of RCM?",
+   "back": "Radiation and scleroderma (connective tissue disease)"
+  },
+  {
+   "front": "Endomyocardial causes of RCM?",
+   "back": "Tropical endomyocardial fibrosis, hypereosinophilic syndrome (Löffler's), carcinoid, radiation, drugs (serotonin, ergotamine)"
+  },
+  {
+   "front": "General drug cautions in RCM?",
+   "back": "Beta blockers can cut output and reserve; vasodilators poorly tolerated; apart from diuretics, HFrEF therapies not routinely recommended"
+  },
+  {
+   "front": "Defining stain of amyloid?",
+   "back": "Congo red with apple-green birefringence under polarized light"
+  },
+  {
+   "front": "Two main precursor proteins of cardiac amyloid?",
+   "back": "Transthyretin (made in the liver; variant or wild-type) and immunoglobulin light chains (AL)"
+  },
+  {
+   "front": "Why must cardiac amyloid be precisely typed?",
+   "back": "Treatment is type-specific; incorrect typing leads to inappropriate therapy"
+  },
+  {
+   "front": "Gross cardiac appearance in amyloidosis?",
+   "back": "Thick LV and RV walls, small LV cavity, dilated atria"
+  },
+  {
+   "front": "Yield of endomyocardial biopsy in cardiac amyloidosis?",
+   "back": "Almost always diagnostic (>90%) because deposits are widespread"
+  },
+  {
+   "front": "Typical heart failure picture in cardiac amyloidosis?",
+   "back": "Predominantly right-sided (edema, ascites) but biventricular filling pressures are elevated"
+  },
+  {
+   "front": "Refractory AF in a patient in their mid-60s or older without other cause — suspect?",
+   "back": "TTR cardiac amyloidosis"
+  },
+  {
+   "front": "Heart sounds in cardiac amyloidosis?",
+   "back": "S1/S2 normal; S3 very rarely heard; S4 also unusual"
+  },
+  {
+   "front": "Valve lesion associated with TTR amyloidosis?",
+   "back": "Aortic stenosis"
+  },
+  {
+   "front": "Physical signs pointing to AL amyloidosis?",
+   "back": "Macroglossia (~10%), periorbital purpura (20–30%, virtually pathognomonic), hard liver, proteinuria, neuropathy"
+  },
+  {
+   "front": "Clues pointing to TTR amyloidosis?",
+   "back": "Bilateral carpal tunnel syndrome, ruptured biceps tendon, spinal stenosis"
+  },
+  {
+   "front": "Postural hypotension in amyloid cardiomyopathy implies?",
+   "back": "Autonomic neuropathy: AL or some variant TTR — not wild-type TTR"
+  },
+  {
+   "front": "ECG and history features favoring hypertensive heart disease or HCM over amyloid?",
+   "back": "LVH on ECG (uncommon in amyloid); HCM rarely presents with peripheral edema"
+  },
+  {
+   "front": "Untreated median survival of AL cardiac amyloidosis after HF onset?",
+   "back": "~6 months — diagnose and treat urgently"
+  },
+  {
+   "front": "Which light chain is more common in AL amyloidosis?",
+   "back": "Lambda (kappa less common)"
+  },
+  {
+   "front": "Most common TTR variant causing cardiomyopathy in the US?",
+   "back": "Val122Ile (~3.5% of US individuals of African descent); late onset, mild/absent neuropathy, carpal tunnel"
+  },
+  {
+   "front": "Most common form of amyloidosis overall?",
+   "back": "Wild-type TTR (ATTRwt)"
+  },
+  {
+   "front": "Typical ATTRwt patient?",
+   "back": "Older man (late 60s–80s); men ~20× more often diagnosed"
+  },
+  {
+   "front": "Untreated median survival in ATTRwt after HF onset, and cause of death?",
+   "back": "~4–5 years; progressive heart failure rather than sudden death"
+  },
+  {
+   "front": "Organ involvement in ATTRwt?",
+   "back": "Heart is the sole major organ clinically involved"
+  },
+  {
+   "front": "ECG voltage in cardiac amyloidosis?",
+   "back": "Often low (especially AL), but not always"
+  },
+  {
+   "front": "Echo strain pattern of cardiac amyloidosis?",
+   "back": "Apical sparing with severely impaired basal strain — 'bull's-eye' pattern"
+  },
+  {
+   "front": "Cardiac MRI features of amyloidosis?",
+   "back": "Markedly expanded extracellular volume, extensive late gadolinium enhancement, abnormal delayed myocardial nulling"
+  },
+  {
+   "front": "Bone tracers used for TTR cardiac amyloid?",
+   "back": "Technetium PYP, DPD or HMDP; avid myocardial uptake (≥ rib uptake) in TTR"
+  },
+  {
+   "front": "Tests required with a positive PYP scan to diagnose TTR without biopsy?",
+   "back": "Serum free light chains, serum and urine protein electrophoresis, and serum and urine immunofixation — all negative"
+  },
+  {
+   "front": "Why a positive PYP scan alone does not prove TTR?",
+   "back": "AL amyloid can occasionally take up the tracer"
+  },
+  {
+   "front": "Abnormal plasma cell tests with a strongly positive PYP scan — next step?",
+   "back": "Hematology consultation; if uncertain, biopsy with typing by mass spectrometry (MGUS often coexists with TTR)"
+  },
+  {
+   "front": "Genetic test after diagnosing TTR amyloidosis?",
+   "back": "Sequence the TTR gene (variant vs wild-type; family implications)"
+  },
+  {
+   "front": "Is biopsy required for AL cardiac amyloidosis?",
+   "back": "Always — no definitive noninvasive test"
+  },
+  {
+   "front": "First biopsy site for suspected AL amyloidosis?",
+   "back": "Subcutaneous fat pad aspirate or deep skin biopsy; if negative, endomyocardial biopsy"
+  },
+  {
+   "front": "Preferred amyloid typing method?",
+   "back": "Mass spectrometry (immunohistochemistry is unreliable)"
+  },
+  {
+   "front": "Why immunofixation rather than PEP in suspected AL?",
+   "back": "Paraprotein level is low; immunofixation is more sensitive"
+  },
+  {
+   "front": "Biomarker pattern in cardiac amyloidosis?",
+   "back": "NT-proBNP disproportionately high (often 1000–2000 pg/mL); hs-troponin mildly elevated (may mimic ischemia)"
+  },
+  {
+   "front": "Mainstay of heart failure therapy in cardiac amyloidosis?",
+   "back": "Sodium restriction plus loop diuretic (preferably torsemide) with spironolactone or eplerenone"
+  },
+  {
+   "front": "ACE inhibitors, ARBs and beta blockers in cardiac amyloidosis?",
+   "back": "Generally avoided (profound hypotension, esp. AL); beta blockers reduce exercise tolerance — taper and stop"
+  },
+  {
+   "front": "AF management in cardiac amyloidosis?",
+   "back": "Anticoagulation mandatory; restore sinus rhythm (amiodarone, then cardioversion; no TEE if adequately anticoagulated); AV node ablation + biventricular pacing if refractory"
+  },
+  {
+   "front": "ICD use in cardiac amyloidosis?",
+   "back": "Prophylactic ICD generally ineffective; limit to resuscitated arrest or sustained VT"
+  },
+  {
+   "front": "Conduction risk in TTR amyloidosis and pacing choice?",
+   "back": "High-degree AV block (preceded by bifascicular block or LBBB); pace if unexplained syncope/dizziness, preferably biventricular"
+  },
+  {
+   "front": "Cardiac issues with AL chemotherapy (daratumumab, bortezomib, cyclophosphamide, dexamethasone)?",
+   "back": "Dexamethasone causes sodium retention (raise diuretic/cut steroid); bortezomib rarely acute reversible cardiotoxicity and worse neuropathy"
+  },
+  {
+   "front": "Disease-modifying therapy for TTR cardiomyopathy?",
+   "back": "Tafamidis (tetramer stabilizer; acoramidis similar); TTR silencers (eplontersen, vutrisiran) under cardiomyopathy trials"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 71-year-old man has progressive edema and ascites. His jugular venous pressure is elevated, with a rapid Y descent and a rise on inspiration. Echocardiography shows a nondilated left ventricle with an ejection fraction of 45% and massively enlarged atria. What is the most important differential diagnosis to exclude?",
+   "options": [
+    "Constrictive pericarditis",
+    "Dilated cardiomyopathy",
+    "Takotsubo cardiomyopathy",
+    "Acute myocardial infarction",
+    "Atrial septal defect"
+   ],
+   "answer": 0,
+   "explain": "Restrictive cardiomyopathy and constrictive pericarditis both present with dominant right-sided heart failure (edema, ascites, Kussmaul sign), so this is the most common differential. (B: Dilated cardiomyopathy has a dilated ventricle; in RCM the impulse is less displaced than in DCM.) (C: Takotsubo is not discussed as a differential of RCM in the chapter.) (D: Myocardial infarction is not the chapter's differential for this restrictive picture.) (E: Atrial septal defect is not listed among RCM differentials in the chapter.) Source: Ch 0270, Restrictive Cardiomyopathy"
+  },
+  {
+   "q": "A 76-year-old man has heart failure with thick left ventricular walls on echocardiography. His history includes bilateral carpal tunnel release 6 years ago and a ruptured biceps tendon. Which type of amyloidosis is most likely?",
+   "options": [
+    "AL (light chain) amyloidosis",
+    "Wild-type transthyretin amyloidosis",
+    "AA amyloidosis",
+    "Gelsolin amyloidosis",
+    "Fibrinogen A-alpha amyloidosis"
+   ],
+   "answer": 1,
+   "explain": "Wild-type TTR mainly affects older men; carpal tunnel syndrome, spinal stenosis or a ruptured biceps tendon 5–8 years before heart failure occurs in about half. (A: AL clues are macroglossia, periorbital purpura, proteinuria and neuropathy.) (C: AA amyloidosis involves the heart in <5% and is tied to chronic inflammation.) (D: Gelsolin amyloidosis causes mild conduction disease and corneal lattice dystrophy.) (E: Fibrinogen A-alpha amyloid causes renal disease; typical amyloid cardiomyopathy is absent.) Source: Ch 0270, TTR Amyloidosis of the Heart"
+  },
+  {
+   "q": "A 58-year-old woman has heart failure with a thick left ventricle, nephrotic-range proteinuria, an unusually hard liver and periorbital bruising. Which type of amyloidosis is most likely?",
+   "options": [
+    "Wild-type transthyretin amyloidosis",
+    "Val122Ile variant transthyretin amyloidosis",
+    "AL (light chain) amyloidosis",
+    "ALECT2 amyloidosis",
+    "Apolipoprotein A4 amyloidosis"
+   ],
+   "answer": 2,
+   "explain": "Proteinuria (renal involvement), a hard liver (hepatic infiltration) and periorbital purpura point to AL; renal and hepatic involvement are not TTR features. (A: Wild-type TTR involves the heart as the sole major organ; renal involvement is not a TTR feature.) (B: Val122Ile presents with carpal tunnel and little neuropathy, not proteinuria or purpura.) (D: ALECT2 has no described cardiac involvement.) (E: AApoA4 causes renal involvement without proteinuria and usually mild cardiac disease.) Source: Ch 0270, Clinical Features of Cardiac Amyloidosis"
+  },
+  {
+   "q": "A 79-year-old man with suspected cardiac amyloidosis has a technetium pyrophosphate scan showing myocardial uptake greater than rib uptake. Before diagnosing transthyretin amyloidosis without a biopsy, which tests must be shown to be normal?",
+   "options": [
+    "NT-proBNP and high-sensitivity troponin",
+    "Erythrocyte sedimentation rate and alkaline phosphatase",
+    "Coronary angiography",
+    "Serum free light chains, serum and urine protein electrophoresis, and immunofixation",
+    "TTR gene sequencing"
+   ],
+   "answer": 3,
+   "explain": "Because AL can occasionally take up bone tracers, a plasma cell dyscrasia must be ruled out with serum free light chains, serum and urine PEP, and immunofixation before TTR is diagnosed noninvasively. (A: NT-proBNP and troponin are nonspecific and are often elevated in amyloidosis.) (B: ESR and alkaline phosphatase do not exclude AL.) (C: Angiography does not type amyloid.) (E: TTR sequencing distinguishes variant from wild-type after TTR is diagnosed; it does not exclude AL.) Source: Ch 0270, Diagnosis"
+  },
+  {
+   "q": "A 74-year-old man's echocardiogram shows concentric left ventricular thickening and biatrial enlargement. Which strain imaging pattern would most strongly suggest cardiac amyloidosis?",
+   "options": [
+    "Globally preserved strain in all segments",
+    "Severely reduced apical strain with preserved basal strain",
+    "Reduced strain confined to one coronary territory",
+    "Reduced strain only in the right ventricular free wall",
+    "Preserved apical strain with severely impaired basal strain"
+   ],
+   "answer": 4,
+   "explain": "Relatively preserved apical strain with severely impaired basal strain gives the \"bull's-eye\" pattern, highly suggestive of amyloidosis. (A: Strain is abnormal in amyloidosis even when EF is near normal.) (B: This is the reverse of the amyloid pattern.) (C: A territorial pattern is not the amyloid pattern described.) (D: The amyloid strain pattern is in the left ventricle.) Source: Ch 0270, Diagnosis"
+  },
+  {
+   "q": "A 62-year-old woman has heart failure, a thick left ventricle and an elevated serum free lambda light chain level. A subcutaneous fat pad aspirate is negative for amyloid. What is the most appropriate next step?",
+   "options": [
+    "Endomyocardial biopsy",
+    "Start tafamidis",
+    "Diagnose wild-type transthyretin amyloidosis",
+    "Repeat fat pad aspirate in 1 year",
+    "Conclude that amyloidosis is excluded"
+   ],
+   "answer": 0,
+   "explain": "If skin/fat biopsy is negative, it is reasonable to proceed to endomyocardial biopsy, which is positive in well over 90% of amyloid heart disease. (B: Tafamidis is TTR therapy, and the type has not been established.) (C: An elevated light chain with suspected AL cannot be called wild-type TTR without typing.) (D: AL is aggressive and must be diagnosed urgently.) (E: A negative fat pad does not exclude amyloidosis.) Source: Ch 0270, Diagnosis"
+  },
+  {
+   "q": "A 67-year-old man with newly diagnosed AL cardiac amyloidosis has heart failure. What is the untreated median survival from the onset of heart failure, which makes rapid diagnosis and treatment urgent?",
+   "options": [
+    "~10 years",
+    "~6 months",
+    "~4–5 years",
+    "~2–3 years",
+    "~15 years"
+   ],
+   "answer": 1,
+   "explain": "Untreated median survival in AL cardiac amyloidosis from heart failure onset is ~6 months. (A: Far longer than any untreated figure in the chapter.) (C: ~4–5 years is untreated wild-type TTR.) (D: 2–3 years is untreated Val122Ile variant TTR.) (E: No such figure is given.) Source: Ch 0270, AL Amyloidosis of the Heart"
+  },
+  {
+   "q": "A 77-year-old man with transthyretin cardiac amyloidosis has congestion and is taking a beta blocker and an ACE inhibitor started elsewhere. Which approach to his heart failure medications is most appropriate?",
+   "options": [
+    "Uptitrate the beta blocker to target dose",
+    "Add a vasodilator to reduce afterload",
+    "Sodium restriction and loop diuretic with spironolactone; taper and stop the beta blocker",
+    "Stop all diuretics to protect renal function",
+    "Replace the ACE inhibitor with high-dose digoxin as the main therapy"
+   ],
+   "answer": 2,
+   "explain": "Sodium restriction and diuretics (loop plus spironolactone or eplerenone) are the mainstay; beta blockers are often problematic, and the authors taper and stop them. ACE inhibitors/ARBs are generally avoided. (A: Beta blockade is associated with decreased exercise tolerance.) (B: Vasodilation may be poorly tolerated in restrictive physiology.) (D: Diuretics are the mainstay; renal function is monitored while adjusting them.) (E: Digoxin is mentioned only for rate control of rapid AF.) Source: Ch 0270, Treatment: Cardiac Amyloidosis"
+  },
+  {
+   "q": "A 72-year-old man with cardiac amyloidosis develops atrial fibrillation with clinical deterioration. Which statement about his management is correct?",
+   "options": [
+    "Anticoagulation is unnecessary because bleeding risk is high",
+    "Rate control with beta blockers is preferred over rhythm control",
+    "Transesophageal echocardiography is mandatory before every cardioversion",
+    "Anticoagulate, and give amiodarone before elective electrical cardioversion",
+    "Pulmonary vein isolation is the preferred first procedure"
+   ],
+   "answer": 3,
+   "explain": "Anticoagulation is mandatory in AF/flutter; amiodarone is the most effective antiarrhythmic and ideally given, with loading, before elective cardioversion. (A: Thromboembolic risk is high, with no increase in major bleeding on anticoagulants.) (B: Rate-controlling agents are poorly tolerated; sinus rhythm is preferable.) (C: TEE is unnecessary if the patient is adequately anticoagulated.) (E: AF ablation is complex with high recurrence; ablation is limited mainly to flutter without AF.) Source: Ch 0270, Treatment: Cardiac Amyloidosis"
+  },
+  {
+   "q": "A 70-year-old man with transthyretin cardiac amyloidosis has an ECG showing left bundle branch block and reports unexplained, nonpostural dizzy spells. What should be strongly considered?",
+   "options": [
+    "Prophylactic implantable cardioverter-defibrillator",
+    "Right ventricular pacing alone",
+    "Starting a beta blocker",
+    "Tilt-table testing",
+    "Cardiac pacing, preferably biventricular"
+   ],
+   "answer": 4,
+   "explain": "TTR amyloidosis carries a high risk of high-degree AV block, preceded by bifascicular block or LBBB; with unexplained nonpostural dizziness, pacing should be considered, generally biventricular. (A: Prophylactic ICDs are generally ineffective; reserved for resuscitated arrest or sustained VT.) (B: RV pacing worsens septal contraction in a small-cavity ventricle and may lower output.) (C: Beta blockers are often poorly tolerated and do not address AV block.) (D: The dizzy spells are nonpostural; the chapter directs consideration of pacing.) Source: Ch 0270, Treatment: Cardiac Amyloidosis"
+  },
+  {
+   "q": "A 78-year-old man has a strongly positive pyrophosphate scan but a monoclonal protein on immunofixation. What is the most appropriate next step?",
+   "options": [
+    "Hematology consultation and, if uncertainty remains, biopsy typed by mass spectrometry",
+    "Diagnose transthyretin amyloidosis and start tafamidis",
+    "Diagnose AL amyloidosis and start chemotherapy",
+    "Disregard the monoclonal protein because MGUS is always unrelated",
+    "Repeat the pyrophosphate scan in 6 months"
+   ],
+   "answer": 0,
+   "explain": "MGUS commonly coexists with TTR amyloidosis, so if AL remains possible despite a positive scan, consult hematology and, if still uncertain, biopsy with typing ideally by mass spectrometry. (B: An abnormal plasma cell test precludes a confident noninvasive TTR diagnosis.) (C: The monoclonal protein may be MGUS unrelated to the cardiomyopathy.) (D: Findings must be interpreted in context; AL is not excluded.) (E: Delay does not resolve the typing question.) Source: Ch 0270, Diagnosis"
+  },
+  {
+   "q": "A 76-year-old man has newly diagnosed wild-type transthyretin amyloid cardiomyopathy. Which therapy is aimed at slowing amyloid deposition by stabilizing the transthyretin tetramer?",
+   "options": [
+    "Daratumumab",
+    "Tafamidis",
+    "High-dose melphalan with autologous stem cell transplant",
+    "Bortezomib",
+    "Dexamethasone"
+   ],
+   "answer": 1,
+   "explain": "Tafamidis stabilizes the transthyretin tetramer and slows progression. (A: Daratumumab is part of AL therapy.) (C: Melphalan with stem cell transplant is used in some AL patients.) (D: Bortezomib is an AL agent.) (E: Dexamethasone is an AL regimen component.) Source: Ch 0270, Specific Therapy of Cardiac Amyloidosis: TTR Amyloidosis"
+  },
+  {
+   "q": "A 64-year-old woman with AL cardiac amyloidosis starts daratumumab, bortezomib, cyclophosphamide and dexamethasone. Two weeks later she has worsening edema. Which component most likely contributed?",
+   "options": [
+    "Daratumumab",
+    "Cyclophosphamide",
+    "Dexamethasone",
+    "Tafamidis",
+    "Torsemide"
+   ],
+   "answer": 2,
+   "explain": "Dexamethasone may aggravate sodium retention, requiring a higher diuretic dose and/or lower dexamethasone dose. (A: The other medications are generally well tolerated.) (B: Not linked to fluid retention in the chapter.) (D: Tafamidis is TTR therapy and not part of this regimen.) (E: Torsemide is a preferred loop diuretic that treats congestion.) Source: Ch 0270, Specific Therapy of Cardiac Amyloidosis: AL Amyloidosis"
+  },
+  {
+   "q": "A 73-year-old man has heart failure, a thick left ventricle and normal blood pressure history. His NT-proBNP is 1800 pg/mL despite mild symptoms, and high-sensitivity troponin is mildly elevated with normal coronary arteries. Which ECG finding would most support amyloidosis over hypertensive heart disease?",
+   "options": [
+    "Left ventricular hypertrophy by voltage criteria",
+    "Right ventricular hypertrophy",
+    "ST elevation in the anterior leads",
+    "Low QRS voltage",
+    "Delta waves"
+   ],
+   "answer": 3,
+   "explain": "ECG voltage may be abnormally low, particularly in AL; LVH on ECG is uncommon in amyloidosis but typical of hypertensive heart disease. (A: ECG LVH favors hypertensive heart disease (or HCM).) (B: Not described as an amyloid ECG feature.) (C: Mild troponin elevation may lead to a misdiagnosis of ischemic disease, but ST elevation is not an amyloid sign in the chapter.) (E: Delta waves are not discussed in the chapter.) Source: Ch 0270, Differential Diagnosis"
+  }
+ ]
+},
+{
  "id": "harrison-ch0272-aortic-stenosis",
  "name": "Aortic Stenosis (Harrison Ch 272)",
  "blurb": "Step 2 CK review of Harrison's 22e Chapter 272: Aortic Stenosis.",
@@ -61979,6 +62735,642 @@ const HARRISON_TOPICS = [
  ]
 },
 {
+ "id": "harrison-ch0276-mitral-valve-prolapse",
+ "name": "Mitral Valve Prolapse (Harrison Ch 276)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 276: Mitral Valve Prolapse.",
+ "chapter": "Cardiology",
+ "flashcards": [
+  {
+   "front": "Most common abnormality leading to primary MR and mitral valve repair surgery?",
+   "back": "Mitral valve prolapse (MVP)"
+  },
+  {
+   "front": "Typical valve pathology in MVP?",
+   "back": "Redundant leaflet tissue with myxomatous degeneration (increased glycosaminoglycans)"
+  },
+  {
+   "front": "Prevalence of isolated myxomatous MVP in the general population?",
+   "back": "2–3%"
+  },
+  {
+   "front": "Collagen abnormality implicated in MVP?",
+   "back": "Reduced type III collagen production (fragmented fibrils)"
+  },
+  {
+   "front": "Connective tissue disorders associated with MVP?",
+   "back": "Marfan syndrome, osteogenesis imperfecta, Ehlers-Danlos syndrome"
+  },
+  {
+   "front": "Skeletal features associated with MVP?",
+   "back": "High-arched palate, kyphosis, straight back syndrome, chest wall changes (milder than Marfan)"
+  },
+  {
+   "front": "Congenital lesion in which 20% have MVP?",
+   "back": "Ostium secundum atrial septal defect"
+  },
+  {
+   "front": "Which mitral leaflet is usually more affected in MVP?",
+   "back": "Posterior leaflet"
+  },
+  {
+   "front": "Mechanism of arrhythmogenic substrate in MVP?",
+   "back": "Papillary muscle stress → ischemia, infarction, replacement fibrosis (late gadolinium enhancement on CMR, no CAD)"
+  },
+  {
+   "front": "Typical demographic of MVP?",
+   "back": "Women aged 15–30; usually benign course"
+  },
+  {
+   "front": "Older MVP patient with severe MR needing surgery — typical profile?",
+   "back": "Man >50 with chordal rupture"
+  },
+  {
+   "front": "Inheritance pattern in familial MVP?",
+   "back": "Autosomal dominant with incomplete penetrance"
+  },
+  {
+   "front": "Most common cause of isolated severe MR requiring surgery in North America?",
+   "back": "MVP"
+  },
+  {
+   "front": "When does sudden death occur in MVP?",
+   "back": "Very rare; mostly with severe MR and depressed LV systolic function"
+  },
+  {
+   "front": "Features of the high-risk arrhythmic MVP phenotype?",
+   "back": "Inferior-apical T-wave abnormalities, high-density PVCs, mitral annular disjunction, papillary muscle fibrosis on CMR"
+  },
+  {
+   "front": "Mitral annular disjunction?",
+   "back": "Abnormal atrial displacement of the mitral leaflet hinge point"
+  },
+  {
+   "front": "Typical chest pain in MVP?",
+   "back": "Substernal, prolonged, not related to exertion; rarely angina-like"
+  },
+  {
+   "front": "Classic MVP auscultation?",
+   "back": "Mid-late nonejection systolic click (≥0.14 s after S1) then mid-late systolic murmur at the apex"
+  },
+  {
+   "front": "Radiation of murmur with posterior leaflet prolapse?",
+   "back": "Anterior jet → radiates to the base"
+  },
+  {
+   "front": "Radiation of murmur with anterior leaflet prolapse?",
+   "back": "Posterior jet → radiates to axilla and back"
+  },
+  {
+   "front": "Effect of standing or Valsalva strain on the MVP click-murmur?",
+   "back": "Earlier (less LV volume → more prolapse)"
+  },
+  {
+   "front": "Effect of squatting or isometric exercise on the MVP click-murmur?",
+   "back": "Delayed, moves away from S1, may disappear (more LV volume)"
+  },
+  {
+   "front": "ECG findings in MVP?",
+   "back": "Usually normal; may show biphasic/inverted T waves in II, III, aVF and premature beats"
+  },
+  {
+   "front": "Echocardiographic definition of MVP?",
+   "back": "Leaflet belly displaced ≥2 mm into the LA above the annular plane (parasternal long axis)"
+  },
+  {
+   "front": "Why is MR severity hard to quantify in MVP?",
+   "back": "The jet is usually eccentric"
+  },
+  {
+   "front": "When is TEE used in MVP?",
+   "back": "When more accurate anatomy is needed; routinely for intraoperative repair guidance"
+  },
+  {
+   "front": "Endocarditis prophylaxis in MVP?",
+   "back": "Only with a prior history of endocarditis"
+  },
+  {
+   "front": "Drug that may relieve chest pain and palpitations in MVP?",
+   "back": "Beta blockers"
+  },
+  {
+   "front": "Indications for surgery in MVP with severe primary MR?",
+   "back": "Symptoms; established/progressive LV systolic dysfunction; asymptomatic low-risk if ≥95% durable repair likely by expert"
+  },
+  {
+   "front": "Repair or replacement for MVP / flail leaflet?",
+   "back": "Repair preferred"
+  },
+  {
+   "front": "MVP anatomy that is easiest to repair?",
+   "back": "Isolated posterior leaflet prolapse (anterior, bileaflet, Barlow's need advanced skill)"
+  },
+  {
+   "front": "Who gets transcatheter edge-to-edge repair (TEER) for MVP?",
+   "back": "Symptomatic severe primary MR at prohibitive or high surgical risk"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 24-year-old woman has a mid-systolic click followed by a late systolic murmur at the apex. When she stands up from squatting, what happens to the click and murmur?",
+   "options": [
+    "They move later in systole and may disappear",
+    "They occur earlier in systole",
+    "They are unchanged, because the murmur does not depend on LV volume",
+    "The click disappears but the murmur becomes holosystolic and softer",
+    "They move into diastole"
+   ],
+   "answer": 1,
+   "explain": "Standing decreases LV volume (preload), which increases the tendency of the leaflet to prolapse, so the click and murmur occur earlier. (A: Delay and disappearance occur with squatting and isometric exercise, which increase LV volume.) (C: The click-murmur timing changes with LV volume.) (D: The chapter describes earlier timing, not loss of the click or a holosystolic murmur.) (E: The click and murmur are systolic events.) Source: Ch 0276, Auscultation"
+  },
+  {
+   "q": "A 29-year-old woman with mitral valve prolapse asks whether she needs antibiotics before dental work. She has mild MR and has never had endocarditis. What does the chapter recommend?",
+   "options": [
+    "Prophylaxis because she has MR",
+    "Prophylaxis because of leaflet thickening on echocardiography",
+    "Prophylaxis only if a click is heard without a murmur",
+    "No prophylaxis; it is indicated only after a prior episode of endocarditis",
+    "Prophylaxis until mitral valve repair is performed"
+   ],
+   "answer": 3,
+   "explain": "Infective endocarditis prophylaxis is indicated for patients with MVP who have a prior history of endocarditis. (A: MR raises endocarditis risk, but prophylaxis is reserved for prior endocarditis.) (B: Leaflet thickening is a risk for endocarditis, not an indication for prophylaxis.) (C: Click-murmur pattern is not a criterion for prophylaxis.) (E: Prophylaxis is not tied to awaiting repair.) Source: Ch 0276, Treatment"
+  },
+  {
+   "q": "On transthoracic echocardiography in the parasternal long-axis view, which finding defines mitral valve prolapse?",
+   "options": [
+    "Systolic displacement of the leaflet belly at least 2 mm into the left atrium above the annular plane",
+    "Diastolic doming of the anterior leaflet",
+    "Fused, thickened chordae with commissural fusion",
+    "Systolic anterior motion of the anterior leaflet",
+    "Any centrally directed MR jet"
+   ],
+   "answer": 0,
+   "explain": "A useful echocardiographic definition is systolic displacement of the belly of the leaflets by at least 2 mm into the LA superior to the annular plane in the parasternal long-axis view. (B: MVP is a systolic displacement into the atrium, not a diastolic finding.) (C: Chordae in MVP are focally thickened but not fused, as they are in rheumatic disease.) (D: The chapter defines MVP by leaflet displacement into the LA.) (E: MR jets in MVP are most often eccentric.) Source: Ch 0276, Laboratory Examination"
+  },
+  {
+   "q": "A 58-year-old man with known MVP has severe primary MR from a flail posterior leaflet. He now has exertional dyspnea. His surgical risk is low. What is the most appropriate management?",
+   "options": [
+    "Beta blocker and repeat echocardiography in 1 year",
+    "Transcatheter edge-to-edge repair",
+    "Mitral valve replacement in preference to repair",
+    "Transcatheter mitral valve replacement",
+    "Surgical mitral valve repair"
+   ],
+   "answer": 4,
+   "explain": "Symptomatic severe MR from MVP is an indication for mitral valve repair, and repair is preferred over replacement for MVP or flail leaflet. Isolated posterior leaflet prolapse is usually straightforward to repair. (A: Beta blockers treat chest pain and palpitations; symptomatic severe MR needs surgery.) (B: TEER is for symptomatic patients at prohibitive or high surgical risk.) (C: Repair is preferred over replacement.) (D: Transcatheter replacement devices are investigational and not approved in the US.) Source: Ch 0276, Treatment"
+  },
+  {
+   "q": "A 40-year-old woman with MVP has frequent palpitations. Her ECG shows inferior-apical T-wave inversions and high-density PVCs at rest. Echocardiography shows atrial displacement of the mitral leaflet hinge point. Which additional finding completes this higher-risk arrhythmic phenotype?",
+   "options": [
+    "Commissural fusion of the mitral valve",
+    "Diastolic flow reversal in the descending aorta",
+    "Papillary muscle fibrosis (late gadolinium enhancement) on cardiac MRI",
+    "Coronary artery disease on angiography",
+    "Pericardial effusion"
+   ],
+   "answer": 2,
+   "explain": "The high-risk subset has inferior-apical T-wave abnormalities, high-density PVCs at rest, mitral annular disjunction and papillary muscle fibrosis on cardiac MRI. (A: Commissural fusion is not part of MVP; fused chordae suggest rheumatic disease.) (B: The chapter does not include this in the arrhythmic MVP phenotype.) (D: The papillary muscle fibrosis in MVP occurs in the absence of coronary artery disease.) (E: Pericardial effusion is not part of the described phenotype.) Source: Ch 0276, Clinical Features"
+  },
+  {
+   "q": "In a patient with MVP, the murmur of MR radiates prominently to the base of the heart. Which leaflet is most likely prolapsing?",
+   "options": [
+    "Posterior leaflet, with an anteriorly directed jet",
+    "Anterior leaflet, with a posteriorly directed jet",
+    "Anterior leaflet, with an anteriorly directed jet",
+    "Posterior leaflet, with a posteriorly directed jet",
+    "Neither; radiation does not depend on the involved leaflet"
+   ],
+   "answer": 0,
+   "explain": "With posterior leaflet prolapse, the MR jet is directed anteriorly and the murmur radiates to the base. (B: Anterior leaflet prolapse gives a posterior jet radiating to the axilla and back.) (C: Anterior leaflet prolapse produces a posteriorly directed jet.) (D: Posterior leaflet prolapse produces an anteriorly directed jet.) (E: The chapter states radiation depends on the involved leaflet.) Source: Ch 0276, Auscultation"
+  },
+  {
+   "q": "A 35-year-old man with a congenital heart lesion is found on echocardiography to also have mitral valve prolapse. Per the chapter, MVP occurs in about 20% of patients with which congenital lesion?",
+   "options": [
+    "Bicuspid aortic valve",
+    "Coarctation of the aorta",
+    "Patent ductus arteriosus",
+    "Ostium secundum atrial septal defect",
+    "Ventricular septal defect"
+   ],
+   "answer": 3,
+   "explain": "MVP occurs in 20% of patients with ostium secundum atrial septal defect. (A: The chapter gives no MVP association with bicuspid aortic valve.) (B: The chapter gives no MVP association with coarctation.) (C: The chapter gives no MVP association with patent ductus arteriosus.) (E: The chapter gives no MVP association with VSD.) Source: Ch 0276, Mitral Valve Prolapse"
+  },
+  {
+   "q": "An 82-year-old woman with MVP has severe symptomatic primary MR. Her heart team judges her to be at prohibitive surgical risk. Which option does the chapter support?",
+   "options": [
+    "Transcatheter mitral valve replacement, as standard therapy",
+    "Transcatheter edge-to-edge repair",
+    "Mitral valve replacement through sternotomy",
+    "Observation, because no option exists for prohibitive-risk patients",
+    "Endocarditis prophylaxis alone"
+   ],
+   "answer": 1,
+   "explain": "TEER can be considered for symptomatic patients at prohibitive or high surgical risk with severe primary MR due to MVP. MR is usually reduced, not eliminated, but symptoms and LV indices can improve. (A: Transcatheter replacement remains investigational and is not approved in the US.) (C: Surgery is not appropriate at prohibitive surgical risk.) (D: TEER is available for prohibitive-risk patients.) (E: Prophylaxis is only for prior endocarditis and does not treat MR.) Source: Ch 0276, Treatment"
+  },
+  {
+   "q": "A 27-year-old woman with MVP has recurrent substernal chest pain lasting hours. It is not related to exertion, and her ECG shows biphasic T waves in leads II, III and aVF. Which drug does the chapter say can sometimes relieve chest pain and palpitations in MVP?",
+   "options": [
+    "Digoxin",
+    "Warfarin",
+    "Prophylactic antibiotics",
+    "Diuretics",
+    "Beta blockers"
+   ],
+   "answer": 4,
+   "explain": "Beta blockers sometimes relieve chest pain and control palpitations in MVP. (A: Digoxin is not mentioned in MVP management.) (B: Anticoagulation is considered for AF using CHA2DS2-VASc, not for chest pain.) (C: Antibiotic prophylaxis is for prior endocarditis only.) (D: Diuretics are not part of the chapter's MVP treatment.) Source: Ch 0276, Treatment"
+  },
+  {
+   "q": "A 30-year-old woman with known MVP and only mild MR asks about her long-term outlook. Which statement best reflects the chapter?",
+   "options": [
+    "Most patients develop severe MR requiring surgery by age 50",
+    "Sudden death is a common complication, even with mild MR",
+    "Most patients remain asymptomatic throughout life",
+    "The posterior leaflet is rarely involved",
+    "MVP is more common in men than in women at this age"
+   ],
+   "answer": 2,
+   "explain": "Most patients with MVP are asymptomatic and remain so for their entire lives; the course is most often benign. (A: Severe MR needing surgery affects a subset, often older men with chordal rupture.) (B: Sudden death is very rare, mostly with severe MR and depressed LV function.) (D: The posterior leaflet is usually more affected than the anterior.) (E: MVP is more common in women.) Source: Ch 0276, Clinical Features"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0280-congenital-heart-disease-in-the-adult",
+ "name": "Congenital Heart Disease in the Adult (Harrison Ch 280)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 280: Congenital Heart Disease in the Adult.",
+ "chapter": "Cardiology",
+ "flashcards": [
+  {
+   "front": "Follow-up recommended for adults with congenital heart disease?",
+   "back": "Lifelong follow-up with, or coordinated by, adult CHD (ACHD) specialists; care in ACHD centers is associated with improved survival"
+  },
+  {
+   "front": "Heart failure stage of nearly all adults with CHD?",
+   "back": "Stage A (harboring risk) or greater"
+  },
+  {
+   "front": "Before noncardiac surgery in an adult with CHD?",
+   "back": "Comprehensive multispecialty assessment and care-strategy review (limited reserve, subclinical organ dysfunction missed by standard labs)"
+  },
+  {
+   "front": "Teratogenic cardiac drugs to stop before pregnancy in CHD?",
+   "back": "ACE inhibitors, ARBs, direct oral anticoagulants, endothelin receptor blockers"
+  },
+  {
+   "front": "Fetal echocardiogram timing for a mother with CHD?",
+   "back": "18–22 weeks of gestation"
+  },
+  {
+   "front": "Factor most closely linked to maternal and fetal outcome in CHD pregnancy?",
+   "back": "Functional capacity"
+  },
+  {
+   "front": "mWHO class IV (pregnancy extremely high risk) examples?",
+   "back": "PAH; EF <30% or NYHA III–IV; peripartum CM with any residual LV impairment; severe MS; severe symptomatic AS; systemic RV with moderate/severe dysfunction; severe aortic dilation; vascular Ehlers-Danlos; severe (re)coarctation; Fontan with any complication"
+  },
+  {
+   "front": "mWHO class of repaired tetralogy of Fallot and of unoperated ASD/VSD?",
+   "back": "mWHO II (small increase in maternal mortality or moderate morbidity)"
+  },
+  {
+   "front": "mWHO class of a mechanical valve or an uncomplicated Fontan?",
+   "back": "mWHO III (significantly increased maternal mortality or severe morbidity)"
+  },
+  {
+   "front": "Trisomy 21: CHD frequency and typical lesion?",
+   "back": "50% have CHD, most commonly AV canal defects"
+  },
+  {
+   "front": "Conotruncal defect with right aortic arch or aberrant subclavian — suspect?",
+   "back": "22q11 deletion (DiGeorge); screen for untreated psychiatric/cognitive disorders"
+  },
+  {
+   "front": "Noonan syndrome cardiac lesion and gene?",
+   "back": "Dysplastic pulmonary valve; PTPN11"
+  },
+  {
+   "front": "Williams syndrome (7q11.23) features?",
+   "back": "Supravalvar aortic stenosis, diffuse arteriopathy, 'cocktail-like' personality, hypercalcemia"
+  },
+  {
+   "front": "Classic exam and ECG findings of an ASD?",
+   "back": "Wide, fixed splitting of S2; incomplete RBBB"
+  },
+  {
+   "front": "Why does an ASD shunt increase with age?",
+   "back": "Diabetes, hypertension and atherosclerosis reduce left-sided compliance, increasing left-to-right flow"
+  },
+  {
+   "front": "Indication for ASD closure?",
+   "back": "ASD with right heart dilation (no other cause), particularly if symptomatic"
+  },
+  {
+   "front": "Pulmonary vascular disease frequency in unrepaired ASD?",
+   "back": "Up to 10% (Eisenmenger syndrome is rare)"
+  },
+  {
+   "front": "Most common ASD type and usual closure?",
+   "back": "Secundum (fossa ovalis); often percutaneous occluder device"
+  },
+  {
+   "front": "Features making percutaneous secundum ASD closure less favorable?",
+   "back": "Large defect, inadequate tissue rims, associated anomalous pulmonary veins"
+  },
+  {
+   "front": "PFO vs secundum ASD?",
+   "back": "PFO = patent flap valve of fossa ovalis, up to 25% of adults, no right heart dilation; secundum ASD = true septal deficiency"
+  },
+  {
+   "front": "Primum ASD associated valve lesion?",
+   "back": "Abnormal AV valves, most commonly a cleft mitral valve"
+  },
+  {
+   "front": "ASD types that require surgical closure?",
+   "back": "Primum, sinus venosus and coronary sinus defects"
+  },
+  {
+   "front": "Right upper pulmonary vein draining to the SVC — check for?",
+   "back": "Associated sinus venosus defect"
+  },
+  {
+   "front": "Shunt level causing right vs left heart dilation?",
+   "back": "Proximal to tricuspid valve (ASD, PAPVR) → right; below it (VSD, PDA) → left"
+  },
+  {
+   "front": "Ebstein anomaly mechanism?",
+   "back": "Failed delamination of tricuspid leaflets; apical displacement, atrialized RV, sail-like anterior leaflet, usually regurgitant"
+  },
+  {
+   "front": "Ebstein anomaly: cause of cyanosis and ECG association?",
+   "back": "Right-to-left shunt across a PFO/ASD as RA pressure rises; WPW preexcitation in up to 20%"
+  },
+  {
+   "front": "Ebstein auscultatory 'sail sign'?",
+   "back": "Split S1 with a snapping second component (redundant anterior leaflet)"
+  },
+  {
+   "front": "Why are VSDs only ~10% of adult CHD despite being most common at birth?",
+   "back": "Small VSDs often close spontaneously in early life"
+  },
+  {
+   "front": "Most common VSD location?",
+   "back": "Membranous (perimembranous) septum"
+  },
+  {
+   "front": "Subpulmonary (conal) VSD complication?",
+   "back": "Right coronary cusp prolapse with aortic insufficiency"
+  },
+  {
+   "front": "Prognosis of a small VSD without ventricular dilation or pulmonary hypertension?",
+   "back": "Generally excellent"
+  },
+  {
+   "front": "Classic PDA murmur?",
+   "back": "Continuous murmur below the left clavicle, extending from systole past S2 into diastole"
+  },
+  {
+   "front": "Four features of tetralogy of Fallot and the underlying defect?",
+   "back": "RVOT obstruction, VSD, RV hypertrophy, overriding aorta; from anterior deviation of the conal septum"
+  },
+  {
+   "front": "Most common cyanotic CHD?",
+   "back": "Tetralogy of Fallot"
+  },
+  {
+   "front": "Coronary anomaly in TOF?",
+   "back": "Up to 10%; most commonly LAD from the right coronary cusp (may require RV-PA conduit)"
+  },
+  {
+   "front": "Most common lesion after TOF repair and imaging for surveillance?",
+   "back": "Pulmonary regurgitation with RV dilation; cardiac MRI"
+  },
+  {
+   "front": "Most common reintervention in repaired TOF?",
+   "back": "Pulmonary valve replacement (surgical or increasingly percutaneous)"
+  },
+  {
+   "front": "ECG marker of VT and sudden death risk in repaired TOF?",
+   "back": "QRS duration ≥180 ms"
+  },
+  {
+   "front": "LV dysfunction in repaired TOF?",
+   "back": "At least 20%; more with late repair, prior palliative shunts, RV dysfunction"
+  },
+  {
+   "front": "D-loop TGA physiology?",
+   "back": "Aorta from RV, PA from LV (VA discordance); parallel circulations, intense cyanosis at birth"
+  },
+  {
+   "front": "Main late problem after atrial switch (Mustard/Senning)?",
+   "back": "Systemic RV dysfunction (no proven medical therapy); also sinus node dysfunction, atrial arrhythmias, TR, baffle leak/obstruction"
+  },
+  {
+   "front": "Late sequelae of the arterial switch operation?",
+   "back": "Branch PA stenosis, neo-aortic root dilation and regurgitation, coronary artery stenosis, anastomotic stenosis, LV dysfunction"
+  },
+  {
+   "front": "Rastelli procedure?",
+   "back": "For D-TGA + VSD + PS: LV routed to aorta through the VSD plus RV-PA conduit (systemic LV)"
+  },
+  {
+   "front": "Congenitally corrected (L-loop) TGA?",
+   "back": "AV + VA discordance: normal saturation but systemic RV; complete heart block in up to 30%; late HF, TR or conduction disease"
+  },
+  {
+   "front": "Coarctation exam findings?",
+   "back": "Lower and delayed leg pulses/BP vs arms; continuous scapular murmur from collaterals"
+  },
+  {
+   "front": "Most common lesion associated with coarctation?",
+   "back": "Bicuspid aortic valve"
+  },
+  {
+   "front": "Woman with coarctation, short stature, webbed neck, lymphedema, amenorrhea?",
+   "back": "Turner syndrome (greater risk from the same anatomy)"
+  },
+  {
+   "front": "Risks persisting after coarctation repair?",
+   "back": "Hypertension, premature atherosclerosis, LV failure, aortic aneurysm/dissection, recoarctation"
+  },
+  {
+   "front": "Fontan circulation and adult comorbidities?",
+   "back": "Passive caval flow to PAs, no subpulmonary pump; atrial arrhythmias, HF, renal and hepatic dysfunction, venous/arterial thrombosis"
+  },
+  {
+   "front": "Eisenmenger syndrome management essentials?",
+   "back": "Hydration; treat anemia/iron deficiency; phlebotomy only if symptomatic (never routine); avoid estrogen contraception; pregnancy contraindicated; pulmonary vasodilators (bosentan, sildenafil)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 45-year-old woman has progressive exertional dyspnea. Examination shows wide, fixed splitting of S2, and the ECG shows incomplete right bundle branch block. Echocardiography shows a secundum atrial septal defect with left-to-right flow, adequate tissue rims, normal pulmonary venous drainage and a dilated right atrium and ventricle with no other cause. What is the most appropriate management?",
+   "options": [
+    "Offer ASD closure with a percutaneous occluder device",
+    "Reassure her that the defect needs no further follow-up",
+    "Perform phlebotomy to lower the hematocrit",
+    "Start bosentan",
+    "Refer for surgical closure, because every ASD requires surgery"
+   ],
+   "answer": 0,
+   "explain": "An ASD with right heart dilation (no other cause), particularly with symptoms, should be offered closure. Secundum ASDs can often be closed percutaneously with occluder devices; large defects, inadequate rims and anomalous pulmonary veins make that less favorable, and none applies here. (B: Right heart dilation from an unrepaired ASD is a risk for right heart failure, atrial arrhythmias and PAH.) (C: Phlebotomy is discussed only for symptomatic hyperviscosity in Eisenmenger syndrome. This patient has a left-to-right shunt.) (D: Selective pulmonary vasodilators such as bosentan are described for Eisenmenger syndrome, not an uncomplicated ASD.) (E: Surgical closure is required for primum, sinus venosus and coronary sinus defects; secundum defects can often be closed percutaneously.) Source: Ch 0280, Atrial Septal Defect"
+  },
+  {
+   "q": "A 40-year-old man has right heart dilation. Transesophageal echocardiography shows a defect at the junction of the superior vena cava and right atrium, with the right upper pulmonary vein draining anomalously. The interatrial septum at the fossa ovalis is intact. Which diagnosis and management are correct?",
+   "options": [
+    "Secundum ASD; percutaneous device closure",
+    "Sinus venosus defect; surgical repair",
+    "Patent foramen ovale; no intervention needed",
+    "Primum ASD; percutaneous device closure",
+    "Coronary sinus septal defect; observation"
+   ],
+   "answer": 1,
+   "explain": "A sinus venosus defect is not a defect of the atrial septum itself, but one between the SVC-atrial junction and the right upper pulmonary vein(s). Surgical closure is required. (A: A secundum ASD is a deficiency at the fossa ovalis, which is intact here.) (C: A PFO is a patent flap valve of the fossa ovalis and is not associated with right heart dilation.) (D: A primum ASD involves the AV-canal portion of the septum and requires surgical closure.) (E: A coronary sinus defect is an opening between the coronary sinus and the left atrium, and it also requires surgical closure.) Source: Ch 0280, Atrial Septal Defect"
+  },
+  {
+   "q": "A 28-year-old woman has increasing cyanosis and palpitations. Examination shows a split S1 whose second component has a snapping quality. The ECG shows right atrial and ventricular enlargement and ventricular preexcitation. Echocardiography shows a patent foramen ovale with right-to-left flow. Which lesion is most likely?",
+   "options": [
+    "Tetralogy of Fallot",
+    "Secundum atrial septal defect",
+    "Ebstein anomaly",
+    "Coarctation of the aorta",
+    "Congenitally corrected (L-loop) transposition of the great arteries"
+   ],
+   "answer": 2,
+   "explain": "Ebstein anomaly can cause a split S1 with a snapping second component (the sail sign), RA and RV enlargement on ECG, and WPW preexcitation in up to 20%. A PFO is frequent, and rising RA pressure produces a right-to-left shunt and cyanosis. (A: TOF is the most common cyanotic CHD, but the chapter does not describe the sail sign or preexcitation in it. Its defining features are RVOT obstruction, VSD, RV hypertrophy and an overriding aorta.) (B: An ASD is predominantly a left-to-right shunt with fixed splitting of S2 and incomplete RBBB.) (D: Coarctation presents with reduced, delayed leg pulses and hypertension.) (E: Congenitally corrected TGA gives normal arterial oxygen saturation and is associated with complete heart block.) Source: Ch 0280, Ebstein Anomaly"
+  },
+  {
+   "q": "A 32-year-old man had tetralogy of Fallot repaired in infancy with a transannular patch. Cardiac MRI now shows severe pulmonary regurgitation with progressive right ventricular dilation. What is the most common reintervention in patients like him?",
+   "options": [
+    "Closure of a residual ventricular septal defect",
+    "Arterial switch operation",
+    "Fontan procedure",
+    "Pulmonary valve replacement",
+    "Rastelli procedure"
+   ],
+   "answer": 3,
+   "explain": "Pulmonary regurgitation with RV dilation is common after TOF repair, and pulmonary valve replacement (surgical or, increasingly, percutaneous) is the most common reintervention. (A: Residual VSD closure is a possible intervention after TOF repair, but not the most common one.) (B: The arterial switch is the operation for D-loop TGA.) (C: The Fontan is the final palliation for single-ventricle physiology.) (E: The Rastelli procedure is for D-loop TGA with VSD and pulmonary stenosis.) Source: Ch 0280, Tetralogy of Fallot"
+  },
+  {
+   "q": "A 36-year-old woman with repaired tetralogy of Fallot comes for routine surveillance. Which resting ECG finding has been associated with increased risk of ventricular tachycardia and sudden death in this population?",
+   "options": [
+    "Incomplete right bundle branch block",
+    "Ventricular preexcitation",
+    "Complete heart block",
+    "Right atrial and right ventricular enlargement",
+    "QRS duration of 180 ms or more"
+   ],
+   "answer": 4,
+   "explain": "In repaired TOF, a resting QRS duration of 180 ms or more has been associated with increased risk of VT and sudden death. (A: Incomplete RBBB is the typical ECG finding of an ASD.) (B: Ventricular preexcitation is associated with Ebstein anomaly.) (C: Complete heart block is the conduction problem linked to congenitally corrected TGA.) (D: RA and RV enlargement is the typical ECG of Ebstein anomaly and is not the marker cited for VT risk in TOF.) Source: Ch 0280, Tetralogy of Fallot"
+  },
+  {
+   "q": "A 47-year-old man with D-loop transposition of the great arteries had a Mustard atrial switch as a child. He now has worsening exertional dyspnea. Which long-term complication of his operation is the most worrisome?",
+   "options": [
+    "Systemic right ventricular dysfunction",
+    "Neo-aortic root dilation",
+    "Coronary artery stenosis at the translocated origins",
+    "RV-to-PA conduit obstruction",
+    "Branch pulmonary artery stenosis"
+   ],
+   "answer": 0,
+   "explain": "The atrial switch leaves a systemic RV, and the most worrisome long-term complication is systemic RV dysfunction. No medical therapy has been shown to be effective for it. (B: Neo-aortic root dilation is a sequela of the arterial switch.) (C: Coronary artery stenosis follows the coronary translocation of the arterial switch.) (D: RV-PA conduit obstruction is a sequela of the Rastelli procedure.) (E: Branch PA stenosis is a sequela of the arterial switch.) Source: Ch 0280, Transposition of the Great Arteries"
+  },
+  {
+   "q": "A 52-year-old man with no prior cardiac history has new heart failure, significant tricuspid regurgitation and complete heart block. Arterial oxygen saturation is normal. Imaging shows the right atrium draining to a morphologic left ventricle that gives rise to the pulmonary artery, and the left atrium draining to a morphologic right ventricle that gives rise to the aorta. What is the diagnosis?",
+   "options": [
+    "D-loop transposition of the great arteries",
+    "Congenitally corrected (L-loop) transposition of the great arteries",
+    "Ebstein anomaly",
+    "Tetralogy of Fallot",
+    "Coarctation of the aorta"
+   ],
+   "answer": 1,
+   "explain": "L-loop TGA has AV and ventriculoarterial discordance, so saturation is normal but the RV is systemic. Complete heart block occurs in up to 30%, and patients without associated defects may present late with heart failure, TR or new conduction disease. (A: D-loop TGA has AV concordance, causes intense cyanosis shortly after birth and is not compatible with long-term survival without surgery.) (C: Ebstein anomaly is a tricuspid leaflet malformation without great-artery discordance.) (D: TOF is a cyanotic lesion with RVOT obstruction, VSD and overriding aorta.) (E: Coarctation is an aortic obstruction with reduced, delayed leg pulses.) Source: Ch 0280, Transposition of the Great Arteries"
+  },
+  {
+   "q": "A 22-year-old man has hypertension. His femoral pulses are weaker than, and delayed relative to, his radial pulses, and there is a continuous murmur over the scapula. Which associated lesion is most commonly found with this condition?",
+   "options": [
+    "Supravalvar aortic stenosis",
+    "Dysplastic pulmonary valve",
+    "Bicuspid aortic valve",
+    "Cleft mitral valve",
+    "Anomalous left anterior descending artery from the right coronary cusp"
+   ],
+   "answer": 2,
+   "explain": "The findings indicate coarctation of the aorta. A bicuspid aortic valve, typically with right-left commissural fusion, is the most common associated lesion. (A: Supravalvar aortic stenosis is characteristic of Williams syndrome.) (B: A dysplastic pulmonary valve is characteristic of Noonan syndrome.) (D: A cleft mitral valve accompanies primum ASD.) (E: An anomalous LAD from the right coronary cusp is the coronary anomaly of TOF.) Source: Ch 0280, Coarctation of the Aorta"
+  },
+  {
+   "q": "A 32-year-old woman has Eisenmenger syndrome from an unrepaired ventricular septal defect. She is asymptomatic, and her hematocrit is elevated but appropriate for her degree of cyanosis. Which recommendation is appropriate?",
+   "options": [
+    "Begin routine phlebotomy to normalize the hematocrit",
+    "Withhold iron even if she becomes iron deficient",
+    "Use an estrogen-containing contraceptive",
+    "Maintain adequate hydration and avoid routine phlebotomy",
+    "Plan a pregnancy, because survival in Eisenmenger syndrome exceeds that in other PAH"
+   ],
+   "answer": 3,
+   "explain": "Recommendations in Eisenmenger syndrome include sustaining adequate hydration. Routine phlebotomy in an asymptomatic adult is contraindicated. (A: Phlebotomy with isovolumic replacement is reserved, on occasion, for symptomatic patients whose hematocrit is above what fits their cyanosis.) (B: Optimizing iron stores improves quality of life and functional performance in iron-deficient adults with ES.) (C: Estrogen should be avoided because it may be thrombogenic.) (E: Although survival is generally longer than in other forms of PAH, pregnancy is contraindicated because of high maternal mortality.) Source: Ch 0280, Eisenmenger Syndrome"
+  },
+  {
+   "q": "A 29-year-old woman with repaired coarctation of the aorta takes an ACE inhibitor for hypertension. She is otherwise well and is planning a pregnancy. Which preconception step is most appropriate?",
+   "options": [
+    "Stop the ACE inhibitor and switch to an alternative before conception",
+    "Continue the ACE inhibitor until the end of the first trimester",
+    "Advise that pregnancy is contraindicated because of her coarctation",
+    "Counsel her on maternal risk only, because offspring risk is negligible",
+    "Order a fetal echocardiogram only if she develops symptoms"
+   ],
+   "answer": 0,
+   "explain": "ACE inhibitors are teratogenic and contraindicated in pregnancy, so they should be discontinued and an alternative considered before conception. (B: ACE inhibitors should be stopped before conception, not continued into pregnancy.) (C: Repaired coarctation is mWHO II–III. Only severe (re)coarctation is mWHO IV.) (D: Both men and women with CHD should be counseled about the risk of CHD in their offspring.) (E: A fetal echocardiogram at 18–22 weeks is advised for all patients with CHD.) Source: Ch 0280, Special Considerations for the ACHD Patient (Pregnancy; Table 280-1)"
+  },
+  {
+   "q": "Under the modified WHO classification, which woman considering pregnancy falls into the extremely high-risk class (mWHO IV)?",
+   "options": [
+    "Repaired tetralogy of Fallot without complications",
+    "Pulmonary arterial hypertension",
+    "Unoperated small atrial septal defect",
+    "Mechanical heart valve",
+    "Small patent ductus arteriosus"
+   ],
+   "answer": 1,
+   "explain": "Pulmonary arterial hypertension is mWHO IV, with extremely high risk of maternal mortality or severe morbidity. (A: Repaired TOF is mWHO II.) (C: An unoperated ASD is mWHO II.) (D: A mechanical valve is mWHO III.) (E: A small PDA is mWHO I.) Source: Ch 0280, Table 280-1"
+  },
+  {
+   "q": "A 30-year-old man had tetralogy of Fallot repaired in childhood. Echocardiography shows a right aortic arch. He has learning difficulties and untreated anxiety, and he has never had genetic testing. Which test is most appropriate?",
+   "options": [
+    "Karyotype for trisomy 21",
+    "PTPN11 gene testing",
+    "Testing for a 22q11 deletion",
+    "Testing for a 7q11.23 deletion",
+    "Karyotype for Turner syndrome"
+   ],
+   "answer": 2,
+   "explain": "Conotruncal defects such as TOF are associated with 22q11 deletion (DiGeorge), and a right aortic arch is an echocardiographic clue. Many adults have never been tested, and untreated psychiatric and cognitive disorders may be present. (A: Trisomy 21 is most commonly associated with AV canal defects.) (B: PTPN11 is the gene most associated with Noonan syndrome, which features a dysplastic pulmonary valve.) (D: A 7q11.23 deletion (Williams) features supravalvar aortic stenosis and hypercalcemia.) (E: Turner syndrome is considered with coarctation in women with short stature, webbed neck and amenorrhea, and this patient is a man.) Source: Ch 0280, Genetic Considerations"
+  },
+  {
+   "q": "A 26-year-old man with a known ventricular septal defect has a new diastolic murmur. Echocardiography shows prolapse of the right coronary cusp with aortic insufficiency. Which VSD type is most likely?",
+   "options": [
+    "Muscular",
+    "AV canal (inlet)",
+    "Membranous (perimembranous)",
+    "Subpulmonary (conal)",
+    "Gerbode defect (LV-to-RA shunt)"
+   ],
+   "answer": 3,
+   "explain": "Subpulmonary (conal) VSDs are commonly associated with prolapse of the right coronary cusp and aortic insufficiency. (A: Muscular VSDs that persist into adulthood are often restrictive, with no significant hemodynamic consequence.) (B: AV canal (inlet) defects are associated with abnormalities of the AV valve leaflets.) (C: The membranous septum is the most common VSD location, but the chapter does not link it to cusp prolapse.) (E: A Gerbode defect is an LV-to-RA shunt listed among causes of right heart dilation.) Source: Ch 0280, Ventricular Septal Defects"
+  },
+  {
+   "q": "A 26-year-old man with tricuspid atresia had an extracardiac Fontan operation. Which statement correctly describes his circulation?",
+   "options": [
+    "Left atrial pressure exceeds right atrial pressure, driving flow through the lungs",
+    "A subpulmonary right ventricle pumps systemic venous blood into the pulmonary arteries",
+    "The single ventricle pumps deoxygenated blood to the lungs",
+    "Systemic and pulmonary venous blood mix freely within the single ventricle",
+    "Systemic venous blood flows passively to the pulmonary arteries, with right atrial pressure exceeding left atrial pressure"
+   ],
+   "answer": 4,
+   "explain": "In the Fontan circulation, caval blood reaches the PAs without a pumping chamber, so by definition RA pressure exceeds LA pressure, permitting flow through the lungs. (A: This reverses the relationship. LA pressure exceeding RA pressure is the normal biventricular state, in which the RV generates the pressure.) (B: The Fontan bypasses any pumping chamber on the pulmonary side.) (C: The single ventricle pumps pulmonary venous (oxygenated) blood to the aorta.) (D: The Fontan nearly completely separates the pulmonary and systemic circulations.) Source: Ch 0280, Single Ventricle"
+  }
+ ]
+},
+{
  "id": "harrison-ch0281-pericardial-disease",
  "name": "Pericardial Disease (Harrison Ch 281)",
  "blurb": "Step 2 CK review of Harrison's 22e Chapter 281: Pericardial Disease.",
@@ -62285,6 +63677,272 @@ const HARRISON_TOPICS = [
    ],
    "answer": 3,
    "explain": "In effusive-constrictive pericarditis, physiology changes from tamponade to constriction after pericardiocentesis. Intrapericardial and central venous pressures fall but not to normal. Treatment is wide excision of the visceral and parietal pericardium. (A: Drainage was effective.) (B: The context is pericardial.) (C: Nothing suggests infarction.) (E: Persistently raised pressure isn't normal.) Source: Ch 0281, Subacute Effusive-Constrictive Pericarditis"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0283-cardiac-trauma",
+ "name": "Cardiac Trauma (Harrison Ch 283)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 283: Cardiac Trauma.",
+ "chapter": "Cardiology",
+ "flashcards": [
+  {
+   "front": "Most common cause of blunt cardiac injury (BCI)?",
+   "back": "Motor vehicle accidents (rapid deceleration or chest impact)"
+  },
+  {
+   "front": "Can BCI occur without external signs of chest trauma?",
+   "back": "Yes: rapid deceleration can cause significant cardiac injury with no external chest signs"
+  },
+  {
+   "front": "Do sternal or rib fractures predict BCI?",
+   "back": "No proven association; significant cardiac injury can occur with a normal chest wall"
+  },
+  {
+   "front": "ECG findings after blunt cardiac injury (Table 283-1)?",
+   "back": "Sinus tachycardia, RBBB, heart block, ST-T changes, atrial and ventricular arrhythmias"
+  },
+  {
+   "front": "Which patients with chest trauma need an ECG?",
+   "back": "All of them"
+  },
+  {
+   "front": "Most specific cardiac biomarker after chest trauma?",
+   "back": "Troponin I or T"
+  },
+  {
+   "front": "Why is CK-MB unreliable for diagnosing BCI?",
+   "back": "Falsely raised by massive skeletal muscle injury (raised in ~20% after blunt chest trauma)"
+  },
+  {
+   "front": "What essentially excludes BCI?",
+   "back": "Normal ECG plus normal troponin at 6–8 h after chest trauma"
+  },
+  {
+   "front": "Most useful test for structural sequelae of BCI?",
+   "back": "Echocardiography (TTE in all suspected BCI; TEE if TTE images inadequate)"
+  },
+  {
+   "front": "Most common sites of wall motion abnormality or hematoma in BCI?",
+   "back": "RV free wall, LV apex, interventricular septum"
+  },
+  {
+   "front": "Coronary artery most often injured in BCI, and its presentation?",
+   "back": "LAD; usually presents as STEMI"
+  },
+  {
+   "front": "Traumatic valve rupture presentation?",
+   "back": "Loud new murmur, sometimes with rapidly progressive heart failure (acute regurgitation)"
+  },
+  {
+   "front": "Most serious consequence of blunt cardiac injury?",
+   "back": "Myocardial rupture: free wall (hemopericardium, tamponade) or septal (intracardiac shunt)"
+  },
+  {
+   "front": "Pericarditis or effusion weeks to months after blunt chest trauma?",
+   "back": "Post-cardiac injury syndrome (resembles postpericardiotomy syndrome)"
+  },
+  {
+   "front": "Commotio cordis?",
+   "back": "VF after a blunt, often innocent chest blow with no structural damage; adolescents in sports"
+  },
+  {
+   "front": "Commotio cordis timing of impact?",
+   "back": "Vulnerable phase of repolarization, just before the T-wave peak"
+  },
+  {
+   "front": "What determines survival in commotio cordis?",
+   "back": "Prompt defibrillation"
+  },
+  {
+   "front": "Cardiomyopathy after sudden emotional or physical trauma without direct cardiac injury?",
+   "back": "Takotsubo (apical ballooning) syndrome: transient, catecholamine-mediated"
+  },
+  {
+   "front": "Most common vascular deceleration injury and its sites?",
+   "back": "Aortic rupture/transection: just above the aortic valve or at the ligamentum arteriosum"
+  },
+  {
+   "front": "Signs of traumatic aortic rupture?",
+   "back": "Higher BP and pulse in arms than legs; mediastinal widening on chest x-ray"
+  },
+  {
+   "front": "Late finding after an aortic rupture contained by the adventitia?",
+   "back": "Pseudoaneurysm found months or years later"
+  },
+  {
+   "front": "BCI disposition: stable, normal ECG, normal serial troponins?",
+   "back": "Low risk; usually no admission for cardiac reasons"
+  },
+  {
+   "front": "BCI disposition: abnormal ECG and/or raised troponin, normal echo?",
+   "back": "24–48 h telemetry; no other specific treatment unless arrhythmias develop"
+  },
+  {
+   "front": "BCI with acute valvular insufficiency or myocardial rupture?",
+   "back": "Urgent operative correction"
+  },
+  {
+   "front": "Survival: gunshot vs. stab wounds of the heart?",
+   "back": "~20% vs. up to 65% (gunshots more often multichamber)"
+  },
+  {
+   "front": "Most frequently injured chamber in penetrating trauma, and why?",
+   "back": "Right ventricle, due to its anterior position"
+  },
+  {
+   "front": "Prognosis of penetrating injury: collapsed on ED arrival vs. stable enough for OR?",
+   "back": "Mortality approaching 90% vs. ~75% survival"
+  },
+  {
+   "front": "Occult cardiac injury in stable, asymptomatic penetrating chest trauma?",
+   "back": "Up to 20%: do TTE in all to look for effusion or hematoma"
+  },
+  {
+   "front": "Stable penetrating chest injury with even a small pericardial effusion on echo?",
+   "back": "Urgent surgical exploration"
+  },
+  {
+   "front": "Unstable penetrating cardiac injury management?",
+   "back": "Intubation, large-bore IV access with volume, immediate thoracotomy for drainage and repair"
+  },
+  {
+   "front": "Role of pericardiocentesis in penetrating cardiac injury?",
+   "back": "Can be lifesaving in tamponade but is only temporizing before surgery"
+  },
+  {
+   "front": "New murmur or heart failure days to weeks after penetrating cardiac injury?",
+   "back": "Missed or new MR/TR or shunt (VSD, ASD, fistula); re-examine weeks later, confirm by echo or cath"
+  },
+  {
+   "front": "Late pericardial complication after penetrating injury?",
+   "back": "Constriction, which may need surgical decortication"
+  },
+  {
+   "front": "Prognosis of iatrogenic cardiac perforation (catheters, leads, biopsy, stents)?",
+   "back": "Better than other penetrating trauma (limited injury, immediate correction)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 24-year-old man is brought in after a moderate-speed motor vehicle collision with chest wall tenderness. He is hemodynamically stable. His ECG is normal, and troponin measured 6–8 h after the injury is normal. What is the most appropriate cardiac disposition?",
+   "options": [
+    "Admit for 24–48 h of telemetry monitoring",
+    "Check CK-MB to confirm the absence of cardiac injury",
+    "No admission is needed for cardiac reasons",
+    "Urgent surgical exploration for occult cardiac perforation",
+    "Transesophageal echocardiography before discharge"
+   ],
+   "answer": 2,
+   "explain": "Hemodynamically stable patients with a normal ECG and normal serial troponins are at low risk for BCI and usually do not need admission for cardiac issues. A normal ECG plus a normal troponin at 6–8 h essentially excludes BCI. (A: Telemetry for 24–48 h is for an abnormal ECG and/or raised troponin.) (B: CK-MB can be falsely raised by skeletal muscle injury and should not be relied on.) (D: Urgent exploration is for penetrating injury with a pericardial effusion on echo.) (E: TEE is considered only when TTE images are inadequate.) Source: Ch 0283, Treatment: Blunt Cardiac Injury"
+  },
+  {
+   "q": "A 15-year-old hockey player is struck in the chest by a puck and collapses on the ice. He is pulseless, and the monitor shows ventricular fibrillation. What is the most important determinant of his survival?",
+   "options": [
+    "Prompt defibrillation",
+    "Pericardiocentesis",
+    "Transthoracic echocardiography to exclude structural injury",
+    "Immediate thoracotomy",
+    "Measurement of serial troponin levels"
+   ],
+   "answer": 0,
+   "explain": "Commotio cordis is VF after a blunt, often innocent-appearing chest blow, most often in adolescents playing sports. It is an electrical phenomenon without structural damage, and survival depends on prompt defibrillation. (B: Pericardiocentesis treats tamponade, but commotio cordis causes no structural damage.) (C: Echocardiography detects structural sequelae, but this is an electrical arrest.) (D: Immediate thoracotomy is for unstable penetrating cardiac injury.) (E: Troponin helps diagnose BCI but does nothing for VF.) Source: Ch 0283, Blunt Cardiac Injury"
+  },
+  {
+   "q": "A 29-year-old man presents with a stab wound to the left chest. He is hemodynamically stable and has no symptoms suggesting cardiac injury. What is the most appropriate next step to evaluate for cardiac injury?",
+   "options": [
+    "Discharge after wound closure, because he is stable and asymptomatic",
+    "Measure CK-MB",
+    "Clinical observation without cardiac imaging",
+    "Pericardiocentesis",
+    "Transthoracic echocardiography"
+   ],
+   "answer": 4,
+   "explain": "Up to 20% of stable patients without symptoms after penetrating chest injury have occult cardiac trauma. TTE should be done in all of them to look for pericardial effusion or hematoma. (A: Stability does not exclude injury; suspicion should be high in every penetrating chest injury, irrespective of clinical stability.) (B: CK-MB is unreliable in trauma and is not the recommended evaluation.) (C: The chapter calls for TTE in all such patients, not observation alone.) (D: Pericardiocentesis is a temporizing measure for tamponade, which she does not have.) Source: Ch 0283, Penetrating Cardiac Injury"
+  },
+  {
+   "q": "A 33-year-old woman has a stab wound to the anterior chest. She is hemodynamically stable. Transthoracic echocardiography shows a small pericardial effusion. What is the most appropriate management?",
+   "options": [
+    "Repeat transthoracic echocardiography in 24 h",
+    "Urgent surgical exploration",
+    "Pericardiocentesis as definitive therapy",
+    "24–48 h of telemetry monitoring",
+    "Discharge with outpatient follow-up"
+   ],
+   "answer": 1,
+   "explain": "Hemodynamically stable patients with even a small pericardial effusion on echo after penetrating injury need urgent surgical exploration for occult cardiac perforation. (A: Waiting delays the exploration the chapter calls for.) (C: Pericardiocentesis is usually only temporizing before definitive surgery.) (D: Telemetry is the approach for blunt injury with an abnormal ECG or raised troponin and a normal echo.) (E: The effusion mandates urgent exploration.) Source: Ch 0283, Treatment: Penetrating Cardiac Injury"
+  },
+  {
+   "q": "A 45-year-old driver is brought in after a high-speed frontal collision with abrupt deceleration. Blood pressure and pulse amplitude are greater in the arms than in the legs, and a chest x-ray shows mediastinal widening. What is the most likely diagnosis?",
+   "options": [
+    "Commotio cordis",
+    "Contusion of the right ventricular free wall",
+    "Post–cardiac injury syndrome",
+    "Traumatic aortic rupture",
+    "Takotsubo syndrome"
+   ],
+   "answer": 3,
+   "explain": "Aortic rupture or transection is the most common vascular deceleration injury. It can mimic aortic dissection, with higher pressure and pulse amplitude in the arms than the legs and mediastinal widening on chest x-ray. (A: Commotio cordis presents as VF after a chest blow.) (B: RV contusion causes wall motion abnormalities, not an arm-leg pressure difference or mediastinal widening.) (C: Post–cardiac injury syndrome is pericarditis or effusion weeks to months later.) (E: Takotsubo is a transient catecholamine-mediated cardiomyopathy.) Source: Ch 0283, Blunt Cardiac Injury"
+  },
+  {
+   "q": "A 52-year-old man has chest pain after a motor vehicle collision. He is hemodynamically stable. His ECG shows a new right bundle branch block, troponin is elevated, and transthoracic echocardiography is normal. What is the most appropriate management?",
+   "options": [
+    "24–48 h of telemetry monitoring",
+    "Urgent operative correction",
+    "Pericardiocentesis",
+    "Discharge without further monitoring",
+    "Immediate thoracotomy"
+   ],
+   "answer": 0,
+   "explain": "An abnormal ECG (including conduction disturbances) and/or raised troponin with a normal echo usually warrants 24–48 h of telemetry. Other specific treatment is usually not needed unless arrhythmias develop, because conduction disturbances are often transient. (B: Operative correction is for mechanical complications such as valvular insufficiency or rupture; the echo is normal.) (C: Pericardiocentesis treats tamponade; there is no effusion.) (D: Discharge without monitoring applies only with a normal ECG and normal serial troponins.) (E: Immediate thoracotomy is for unstable penetrating injury.) Source: Ch 0283, Treatment: Blunt Cardiac Injury"
+  },
+  {
+   "q": "Two days after blunt chest trauma, a 38-year-old man develops a loud new murmur and rapidly progressive heart failure. Echocardiography shows acute valvular regurgitation from traumatic rupture of the valve's supporting structures. What is the most appropriate management?",
+   "options": [
+    "24–48 h of telemetry with no specific treatment",
+    "Pericardiocentesis",
+    "Urgent operative correction",
+    "Serial CK-MB measurement",
+    "Discharge with re-examination in several weeks"
+   ],
+   "answer": 2,
+   "explain": "Patients with mechanical complications of BCI, such as acute valvular insufficiency or myocardial rupture, need urgent operative correction. (A: Telemetry without specific treatment is for an abnormal ECG or troponin with a normal echo.) (B: Pericardiocentesis treats tamponade, not valvular regurgitation.) (D: CK-MB is unreliable in trauma and does not change management of a mechanical complication.) (E: Re-examination weeks later is for detecting missed late complications, not treating a known one.) Source: Ch 0283, Treatment: Blunt Cardiac Injury"
+  },
+  {
+   "q": "A 27-year-old woman had blunt chest trauma in a car crash 3 weeks ago, with an unremarkable initial cardiac evaluation. She now has pleuritic chest pain, a pericardial rub and a pericardial effusion. What is the most likely diagnosis?",
+   "options": [
+    "Myocardial free wall rupture",
+    "Traumatic tricuspid valve rupture",
+    "Commotio cordis",
+    "Traumatic coronary artery dissection",
+    "Post–cardiac injury syndrome"
+   ],
+   "answer": 4,
+   "explain": "Pericarditis and/or pericardial effusion weeks or months after blunt chest trauma is post–cardiac injury syndrome, an inflammatory condition resembling postpericardiotomy syndrome. (A: Free wall rupture is the most serious acute consequence of blunt injury, causing hemopericardium and tamponade.) (B: Valve rupture presents with a loud murmur and acute heart failure.) (C: Commotio cordis is VF at the moment of impact.) (D: Coronary dissection presents with ST elevation needing prompt intervention.) Source: Ch 0283, Blunt Cardiac Injury"
+  },
+  {
+   "q": "Several patients with penetrating cardiac injuries arrive at a trauma center. Which feature is associated with the highest mortality?",
+   "options": [
+    "Stab wound rather than gunshot wound",
+    "Hemodynamic collapse on arrival in the emergency department",
+    "Iatrogenic RV perforation during pacemaker lead insertion",
+    "Isolated right ventricular injury",
+    "Stable enough to be brought to the operating room"
+   ],
+   "answer": 1,
+   "explain": "Patients in hemodynamic collapse on arrival in the emergency department have a mortality approaching 90%. (A: Stab wounds carry lower mortality than gunshot wounds (up to 65% vs. 20% survival).) (C: Iatrogenic perforation has a better prognosis than other penetrating trauma.) (D: Some studies suggest RV injury has a better prognosis than LV injury, and single-chamber injury does better than multichamber injury.) (E: About 75% of patients stable enough to reach the operating room survive.) Source: Ch 0283, Penetrating Cardiac Injury"
+  },
+  {
+   "q": "A 40-year-old woman is evaluated after a motor vehicle collision. She is hemodynamically stable, but her ECG shows new ST-T abnormalities and her troponin is elevated. What is the most appropriate next test?",
+   "options": [
+    "CK-MB to confirm myocardial injury",
+    "Chest x-ray for sternal fracture to determine the likelihood of cardiac injury",
+    "Transesophageal echocardiography as the first imaging test",
+    "Transthoracic echocardiography",
+    "Repeat troponin at 6–8 h and discharge if normal"
+   ],
+   "answer": 3,
+   "explain": "Echocardiography is the most useful modality for the structural and functional sequelae of BCI. TTE should be done in all patients with suspected BCI, especially with an abnormal ECG, raised troponin or instability. (A: CK-MB may be falsely raised by skeletal muscle injury, and troponin is already raised.) (B: There is no proven association between sternal or rib fractures and BCI.) (C: TEE is reserved for patients in whom adequate TTE images cannot be obtained.) (E: A normal 6–8 h troponin excludes BCI only when combined with a normal ECG; her ECG is abnormal.) Source: Ch 0283, Blunt Cardiac Injury"
   }
  ]
 },
@@ -63657,6 +65315,384 @@ const HARRISON_TOPICS = [
  ]
 },
 {
+ "id": "harrison-ch0289-renovascular-disease",
+ "name": "Renovascular Disease (Harrison Ch 289)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 289: Renovascular Disease.",
+ "chapter": "Cardiology",
+ "flashcards": [
+  {
+   "front": "Most common cause of large-vessel renal artery occlusive disease?",
+   "back": "Atherosclerosis"
+  },
+  {
+   "front": "Why is renovascular disease a 'specifically treatable' secondary cause of hypertension?",
+   "back": "Restoring renal perfusion pressure can reverse the pressor pathways"
+  },
+  {
+   "front": "Typical patient with fibromuscular dysplasia (FMD) of the renal artery?",
+   "back": "Younger (age 15–50), most often a woman, with hypertension and otherwise normal vessels"
+  },
+  {
+   "front": "Renal artery FMD: kidney function and complications?",
+   "back": "Does not often threaten kidney function; sometimes total occlusion; associated with renal artery aneurysms"
+  },
+  {
+   "front": "Prevalence of atherosclerotic renal artery stenosis (ARAS) by group?",
+   "back": "6.8% of community sample >65 y; 18–23% with CAD; >30% with aortic or lower-extremity disease"
+  },
+  {
+   "front": "Natural history of untreated ARAS?",
+   "back": "Progresses in nearly 50% over 5 years, sometimes to total occlusion"
+  },
+  {
+   "front": "What slows ARAS progression and improves outcomes?",
+   "back": "Intensive BP control and statin therapy"
+  },
+  {
+   "front": "Degree of stenosis that is usually hemodynamically critical?",
+   "back": "Usually >70–80% luminal obstruction"
+  },
+  {
+   "front": "Pathways activated by critical renal artery stenosis?",
+   "back": "Renin-angiotensin system, reduced sodium excretion, sympathetic adrenergic activation"
+  },
+  {
+   "front": "Features of renovascular hypertension?",
+   "back": "Angiotensin-dependent early; widely varying pressures; loss of circadian BP rhythm; accelerated LVH and renal fibrosis"
+  },
+  {
+   "front": "Do most patients stop antihypertensives after renal revascularization?",
+   "back": "No — preexisting hypertension; revascularization alone rarely normalizes BP"
+  },
+  {
+   "front": "Ischemic nephropathy?",
+   "back": "Loss of kidney function caused primarily by large-vessel (renal artery) disease"
+  },
+  {
+   "front": "Kidney function course with gradual moderate flow reduction on medical therapy?",
+   "back": "Often reduced but stable for years (tissue oxygenation preserved)"
+  },
+  {
+   "front": "Share of patients considered for revascularization with CKD stage 3–5?",
+   "back": "Nearly 85%"
+  },
+  {
+   "front": "Prognostic significance of ARAS?",
+   "back": "Strong predictor of cardiovascular morbidity and mortality, regardless of revascularization"
+  },
+  {
+   "front": "Why is plasma renin activity unreliable in renovascular disease?",
+   "back": "RAS activation is transient; affected by timing, drugs, sodium intake; doesn't predict response to revascularization"
+  },
+  {
+   "front": "Doppler peak systolic renal artery velocity suggesting >60% stenosis?",
+   "back": ">200 cm/s (some trials required >300 cm/s to avoid false positives)"
+  },
+  {
+   "front": "Value of a completely normal captopril renogram?",
+   "back": "Strong negative predictive value — excludes renovascular hypertension"
+  },
+  {
+   "front": "Captopril renography limitation?",
+   "back": "Limited with advanced atherosclerosis or creatinine >2.0 mg/dL"
+  },
+  {
+   "front": "Duplex ultrasound: pros and cons for renal arteries?",
+   "back": "Cheap, widely available, good for follow-up; operator-dependent, weaker for FMD and accessory arteries"
+  },
+  {
+   "front": "Best noninvasive test for accessory renal arteries and distal vasculature?",
+   "back": "CT angiography (stents cause no artifact; risk: contrast toxicity)"
+  },
+  {
+   "front": "Why is MRA used less for renal arteries?",
+   "back": "Gadolinium → nephrogenic systemic fibrosis; excluded at GFR <30; cannot visualize stented vessels"
+  },
+  {
+   "front": "Gold standard for large-vessel renal artery disease?",
+   "back": "Intraarterial angiography, usually done with planned intervention"
+  },
+  {
+   "front": "Treatment of choice for renal artery FMD?",
+   "back": "Percutaneous renal artery angioplasty (often responds well)"
+  },
+  {
+   "front": "ARAS with BP at goal and stable kidney function — management?",
+   "back": "Medical therapy with surveillance (as effective as revascularization over 3–5 y)"
+  },
+  {
+   "front": "Components of medical therapy for ARAS?",
+   "back": "RAS blockade, goal BP, smoking cessation, statin, aspirin"
+  },
+  {
+   "front": "Signs of progressive renal artery occlusion on surveillance?",
+   "back": "Worsening renal function and/or loss of BP control"
+  },
+  {
+   "front": "Indications favoring revascularization in renal artery stenosis?",
+   "back": "Progressive GFR decline on treatment; BP uncontrolled on optimal therapy; GFR drop with BP lowering or on ACEI/ARB; recurrent CHF not explained by LV dysfunction"
+  },
+  {
+   "front": "Factors favoring medical therapy and surveillance over revascularization?",
+   "back": "Controlled BP with stable function; stable stenosis; advanced age; heavy comorbidity; atheroembolic risk; other parenchymal disease with proteinuria"
+  },
+  {
+   "front": "Renal function after successful renal artery stenting?",
+   "back": "Recovers in only ~25%; unchanged in 50%; worse in the rest"
+  },
+  {
+   "front": "Patients most likely to recover function after renal revascularization?",
+   "back": "Rapid loss of function or disease affecting the entire functioning kidney mass"
+  },
+  {
+   "front": "Major complications of renal revascularization?",
+   "back": "<5%: dissection, capsular perforation, hemorrhage, atheroembolism"
+  },
+  {
+   "front": "Most common precipitant of atheroembolic renal disease?",
+   "back": "Angiographic procedures (often coronary); also vascular surgery, heparin, thrombolysis, trauma"
+  },
+  {
+   "front": "Timing of atheroembolic kidney injury after the inciting event?",
+   "back": "1–14 days, may continue for weeks (stuttering onset)"
+  },
+  {
+   "front": "Skin findings of cholesterol emboli?",
+   "back": "Livedo reticularis and localized toe gangrene"
+  },
+  {
+   "front": "Lab findings in atheroembolic renal disease?",
+   "back": "Rising creatinine, transient eosinophilia (60–80%), high ESR, hypocomplementemia (15%)"
+  },
+  {
+   "front": "Definitive diagnosis of atheroembolic renal disease?",
+   "back": "Kidney biopsy: cholesterol crystal 'clefts' occluding microvessels"
+  },
+  {
+   "front": "Management of atheroembolic renal disease?",
+   "back": "No effective therapy; withdraw anticoagulation, supportive care; statins may help"
+  },
+  {
+   "front": "1-year mortality of atheroembolic renal failure?",
+   "back": ">38%"
+  },
+  {
+   "front": "Embolic sources of renal artery occlusion?",
+   "back": "Left atrium in AF, fat emboli (large-bone fractures), SBE vegetations, paradoxical emboli via PFO"
+  },
+  {
+   "front": "Clinical picture of acute renal artery thrombosis/infarction?",
+   "back": "Flank pain, fever, leukocytosis, nausea, vomiting; LDH transiently extremely high"
+  },
+  {
+   "front": "Renal infarction: why does hypertension develop rapidly?",
+   "back": "Renin release from viable ischemic 'peri-infarct' tissue"
+  },
+  {
+   "front": "Imaging to diagnose renal infarction?",
+   "back": "CT angiography, MRI or arteriography"
+  },
+  {
+   "front": "Unilateral renal artery dissection with thrombosis — management?",
+   "back": "Supportive care with anticoagulation may suffice"
+  },
+  {
+   "front": "Acute bilateral renal artery occlusion?",
+   "back": "Anuric renal failure; early surgery or thrombolysis can sometimes restore viability"
+  },
+  {
+   "front": "Malignant hypertension: target-organ findings?",
+   "back": "Retinal hemorrhages/papilledema, encephalopathy, declining kidney function"
+  },
+  {
+   "front": "Renal vascular lesions of malignant hypertension?",
+   "back": "Fibrinoid necrosis and 'onionskin' hyperplastic interlobular arteries"
+  },
+  {
+   "front": "Malignant hypertension: typical patient and labs?",
+   "back": "Treated hypertensive off medications or using cocaine; rising creatinine, hemolysis with schistocytes"
+  },
+  {
+   "front": "Mainstay of therapy for malignant hypertension?",
+   "back": "Antihypertensive therapy (hemolysis and renal dysfunction can improve)"
+  },
+  {
+   "front": "Hypertensive nephrosclerosis: pathology and effect of BP treatment?",
+   "back": "Hyaline arteriolosclerosis; antihypertensives do not alter its renal course"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 29-year-old woman has new hypertension of 168/102 mmHg and an epigastric bruit. Imaging shows renal artery fibromuscular dysplasia (FMD) with a focal high-grade stenosis. Her other arteries are normal. What is the most appropriate treatment of the lesion?",
+   "options": [
+    "Medical therapy with surveillance only, as for stable atherosclerotic stenosis",
+    "Measure plasma renin activity to decide whether to intervene",
+    "Percutaneous renal artery angioplasty",
+    "Withdraw anticoagulation and start a statin",
+    "Thrombolytic therapy"
+   ],
+   "answer": 2,
+   "explain": "FMD patients are commonly younger women with otherwise normal vessels and a long life expectancy. They often respond well to percutaneous renal artery angioplasty. (A: Medical therapy with surveillance is argued for ARAS with controlled BP and stable function, not for a young woman with FMD.) (B: Renin activity is transient and does not reliably predict the response to vascular therapy.) (D: Withdrawal of anticoagulation and statins are the measures for atheroembolic disease.) (E: Thrombolysis is an option for acute renal artery thrombosis, not a fibrodysplastic stenosis.) Source: Ch 0289, Treatment: Renal Artery Stenosis"
+  },
+  {
+   "q": "A 67-year-old man had a left renal artery stent placed 2 years ago. His BP control has worsened, and the team wants noninvasive images of the stented segment and of possible accessory renal arteries. Which modality best meets this need?",
+   "options": [
+    "CT angiography",
+    "Magnetic resonance angiography",
+    "Captopril renography",
+    "Plasma renin activity",
+    "Renal resistive index on Doppler"
+   ],
+   "answer": 0,
+   "explain": "CT angiography provides excellent images without stent artifact, and it assesses accessory vessels and the distal vasculature more reliably than duplex or MRI. (B: MRA cannot visualize stented vessels.) (C: Captopril renography is a perfusion study of differential renal blood flow, not a vascular image.) (D: Renin activity is not an imaging study and is unreliable in renovascular disease.) (E: The resistive index predicts kidney viability and is operator- and institution-dependent; it is not a vascular imaging study.) Source: Ch 0289, Diagnosis of Renovascular Disease (Table 289-1)"
+  },
+  {
+   "q": "A 74-year-old man with diabetes, hypertension and an abdominal aortic aneurysm had coronary angiography 10 days ago. His creatinine has risen from 1.3 to 3.1 mg/dL. He has livedo reticularis and a dusky, gangrenous left fourth toe. Eosinophils are elevated and complement is low. Which test would establish the diagnosis definitively?",
+   "options": [
+    "Captopril renography",
+    "Plasma renin activity",
+    "Duplex ultrasound of the renal arteries",
+    "Serum lactate dehydrogenase",
+    "Kidney biopsy"
+   ],
+   "answer": 4,
+   "explain": "Definitive diagnosis of atheroembolic renal disease requires a kidney biopsy showing microvessel occlusion by cholesterol crystals that leave 'clefts.' (A: Captopril renography assesses renovascular hypertension, not cholesterol emboli, and has limitations at creatinine >2.0 mg/dL.) (B: Renin activity is transient and unreliable; it does not diagnose emboli.) (C: Duplex assesses large-vessel stenosis, not microvascular emboli.) (D: Extreme LDH elevation points to renal infarction from arterial thrombosis.) Source: Ch 0289, Atheroembolic Renal Disease"
+  },
+  {
+   "q": "A 77-year-old man developed livedo reticularis, toe gangrene and rising creatinine 1 week after a coronary procedure. He is still receiving IV heparin. Atheroembolic renal disease is diagnosed. Which step is recommended?",
+   "options": [
+    "Thrombolytic therapy to clear the occluded microvessels",
+    "Withdraw anticoagulation",
+    "Urgent renal artery stenting",
+    "Angiography with an embolic protection device",
+    "Increase the heparin dose to prevent further emboli"
+   ],
+   "answer": 1,
+   "explain": "No effective therapy exists for established atheroembolic disease. Withdrawal of anticoagulation is recommended, with supportive care; statins may improve outcome. (A: Thrombolytic therapy is itself a precipitant of atheroemboli.) (C: Renal artery revascularization can cause atheroembolism.) (D: Embolic protection devices have unclear benefit and protect only during a procedure.) (E: Heparin anticoagulation is a precipitating event.) Source: Ch 0289, Atheroembolic Renal Disease"
+  },
+  {
+   "q": "A 74-year-old woman with coronary disease has a 75% atherosclerotic stenosis of the right renal artery. Her BP has been at goal for 2 years on three drugs, including an ACE inhibitor. Her creatinine has been stable at 1.6 mg/dL, and serial duplex studies show no progression. What is the most appropriate management?",
+   "options": [
+    "Renal artery stenting now to prevent occlusion",
+    "Surgical renal revascularization",
+    "Stop the ACE inhibitor because of the renal artery stenosis",
+    "Continue medical therapy, including a statin and aspirin, with surveillance",
+    "Measure plasma renin activity to select her for revascularization"
+   ],
+   "answer": 3,
+   "explain": "With BP at goal and stable kidney function, medical therapy with surveillance is arguably as effective as revascularization over 3–5 years. Medical therapy includes RAS blockade, goal BP, smoking cessation, statins and aspirin. (A: Trials in moderate stenosis found no compelling added benefit of revascularization for BP or renal function, and stable stenosis favors surveillance.) (B: Controlled BP with stable function favors medical therapy over any revascularization.) (C: RAS blockade is part of recommended medical therapy; only a GFR decline on ACE inhibitors favors revascularization.) (E: Renin activity does not reliably predict response to vascular therapy.) Source: Ch 0289, Treatment: Renal Artery Stenosis (Table 289-2)"
+  },
+  {
+   "q": "A 70-year-old man with bilateral atherosclerotic renal artery stenosis is evaluated for possible revascularization. Which of his findings most strongly favors revascularization in addition to medical therapy?",
+   "options": [
+    "Recurrent congestive heart failure that left ventricular dysfunction does not fully explain",
+    "Advanced age with limited life expectancy",
+    "Stable stenosis on serial duplex ultrasound",
+    "Coexisting diabetic nephropathy with proteinuria",
+    "A previous episode of atheroembolic disease"
+   ],
+   "answer": 0,
+   "explain": "Recurrent congestive heart failure that LV dysfunction does not fully explain is listed among the factors favoring revascularization plus medical therapy. (B: Advanced age or limited life expectancy favors medical therapy and surveillance.) (C: Stable stenosis without progression favors medical therapy and surveillance.) (D: Other parenchymal renal disease, especially with proteinuria, favors medical therapy.) (E: High risk for, or prior, atheroembolic disease favors medical therapy.) Source: Ch 0289, Table 289-2"
+  },
+  {
+   "q": "A 69-year-old man with atherosclerotic renal artery stenosis and CKD is scheduled for renal artery stenting. He asks how likely his kidney function is to improve once blood flow is restored. What is the best estimate?",
+   "options": [
+    "Nearly all patients regain function once flow is restored",
+    "About 50%",
+    "About 25%",
+    "About 85%",
+    "Less than 5%"
+   ],
+   "answer": 2,
+   "explain": "Endovascular stenting usually restores flow, but renal function recovers in only ~25% of cases. It is unchanged in 50% and worse in others. (A: Restored flow does not mean restored function.) (B: About 50% show no change in function.) (D: Nearly 85% of patients considered for revascularization have CKD stage 3–5; that is not the recovery rate.) (E: Under 5% is the major-complication rate with experienced operators.) Source: Ch 0289, Treatment: Renal Artery Stenosis"
+  },
+  {
+   "q": "A 66-year-old woman has just had a successful stent of a high-grade atherosclerotic renal artery stenosis. She asks whether she can now stop her blood pressure medicines. Which counseling statement is most accurate?",
+   "options": [
+    "Successful revascularization usually normalizes BP, so medicines can be stopped",
+    "Most patients still need antihypertensive drugs, because of preexisting hypertension",
+    "Stopping should be guided by a normal plasma renin activity",
+    "Her statin and aspirin can be stopped because flow is restored",
+    "Her kidney function will most likely return to normal"
+   ],
+   "answer": 1,
+   "explain": "Most patients require continued antihypertensive therapy because of preexisting hypertension, and revascularization alone rarely lowers BP to normal. (A: Revascularization alone rarely normalizes BP.) (C: Renin activity is transient and affected by drugs and sodium intake.) (D: ARAS predicts cardiovascular events whether or not revascularization is done, and statins and aspirin are part of medical therapy.) (E: Renal function recovers in only ~25% after stenting.) Source: Ch 0289, Mechanisms of Vascular Injury and Hypertension"
+  },
+  {
+   "q": "A 71-year-old woman with atrial fibrillation stopped her anticoagulant a month ago. She now has sudden right flank pain, fever, nausea, vomiting and leukocytosis. Serum LDH is extremely elevated, and her creatinine has risen only slightly. She has had no recent procedures. What is the most likely diagnosis?",
+   "options": [
+    "Atheroembolic renal disease",
+    "Malignant-phase hypertension",
+    "Hypertensive nephrosclerosis",
+    "Embolic renal artery occlusion with renal infarction",
+    "Ischemic nephropathy from progressive atherosclerotic renal artery stenosis"
+   ],
+   "answer": 3,
+   "explain": "Emboli from the left atrium in atrial fibrillation can occlude the renal artery. Acute occlusion causes flank pain, fever, leukocytosis, nausea and vomiting, and infarction raises LDH transiently to extreme levels. A single affected kidney may cause only minor functional change. (A: Atheroemboli usually follow a procedure, surgery, anticoagulation or thrombolysis, and present with livedo and toe gangrene.) (B: Malignant hypertension presents with severe BP, retinal hemorrhages, encephalopathy and declining renal function.) (C: Hypertensive nephrosclerosis is a chronic arteriolar process, not an acute painful event.) (E: Ischemic nephropathy develops with gradual flow reduction and stable or slowly declining function.) Source: Ch 0289, Thromboembolic Renal Disease"
+  },
+  {
+   "q": "A 58-year-old man had a large femoral fracture 3 days ago. He develops flank pain and abrupt hypertension, and renal infarction from a fat embolus is suspected. Which study can establish the diagnosis?",
+   "options": [
+    "Plasma renin activity",
+    "Erythrocyte sedimentation rate",
+    "Kidney biopsy",
+    "Serum complement levels",
+    "CT angiography"
+   ],
+   "answer": 4,
+   "explain": "Renal infarction can be established by vascular imaging with CT angiography, MRI or arteriography. (A: Renin may rise with infarction-related hypertension, but renin activity is transient and not diagnostic.) (B: An elevated sedimentation rate is a nonspecific laboratory finding listed for atheroembolic disease.) (C: Kidney biopsy is the definitive test for atheroembolic (cholesterol) disease, not for arterial occlusion.) (D: Hypocomplementemia occurs in about 15% of atheroembolic disease.) Source: Ch 0289, Thromboembolic Renal Disease"
+  },
+  {
+   "q": "A 38-year-old man with treated hypertension stopped his medicines several months ago and uses cocaine. BP is 236/142 mmHg. He has retinal hemorrhages and papilledema, his creatinine is rising, and the smear shows schistocytes with reticulocytosis. What is the mainstay of therapy?",
+   "options": [
+    "Antihypertensive therapy to reduce BP",
+    "Renal artery stenting",
+    "Withdrawal of anticoagulation",
+    "Thrombolytic therapy",
+    "Statin therapy alone"
+   ],
+   "answer": 0,
+   "explain": "Antihypertensive therapy is the mainstay of therapy for malignant hypertension. With effective BP reduction, microangiopathic hemolysis and renal dysfunction can improve. (B: Revascularization treats renal artery stenosis, which is not shown here.) (C: Withdrawal of anticoagulation is recommended for atheroembolic disease.) (D: Thrombolysis is an option for acute renal arterial thrombosis.) (E: Statins may improve atheroembolic outcomes; they do not treat malignant hypertension.) Source: Ch 0289, Microvascular Injury Associated with Hypertension"
+  },
+  {
+   "q": "A kidney biopsy is obtained from a patient with malignant-phase hypertension and declining renal function. Which vascular finding is characteristic?",
+   "options": [
+    "Cholesterol crystal clefts within occluded microvessels",
+    "Hyaline arteriolosclerosis of afferent arterioles alone",
+    "Fibrinoid necrosis with 'onionskin' hyperplasia of interlobular arteries",
+    "Microvascular rarefaction from chronic large-vessel ischemia",
+    "Segmental arteriolar mediolysis"
+   ],
+   "answer": 2,
+   "explain": "Malignant hypertension produces fibrinoid necrosis (vessel-wall breakdown with fibrin deposition and a perivascular infiltrate) and the 'onionskin' lesion of interlobular arteries. (A: Cholesterol clefts define atheroembolic renal disease.) (B: Hyaline arteriolosclerosis is the lesion of 'hypertensive nephrosclerosis.') (D: Microvascular rarefaction follows chronic renal ischemia from large-vessel disease (Fig. 289-1).) (E: Segmental arteriolar mediolysis results from local microdissections causing patchy infarcts.) Source: Ch 0289, \"Malignant\" Hypertension"
+  },
+  {
+   "q": "A 63-year-old man reaches end-stage renal disease without a specific diagnosis and is labeled as having 'hypertensive nephrosclerosis.' Which statement about this entity is correct?",
+   "options": [
+    "Its typical lesion is fibrinoid necrosis of the arterioles",
+    "BP lowering is not warranted once CKD is established",
+    "Its arteriolar changes are seen only in hypertensive kidneys",
+    "Antihypertensive drug therapy does not alter the course of the kidney dysfunction attributed to it",
+    "The diagnosis is confirmed by transient eosinophilia"
+   ],
+   "answer": 3,
+   "explain": "Antihypertensive therapy does not alter the course of kidney dysfunction identified specifically as hypertensive nephrosclerosis. BP reduction still slows proteinuric kidney disease and is warranted for the cardiovascular risk of CKD. (A: Its lesion is hyaline arteriolosclerosis; fibrinoid necrosis belongs to malignant hypertension.) (B: BP reduction is warranted to reduce the excess cardiovascular risk of CKD.) (C: Normotensive donor kidneys show the same changes with aging, dyslipidemia and glucose intolerance.) (E: Transient eosinophilia is a feature of atheroembolic disease.) Source: Ch 0289, \"Hypertensive Nephrosclerosis\""
+  },
+  {
+   "q": "A 55-year-old man with hypertension and no cardiovascular history is found to have increased urinary albumin excretion. Which statement about this finding is correct?",
+   "options": [
+    "It indicates atheroembolic renal disease",
+    "It predicts cardiovascular events and can be reduced by antihypertensive and statin therapy",
+    "It appears only after a cardiovascular event has occurred",
+    "It requires intraarterial renal angiography for evaluation",
+    "It indicates renal artery fibromuscular dysplasia"
+   ],
+   "answer": 1,
+   "explain": "Urinary albumin excretion reflects glomerular endothelial injury. It predicts systemic atherosclerotic events, and both UAE and cardiovascular risk fall with antihypertensives and statins. (A: Atheroembolic disease follows procedures and presents with rising creatinine, livedo and eosinophilia.) (C: Increased UAE may develop years before cardiovascular events.) (D: Intraarterial angiography is reserved for large-vessel disease, usually with a planned intervention.) (E: FMD is a large-vessel lesion and does not often threaten kidney function.) Source: Ch 0289, Mechanisms of Vascular Injury and Hypertension"
+  }
+ ]
+},
+{
  "id": "harrison-ch0290-deep-venous-thrombosis-and-pulmonary-thromboembolism",
  "name": "Deep-Venous Thrombosis and Pulmonary Thromboembolism (Harrison Ch 290)",
  "blurb": "Step 2 CK review of Harrison's 22e Chapter 290: Deep-Venous Thrombosis and Pulmonary Thromboembolism.",
@@ -64603,6 +66639,762 @@ const HARRISON_TOPICS = [
    ],
    "answer": 2,
    "explain": "Erythromelalgia (burning, red extremities triggered by warmth and dependency, relieved by cooling; pulses present) is often secondary to myeloproliferative disorders such as polycythemia vera. Aspirin may relieve it in that setting. (A: CCBs can cause erythromelalgia.) (B: Heat worsens it.) (D: Compression doesn't help.) (E: There's no arterial occlusion to bypass.) Source: Ch 0292, Erythromelalgia"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0293-chronic-venous-disease-and-lymphedema",
+ "name": "Chronic Venous Disease and Lymphedema (Harrison Ch 293)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 293: Chronic Venous Disease and Lymphedema.",
+ "chapter": "Cardiology",
+ "flashcards": [
+  {
+   "front": "Prevalence of varicose veins in US men vs women?",
+   "back": "~15% of men, ~30% of women"
+  },
+  {
+   "front": "Proportion of chronic venous insufficiency patients who develop venous ulcers?",
+   "back": "~20%"
+  },
+  {
+   "front": "Size thresholds: varicose vs reticular veins vs telangiectasias?",
+   "back": "Varicose ≥3 mm (bulging, tortuous); reticular 1–3 mm (intradermal, blue-green, flat); telangiectasias <1 mm"
+  },
+  {
+   "front": "Where do the great and small saphenous veins drain?",
+   "back": "Great saphenous → common femoral vein; small saphenous → popliteal vein"
+  },
+  {
+   "front": "Normal direction of flow in perforating veins of the leg?",
+   "back": "Superficial → deep"
+  },
+  {
+   "front": "Mechanisms and risk factors of primary varicose veins?",
+   "back": "Defective saphenous valves, weak vein wall, high pressure; ~half have family history; aging, pregnancy, hormones, obesity, prolonged standing"
+  },
+  {
+   "front": "Causes of secondary varicose veins?",
+   "back": "Venous hypertension from deep-venous insufficiency/obstruction, incompetent perforators; arteriovenous fistula"
+  },
+  {
+   "front": "Most common cause of secondary deep-venous insufficiency?",
+   "back": "Prior deep-vein thrombosis (valve leaflets thickened/contracted, rigid vein, proximal occlusion)"
+  },
+  {
+   "front": "May-Thurner syndrome?",
+   "back": "Left iliac vein compressed/occluded by the overlapping right common iliac artery"
+  },
+  {
+   "front": "Typical symptoms of varicose veins/venous insufficiency?",
+   "back": "Dull ache, heaviness or throbbing after prolonged standing, relieved by leg elevation; cramping, burning, pruritus, swelling"
+  },
+  {
+   "front": "Lipodermatosclerosis?",
+   "back": "Induration + hemosiderin deposition + inflammation of the lower leg just above the ankle"
+  },
+  {
+   "front": "Atrophie blanche?",
+   "back": "White scar patch with focal telangiectasias and hyperpigmented border, usually near the medial malleolus"
+  },
+  {
+   "front": "Appearance and location of a venous ulcer?",
+   "back": "Near the medial (or lateral) malleolus; shallow, irregular border, granulation tissue base, exudate"
+  },
+  {
+   "front": "Brodie-Trendelenburg test interpretation?",
+   "back": "Filling within 30 s with thigh tourniquet on → deep-venous insufficiency/incompetent perforators; prompt filling only after removal → primary superficial insufficiency"
+  },
+  {
+   "front": "Perthes test interpretation?",
+   "back": "Midthigh tourniquet then walk 5 min: superficial veins collapse = patent deep system; distend further = deep-venous obstruction"
+  },
+  {
+   "front": "Drugs that cause bilateral leg edema mimicking venous insufficiency?",
+   "back": "Dihydropyridine calcium channel blockers, thiazolidinediones"
+  },
+  {
+   "front": "Nonvenous causes of leg ulcers to consider?",
+   "back": "Severe PAD/limb-threatening ischemia, diabetic neuropathy, skin cancer, vasculitis, rarely hydroxyurea"
+  },
+  {
+   "front": "CEAP clinical classes C3, C5, C6?",
+   "back": "C3 edema; C5 healed venous ulcer; C6 active venous ulcer"
+  },
+  {
+   "front": "CEAP C4 subclasses?",
+   "back": "C4a pigmentation/eczema; C4b lipodermatosclerosis/atrophie blanche; C4c corona phlebectatica"
+  },
+  {
+   "front": "Principal diagnostic test for chronic venous disease?",
+   "back": "Venous duplex ultrasonography"
+  },
+  {
+   "front": "Duplex signs of venous obstruction vs reflux?",
+   "back": "Obstruction: no flow, echogenic thrombus, noncompressible vein. Reflux: prolonged flow reversal with Valsalva or cuff release"
+  },
+  {
+   "front": "When are CT/MR/conventional venography used in chronic venous insufficiency?",
+   "back": "Rarely: suspected IVC/iliofemoral obstruction warranting intervention (prior DVT, occluded IVC filter, tumor, May-Thurner)"
+  },
+  {
+   "front": "Does compression therapy cure or prevent progression of varicose veins?",
+   "back": "No — improves symptoms only; recommended with healed or active venous ulcers"
+  },
+  {
+   "front": "Stocking pressure for simple varicose veins vs venous ulcers?",
+   "back": "20–30 mmHg for simple varicose veins; 30–40 mmHg more effective for healing ulcers"
+  },
+  {
+   "front": "Standard of care for CEAP C3–C6 venous insufficiency?",
+   "back": "Graded compression (stockings or multilayered compression bandages)"
+  },
+  {
+   "front": "Venous ulcer dressing and antibiotic approach?",
+   "back": "Low-adherent absorbent dressing (moist), debride necrosis, compression over dressing; antibiotics only if infected"
+  },
+  {
+   "front": "Drug therapy for chronic venous insufficiency?",
+   "back": "None FDA-approved; diuretics risk volume depletion/renal harm; short-term topical steroid for stasis dermatitis"
+  },
+  {
+   "front": "Indications for ablative venous procedures?",
+   "back": "Persistent symptoms, great saphenous incompetence, complications (dermatitis, edema, ulcers); also cosmetic"
+  },
+  {
+   "front": "Endovenous thermal ablation: methods and occlusion rates?",
+   "back": "Laser or radiofrequency; 1- and 5-year occlusion >90% (laser), slightly less with RF"
+  },
+  {
+   "front": "Characteristic serious complication of endovenous thermal ablation?",
+   "back": "DVT of the common femoral vein near the saphenofemoral junction (uncommon)"
+  },
+  {
+   "front": "Main targets of sclerotherapy?",
+   "back": "Tributaries of the great saphenous vein and incompetent perforating veins"
+  },
+  {
+   "front": "Recurrence after saphenous ligation and stripping?",
+   "back": "Up to 50% by 5 years; endovenous ablation is generally favored"
+  },
+  {
+   "front": "Why avoid stripping below-knee GSV and small saphenous vein?",
+   "back": "Risk of saphenous and sural nerve injury"
+  },
+  {
+   "front": "Intervention for chronic iliac vein occlusion/stenosis?",
+   "back": "Endovenous stenting (technical success >85%, long-term patency ~75%)"
+  },
+  {
+   "front": "Pathophysiology of lymphedema?",
+   "back": "Impaired lymph transport → filtered proteins not reabsorbed → interstitial water; later adipose and collagen deposition"
+  },
+  {
+   "front": "Three clinical subtypes of primary lymphedema by onset?",
+   "back": "Congenital (birth; familial = Milroy), praecox (puberty; familial = Meige), tarda (after 35)"
+  },
+  {
+   "front": "Gene mutated in Milroy's disease?",
+   "back": "FLT4 (VEGFR3)"
+  },
+  {
+   "front": "Lymphedema with a double row of eyelashes?",
+   "back": "Lymphedema-distichiasis syndrome (FOXC2)"
+  },
+  {
+   "front": "Lymphedema with predisposition to AML?",
+   "back": "Emberger's syndrome (GATA2)"
+  },
+  {
+   "front": "Chromosomal/syndromic conditions associated with lymphedema?",
+   "back": "Turner's, Klinefelter's, trisomy 13/18/21, Noonan's, yellow nail syndrome, Klippel-Trénaunay, NF1"
+  },
+  {
+   "front": "Most common cause of secondary lymphedema worldwide vs developed countries?",
+   "back": "Worldwide: lymphatic filariasis. Developed: cancer surgery/irradiation of axillary or inguinal nodes"
+  },
+  {
+   "front": "Arm lymphedema risk after breast cancer treatment?",
+   "back": "13% after axillary dissection; 22% after surgery plus radiotherapy"
+  },
+  {
+   "front": "Podoconiosis?",
+   "back": "Lymphedema in the tropics from barefoot exposure to silicate particles in volcanic soil"
+  },
+  {
+   "front": "Stemmer's sign?",
+   "back": "Inability to tent the skin at the base of the toes (lymphedema)"
+  },
+  {
+   "front": "Progression of lymphedema on exam?",
+   "back": "Starts in foot, ascends; soft pitting early → squared toes, peau d'orange → nonpitting woody fibrotic limb"
+  },
+  {
+   "front": "ISL lymphedema stage I vs II vs III?",
+   "back": "I: subsides with elevation; II: elevation rarely reduces swelling; III: lymphostatic elephantiasis with skin changes"
+  },
+  {
+   "front": "Lipedema?",
+   "back": "Usually women; fat from thigh to ankle with sparing of the feet; MRI distinguishes from lymphedema"
+  },
+  {
+   "front": "Diagnosis of lymphedema?",
+   "back": "Physical exam usually sufficient; imaging for cause (US/CT for obstructing tumor); MRI honeycomb pattern; lymphoscintigraphy rarely"
+  },
+  {
+   "front": "Core treatment of lymphedema?",
+   "back": "Skin/foot care, prophylactic antibiotics often helpful, decongestive physiotherapy (manual lymphatic drainage + multilayer bandaging) then compression garments, pneumatic compression"
+  },
+  {
+   "front": "Why avoid diuretics in lymphedema? Rare lethal complication of uncontrolled lymphedema?",
+   "back": "Diuretics contraindicated (volume depletion, metabolic abnormalities); lymphangiosarcoma"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 55-year-old man has varicose veins of the right leg. Lying supine, his leg is elevated to empty the veins, a tourniquet is placed on the proximal thigh, and he stands. The varicose veins fill within 20 seconds while the tourniquet is still in place. What does this finding indicate?",
+   "options": [
+    "Deep-venous insufficiency with incompetent perforating veins",
+    "Primary varicose veins from isolated superficial venous insufficiency",
+    "Deep-venous obstruction",
+    "A normal deep and perforating venous system",
+    "May-Thurner syndrome"
+   ],
+   "answer": 0,
+   "explain": "In the Brodie-Trendelenburg test, filling of the varicose veins within 30 s with the thigh tourniquet in place means they are caused by deep-venous insufficiency and incompetent perforating veins. (B: Primary superficial insufficiency is suggested when refilling occurs promptly only after the tourniquet is removed.) (C: Deep-venous obstruction is assessed by the Perthes test (veins distend further with walking).) (D: Rapid filling against the tourniquet is abnormal, implicating the deep and perforating veins.) (E: May-Thurner is identified by imaging (MR, CT or conventional venography), not a bedside tourniquet test.) Source: Ch 0293, Clinical Presentation"
+  },
+  {
+   "q": "A 68-year-old woman has a shallow, exudative ulcer with an irregular border and a granulation-tissue base just above the medial malleolus, with surrounding hyperpigmentation and pitting edema. There is no erythema, warmth or purulence. Duplex ultrasound shows deep-venous reflux. Which management is most appropriate?",
+   "options": [
+    "Oral antibiotics plus a hydrocolloid dressing",
+    "Low-adherent absorbent dressing with 30–40 mmHg graded compression over it",
+    "A loop diuretic to reduce the edema",
+    "A hydrocolloid dressing alone, because it heals ulcers faster than other dressings",
+    "Horse chestnut seed extract as primary therapy"
+   ],
+   "answer": 1,
+   "explain": "Venous ulcers are treated with a low-adherent absorbent dressing that keeps the wound moist, debridement of necrotic tissue and graded compression over the dressing; 30–40 mmHg stockings are more effective than lesser grades for healing. (A: Antibiotics are not indicated unless the ulcer is infected, and there are no signs of infection.) (C: Diuretics may reduce edema but risk volume depletion and renal compromise; there are no approved drugs for CVI.) (D: There is little evidence that hydrocolloid dressings are more effective than low-adherent absorbent dressings.) (E: There is insufficient evidence to recommend herbal supplements for general use in CVI.) Source: Ch 0293, Supportive Measures"
+  },
+  {
+   "q": "A 49-year-old woman has aching legs after standing, ankle edema and varicose veins. Which test is the principal study to evaluate her chronic venous disease?",
+   "options": [
+    "Conventional contrast venography",
+    "Lymphoscintigraphy",
+    "Venous duplex ultrasonography",
+    "Air plethysmography",
+    "MRI of the leg"
+   ],
+   "answer": 2,
+   "explain": "Venous duplex ultrasonography (B-mode plus spectral Doppler) is the principal diagnostic test, detecting obstruction and reflux in superficial and deep veins. (A: Conventional venography is rarely required unless pathology warranting intervention is suspected.) (B: Lymphoscintigraphy evaluates lymphatic vessels in lymphedema.) (D: Plethysmography is used by some labs only to complement the ultrasound examination.) (E: MR venography is rarely required; limb MRI is used in lymphedema evaluation.) Source: Ch 0293, Diagnostic Testing"
+  },
+  {
+   "q": "A 34-year-old woman has chronic left leg swelling and varicosities. CT venography shows stenosis of the left common iliac vein where an artery crosses over it, with no mass, no retroperitoneal fibrosis, no IVC filter and normally formed deep veins. What is the mechanism?",
+   "options": [
+    "Compression of the right iliac vein by the left common iliac artery",
+    "Encasement of the iliac vein by retroperitoneal fibrosis",
+    "Thrombotic occlusion of an inferior vena cava filter",
+    "Compression of the left iliac vein by the overlapping right common iliac artery",
+    "Congenital agenesis of the deep veins"
+   ],
+   "answer": 3,
+   "explain": "In May-Thurner syndrome the left iliac vein is occluded or stenosed by extrinsic compression from the overlapping right common iliac artery. (A: This reverses the anatomy; it is the left iliac vein compressed by the right common iliac artery.) (B: Retroperitoneal fibrosis is a separate cause of extrinsic compression and was excluded.) (C: IVC filter occlusion is another cause of obstruction, but no filter is present.) (E: Congenital deep-vein agenesis is excluded by the normally formed deep veins.) Source: Ch 0293, Pathophysiology of Chronic Venous Disease"
+  },
+  {
+   "q": "A 52-year-old woman has persistent leg aching and heaviness despite compression stockings. Duplex shows great saphenous vein incompetence with a competent deep system. Which treatment is generally favored?",
+   "options": [
+    "Ligation and stripping of the great saphenous vein",
+    "Subfascial endoscopic perforator surgery",
+    "Valvuloplasty of the deep femoral vein valves",
+    "Iliac vein stenting",
+    "Endovenous thermal ablation of the great saphenous vein"
+   ],
+   "answer": 4,
+   "explain": "Ablative therapy is used for persistent symptoms with great saphenous incompetence; endovenous techniques (thermal ablation with >90% occlusion after laser) are generally favored over ligation and stripping. (A: Ligation and stripping has recurrence of up to 50% by 5 years, and endovenous ablation is generally favored.) (B: SEPS treats incompetent perforators and has largely been replaced by ablative techniques.) (C: Deep-valve reconstruction is rarely used and is reserved for advanced deep-venous insufficiency.) (D: Iliac stenting treats chronic iliac vein occlusion or stenosis, not saphenous reflux.) Source: Ch 0293, Interventional and Surgical Therapies"
+  },
+  {
+   "q": "A 61-year-old woman developed progressive swelling of the left arm after axillary node dissection and radiotherapy for breast cancer. The arm is enlarged with mild pitting. Which initial management is most appropriate?",
+   "options": [
+    "Complete decongestive physiotherapy, then a graduated compression garment",
+    "Furosemide to reduce limb volume",
+    "Lymph node transfer surgery",
+    "Lymphangiography to map the lymphatic channels before treatment",
+    "Recombinant VEGF-C therapy"
+   ],
+   "answer": 0,
+   "explain": "Complete decongestive physiotherapy (manual lymphatic drainage plus multilayer compressive bandaging) is followed by fitting of graduated compression garments. (B: Diuretics are contraindicated in lymphedema and may cause volume depletion and metabolic abnormalities.) (C: Lymph node transfer is rarely used and often not successful.) (D: Lymphangiography is rarely indicated and carries a risk of lymphangitis from the contrast agent.) (E: Therapeutic lymphangiogenesis with VEGF-C is preclinical; clinical trials are still required.) Source: Ch 0293, Treatment: Lymphedema"
+  },
+  {
+   "q": "A 15-year-old girl has painless swelling of both feet that began at puberty and is slowly ascending the legs. She has a double row of eyelashes. Which gene is most likely mutated?",
+   "options": [
+    "FLT4 (VEGFR3)",
+    "FOXC2",
+    "GATA2",
+    "SOX18",
+    "KIF11"
+   ],
+   "answer": 1,
+   "explain": "FOXC2 mutations cause lymphedema-distichiasis syndrome: lymphedema praecox with a double row of eyelashes. (A: FLT4 (VEGFR3) mutations cause Milroy's disease, congenital lymphedema appearing shortly after birth.) (C: GATA2 mutations cause lymphedema with predisposition to acute myeloid leukemia.) (D: SOX18 mutations cause hypotrichosis-lymphedema-telangiectasia.) (E: KIF11 mutations are associated with microcephaly-lymphedema syndrome.) Source: Ch 0293, Etiology"
+  },
+  {
+   "q": "A 40-year-old woman has symmetric enlargement of both legs from the thighs to the ankles. The feet are spared, Stemmer's sign is negative, and there is no hyperpigmentation or varicosity. She takes no medications. What is the most likely diagnosis?",
+   "options": [
+    "Primary lymphedema",
+    "Chronic venous insufficiency",
+    "Lipedema",
+    "Bilateral deep-vein thrombosis",
+    "Dihydropyridine calcium channel blocker–induced edema"
+   ],
+   "answer": 2,
+   "explain": "Lipedema usually occurs in women and is adipose accumulation from the thigh to the ankle with sparing of the feet. (A: Lymphedema begins in the foot and progresses up the leg, with skin thickening shown by Stemmer's sign.) (B: CVI typically shows stasis dermatitis, hyperpigmentation and varicosities.) (D: DVT is an acute cause of swelling; this enlargement is chronic and symmetric with spared feet.) (E: Drug-induced edema requires exposure to the drug, and she takes no medications.) Source: Ch 0293, Differential Diagnosis (Lymphedema)"
+  },
+  {
+   "q": "Worldwide, what is the most common cause of secondary lymphedema?",
+   "options": [
+    "Recurrent streptococcal lymphangitis",
+    "Podoconiosis",
+    "Surgery or irradiation of axillary or inguinal lymph nodes for cancer",
+    "Lymphatic filariasis",
+    "Lymphogranuloma venereum"
+   ],
+   "answer": 3,
+   "explain": "Lymphatic filariasis is the most common etiology of secondary lymphedema worldwide, affecting >120 million people. (A: Recurrent streptococcal lymphangitis is a very common cause but not the most common worldwide.) (B: Podoconiosis is a common acquired cause in tropical countries.) (C: Cancer-related node surgery or irradiation is the most common cause in developed countries.) (E: Lymphogranuloma venereum is another, less prominent, infectious cause.) Source: Ch 0293, Etiology"
+  },
+  {
+   "q": "For which CEAP clinical classes is graded compression therapy (stockings or multilayered bandages) the standard of care?",
+   "options": [
+    "C3–C6",
+    "C0–C1",
+    "C1–C2",
+    "C5–C6 only",
+    "C2 only"
+   ],
+   "answer": 0,
+   "explain": "Graded compression with stockings or multilayered bandages is the standard of care for advanced CVI with edema, skin changes or venous ulcers, CEAP C3–C6. (B: C0–C1 denotes no signs or only telangiectasias/reticular veins.) (C: C2 simple varicose veins are managed conservatively; compression improves symptoms but is not the defined C3–C6 standard.) (D: The standard extends beyond ulcers to edema (C3) and skin changes (C4).) (E: C2 is varicose veins without the edema, skin changes or ulcers that define C3–C6.) Source: Ch 0293, Supportive Measures"
+  },
+  {
+   "q": "A 63-year-old man with varicose veins has a tourniquet placed at midthigh while standing, with the veins filled. After walking for 5 minutes, the superficial veins below the tourniquet distend further. What does this indicate?",
+   "options": [
+    "Deep-venous valvular insufficiency with incompetent perforators",
+    "Deep-venous obstruction",
+    "Primary superficial venous insufficiency",
+    "A patent deep system with competent perforating veins",
+    "Lymphedema"
+   ],
+   "answer": 1,
+   "explain": "In the Perthes test, deep-venous obstruction is likely if the superficial veins distend further with walking. (A: Deep-venous insufficiency with incompetent perforators is shown by the Brodie-Trendelenburg test (filling within 30 s).) (C: Primary superficial insufficiency shows prompt refilling after tourniquet removal in the Brodie-Trendelenburg test.) (D: A patent deep system with competent perforators makes the superficial veins collapse with walking.) (E: Lymphedema is a lymphatic disorder, not assessed by venous tourniquet tests.) Source: Ch 0293, Clinical Presentation"
+  },
+  {
+   "q": "A 66-year-old woman develops bilateral ankle swelling 3 weeks after starting amlodipine for hypertension. Serum albumin is normal, there are no varicosities or skin changes, and the toes are not squared. What is the most likely cause?",
+   "options": [
+    "Chronic venous insufficiency",
+    "Lymphedema",
+    "Dihydropyridine calcium channel blocker therapy",
+    "Bilateral deep-vein thrombosis",
+    "Nephrotic syndrome"
+   ],
+   "answer": 2,
+   "explain": "Dihydropyridine calcium channel blockers are listed among causes of bilateral leg swelling to exclude when evaluating presumed venous insufficiency; onset followed starting amlodipine. (A: CVI would be expected to show varicosities or skin changes such as stasis dermatitis.) (B: Lymphedema shows squaring of the toes and skin thickening as it progresses.) (D: There is a clear temporal link to the new drug; DVT is distinguished from chronic edema by its acute course.) (E: Nephrotic syndrome causes edema through hypoalbuminemia, and her albumin is normal.) Source: Ch 0293, Differential Diagnosis"
+  },
+  {
+   "q": "A 58-year-old man develops leg lymphedema after pelvic surgery for prostate cancer. Lymphoscintigraphy is performed. Which finding is characteristic of secondary lymphedema?",
+   "options": [
+    "Absent filling of the lymphatic vessels",
+    "Dermal backflow from lymphatic reflux",
+    "A honeycomb pattern in the epifascial compartment",
+    "Dilated lymphatic vessels distal to the area of obstruction",
+    "Delayed filling of hypoplastic lymphatic vessels"
+   ],
+   "answer": 3,
+   "explain": "On lymphoscintigraphy, secondary lymphedema shows dilated lymphatic vessels distal to an area of obstruction. (A: Absent filling of lymphatic vessels indicates primary lymphedema.) (B: Dermal backflow from lymphatic reflux indicates primary lymphedema.) (C: A honeycomb epifascial pattern is an MRI finding, not lymphoscintigraphy.) (E: Delayed filling indicates primary lymphedema.) Source: Ch 0293, Diagnostic Testing (Lymphedema)"
+  },
+  {
+   "q": "A 45-year-old woman with long-standing leg lymphedema has had three episodes of cellulitis this year. Which measure is most appropriate to reduce further episodes?",
+   "options": [
+    "Daily diuretic therapy",
+    "Lymphangiography to identify obstructed channels",
+    "Lymph node transfer",
+    "Short-course topical steroids",
+    "Meticulous skin and foot care, prophylactic antibiotics and aggressive treatment of fungal infection"
+   ],
+   "answer": 4,
+   "explain": "Meticulous foot and leg care, skin hygiene, prophylactic antibiotics and aggressive treatment of fungal infection prevent cellulitis and lymphangitis in lymphedema. (A: Diuretics are contraindicated in lymphedema.) (B: Lymphangiography is rarely indicated and itself carries a risk of lymphangitis.) (C: Lymph node transfer is rarely used and often not successful.) (D: Short-course topical steroids are used for stasis dermatitis inflammation in CVI, not to prevent cellulitis.) Source: Ch 0293, Treatment: Lymphedema"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0294-pulmonary-hypertension",
+ "name": "Pulmonary Hypertension (Harrison Ch 294)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 294: Pulmonary Hypertension.",
+ "chapter": "Cardiology",
+ "flashcards": [
+  {
+   "front": "Hemodynamic definition of PH (current)?",
+   "back": "mPAP >20 mmHg on right heart catheterization (previously ≥25)"
+  },
+  {
+   "front": "PVR threshold for precapillary PH/PAH (current)?",
+   "back": "PVR >2 Wood units (previously ≥3)"
+  },
+  {
+   "front": "Most common causes of PH?",
+   "back": "Left heart disease (most common), then primary lung disease"
+  },
+  {
+   "front": "Most common cause of hereditary PAH?",
+   "back": "BMPR2 variant (TGF-β receptor family); penetrance variable, as low as 20%"
+  },
+  {
+   "front": "Most common presenting symptoms of PH?",
+   "back": "Dyspnea and/or fatigue; syncope, presyncope, chest pain, edema signal advanced disease"
+  },
+  {
+   "front": "Cardiac exam findings in advanced PH?",
+   "back": "Loud P2, right-sided S3/S4, holosystolic TR murmur; raised JVP, edema, ascites"
+  },
+  {
+   "front": "Exam clues to PH-associated disease?",
+   "back": "Clubbing (lung disease); sclerodactyly/telangiectasia (scleroderma/CREST); crackles + systemic HTN (left HF)"
+  },
+  {
+   "front": "ECG and CXR in advanced PAH?",
+   "back": "ECG: RVH with strain; CXR: enlarged central PAs, obliterated retrosternal space"
+  },
+  {
+   "front": "Most important initial screening test for PH?",
+   "back": "Echocardiography with agitated saline (bubble) study"
+  },
+  {
+   "front": "Echo findings supporting PH?",
+   "back": "Estimated PASP >35 mmHg, notched RVOT Doppler waveform, hypertrophied/dilated RV"
+  },
+  {
+   "front": "Echo with no detectable TR — significance?",
+   "back": "PA pressure cannot be estimated; one-third of such patients have PH (only a fully normal echo reassures)"
+  },
+  {
+   "front": "pVO2 value prognostic in PH?",
+   "back": "<15 mL/kg/min (prognostic, not diagnostic of PH)"
+  },
+  {
+   "front": "Gold standard for PH diagnosis?",
+   "back": "Right heart catheterization"
+  },
+  {
+   "front": "Precapillary PH hemodynamics?",
+   "back": "mPAP >20, PAWP ≤15, PVR >2 WU"
+  },
+  {
+   "front": "Isolated postcapillary PH hemodynamics?",
+   "back": "mPAP >20, PAWP >15, PVR ≤2 WU (left heart disease)"
+  },
+  {
+   "front": "Combined pre-/postcapillary PH hemodynamics?",
+   "back": "mPAP >20, PAWP >15, PVR >2 WU"
+  },
+  {
+   "front": "RHC pitfall in left heart disease patients?",
+   "back": "Aggressive diuresis before RHC can mask a postcapillary profile and mimic PAH"
+  },
+  {
+   "front": "Who gets vasoreactivity testing?",
+   "back": "Idiopathic or hereditary PAH; use inhaled NO or inhaled epoprostenol"
+  },
+  {
+   "front": "Positive vasoreactivity response?",
+   "back": "mPAP fall ≥10 mmHg to ≤40 mmHg without a fall in cardiac output"
+  },
+  {
+   "front": "Treatment for vasoreactive PAH (not high risk)?",
+   "back": "Calcium channel blocker; <5% of patients respond, with favorable prognosis"
+  },
+  {
+   "front": "Classic PFT finding in PAH?",
+   "back": "Isolated reduction in DLCO"
+  },
+  {
+   "front": "Screening test for CTEPH?",
+   "back": "V/Q scan — in any PH of unclear cause; definitive: digital subtraction pulmonary angiography"
+  },
+  {
+   "front": "Serologies all PH patients should have?",
+   "back": "ANA, rheumatoid factor, anti-Scl-70; plus LFTs/hepatitis, HIV when indicated, methamphetamine screen if unexplained"
+  },
+  {
+   "front": "Role of NT-proBNP in PAH?",
+   "back": "Tracks RV dysfunction and severity; falls with therapy → monitor treatment response"
+  },
+  {
+   "front": "WSPH groups 1–5?",
+   "back": "1 PAH; 2 left heart disease; 3 lung disease/hypoxia; 4 CTEPH/PA obstruction; 5 unclear/multifactorial"
+  },
+  {
+   "front": "Idiopathic PAH sex and prognosis?",
+   "back": "Women ~3:1; men have worse hemodynamics and prognosis; mean age now 54–68"
+  },
+  {
+   "front": "Congenital shunt — repair timing to prevent Eisenmenger's?",
+   "back": "Before PVR >3.0 WU"
+  },
+  {
+   "front": "Scleroderma subtype where PH is likely PAH?",
+   "back": "Limited cutaneous (diffuse → PH usually from ILD)"
+  },
+  {
+   "front": "Portopulmonary HTN vs hepatopulmonary syndrome?",
+   "back": "PoPH: PAH-type remodeling in 2–10% with portal HTN; HPS: pulmonary vasodilation → intrapulmonary shunt"
+  },
+  {
+   "front": "Portopulmonary HTN transplant risk markers?",
+   "back": "mPAP ≥50 mmHg (100% mortality in one study); PVR >3.0 WU"
+  },
+  {
+   "front": "PH with mitral stenosis or regurgitation?",
+   "back": "Indication for valve intervention (surgical or percutaneous)"
+  },
+  {
+   "front": "PH profile in amyloid cardiomyopathy?",
+   "back": "~75% have raised mPAP; combined pre/postcapillary most common"
+  },
+  {
+   "front": "Treatment of HFpEF-PH?",
+   "back": "No PH-specific drugs; optimize HFpEF: salt/fluid restriction, SGLT2i, MRA, diuretics, exercise"
+  },
+  {
+   "front": "Degree of PH in COPD?",
+   "back": "Usually modest: 90% mPAP >20 but only 5% >35"
+  },
+  {
+   "front": "CTEPH incidence after PE and occult cases?",
+   "back": "~3–7% after a single PE; 25% have no history of VTE"
+  },
+  {
+   "front": "CTEPH management first steps?",
+   "back": "Lifelong anticoagulation (warfarin preferred) and expert team assessment for pulmonary endarterectomy"
+  },
+  {
+   "front": "High-risk features for pulmonary endarterectomy?",
+   "back": "Distal disease, PVR >12 WU, right heart failure, NYHA IV"
+  },
+  {
+   "front": "Inoperable or residual CTEPH?",
+   "back": "Riociguat (sole approved drug) and/or balloon pulmonary angioplasty"
+  },
+  {
+   "front": "Schistosomiasis and PAH?",
+   "back": "5% of infected develop PAH (among most common causes worldwide); with hepatosplenic disease"
+  },
+  {
+   "front": "Three pathways targeted by approved PAH drugs?",
+   "back": "Prostacyclin, nitric oxide, endothelin"
+  },
+  {
+   "front": "Epoprostenol vs treprostinil?",
+   "back": "Epoprostenol: continuous IV, t½ ~6 min, improves survival; treprostinil: t½ ~4 h → SC, IV, inhaled, oral"
+  },
+  {
+   "front": "Selexipag?",
+   "back": "Oral IP receptor agonist; cut hospitalization/progression 43%, no mortality benefit"
+  },
+  {
+   "front": "ERA selectivity?",
+   "back": "Bosentan and macitentan: nonselective ETA/B; ambrisentan: selective ETA"
+  },
+  {
+   "front": "Riociguat mechanism?",
+   "back": "sGC stimulator — stabilizes NO–sGC binding and stimulates sGC independent of NO"
+  },
+  {
+   "front": "Sotatercept?",
+   "back": "Activin ligand trap → restores BMPR2 signaling; +40 m 6-MWD on background therapy; telangiectasia 10.4%"
+  },
+  {
+   "front": "PAH treatment goal (low-risk profile)?",
+   "back": "1-yr mortality <5%: FC I–II, 6-MWD >440 m, cardiac index ≥2.5"
+  },
+  {
+   "front": "Initial therapy, non-vasoreactive PAH without high-risk features?",
+   "back": "Up-front dual oral therapy: tadalafil + ambrisentan (or macitentan) — AMBITION, 50% less worsening"
+  },
+  {
+   "front": "Initial therapy, non-vasoreactive high-risk PAH?",
+   "back": "Triple therapy: IV/SC treprostinil + tadalafil + ambrisentan"
+  },
+  {
+   "front": "High-risk PAH features (Fig. 294-11)?",
+   "back": "pVO2 <11, NT-proBNP >1100, ≥moderate pericardial effusion, CI <2.0, PVR ≥12 WU"
+  },
+  {
+   "front": "Supportive therapy in PAH?",
+   "back": "Low-sodium diet, diuretics incl. MRA, supplemental O2, supervised exercise"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 44-year-old woman with progressive exertional dyspnea undergoes right heart catheterization. Mean pulmonary artery pressure is 32 mmHg, pulmonary artery wedge pressure is 12 mmHg, and pulmonary vascular resistance is 4 Wood units. How is her hemodynamic profile classified?",
+   "options": [
+    "Precapillary pulmonary hypertension",
+    "Isolated postcapillary pulmonary hypertension",
+    "Combined pre-/postcapillary pulmonary hypertension",
+    "No pulmonary hypertension",
+    "Chronic thromboembolic disease without pulmonary hypertension"
+   ],
+   "answer": 0,
+   "explain": "Precapillary PH requires mPAP >20 mmHg, PAWP ≤15 mmHg and PVR >2.0 WU. (B: Isolated postcapillary PH requires PAWP >15 mmHg and PVR ≤2.0 WU.) (C: Combined pre-/postcapillary PH requires PAWP >15 mmHg.) (D: mPAP >20 mmHg meets the current definition of PH.) (E: Chronic thromboembolic disease is defined by the absence of PH.) Source: Ch 0294, Invasive cardiopulmonary hemodynamics"
+  },
+  {
+   "q": "A 52-year-old woman has 8 months of exertional dyspnea and fatigue. Her exam shows an accentuated P2. Pulmonary hypertension is suspected. What is the most important initial screening test?",
+   "options": [
+    "Right heart catheterization",
+    "Echocardiography with agitated saline (bubble) study",
+    "Ventilation-perfusion scan",
+    "Cardiopulmonary exercise testing",
+    "High-resolution chest CT"
+   ],
+   "answer": 1,
+   "explain": "Echocardiography with agitated saline (bubble) study is the most important initial screening test. (A: RHC is the gold standard for diagnosis but follows screening.) (C: V/Q scanning screens for CTEPH once PH is identified.) (D: CPET quantifies functional limitation; low pVO2 is not diagnostic of PH.) (E: HRCT is part of the later stepwise lung assessment.) Source: Ch 0294, Diagnosis"
+  },
+  {
+   "q": "A 34-year-old woman has idiopathic PAH confirmed by right heart catheterization and no high-risk features. During vasoreactivity testing with inhaled nitric oxide, mPAP falls from 48 to 36 mmHg and cardiac output is unchanged. What is the most appropriate long-term therapy?",
+   "options": [
+    "Continuous intravenous epoprostenol",
+    "Up-front ambrisentan plus tadalafil",
+    "A calcium channel blocker",
+    "Sotatercept",
+    "Riociguat"
+   ],
+   "answer": 2,
+   "explain": "A fall in mPAP of ≥10 mmHg to ≤40 mmHg without a fall in cardiac output is a positive vasodilator response. Responders are treated with long-term calcium channel blockers. (A: Parenteral prostacyclin is reserved for high-risk patients.) (B: Up-front dual therapy is for patients without vasoreactivity.) (D: Sotatercept was studied in patients already on vasodilator therapy.) (E: Riociguat is not the treatment for a vasoreactive responder.) Source: Ch 0294, Invasive cardiopulmonary hemodynamics"
+  },
+  {
+   "q": "A 61-year-old man has pulmonary hypertension of unclear cause. He had a pulmonary embolism 2 years ago. Which test is the primary screening test for the condition that should be excluded?",
+   "options": [
+    "High-resolution chest CT",
+    "Echocardiography with bubble study",
+    "Digital subtraction pulmonary angiography",
+    "Ventilation-perfusion scan",
+    "Cardiopulmonary exercise testing"
+   ],
+   "answer": 3,
+   "explain": "The V/Q scan is still the primary test to screen for and diagnose CTEPH. It should be considered in any patient with PH of unclear cause. (A: HRCT evaluates the lung parenchyma, not CTEPH screening.) (B: Echocardiography is the initial PH screening test, already past here.) (C: Digital subtraction angiography is the definitive test, not the screening test.) (E: CPET separates cardiac from pulmonary limitation.) Source: Ch 0294, Assessment of pulmonary arterial thrombosis"
+  },
+  {
+   "q": "A 58-year-old man is diagnosed with chronic thromboembolic pulmonary hypertension. A multidisciplinary team finds proximal webbing and strictures, PVR of 7 Wood units, NYHA class II symptoms and no right heart failure. He has started anticoagulation. What is the preferred definitive therapy?",
+   "options": [
+    "Riociguat alone",
+    "Balloon pulmonary angioplasty",
+    "Up-front ambrisentan plus tadalafil",
+    "Anticoagulation for 3 months, then stop",
+    "Pulmonary endarterectomy at a high-volume center"
+   ],
+   "answer": 4,
+   "explain": "Pulmonary endarterectomy at a high-volume center is preferred for CTEPH with favorable anatomy and profile, and it is curative in many. (A: Riociguat is for patients ineligible for endarterectomy or with residual disease.) (B: BPA is for inoperable or residual disease.) (C: Up-front ERA plus PDE5 inhibitor is the PAH strategy, not CTEPH.) (D: CTEPH requires lifelong anticoagulation.) Source: Ch 0294, Treatment of CTEPH"
+  },
+  {
+   "q": "A 57-year-old woman with limited cutaneous systemic sclerosis (sclerodactyly, telangiectasia) develops exertional dyspnea. Pulmonary function tests show an isolated reduction in DLCO with normal lung volumes. In which category is her pulmonary hypertension most likely?",
+   "options": [
+    "Pulmonary arterial hypertension (group 1)",
+    "PH due to interstitial lung disease (group 3)",
+    "PH due to left heart disease (group 2)",
+    "Chronic thromboembolic PH (group 4)",
+    "PH with unclear/multifactorial mechanisms (group 5)"
+   ],
+   "answer": 0,
+   "explain": "In limited cutaneous scleroderma, PH is likely PAH. An isolated reduction in DLCO is classic for PAH. (B: PH from ILD is typical of diffuse scleroderma; her lung volumes are normal.) (C: Group 2 PH reflects raised left atrial pressure; nothing suggests left heart disease.) (D: Nothing suggests prior thromboembolism.) (E: Systemic sclerosis–associated PAH falls in group 1, not group 5.) Source: Ch 0294, Connective tissue disease"
+  },
+  {
+   "q": "A 45-year-old woman has newly diagnosed idiopathic PAH and a negative vasoreactivity test. She is WHO functional class II, with a 6-minute walk distance of 460 m, cardiac index 2.6 L/min/m², no pericardial effusion and PVR 6 Wood units. What is the most appropriate initial pharmacotherapy?",
+   "options": [
+    "A calcium channel blocker",
+    "Up-front tadalafil plus ambrisentan",
+    "IV treprostinil plus tadalafil plus ambrisentan",
+    "Tadalafil monotherapy",
+    "Oral prostacyclin monotherapy"
+   ],
+   "answer": 1,
+   "explain": "For PAH without vasoreactivity or high-risk findings, initial combination therapy with tadalafil and ambrisentan (or macitentan) should be considered. AMBITION showed 50% less clinical worsening than monotherapy. (A: CCBs are only for vasoreactive patients.) (C: Up-front parenteral triple therapy is for high-risk patients.) (D: Monotherapy was inferior to up-front combination in AMBITION.) (E: Oral prostacyclin has a modest maximal dose and is generally second line.) Source: Ch 0294, Approach to PAH treatment"
+  },
+  {
+   "q": "A 39-year-old man has newly diagnosed heritable PAH and a negative vasoreactivity test. He has a moderate pericardial effusion, cardiac index 1.8 L/min/m², PVR 13 Wood units and markedly elevated NT-proBNP. What is the most appropriate initial regimen?",
+   "options": [
+    "A calcium channel blocker",
+    "Up-front tadalafil plus ambrisentan",
+    "IV or subcutaneous treprostinil plus tadalafil plus ambrisentan",
+    "Oral treprostinil monotherapy",
+    "Balloon pulmonary angioplasty"
+   ],
+   "answer": 2,
+   "explain": "Without vasoreactivity but with high-risk findings, up-front treprostinil (IV or SC) plus tadalafil plus ambrisentan is indicated. High-risk findings include at least a moderate pericardial effusion, cardiac index <2.0 and PVR ≥12 WU. (A: CCBs are for vasoreactive responders only.) (B: Dual oral therapy is for patients without high-risk findings.) (D: Oral prostacyclin is generally second-line therapy.) (E: BPA is a treatment for inoperable CTEPH.) Source: Ch 0294, Approach to PAH treatment (Fig. 294-11)"
+  },
+  {
+   "q": "A 72-year-old woman with heart failure with preserved ejection fraction has dyspnea. Right heart catheterization shows mPAP 30 mmHg, PAWP 22 mmHg and PVR 1.5 Wood units. What is the most appropriate management?",
+   "options": [
+    "Start sildenafil as PH-specific therapy",
+    "Perform vasoreactivity testing",
+    "Start up-front ambrisentan plus tadalafil",
+    "Optimize HFpEF treatment, including SGLT2 inhibitor, mineralocorticoid antagonist, diuretics and salt restriction",
+    "Refer for pulmonary endarterectomy"
+   ],
+   "answer": 3,
+   "explain": "This is isolated postcapillary PH from HFpEF. Disease-specific treatments for HFpEF-PH are lacking, so care focuses on optimizing HFpEF treatment. (A: No PH-specific drug is established for HFpEF-PH.) (B: Vasoreactivity testing is reserved for idiopathic or hereditary PAH.) (C: PAH cannot be diagnosed with postcapillary hemodynamics.) (E: Endarterectomy treats CTEPH.) Source: Ch 0294, Treatment of HFpEF"
+  },
+  {
+   "q": "A 55-year-old woman with scleroderma has unexplained exertional dyspnea. A technically adequate echocardiogram shows normal chamber sizes, but no tricuspid regurgitant jet can be detected. Which interpretation is correct?",
+   "options": [
+    "Pulmonary hypertension is excluded, and no further evaluation is needed",
+    "The absence of TR proves the pulmonary artery pressure is normal",
+    "The study confirms pulmonary hypertension, and PAH therapy can be started",
+    "The study is an indication for vasoreactivity testing",
+    "Pulmonary artery pressure cannot be estimated, and about one-third of such patients have PH, so further assessment is warranted"
+   ],
+   "answer": 4,
+   "explain": "Only an absolutely normal, high-quality echo may obviate further evaluation. Without a TR jet, PA pressure cannot be estimated, and PH is found in one-third of such patients. (A: An echo without TR is distinct from a fully normal study.) (B: Absence of TR means the pressure cannot be estimated.) (C: Diagnosis requires right heart catheterization.) (D: Vasoreactivity testing follows an RHC diagnosis of idiopathic or hereditary PAH.) Source: Ch 0294, Diagnosis"
+  },
+  {
+   "q": "A 50-year-old man with cirrhosis and portal hypertension has dyspnea and hypoxemia. Evaluation shows abnormal pulmonary vasodilation with intrapulmonary shunting, and right heart catheterization shows normal pulmonary pressures. What is the diagnosis?",
+   "options": [
+    "Hepatopulmonary syndrome",
+    "Portopulmonary hypertension",
+    "Chronic thromboembolic pulmonary hypertension",
+    "PH due to left heart disease",
+    "Schistosomiasis-associated PAH"
+   ],
+   "answer": 0,
+   "explain": "Hepatopulmonary syndrome causes dyspnea and hypoxemia through abnormal pulmonary vasodilation and intrapulmonary shunting. (B: Portopulmonary hypertension shows PAH-type vascular remodeling with elevated pressures.) (C: CTEPH involves thromboembolic obstruction with PH.) (D: Group 2 PH requires elevated left atrial pressure and PH.) (E: Schistosomiasis-associated PAH involves PH.) Source: Ch 0294, Portopulmonary hypertension"
+  },
+  {
+   "q": "A 66-year-old woman has chronic thromboembolic pulmonary hypertension. She is not a candidate for pulmonary endarterectomy because of distal disease. Which drug is the sole approved pharmacotherapy for her situation?",
+   "options": [
+    "Sildenafil",
+    "Riociguat",
+    "Bosentan",
+    "Epoprostenol",
+    "Sotatercept"
+   ],
+   "answer": 1,
+   "explain": "Riociguat is the sole approved pharmacotherapy for CTEPH when endarterectomy is ineffective or contraindicated. (A: Sildenafil is a PDE5 inhibitor approved for PAH.) (C: Bosentan is an ERA approved for PAH.) (D: Epoprostenol is an IV prostanoid for PAH.) (E: Sotatercept was studied in PAH.) Source: Ch 0294, Nitric oxide pathway effectors"
+  },
+  {
+   "q": "A 27-year-old man with a large, uncorrected left-to-right intracardiac shunt now has cyanosis, hyperviscosity and weakness. Which condition has developed?",
+   "options": [
+    "Isolated postcapillary pulmonary hypertension",
+    "Chronic thromboembolic pulmonary hypertension",
+    "Eisenmenger's syndrome",
+    "Hepatopulmonary syndrome",
+    "Pulmonary venoocclusive disease"
+   ],
+   "answer": 2,
+   "explain": "Eisenmenger's syndrome results from progressive pulmonary vascular remodeling caused by a large-volume left-to-right shunt. It causes cyanosis, hyperviscosity, weakness and a shortened life span. (A: Isolated postcapillary PH is caused by left heart disease.) (B: CTEPH follows thromboembolic obstruction.) (D: Hepatopulmonary syndrome occurs with liver disease.) (E: PVOD shows venous obliteration, not a shunt-driven picture.) Source: Ch 0294, Congenital heart disease"
+  },
+  {
+   "q": "A patient with PAH on background therapy starts a fusion protein that traps activin ligands to rebalance TGF-β–BMPR2 signaling. Which drug is this?",
+   "options": [
+    "Selexipag",
+    "Macitentan",
+    "Riociguat",
+    "Sotatercept",
+    "Tadalafil"
+   ],
+   "answer": 3,
+   "explain": "Sotatercept is an IgG Fc–activin receptor type II fusion protein. It blocks activin signaling to upregulate BMPR2 bioactivity. (A: Selexipag is an oral IP (prostacyclin) receptor agonist.) (B: Macitentan is a nonselective endothelin receptor antagonist.) (C: Riociguat is a soluble guanylyl cyclase stimulator.) (E: Tadalafil is a PDE5 inhibitor.) Source: Ch 0294, Activin signal inhibitor therapy"
   }
  ]
 },
