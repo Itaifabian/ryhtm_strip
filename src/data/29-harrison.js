@@ -67399,6 +67399,352 @@ const HARRISON_TOPICS = [
  ]
 },
 {
+ "id": "harrison-ch0296-disturbances-of-respiratory-function",
+ "name": "Disturbances of Respiratory Function (Harrison Ch 296)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 296: Disturbances of Respiratory Function.",
+ "chapter": "Pulmonology",
+ "flashcards": [
+  {
+   "front": "FRC definition?",
+   "back": "Passive resting point where outward chest wall recoil balances inward lung recoil (airway pressure 0)"
+  },
+  {
+   "front": "What sets TLC vs RV?",
+   "back": "TLC: lung stiffness at high volume; RV: chest wall stiffness or airway closure"
+  },
+  {
+   "front": "Why is VC of limited use?",
+   "back": "Gives little information about intrinsic properties — interpret TLC and RV individually"
+  },
+  {
+   "front": "Normal airway resistance (Raw)?",
+   "back": "<2 cmH2O/L/s"
+  },
+  {
+   "front": "Mechanism of dynamic expiratory flow limitation?",
+   "back": "Collapsible airways + gas acceleration centrally (Bernoulli effect) narrows airways; more effort gives no more flow"
+  },
+  {
+   "front": "Maximal expiratory flow relative to volume in pulmonary fibrosis vs emphysema?",
+   "back": "Fibrosis: elevated (↑ recoil); emphysema: reduced (↓ recoil)"
+  },
+  {
+   "front": "Cause of inspiratory flow limitation?",
+   "back": "Extrathoracic airway narrowing (tracheal adenoma, posttracheostomy stricture); seldom diffuse airway disease"
+  },
+  {
+   "front": "Most efficient way to modestly raise ventilation?",
+   "back": "Increase tidal volume, not respiratory rate"
+  },
+  {
+   "front": "Dynamic hyperinflation — mechanism and symptom?",
+   "back": "Incomplete exhalation raises operating FRC toward TLC (↓ compliance); patient senses difficulty inhaling"
+  },
+  {
+   "front": "Alveolar ventilation formula?",
+   "back": "VA = (VT − VD) × RR"
+  },
+  {
+   "front": "Effect of a large pulmonary embolus on dead space?",
+   "back": "Increases (ventilation of unperfused lung is wasted)"
+  },
+  {
+   "front": "What reflects adequacy of alveolar ventilation?",
+   "back": "PaCO2 (~40 mmHg); >40 hypoventilation, much <40 hyperventilation"
+  },
+  {
+   "front": "Noninvasive estimate of ventilation?",
+   "back": "Capnography (end-tidal CO2)"
+  },
+  {
+   "front": "Can pure hypoventilation cause severe hypoxemia at sea level on room air?",
+   "back": "Rarely (alveolar gas equation); more possible at altitude"
+  },
+  {
+   "front": "Why is normal O2 uptake perfusion-limited?",
+   "back": "Hb fully saturated after ~1/3 of capillary length"
+  },
+  {
+   "front": "When does diffusion limit O2 uptake?",
+   "back": "High altitude, elite athletes at maximal effort, ILD with thickened perfused alveolar walls"
+  },
+  {
+   "front": "Shunt vs low V/Q — response to supplemental O2?",
+   "back": "Shunt: refractory; low V/Q: responsive"
+  },
+  {
+   "front": "Why is shunt hypoxemia O2-refractory?",
+   "back": "FiO2 can't reach nonventilated alveoli; ventilated-unit blood already ~saturated; dissolved O2 adds little"
+  },
+  {
+   "front": "Five causes of arterial hypoxemia?",
+   "back": "Low inspired PO2, alveolar hypoventilation, low V/Q, shunt, (rarely) diffusion limitation"
+  },
+  {
+   "front": "IPF lung volumes?",
+   "back": "↓ TLC, FRC, RV, FVC"
+  },
+  {
+   "front": "IPF flows, Raw and DLCO?",
+   "back": "Flows high for lung volume; Raw normal; DLCO markedly ↓"
+  },
+  {
+   "front": "IPF flow-volume loop?",
+   "back": "Miniature normal loop shifted to low volumes, flows high for volume"
+  },
+  {
+   "front": "Moderate obesity PFT pattern?",
+   "back": "FRC ↓; TLC and RV normal; flows and DLCO normal"
+  },
+  {
+   "front": "Obesity with low DLCO — consider?",
+   "back": "OSA-related pulmonary arterial hypertension"
+  },
+  {
+   "front": "Myasthenia gravis PFT pattern?",
+   "back": "FRC normal, TLC ↓, RV ↑; FVC/FEV1 ↓; Raw and DLCO normal"
+  },
+  {
+   "front": "Acute asthma PFT pattern?",
+   "back": "TLC normal, RV ↑, FEV1 ↓ with bronchodilator response, Raw ↑, DLCO normal or mildly ↑"
+  },
+  {
+   "front": "Flow-volume loop in asthma/emphysema?",
+   "back": "Scooping (flow falls rapidly with volume)"
+  },
+  {
+   "front": "Hallmark of severe emphysema on PFTs?",
+   "back": "Elevated TLC (hyperinflation); RV very severely ↑"
+  },
+  {
+   "front": "Emphysema Raw and DLCO?",
+   "back": "Raw normal (pure emphysema); DLCO ↓"
+  },
+  {
+   "front": "Emphysema flow-volume loop?",
+   "back": "Marked scooping with initial transient spike (collapsing central airways)"
+  },
+  {
+   "front": "Why little resting hypoxemia in emphysema until severe?",
+   "back": "Poorly ventilated acini are also poorly perfused; PaO2 may fall sharply with exercise"
+  },
+  {
+   "front": "Auto-PEEP?",
+   "back": "Positive end-expiratory alveolar pressure when a breath starts before volume returns to FRC (dynamic hyperinflation)"
+  },
+  {
+   "front": "Limitation of inert gas dilution?",
+   "back": "Underestimates lung volumes in airflow obstruction (poorly ventilated regions)"
+  },
+  {
+   "front": "Body plethysmography principle?",
+   "back": "Panting against closed shutter at FRC; Boyle's law gives thoracic gas volume"
+  },
+  {
+   "front": "Normal range for % predicted lung function?",
+   "back": "85–115%; volumes scale together in health"
+  },
+  {
+   "front": "Pitfall of FEV1/FVC in obstruction?",
+   "back": "↑ RV lowers FVC → ratio may be artifactually normal"
+  },
+  {
+   "front": "Fixed upper airway obstruction on flow-volume loop?",
+   "back": "Inspiratory and/or expiratory flow plateaus"
+  },
+  {
+   "front": "Adequate maximal respiratory pressures?",
+   "back": ">±60 cmH2O at FRC"
+  },
+  {
+   "front": "Supine spirometry for diaphragm weakness?",
+   "back": "Normal FVC drop 3–8%; 10 to >25% in diaphragm weakness/paralysis or neuromuscular disease"
+  },
+  {
+   "front": "DLCO decreased in?",
+   "back": "Pulmonary fibrosis, emphysema, pulmonary hypertension, anemia"
+  },
+  {
+   "front": "DLCO elevated in?",
+   "back": "Asthma, polycythemia, pulmonary hemorrhage"
+  },
+  {
+   "front": "Arterial O2 content formula?",
+   "back": "CaO2 (mL/dL) = 1.39 × Hb × %O2Sat"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 41-year-old woman with fatigable ptosis and dysphagia has dyspnea. Pulmonary function tests show TLC 75% predicted, FRC 100%, RV 120%, FVC 60%, normal airway resistance and DLCO 80%. Which condition best explains this pattern?",
+   "options": [
+    "Respiratory muscle weakness from myasthenia gravis",
+    "Idiopathic pulmonary fibrosis",
+    "Moderate obesity",
+    "Severe emphysema",
+    "Acute asthma"
+   ],
+   "answer": 0,
+   "explain": "In myasthenia gravis FRC stays normal because lung and chest wall recoil are normal, but TLC is low and RV elevated because the muscles cannot drive the system to either extreme. FVC falls as an \"innocent bystander\"; Raw and DLCO are normal. (B: Pulmonary fibrosis lowers TLC, FRC and RV together and markedly reduces DLCO.) (C: Moderate obesity lowers FRC with TLC and RV typically normal.) (D: Severe emphysema elevates TLC, FRC and RV and reduces DLCO.) (E: Acute asthma has normal TLC, elevated Raw and a low FEV1.) Source: Ch 0296, Ventilatory Restriction due to Reduced Muscle Strength"
+  },
+  {
+   "q": "A 58-year-old man with pneumonia has a PaO2 of 55 mmHg on room air. On an FiO2 of 1.0 his PaO2 is 56 mmHg. Which mechanism best explains his hypoxemia?",
+   "options": [
+    "Ventilation/perfusion heterogeneity with low V/Q units",
+    "Shunt through perfused, nonventilated lung",
+    "Alveolar hypoventilation",
+    "Diffusion limitation across the alveolar membrane",
+    "Reduced inspired oxygen tension"
+   ],
+   "answer": 1,
+   "explain": "Hypoxemia from shunt is refractory to supplemental oxygen: raising FiO2 does not change gas in nonventilated alveoli, and blood leaving ventilated units is already nearly saturated. (A: Hypoxemia from V/Q heterogeneity is typically responsive to oxygen therapy.) (C: Severe hypoxemia rarely results from pure alveolar hypoventilation at sea level.) (D: Diffusion limitation occurs only in rare circumstances (altitude, elite athletes, ILD with thickened perfused walls).) (E: Low inspired oxygen tension is not present on an FiO2 of 1.0.) Source: Ch 0296, Ventilation/Perfusion Heterogeneity"
+  },
+  {
+   "q": "A 50-year-old woman with moderate obesity has PFTs showing reduced FRC with normal TLC, RV and flows. She snores loudly and has witnessed apneas. Which additional finding would suggest she has developed pulmonary arterial hypertension?",
+   "options": [
+    "Elevated airway resistance",
+    "Elevated TLC",
+    "Reduced DLCO",
+    "Elevated RV",
+    "Scooping of the flow-volume loop"
+   ],
+   "answer": 2,
+   "explain": "In obesity, flows and DLCO remain normal unless obstructive sleep apnea and chronic intermittent hypoxemia have induced pulmonary arterial hypertension, in which case DLCO may be low. (A: Elevated Raw reflects narrowed central airways, as in acute asthma.) (B: Elevated TLC is the hallmark of emphysema; TLC in obesity is typically unchanged.) (D: RV in obesity is normal (reduced only in massive obesity).) (E: Scooping reflects lower airway obstruction such as asthma or emphysema.) Source: Ch 0296, Ventilatory Restriction due to Chest Wall Abnormality"
+  },
+  {
+   "q": "A 67-year-old former heavy smoker has progressive exertional dyspnea and a hyperinflated chest. Which pulmonary function finding is the hallmark of the hyperinflation in severe emphysema?",
+   "options": [
+    "Elevated airway resistance",
+    "Reduced FRC",
+    "Reduced RV",
+    "Elevated TLC",
+    "Elevated DLCO"
+   ],
+   "answer": 3,
+   "explain": "Loss of lung elastic recoil in severe emphysema produces pulmonary hyperinflation, of which elevated TLC is the hallmark. (A: Raw is normal in \"pure\" emphysema because central airways are relatively unaffected.) (B: FRC is severely elevated in emphysema; reduced FRC is the obesity pattern.) (C: RV is very severely elevated in emphysema.) (E: DLCO is reduced by loss of alveolar surface and capillaries.) Source: Ch 0296, Airflow Obstruction due to Decreased Elastic Recoil"
+  },
+  {
+   "q": "A pulmonologist reviews a patient whose single-breath DLCO is above the predicted value. Which condition is associated with an elevated DLCO?",
+   "options": [
+    "Pulmonary fibrosis",
+    "Emphysema",
+    "Pulmonary hypertension",
+    "Anemia",
+    "Polycythemia"
+   ],
+   "answer": 4,
+   "explain": "Single-breath DLCO may be elevated in asthma, polycythemia and pulmonary hemorrhage, since it increases with capillary hemoglobin. (A: Pulmonary fibrosis thickens and destroys alveolar membranes, decreasing DLCO.) (B: Emphysema destroys alveolar surface and capillaries, decreasing DLCO.) (C: Pulmonary hypertension curtails the pulmonary vasculature, decreasing DLCO.) (D: Anemia reduces alveolar capillary hemoglobin, decreasing DLCO.) Source: Ch 0296, Diffusing Capacity (DLCO)"
+  },
+  {
+   "q": "A 45-year-old woman develops progressive inspiratory stridor months after prolonged mechanical ventilation via tracheostomy. Which condition is most likely to produce inspiratory airflow limitation?",
+   "options": [
+    "Posttracheostomy stricture",
+    "Diffuse asthma",
+    "Emphysema",
+    "Idiopathic pulmonary fibrosis",
+    "Chronic bronchitis"
+   ],
+   "answer": 0,
+   "explain": "During inspiration, negative pleural pressure expands intrathoracic airways, so inspiratory flow limitation seldom results from diffuse airway disease; extrathoracic narrowing such as a posttracheostomy stricture or tracheal adenoma causes it. (B: Inspiratory flow limitation seldom occurs from diffuse pulmonary airway disease such as asthma.) (C: Emphysema reduces maximal expiratory flow through loss of recoil.) (D: Pulmonary fibrosis increases maximal expiratory flow relative to volume.) (E: Chronic bronchitis narrows the airway lumen and reduces expiratory flow; it is diffuse airway disease.) Source: Ch 0296, Flow-Related Mechanical Properties"
+  },
+  {
+   "q": "A 70-year-old man with severe COPD has a TLC by single-breath helium dilution that is much lower than expected from his hyperinflated chest radiograph. Which test best measures his true absolute lung volume?",
+   "options": [
+    "Repeat single-breath helium dilution",
+    "Body plethysmography",
+    "Forced vital capacity on spirometry",
+    "Diffusing capacity for carbon monoxide",
+    "Pulse oximetry"
+   ],
+   "answer": 1,
+   "explain": "Body plethysmography measures thoracic gas volume at FRC by Boyle's law, including poorly ventilated regions; TLC and RV are then calculated from spirometry. (A: Inert gas dilution, especially the single-breath method, underestimates true lung volumes when poorly ventilated regions don't receive the inert gas.) (C: Spirometry discloses relative volume changes but not absolute volumes.) (D: DLCO measures gas exchange across the alveolar membrane, not lung volume.) (E: Pulse oximetry measures hemoglobin saturation only.) Source: Ch 0296, Lung Volumes"
+  },
+  {
+   "q": "A 62-year-old man with a neuromuscular disorder has orthopnea. His physician wants the most sensitive and best-tolerated test for inspiratory muscle weakness. Which test should be ordered?",
+   "options": [
+    "Maximal inspiratory pressure against a closed shutter",
+    "Inert gas dilution lung volumes",
+    "Upright and supine spirometry",
+    "Arterial blood gas",
+    "Diffusing capacity for carbon monoxide"
+   ],
+   "answer": 2,
+   "explain": "Supine spirometry is more sensitive and better tolerated for inspiratory muscle weakness. FVC normally falls ~3–8% supine but 10 to >25% with diaphragmatic weakness or neuromuscular disease. (A: Maximal pressures against a closed shutter are the standard strength test, but the chapter names supine spirometry as more sensitive and better tolerated.) (B: Inert gas dilution measures lung volumes, not muscle strength.) (D: ABG assesses gas exchange, not muscle strength.) (E: DLCO assesses diffusion across the alveolar membrane.) Source: Ch 0296, Respiratory Muscle Strength"
+  },
+  {
+   "q": "A 55-year-old smoker has wheezing. Spirometry shows reduced FEV1 and FVC with a normal FEV1/FVC ratio. Lung volumes show normal TLC and an elevated RV, and airway resistance is elevated. What best explains the normal ratio?",
+   "options": [
+    "Restriction from pulmonary fibrosis",
+    "Chest wall restriction from obesity",
+    "Inadequate patient effort during the maneuver",
+    "Airflow obstruction raising RV and reducing FVC",
+    "Diffusion limitation"
+   ],
+   "answer": 3,
+   "explain": "Airflow obstruction can reduce FVC by raising RV, rendering the FEV1/FVC ratio \"artifactually normal\" and falsely implying no obstruction; the elevated Raw and RV point to obstruction. (A: Pulmonary fibrosis lowers RV and Raw is normal.) (B: Obesity leaves RV and flows normal.) (C: The FVC maneuver achieves flow limitation, so effort has little influence on actual flow.) (E: Diffusion limitation does not affect spirometric volumes.) Source: Ch 0296, Air Flow"
+  },
+  {
+   "q": "A 48-year-old woman has a large saddle pulmonary embolus. Inspired gas reaching the lung distal to the embolus does not contribute to gas exchange. This ventilation is best described as which of the following?",
+   "options": [
+    "Shunt",
+    "Diffusion limitation",
+    "Alveolar hypoventilation",
+    "Low inspired oxygen tension",
+    "Dead space ventilation"
+   ],
+   "answer": 4,
+   "explain": "Ventilation of unperfused lung distal to a pulmonary embolus is physiologic dead space; it is \"wasted\" because it does not contribute to gas exchange. (A: Shunt is the opposite extreme — perfusion of nonventilated lung.) (B: Diffusion limitation concerns gas crossing a perfused alveolar membrane.) (C: Alveolar hypoventilation is reflected by PaCO2 above 40 mmHg, not unperfused lung.) (D: Inspired oxygen tension is unchanged by an embolus.) Source: Ch 0296, Ventilation/Perfusion Heterogeneity"
+  },
+  {
+   "q": "A 30-year-old man is brought in after an opioid overdose with a slow respiratory rate. Which measurement most directly reflects the adequacy of his alveolar ventilation?",
+   "options": [
+    "PaCO2",
+    "PaO2",
+    "Pulse oximetry saturation",
+    "DLCO",
+    "FEV1"
+   ],
+   "answer": 0,
+   "explain": "Alveolar and arterial CO2 tensions are equal and the controller holds PaCO2 near 40 mmHg, so PaCO2 reflects the adequacy of alveolar ventilation; above 40 indicates hypoventilation. (B: PaO2 is also affected by V/Q mismatch, shunt and inspired O2.) (C: Pulse oximetry gives hemoglobin saturation only.) (D: DLCO measures gas exchange across the alveolar membrane.) (E: FEV1 measures airflow, not alveolar ventilation.) Source: Ch 0296, Adequacy of Ventilation"
+  },
+  {
+   "q": "A 24-year-old woman presents with wheezing. FEV1 is 35% predicted before and 75% after bronchodilator. TLC is 100%, RV 120%, airway resistance 2.5 cmH2O/L/s and DLCO 120%. Which diagnosis fits best?",
+   "options": [
+    "Severe emphysema",
+    "Acute asthma",
+    "Idiopathic pulmonary fibrosis",
+    "Moderate obesity",
+    "Myasthenia gravis"
+   ],
+   "answer": 1,
+   "explain": "Acute asthma: normal TLC, elevated RV, FEV1 that improves with bronchodilator, elevated Raw from narrowed central airways, and normal or mildly elevated DLCO (Fig. 296-6). (A: Severe emphysema has elevated TLC, normal Raw, low DLCO and little bronchodilator response.) (C: IPF lowers TLC and RV and markedly reduces DLCO.) (D: Moderate obesity lowers FRC with normal flows and Raw.) (E: Myasthenia gravis has low TLC with normal Raw and DLCO.) Source: Ch 0296, Airflow Obstruction due to Decreased Airway Diameter"
+  },
+  {
+   "q": "A healthy elite cyclist at sea level shows a fall in arterial oxygen saturation during a maximal effort test. His lungs are normal. Which mechanism is most likely?",
+   "options": [
+    "Shunt",
+    "Low inspired oxygen tension",
+    "Diffusion limitation",
+    "Alveolar hypoventilation",
+    "Dead space ventilation from pulmonary embolus"
+   ],
+   "answer": 2,
+   "explain": "Oxygen uptake from normal lungs is diffusion limited only in rare circumstances, such as high altitude or high-performance athletes exerting maximal effort. (A: Shunt requires perfusion of nonventilated lung; his lungs are normal.) (B: At sea level inspired oxygen tension is not reduced.) (D: Ventilation increases during exercise (sometimes >20-fold), not falls.) (E: He has no embolus and normal lungs.) Source: Ch 0296, Diffusion"
+  },
+  {
+   "q": "A 68-year-old man with idiopathic pulmonary fibrosis has a small flow-volume loop shifted to low lung volumes, with maximal expiratory flows that are higher than normal for any given volume. What explains the elevated flows relative to lung volume?",
+   "options": [
+    "Bronchodilation lowering airway resistance below normal",
+    "Dynamic hyperinflation",
+    "Loss of lung elastic recoil",
+    "Increased lung recoil and radial traction widening the airways",
+    "Increased chest wall stiffness"
+   ],
+   "answer": 3,
+   "explain": "Increased lung recoil drives greater maximal flow at any volume, and stiff parenchyma exerts more radial traction on bronchi, relatively increasing airway diameter; Raw is normal. (A: Raw in IPF is normal, not reduced below normal by bronchodilation.) (B: Dynamic hyperinflation occurs in severe airflow obstruction and raises operating FRC.) (C: Loss of recoil (emphysema) reduces maximal expiratory flow.) (E: Chest wall stiffening is not the mechanism for flows in IPF.) Source: Ch 0296, Ventilatory Restriction due to Increased Elastic Recoil"
+  }
+ ]
+},
+{
  "id": "harrison-ch0298-asthma",
  "name": "Asthma (Harrison Ch 298)",
  "blurb": "Step 2 CK review of Harrison's 22e Chapter 298: Asthma.",
@@ -67705,6 +68051,1474 @@ const HARRISON_TOPICS = [
    ],
    "answer": 4,
    "explain": "For exercise symptoms in otherwise controlled asthma: warm up, use a mask in cold weather, and pretreat with a SABA (or ICS-formoterol). LABAs alone are discouraged, and an LTRA can be used for regular exercise. (A: LABA monotherapy is discouraged.) (B: Daily high-dose ICS is unnecessary exposure.) (C: Stopping exercise is unnecessary.) (D: Oral steroids are inappropriate.) Source: Ch 0298, Exercise-Induced Symptoms"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0299-hypersensitivity-pneumonitis-and-pulmonary-infiltrates-with-eosinophilia",
+ "name": "Hypersensitivity Pneumonitis and Pulmonary Infiltrates with Eosinophilia (Harrison Ch 299)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 299: Hypersensitivity Pneumonitis and Pulmonary Infiltrates with Eosinophilia.",
+ "chapter": "Pulmonology",
+ "flashcards": [
+  {
+   "front": "Hypersensitivity pneumonitis (HP) — mechanism?",
+   "back": "Immune reaction to inhaled antigens small enough to reach alveoli/small airways; dysregulated TH1/TH17; specific IgG (necessary but not sufficient)"
+  },
+  {
+   "front": "US groups at particular risk for HP?",
+   "back": "Farmers, bird owners, industrial workers, hot tub users"
+  },
+  {
+   "front": "Farmer's lung — antigen and source?",
+   "back": "Thermophilic actinomycetes (Saccharopolyspora rectivirgula) or Aspergillus; grain, moldy hay, silage"
+  },
+  {
+   "front": "Bird fancier's lung — antigen?",
+   "back": "Feathers, droppings, serum proteins (parakeets, pigeons, budgerigars)"
+  },
+  {
+   "front": "Hot tub lung — antigen?",
+   "back": "Mycobacterium avium complex (and Cladosporium): HP rather than frank infection"
+  },
+  {
+   "front": "Chemical worker's lung — antigen?",
+   "back": "Isocyanates (diphenylmethane/toluene diisocyanate): polyurethane foam, varnish, lacquer"
+  },
+  {
+   "front": "Current HP classification (guidelines)?",
+   "back": "Nonfibrotic vs fibrotic (replacing acute/subacute/chronic)"
+  },
+  {
+   "front": "Acute HP course?",
+   "back": "Fever, chills, dyspnea, cough; resolves in hours–days off exposure; recurs with re-exposure"
+  },
+  {
+   "front": "Chronic HP features?",
+   "back": "Insidious dyspnea, cough, fatigue, weight loss, clubbing; may be irreversible despite antigen removal; can mirror IPF prognosis"
+  },
+  {
+   "front": "Foundation of HP diagnosis?",
+   "back": "Exposure history correlating with symptoms (home/work visit if needed)"
+  },
+  {
+   "front": "HRCT in nonfibrotic HP?",
+   "back": "Ground-glass opacities, centrilobular nodules, air trapping on expiration (mosaic)"
+  },
+  {
+   "front": "HRCT: fibrotic HP vs IPF?",
+   "back": "Reticulation, traction bronchiectasis, possible honeycombing, but HP frequently spares the lung bases"
+  },
+  {
+   "front": "PFT pattern in HP?",
+   "back": "Restrictive or obstructive — pattern not diagnostic; ↓DLCO esp. fibrotic; used to track response"
+  },
+  {
+   "front": "Value and limits of serum precipitins in HP?",
+   "back": "Useful adjunct; positive in many asymptomatic exposed people; limited panels often false-negative"
+  },
+  {
+   "front": "BAL in HP?",
+   "back": "Lymphocytosis (lower threshold in smokers); CD4/CD8 usually <1 (nonspecific)"
+  },
+  {
+   "front": "HP vs sarcoid granulomas?",
+   "back": "HP: loose, poorly formed noncaseating granulomas near small airways; sarcoid: well formed (+ hilar adenopathy, extrapulmonary)"
+  },
+  {
+   "front": "Strongest predictor in the HP clinical prediction rule?",
+   "back": "Exposure to a known HP antigen (others: precipitins, recurrent symptoms, symptoms 4–8 h after exposure, inspiratory crackles, weight loss)"
+  },
+  {
+   "front": "Organic toxic dust syndrome vs HP?",
+   "back": "OTDS: organic dust (grain, moldy silage) without prior sensitization or specific IgG"
+  },
+  {
+   "front": "Mainstay of HP treatment?",
+   "back": "Antigen avoidance (remove birds/molds, ventilation); respirators may not protect sensitized patients"
+  },
+  {
+   "front": "Role of glucocorticoids in HP?",
+   "back": "Severe nonfibrotic or fibrotic disease: speed symptom resolution, do not change long-term outcome"
+  },
+  {
+   "front": "HP prednisone regimen?",
+   "back": "0.5–1 mg/kg IBW/day (max 60 mg/d) for 1–2 wk, taper over 2–6 wk"
+  },
+  {
+   "front": "Progressive fibrotic HP treatment?",
+   "back": "Antifibrotics (nintedanib or pirfenidone); lung transplant if advanced"
+  },
+  {
+   "front": "Acute eosinophilic pneumonia — typical patient and triggers?",
+   "back": "Previously healthy male 20–40, no asthma; recent start of smoking, vaping, renovation dust"
+  },
+  {
+   "front": "Key diagnostic test in acute eosinophilic pneumonia?",
+   "back": "BAL eosinophils >25% (presentation mimics ALI/ARDS)"
+  },
+  {
+   "front": "Acute EP: peripheral eosinophilia?",
+   "back": "Often absent at presentation; appears between days 7 and 30"
+  },
+  {
+   "front": "Acute EP criteria (Table 299-3)?",
+   "back": "Febrile illness <1 month, hypoxemic failure, diffuse infiltrates, BAL eos >25%, no infection or culprit drug, quick steroid response, no relapse off steroids"
+  },
+  {
+   "front": "Acute EP course and prognosis?",
+   "back": "Often ICU/ventilation, no other organ failure; highly steroid-responsive; full recovery without recurrence"
+  },
+  {
+   "front": "Chronic eosinophilic pneumonia — typical patient?",
+   "back": "Female nonsmoker ~45, most with asthma; subacute over weeks–months"
+  },
+  {
+   "front": "Pathognomonic chest x-ray of chronic EP?",
+   "back": "Peripheral 'photographic negative of pulmonary edema' (migratory) — seen in <25%"
+  },
+  {
+   "front": "Chronic EP eosinophil levels?",
+   "back": "Blood eosinophilia in ~90% (>30% of WBC); BAL ~60%"
+  },
+  {
+   "front": "Chronic EP vs acute EP after steroids?",
+   "back": "Both respond rapidly, but >50% of chronic EP relapse and need months–years of steroids"
+  },
+  {
+   "front": "EGPA defining features?",
+   "back": "Eosinophilic vasculitis with asthma + multiorgan involvement (asthma, eosinophilia, neuropathy, infiltrates, sinus disease)"
+  },
+  {
+   "front": "Asthma therapies associated with EGPA?",
+   "back": "Leukotriene modifiers, omalizumab, dupilumab (possibly via steroid withdrawal)"
+  },
+  {
+   "front": "Three phases of EGPA?",
+   "back": "Prodromal (asthma, rhinitis) → eosinophilic infiltrative → vasculitic (constitutional)"
+  },
+  {
+   "front": "Typical neurologic lesion in EGPA?",
+   "back": "Mononeuritis multiplex, most often peroneal nerve (>3/4 have neuro involvement)"
+  },
+  {
+   "front": "EGPA organ involvement with worse prognosis?",
+   "back": "Cardiac (primary target), GI, renal"
+  },
+  {
+   "front": "EGPA eosinophil and ANCA findings?",
+   "back": "Eosinophils >1000/µL or >10% WBC (>80% at diagnosis); ANCA in ~1/3, mostly p-ANCA (MPO)"
+  },
+  {
+   "front": "Why can asthma treatment delay EGPA diagnosis?",
+   "back": "Corticosteroids mask systemic eosinophilia and vasculitis"
+  },
+  {
+   "front": "EGPA survival untreated vs treated?",
+   "back": "Untreated up to 50% die within 3 months; treated 6-yr survival >70%"
+  },
+  {
+   "front": "EGPA relapse — rate and herald?",
+   "back": "~25%, often with steroid taper; rising eosinophil count"
+  },
+  {
+   "front": "Severe EGPA (cardiac/GI/renal) treatment?",
+   "back": "Higher-dose steroids + cyclophosphamide or rituximab; mepolizumab/benralizumab are steroid-sparing; plasma exchange no benefit"
+  },
+  {
+   "front": "Hypereosinophilic syndrome definition?",
+   "back": "Persistent eosinophilia >1500/µL with end-organ damage, no secondary cause"
+  },
+  {
+   "front": "Myeloproliferative HES — lesion and treatment?",
+   "back": "FIP1L1-PDGFRA fusion (4q12 deletion) → imatinib; clues: ↑B12, ↑tryptase, splenomegaly"
+  },
+  {
+   "front": "HES cardiac involvement and steroid response?",
+   "back": "Myocarditis, endomyocardial fibrosis, restrictive cardiomyopathy; <50% respond to steroids; ANCA negative"
+  },
+  {
+   "front": "ABPA diagnosis?",
+   "back": "Asthma (or CF) with peripheral eosinophilia, total IgE >500 IU/mL, Aspergillus sensitization (skin test/specific IgE); central bronchiectasis classic but not required"
+  },
+  {
+   "front": "ABPA treatment?",
+   "back": "Systemic steroids tapered over 3–6 months; itraconazole/voriconazole for 4 months; omalizumab in severe (esp. CF)"
+  },
+  {
+   "front": "Löffler syndrome?",
+   "back": "Transient infiltrates + eosinophilia from larval lung passage — most often Ascaris (also hookworm)"
+  },
+  {
+   "front": "Strongyloides risk with glucocorticoids?",
+   "back": "Potentially fatal hyperinfection; endemic in southeastern US and Appalachia"
+  },
+  {
+   "front": "Most common cause of eosinophilic infiltrates in the US?",
+   "back": "Drug-induced (NSAIDs, systemic antibiotics); treat by removing the drug ± steroids"
+  },
+  {
+   "front": "Tropical eosinophilia — cause and treatment?",
+   "back": "Filarial (Wuchereria); diethylcarbamazine"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 52-year-old man has had 3 months of cough and exertional dyspnea that ease when he travels. He uses an indoor hot tub daily. HRCT shows ground-glass opacities and centrilobular nodules. Which antigen is most likely responsible?",
+   "options": [
+    "Thermophilic actinomycetes",
+    "Isocyanates",
+    "Mycobacterium avium complex",
+    "Bacillus subtilis enzymes",
+    "Trichosporon cutaneum"
+   ],
+   "answer": 2,
+   "explain": "Hot tub lung is caused by Mycobacterium avium complex (or Cladosporium) in contaminated water. Here mycobacteria cause HP rather than frank infection. (A: Thermophilic actinomycetes cause farmer's lung and bagassosis (hay, grain, sugarcane).) (B: Isocyanates cause chemical worker's lung (polyurethane foam, varnish, lacquer).) (D: Bacillus subtilis enzymes cause detergent worker's lung.) (E: Trichosporon cutaneum causes summer-type pneumonitis in Japan.) Source: Ch 0299, Offending Antigens (Table 299-1)"
+  },
+  {
+   "q": "A 48-year-old woman who keeps several pigeons at home has recurrent fever, chills, cough and dyspnea starting 4–8 hours after cleaning their cages. Serum precipitins to avian antigens are positive and HRCT shows nonfibrotic changes. What is the mainstay of treatment?",
+   "options": [
+    "Removal of the birds from the home (antigen avoidance)",
+    "Indefinite prednisone while she continues to keep the birds",
+    "Nintedanib",
+    "A respirator worn while cleaning, relied on as full protection",
+    "Itraconazole for 4 months"
+   ],
+   "answer": 0,
+   "explain": "The mainstay of HP treatment is antigen avoidance, such as removing birds. Nonfibrotic HP often needs no drug therapy. (B: Glucocorticoids speed symptom resolution but do not change long-term outcome, and they do not replace avoidance.) (C: Antifibrotics are considered only for progressive lung fibrosis.) (D: Respirators may not provide adequate protection for sensitized individuals.) (E: Itraconazole is used in ABPA to reduce Aspergillus antigen load.) Source: Ch 0299, Treatment: Hypersensitivity Pneumonitis"
+  },
+  {
+   "q": "A 66-year-old man who has kept parakeets for decades has progressive dyspnea and a reduced DLCO. HRCT shows reticulation, traction bronchiectasis and honeycombing. Which HRCT feature would favor fibrotic hypersensitivity pneumonitis over idiopathic pulmonary fibrosis?",
+   "options": [
+    "Subpleural honeycombing",
+    "Traction bronchiectasis",
+    "Prominent hilar adenopathy",
+    "Relative sparing of the lung bases",
+    "Peripheral opacities in a \"photographic negative of pulmonary edema\" pattern"
+   ],
+   "answer": 3,
+   "explain": "Honeycombing like that in IPF can occur in advanced HP, but unlike in IPF the lung bases are frequently spared. (A: Subpleural honeycombing is seen in both advanced HP and IPF.) (B: Traction bronchiectasis occurs in fibrotic HP and does not separate it from IPF.) (C: Prominent hilar adenopathy points toward sarcoidosis.) (E: The \"photographic negative of pulmonary edema\" pattern is pathognomonic of chronic eosinophilic pneumonia.) Source: Ch 0299, Diagnosis — High-resolution CT"
+  },
+  {
+   "q": "A 40-year-old dairy farmer with no respiratory symptoms is found on screening to have IgG precipitins against thermophilic actinomycetes. How should this result be interpreted?",
+   "options": [
+    "It establishes a diagnosis of farmer's lung",
+    "It shows sensitization, which is common in asymptomatic exposed people and is insufficient for diagnosis",
+    "It excludes organic toxic dust syndrome as a future risk",
+    "It indicates allergic bronchopulmonary aspergillosis",
+    "It mandates a course of glucocorticoids"
+   ],
+   "answer": 1,
+   "explain": "Specific IgG shows sensitization, which is necessary for HP but not sufficient. Many asymptomatic, highly exposed people (farmers, pigeon breeders) have it. (A: An immune response alone is not sufficient to establish HP.) (C: OTDS needs no prior sensitization and has no specific IgG, so a positive test says nothing about protection from it.) (D: ABPA requires Aspergillus sensitization (skin test or specific IgE) with eosinophilia and high IgE, in asthma or CF.) (E: Without disease there is no indication for steroids, which are reserved for severe HP.) Source: Ch 0299, Diagnosis — Serum Precipitins"
+  },
+  {
+   "q": "A 30-year-old man develops fever, cough and myalgias hours after his first day shoveling moldy silage. He has never had similar symptoms. Specific IgG antibodies to farm antigens are negative. Which diagnosis best fits?",
+   "options": [
+    "Farmer's lung",
+    "Acute eosinophilic pneumonia",
+    "Allergic bronchopulmonary aspergillosis",
+    "Löffler syndrome",
+    "Organic toxic dust syndrome"
+   ],
+   "answer": 4,
+   "explain": "OTDS follows organic dust exposure (grain, moldy silage) without prior antigen sensitization and without positive specific IgG. (A: Farmer's lung is HP, which requires sensitization with specific IgG.) (B: Acute EP is a respiratory failure syndrome with BAL eosinophilia >25%. It is linked to smoking or vaping, not to a single silage exposure with no sensitization.) (C: ABPA presents as refractory asthma with eosinophilia and high IgE.) (D: Löffler syndrome is transient eosinophilic infiltrates from helminth larvae passing through the lungs.) Source: Ch 0299, Differential Diagnosis"
+  },
+  {
+   "q": "A 24-year-old previously healthy man who began vaping 3 weeks ago develops fever, pleuritic chest pain and hypoxemic respiratory failure requiring intubation. Chest x-ray shows diffuse infiltrates, and the WBC count is elevated without peripheral eosinophilia. Cultures are negative and he takes no medications. Which finding would establish the most likely diagnosis?",
+   "options": [
+    "Persistent blood eosinophilia >1500/µL",
+    "Positive p-ANCA with anti-MPO",
+    "Bronchoalveolar lavage eosinophils >25%",
+    "Positive Aspergillus skin test",
+    "BAL lymphocytosis with a CD4+/CD8+ ratio <1"
+   ],
+   "answer": 2,
+   "explain": "Acute EP mimics ALI/ARDS until BAL shows >25% eosinophils. Peripheral eosinophilia is often absent at presentation, appearing between days 7 and 30. (A: Persistent eosinophilia >1500/µL with end-organ damage defines HES.) (B: p-ANCA (anti-MPO) is found in about one-third of EGPA.) (D: Aspergillus sensitization is a criterion for ABPA.) (E: BAL lymphocytosis with a CD4/CD8 ratio <1 is characteristic of HP.) Source: Ch 0299, Acute Eosinophilic Pneumonia (Table 299-3)"
+  },
+  {
+   "q": "A 45-year-old woman who has never smoked and has long-standing asthma has had 2 months of cough, low-grade fever, night sweats and weight loss. Blood eosinophils are 35% of WBC, and chest x-ray shows bilateral peripheral opacities sparing the central lung. She has no neuropathy, skin or GI findings. What is the expected course after corticosteroids are started?",
+   "options": [
+    "Rapid improvement, but relapse in more than half of patients, often needing prolonged steroids",
+    "Complete recovery without recurrence in almost all patients",
+    "Response in fewer than half of patients, requiring imatinib",
+    "No response to steroids; antifibrotic therapy needed",
+    "Rapid improvement, with plasma exchange required to prevent relapse"
+   ],
+   "answer": 0,
+   "explain": "Chronic EP responds rapidly to corticosteroids, but more than 50% relapse and many need steroids for months to years. (B: Recovery without recurrence characterizes acute EP.) (C: A response in fewer than half, with imatinib for the myeloproliferative variant, describes HES.) (D: Chronic EP is highly steroid-responsive, with minimal fibrosis on biopsy.) (E: The chapter states plasma exchange adds no benefit in EGPA, and it is not part of chronic EP care.) Source: Ch 0299, Chronic Eosinophilic Pneumonia"
+  },
+  {
+   "q": "A 50-year-old woman developed asthma at age 41 and has no family history of atopy. She now has right foot drop, palpable purpura, chronic sinusitis and migratory patchy infiltrates. Eosinophils are 18% of WBC, and p-ANCA with anti-MPO is positive. What is the most likely diagnosis?",
+   "options": [
+    "Chronic eosinophilic pneumonia",
+    "Acute eosinophilic pneumonia",
+    "Allergic bronchopulmonary aspergillosis",
+    "Eosinophilic granulomatosis with polyangiitis",
+    "Lymphocytic hypereosinophilic syndrome"
+   ],
+   "answer": 3,
+   "explain": "Late-onset asthma without a family history of atopy, mononeuritis multiplex (peroneal nerve), palpable purpura, sinus disease, migratory infiltrates, eosinophilia >10% and p-ANCA/MPO all point to EGPA. (A: In chronic EP, nonrespiratory features are uncommon, and their presence suggests EGPA or HES.) (B: Acute EP occurs in previously healthy people without asthma, with respiratory failure and no other organ dysfunction.) (C: ABPA presents as refractory asthma with mucus plugs, not vasculitic neuropathy and purpura.) (E: HES is typically not associated with ANCA.) Source: Ch 0299, Eosinophilic Granulomatosis with Polyangiitis"
+  },
+  {
+   "q": "A 55-year-old man with newly diagnosed eosinophilic granulomatosis with polyangiitis has heart failure from myocardial involvement and bloody diarrhea from ischemic bowel. Which treatment approach is most appropriate?",
+   "options": [
+    "Plasma exchange added to corticosteroids",
+    "Higher-dose corticosteroids plus cyclophosphamide or rituximab",
+    "Imatinib",
+    "Itraconazole for 4 months",
+    "Inhaled corticosteroids alone"
+   ],
+   "answer": 1,
+   "explain": "Myocardial, GI and renal involvement portend a poor prognosis in EGPA. Induction with higher-dose corticosteroids plus cyclophosphamide or rituximab is warranted. (A: Plasma exchange has not been shown to provide additional benefit.) (C: Imatinib is for myeloproliferative HES (FIP1L1-PDGFRA).) (D: Itraconazole reduces antigen load in ABPA.) (E: Systemic corticosteroids are the initial treatment of EGPA, and severe organ involvement warrants intensified therapy.) Source: Ch 0299, Treatment and Prognosis of EGPA"
+  },
+  {
+   "q": "A 38-year-old man has persistent eosinophilia of 4000/µL, splenomegaly, raised serum vitamin B12 and tryptase, and echocardiographic restrictive cardiomyopathy. Secondary causes are excluded, ANCA is negative, and testing shows a FIP1L1-PDGFRA fusion. Which therapy is most appropriate?",
+   "options": [
+    "Cyclophosphamide",
+    "Diethylcarbamazine",
+    "Imatinib",
+    "Itraconazole",
+    "Omalizumab"
+   ],
+   "answer": 2,
+   "explain": "Myeloproliferative HES with the FIP1L1-PDGFRA fusion (4q12 deletion, a constitutively active tyrosine kinase) is often responsive to imatinib. (A: Cyclophosphamide is added for severe EGPA.) (B: Diethylcarbamazine treats filarial tropical eosinophilia.) (D: Itraconazole is used in ABPA.) (E: Omalizumab is described for severe ABPA, especially with cystic fibrosis.) Source: Ch 0299, Hypereosinophilic Syndromes"
+  },
+  {
+   "q": "A 34-year-old woman has asthma that remains poorly controlled despite usual therapy, with cough producing brownish mucus plugs. Blood eosinophils are high and total IgE is 1200 IU/mL. Which additional finding is required to establish allergic bronchopulmonary aspergillosis?",
+   "options": [
+    "Central bronchiectasis on CT",
+    "Positive serum precipitins to Aspergillus",
+    "BAL eosinophils >25%",
+    "Aspergillus sensitization on skin testing or by specific IgE",
+    "Positive ANCA"
+   ],
+   "answer": 3,
+   "explain": "Diagnosing ABPA requires showing sensitivity to Aspergillus antigens by skin test reactivity and/or specific IgE, along with eosinophilia and IgE >500 IU/mL. (A: Central bronchiectasis is classic but not necessary for the diagnosis.) (B: Precipitins or specific IgG to Aspergillus are only an adjunct criterion.) (C: BAL eosinophils >25% is the diagnostic key in acute EP.) (E: ANCA is associated with EGPA.) Source: Ch 0299, Allergic Bronchopulmonary Aspergillosis"
+  },
+  {
+   "q": "A 62-year-old man raised in rural Appalachia has years of intermittent cough and wheeze with peripheral eosinophilia between flares. He is about to start high-dose glucocorticoids for a new diagnosis. Which complication is the most important to anticipate and prevent?",
+   "options": [
+    "Strongyloides hyperinfection syndrome",
+    "Löffler syndrome from Ascaris larval migration",
+    "Allergic bronchopulmonary aspergillosis",
+    "Acute eosinophilic pneumonia",
+    "Tropical eosinophilia from Wuchereria"
+   ],
+   "answer": 0,
+   "explain": "Chronic Strongyloides infection causes recurrent respiratory symptoms with eosinophilia between flares, and it is endemic to the southeastern US and Appalachia. In immunocompromised hosts, including patients on glucocorticoids, it can cause a potentially fatal hyperinfection syndrome. (B: Löffler syndrome is transient and self-limited.) (C: ABPA presents as refractory asthma with brownish mucus plugs and high IgE.) (D: Acute EP occurs in previously healthy people and is linked to new smoking or vaping.) (E: Filarial tropical eosinophilia occurs mainly in southern Asia, Africa and South America.) Source: Ch 0299, Infectious Processes; Global Considerations"
+  },
+  {
+   "q": "A 58-year-old man in Ohio develops cough and dyspnea 2 weeks after starting a new NSAID for back pain. Chest imaging shows patchy infiltrates and peripheral eosinophilia is present. He has no asthma, no travel and no other organ involvement. What is the most likely cause?",
+   "options": [
+    "Filarial infection",
+    "Strongyloides infection",
+    "Eosinophilic granulomatosis with polyangiitis",
+    "Chronic eosinophilic pneumonia",
+    "Drug-induced eosinophilic pneumonia"
+   ],
+   "answer": 4,
+   "explain": "In the US, drug-induced eosinophilic pneumonia is the most common cause of eosinophilic pulmonary infiltrates, and NSAIDs are common culprits. Treatment is removing the drug, with glucocorticoids if symptoms are severe. (A: Filarial infection should be considered with travel or immigration.) (B: Strongyloides causes recurrent symptoms over years in endemic regions.) (C: EGPA requires asthma with eosinophilic vasculitis and multiorgan involvement.) (D: Chronic EP typically occurs in women with asthma and evolves over weeks to months.) Source: Ch 0299, Drugs and Toxins; Global Considerations"
+  },
+  {
+   "q": "A 44-year-old active smoker who keeps birds is evaluated for suspected hypersensitivity pneumonitis. BAL lymphocytes are only modestly increased. How should the BAL be interpreted?",
+   "options": [
+    "The typical CD4+/CD8+ ratio in HP is >1, which would confirm the diagnosis",
+    "Smoking lowers BAL lymphocyte percentages, so a lower threshold for lymphocytosis applies",
+    "Active smoking excludes hypersensitivity pneumonitis",
+    "BAL lymphocytosis is specific for hypersensitivity pneumonitis",
+    "A BAL is required to establish any diagnosis of hypersensitivity pneumonitis"
+   ],
+   "answer": 1,
+   "explain": "BAL lymphocytosis is characteristic of HP, but in active smokers a lower threshold should be used, because smoking lowers lymphocyte percentages. (A: Most HP cases have a CD4+/CD8+ ratio <1, and even that is nonspecific.) (C: Smokers have a decreased risk of HP, but smoking does not exclude it.) (D: BAL lymphocytosis is characteristic but not specific.) (E: BAL and histology are not absolutely necessary to establish HP.) Source: Ch 0299, Diagnosis — Bronchoscopy"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0300-occupational-and-environmental-lung-disease",
+ "name": "Occupational and Environmental Lung Disease (Harrison Ch 300)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 300: Occupational and Environmental Lung Disease.",
+ "chapter": "Pulmonology",
+ "flashcards": [
+  {
+   "front": "Key to diagnosing occupational/environmental lung disease?",
+   "back": "Careful exposure history — disease presents the same as non-occupational disease"
+  },
+  {
+   "front": "Share of adult asthma and COPD burden due to occupation?",
+   "back": "~15–20%"
+  },
+  {
+   "front": "Exposure-history clues to work-related disease?",
+   "back": "Temporal relation of symptoms to work; coworkers with similar complaints; hobbies, home, past exposures"
+  },
+  {
+   "front": "Test for an acute bronchoconstrictive response at work?",
+   "back": "FEV1 before and after a work shift"
+  },
+  {
+   "front": "Small rounded opacities on CXR (pneumoconiosis)?",
+   "back": "Silicosis or coal worker's pneumoconiosis — film may look extensive with minimal impairment"
+  },
+  {
+   "front": "Small linear/irregular opacities on CXR (pneumoconiosis)?",
+   "back": "Asbestosis — CXR may underestimate impairment until late"
+  },
+  {
+   "front": "Imaging most sensitive for interstitial change after dust exposure?",
+   "back": "HRCT (CT also better than CXR for pleural thickening)"
+  },
+  {
+   "front": "Water-soluble irritant gases (ammonia, SO2) — site and effect?",
+   "back": "Upper and proximal airways: irritation and bronchoconstriction"
+  },
+  {
+   "front": "Less soluble gases (NO2, phosgene) — site and effect?",
+   "back": "Reach bronchioles/alveoli: acute chemical pneumonitis, delayed pulmonary edema"
+  },
+  {
+   "front": "Particle size that reaches below the larynx?",
+   "back": "<10 μm (>10–15 μm stopped in nose and throat)"
+  },
+  {
+   "front": "Ultrafine particles (<0.1 μm)?",
+   "back": "Most numerous; can enter the circulation and reach extrapulmonary sites"
+  },
+  {
+   "front": "Asbestosis latency and pattern?",
+   "back": "Usually ≥10 years of exposure; lower-lobe linear opacities; restrictive PFTs with low DLCO"
+  },
+  {
+   "front": "HRCT sign characteristic of asbestosis?",
+   "back": "Subpleural curvilinear lines (5–10 mm, parallel to pleura) with subpleural reticulation"
+  },
+  {
+   "front": "Significance of pleural plaques?",
+   "back": "Marker of past asbestos exposure only — not impairment (parietal pleura, diaphragm, cardiac border)"
+  },
+  {
+   "front": "Treatment of asbestosis?",
+   "back": "No specific therapy — supportive, as for any diffuse interstitial fibrosis"
+  },
+  {
+   "front": "Most common cancer from asbestos?",
+   "back": "Lung cancer (any histology); latency ≥15–19 years"
+  },
+  {
+   "front": "Asbestos plus smoking and lung cancer risk?",
+   "back": "Risk greater than the additive effect of each"
+  },
+  {
+   "front": "Mesothelioma and asbestos — key features?",
+   "back": "Not linked to smoking; can follow ≤1–2 yr exposure up to 40 yr earlier; >80% asbestos-associated"
+  },
+  {
+   "front": "Occupations with asbestos exposure?",
+   "back": "Shipbuilding, construction (pipe fitters, boilermakers), insulation, brake/clutch linings; bystanders too"
+  },
+  {
+   "front": "Silica exposures?",
+   "back": "Mining, sandblasting, stonecutting, quarrying (granite), foundry, glass/cement; denim sandblasting, artificial stone countertops"
+  },
+  {
+   "front": "Acute silicosis — exposure, picture, treatment?",
+   "back": "Months of heavy exposure; resembles alveolar proteinosis; HRCT 'crazy paving'; whole-lung lavage may help"
+  },
+  {
+   "front": "Simple chronic silicosis?",
+   "back": "Small rounded upper-lobe opacities after 15–20 yr, usually no impairment; eggshell hilar node calcification (up to 20%)"
+  },
+  {
+   "front": "Complicated silicosis / PMF?",
+   "back": "Conglomerate masses >1 cm; progressive massive fibrosis; can progress without further exposure"
+  },
+  {
+   "front": "Infection risk in silicosis and why?",
+   "back": "TB, atypical mycobacteria, fungi — alveolar macrophage dysfunction; longer latent TB treatment"
+  },
+  {
+   "front": "Autoimmune complications of silica?",
+   "back": "Rheumatoid arthritis, scleroderma (immunoadjuvant effect)"
+  },
+  {
+   "front": "Silicates that may carry asbestos risk?",
+   "back": "Talc and vermiculite (asbestos contamination)"
+  },
+  {
+   "front": "Simple vs complicated CWP?",
+   "back": "Simple: small rounded opacities after 15–20 yr, usually no impairment. Complicated: nodules ≥1 cm in upper lungs → PMF"
+  },
+  {
+   "front": "Other lung effects of coal dust?",
+   "back": "Chronic bronchitis and COPD, additive to smoking"
+  },
+  {
+   "front": "Caplan syndrome?",
+   "back": "Pneumoconiotic nodules (coal or silica) plus seropositive rheumatoid arthritis"
+  },
+  {
+   "front": "Chronic beryllium disease mimics?",
+   "back": "Sarcoidosis — granulomatous disease; ask about beryllium in any 'sarcoidosis'"
+  },
+  {
+   "front": "Test distinguishing CBD from sarcoidosis?",
+   "back": "Beryllium lymphocyte proliferation test (BeLPT) — cell-mediated hypersensitivity"
+  },
+  {
+   "front": "How is CBD diagnosed?",
+   "back": "Transbronchial biopsy: noncaseating granulomas in a beryllium-sensitized person"
+  },
+  {
+   "front": "CBD vs sarcoidosis imaging?",
+   "back": "Similar nodules along septal lines, but hilar adenopathy less common in CBD"
+  },
+  {
+   "front": "CBD genetic susceptibility?",
+   "back": "HLA-DP alleles with glutamic acid at β-chain position 69"
+  },
+  {
+   "front": "Hard metal (tungsten carbide) lung disease?",
+   "back": "Giant cell interstitial pneumonitis (and asthma) — cobalt; tool/drill/saw making, diamond polishing"
+  },
+  {
+   "front": "Byssinosis — exposure and hallmark?",
+   "back": "Cotton, flax, hemp, jute dust; 'Monday chest tightness' with FEV1 drop over the Monday shift"
+  },
+  {
+   "front": "Byssinosis surveillance and management?",
+   "back": "OSHA-required pre/post-shift spirometry; move symptomatic or impaired workers to lower exposure"
+  },
+  {
+   "front": "Grain dust lung disease?",
+   "back": "Obstruction like smokers' (cough, sputum, wheeze, low FEV1/FVC); additive to smoking; endotoxin role"
+  },
+  {
+   "front": "Farmer's lung?",
+   "back": "HP from moldy hay (thermophilic actinomycetes): fever, chills, cough, dyspnea without wheeze 4–8 h after exposure"
+  },
+  {
+   "front": "Leading cause of death in fire victims?",
+   "back": "Smoke inhalation (CO poisoning; cyanide and HCl from burning plastics)"
+  },
+  {
+   "front": "Nitrogen dioxide (silage) exposure course?",
+   "back": "Pulmonary edema delayed 4–12 h; bronchiolitis obliterans 2–6 weeks later"
+  },
+  {
+   "front": "Hydrogen sulfide acute toxicity?",
+   "back": "Tachypnea then respiratory arrest, lactic acidosis, pulmonary edema, death (oil/petroleum)"
+  },
+  {
+   "front": "Isocyanates (TDI, MDI, HDI)?",
+   "back": "Polyurethane foams/coatings → occupational asthma (not necessarily IgE) and HP"
+  },
+  {
+   "front": "Cadmium fumes?",
+   "back": "Acute ARDS; chronic COPD (smelting, soldering, batteries)"
+  },
+  {
+   "front": "Polymer fume vs metal fume fever?",
+   "back": "Heated Teflon vs zinc oxide (welding galvanized steel): flu-like hours after work, resolves in 24 h, recurs on re-exposure"
+  },
+  {
+   "front": "Diacetyl exposure (microwave popcorn flavoring)?",
+   "back": "Bronchiolitis obliterans"
+  },
+  {
+   "front": "Share of lung cancer from work exposures, and key carcinogens?",
+   "back": "~10%; asbestos, silica, radon/uranium, arsenic, hexavalent chromium, nickel, beryllium, coke ovens/diesel"
+  },
+  {
+   "front": "Social Security vs workers' compensation disability?",
+   "back": "SSA: total disability, cause not assessed. Workers' comp: partial allowed, work-relatedness required"
+  },
+  {
+   "front": "Respiratory impairment rating tests?",
+   "back": "Resting spirometry and DLCO; CPET if discordant with symptoms; methacholine if asthma with normal spirometry"
+  },
+  {
+   "front": "Indoor radon?",
+   "back": "Uranium-238 decay gas; lung cancer risk (up to 10% of US homes), worse with smokers in the home"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 72-year-old retired shipyard pipe fitter has progressive exertional dyspnea. Chest radiograph shows irregular linear opacities in the lower lung fields and calcified plaques along the diaphragm. HRCT shows subpleural reticulation and subpleural curvilinear lines parallel to the pleura. Which pulmonary function pattern is most expected?",
+   "options": [
+    "Reduced lung volumes and reduced diffusing capacity",
+    "Severe obstruction with increased diffusing capacity",
+    "Normal volumes with an isolated rise in FEV1/FVC after a shift",
+    "Increased total lung capacity with normal diffusing capacity",
+    "Normal spirometry with reduced FEV1 only on Mondays"
+   ],
+   "answer": 0,
+   "explain": "Asbestosis gives a restrictive pattern with decreased lung volumes and diffusing capacity, sometimes with mild obstruction from peribronchiolar fibrosis. (B: Asbestosis reduces, not increases, diffusing capacity, and obstruction is at most mild.) (C: A cross-shift change in FEV1 detects acute bronchoconstriction, not interstitial fibrosis.) (D: Fibrosis reduces lung volumes; increased volumes do not fit.) (E: A Monday FEV1 drop describes byssinosis.) Source: Ch 0300, Asbestos-Related Diseases"
+  },
+  {
+   "q": "A 64-year-old man who worked as an electrician alongside insulation workers 30 years ago has bilateral calcified pleural plaques on a chest radiograph. He has no symptoms, normal lung fields and normal pulmonary function. What do the plaques indicate?",
+   "options": [
+    "Early asbestosis that needs treatment",
+    "Past asbestos exposure, without implying impairment",
+    "Pleural mesothelioma",
+    "Chronic beryllium disease",
+    "Silicosis with eggshell calcification"
+   ],
+   "answer": 1,
+   "explain": "Pleural plaques specifically indicate past asbestos exposure; without other manifestations they imply exposure only, not pulmonary impairment. Bystander exposure (e.g., electricians near insulators) is recognized. (A: Asbestosis is interstitial fibrosis with linear opacities, and has no specific therapy.) (C: Plaques are not mesothelioma; they mark exposure.) (D: Chronic beryllium disease causes granulomatous lung disease, not pleural plaques.) (E: Eggshell calcification affects hilar nodes in silicosis, not the pleura.) Source: Ch 0300, Asbestos-Related Diseases"
+  },
+  {
+   "q": "A 58-year-old woman is diagnosed with pleural mesothelioma. She has never smoked. Her only asbestos exposure was about 1 year of work in a brake-lining plant 38 years ago. Which statement about her diagnosis is correct?",
+   "options": [
+    "Her exposure was too brief to be relevant to mesothelioma",
+    "Her lack of smoking makes asbestos an unlikely cause",
+    "Short exposures decades earlier have been associated with mesothelioma",
+    "Mesothelioma requires at least 10 years of continuous exposure",
+    "Lung cancer, not mesothelioma, is the tumor unrelated to smoking"
+   ],
+   "answer": 2,
+   "explain": "Relatively short exposures of ≤1–2 years, up to 40 years in the past, have been associated with mesothelioma, which emphasizes a complete exposure history. (A: Brief exposure is exactly what has been associated with mesothelioma.) (B: Mesothelioma does not appear to be associated with smoking, so being a nonsmoker does not argue against asbestos.) (D: No minimum of 10 years is required; ≥10 years is the usual exposure before asbestosis.) (E: Lung cancer has a significant interaction with smoking; it is mesothelioma that is not smoking-associated.) Source: Ch 0300, Asbestos-Related Diseases"
+  },
+  {
+   "q": "A 29-year-old man has worked for 8 months fabricating artificial stone kitchen countertops. He has progressive dyspnea. HRCT shows multiple small nodules with diffuse ground-glass opacity and thickened septa in a \"crazy paving\" pattern. Which treatment may relieve symptoms and slow progression?",
+   "options": [
+    "Immediate return to work with a surgical mask",
+    "Treatment of latent tuberculosis alone",
+    "Observation, since the disease stops progressing once exposure ends",
+    "Whole-lung lavage",
+    "Diacetyl avoidance"
+   ],
+   "answer": 3,
+   "explain": "Acute silicosis after months of heavy exposure (including artificial stone manufacture) resembles alveolar proteinosis, may show \"crazy paving\", and may progress even after exposure stops. Whole-lung lavage may provide symptomatic relief and slow progression. (A: The disease may progress even after stopping exposure; continued exposure is not appropriate.) (B: Latent TB treatment addresses the infection risk of silicosis; it does not treat the silicosis itself.) (C: Acute silicosis may be severe and progressive despite discontinuation of exposure.) (E: Diacetyl causes bronchiolitis obliterans in flavoring workers, not silicosis.) Source: Ch 0300, Silicosis"
+  },
+  {
+   "q": "A 60-year-old granite quarry worker with chronic silicosis is found to have latent tuberculosis. Why does silicosis increase his risk of mycobacterial infection?",
+   "options": [
+    "Silica causes IgE-mediated sensitization",
+    "Silica induces autoimmune connective tissue disease",
+    "Silica is a probable carcinogen",
+    "Silicosis causes hypersensitivity pneumonitis",
+    "Silica causes alveolar macrophage dysfunction"
+   ],
+   "answer": 4,
+   "explain": "Silica causes alveolar macrophage dysfunction, raising the risk of infections that rely on these cells for defense: M. tuberculosis, atypical mycobacteria and fungi. Latent TB treatment is therefore longer. (A: Silica's immune effect is immunoadjuvant (autoimmune disease), not IgE sensitization.) (B: Autoimmune disease (RA, scleroderma) is a separate complication from silica's immunoadjuvant effect, not the reason for mycobacterial risk.) (C: Silica is a probable carcinogen, but that does not explain infection risk.) (D: Hypersensitivity pneumonitis comes from organic dusts and some chemicals, not silica.) Source: Ch 0300, Silicosis"
+  },
+  {
+   "q": "A 55-year-old coal miner with nodular pneumoconiosis develops symmetric inflammatory polyarthritis and is seropositive for rheumatoid factor. Chest radiograph shows multiple pneumoconiotic nodules. What is this combination called?",
+   "options": [
+    "Caplan syndrome",
+    "Byssinosis",
+    "Progressive massive fibrosis",
+    "Metal fume fever",
+    "Farmer's lung"
+   ],
+   "answer": 0,
+   "explain": "Caplan syndrome is the combination of pneumoconiotic nodules and seropositive rheumatoid arthritis, first described in coal miners and later in silicosis. (B: Byssinosis is an asthma-like syndrome from cotton dust.) (C: PMF is coalescent masses from complicated pneumoconiosis, unrelated to arthritis.) (D: Metal fume fever is a self-limited flu-like illness from zinc oxide fumes.) (E: Farmer's lung is hypersensitivity pneumonitis from moldy hay.) Source: Ch 0300, Coal Worker's Pneumoconiosis"
+  },
+  {
+   "q": "A 47-year-old engineer who machines alloys for an aerospace company is diagnosed with \"sarcoidosis\" after noncaseating granulomas are found on transbronchial biopsy. Which test best distinguishes his likely occupational disease from sarcoidosis?",
+   "options": [
+    "Specific IgG precipitins to avian antigen",
+    "Beryllium lymphocyte proliferation test",
+    "Pre- and post-shift spirometry",
+    "Skin prick test to flour antigens",
+    "Serum IgE level"
+   ],
+   "answer": 1,
+   "explain": "What distinguishes chronic beryllium disease from sarcoidosis is a beryllium-specific cell-mediated immune response, usually shown by the BeLPT. Aerospace alloy work is a beryllium exposure. (A: IgG precipitins (e.g., pigeon antigen) support hypersensitivity pneumonitis.) (C: Cross-shift spirometry detects acute bronchoconstriction (e.g., byssinosis).) (D: Skin prick testing detects immediate hypersensitivity in occupational asthma (e.g., bakers).) (E: CBD is a delayed, cell-mediated response, not IgE-mediated.) Source: Ch 0300, Chronic Beryllium Disease"
+  },
+  {
+   "q": "A 41-year-old man makes drill bits and saw blades from tungsten carbide. He has progressive dyspnea, and biopsy shows giant cell interstitial pneumonitis. Which constituent is the likely cause?",
+   "options": [
+    "Beryllium",
+    "Silica",
+    "Cobalt",
+    "Zinc oxide",
+    "Titanium dioxide"
+   ],
+   "answer": 2,
+   "explain": "Hard metal (tungsten carbide) dust may produce giant cell interstitial pneumonitis; cobalt, a constituent, is the likely agent of both the pneumonitis and occupational asthma. (A: Beryllium causes a granulomatous, sarcoid-like disease.) (B: Silica causes nodular silicosis.) (D: Zinc oxide fumes cause metal fume fever.) (E: Titanium dioxide has rarely been associated with a sarcoid-like reaction.) Source: Ch 0300, Other Metals"
+  },
+  {
+   "q": "A 50-year-old textile worker who processes raw cotton reports chest tightness toward the end of the first workday of each week. FEV1 falls significantly over his Monday shift. Symptoms do not recur later in the week. What is the most appropriate surveillance OSHA requires for cotton-dust–exposed workers?",
+   "options": [
+    "Annual HRCT",
+    "Specific IgG precipitins",
+    "Beryllium lymphocyte proliferation testing",
+    "Spirometry before and after the work shift",
+    "Methacholine challenge on hire only"
+   ],
+   "answer": 3,
+   "explain": "Byssinosis presents as \"Monday chest tightness\" with an FEV1 drop over the Monday shift. OSHA requires regular surveillance of cotton-dust–exposed workers with spirometry before and after the work shift. (A: HRCT detects interstitial change; it is not the required byssinosis surveillance.) (B: IgG precipitins are used for hypersensitivity pneumonitis.) (C: BeLPT is for beryllium sensitization.) (E: Methacholine challenge is used in impairment rating for asthma with normal spirometry, not routine cotton dust surveillance.) Source: Ch 0300, Organic Dusts — Cotton Dust (Byssinosis)"
+  },
+  {
+   "q": "A 38-year-old dairy farmer develops fever, chills, malaise, cough and dyspnea without wheezing about 6 hours after forking moldy hay. He has had similar episodes after the same task. What is the most likely diagnosis?",
+   "options": [
+    "Byssinosis",
+    "Influenza",
+    "Acute silicosis",
+    "Metal fume fever",
+    "Farmer's lung"
+   ],
+   "answer": 4,
+   "explain": "Acute farmer's lung (hypersensitivity pneumonitis from thermophilic actinomycetes in moldy hay) presents 4–8 h after exposure with fever, chills, malaise, cough and dyspnea without wheezing. Repeated attacks after the same exposure support the diagnosis. (A: Byssinosis is chest tightness from cotton dust on the first workday.) (B: The exposure history and repeated attacks after the same task distinguish farmer's lung from influenza.) (C: Acute silicosis develops over months of heavy silica exposure.) (D: Metal fume fever follows zinc oxide fumes from welding galvanized steel.) Source: Ch 0300, Organic Dusts — Farmer's Lung"
+  },
+  {
+   "q": "A 26-year-old farmhand enters a recently filled silo. He has mild cough at the time, then develops severe dyspnea and pulmonary edema several hours later. Which agent is most likely responsible?",
+   "options": [
+    "Nitrogen dioxide",
+    "Ammonia",
+    "Sulfur dioxide",
+    "Formaldehyde",
+    "Ozone"
+   ],
+   "answer": 0,
+   "explain": "Nitrogen dioxide (silage) is less water-soluble, reaches the bronchioles and alveoli, and causes pulmonary edema that may be delayed 4–12 h, with possible bronchiolitis obliterans 2–6 weeks later. (B: Ammonia is water-soluble and acts mainly on the upper and proximal airways; its exposures are refrigeration and fertilizer manufacture.) (C: Sulfur dioxide is water-soluble and causes irritation and bronchospasm.) (D: Formaldehyde exposure is in resin manufacture, laboratories and embalming.) (E: Ozone is a photochemical pollutant that transiently reduces lung function.) Source: Ch 0300, Toxic Chemicals (Table 300-2)"
+  },
+  {
+   "q": "A 33-year-old welder who works on galvanized steel develops fever, chills and malaise several hours after a shift. Symptoms resolve within 24 hours and return after similar work the following week. What is the most likely diagnosis?",
+   "options": [
+    "Polymer fume fever",
+    "Metal fume fever",
+    "Hypersensitivity pneumonitis from acid anhydrides",
+    "Hydrogen sulfide toxicity",
+    "Cadmium-induced ARDS"
+   ],
+   "answer": 1,
+   "explain": "Metal fume fever is a self-limited influenza-like illness from zinc oxide fumes, typically from welding galvanized steel. It begins several hours after work, resolves within 24 h and returns on re-exposure. (A: Polymer fume fever is the same syndrome from heated fluoropolymers such as Teflon, not welding.) (C: Acid anhydride exposures are in resin and epoxy manufacture.) (D: Hydrogen sulfide causes respiratory arrest, lactic acidosis and pulmonary edema, not a self-limited fever.) (E: Cadmium fumes cause ARDS, not a self-limited fever.) Source: Ch 0300, Toxic Chemicals"
+  },
+  {
+   "q": "A 45-year-old man who worked at a microwave popcorn plant adding \"butter\" flavoring has progressive dyspnea and fixed airflow obstruction. Which disease is associated with this exposure?",
+   "options": [
+    "Asbestosis",
+    "Byssinosis",
+    "Bronchiolitis obliterans",
+    "Giant cell interstitial pneumonitis",
+    "Simple silicosis"
+   ],
+   "answer": 2,
+   "explain": "Workers exposed to diacetyl, used for \"butter\" flavor in microwave popcorn and other foods, have developed bronchiolitis obliterans. (A: Asbestosis needs asbestos exposure.) (B: Byssinosis needs cotton, flax, hemp or jute dust.) (D: Giant cell interstitial pneumonitis follows hard metal (cobalt) exposure.) (E: Silicosis needs silica exposure.) Source: Ch 0300, Toxic Chemicals"
+  },
+  {
+   "q": "A 59-year-old former foundry worker applies for compensation for lung disease. Resting spirometry and diffusing capacity are near normal, but he reports marked exertional dyspnea. What is the most appropriate next test for impairment rating?",
+   "options": [
+    "Repeat chest radiograph with ILO classification",
+    "Beryllium lymphocyte proliferation test",
+    "Skin prick testing",
+    "Cardiopulmonary exercise testing",
+    "Specific IgG precipitins"
+   ],
+   "answer": 3,
+   "explain": "For respiratory impairment rating, resting spirometry and diffusing capacity come first; cardiopulmonary exercise testing (maximal oxygen consumption) is used when resting tests do not correlate with symptoms. (A: The ILO system is problematic for an individual worker and does not measure impairment.) (B: BeLPT tests for beryllium sensitization, not impairment.) (C: Skin prick testing identifies immediate hypersensitivity, not impairment.) (E: IgG precipitins support hypersensitivity pneumonitis, not impairment.) Source: Ch 0300, Assessment of Disability"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0301-bronchiectasis",
+ "name": "Bronchiectasis (Harrison Ch 301)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 301: Bronchiectasis.",
+ "chapter": "Pulmonology",
+ "flashcards": [
+  {
+   "front": "Bronchiectasis definition and most common form?",
+   "back": "Irreversible airway dilation (focal or diffuse); cylindrical/tubular most common (also varicose, cystic)"
+  },
+  {
+   "front": "Focal bronchiectasis — usual cause and key workup?",
+   "back": "Airway obstruction (foreign body, tumor, extrinsic node compression); bronchoscopy almost always required"
+  },
+  {
+   "front": "Diffuse bronchiectasis — first etiology to exclude?",
+   "back": "Cystic fibrosis (sweat chloride)"
+  },
+  {
+   "front": "Upper-lobe-predominant bronchiectasis?",
+   "back": "Cystic fibrosis; postradiation fibrosis (radiation port)"
+  },
+  {
+   "front": "Lower-lobe-predominant bronchiectasis?",
+   "back": "Recurrent aspiration (e.g., scleroderma dysmotility), traction from IPF, hypogammaglobulinemia-related infections"
+  },
+  {
+   "front": "Midlung-predominant bronchiectasis?",
+   "back": "NTM (MAC); dyskinetic/immotile cilia syndrome"
+  },
+  {
+   "front": "Central-airway-predominant bronchiectasis?",
+   "back": "ABPA; cartilage deficiency (Mounier-Kuhn tracheobronchomegaly, Williams-Campbell)"
+  },
+  {
+   "front": "Classic patient with MAC bronchiectasis?",
+   "back": "Nonsmoking woman >50 years"
+  },
+  {
+   "front": "Proportion of bronchiectasis that is idiopathic?",
+   "back": "Up to 25–50% in referral series"
+  },
+  {
+   "front": "Workup for immunodeficiency-related bronchiectasis?",
+   "back": "CBC with differential, immunoglobulin levels, HIV test"
+  },
+  {
+   "front": "Workup for suspected ABPA?",
+   "back": "Aspergillus skin test, serum precipitins, serum IgE, eosinophils — especially with refractory asthma"
+  },
+  {
+   "front": "Workup for ciliary dyskinesia?",
+   "back": "Nasal or respiratory tract brush/biopsy; genetic testing"
+  },
+  {
+   "front": "Focal bronchiectasis in a TB-endemic area — mechanisms?",
+   "back": "Extrinsic compression by granulomatous nodes; calcified node eroding into airway (broncholithiasis)"
+  },
+  {
+   "front": "Vicious cycle hypothesis?",
+   "back": "Infection + poor mucociliary clearance → colonization → inflammation → airway damage → worse clearance"
+  },
+  {
+   "front": "Organism with propensity to colonize damaged airways?",
+   "back": "Pseudomonas aeruginosa"
+  },
+  {
+   "front": "Traction bronchiectasis?",
+   "back": "Dilated airways from fibrotic parenchymal distortion (postradiation fibrosis, IPF)"
+  },
+  {
+   "front": "Most common presentation of bronchiectasis?",
+   "back": "Persistent productive cough with thick, tenacious sputum; crackles, wheeze, ± clubbing"
+  },
+  {
+   "front": "PFT pattern in bronchiectasis?",
+   "back": "Mild to moderate airflow obstruction (overlaps COPD)"
+  },
+  {
+   "front": "How do exacerbations present?",
+   "back": "Increased sputum volume and purulence; fever and new infiltrates may be absent"
+  },
+  {
+   "front": "Chest x-ray sign of bronchiectasis?",
+   "back": "Tram tracks (insensitive)"
+  },
+  {
+   "front": "Imaging modality of choice?",
+   "back": "Chest CT"
+  },
+  {
+   "front": "Signet-ring sign?",
+   "back": "Airway diameter ≥1.5× the adjacent vessel"
+  },
+  {
+   "front": "CT findings of bronchiectasis?",
+   "back": "Airway dilation (tram tracks, signet ring), no tapering (airways within 1 cm of pleura), wall thickening, tree-in-bud, cysts"
+  },
+  {
+   "front": "Consensus diagnostic criteria?",
+   "back": "≥1 CT criterion (airway-artery ratio ≥1.5, no tapering, peripheral airways visible) + ≥2 of: cough most days, sputum most days, exacerbation history"
+  },
+  {
+   "front": "Common pathogens in exacerbations?",
+   "back": "Haemophilus influenzae and Pseudomonas aeruginosa"
+  },
+  {
+   "front": "Antibiotic duration for an exacerbation?",
+   "back": "Minimum 7–10 days, perhaps up to 14 days"
+  },
+  {
+   "front": "Criteria for true NTM lung infection?",
+   "back": "Symptoms + imaging plus ≥2 positive sputum cultures, or ≥1 positive BAL, or biopsy histology + 1 positive sputum, or sterile-site culture"
+  },
+  {
+   "front": "Regimen for macrolide-sensitive MAC (HIV-negative)?",
+   "back": "Macrolide + rifampin + ethambutol; macrolide susceptibility testing recommended"
+  },
+  {
+   "front": "Airway clearance measures?",
+   "back": "Hydration, mucolytics, bronchodilators, hypertonic saline, chest physiotherapy (postural drainage, percussion, flutter valve, vest), pulmonary rehab"
+  },
+  {
+   "front": "Dornase (DNase) in non-CF bronchiectasis?",
+   "back": "Not recommended — lack of efficacy and potential harm (routine only in CF)"
+  },
+  {
+   "front": "Inhaled glucocorticoids in bronchiectasis?",
+   "back": "Less dyspnea/sputum/β-agonist use but no change in lung function or exacerbation rate"
+  },
+  {
+   "front": "When are systemic glucocorticoids important?",
+   "back": "ABPA; noninfectious bronchiectasis with active autoimmune disease (RA, Sjögren's)"
+  },
+  {
+   "front": "Added therapy for ABPA?",
+   "back": "Prolonged oral antifungal (itraconazole)"
+  },
+  {
+   "front": "Refractory bronchiectasis options?",
+   "back": "Resection of focal suppuration; lung transplant in advanced disease"
+  },
+  {
+   "front": "Massive hemoptysis management?",
+   "back": "Intubate, identify source, protect nonbleeding lung; bronchial artery embolization, surgery if severe"
+  },
+  {
+   "front": "Pathogen associated with worse prognosis?",
+   "back": "Pseudomonas aeruginosa colonization"
+  },
+  {
+   "front": "FEV1 decline in non-CF bronchiectasis?",
+   "back": "50–55 mL/yr (similar to COPD) vs 20–30 mL/yr in healthy controls"
+  },
+  {
+   "front": "Prevention of recurrent infection?",
+   "back": "Gamma globulin for Ig deficiency; influenza, pneumococcal, COVID, RSV vaccines; smoking cessation"
+  },
+  {
+   "front": "When are suppressive antibiotics considered?",
+   "back": "Recurrent exacerbations (e.g., ≥3 per year) after the acute infection resolves"
+  },
+  {
+   "front": "Suppressive antibiotic strategies?",
+   "back": "Monthly oral course, rotating orals, chronic macrolide, inhaled tobramycin 30 on/30 off, intermittent IV clean-outs"
+  },
+  {
+   "front": "Long-term macrolide benefit and downside?",
+   "back": "Fewer exacerbations, less mucus, slower FEV1 decline; macrolide resistance (incl. resistant NTM)"
+  },
+  {
+   "front": "Required before starting chronic macrolide?",
+   "back": "Rule out NTM infection; ECG to exclude prolonged QT"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 54-year-old man has had a chronic productive cough for 2 years. Chest CT shows bronchiectasis confined to the right lower lobe bronchus distal to an area of luminal narrowing; the rest of the lungs are normal. What is the most appropriate next step?",
+   "options": [
+    "Sweat chloride testing",
+    "Serum immunoglobulin levels",
+    "Bronchoscopy",
+    "Long-term azithromycin",
+    "Nasal brush biopsy for ciliary function"
+   ],
+   "answer": 2,
+   "explain": "Focal bronchiectasis almost always requires bronchoscopy to exclude airway obstruction by an underlying mass or foreign body. (A: Excluding CF is the initial focus for diffuse, not focal, bronchiectasis.) (B: Immunoglobulin levels are part of the workup for diffuse disease from immunodeficiency.) (D: Suppressive macrolides are for recurrent exacerbations, not for diagnosing focal disease.) (E: Ciliary biopsy is for diffuse disease from dyskinetic cilia, which is midlung predominant.) Source: Ch 0301, Approach to the Patient"
+  },
+  {
+   "q": "A 24-year-old man has chronic cough with thick sputum and recurrent sinus infections. Chest CT shows diffuse bronchiectasis that is most pronounced in the upper lobes. Which underlying cause should be excluded first?",
+   "options": [
+    "Cystic fibrosis",
+    "Recurrent aspiration",
+    "Hypogammaglobulinemia",
+    "Idiopathic pulmonary fibrosis",
+    "Mycobacterium avium complex infection"
+   ],
+   "answer": 0,
+   "explain": "Upper-lobe-predominant bronchiectasis is most common in CF, and the workup of diffuse bronchiectasis begins with excluding CF (sweat chloride). (B: Recurrent aspiration causes lower-lobe-predominant disease.) (C: Hypogammaglobulinemia-related infections cause lower-lobe-predominant disease.) (D: IPF causes lower-lobe traction bronchiectasis.) (E: MAC classically affects the midlung fields in older nonsmoking women.) Source: Ch 0301, Etiology"
+  },
+  {
+   "q": "A 68-year-old woman with long-standing scleroderma and esophageal dysmotility has a chronic productive cough. Which distribution of bronchiectasis would be most expected on chest CT?",
+   "options": [
+    "Upper lobe predominant",
+    "Central airway predominant",
+    "Midlung predominant",
+    "Confined to a single segment behind an endobronchial mass",
+    "Lower lobe predominant"
+   ],
+   "answer": 4,
+   "explain": "Chronic recurrent aspiration, as with esophageal motility disorders in scleroderma, causes lower-lobe-predominant bronchiectasis. (A: Upper-lobe predominance is seen in CF and postradiation fibrosis.) (B: Central airway predominance is seen in ABPA and cartilage-deficiency syndromes.) (C: Midlung predominance is seen with NTM and dyskinetic cilia.) (D: A single segment behind a mass is focal obstructive bronchiectasis.) Source: Ch 0301, Etiology"
+  },
+  {
+   "q": "A 63-year-old woman who has never smoked has a chronic cough. CT shows bronchiectasis predominantly in the midlung fields with tree-in-bud opacities. Which organism is most likely responsible?",
+   "options": [
+    "Aspergillus fumigatus",
+    "Mycobacterium avium-intracellulare complex",
+    "Bordetella pertussis",
+    "Haemophilus influenzae",
+    "Mycoplasma pneumoniae"
+   ],
+   "answer": 1,
+   "explain": "NTM bronchiectasis, most commonly MAC, preferentially affects the midlung fields and classically occurs in nonsmoking women over 50. (A: Aspergillus causes ABPA, which is central airway predominant.) (C: Pertussis is proposed as a single severe infection that damages airways, not a midlung pattern.) (D: H. influenzae is commonly isolated in exacerbations; it is not linked to a midlung pattern.) (E: Mycoplasma is proposed as a single severe infection causing airway damage, not a midlung pattern.) Source: Ch 0301, Etiology; Epidemiology"
+  },
+  {
+   "q": "A 37-year-old woman with poorly controlled asthma despite inhaled therapy is found to have central airway–predominant bronchiectasis on CT. Which test result would best support the suspected immune-mediated cause?",
+   "options": [
+    "Low serum immunoglobulin G",
+    "Elevated sweat chloride",
+    "Abnormal nasal ciliary biopsy",
+    "Elevated serum IgE with Aspergillus precipitins",
+    "Low α1 antitrypsin level"
+   ],
+   "answer": 3,
+   "explain": "Central airway–predominant bronchiectasis with refractory asthma suggests ABPA; its workup includes Aspergillus skin testing, serum precipitins, serum IgE and eosinophils. (A: Low IgG points to immunodeficiency, which gives lower-lobe disease.) (B: Sweat chloride tests for CF, which is upper-lobe predominant.) (C: Ciliary biopsy tests for dyskinetic cilia, which is midlung predominant.) (E: α1 antitrypsin deficiency is a genetic cause, not the immune-mediated reaction to Aspergillus.) Source: Ch 0301, Etiology (Table 301-1)"
+  },
+  {
+   "q": "A 49-year-old man has a persistent productive cough. On chest CT, a cross-sectional airway measures twice the diameter of the adjacent pulmonary artery branch. What is this finding called?",
+   "options": [
+    "Signet-ring sign",
+    "Tram tracks",
+    "Tree-in-bud pattern",
+    "Ground-glass opacity",
+    "Honeycombing"
+   ],
+   "answer": 0,
+   "explain": "The signet-ring sign is a cross-sectional airway with a diameter at least 1.5 times that of the adjacent vessel. (B: Tram tracks are parallel lines of a dilated airway seen longitudinally.) (C: Tree-in-bud reflects inspissated secretions.) (D: Ground-glass opacity is not among the chapter's bronchiectasis CT findings.) (E: Honeycombing is not among the chapter's bronchiectasis CT findings.) Source: Ch 0301, Diagnosis"
+  },
+  {
+   "q": "A 58-year-old woman with known bronchiectasis reports 5 days of increased sputum volume that has turned green. She is afebrile, and a chest x-ray shows no new infiltrate. What is the most appropriate management?",
+   "options": [
+    "No antibiotics, because fever and a new infiltrate are absent",
+    "Start inhaled glucocorticoids",
+    "Antibiotics targeting the likely pathogen for at least 7–10 days",
+    "Start dornase alfa",
+    "Refer for lung transplantation"
+   ],
+   "answer": 2,
+   "explain": "Exacerbations present with increased sputum volume and purulence, often without fever or new infiltrates. Antibiotics against the likely pathogen are given for at least 7–10 days, possibly up to 14. (A: Fever and new infiltrates may be absent in exacerbations, so their absence does not exclude one.) (B: Inhaled glucocorticoids have not changed exacerbation rates.) (D: Dornase is not recommended in non-CF bronchiectasis.) (E: Transplantation is reserved for advanced refractory disease.) Source: Ch 0301, Clinical Manifestations; Antibiotic Treatment"
+  },
+  {
+   "q": "A 66-year-old woman with bronchiectasis and chronic cough has Mycobacterium avium complex grown from a single expectorated sputum sample. She has compatible CT findings. Which additional finding would establish true clinical NTM infection?",
+   "options": [
+    "A positive tuberculin skin test",
+    "A second sputum sample positive on culture",
+    "An elevated erythrocyte sedimentation rate",
+    "Weight loss of 2 kg",
+    "A positive interferon-γ release assay"
+   ],
+   "answer": 1,
+   "explain": "True NTM infection needs symptoms and imaging plus at least two positive sputum cultures (or one positive BAL, a biopsy with histology plus one positive sputum, or a sterile-site culture). (A: A tuberculin skin test is not among the NTM diagnostic criteria.) (C: ESR is not among the criteria.) (D: Weight loss is not among the criteria.) (E: Interferon-γ release assays are not among the criteria.) Source: Ch 0301, Antibiotic Treatment"
+  },
+  {
+   "q": "A 60-year-old HIV-negative woman meets criteria for macrolide-sensitive MAC lung disease with bronchiectasis. Which regimen is recommended?",
+   "options": [
+    "Macrolide monotherapy",
+    "Inhaled tobramycin alone",
+    "Ciprofloxacin for 1–2 weeks per month",
+    "Macrolide plus rifampin plus ethambutol",
+    "Itraconazole"
+   ],
+   "answer": 3,
+   "explain": "For HIV-negative patients with macrolide-sensitive MAC, the recommended regimen is a macrolide combined with rifampin and ethambutol. (A: The recommended regimen is a combination, and macrolide resistance in NTM is a concern.) (B: Inhaled tobramycin is a suppressive option, not MAC treatment.) (C: Monthly ciprofloxacin is a suppressive strategy for recurrent exacerbations.) (E: Itraconazole is for ABPA.) Source: Ch 0301, Antibiotic Treatment"
+  },
+  {
+   "q": "A 52-year-old man with idiopathic non-CF bronchiectasis has thick secretions. A resident proposes adding inhaled dornase (DNase), as is done for his cousin with cystic fibrosis. What is the best response?",
+   "options": [
+    "Dornase is recommended routinely in all bronchiectasis",
+    "Dornase is indicated only during acute exacerbations",
+    "Dornase should be combined with inhaled glucocorticoids",
+    "Dornase should replace chest physiotherapy",
+    "Dornase is not recommended in non-CF bronchiectasis because of lack of efficacy and potential harm"
+   ],
+   "answer": 4,
+   "explain": "Dornase is recommended routinely in CF-related bronchiectasis but not in non-CF bronchiectasis, because of lack of efficacy and potential harm. (A: It is routine only in CF.) (B: The chapter gives no exacerbation-only role for dornase.) (C: The chapter does not pair dornase with inhaled glucocorticoids.) (D: Chest physiotherapy is a recommended clearance measure, and dornase is not advised here.) Source: Ch 0301, Bronchial Hygiene"
+  },
+  {
+   "q": "A 45-year-old woman with bronchiectasis and active rheumatoid arthritis has no evidence of infection. In which situation does the chapter describe oral or systemic glucocorticoids as potentially important?",
+   "options": [
+    "Noninfectious bronchiectasis with an active autoimmune condition",
+    "Every acute infectious exacerbation",
+    "Long-term prevention of exacerbations in infectious bronchiectasis",
+    "Massive hemoptysis",
+    "Pseudomonas colonization"
+   ],
+   "answer": 0,
+   "explain": "Oral/systemic glucocorticoids may be important in ABPA, or in noninfectious bronchiectasis with an active autoimmune condition such as RA or Sjögren's. (B: In infectious bronchiectasis, the risks of immunosuppression must be weighed.) (C: Steroids have not reduced exacerbation rates in trials.) (D: Massive hemoptysis is managed with intubation, airway protection and embolization.) (E: Pseudomonas colonization is an infectious problem, not a steroid indication.) Source: Ch 0301, Anti-Inflammatory Therapy"
+  },
+  {
+   "q": "A 61-year-old man with bronchiectasis coughs up large volumes of blood and becomes hypoxemic. After intubation and identification of the bleeding source, which intervention most often controls the bleeding?",
+   "options": [
+    "Systemic glucocorticoids",
+    "Inhaled hypertonic saline",
+    "Bronchial artery embolization",
+    "Lung transplantation",
+    "Chest physiotherapy with postural drainage"
+   ],
+   "answer": 2,
+   "explain": "Massive hemoptysis is managed with intubation, identification of the source and protection of the nonbleeding lung. Control often requires bronchial artery embolization, and surgery in severe cases. (A: Glucocorticoids are not part of the hemoptysis approach.) (B: Hypertonic saline is a secretion-clearance measure.) (D: Transplantation is for advanced refractory disease, not acute bleeding.) (E: Chest physiotherapy is for secretion clearance.) Source: Ch 0301, Complications"
+  },
+  {
+   "q": "A 57-year-old woman with non-CF bronchiectasis has had four exacerbations in the past year. Long-term azithromycin is being considered. Which step should be completed first?",
+   "options": [
+    "Sweat chloride testing",
+    "Exclusion of NTM infection and an ECG for QT prolongation",
+    "Bronchoscopy with biopsy",
+    "Pneumococcal vaccination",
+    "Spirometry with bronchodilator response"
+   ],
+   "answer": 1,
+   "explain": "Before chronic macrolide therapy, NTM infection should be ruled out because macrolide-resistant NTM is a concern. An ECG should exclude a prolonged QT because of the arrhythmia risk. (A: Sweat chloride is a diagnostic test for the cause, not a prerequisite for macrolides.) (C: Bronchoscopy is for focal disease or when sputum yields no pathogen.) (D: Vaccination is advised for prevention, but it is not the specified step before macrolides.) (E: PFTs assess function but are not the specified safety step.) Source: Ch 0301, Prevention"
+  },
+  {
+   "q": "Which factor is associated with a worse prognosis in infectious bronchiectasis?",
+   "options": [
+    "Cylindrical rather than cystic morphology",
+    "Haemophilus influenzae isolation",
+    "Female sex",
+    "Pseudomonas aeruginosa colonization",
+    "Midlung-predominant disease"
+   ],
+   "answer": 3,
+   "explain": "Worse outcomes are associated with P. aeruginosa colonization. (A: Morphology is not cited as a prognostic factor.) (B: H. influenzae is commonly isolated but is not cited as a marker of worse prognosis.) (C: Bronchiectasis is more common in women, but sex is not cited as prognostic.) (E: The midlung pattern suggests NTM or cilia disease; it is not cited as prognostic.) Source: Ch 0301, Prognosis"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0302-cystic-fibrosis",
+ "name": "Cystic Fibrosis (Harrison Ch 302)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 302: Cystic Fibrosis.",
+ "chapter": "Pulmonology",
+ "flashcards": [
+  {
+   "front": "Inheritance of cystic fibrosis?",
+   "back": "Autosomal recessive"
+  },
+  {
+   "front": "What is CFTR?",
+   "back": "Apical epithelial anion channel (chloride and bicarbonate) regulating exocrine secretion volume/composition"
+  },
+  {
+   "front": "Main source of CF morbidity and mortality?",
+   "back": "Pulmonary disease: hyperviscous adherent secretions obstructing small/medium airways"
+  },
+  {
+   "front": "Typical CF sputum flora?",
+   "back": "S. aureus, H. influenzae, P. aeruginosa"
+  },
+  {
+   "front": "Significance of mucoid P. aeruginosa in CF?",
+   "back": "Alginate-producing phenotype after years of infection; poor prognosis"
+  },
+  {
+   "front": "Course of P. aeruginosa infection in CF?",
+   "back": "Early colonization often leads to lifelong infection by the same strain"
+  },
+  {
+   "front": "Role of sinus disease in CF?",
+   "back": "Present on imaging in most; may be a reservoir seeding the lungs"
+  },
+  {
+   "front": "How CFTR loss impairs mucociliary clearance?",
+   "back": "Depleted periciliary fluid layer → ciliary collapse → mucus not cleared"
+  },
+  {
+   "front": "Airway inflammation in CF?",
+   "back": "Unrelenting neutrophilic inflammation (proteases, oxidants) → remodeling and bronchiectasis"
+  },
+  {
+   "front": "Frequency of pancreatic insufficiency in CF?",
+   "back": "~80% (predicted by severe alleles: F508del, G551D, nonsense)"
+  },
+  {
+   "front": "Consequences of CF exocrine pancreatic insufficiency?",
+   "back": "Malabsorption, poor growth, fat-soluble vitamin deficiency, low fecal elastase-1, high immunoreactive trypsinogen"
+  },
+  {
+   "front": "Blood test used in CF newborn screening?",
+   "back": "Immunoreactive trypsinogen (high)"
+  },
+  {
+   "front": "CF-related diabetes prevalence?",
+   "back": "Over 30% of adults; annual diabetes testing recommended"
+  },
+  {
+   "front": "CF liver disease?",
+   "back": "Bile duct obstruction, fibrosis; multilobular cirrhosis in 4–15%; steatosis, portal hypertension"
+  },
+  {
+   "front": "Intestinal obstruction in CF by age?",
+   "back": "Newborn: meconium ileus; older: distal intestinal obstructive syndrome"
+  },
+  {
+   "front": "Male infertility in CF?",
+   "back": "~99% infertile: vas deferens involution despite normal spermatogenesis"
+  },
+  {
+   "front": "Classic childhood presentation of CF?",
+   "back": "Chronic productive cough, malabsorption/steatorrhea, failure to thrive"
+  },
+  {
+   "front": "Diagnostic criteria for CF?",
+   "back": "Disease-causing variants on both CFTR alleles and/or sweat Cl ≥60 mEq/L, plus characteristic clinical features"
+  },
+  {
+   "front": "Sweat test method?",
+   "back": "Pilocarpine iontophoresis; chloride markedly elevated; highly specific"
+  },
+  {
+   "front": "Why sweat chloride is high in CF?",
+   "back": "Sweat duct CFTR fails to reabsorb chloride from primary sweat"
+  },
+  {
+   "front": "Is sweat hyperviscous in CF?",
+   "back": "No; only its chloride is high"
+  },
+  {
+   "front": "Class I CFTR defect?",
+   "back": "No synthesis (nonsense, e.g., G542X, W1282X; large deletions)"
+  },
+  {
+   "front": "Class II CFTR defect?",
+   "back": "Defective maturation/misfolding with ER retention and proteasomal degradation (F508del)"
+  },
+  {
+   "front": "Class III CFTR defect?",
+   "back": "Defective gating (G551D)"
+  },
+  {
+   "front": "Classes IV, V, VI CFTR defects?",
+   "back": "IV: pore conductance; V: reduced transcripts (promoter/splicing); VI: accelerated surface turnover"
+  },
+  {
+   "front": "Most common CFTR mutation and its frequency?",
+   "back": "F508del (class II), ~85% of defective US alleles"
+  },
+  {
+   "front": "CF mutation common in Ashkenazi descent and Israel?",
+   "back": "W1282X (nonsense, class I)"
+  },
+  {
+   "front": "Does CFTR genotype predict lung decline or survival?",
+   "back": "Limited value; it does predict pancreatic insufficiency"
+  },
+  {
+   "front": "CFTR-related forme fruste conditions?",
+   "back": "Isolated congenital bilateral absence of the vas deferens; isolated pancreatitis"
+  },
+  {
+   "front": "Conditions predisposed by CF carrier status?",
+   "back": "Non-CF bronchiectasis, chronic rhinosinusitis"
+  },
+  {
+   "front": "Ivacaftor mechanism and target mutation?",
+   "back": "CFTR potentiator (opens channel); G551D gating defect"
+  },
+  {
+   "front": "Unique effect of ivacaftor?",
+   "back": "First therapy to normalize sweat chloride; improves FEV1, exacerbations, weight"
+  },
+  {
+   "front": "Lumacaftor/tezacaftor mechanism?",
+   "back": "Correctors of CFTR misfolding (F508del and other class II)"
+  },
+  {
+   "front": "Triple combination modulator therapy?",
+   "back": "Elexacaftor + tezacaftor + ivacaftor; for ≥1 F508del allele; benefits >90%"
+  },
+  {
+   "front": "Monitoring on triple combination therapy?",
+   "back": "Liver function; CYP3A drug interactions"
+  },
+  {
+   "front": "CF genotypes not helped by modulators?",
+   "back": "Premature truncation (nonsense) codons and disruptive splice-site defects; gene-based therapy targeted"
+  },
+  {
+   "front": "Mucolytic/airway clearance therapies in CF?",
+   "back": "Recombinant DNAse, nebulized hypertonic saline or mannitol, chest physiotherapy"
+  },
+  {
+   "front": "Mechanism of recombinant DNAse in CF?",
+   "back": "Degrades DNA strands that increase mucus viscosity"
+  },
+  {
+   "front": "Core CF outpatient regimen?",
+   "back": "Pancreatic enzymes with meals, nutrition, anti-inflammatories, bronchodilators, oral/aerosolized antibiotics"
+  },
+  {
+   "front": "Does HEMT clear CF lung infection?",
+   "back": "No; infection and inflammation commonly persist"
+  },
+  {
+   "front": "Treatment of severe CF exacerbation with Pseudomonas?",
+   "back": "IV aminoglycoside + β-lactam for ~14 days with chest physiotherapy"
+  },
+  {
+   "front": "Poor-prognosis organisms in CF sputum?",
+   "back": "Burkholderia cepacia complex, Stenotrophomonas, Achromobacter, mucoid P. aeruginosa, atypical mycobacteria (MRSA possibly)"
+  },
+  {
+   "front": "When to suspect ABPA in CF?",
+   "back": "No response to aggressive inpatient antibiotics (ABPA in ~5%)"
+  },
+  {
+   "front": "CF complications needing admission besides exacerbation?",
+   "back": "Hemoptysis, pneumothorax"
+  },
+  {
+   "front": "Lung transplant referral threshold in CF?",
+   "back": "FEV1 <30% predicted (earlier with significant pulmonary hypertension)"
+  },
+  {
+   "front": "Median survival after lung transplant in adult CF?",
+   "back": "Over 9 years"
+  },
+  {
+   "front": "Survival in CF today?",
+   "back": "Often into the fifth decade and beyond (US >60 y; <30 y in much of Latin America)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 7-month-old boy has failure to thrive, greasy bulky stools and a chronic productive cough. Which result, together with these clinical features, is sufficient to confirm cystic fibrosis?",
+   "options": [
+    "Sweat chloride ≥60 mEq/L",
+    "Elevated fecal elastase-1",
+    "Hyperviscous sweat on collection",
+    "A disease-causing variant on one CFTR allele",
+    "Low blood immunoreactive trypsinogen"
+   ],
+   "answer": 0,
+   "explain": "Disease-causing variants on both CFTR alleles and/or sweat chloride ≥60 mEq/L, together with characteristic respiratory or other exocrine manifestations, are sufficient to confirm CF. (B: Pancreatic insufficiency in CF causes low, not high, fecal elastase-1.) (C: Hyperviscosity of eccrine sweat is not a clinical feature of CF.) (D: The genetic criterion requires disease-causing variants on both alleles.) (E: Exocrine pancreatic insufficiency causes high immunoreactive trypsinogen, the basis of newborn screening.) Source: Ch 0302, Diagnosis"
+  },
+  {
+   "q": "A medical student asks why sweat chloride is elevated in cystic fibrosis. Which mechanism is correct?",
+   "options": [
+    "The sweat gland coil overproduces chloride",
+    "The sweat duct fails to reabsorb chloride from primary sweat",
+    "Hyperviscous sweat obstructs the sweat ducts",
+    "CFTR actively pumps chloride into sweat against its gradient",
+    "The glandular coil fails to produce primary sweat"
+   ],
+   "answer": 1,
+   "explain": "Sweat ducts reabsorb chloride from primary sweat made by the glandular coil. Malfunctioning CFTR reduces chloride uptake from the duct lumen, so sweat reaches the skin with high chloride. (A: The defect is reduced ductal reabsorption, not overproduction.) (C: Hyperviscous sweat is not a feature of CF.) (D: CFTR is a passive channel and does not transport against a concentration gradient.) (E: The coil produces primary sweat; the defect lies in the duct.) Source: Ch 0302, Diagnosis"
+  },
+  {
+   "q": "A 19-year-old woman with cystic fibrosis has routine sputum surveillance. Which isolate is monitored as a poor prognostic indicator?",
+   "options": [
+    "Haemophilus influenzae",
+    "Methicillin-sensitive Staphylococcus aureus",
+    "Burkholderia cepacia complex",
+    "Nonmucoid Pseudomonas aeruginosa from an early colonization",
+    "Organisms matching those cultured from the sinuses"
+   ],
+   "answer": 2,
+   "explain": "Burkholderia cepacia complex is among the poor prognostic sputum organisms rigorously monitored in CF, with Stenotrophomonas, Achromobacter, mucoid P. aeruginosa and atypical mycobacteria. (A: H. influenzae is part of the routine CF sputum flora.) (B: S. aureus is routine flora; it is methicillin-resistant S. aureus that may be associated with worse outcomes.) (D: Poor prognosis is tied to the mucoid phenotype that evolves over years, not to early colonization.) (E: Sinus organisms resemble lower-airway flora; the sinuses may seed the lung, but this is not listed as a prognostic marker.) Source: Ch 0302, Pulmonary Exacerbation"
+  },
+  {
+   "q": "An infant is homozygous for F508del. What is the molecular consequence of this mutation?",
+   "options": [
+    "No CFTR protein is synthesized",
+    "CFTR reaches the cell surface but cannot open",
+    "Anion conductance through the channel pore is defective",
+    "Misfolded CFTR is retained in the endoplasmic reticulum and degraded by the proteasome",
+    "Fewer CFTR transcripts are produced because of a splicing abnormality"
+   ],
+   "answer": 3,
+   "explain": "F508del causes misfolding; maturation is arrested in the endoplasmic reticulum and the protein undergoes proteasomal degradation (class II). (A: Absent synthesis is class I (nonsense mutations, large deletions).) (B: Surface CFTR that cannot gate is class III (G551D).) (C: Defective pore conductance is class IV.) (E: Reduced transcripts from promoter or splicing abnormalities is class V.) Source: Ch 0302, Molecular Genetics"
+  },
+  {
+   "q": "A 15-year-old boy with cystic fibrosis carries G551D and a nonsense allele. Which drug directly overcomes his G551D defect?",
+   "options": [
+    "Lumacaftor",
+    "Recombinant DNAse",
+    "Tezacaftor",
+    "Nebulized hypertonic saline",
+    "Ivacaftor"
+   ],
+   "answer": 4,
+   "explain": "Ivacaftor potentiates CFTR channel opening and overcomes the G551D gating defect. (A: Lumacaftor is a corrector of misfolding (F508del and other class II defects), not a gating potentiator.) (B: Recombinant DNAse degrades DNA in mucus; it does not act on CFTR.) (C: Tezacaftor is a corrector of misfolding.) (D: Hypertonic saline deepens the periciliary fluid layer; it does not act on CFTR.) Source: Ch 0302, Potentiation of Mutant CFTR Gating"
+  },
+  {
+   "q": "Which patient with cystic fibrosis is eligible for elexacaftor–tezacaftor–ivacaftor triple combination therapy?",
+   "options": [
+    "A woman with one F508del allele and a minimal-function variant",
+    "A man homozygous for the W1282X nonsense mutation",
+    "A child with two disruptive splice-site defects",
+    "A man with isolated congenital bilateral absence of the vas deferens and one CFTR mutation",
+    "A CF carrier with chronic rhinosinusitis"
+   ],
+   "answer": 0,
+   "explain": "Triple combination therapy is approved for patients with at least one F508del allele, irrespective of the second allele. (B: Premature truncation codons are among the forms unresponsive to CFTR modulation.) (C: Disruptive splice-site abnormalities are also unresponsive to modulators.) (D: Isolated absence of the vas deferens is a CFTR-related condition, not CF.) (E: Carrier status predisposes to rhinosinusitis but is not CF.) Source: Ch 0302, Correction of the F508del Processing Abnormality"
+  },
+  {
+   "q": "A 22-year-old man with cystic fibrosis is admitted with a pulmonary exacerbation and treated aggressively with parenteral antibiotics and chest physiotherapy. After 10 days there is no benefit. Which complication should now be suspected?",
+   "options": [
+    "Pneumothorax",
+    "Allergic bronchopulmonary aspergillosis",
+    "CF-related diabetes",
+    "Distal intestinal obstructive syndrome",
+    "Multilobular cirrhosis"
+   ],
+   "answer": 1,
+   "explain": "Allergic bronchopulmonary aspergillosis occurs in ~5% of CF patients and should be suspected when aggressive inpatient antibiotics bring no benefit. (A: Pneumothorax is a separate reason for admission, not the complication tied to antibiotic failure.) (C: CF-related diabetes is a pancreatic manifestation, not a cause of antibiotic-refractory exacerbation.) (D: Distal intestinal obstructive syndrome is an intestinal complication.) (E: Multilobular cirrhosis is a liver complication.) Source: Ch 0302, Pulmonary Exacerbation"
+  },
+  {
+   "q": "A 28-year-old woman with cystic fibrosis has an FEV₁ of 40% predicted. Which finding would justify lung transplant referral at this higher FEV₁?",
+   "options": [
+    "Chronic sinusitis on imaging",
+    "Pancreatic insufficiency",
+    "Significant pulmonary hypertension",
+    "CF-related diabetes",
+    "Low fecal elastase-1"
+   ],
+   "answer": 2,
+   "explain": "Referral is usually considered at FEV₁ <30% predicted, but patients with significant pulmonary hypertension may merit consultation at a higher FEV₁. (A: Sinusitis is present in most CF patients and is not a referral criterion.) (B: Pancreatic insufficiency affects ~80% and is not a transplant criterion.) (D: CF-related diabetes is not cited as a transplant criterion.) (E: Low fecal elastase-1 reflects pancreatic insufficiency, not lung failure.) Source: Ch 0302, Lung Transplantation"
+  },
+  {
+   "q": "A newborn has abdominal distension and fails to pass stool in the first days of life. Newborn screening shows elevated immunoreactive trypsinogen. Which CF manifestation is most likely?",
+   "options": [
+    "Distal intestinal obstructive syndrome",
+    "Multilobular cirrhosis",
+    "Allergic bronchopulmonary aspergillosis",
+    "Meconium ileus",
+    "Portal hypertension"
+   ],
+   "answer": 3,
+   "explain": "Hyperviscous intestinal contents cause meconium ileus, a presentation in many newborns with CF. (A: Distal intestinal obstructive syndrome occurs in older individuals.) (B: Multilobular cirrhosis is a later liver manifestation.) (C: Allergic bronchopulmonary aspergillosis is a pulmonary complication.) (E: Portal hypertension is a feature of CF liver disease, not neonatal obstruction.) Source: Ch 0302, Additional Organ System Damage"
+  },
+  {
+   "q": "A healthy 30-year-old man is evaluated for infertility. He has no lung, sinus or digestive symptoms. The vas deferens is absent bilaterally. What is the most likely explanation?",
+   "options": [
+    "Failure of spermatogenesis caused by CFTR deficiency",
+    "Classic cystic fibrosis with multiorgan disease",
+    "Non-CF bronchiectasis from carrier status",
+    "Allergic bronchopulmonary aspergillosis",
+    "A CFTR-related condition with a CFTR mutation in at least one allele"
+   ],
+   "answer": 4,
+   "explain": "Isolated congenital bilateral absence of the vas deferens, without other organ findings, is a CFTR-related condition strongly associated with a CFTR mutation in at least one allele. (A: In CF the vas deferens involutes despite functioning spermatogenesis.) (B: Classic CF involves multiple organs; he has no other features.) (C: Carrier status predisposes to non-CF bronchiectasis, which does not cause absence of the vas deferens.) (D: ABPA is a pulmonary complication in CF.) Source: Ch 0302, Complexity of a CF-Related Phenotype"
+  },
+  {
+   "q": "A 12-year-old girl with cystic fibrosis has poor weight gain and steatorrhea. Which test result supports exocrine pancreatic insufficiency?",
+   "options": [
+    "Low fecal elastase-1",
+    "High fecal elastase-1",
+    "Low blood immunoreactive trypsinogen",
+    "Hyperviscous sweat",
+    "Elevated fat-soluble vitamin levels"
+   ],
+   "answer": 0,
+   "explain": "Exocrine pancreatic insufficiency produces low levels of fecal elastase-1. (B: Fecal elastase-1 is low, not high.) (C: Blood immunoreactive trypsinogen is high in CF.) (D: Hyperviscous sweat is not a CF feature.) (E: Malabsorption causes fat-soluble vitamin deficiency.) Source: Ch 0302, Pancreatic Findings"
+  },
+  {
+   "q": "A 24-year-old woman with cystic fibrosis and chronic Pseudomonas aeruginosa infection is admitted with a severe pulmonary exacerbation. She takes triple combination modulator therapy. What is the typical inpatient antibiotic approach?",
+   "options": [
+    "Stop antibiotics, since modulator therapy clears infection",
+    "Parenteral aminoglycoside plus β-lactam for about 14 days",
+    "A single β-lactam for 3 days",
+    "Ivacaftor dose escalation instead of antibiotics",
+    "Recombinant DNAse alone"
+   ],
+   "answer": 1,
+   "explain": "Typical inpatient coverage when Pseudomonas is present is combination aminoglycoside plus β-lactam for ~14 days, with frequent chest physiotherapy. (A: Modulators may lower sputum bacterial density, but infection commonly persists.) (C: Combination therapy is standard; maximal improvement usually takes 8–10 days.) (D: Modulators do not replace antibiotics for exacerbation.) (E: Recombinant DNAse is chronic outpatient mucus therapy, not exacerbation treatment.) Source: Ch 0302, Pulmonary Exacerbation"
+  },
+  {
+   "q": "Parents of a newborn homozygous for F508del ask what the genotype predicts. Which statement is correct?",
+   "options": [
+    "It reliably predicts a rapid rate of lung decline",
+    "It predicts normal pancreatic function",
+    "It predicts pancreatic insufficiency but has limited value for predicting lung decline or longevity",
+    "It predicts normal sweat chloride",
+    "It predicts lifelong freedom from Pseudomonas infection"
+   ],
+   "answer": 2,
+   "explain": "Severe alleles such as F508del predict pancreatic insufficiency, but genotype has limited value for predicting the rate of decline, respiratory prognosis or longevity. (A: Genotype does not reliably predict the rate of lung decline.) (B: F508del is a severe allele predicting pancreatic insufficiency.) (D: CF raises sweat chloride.) (E: P. aeruginosa is routinely cultured from CF sputum.) Source: Ch 0302, Complexity of a CF-Related Phenotype"
+  },
+  {
+   "q": "A 34-year-old man with cystic fibrosis has improved glucose tolerance after starting highly effective modulator therapy. What is the recommendation for diabetes screening?",
+   "options": [
+    "Stop screening, since modulators cure CF-related diabetes",
+    "Screen only if polyuria develops",
+    "Screen once every 5 years",
+    "Continue annual diabetes testing",
+    "Screen only if he loses pancreatic sufficiency"
+   ],
+   "answer": 3,
+   "explain": "Glucose tolerance can improve on modulators in some settings, but annual testing for diabetes continues to be recommended for adults with CF. (A: Modulator benefit does not end the annual testing recommendation.) (B: Testing is annual, not symptom-triggered.) (C: The interval is annual.) (E: Annual testing applies to adults with CF generally.) Source: Ch 0302, Chronic Outpatient Management"
   }
  ]
 },
@@ -68579,6 +70393,384 @@ const HARRISON_TOPICS = [
  ]
 },
 {
+ "id": "harrison-ch0308-sleep-apnea",
+ "name": "Sleep Apnea (Harrison Ch 308)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 308: Sleep Apnea.",
+ "chapter": "Pulmonology",
+ "flashcards": [
+  {
+   "front": "OSA diagnostic criteria?",
+   "back": "Symptoms (nocturnal breathing disturbance or unexplained daytime sleepiness/fatigue) + AHI ≥5/h; or AHI ≥15/h even without symptoms"
+  },
+  {
+   "front": "Definition of an apnea?",
+   "back": "Airflow cessation ≥10 s during sleep; obstructive = persistent effort, central = absent effort"
+  },
+  {
+   "front": "Definition of a hypopnea?",
+   "back": "≥30% airflow reduction for ≥10 s with ≥3% desaturation or an arousal"
+  },
+  {
+   "front": "RERA?",
+   "back": "Partial obstruction not meeting hypopnea criteria, with rising inspiratory effort ended by an arousal"
+  },
+  {
+   "front": "AHI vs RDI?",
+   "back": "AHI = apneas + hypopneas/h of sleep; RDI = AHI events + RERAs/h"
+  },
+  {
+   "front": "OSA severity by AHI?",
+   "back": "Mild 5–14; moderate 15–29; severe ≥30 events/h"
+  },
+  {
+   "front": "Most common site of pharyngeal collapse in OSA?",
+   "back": "Soft palate (also tongue base, lateral walls, epiglottis)"
+  },
+  {
+   "front": "When is OSA worst?",
+   "back": "REM sleep (lowest muscle output) and supine position"
+  },
+  {
+   "front": "How does obesity promote OSA?",
+   "back": "Pharyngeal fat narrows lumen; low lung volume reduces caudal traction on the airway"
+  },
+  {
+   "front": "Major risk factors for OSA?",
+   "back": "Obesity, male sex, older age"
+  },
+  {
+   "front": "Endocrine and genetic syndromes raising OSA risk?",
+   "back": "Acromegaly, hypothyroidism; Down syndrome, Treacher-Collins"
+  },
+  {
+   "front": "Effect of 10% weight gain on AHI?",
+   "back": ">30% increase in AHI"
+  },
+  {
+   "front": "Does a normal BMI exclude OSA?",
+   "back": "No; craniofacial factors (retrognathia) matter most in nonobese patients"
+  },
+  {
+   "front": "OSA in women vs men?",
+   "back": "Women: report fatigue more than sleepiness, lower arousal threshold, shorter REM-predominant apneas; under-recognized"
+  },
+  {
+   "front": "Peak age of pediatric OSA and cause?",
+   "back": "3–8 years; adenotonsillar (lymphoid) hypertrophy"
+  },
+  {
+   "front": "Most common symptom of OSA?",
+   "back": "Snoring (absence does not exclude OSA)"
+  },
+  {
+   "front": "Most common daytime symptom of OSA?",
+   "back": "Excessive daytime sleepiness"
+  },
+  {
+   "front": "Feature distinguishing OSA from PND or nocturnal asthma?",
+   "back": "Dyspnea is unusual in OSA"
+  },
+  {
+   "front": "Other OSA symptoms?",
+   "back": "Nocturia, morning headache, dry mouth, nocturnal heartburn, chest/neck sweating, poor concentration, mood change"
+  },
+  {
+   "front": "Cor pulmonale in a patient with OSA suggests?",
+   "back": "Comorbid cardiopulmonary disease; OSA alone is not thought to cause right heart failure"
+  },
+  {
+   "front": "Gold-standard test for OSA?",
+   "back": "Overnight in-laboratory polysomnogram (PSG)"
+  },
+  {
+   "front": "Negative home sleep test with high pretest probability?",
+   "back": "Proceed to in-lab PSG"
+  },
+  {
+   "front": "Why can a home sleep test be falsely negative?",
+   "back": "Sleep time misestimated; hypopneas with arousal but no desaturation"
+  },
+  {
+   "front": "Awake ABG in uncomplicated OSA?",
+   "back": "Usually normal; waking hypoxemia/hypercarbia suggests cardiopulmonary disease or hypoventilation syndrome"
+  },
+  {
+   "front": "Nocturnal BP pattern in OSA?",
+   "back": "Nondipping (loss of normal ~10% nocturnal BP fall)"
+  },
+  {
+   "front": "Test to distinguish OSA from narcolepsy?",
+   "back": "Multiple sleep latency test or maintenance of wakefulness test"
+  },
+  {
+   "front": "Role of upper airway imaging in OSA?",
+   "back": "Surgical planning only; not routine"
+  },
+  {
+   "front": "Most common medical cause of daytime sleepiness?",
+   "back": "OSA"
+  },
+  {
+   "front": "OSA and hypertension?",
+   "back": "Causes nondipping, uncontrolled and resistant hypertension; CPAP lowers 24-h BP ~2–4 mmHg"
+  },
+  {
+   "front": "Who gets the biggest BP fall with CPAP?",
+   "back": "High AHI, daytime sleepiness, or resistant hypertension"
+  },
+  {
+   "front": "Does CPAP reduce CV events or mortality in RCTs?",
+   "back": "No; large RCTs failed to show reduced CV/stroke events or longer survival"
+  },
+  {
+   "front": "Crash risk with elevated AHI?",
+   "back": "Motor vehicle crashes ~2–3× more often"
+  },
+  {
+   "front": "Does AHI predict sleepiness?",
+   "back": "No strong association between AHI and degree of sleepiness"
+  },
+  {
+   "front": "Lifestyle measures in OSA?",
+   "back": "Weight loss, 7–9 h sleep, regular schedule, avoid supine sleep, no alcohol within 3 h of bed, minimize opiates, avoid sedatives"
+  },
+  {
+   "front": "First-line therapy for OSA?",
+   "back": "CPAP (highest level of evidence); pneumatic splint"
+  },
+  {
+   "front": "CPAP adherence?",
+   "back": "Average 50–80%; improved by team support and education"
+  },
+  {
+   "front": "CPAP nasal congestion?",
+   "back": "Heated humidification; saline/steroid nasal sprays"
+  },
+  {
+   "front": "CPAP difficulty exhaling?",
+   "back": "Temporarily lower pressure or switch to bilevel PAP"
+  },
+  {
+   "front": "CPAP claustrophobia?",
+   "back": "Change mask interface (nasal prongs); awake habituation"
+  },
+  {
+   "front": "CPAP aerophagia?",
+   "back": "Antacids"
+  },
+  {
+   "front": "Oral appliance for OSA: mechanism and use?",
+   "back": "Mandibular advancement; mild/moderate OSA or CPAP intolerance; repeat sleep testing"
+  },
+  {
+   "front": "Most common OSA surgery and limitation?",
+   "back": "UPPP; limited efficacy alone, especially severe OSA or obesity"
+  },
+  {
+   "front": "Hypoglossal nerve stimulation criteria?",
+   "back": "CPAP failure/intolerance, AHI 15–65, BMI <35, no complete concentric velum collapse on drug-induced endoscopy"
+  },
+  {
+   "front": "Supplemental O2 in OSA?",
+   "back": "Improves saturation but little evidence for symptoms or AHI"
+  },
+  {
+   "front": "FDA-approved drugs for OSA?",
+   "back": "None (weight-loss drugs under investigation)"
+  },
+  {
+   "front": "Two mechanisms of central sleep apnea?",
+   "back": "Increased PCO2 sensitivity (unstable breathing); prolonged circulation delay (heart failure)"
+  },
+  {
+   "front": "Cheyne-Stokes breathing?",
+   "back": "Crescendo-decrescendo central apnea from prolonged circulation delay in CHF"
+  },
+  {
+   "front": "Drug and environmental causes of CSA?",
+   "back": "Opioids (dose-dependent); hypoxia at high altitude"
+  },
+  {
+   "front": "Complex (treatment-emergent) sleep apnea?",
+   "back": "Central apneas induced by CPAP, especially at high pressures"
+  },
+  {
+   "front": "ASV warning in CSA?",
+   "back": "FDA: avoid adaptive servoventilation in CSA with LVEF <45% (increased mortality)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 52-year-old man with obesity reports loud snoring and witnessed breathing pauses. His bed partner notes gasping at night. Home sleep testing is negative. He has hypertension and a neck circumference of 45 cm. What is the most appropriate next step?",
+   "options": [
+    "Overnight in-laboratory polysomnography",
+    "Reassurance that OSA is excluded",
+    "Upper airway MRI",
+    "Empiric supplemental nocturnal oxygen",
+    "Arterial blood gas while awake"
+   ],
+   "answer": 0,
+   "explain": "A home study may be falsely negative if sleep time is not accurately estimated or if hypopneas cause arousals rather than desaturation. With a high prior probability of OSA, a negative home study should be followed by PSG. (B: A negative home study does not exclude OSA when pretest probability is high.) (C: Upper airway imaging is for surgical planning and is not indicated in routine evaluation.) (D: Oxygen has little evidence of improving OSA and is not a diagnostic step.) (E: Awake ABG is usually normal in OSA and does not establish the diagnosis.) Source: Ch 0308, Diagnostic Findings"
+  },
+  {
+   "q": "A 47-year-old woman undergoes polysomnography. Her apnea-hypopnea index is 22 events/h. How is her OSA severity classified?",
+   "options": [
+    "Mild",
+    "Moderate",
+    "Severe",
+    "Normal, because women require a higher threshold",
+    "Cannot be graded without the respiratory disturbance index"
+   ],
+   "answer": 1,
+   "explain": "Per Table 308-2, an AHI of 15–29 events/h is moderate OSA. (A: Mild is 5–14 events/h.) (C: Severe is ≥30 events/h.) (D: The chapter gives the same AHI thresholds without a sex-specific cutoff.) (E: Severity is graded by AHI; the RDI adds RERAs but is not required.) Source: Ch 0308, Table 308-2"
+  },
+  {
+   "q": "A polysomnogram shows a 15-s episode with a 40% fall in airflow, accompanied by a 4% oxygen desaturation. Which event does this represent?",
+   "options": [
+    "Central apnea",
+    "Obstructive apnea",
+    "Hypopnea",
+    "Respiratory effort–related arousal",
+    "Flow-limited breath without an event"
+   ],
+   "answer": 2,
+   "explain": "A hypopnea is a ≥30% reduction in airflow for at least 10 s with either a ≥3% desaturation or an arousal. (A: An apnea requires cessation of airflow; a central apnea also lacks effort.) (B: An obstructive apnea requires cessation of airflow with persistent effort.) (D: A RERA does not meet hypopnea criteria and is ended by an arousal.) (E: Flow limitation is a flattened inspiratory flow shape within an event, not a 40% reduction with desaturation.) Source: Ch 0308, Table 308-1"
+  },
+  {
+   "q": "A 58-year-old man with severe OSA has cor pulmonale on examination. What does this finding most likely indicate?",
+   "options": [
+    "Expected consequence of severe OSA alone",
+    "Treatment-emergent central sleep apnea",
+    "Overtitrated CPAP pressure",
+    "Coexisting cardiopulmonary disease",
+    "Complete concentric collapse at the velum"
+   ],
+   "answer": 3,
+   "explain": "Evidence of cor pulmonale suggests a comorbid cardiopulmonary condition; OSA alone is not thought to cause right-heart failure. (A: The chapter states OSA alone is not thought to cause right heart failure.) (B: Treatment-emergent CSA is central apnea induced by CPAP, not a cause of cor pulmonale.) (C: CPAP pressure problems cause side effects like difficulty exhaling, not cor pulmonale.) (E: Velum collapse pattern is relevant to hypoglossal nerve stimulation selection, not cor pulmonale.) Source: Ch 0308, Physical Findings"
+  },
+  {
+   "q": "A 45-year-old man starts CPAP for moderate OSA. He returns complaining of nasal congestion and dryness with the mask. What is the most appropriate management?",
+   "options": [
+    "Switch to supplemental oxygen alone",
+    "Refer for uvulopalatopharyngoplasty",
+    "Stop CPAP and start a sedative-hypnotic",
+    "Apply protective padding to the nasal ridge",
+    "Add heated humidification"
+   ],
+   "answer": 4,
+   "explain": "Nasal congestion on CPAP is treated with heated humidification and saline/steroid nasal sprays (Table 308-3). (A: Oxygen improves saturation but has little evidence of improving OSA symptoms or AHI.) (B: Surgery is less efficacious than CPAP and is not the response to a manageable side effect.) (C: Sedative-hypnotics should be avoided in most patients with moderate to severe OSA.) (D: Padding treats a bruised nasal ridge, not congestion.) Source: Ch 0308, Table 308-3"
+  },
+  {
+   "q": "A 62-year-old man with OSA, an AHI of 35, and a BMI of 31 cannot tolerate CPAP despite mask changes and support. Drug-induced endoscopy shows no complete concentric collapse at the velum. Which therapy best fits his profile?",
+   "options": [
+    "Hypoglossal nerve stimulation",
+    "Adaptive servoventilation",
+    "Supplemental oxygen",
+    "Palatal implants",
+    "An FDA-approved OSA medication"
+   ],
+   "answer": 0,
+   "explain": "Hypoglossal nerve stimulation is reserved for CPAP failure or intolerance with AHI 15–65, BMI <35, and no complete concentric collapse at the velum. (B: ASV is a therapy for central sleep apnea, not OSA.) (C: Oxygen has little evidence of improving OSA symptoms or AHI.) (D: Palatal implants decrease snoring but have minimal effects on OSA.) (E: There are no FDA-approved medications for OSA.) Source: Ch 0308, Treatment: Obstructive Sleep Apnea"
+  },
+  {
+   "q": "A 68-year-old man with heart failure (LVEF 30%) has central sleep apnea with Cheyne-Stokes breathing. Which therapy should be avoided?",
+   "options": [
+    "Optimization of heart failure therapy",
+    "Adaptive servoventilation",
+    "Transvenous phrenic nerve stimulation evaluation",
+    "Supplemental oxygen trial",
+    "Evaluation of symptoms before treating CSA"
+   ],
+   "answer": 1,
+   "explain": "A large trial showed increased mortality with ASV, leading to an FDA warning to avoid ASV in CSA with LVEF <45%. (A: In HF-associated CSA, treatment is directed at optimizing heart failure therapy.) (C: Transvenous phrenic nerve stimulation is FDA-approved for moderate to severe CSA.) (D: Limited data suggest oxygen can reduce central apneas; it is not the therapy warned against.) (E: Specific CSA treatment is generally indicated only for symptomatic CSA.) Source: Ch 0308, Central Sleep Apnea"
+  },
+  {
+   "q": "A 6-year-old child has loud snoring, mouth breathing and restless sleep. What is the most likely cause of OSA at this age?",
+   "options": [
+    "Obesity-related low lung volume",
+    "Menopause-like hormonal change",
+    "Adenotonsillar (lymphoid) hypertrophy",
+    "Opioid exposure",
+    "High-altitude hypoxia"
+   ],
+   "answer": 2,
+   "explain": "Childhood OSA peaks between ages 3 and 8 years because of lymphoid hypertrophy; adenotonsillar hypertrophy is a risk factor especially in children. (A: Obesity drives the rise in OSA in adolescence and adulthood, after the childhood peak.) (B: Menopause is a risk factor in women.) (D: Opioids are a risk factor for central sleep apnea.) (E: High-altitude hypoxia is a risk factor for central sleep apnea.) Source: Ch 0308, Risk Factors and Prevalence"
+  },
+  {
+   "q": "A 40-year-old man with OSA has persistent hypertension. Which ambulatory blood pressure pattern is characteristically associated with OSA?",
+   "options": [
+    "Exaggerated nocturnal dipping",
+    "Isolated morning hypotension",
+    "Orthostatic hypotension",
+    "Absence of the normal nocturnal blood pressure fall",
+    "Normal dipping with daytime hypotension"
+   ],
+   "answer": 3,
+   "explain": "Overnight BP monitoring in OSA often shows a \"nondipping\" pattern: absence of the typical 10% fall in BP during sleep. (A: OSA abolishes, rather than exaggerates, nocturnal dipping.) (B: OSA causes nocturnal BP surges and daytime hypertension, not morning hypotension.) (C: The chapter describes hypertension, not orthostatic hypotension, with OSA.) (E: OSA raises daytime BP and causes nondipping.) Source: Ch 0308, Other Laboratory Findings"
+  },
+  {
+   "q": "A 56-year-old man on long-term high-dose opioid therapy reports frequent nocturnal awakenings and daytime fatigue. Polysomnography shows apneas with absent chest and abdominal effort. Which disorder is most likely?",
+   "options": [
+    "Central sleep apnea",
+    "Obstructive sleep apnea",
+    "Narcolepsy",
+    "Respiratory effort–related arousals",
+    "Congenital central hypoventilation syndrome"
+   ],
+   "answer": 0,
+   "explain": "Opioids are a risk factor for CSA with a dose-dependent effect. Absent respiratory effort defines central apneas, and CSA causes frequent awakenings and fatigue. (B: Obstructive apneas show persistent respiratory effort.) (C: Narcolepsy is evaluated with an MSLT and is not defined by apneas.) (D: RERAs show increasing inspiratory effort ended by arousal.) (E: Congenital central hypoventilation is a rare congenital cause of blunted chemosensitivity; opioids explain this adult's CSA.) Source: Ch 0308, Central Sleep Apnea"
+  },
+  {
+   "q": "A 50-year-old woman with moderate OSA asks whether treating her OSA with CPAP will prevent heart attack, stroke and death. What does the evidence from large randomized trials show?",
+   "options": [
+    "CPAP clearly lowers cardiovascular mortality",
+    "CPAP did not reduce cardiovascular or stroke events or prolong survival",
+    "CPAP lowers stroke risk but not myocardial infarction",
+    "CPAP increases cardiovascular events",
+    "CPAP reduces events only in patients without sleepiness"
+   ],
+   "answer": 1,
+   "explain": "Large randomized trials failed to show that CPAP reduces cardiovascular and stroke event rates or prolongs survival. This may reflect exclusion of sleepy patients, limited adherence or other secondary prevention. (A: Mortality benefit appears only in uncontrolled studies.) (C: The trials showed no reduction in stroke events either.) (D: The trials showed no harm; they failed to show benefit.) (E: Sleepy patients, who were excluded from trials, may have the greatest OSA-related CV risk.) Source: Ch 0308, Cardiovascular, Cerebrovascular, and Metabolic Diseases"
+  },
+  {
+   "q": "A 55-year-old man with a high pretest probability of OSA has a normal awake arterial blood gas. What is the significance of this finding?",
+   "options": [
+    "It excludes OSA",
+    "It indicates obesity hypoventilation syndrome",
+    "It is expected, because awake ABG is usually normal in OSA",
+    "It mandates echocardiography",
+    "It confirms central sleep apnea"
+   ],
+   "answer": 2,
+   "explain": "Arterial blood gases during wakefulness are usually normal in OSA. Waking hypoxemia or hypercarbia would suggest coexisting disease. (A: Diagnosis requires objective measurement of breathing during sleep, not an awake ABG.) (B: Hypoventilation syndromes are suggested by waking hypercarbia, which is absent here.) (D: A normal ABG raises no specific cardiac concern.) (E: CSA is diagnosed by absent effort during apneas on a sleep study.) Source: Ch 0308, Other Laboratory Findings"
+  },
+  {
+   "q": "A 38-year-old man with mild OSA and good dentition does not tolerate CPAP. Which treatment is most appropriate?",
+   "options": [
+    "Hypoglossal nerve stimulation",
+    "Supplemental oxygen alone",
+    "Adaptive servoventilation",
+    "Mandibular advancement oral appliance",
+    "Sedative-hypnotic at bedtime"
+   ],
+   "answer": 3,
+   "explain": "Oral appliances advance the mandible and are most often used for mild/moderate OSA or CPAP intolerance; they require adequate dental and periodontal structures. (A: Hypoglossal stimulation requires moderate to severe OSA (AHI 15–65).) (B: Oxygen has little evidence of improving OSA symptoms or AHI.) (C: ASV is a device therapy for central sleep apnea.) (E: Sedative-hypnotics have inconsistent effects on OSA and are not a treatment.) Source: Ch 0308, Treatment: Obstructive Sleep Apnea"
+  },
+  {
+   "q": "A 34-year-old woman has excessive daytime sleepiness. Polysomnography shows a mild AHI, and she continues to be sleepy. Which test helps distinguish OSA from narcolepsy as the cause of her sleepiness?",
+   "options": [
+    "Upper airway CT",
+    "Cephalometric radiography",
+    "Arterial blood gas",
+    "Overnight pulse oximetry alone",
+    "Multiple sleep latency test"
+   ],
+   "answer": 4,
+   "explain": "A multiple sleep latency test or maintenance of wakefulness test quantifies sleepiness and helps distinguish OSA from narcolepsy. (A: Upper airway CT identifies anatomic risk factors for surgical planning.) (B: Cephalometry identifies anatomic risk factors, not the cause of sleepiness.) (C: Awake ABG is usually normal in OSA and does not assess sleepiness.) (D: Oximetry shows desaturation but does not quantify sleepiness.) Source: Ch 0308, Other Laboratory Findings"
+  }
+ ]
+},
+{
  "id": "harrison-ch0312-acute-respiratory-distress-syndrome",
  "name": "Acute Respiratory Distress Syndrome (Harrison Ch 312)",
  "blurb": "Step 2 CK review of Harrison's 22e Chapter 312: Acute Respiratory Distress Syndrome.",
@@ -68817,6 +71009,384 @@ const HARRISON_TOPICS = [
    ],
    "answer": 4,
    "explain": "Most ARDS survivors regain nearly normal lung function within 6–12 months. Exercise limitation, lower physical quality of life, depression and PTSD (in patients and caregivers) are common even years later. (A: Most survivors recover lung function.) (B: Most survivors recover lung function.) (C: Not an expected outcome.) (D: Not an expected outcome.) Source: Ch 0312, Functional Recovery in ARDS Survivors"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0313-mechanical-ventilatory-support",
+ "name": "Mechanical Ventilatory Support (Harrison Ch 313)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 313: Mechanical Ventilatory Support.",
+ "chapter": "Pulmonology",
+ "flashcards": [
+  {
+   "front": "Usual mechanism of hypoxemic respiratory failure needing ventilation?",
+   "back": "V/Q mismatch or shunt (pneumonia, pulmonary edema, alveolar hemorrhage, ARDS, trauma/surgery)"
+  },
+  {
+   "front": "Main causes of hypercapnic respiratory failure?",
+   "back": "Obstructive exacerbations (asthma, COPD); loss of central drive (stroke, ICH, overdose); muscle weakness (e.g., Guillain-Barré)"
+  },
+  {
+   "front": "Indications for intubation besides gas-exchange failure?",
+   "back": "Poor airway protection (coma, upper GI bleed with vomiting), large airway obstruction (laryngeal edema); adjunct in shock/multiorgan failure"
+  },
+  {
+   "front": "Pressure for a 0.5 L breath: normal lung vs ARDS?",
+   "back": "~8 cmH2O normal vs ~28 cmH2O in ARDS (stiff, poorly compliant lungs)"
+  },
+  {
+   "front": "Two mechanisms of ventilator-induced lung injury?",
+   "back": "Underinflation (cyclic recruitment/collapse) and overinflation (overdistension): barotrauma and volume trauma"
+  },
+  {
+   "front": "Lung-protective tidal volume?",
+   "back": "6 mL/kg ideal body weight"
+  },
+  {
+   "front": "Plateau pressure limit in lung-protective ventilation?",
+   "back": "Keep ≤30 cmH2O (measured just after flow stops at end-inhalation)"
+  },
+  {
+   "front": "Role of PEEP?",
+   "back": "Prevents end-expiratory alveolar collapse; reduces V/Q mismatch and shunt"
+  },
+  {
+   "front": "Where to set PEEP on the pressure-volume curve?",
+   "back": "At the lower inflection point of the most compliant region"
+  },
+  {
+   "front": "Harms of PEEP?",
+   "back": "Barotrauma (pneumothorax); hypotension from reduced venous return to the RV"
+  },
+  {
+   "front": "AC volume control: set vs dependent variables?",
+   "back": "Set: VT, rate, PEEP, FiO2, inspiratory flow. Dependent: peak and plateau pressure, VE"
+  },
+  {
+   "front": "Main risk of AC volume control?",
+   "back": "Barotrauma from high plateau pressure (plus dyssynchrony if patient wants more flow)"
+  },
+  {
+   "front": "Pressure control ventilation: what varies?",
+   "back": "Tidal volume and VE vary with lung compliance; must be monitored"
+  },
+  {
+   "front": "When is pressure control ventilation favored?",
+   "back": "To limit peak/plateau pressure: ARDS, after thoracic surgery with fresh airway/lung suture lines"
+  },
+  {
+   "front": "Danger of spontaneous breathing on pressure control?",
+   "back": "Patient's negative effort adds to set pressure → larger VT and transalveolar pressure (volume/barotrauma); watch for rising VT"
+  },
+  {
+   "front": "PRVC ventilation?",
+   "back": "Set target VT but patient can vary flow; least pressure to reach VT. Use cautiously in ARDS with strong effort"
+  },
+  {
+   "front": "Pressure support ventilation: key feature?",
+   "back": "No set rate; every breath patient triggered; VT not assured"
+  },
+  {
+   "front": "Main risk of pressure support?",
+   "back": "Apnea, hypopnea and hypoventilation; monitor VT, rate, VE"
+  },
+  {
+   "front": "When is pressure support used?",
+   "back": "Less sedated patients: transition off the ventilator, or ventilated only for airway support"
+  },
+  {
+   "front": "COPD exacerbation pH for NIV?",
+   "back": "pH 7.25–7.35 (moderate acute hypercarbia): NIV lowers intubation and length of stay"
+  },
+  {
+   "front": "COPD exacerbation pH needing intubation?",
+   "back": "pH <7.2 generally requires endotracheal intubation"
+  },
+  {
+   "front": "Acute indications for NIV besides COPD?",
+   "back": "Acute cardiogenic pulmonary edema (rapidly reversible cause)"
+  },
+  {
+   "front": "Chronic indications for NIV?",
+   "back": "Restrictive disease (scoliosis, muscle weakness); COPD with chronic hypercapnia (nocturnal NIV cuts admissions)"
+  },
+  {
+   "front": "Contraindications to NIV?",
+   "back": "Can't protect airway (encephalopathy), aspiration risk (vomiting, GI bleed), secretions, facial trauma/surgery, upper airway obstruction, hemodynamic instability"
+  },
+  {
+   "front": "ARDS lower vs higher O2 target result?",
+   "back": "PaO2 55–70 did not lower mortality vs 90–105; more adverse events incl. mesenteric ischemia"
+  },
+  {
+   "front": "Value of supraphysiologic PaO2 (>100 mmHg)?",
+   "back": "No benefit; avoid sustained hyperoxia"
+  },
+  {
+   "front": "Thresholds to add rescue measures for hypoxemia?",
+   "back": "FiO2 >0.6 or PaO2:FiO2 <150 mmHg"
+  },
+  {
+   "front": "Neuromuscular blockade in ARDS?",
+   "back": "Improves synchrony and gas exchange but not overall outcome; risk critical illness myopathy; only for refractory hypoxemia, with deep sedation"
+  },
+  {
+   "front": "Why prone positioning helps in ARDS?",
+   "back": "ARDS lung disease is mainly dependent; prolonged prone position improves oxygenation"
+  },
+  {
+   "front": "Inhaled pulmonary vasodilators for refractory hypoxemia?",
+   "back": "Inhaled epoprostenol or nitric oxide; raise PaO2:FiO2 ~20–30 mmHg"
+  },
+  {
+   "front": "Alveolar ventilation equation?",
+   "back": "VA = VE (1 – VD/VT); normal dead space ~150 mL (~2 mL/kg), VD/VT ~0.3"
+  },
+  {
+   "front": "Causes of excess CO2 production?",
+   "back": "Fever, sepsis, overfeeding, thyrotoxicosis"
+  },
+  {
+   "front": "Managing respiratory acidosis on low-VT ARDS ventilation?",
+   "back": "Raise rate up to 30/min; permissive hypercapnia to pH 7.2; then IV alkali or larger VT"
+  },
+  {
+   "front": "Why raising VE worsens CO2 in severe asthma/COPD?",
+   "back": "More gas trapping and dead space (capillary compression in overdistended lung)"
+  },
+  {
+   "front": "Ventilator settings in severe obstructive disease?",
+   "back": "Low rate 9–12/min, VT 7–9 mL/kg, VE ~10 L/min; deep sedation ± paralysis"
+  },
+  {
+   "front": "Adverse effects of hypercapnia?",
+   "back": "Pulmonary vasoconstriction (RV failure), raised ICP/cerebral vasodilation, reduced contractility, sympathetic stimulation, right-shifted O2 curve"
+  },
+  {
+   "front": "Risk factors for postextubation stridor?",
+   "back": "Intubation >7 days or traumatic, large ET tube, prior stridor, head/neck surgery or trauma"
+  },
+  {
+   "front": "Absent cuff leak means?",
+   "back": "~30% risk of postextubation stridor; assess and delay extubation until cause treated"
+  },
+  {
+   "front": "Barotrauma manifestations?",
+   "back": "Worse lung injury, pneumomediastinum, pneumothorax, pneumoperitoneum (plateau >30 or high PEEP)"
+  },
+  {
+   "front": "Hemodynamic effects of positive pressure?",
+   "back": "Helps LV failure (lower preload/afterload); worsens RV failure and pulmonary hypertension"
+  },
+  {
+   "front": "VAP definition?",
+   "back": "≥48 h on ventilator plus new CXR opacity, clinical change, and positive lower-tract culture"
+  },
+  {
+   "front": "VAP pathogens and empiric therapy?",
+   "back": "S. aureus, Pseudomonas, enteric GNRs; IV antipseudomonal β-lactam (pip-tazo, cefepime, ceftazidime) ± MRSA/MDR coverage by local data"
+  },
+  {
+   "front": "VAP treatment duration?",
+   "back": "7 days total, narrowed by culture"
+  },
+  {
+   "front": "Trial-proven VAP prevention?",
+   "back": "Head of bed 30–45° (70% reduction), subglottic suction ET tube (50%), fewer circuit changes, hand hygiene"
+  },
+  {
+   "front": "Extubation readiness criteria?",
+   "back": "Cause improved, awake off sedation, FiO2 ≤0.5, PEEP <8, SaO2 >88%, stable hemodynamics, manageable secretions/cough"
+  },
+  {
+   "front": "Spontaneous breathing trial setup?",
+   "back": "Minimal pressure (5–7 cmH2O) to offset ET tube resistance, 30–120 min"
+  },
+  {
+   "front": "SBT pass criteria?",
+   "back": "Comfortable, RR <35, SaO2 >90%, SBP 90–180 mmHg, HR change <20%; >70% extubation success"
+  },
+  {
+   "front": "Risk factors for extubation failure after passing SBT?",
+   "back": "Age >65, CHF, COPD, APACHE-II >12, BMI >30, secretions, >2 comorbidities, >7 days ventilated"
+  },
+  {
+   "front": "Post-extubation support in high-risk patients?",
+   "back": "NIV if hypercapnic; high-flow O2 for others (similar efficacy, more comfort)"
+  },
+  {
+   "front": "VA vs VV ECMO vs ECCO2R?",
+   "back": "VA: shock + respiratory failure (up to 6 L/min). VV: respiratory failure without shock (2–5 L/min). ECCO2R: low-flow CO2 removal"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 54-year-old man with pneumonia develops ARDS and is intubated. His ideal body weight is 70 kg. Which ventilator strategy best limits ventilator-induced lung injury?",
+   "options": [
+    "Tidal volume of 10 mL/kg ideal body weight to prevent hypercapnia",
+    "Tidal volume of 6 mL/kg with a plateau pressure of 35 cmH2O accepted",
+    "Tidal volume of 6 mL/kg ideal body weight with plateau pressure kept ≤30 cmH2O",
+    "Zero PEEP to avoid barotrauma",
+    "Tidal volume of 6 mL/kg calculated from actual body weight"
+   ],
+   "answer": 2,
+   "explain": "Lower tidal volume ventilation (goal 6 mL/kg of ideal body weight) keeps plateau pressure from exceeding 30 cmH2O, minimizing barotrauma and volume trauma in ARDS. (A: Larger tidal volumes cause overinflation; hypercapnia on low VT is managed with a higher rate or permissive hypercapnia.) (B: Plateau pressure should not exceed 30 cmH2O.) (D: PEEP prevents end-expiratory alveolar collapse, a cause of ventilator-induced lung injury.) (E: The tidal volume goal is based on ideal body weight.) Source: Ch 0313, Principles of Mechanical Ventilation"
+  },
+  {
+   "q": "A 60-year-old woman on pressure control ventilation (PEEP 10 cmH2O, driving pressure 15 cmH2O) is agitated and making strong inspiratory efforts. The displayed plateau pressure is 25 cmH2O, but her tidal volumes have risen from 300 mL to 700 mL. Which interpretation is correct?",
+   "options": [
+    "Her inspiratory effort adds to the set pressure, so transalveolar pressure exceeds the displayed value and risks volume trauma",
+    "The displayed plateau pressure of 25 cmH2O confirms her alveolar pressure is safe",
+    "Tidal volume is fixed on pressure control, so the reading must be a sensor error",
+    "Raising the driving pressure will reduce her tidal volume",
+    "Switching to pressure support will guarantee her tidal volume"
+   ],
+   "answer": 0,
+   "explain": "On PCV, the patient's negative effort adds to the set positive pressure. This raises flow, tidal volume and transalveolar pressure, which the ventilator does not display, so clinicians should monitor for rising VT. (B: The displayed plateau does not include the patient's negative pressure; net transalveolar pressure here is about 35 cmH2O.) (C: Tidal volume is a dependent variable on PCV and varies with compliance and effort.) (D: A higher driving pressure delivers more, not less, volume.) (E: Tidal volume on pressure support is monitored but not assured.) Source: Ch 0313, Assist Control Ventilation (Fig. 313-3)"
+  },
+  {
+   "q": "A 68-year-old man with COPD has an exacerbation. He is alert, protecting his airway and hemodynamically stable. Arterial pH is 7.30 with an elevated PaCO2. What is the most appropriate ventilatory support?",
+   "options": [
+    "Endotracheal intubation and mechanical ventilation",
+    "Extracorporeal CO2 removal",
+    "Intubation with a high respiratory rate to normalize PaCO2",
+    "Noninvasive positive-pressure ventilation by face mask",
+    "Nocturnal noninvasive ventilation only"
+   ],
+   "answer": 3,
+   "explain": "For moderate acute hypercarbia (pH 7.25–7.35) from a COPD exacerbation, NIV reduces the need for intubation and shortens hospital stay. (A: Intubation is generally needed for more severe acidosis (pH <7.2).) (B: ECCO2R is for refractory respiratory acidosis despite optimized ventilation.) (C: He does not need intubation; in obstructive disease, higher rates can worsen gas trapping and hypercapnia.) (E: Nocturnal NIV is for COPD with chronic hypercapnia, to reduce admissions.) Source: Ch 0313, Noninvasive Positive Pressure Ventilation"
+  },
+  {
+   "q": "In which of these patients with acute respiratory failure is noninvasive ventilation contraindicated?",
+   "options": [
+    "A man with a COPD exacerbation and arterial pH 7.30",
+    "A woman with active vomiting from a severe upper GI bleed",
+    "A man with acute cardiogenic pulmonary edema",
+    "A woman with COPD and chronic hypercapnia",
+    "A man with severe scoliosis and chronic respiratory failure"
+   ],
+   "answer": 1,
+   "explain": "High aspiration risk, such as vomiting or severe upper GI bleeding, is a contraindication to NIV (Table 313-2). (A: Moderate acute hypercarbia from COPD (pH 7.25–7.35) is a key indication.) (C: Acute cardiogenic pulmonary edema is an indication, as treatment rapidly improves gas exchange.) (D: Nocturnal NIV in COPD with chronic hypercapnia reduces admissions.) (E: NIV is effective for chronic respiratory failure from restrictive disease such as severe scoliosis.) Source: Ch 0313, Noninvasive Positive Pressure Ventilation (Table 313-2)"
+  },
+  {
+   "q": "A 45-year-old woman with ARDS remains hypoxemic on FiO2 0.8 with a PaO2:FiO2 ratio of 90 mmHg despite low tidal volume ventilation and adequate PEEP. Which intervention significantly improves oxygenation by exploiting the distribution of ARDS lung disease?",
+   "options": [
+    "Targeting a PaO2 above 100 mmHg",
+    "Targeting a PaO2 of 55–70 mmHg to limit oxygen exposure",
+    "Increasing tidal volume to 10 mL/kg",
+    "Removing PEEP",
+    "Prolonged prone positioning"
+   ],
+   "answer": 4,
+   "explain": "In ARDS, diseased lung is predominantly dependent, and prone positioning for extended periods can significantly improve arterial oxygenation. (A: Supraphysiologic PaO2 (>100 mmHg) has no clinical benefit and should be avoided.) (B: In ARDS, a lower PaO2 target did not lower mortality and had more adverse events, including mesenteric ischemia.) (C: Larger tidal volumes risk overinflation; the goal is 6 mL/kg.) (D: PEEP improves oxygenation by preventing collapse of atelectatic lung.) Source: Ch 0313, Arterial Oxygenation"
+  },
+  {
+   "q": "A 24-year-old woman is intubated for status asthmaticus. Despite ventilation, her PaCO2 is rising and she is dyssynchronous. A resident proposes increasing minute ventilation. What is the best ventilator strategy?",
+   "options": [
+    "Increase the respiratory rate to 30 breaths/min",
+    "Increase tidal volume to 12 mL/kg",
+    "Low respiratory rate of 9–12/min with tidal volume 7–9 mL/kg and deeper sedation",
+    "Switch to pressure support so she controls her own rate",
+    "Increase minute ventilation to 20 L/min"
+   ],
+   "answer": 2,
+   "explain": "In severe obstructive disease, increasing rate or VT paradoxically worsens hypercapnia by increasing gas trapping and VD/VT. Use lower rates (9–12/min), moderate VT (7–9 mL/kg) and deeper sedation to stop dyspneic hyperventilation. (A: Raising the rate up to 30/min is the ARDS approach; here it worsens gas trapping.) (B: Larger tidal volumes worsen hyperinflation and dead space.) (D: Deeper sedation, not more patient control, is needed to prevent dyspneic hyperventilation.) (E: Minute ventilation above ~10 L/min worsens hyperinflation and can cause barotrauma.) Source: Ch 0313, Hypercapnia"
+  },
+  {
+   "q": "A 33-year-old man with severe traumatic brain injury develops ARDS. Permissive hypercapnia is being considered. Which adverse effect of hypercapnia is the main concern in this patient?",
+   "options": [
+    "Increased intracranial pressure",
+    "Leftward shift of the oxyhemoglobin curve",
+    "Pulmonary arterial vasodilation",
+    "Increased cardiac contractility",
+    "Suppression of sympathetic-adrenal activity"
+   ],
+   "answer": 0,
+   "explain": "Hypercapnia causes cerebral vasodilation and increased intracranial pressure, so permissive hypercapnia must be weighed against acute neurologic injury. (B: Hypercapnia shifts the oxyhemoglobin curve to the right.) (C: Hypercapnia causes pulmonary arterial vasoconstriction.) (D: Hypercapnia reduces cardiac contractility.) (E: Hypercapnia causes sympathetic-adrenal stimulation.) Source: Ch 0313, Hypercapnia (Table 313-3)"
+  },
+  {
+   "q": "A 50-year-old man has been intubated for 10 days after facial and neck trauma. He meets readiness criteria and passes a spontaneous breathing trial. When the endotracheal tube cuff is deflated, no air leak is heard. What is the most appropriate next step?",
+   "options": [
+    "Extubate now, as stridor risk is negligible after a passed trial",
+    "Extubate directly to noninvasive mask ventilation",
+    "Proceed with extubation because the breathing trial was passed",
+    "Delay extubation and assess for the cause of possible postextubation stridor",
+    "Repeat the cuff leak test only after extubation"
+   ],
+   "answer": 3,
+   "explain": "Prolonged (>7 days) intubation and head/neck trauma are risk factors for postextubation stridor. With no cuff leak, PES risk is about 30%, so extubation is delayed until the cause is assessed and treated. (A: No cuff leak carries about a 30% PES risk.) (B: Upper airway obstruction or compromise is a contraindication to NIV.) (C: Passing an SBT does not address upper airway risk shown by an absent cuff leak.) (E: The cuff leak test is done before extubation, with the tube in place.) Source: Ch 0313, Airway"
+  },
+  {
+   "q": "An ICU is building a ventilator-associated pneumonia prevention bundle. Which single measure was associated with the largest reduction in VAP?",
+   "options": [
+    "Endotracheal tubes with a suction port above the cuff",
+    "Head-of-bed elevation to 30–45°",
+    "Daily ventilator circuit tubing changes",
+    "Supine positioning",
+    "Routine deep tracheal suctioning"
+   ],
+   "answer": 1,
+   "explain": "Head-of-bed elevation to at least 30–45° was associated with a 70% VAP reduction compared with the supine position. (A: Subglottic suction tubes reduced VAP by 50%, less than head-of-bed elevation.) (C: Minimizing, not increasing, circuit tubing changes prevents bacterial entry.) (D: The supine position is the comparison against which head elevation reduced VAP.) (E: Limiting deep tracheal suctioning is the reasonable practice.) Source: Ch 0313, Ventilator-Associated Pneumonia"
+  },
+  {
+   "q": "A 62-year-old woman ventilated for pneumonia is now awake off sedation. Her pneumonia is improving, FiO2 is 0.4, PEEP is 5 cmH2O, SaO2 is 94%, she is hemodynamically stable and has a good cough. What is the most appropriate next step?",
+   "options": [
+    "Gradually reduce the ventilator rate over several days",
+    "Extubate only if her rapid shallow breathing (Tobin) index is favorable",
+    "Spontaneous breathing trial on minimal pressure support for 30–120 minutes",
+    "Extubate immediately without a breathing trial",
+    "Continue full support until respiratory muscle weakness is excluded"
+   ],
+   "answer": 2,
+   "explain": "She meets daily readiness criteria (improved disease, awake, FiO2 ≤0.5, PEEP <8, SaO2 >88%, stable, good cough), so the next step is an SBT on minimal pressure (5–7 cmH2O) for 30–120 minutes. (A: A gradual \"wean\" extends unnecessary ventilation time by up to 40%.) (B: Relying on indices such as the Tobin index instead of an SBT delays extubation.) (D: Readiness criteria are followed by an SBT before extubation.) (E: Respiratory muscle weakness occurs only in a minority, and waiting for it to be excluded is not the approach.) Source: Ch 0313, Liberation from Mechanical Ventilation"
+  },
+  {
+   "q": "During a spontaneous breathing trial, a patient has the following findings. Which one indicates that the trial has failed?",
+   "options": [
+    "SaO2 93%",
+    "Systolic blood pressure 150 mmHg",
+    "Heart rate change of 10%",
+    "Comfortable appearance without diaphoresis",
+    "Respiratory rate 38/min"
+   ],
+   "answer": 4,
+   "explain": "Passing an SBT requires a respiratory rate <35, so a rate of 38 means failure. (A: SaO2 >90% meets the passing criterion.) (B: Systolic pressure between 90 and 180 mmHg meets the criterion.) (C: A heart rate change <20% meets the criterion.) (D: Appearing comfortable without marked anxiety or diaphoresis is part of passing.) Source: Ch 0313, Liberation from Mechanical Ventilation"
+  },
+  {
+   "q": "A 72-year-old man with congestive heart failure and COPD, ventilated for 8 days, passes a spontaneous breathing trial. He is not hypercapnic. What is the preferred support immediately after extubation?",
+   "options": [
+    "Remain intubated for another 48 hours",
+    "Bi-level noninvasive ventilation",
+    "Standard low-flow nasal cannula only",
+    "High-flow oxygen",
+    "Repeat the breathing trial daily for 2 more days before extubating"
+   ],
+   "answer": 3,
+   "explain": "With risk factors for extubation failure (age >65, CHF, COPD, >7 days ventilated), immediate noninvasive support lowers reintubation. Without hypercapnia, high-flow oxygen may be preferable to NIV, with similar efficacy and better comfort. (A: He passed the SBT, and readiness should drive extubation rather than delay.) (B: NIV is indicated after extubation for patients with hypercapnia.) (C: High-risk patients benefit from high-flow oxygen or NIV rather than standard oxygen.) (E: Delays after a passed SBT extend unnecessary ventilation.) Source: Ch 0313, Liberation from Mechanical Ventilation"
+  },
+  {
+   "q": "A 49-year-old woman with fulminant myocarditis has cardiogenic shock and severe hypoxemic respiratory failure despite maximal ventilatory support. Which extracorporeal configuration is appropriate?",
+   "options": [
+    "Venoarterial ECMO",
+    "Venovenous ECMO",
+    "Extracorporeal CO2 removal",
+    "Inhaled nitric oxide",
+    "V-VA hybrid ECMO as the initial circuit"
+   ],
+   "answer": 0,
+   "explain": "In a patient in shock who also needs full respiratory support, VA-ECMO drains venous blood and returns oxygenated blood arterially at high flow (up to 6 L/min), giving circulatory support. (B: VV-ECMO is used in the absence of shock and gives no circulatory support.) (C: ECCO2R removes CO2 at low flow when oxygenation is adequate.) (D: Inhaled nitric oxide raises PaO2:FiO2 by about 20–30 mmHg and gives no circulatory support.) (E: The hybrid circuit adds a venous return line for upper-body hypoxia that develops on VA-ECMO.) Source: Ch 0313, Extracorporeal Gas Exchange"
+  },
+  {
+   "q": "A 66-year-old man with severe pulmonary arterial hypertension and right ventricular failure requires intubation. Which effect of positive-pressure ventilation is expected?",
+   "options": [
+    "Improved RV function from lower RV afterload",
+    "Worsened RV failure from reduced RV preload and higher RV afterload",
+    "Worsened LV failure from higher LV afterload",
+    "Increased central venous return",
+    "Decreased pulmonary vascular resistance"
+   ],
+   "answer": 1,
+   "explain": "Positive pressure can worsen RV failure and pulmonary arterial hypertension through inadequate RV preload and increased RV afterload and pulmonary vascular resistance. (A: RV afterload increases with positive pressure.) (C: Positive pressure can improve left heart failure by lowering LV preload and afterload.) (D: Central venous return is blunted.) (E: Pulmonary vascular resistance increases.) Source: Ch 0313, Adverse Cardiopulmonary Effects of Positive-Pressure Ventilation"
   }
  ]
 },
@@ -69413,6 +71983,384 @@ const HARRISON_TOPICS = [
    ],
    "answer": 1,
    "explain": "50% of sepsis survivors are rehospitalized within 1 year and 1 in 6 die in the first year. Risk stays elevated for up to 2 years. (A: Risk doesn't return to baseline.) (C: Cognitive decline and dementia are common.) (D: Guidelines recommend follow-up for physical, cognitive and psychological issues.) (E: MI and stroke risk increase.) Source: Ch 0315, Deescalating Care and Limiting Long-Term Sequelae"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0316-cardiogenic-shock-and-pulmonary-edema",
+ "name": "Cardiogenic Shock and Pulmonary Edema (Harrison Ch 316)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 316: Cardiogenic Shock and Pulmonary Edema.",
+ "chapter": "Cardiology",
+ "flashcards": [
+  {
+   "front": "Clinical definition of cardiogenic shock?",
+   "back": "SBP <90 mmHg or MAP <60–65 mmHg unresponsive to volume and/or needing vasopressors, plus hypoperfusion (e.g. lactate >2 mmol/L); CI/PCWP not mandatory"
+  },
+  {
+   "front": "In-hospital mortality of cardiogenic shock?",
+   "back": "40–60%"
+  },
+  {
+   "front": "SCAI cardiogenic shock stages A–E?",
+   "back": "A at risk; B beginning/preshock; C classic; D deteriorating; E extremis"
+  },
+  {
+   "front": "SCAI stage B (preshock)?",
+   "back": "Relative hypotension or tachycardia WITHOUT hypoperfusion; monitor closely and treat early"
+  },
+  {
+   "front": "SCAI stage C vs D vs E?",
+   "back": "C: hypoperfusion needing inotropes/vasopressors/MCS (not ECMO); D: worsening despite initial therapy; E: cardiac arrest with ongoing CPR and/or ECMO"
+  },
+  {
+   "front": "Lactate level placing a CS patient in SCAI stage E?",
+   "back": ">8 mmol/L"
+  },
+  {
+   "front": "Most frequent cause of cardiogenic shock?",
+   "back": "Acute MI with LV dysfunction (LV failure ~80% of CS in MI)"
+  },
+  {
+   "front": "Incidence of CS in acute MI, and why falling?",
+   "back": "5–10%; early mechanical reperfusion; more common with STEMI than NSTEMI"
+  },
+  {
+   "front": "Mechanical causes of CS after MI (Fig. 316-3 share)?",
+   "back": "Acute severe MR ~7%, VSR ~4%, free wall rupture ~2% (total ~13%)"
+  },
+  {
+   "front": "Causes of CS WITHOUT pulmonary edema?",
+   "back": "RV failure (RV infarct, cor pulmonale), pericardial tamponade, severe acidosis/hypoxemia"
+  },
+  {
+   "front": "Toxic causes of cardiogenic shock (Table 316-1)?",
+   "back": "β-blocker or calcium channel antagonist overdose; also pheochromocytoma, scorpion venom"
+  },
+  {
+   "front": "Late-phase mediators of vasodilation in CS?",
+   "back": "Inflammatory cytokines, iNOS/eNOS → NO and peroxynitrite (negatively inotropic, cardiotoxic)"
+  },
+  {
+   "front": "Why correct acidosis in CS?",
+   "back": "Severe acidosis/acidemia blunts endogenous and exogenous catecholamine effect"
+  },
+  {
+   "front": "Risk factors for CS in MI?",
+   "back": "Older age, prior MI, diabetes, anterior MI, multivessel CAD"
+  },
+  {
+   "front": "Shock with a first inferior MI — look for?",
+   "back": "Mechanical complication or RV involvement"
+  },
+  {
+   "front": "CS without significant coronary stenosis?",
+   "back": "Takotsubo syndrome, fulminant myocarditis"
+  },
+  {
+   "front": "Late-onset CS after MI suggests?",
+   "back": "Reinfarction, infarct expansion or mechanical complication"
+  },
+  {
+   "front": "Lab marker of high mortality from liver hypoperfusion in CS?",
+   "back": "Elevated transaminases (~20% of patients)"
+  },
+  {
+   "front": "Admission lab that strongly and independently predicts CS mortality?",
+   "back": "Elevated glucose"
+  },
+  {
+   "front": "ECG sign of left main/global ischemia in CS?",
+   "back": "ST elevation in aVR with ST depression in multiple leads"
+  },
+  {
+   "front": "CXR in cardiogenic shock?",
+   "back": "Congestion/edema, but normal in up to one-third; heart size normal after first MI"
+  },
+  {
+   "front": "First imaging test for suspected CS?",
+   "back": "Prompt echocardiography: cause (mechanical complications, tamponade, valves, LVOT obstruction, PE, dissection) and LV/RV/biventricular"
+  },
+  {
+   "front": "Equalization of diastolic pressures on PAC?",
+   "back": "Suggests tamponade — echo is more definitive"
+  },
+  {
+   "front": "AHA indications for PAC in CS?",
+   "back": "Diagnostic or management uncertainty, or severe CS unresponsive to initial therapy"
+  },
+  {
+   "front": "Septic vs cardiogenic shock on PAC?",
+   "back": "Septic: low RA/PCW, HIGH CI, LOW SVR; LV-failure CS: high PCW, low CI, high SVR"
+  },
+  {
+   "front": "RV-failure CS hemodynamics?",
+   "back": "High RA, low/normal PCW, low CI; PCW may rise after volume loading (septal shift)"
+  },
+  {
+   "front": "VSR on right heart catheterization?",
+   "back": "High RA; ↑ pulmonary / ↓ systemic blood flow (left-to-right shunt)"
+  },
+  {
+   "front": "Coronary angiography in CS complicating MI?",
+   "back": "Immediately indicated in all"
+  },
+  {
+   "front": "Routine immediate angiography in stable post-arrest patients without ST elevation?",
+   "back": "No survival benefit in two RCTs — avoid routinely"
+  },
+  {
+   "front": "BP target in CS?",
+   "back": "MAP 60–65 mmHg or SBP ~90 mmHg"
+  },
+  {
+   "front": "Glucose target in CS?",
+   "back": "≤180 mg/dL (10.0 mmol/L); avoid hypoglycemia"
+  },
+  {
+   "front": "Only evidence-based mortality-reducing therapy in CS?",
+   "back": "Rapid revascularization of the infarct-related artery (SHOCK: 132 lives saved per 1000)"
+  },
+  {
+   "front": "Multivessel CAD in CS — PCI strategy?",
+   "back": "Culprit-only PCI ± staged revascularization; avoid immediate nonculprit PCI (CULPRIT-SHOCK)"
+  },
+  {
+   "front": "Preferred access and CABG rate in CS?",
+   "back": "Radial access when feasible; CABG only ~5% (anatomy not amenable to PCI)"
+  },
+  {
+   "front": "First-line vasopressor in CS?",
+   "back": "Norepinephrine (fewer arrhythmias than dopamine; less refractory CS and lower lactate than epinephrine)"
+  },
+  {
+   "front": "Why avoid dopamine first-line in MI with CS?",
+   "back": "Hemodynamic and proarrhythmic effects"
+  },
+  {
+   "front": "Limitation of dobutamine in CS?",
+   "back": "Vasodilation often precludes use when vasoconstriction is needed"
+  },
+  {
+   "front": "IABP in CS with LV failure?",
+   "back": "Not recommended — IABP-SHOCK II: no 30-day, 12-month or 6-year mortality benefit"
+  },
+  {
+   "front": "Active percutaneous MCS (Impella, TandemHeart) evidence?",
+   "back": "Better hemodynamics than IABP but no proven mortality benefit; DanGer shock benefit only in selected anterior STEMI"
+  },
+  {
+   "front": "VA-ECMO in CS (ECLS-SHOCK)?",
+   "back": "No survival benefit; more bleeding and peripheral ischemic complications"
+  },
+  {
+   "front": "IABP-SHOCK II score variables?",
+   "back": "Age >73, prior stroke, glucose >191 mg/dL, creatinine >1.5 mg/dL, post-PCI TIMI <3, lactate >5 mmol/L"
+  },
+  {
+   "front": "Management of RV infarct shock?",
+   "back": "Fluids to RA 10–15 mmHg without overload (septal shift), catecholamines, early reperfusion, possibly right-sided MCS"
+  },
+  {
+   "front": "Post-MI acute MR — bridge and definitive therapy?",
+   "back": "IABP afterload reduction ± vasodilators; early mitral repair (edge-to-edge repair an option)"
+  },
+  {
+   "front": "Post-MI VSR timing and management?",
+   "back": "Median 24 h (up to 2 weeks); mortality >80% with CS; US guidelines: immediate surgical closure regardless of hemodynamics"
+  },
+  {
+   "front": "Free wall rupture presentation and therapy?",
+   "back": "First week; sudden loss of pulse/BP/consciousness with sinus rhythm (PEA) from tamponade; surgical repair"
+  },
+  {
+   "front": "Fulminant myocarditis CS — key management difference?",
+   "back": "As for MI-CS but no revascularization; endomyocardial biopsy (e.g. giant cell) to guide immunosuppression"
+  },
+  {
+   "front": "First-line therapy for acute cardiogenic pulmonary edema?",
+   "back": "Sublingual nitroglycerin (0.4 mg × 3 q5min), then IV if persistent without hypotension; furosemide (venodilator, diuretic of choice)"
+  },
+  {
+   "front": "Nitroprusside in pulmonary edema — use and caution?",
+   "back": "Pulmonary edema with hypertension; avoid with reduced coronary perfusion; needs arterial line"
+  },
+  {
+   "front": "Re-expansion pulmonary edema management?",
+   "back": "Diuretics/preload reduction contraindicated; volume repletion and support gas exchange"
+  },
+  {
+   "front": "Digitalis role in pulmonary edema?",
+   "back": "Rate control of AF/flutter with LV dysfunction — no negative inotropy unlike other AV-nodal blockers"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 64-year-old man with an anterior STEMI is in cardiogenic shock (BP 84/52 mmHg, lactate 4.8 mmol/L). Emergency angiography shows an occluded proximal LAD plus severe stenoses in the circumflex and right coronary arteries. What is the recommended revascularization strategy?",
+   "options": [
+    "Immediate PCI of all three vessels in the same procedure",
+    "Medical stabilization for 48 hours, then angiography-guided revascularization",
+    "PCI of the culprit lesion only, with possible staged revascularization later",
+    "Routine IABP insertion with revascularization deferred until shock resolves",
+    "Fibrinolytic therapy alone, avoiding mechanical revascularization"
+   ],
+   "answer": 2,
+   "explain": "In CS with multivessel disease (~80% of patients), culprit-only PCI with possible staged revascularization is the method of choice. It reduced mortality and renal replacement therapy vs immediate multivessel PCI (CULPRIT-SHOCK). (A: Immediate multivessel PCI did worse in CULPRIT-SHOCK; guidelines recommend avoiding immediate nonculprit PCI.) (B: Rapid revascularization is the only evidence-based mortality-reducing therapy, and benefit falls with time to reperfusion.) (D: Routine IABP did not reduce mortality (IABP-SHOCK II) and is not recommended.) (E: PCI with drug-eluting stents of the infarct-related artery is the preferred reperfusion strategy; early revascularization (PCI or CABG) saved lives in SHOCK.) Source: Ch 0316, Reperfusion-Revascularization"
+  },
+  {
+   "q": "A 70-year-old woman in cardiogenic shock after an inferior-posterior MI remains hypotensive (MAP 52 mmHg) after a fluid challenge, with cool extremities and rising lactate. Which vasoactive agent is the reasonable first-line choice?",
+   "options": [
+    "Norepinephrine",
+    "Dopamine",
+    "Dobutamine",
+    "Milrinone",
+    "Angiotensin II"
+   ],
+   "answer": 0,
+   "explain": "Norepinephrine is reasonable as first-line vasopressor. It caused fewer adverse events (arrhythmias) than dopamine and less refractory CS and lower lactate than epinephrine. (B: Dopamine should be avoided as first-line in MI with CS because of its hemodynamic and proarrhythmic effects.) (C: Dobutamine's vasodilating activity often precludes its use when a vasoconstrictor effect is needed.) (D: Milrinone is an inodilator and showed no benefit vs dobutamine.) (E: Angiotensin II has not shown additive or superior benefit to other vasopressors in CS.) Source: Ch 0316, Vasopressors and Inotropes"
+  },
+  {
+   "q": "On day 4 after an anterior MI, a 72-year-old woman abruptly loses consciousness. She has no palpable pulse and no measurable BP, but the monitor shows ongoing sinus rhythm. What is the most likely cause?",
+   "options": [
+    "Ventricular septal rupture",
+    "Papillary muscle rupture with acute mitral regurgitation",
+    "Right ventricular infarction",
+    "Left ventricular free wall rupture with tamponade",
+    "Ventricular tachycardia"
+   ],
+   "answer": 3,
+   "explain": "Free wall rupture is most likely in the first week. It typically presents with sudden loss of pulse, BP and consciousness with ongoing sinus rhythm (PEA) from tamponade. (A: VSR causes a characteristic systolic murmur and left-to-right shunt, not abrupt PEA.) (B: Acute MR causes a systolic murmur with CS and/or pulmonary edema, peaking on day 1.) (C: RV infarction causes CS with high RA pressure and RV dysfunction, not sudden pulseless collapse.) (E: The monitor shows sinus rhythm, not ventricular tachycardia.) Source: Ch 0316, Free Wall Rupture"
+  },
+  {
+   "q": "On the first day after an MI, a 66-year-old man develops cardiogenic shock with a new loud systolic murmur. Echocardiography shows left-to-right shunting across a defect in the interventricular septum. According to American guidelines, what is the appropriate management of the defect?",
+   "options": [
+    "Stabilize with medical therapy and close the defect after several weeks of scar maturation",
+    "Immediate surgical closure, irrespective of hemodynamic status",
+    "IV milrinone as definitive therapy, with closure only if shock persists",
+    "Medical therapy alone, as the defect usually closes spontaneously",
+    "Urgent pericardiocentesis"
+   ],
+   "answer": 1,
+   "explain": "American guidelines recommend immediate surgical VSR closure irrespective of hemodynamic status, to avoid further deterioration. (A: Delay contradicts the American recommendation for immediate closure; mortality with CS exceeds 80%.) (C: Milrinone showed no benefit vs dobutamine and is not definitive therapy for a mechanical defect.) (D: VSR with CS has very high mortality (>80%); the defect needs surgical or percutaneous closure.) (E: Pericardiocentesis treats tamponade; this echo shows a septal shunt.) Source: Ch 0316, Ventricular Septal Rupture"
+  },
+  {
+   "q": "A 58-year-old man with an inferior STEMI from a proximal right coronary occlusion has BP 82/50 mmHg and elevated jugular venous pressure, but clear lung fields. Echocardiography shows a dilated, hypokinetic right ventricle and only mildly reduced LV function. Besides early reperfusion, which measure is appropriate?",
+   "options": [
+    "IV furosemide to reduce preload",
+    "Sublingual nitroglycerin",
+    "Routine intraaortic balloon pump",
+    "IV nitroprusside",
+    "Fluids titrated to a right atrial pressure of 10–15 mmHg, avoiding excess volume"
+   ],
+   "answer": 4,
+   "explain": "Isolated RV cardiogenic shock is managed with fluids to optimize RA pressure (10–15 mmHg), avoiding excess fluid that shifts the septum into the LV, plus catecholamines, early reperfusion and possibly right-sided MCS. (A: Diuretics reduce preload; RV shock needs volume optimization.) (B: Nitrates are venodilators that lower BP; vasodilators can cause iatrogenic hypotension and shock.) (C: Routine IABP is not recommended in CS; the chapter lists right-sided MCS, not IABP, for RV shock.) (D: Nitroprusside is for pulmonary edema with hypertension and is not recommended with reduced coronary perfusion.) Source: Ch 0316, Shock Secondary to Right Ventricular Infarction"
+  },
+  {
+   "q": "A hypotensive patient has a pulmonary artery catheter placed. The right atrial pressure and pulmonary capillary wedge pressure are low, the cardiac index is elevated, and the systemic vascular resistance is low. Which condition best fits this hemodynamic pattern?",
+   "options": [
+    "Cardiogenic shock from LV failure",
+    "Hypovolemic shock",
+    "Septic shock",
+    "Cardiac tamponade",
+    "Cardiogenic shock from RV failure"
+   ],
+   "answer": 2,
+   "explain": "In Table 316-3, septic shock has low RA and PCW pressures, an elevated cardiac index and low SVR. (A: LV-failure CS has high PCW, low CI and normal-to-high SVR.) (B: Hypovolemic shock has a low CI with high SVR.) (D: Tamponade has high RA pressure, low CI and high SVR.) (E: RV-failure CS has high RA pressure and low CI.) Source: Ch 0316, Table 316-3 Hemodynamic Patterns"
+  },
+  {
+   "q": "A 67-year-old man with an anterior MI has a heart rate of 115/min and BP of 96/62 mmHg (his usual is 145/85). His extremities are warm, urine output is normal and arterial lactate is 1.4 mmol/L. Which SCAI cardiogenic shock stage best describes him?",
+   "options": [
+    "Beginning/preshock (stage B)",
+    "At risk (stage A)",
+    "Classic (stage C)",
+    "Deteriorating (stage D)",
+    "Extremis (stage E)"
+   ],
+   "answer": 0,
+   "explain": "Stage B (beginning/preshock) is relative hypotension or tachycardia without hypoperfusion. (B: Stage A patients have no signs or symptoms of CS; he has tachycardia and relative hypotension.) (C: Stage C requires hypoperfusion needing intervention beyond volume; his lactate and perfusion are normal.) (D: Stage D is a stage C patient worsening despite initial interventions.) (E: Stage E is cardiac arrest with ongoing CPR and/or ECMO.) Source: Ch 0316, Cardiogenic Shock (SCAI classification)"
+  },
+  {
+   "q": "A 61-year-old woman in cardiogenic shock from LV failure has just had successful PCI of the culprit artery. A resident proposes routine placement of an intraaortic balloon pump. What did the IABP-SHOCK II trial show?",
+   "options": [
+    "Routine IABP reduced 30-day mortality",
+    "Routine IABP improved lactate, catecholamine doses and renal function",
+    "IABP gave better hemodynamic support than active percutaneous devices",
+    "Routine IABP did not reduce 30-day, 12-month or 6-year mortality",
+    "Routine IABP is recommended for cardiogenic shock with LV failure"
+   ],
+   "answer": 3,
+   "explain": "In IABP-SHOCK II, routine IABP with early revascularization did not reduce 30-day, 12-month or 6-year mortality. (A: There was no 30-day mortality reduction.) (B: IABP had no benefit on secondary endpoints, including lactate, catecholamine doses and renal function.) (C: Active percutaneous MCS gives better hemodynamic support than IABP.) (E: IABP is no longer recommended for CS with LV failure.) Source: Ch 0316, Mechanical Circulatory Support"
+  },
+  {
+   "q": "A 74-year-old woman presents with sudden dyspnea at rest. BP is 192/108 mmHg, she has diffuse crackles, and SpO2 is 86%. The ECG shows no ST elevation. Besides oxygen, which drug is first-line therapy for her acute cardiogenic pulmonary edema?",
+   "options": [
+    "IV dobutamine",
+    "Sublingual nitroglycerin",
+    "IV nesiritide",
+    "IV morphine",
+    "IV digoxin"
+   ],
+   "answer": 1,
+   "explain": "Sublingual nitroglycerin is first-line therapy for acute cardiogenic pulmonary edema, followed by IV nitroglycerin if edema persists without hypotension. (A: Inotropes may help selected patients with severe LV dysfunction; this patient is hypertensive.) (C: Nesiritide should be reserved for refractory patients.) (D: Some registry studies showed increased mortality with morphine.) (E: Digitalis glycosides are rarely used now, mainly for ventricular rate control in AF or flutter.) Source: Ch 0316, Reduction of Preload"
+  },
+  {
+   "q": "Shortly after thoracentesis removes a long-standing large pleural effusion, a 68-year-old man develops dyspnea, hypoxemia and unilateral pulmonary edema, with hypotension and oliguria. What is the appropriate management?",
+   "options": [
+    "IV furosemide",
+    "IV nitroglycerin",
+    "Intravascular volume repletion while supporting oxygenation",
+    "IV morphine",
+    "Emergency coronary angiography"
+   ],
+   "answer": 2,
+   "explain": "In reexpansion pulmonary edema, rapid fluid shifts into the lung can cause hypotension and oliguria. Diuretics and preload reduction are contraindicated, and intravascular volume repletion is often needed while supporting gas exchange. (A: Diuretics are contraindicated in reexpansion edema.) (B: Nitroglycerin reduces preload, which is contraindicated here.) (D: Morphine is a venodilator that reduces preload.) (E: The edema follows removal of long-standing pleural fluid; there is no evidence of MI (no ST elevation or Q waves) to prompt angiography.) Source: Ch 0316, Unusual Types of Edema"
+  },
+  {
+   "q": "A 59-year-old man is resuscitated from out-of-hospital cardiac arrest. After return of spontaneous circulation he is hemodynamically stable without vasopressors, and his ECG shows no ST elevation. What is the recommended approach to coronary angiography?",
+   "options": [
+    "Immediate angiography in all such patients, because ~70% have relevant coronary disease",
+    "Immediate angiography only after IABP placement",
+    "Immediate VA-ECMO followed by angiography",
+    "Avoid routine immediate cardiac catheterization",
+    "Fibrinolytic therapy in place of angiography"
+   ],
+   "answer": 3,
+   "explain": "Two large RCTs showed no survival benefit from routine early angiography in hemodynamically stable post-arrest patients without ST elevation. Guidelines were revised to avoid routine immediate catheterization. (A: The ~70% CAD figure supports angiography in post-arrest survivors without ST elevation who are in CS; this patient is stable.) (B: IABP is not recommended routinely and is not a prerequisite for angiography.) (C: VA-ECMO showed no survival benefit and more complications, even in CS (ECLS-SHOCK).) (E: Fibrinolysis is the alternative reperfusion for STEMI; there is no ST elevation here.) Source: Ch 0316, Cardiac Catheterization and Coronary Angiography"
+  },
+  {
+   "q": "A 76-year-old man with cardiogenic shock from an anterior MI has PCI of the LAD. Which admission finding is one of the six variables in the IABP-SHOCK II risk score?",
+   "options": [
+    "Arterial lactate >5 mmol/L",
+    "Elevated cystatin C",
+    "Elevated neutrophil gelatinase–associated lipocalin (NGAL)",
+    "Elevated white blood cell count",
+    "Elevated C-reactive protein"
+   ],
+   "answer": 0,
+   "explain": "The IABP-SHOCK II score uses age >73 years, prior stroke, admission glucose >191 mg/dL, admission creatinine >1.5 mg/dL, TIMI flow <3 after PCI and admission lactate >5 mmol/L. (B: Cystatin C adds no prognostic information over creatinine.) (C: NGAL adds no prognostic information over creatinine.) (D: WBC is typically elevated in CS but is not a score variable.) (E: CRP is typically elevated in CS but is not a score variable.) Source: Ch 0316, Prognosis"
+  },
+  {
+   "q": "A 24-year-old man has a week of malaise, then develops dyspnea and hypotension requiring vasopressors. The ECG shows ST abnormalities, troponin is markedly elevated, coronary angiography is normal, and echocardiography shows global LV dysfunction. Which step is recommended to establish the diagnosis and guide therapy?",
+   "options": [
+    "Primary PCI of the LAD",
+    "Routine intraaortic balloon pump",
+    "Fibrinolytic therapy",
+    "IV milrinone as definitive therapy",
+    "Endomyocardial biopsy"
+   ],
+   "answer": 4,
+   "explain": "Fulminant myocarditis mimics MI in younger patients and shows global LV dysfunction. Endomyocardial biopsy is recommended to establish the diagnosis and the need for immunosuppression (e.g. giant cell myocarditis). (A: Management of myocarditis CS does not involve revascularization; the coronaries are normal.) (B: IABP is not recommended for CS with LV failure; refractory myocarditis CS is managed with MCS.) (C: Reperfusion therapy is for coronary occlusion; myocarditis management does not involve revascularization.) (D: Milrinone showed no benefit vs dobutamine and does not establish the diagnosis.) Source: Ch 0316, Acute Fulminant Myocarditis"
+  },
+  {
+   "q": "A 69-year-old man with severe LV dysfunction and pulmonary edema has atrial fibrillation with a rapid ventricular response. If a drug is chosen to control the ventricular rate, which agent does the chapter favor because it lacks negative inotropic effects?",
+   "options": [
+    "IV β-blocker",
+    "Digitalis glycoside",
+    "IV calcium channel antagonist",
+    "Dopamine",
+    "Milrinone"
+   ],
+   "answer": 1,
+   "explain": "Digitalis glycosides may control the ventricular rate in AF or flutter with LV dysfunction and pulmonary edema, because they lack the negative inotropic effects of other AV-nodal–blocking drugs. (A: β-blockers are AV-nodal blockers with negative inotropy; negative inotropes should be discontinued in CS.) (C: Calcium channel antagonists are negatively inotropic; their overdose is a listed cause of CS.) (D: Dopamine is an inotrope with proarrhythmic effects, not a rate-control drug.) (E: Milrinone is an inodilator that increases contractility; it does not control ventricular rate.) Source: Ch 0316, Digitalis Glycosides"
   }
  ]
 },
