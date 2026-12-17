@@ -73475,6 +73475,384 @@ const HARRISON_TOPICS = [
  ]
 },
 {
+ "id": "harrison-ch0323-dialysis-in-the-treatment-of-kidney-failure",
+ "name": "Dialysis in the Treatment of Kidney Failure (Harrison Ch 323)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 323: Dialysis in the Treatment of Kidney Failure.",
+ "chapter": "Nephrology",
+ "flashcards": [
+  {
+   "front": "Leading cause of ESKD in the US?",
+   "back": "Diabetes mellitus (~45% of new cases); hypertension ~30%"
+  },
+  {
+   "front": "Main causes of death in patients on dialysis?",
+   "back": "Cardiovascular disease and infection"
+  },
+  {
+   "front": "Predictors of death in ESKD?",
+   "back": "Older age, male sex, nonblack race, diabetes, malnutrition, underlying heart disease"
+  },
+  {
+   "front": "Indications to start maintenance dialysis?",
+   "back": "Uremic symptoms, refractory hyperkalemia, volume overload despite diuretics, refractory acidosis, bleeding diathesis, CrCl/eGFR <10 mL/min per 1.73 m²"
+  },
+  {
+   "front": "Is there an absolute creatinine/BUN/eGFR level that mandates dialysis?",
+   "back": "No; and starting preemptively at GFR 10–14 has no benefit over starting for uremic symptoms"
+  },
+  {
+   "front": "Most common ESKD modality in the US?",
+   "back": "In-center hemodialysis (>80%)"
+  },
+  {
+   "front": "HD vs PD outcomes?",
+   "back": "Similar in most reports (no large RCTs); choice based on preference and quality of life"
+  },
+  {
+   "front": "Why is PD rarely used for AKI in developed countries?",
+   "back": "Higher infection risk and less efficient clearance per unit time"
+  },
+  {
+   "front": "Main mechanism of solute removal in hemodialysis?",
+   "back": "Diffusion down a concentration gradient across a semipermeable membrane (plus convection via ultrafiltration)"
+  },
+  {
+   "front": "Effect of molecular size on dialytic clearance?",
+   "back": "Larger molecules clear more slowly: urea (60 Da) cleared well, creatinine (113 Da) less efficiently"
+  },
+  {
+   "front": "Convective clearance?",
+   "back": "Solvent drag: solutes swept with water across the membrane during ultrafiltration"
+  },
+  {
+   "front": "Risk of very low (0–1 mmol/L) potassium dialysate?",
+   "back": "Increased sudden death, likely arrhythmias from potassium shifts"
+  },
+  {
+   "front": "Usual dialysate calcium and sodium?",
+   "back": "Ca 1.25 mmol/L (2.5 mEq/L); Na 135–140 mmol/L"
+  },
+  {
+   "front": "When is higher dialysate calcium used?",
+   "back": "Hypocalcemia with secondary hyperparathyroidism or hungry bone syndrome after parathyroidectomy"
+  },
+  {
+   "front": "Sodium modeling: what and drawback?",
+   "back": "Dialysate Na lowered from 145–155 to 135–140 by end of run to prevent hypotension; causes positive Na balance and thirst (avoid in hypertension or large weight gains)"
+  },
+  {
+   "front": "Typical HD blood and dialysate flow?",
+   "back": "Blood 250–450 mL/min; dialysate counter-current 500–800 mL/min"
+  },
+  {
+   "front": "Access with the highest long-term patency?",
+   "back": "Native arteriovenous fistula (e.g., Brescia-Cimino: cephalic vein to radial artery at wrist)"
+  },
+  {
+   "front": "Main complication of AV grafts?",
+   "back": "Thrombosis/graft failure from intimal hyperplasia at the graft–vein anastomosis"
+  },
+  {
+   "front": "Infection risk by HD access type?",
+   "back": "Catheters > grafts > fistulas"
+  },
+  {
+   "front": "Preferred vein for tunneled HD catheters?",
+   "back": "Internal jugular"
+  },
+  {
+   "front": "Why avoid subclavian HD catheters?",
+   "back": "Frequent subclavian stenosis, which can prohibit a permanent fistula/graft in that arm"
+  },
+  {
+   "front": "Complications of long-term HD catheters?",
+   "back": "Infection, venous thrombosis, venous stenosis (limb swelling, SVC syndrome); limit catheter time"
+  },
+  {
+   "front": "Hemodialysis adequacy targets?",
+   "back": "Urea reduction ratio >65–70%; Kt/V >1.2 (1.05 if equilibrated)"
+  },
+  {
+   "front": "Typical weekly HD time?",
+   "back": "9–12 h per week, usually three sessions"
+  },
+  {
+   "front": "HEMO study result?",
+   "back": "Higher per-session urea clearance did not reduce mortality"
+  },
+  {
+   "front": "Benefits of HD 6 vs 3 times/week (FHN Daily Trial)?",
+   "back": "Better BP and phosphate control, lower LV mass, better self-reported physical health"
+  },
+  {
+   "front": "Risk after the long interdialytic 'weekend' interval?",
+   "back": "Increased mortality and heart failure hospitalization"
+  },
+  {
+   "front": "Most common acute complication of hemodialysis?",
+   "back": "Hypotension (especially in diabetes)"
+  },
+  {
+   "front": "Acute management of intradialytic hypotension?",
+   "back": "Stop ultrafiltration; 100–250 mL isotonic saline (or salt-poor albumin)"
+  },
+  {
+   "front": "Prevention of intradialytic hypotension?",
+   "back": "Accurate dry weight, ultrafiltration modeling (more fluid early), avoid UF >13 mL/kg/h, sequential UF then dialysis, cool dialysate, no heavy meals"
+  },
+  {
+   "front": "Maximum ultrafiltration rate to avoid?",
+   "back": "Fluid removal >13 mL/kg per h (linked to CV deaths)"
+  },
+  {
+   "front": "Cause and prevention of dialysis muscle cramps?",
+   "back": "Rapid volume removal or removal below dry weight; reduce UF, UF profiling, sodium modeling"
+  },
+  {
+   "front": "AV access complication causing heart failure?",
+   "back": "High-output heart failure from shunting (rarely needs ligation)"
+  },
+  {
+   "front": "Type A dialyzer reaction?",
+   "back": "IgE-mediated reaction to ethylene oxide; within first few minutes; can progress to anaphylaxis"
+  },
+  {
+   "front": "Type B dialyzer reaction?",
+   "back": "Complement activation: nonspecific chest and back pain several minutes in; resolves with continued dialysis"
+  },
+  {
+   "front": "What drives solute and fluid removal in PD?",
+   "back": "Hypertonicity of dextrose-containing dialysate"
+  },
+  {
+   "front": "CAPD vs CCPD?",
+   "back": "CAPD: manual exchanges 3–5×/day plus overnight dwell; CCPD: automated cycler at night"
+  },
+  {
+   "front": "Icodextrin in PD?",
+   "back": "Nonabsorbable carbohydrate with more efficient ultrafiltration; used for the longest dwell (CAPD) or last fill (CCPD)"
+  },
+  {
+   "front": "Common PD solution additives?",
+   "back": "Heparin (catheter fibrin), antibiotics (peritonitis), insulin (diabetes)"
+  },
+  {
+   "front": "High transporters on peritoneal equilibrium test?",
+   "back": "Absorb more glucose, lose ultrafiltration on long dwells, lose more albumin; need frequent short dwells (cycler)"
+  },
+  {
+   "front": "Strongest correlate of PD technique failure?",
+   "back": "Loss of residual kidney function (more than loss of membrane capacity)"
+  },
+  {
+   "front": "ADEMEX trial?",
+   "back": "Increasing PD urea clearance did not reduce mortality or complications"
+  },
+  {
+   "front": "Definition of PD peritonitis?",
+   "back": "Peritoneal fluid WBC >100/mm³ with ≥50% neutrophils"
+  },
+  {
+   "front": "Presentation of PD peritonitis?",
+   "back": "Abdominal pain and cloudy dialysate, often fever"
+  },
+  {
+   "front": "Most common organisms in PD peritonitis?",
+   "back": "Gram-positive cocci (Staphylococcus) from skin; usually a break in sterile technique"
+  },
+  {
+   "front": "Usual treatment of PD peritonitis?",
+   "back": "Intraperitoneal or oral antibiotics; often outpatient"
+  },
+  {
+   "front": "PD peritonitis requiring catheter removal?",
+   "back": "Pseudomonas (hydrophilic gram-negative rods) or yeast"
+  },
+  {
+   "front": "Metabolic complications of PD?",
+   "back": "Protein/albumin loss (needs more dietary protein), hyperglycemia, weight gain, hypertriglyceridemia"
+  },
+  {
+   "front": "Dietary advantage of PD?",
+   "back": "Continuous K and phosphorus removal allows a more liberal diet"
+  },
+  {
+   "front": "Statin trials in dialysis patients?",
+   "back": "4D and AURORA: lower LDL but no CV benefit; SHARP (simvastatin-ezetimibe): 17% fewer major CV events"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 62-year-old man on peritoneal dialysis presents with abdominal pain and cloudy dialysate. Peritoneal fluid shows 400 WBC/mm³ with 80% neutrophils, and culture grows Pseudomonas aeruginosa. Besides antibiotics, what is required?",
+   "options": [
+    "Removal of the peritoneal catheter",
+    "Switching to icodextrin for all exchanges",
+    "Adding heparin to the dialysate as definitive therapy",
+    "Increasing the number of daytime exchanges",
+    "Silver nitrate applied at the exit site"
+   ],
+   "answer": 0,
+   "explain": "When peritonitis is due to hydrophilic gram-negative rods such as Pseudomonas, or to yeast, antimicrobial therapy is usually not sufficient and catheter removal is required. (B: Icodextrin is used for ultrafiltration on a long dwell, not to treat infection.) (C: Heparin is added to prevent fibrin obstruction of the catheter, not to eradicate infection.) (D: More exchanges address solute clearance, not peritonitis.) (E: Silver nitrate is used locally for some tunnel infections, not Pseudomonas peritonitis.) Source: Ch 0323, Complications During Peritoneal Dialysis"
+  },
+  {
+   "q": "A 55-year-old woman with diabetic CKD has an eGFR of 12 mL/min per 1.73 m². She has no uremic symptoms, potassium and bicarbonate are controlled, and she is euvolemic. She asks whether to start dialysis now to improve her outcome. What does the chapter support?",
+   "options": [
+    "Start dialysis now, because eGFR <15 is an absolute indication",
+    "Defer dialysis until an indication such as uremic symptoms develops",
+    "Start dialysis now, because preemptive initiation at GFR 10–14 improves survival",
+    "Start dialysis once serum creatinine exceeds a fixed threshold",
+    "Proceed directly to subclavian catheter placement"
+   ],
+   "answer": 1,
+   "explain": "There is no absolute eGFR or creatinine level that mandates dialysis, and starting preemptively at GFR 10–14 has no benefit over starting for uremic symptoms. (A: The chapter's eGFR criterion is <10, and even that is not absolute.) (C: Preemptive initiation at GFR 10–14 showed no benefit.) (D: No absolute serum creatinine level is an indication.) (E: Subclavian catheters are avoided because of stenosis risk.) Source: Ch 0323, Treatment Options for Patients with ESKD"
+  },
+  {
+   "q": "A 70-year-old man with diabetes becomes lightheaded with a blood pressure of 78/44 mmHg midway through a hemodialysis session with ongoing ultrafiltration. What is the most appropriate immediate step?",
+   "options": [
+    "Increase the ultrafiltration rate to finish sooner",
+    "Give oral midodrine as standard therapy",
+    "Stop ultrafiltration and give 100–250 mL isotonic saline",
+    "Switch to a 0 mmol/L potassium dialysate",
+    "Warm the dialysate"
+   ],
+   "answer": 2,
+   "explain": "Intradialytic hypotension is managed by discontinuing ultrafiltration and giving 100–250 mL of isotonic saline (or salt-poor albumin). (A: Excessive or rapid ultrafiltration causes hypotension.) (B: Midodrine lacks sufficient evidence for routine use.) (D: Very low potassium dialysate is linked to sudden death.) (E: Cooling, not warming, the dialysate helps prevent hypotension.) Source: Ch 0323, Complications During Hemodialysis"
+  },
+  {
+   "q": "A 48-year-old woman starting hemodialysis develops dyspnea, urticaria and hypotension within the first few minutes of her first treatment with a new dialyzer. What is the most likely mechanism?",
+   "options": [
+    "Complement activation from the membrane causing back pain that resolves with continued dialysis",
+    "Excessive ultrafiltration below dry weight",
+    "Osmolar shift from rapid urea removal",
+    "IgE-mediated reaction to ethylene oxide used to sterilize the dialyzer",
+    "Hypotension from overzealous antihypertensive use"
+   ],
+   "answer": 3,
+   "explain": "Type A dialyzer reactions are IgE-mediated reactions to ethylene oxide used to sterilize new dialyzers. They occur within the first few minutes and can progress to anaphylaxis. (A: This describes a type B reaction (chest and back pain, several minutes in, resolves with dialysis).) (B: Removal below dry weight precipitates cramps and hypotension, not urticaria.) (C: Osmolar shifts contribute to hypotension, not an allergic picture.) (E: Overzealous antihypertensives contribute to intradialytic hypotension, but not to urticaria and dyspnea on first exposure to a new dialyzer.) Source: Ch 0323, Complications During Hemodialysis"
+  },
+  {
+   "q": "A 66-year-old man on hemodialysis for 4 years has had his arteriovenous graft clot twice this year. What is the principal cause of this complication?",
+   "options": [
+    "Infection of the prosthetic material",
+    "High-output heart failure",
+    "Subclavian vein stenosis from a prior catheter",
+    "Excessive dialysate flow rates",
+    "Intimal hyperplasia at the anastomosis between graft and recipient vein"
+   ],
+   "answer": 4,
+   "explain": "The most important complication of AV grafts is thrombosis and graft failure, due principally to intimal hyperplasia at the graft–recipient vein anastomosis. (A: Grafts have higher infection rates than fistulas, but infection is not the principal cause of graft thrombosis.) (B: High-output failure is a consequence of shunting through the access, not a cause of clotting.) (C: Subclavian stenosis prohibits ipsilateral access but is not the principal cause of graft thrombosis.) (D: Dialysate flow does not affect the graft–vein anastomosis.) Source: Ch 0323, Dialysis Access"
+  },
+  {
+   "q": "A nephrologist is planning permanent hemodialysis access for a 58-year-old man with good arm vessels. Which option has the highest long-term patency?",
+   "options": [
+    "Native arteriovenous fistula",
+    "Polytetrafluoroethylene arteriovenous graft",
+    "Tunneled internal jugular catheter",
+    "Nontunneled femoral catheter",
+    "Tunneled subclavian catheter"
+   ],
+   "answer": 0,
+   "explain": "Fistulas have the highest long-term patency of all hemodialysis access options (\"fistula first\"). (B: Grafts are used when fistulas fail or vessels are inadequate; they thrombose from intimal hyperplasia.) (C: Tunneled catheters are used when fistulas and grafts have failed or are not feasible.) (D: Nontunneled temporary catheters have higher infection rates than tunneled ones.) (E: Subclavian catheters are avoided because of stenosis.) Source: Ch 0323, Dialysis Access"
+  },
+  {
+   "q": "A 60-year-old woman needs a tunneled hemodialysis catheter while her left-arm fistula matures. Why should the left subclavian vein be avoided?",
+   "options": [
+    "Flow rates are poor in the subclavian vein",
+    "Subclavian stenosis is frequent and may prohibit permanent access in that arm",
+    "Subclavian catheters have the highest infection rate of all sites",
+    "Subclavian catheters cannot be tunneled",
+    "Subclavian placement requires a translumbar approach"
+   ],
+   "answer": 1,
+   "explain": "Subclavian stenosis is a frequent complication and will likely prohibit permanent access (fistula or graft) in the ipsilateral extremity. (A: Subclavian flow rates are usually excellent.) (C: The chapter notes femoral catheters may have higher infection rates.) (D: Tunneled catheters can be placed in subclavian veins.) (E: Translumbar access is a last resort when central veins are stenosed.) Source: Ch 0323, Dialysis Access"
+  },
+  {
+   "q": "A 52-year-old man has had hemodialysis three times a week. His urea reduction ratio is 58% and Kt/V is 0.9. How do these compare with current adequacy targets?",
+   "options": [
+    "Both meet targets (URR >50%, Kt/V >0.8)",
+    "URR meets target; Kt/V does not",
+    "Both are below targets (URR >65–70%, Kt/V >1.2)",
+    "Kt/V meets target; URR does not",
+    "Adequacy targets apply only to peritoneal dialysis"
+   ],
+   "answer": 2,
+   "explain": "Current targets are a urea reduction ratio >65–70% and Kt/V >1.2 (or 1.05 if equilibrated); both values fall short. (A: These are not the chapter's targets.) (B: A URR of 58% is below >65–70%.) (D: A Kt/V of 0.9 is below 1.2 and 1.05.) (E: The URR and Kt/V targets are for hemodialysis.) Source: Ch 0323, Goals of Dialysis"
+  },
+  {
+   "q": "A 64-year-old woman on peritoneal dialysis has a peritoneal equilibrium test showing high (rapid) transport. Which regimen is most appropriate?",
+   "options": [
+    "Fewer exchanges with long daytime dwells",
+    "CAPD with a single overnight dwell only",
+    "Larger-volume exchanges with long dwells to maximize ultrafiltration",
+    "Frequent, shorter-dwell exchanges, usually with an automated cycler",
+    "Conversion to dextrose-only long dwells without icodextrin"
+   ],
+   "answer": 3,
+   "explain": "Rapid transporters absorb more glucose and lose ultrafiltration with long dwells, so they need more frequent, shorter dwell-time exchanges, nearly always with a cycler. (A: Fewer exchanges suit slow (low and low-average) transporters.) (B: A long overnight-only dwell loses ultrafiltration in a high transporter.) (C: Larger volumes help clearance particularly in low and low-average transporters; long dwells lose ultrafiltration in high transporters.) (E: Icodextrin gives more efficient ultrafiltration than dextrose on long dwells.) Source: Ch 0323, Access to the Peritoneal Cavity"
+  },
+  {
+   "q": "A 59-year-old man on CCPD is not achieving enough ultrafiltration during his long daytime dwell. Which change does the chapter describe for this dwell?",
+   "options": [
+    "Add amino acid solution to every exchange",
+    "Add heparin to increase ultrafiltration",
+    "Add antibiotics to the dwell",
+    "Lower the dextrose concentration of the last fill",
+    "Use icodextrin for the last fill"
+   ],
+   "answer": 4,
+   "explain": "Icodextrin, a nonabsorbable carbohydrate, gives more efficient ultrafiltration than dextrose and is typically used as the last fill in CCPD or the longest dwell in CAPD. (A: Amino acid solutions are added for protein-energy malnutrition or poor ultrafiltration, but not to every exchange, and are not the long-dwell agent described.) (B: Heparin prevents fibrin obstruction of the catheter lumen.) (C: Antibiotics are added during peritonitis.) (D: Hypertonicity drives fluid removal; lowering dextrose would reduce it.) Source: Ch 0323, Forms of Peritoneal Dialysis"
+  },
+  {
+   "q": "A 45-year-old woman on peritoneal dialysis has gained weight, and her triglycerides and glucose have risen. Hypoalbuminemia is noted. Which explanation fits these findings?",
+   "options": [
+    "Absorption of dextrose from the dialysate with protein loss across the peritoneal membrane",
+    "Inadequate potassium and phosphorus removal",
+    "Complement activation by the peritoneal membrane",
+    "Rapid ultrafiltration exceeding 13 mL/kg per h",
+    "Retention of residual kidney function"
+   ],
+   "answer": 0,
+   "explain": "Several hundred calories of dextrose are absorbed daily, causing weight gain, hyperglycemia and insulin-resistance complications such as hypertriglyceridemia; albumin is lost across the peritoneal membrane. (B: PD continuously removes potassium and phosphorus, allowing a more liberal diet.) (C: Complement activation describes type B hemodialyzer reactions.) (D: The 13 mL/kg per h limit applies to hemodialysis ultrafiltration.) (E: Residual kidney function is associated with doing well on PD.) Source: Ch 0323, Complications During Peritoneal Dialysis"
+  },
+  {
+   "q": "A 67-year-old man on hemodialysis has frequent intradialytic hypotension. His team considers sodium modeling. In which patient is this strategy least desirable?",
+   "options": [
+    "A patient with recurrent intradialytic cramps",
+    "A patient with hypertension and large interdialytic weight gains",
+    "A patient with diabetes and autonomic dysfunction",
+    "A patient with frequent hypotension late in the run",
+    "A patient on a hollow-fiber dialyzer"
+   ],
+   "answer": 1,
+   "explain": "Higher dialysate sodium and sodium modeling can cause positive sodium balance and increased thirst, so they may be undesirable in patients with hypertension or large interdialytic weight gains. (A: Sodium modeling is listed as a strategy to prevent cramps.) (C: Impaired autonomic responses predispose to hypotension, which sodium modeling targets.) (D: Frequent intradialytic hypotension is the indication for sodium modeling.) (E: Dialyzer type does not determine suitability for sodium modeling.) Source: Ch 0323, Dialysate"
+  },
+  {
+   "q": "A 61-year-old man on hemodialysis has had a myocardial infarction and asks about cholesterol treatment. Which trial in a population including dialysis patients showed fewer major cardiovascular events with lipid-lowering therapy?",
+   "options": [
+    "4D",
+    "AURORA",
+    "SHARP",
+    "HEMO",
+    "ADEMEX"
+   ],
+   "answer": 2,
+   "explain": "SHARP, which included dialysis and non-dialysis CKD patients, showed a 17% reduction in major cardiovascular events or CV death with simvastatin-ezetimibe. (A: 4D lowered LDL but did not reduce death or CV events.) (B: AURORA lowered LDL but did not reduce death or CV events.) (D: HEMO tested hemodialysis dose, not lipid therapy.) (E: ADEMEX tested peritoneal dialysis clearance.) Source: Ch 0323, Long-Term Outcomes in ESKD"
+  },
+  {
+   "q": "A 57-year-old man starts in-center hemodialysis three times a week. On which day is his risk of death and heart failure hospitalization highest?",
+   "options": [
+    "The day after his midweek session",
+    "During the dialysis session itself",
+    "Any day equally, since schedule does not affect risk",
+    "After the longer interdialytic interval over the weekend",
+    "After the shortest interdialytic interval"
+   ],
+   "answer": 3,
+   "explain": "U.S. Renal Data System data showed a significant increase in mortality and heart failure hospitalization after the longer interdialytic interval over the dialysis \"weekend.\" (A: The midweek interval is the shorter one.) (B: The registry finding concerns the interval between sessions, not the session itself.) (C: The registry showed the schedule does affect risk.) (E: The excess risk follows the longest, not the shortest, interval.) Source: Ch 0323, Goals of Dialysis"
+  }
+ ]
+},
+{
  "id": "harrison-ch0326-glomerular-diseases",
  "name": "Glomerular Diseases (Harrison Ch 326)",
  "blurb": "Step 2 CK review of Harrison's 22e Chapter 326: Glomerular Diseases.",
@@ -73957,6 +74335,1140 @@ const HARRISON_TOPICS = [
  ]
 },
 {
+ "id": "harrison-ch0327-polycystic-kidney-disease-and-other-inherited-disorders-of-tubule-growth-and-development",
+ "name": "Polycystic Kidney Disease and Other Inherited Disorders of Tubule Growth and Development (Harrison Ch 327)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 327: Polycystic Kidney Disease and Other Inherited Disorders of Tubule Growth and Development.",
+ "chapter": "Nephrology",
+ "flashcards": [
+  {
+   "front": "ADPKD inheritance, prevalence and genes?",
+   "back": "Autosomal dominant, complete penetrance, variable expressivity; 1:1000–1:400; PKD1 (~85%, chr 16) and PKD2 (~15%, chr 4)"
+  },
+  {
+   "front": "PKD1 vs PKD2 disease severity?",
+   "back": "PKD2 is milder with later onset (underdiagnosed); ultrasound criteria less sensitive for PKD2"
+  },
+  {
+   "front": "Polycystin-1 vs polycystin-2?",
+   "back": "PC1: GPCR-like receptor; PC2: calcium-permeable TRP channel; complex on the primary cilium"
+  },
+  {
+   "front": "Cyst formation model in ADPKD?",
+   "back": "Germline mutation + somatic 'second hit' in the normal allele → clonal cyst growth"
+  },
+  {
+   "front": "Intracellular messenger driving ADPKD cyst growth?",
+   "back": "Increased cAMP (→ PKA → proliferation and fluid secretion)"
+  },
+  {
+   "front": "Most frequent symptom of ADPKD?",
+   "back": "Back or flank pain (~60%) — cyst infection, hemorrhage or stones"
+  },
+  {
+   "front": "Gross hematuria in ADPKD?",
+   "back": "Cyst rupture; ~40% of patients, often recurrent"
+  },
+  {
+   "front": "Major cause of death in ADPKD? Second most common?",
+   "back": "Cardiovascular complications; infection"
+  },
+  {
+   "front": "Hypertension in ADPKD — timing and mechanisms?",
+   "back": "Common, occurs before GFR falls; RAAS activation, sympathetic activity, impaired endothelial cilium function"
+  },
+  {
+   "front": "Kidney stones in ADPKD — frequency and composition?",
+   "back": "~20%; more than half uric acid (rest calcium oxalate)"
+  },
+  {
+   "front": "Renal cell carcinoma in ADPKD?",
+   "back": "Not more frequent than general population, but more often bilateral, multicentric, sarcomatoid"
+  },
+  {
+   "front": "Risk factors for ADPKD progression?",
+   "back": "Early diagnosis, hypertension, gross hematuria, multiple pregnancies, large kidney size"
+  },
+  {
+   "front": "Most common extrarenal manifestation of ADPKD?",
+   "back": "Liver cysts (biliary epithelium); massive disease almost only in women, esp. multiple pregnancies"
+  },
+  {
+   "front": "ADPLD vs ADPKD liver disease?",
+   "back": "ADPLD (PRKCSH, SEC63) causes liver cysts but does not progress to kidney failure"
+  },
+  {
+   "front": "Intracranial aneurysm in ADPKD — frequency and rupture risk factor?",
+   "back": "4–5× general population; family history of aneurysm"
+  },
+  {
+   "front": "Warning sign before aneurysmal SAH in ADPKD?",
+   "back": "'Warning headaches' in 20–50%; first test CT, LP may confirm"
+  },
+  {
+   "front": "Which ADPKD patients get aneurysm screening, and how?",
+   "back": "Those with a family history of intracranial aneurysm — MR angiography"
+  },
+  {
+   "front": "Valvular disease in ADPKD?",
+   "back": "Mitral valve prolapse in up to 30%; also mitral, aortic, tricuspid insufficiency"
+  },
+  {
+   "front": "Other extrarenal ADPKD associations?",
+   "back": "Colonic diverticula, abdominal wall hernias, pancreatic cysts, arterial dolichoectasia"
+  },
+  {
+   "front": "ADPKD ultrasound criteria by age (at-risk)?",
+   "back": "15–29: ≥2 cysts total; 30–59: ≥2 in each kidney; ≥60: ≥4 in each kidney"
+  },
+  {
+   "front": "ADPKD exclusion by ultrasound?",
+   "back": "Age 30–59 without ≥2 cysts in each kidney (false-negative 0%)"
+  },
+  {
+   "front": "Why are ADPKD cyst criteria stricter with age?",
+   "back": "Simple renal cysts become more common with age"
+  },
+  {
+   "front": "Best imaging sensitivity for small cysts?",
+   "back": "T2-MRI (cysts 2–3 mm, minimal renal toxicity); CT also more sensitive than US but radiation/contrast"
+  },
+  {
+   "front": "ADPKD blood pressure target and drug strategy?",
+   "back": "140/90 mmHg; RAAS inhibition (systolic 110 may worsen progression in advanced disease)"
+  },
+  {
+   "front": "Antibiotics for ADPKD cyst infection and duration?",
+   "back": "Lipid-soluble agents that penetrate cysts: TMP-SMX, quinolones, chloramphenicol; 4–6 weeks"
+  },
+  {
+   "front": "Why lipid-soluble antibiotics for cyst infection?",
+   "back": "Most cysts are not connected to glomerular filtration"
+  },
+  {
+   "front": "Tolvaptan in ADPKD — mechanism and FDA indication?",
+   "back": "Vasopressin V2 receptor antagonist (↓ cAMP); patients at risk of rapidly progressing disease"
+  },
+  {
+   "front": "Tolvaptan side effects?",
+   "back": "Liver function impairment, polydipsia, diarrhea"
+  },
+  {
+   "front": "Somatostatin analogue in ADPKD — effect and side effect?",
+   "back": "Octreotide-LAR slowed GFR decline; cholecystitis"
+  },
+  {
+   "front": "Dialysis caveat in ADPKD with massive kidneys?",
+   "back": "Peritoneal dialysis may be unsuitable (small abdominal space, hernia, back pain)"
+  },
+  {
+   "front": "ARPKD gene and protein?",
+   "back": "PKHD1 → fibrocystin/polyductin (cilia of collecting ducts and cholangiocytes)"
+  },
+  {
+   "front": "Classic ARPKD presentation?",
+   "back": "In utero/neonatal greatly enlarged echogenic kidneys, oligohydramnios, pulmonary hypoplasia; ~30% die of respiratory insufficiency"
+  },
+  {
+   "front": "ARPKD liver disease?",
+   "back": "Ductal plate malformation: congenital hepatic fibrosis + Caroli disease → portal hypertension, varices, cholangitis"
+  },
+  {
+   "front": "ARPKD ultrasound?",
+   "back": "Large echogenic kidneys, poor corticomedullary differentiation; macrocysts uncommon at birth"
+  },
+  {
+   "front": "Distinguishing ARPKD from ADPKD in a child?",
+   "back": "No renal cysts in either parent (esp. >40 y); hepatic fibrosis; affected siblings; consanguinity"
+  },
+  {
+   "front": "Most common kidney finding in tuberous sclerosis?",
+   "back": "Angiomyolipomas — multiple, bilateral, may bleed; prophylactic removal often if >4 cm"
+  },
+  {
+   "front": "TSC genes and contiguous gene syndrome?",
+   "back": "TSC1 (hamartin), TSC2 (tuberin, most mutations); TSC2 adjacent to PKD1 → deletion gives ADPKD + TS"
+  },
+  {
+   "front": "RCC risk: TS vs ADPKD?",
+   "back": "Clearly increased in TS (periodic imaging); not increased in ADPKD"
+  },
+  {
+   "front": "First-line therapy for TSC kidney tumors?",
+   "back": "mTOR inhibitors (everolimus approved)"
+  },
+  {
+   "front": "VHL disease — kidney and nonrenal features?",
+   "back": "Bilateral cysts and RCC; pheochromocytoma, cerebellar hemangioblastoma, retinal hemangioma"
+  },
+  {
+   "front": "VHL surveillance and targeted drug?",
+   "back": "Annual kidney CT/MRI; nephron-sparing surgery; belzutifan (HIF inhibitor)"
+  },
+  {
+   "front": "ADTKD shared features?",
+   "back": "Autosomal dominant progressive CKD with benign sediment, little proteinuria; diagnosis by genetic testing"
+  },
+  {
+   "front": "ADTKD-UMOD features?",
+   "back": "Uromodulin (Tamm-Horsfall) mutation; late-onset CKD, hyperuricemia, gout; cysts uncommon"
+  },
+  {
+   "front": "ADTKD-MUC1 vs ADTKD-UMOD?",
+   "back": "MUC1: no hyperuricemia; UMOD: hyperuricemia and gout"
+  },
+  {
+   "front": "ADTKD-REN features?",
+   "back": "Hyporeninemia, mild hyperkalemia, hyperuricemia and gout"
+  },
+  {
+   "front": "Nephronophthisis key features?",
+   "back": "AR ciliopathy; corticomedullary cysts, fibrosis, minimal proteinuria; most common inherited childhood cause of kidney failure"
+  },
+  {
+   "front": "Senior-Loken and Joubert syndromes?",
+   "back": "Senior-Loken: NPHP + retinitis pigmentosa; Joubert: neurologic findings incl. cerebellar vermis hypoplasia"
+  },
+  {
+   "front": "Bardet-Biedl syndrome?",
+   "back": "AR: truncal obesity, cognitive impairment, retinal dystrophy, polydactyly, urogenital anomalies, kidney cysts"
+  },
+  {
+   "front": "Medullary sponge kidney?",
+   "back": "Sporadic collecting duct dilatation; calcium phosphate/oxalate stones, UTIs, concentrating defect; IVP more sensitive than CT urography"
+  },
+  {
+   "front": "Kidney phenotype of mitochondrial disease?",
+   "back": "Proximal tubule dysfunction (Fanconi syndrome) most common; decreased concentrating ability"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 22-year-old man whose mother has ADPKD undergoes screening ultrasonography. It shows two cysts in the left kidney and none in the right. How should this result be interpreted?",
+   "options": [
+    "ADPKD is excluded because at least two cysts are needed in each kidney",
+    "ADPKD cannot be diagnosed unless at least four cysts are present in each kidney",
+    "The finding meets the ultrasound criteria for ADPKD",
+    "The cysts are most likely simple cysts; repeat screening at age 60",
+    "The finding is diagnostic only if confirmed by genetic testing of PKD1"
+   ],
+   "answer": 2,
+   "explain": "Among at-risk subjects aged 15–29, at least two renal cysts, unilateral or bilateral, are sufficient for diagnosis (sensitivity 96%, specificity 100%). (A: Two cysts in each kidney is the criterion for ages 30–59.) (B: At least four cysts in each kidney is the criterion for age ≥60.) (D: Stricter criteria apply at older ages because simple cysts become more common; at 22, two cysts meet the criterion.) (E: Genetic testing is reserved for ambiguous cases, and PKD1 analysis is difficult and costly.) Source: Ch 0327, ADPKD — Diagnosis"
+  },
+  {
+   "q": "A 48-year-old woman with ADPKD has fever and right flank pain. Imaging suggests an infected renal cyst, and urine culture grows a gram-negative enteric organism. Which treatment is most appropriate?",
+   "options": [
+    "Trimethoprim-sulfamethoxazole for 4–6 weeks",
+    "A 5-day course of an antibiotic that does not penetrate cyst walls",
+    "Immediate bilateral nephrectomy",
+    "Tolvaptan to shrink the infected cyst",
+    "Analgesics and hydration alone"
+   ],
+   "answer": 0,
+   "explain": "Lipid-soluble antibiotics against gram-negative enteric organisms (trimethoprim-sulfamethoxazole, quinolones, chloramphenicol) are preferred because most cysts are not connected to glomerular filtration. Treatment often requires 4–6 weeks. (B: Agents must penetrate cyst walls, and treatment often takes 4–6 weeks.) (C: Nephrectomy is considered before transplant for very large kidneys with recurrent infection, not as first treatment of a cyst infection.) (D: Tolvaptan slows decline of kidney function; it does not treat infection.) (E: Analgesia and hydration are the standard measures for kidney stones.) Source: Ch 0327, Treatment: ADPKD"
+  },
+  {
+   "q": "A 35-year-old man with ADPKD is asymptomatic. His father, who also had ADPKD, died of a ruptured intracranial aneurysm. What is the most appropriate step regarding aneurysm?",
+   "options": [
+    "Lumbar puncture",
+    "No evaluation, because screening is never indicated in ADPKD",
+    "Contrast CT of the kidneys",
+    "Echocardiography",
+    "Magnetic resonance angiography"
+   ],
+   "answer": 4,
+   "explain": "ADPKD patients with a positive family history of intracranial aneurysm may undergo presymptomatic screening by MR angiography. (A: Lumbar puncture may confirm a subarachnoid hemorrhage; it is not a screening test.) (B: Screening of asymptomatic patients is unclear in general, but those with a family history may be screened.) (C: Kidney imaging does not screen for intracranial aneurysm.) (D: Echocardiography would assess mitral valve prolapse (up to 30%), not aneurysm.) Source: Ch 0327, ADPKD — Clinical Manifestations"
+  },
+  {
+   "q": "A 52-year-old man with ADPKD is found to have a solid renal mass. How does renal cell carcinoma in ADPKD compare with that in the general population?",
+   "options": [
+    "Its frequency is clearly increased, so periodic imaging is required",
+    "Its frequency is not increased, but it is more often bilateral, multicentric and sarcomatoid",
+    "It develops in most patients by the fifth decade",
+    "It is almost always unilateral and solitary",
+    "It is treated first-line with a HIF inhibitor"
+   ],
+   "answer": 1,
+   "explain": "RCC is rare in ADPKD with no apparent increase over the general population, but tumors are more often bilateral, multicentric and sarcomatoid. (A: A clearly increased RCC risk with periodic imaging describes tuberous sclerosis.) (C: RCC affecting the majority of patients describes von Hippel-Lindau disease.) (D: ADPKD tumors are more often bilateral and multicentric.) (E: The HIF inhibitor belzutifan is approved for VHL-associated RCC.) Source: Ch 0327, ADPKD — Clinical Manifestations"
+  },
+  {
+   "q": "A 34-year-old woman with ADPKD at risk of rapidly progressing disease starts tolvaptan. Which adverse effect described with this drug requires monitoring?",
+   "options": [
+    "Cholecystitis",
+    "Hyperuricemia and gout",
+    "Hyperkalemia from hyporeninemia",
+    "Liver function impairment",
+    "Retinal hemangiomas"
+   ],
+   "answer": 3,
+   "explain": "Liver function impairment, polydipsia and diarrhea have been observed with tolvaptan. (A: Cholecystitis was observed with octreotide-LAR.) (B: Hyperuricemia and gout characterize ADTKD-UMOD and ADTKD-REN.) (C: Hyporeninemia with mild hyperkalemia characterizes ADTKD-REN.) (E: Retinal hemangiomas are a feature of VHL.) Source: Ch 0327, Treatment: ADPKD"
+  },
+  {
+   "q": "A newborn has greatly enlarged echogenic kidneys with poor corticomedullary differentiation, a history of oligohydramnios, and respiratory distress from pulmonary hypoplasia. Renal ultrasonography of both parents (ages 32 and 35) shows no cysts. What is the most likely diagnosis?",
+   "options": [
+    "Autosomal recessive polycystic kidney disease",
+    "Autosomal dominant polycystic kidney disease",
+    "Nephronophthisis",
+    "Autosomal dominant tubulointerstitial kidney disease",
+    "Medullary sponge kidney"
+   ],
+   "answer": 0,
+   "explain": "Classic ARPKD presents in utero or neonatally with greatly enlarged echogenic kidneys; reduced fetal urine causes oligohydramnios and pulmonary hypoplasia. No cysts in either parent helps exclude ADPKD. (B: ADPKD is autosomal dominant, so an affected parent would be expected to have cysts.) (C: Nephronophthisis causes small fibrotic kidneys with corticomedullary cysts.) (D: ADTKD causes slowly progressive CKD in adulthood.) (E: Medullary sponge kidney is usually benign and found incidentally.) Source: Ch 0327, ARPKD — Clinical Features and Diagnosis"
+  },
+  {
+   "q": "A 12-year-old with ARPKD presents with hepatosplenomegaly and variceal bleeding. What is the hallmark liver lesion responsible?",
+   "options": [
+    "Massive polycystic liver disease",
+    "Isolated liver cysts of the type seen in ADPLD",
+    "Congenital hepatic fibrosis and Caroli disease from ductal plate malformation",
+    "Hepatic hamartomas of tuberous sclerosis",
+    "Hemangioblastomas of von Hippel-Lindau disease"
+   ],
+   "answer": 2,
+   "explain": "The hallmark of ARPKD liver disease is biliary dysgenesis from a ductal plate malformation: congenital hepatic fibrosis and Caroli disease, leading to portal hypertension with hepatosplenomegaly, variceal bleeding and cholangitis. (A: Massive polycystic liver disease occurs almost exclusively in women with ADPKD, particularly with multiple pregnancies.) (B: ADPLD is a separate dominant disorder that does not progress to kidney failure.) (D: Tuberous sclerosis causes benign growths in many organs; it is not the cause of ARPKD liver disease.) (E: VHL hemangioblastomas are cerebellar.) Source: Ch 0327, ARPKD — Clinical Features"
+  },
+  {
+   "q": "A 20-year-old man has had facial angiofibromas and renal angiomyolipomas since childhood, and also has early-onset, bilaterally enlarged polycystic kidneys. Which genetic mechanism best explains the combined phenotype?",
+   "options": [
+    "Biallelic PKHD1 mutations",
+    "A deletion inactivating both the adjacent TSC2 and PKD1 genes",
+    "A germline VHL mutation",
+    "A UMOD mutation",
+    "Biallelic FAN1 mutations"
+   ],
+   "answer": 1,
+   "explain": "TSC2 is adjacent to PKD1; deletions that inactivate both genes produce manifestations of both ADPKD and tuberous sclerosis. (A: PKHD1 causes ARPKD, without angiomyolipomas or angiofibromas.) (C: VHL causes kidney cysts with RCC, hemangioblastomas and pheochromocytomas.) (D: UMOD causes ADTKD with hyperuricemia; cysts are uncommon.) (E: FAN1 causes karyomegalic tubulointerstitial nephritis.) Source: Ch 0327, Tuberous Sclerosis"
+  },
+  {
+   "q": "A 30-year-old woman has a cerebellar hemangioblastoma, multiple bilateral kidney cysts and a small renal cell carcinoma. Her brother had a pheochromocytoma. Which drug is approved for her kidney tumor?",
+   "options": [
+    "Everolimus",
+    "Tolvaptan",
+    "Octreotide-LAR",
+    "Belzutifan",
+    "Allopurinol"
+   ],
+   "answer": 3,
+   "explain": "VHL (cerebellar hemangioblastoma, pheochromocytoma, bilateral cysts and RCC) is treated with nephron-sparing surgery, and the HIF inhibitor belzutifan is approved for VHL-associated RCC. (A: Everolimus is approved for tuberous sclerosis–associated kidney tumors.) (B: Tolvaptan slows kidney function decline in ADPKD.) (C: Octreotide-LAR slowed kidney function decline in ADPKD.) (E: Allopurinol treats hyperuricemia and gout in ADTKD.) Source: Ch 0327, Von Hippel-Lindau Disease"
+  },
+  {
+   "q": "A 40-year-old man has slowly progressive CKD, a bland urine sediment, no significant proteinuria and recurrent gout. His father and aunt developed kidney failure in later life. Serum potassium is normal, and ultrasound shows no large cysts. What is the most likely diagnosis?",
+   "options": [
+    "Autosomal dominant polycystic kidney disease",
+    "ADTKD-MUC1",
+    "Nephronophthisis",
+    "Medullary sponge kidney",
+    "ADTKD-UMOD"
+   ],
+   "answer": 4,
+   "explain": "ADTKD-UMOD should be suspected with a family history of late-onset kidney disease, benign sediment, no significant proteinuria and hyperuricemia; it is often associated with gout. (A: ADPKD causes bilaterally enlarged kidneys with multiple cysts.) (B: Unlike UMOD disease, ADTKD-MUC1 does not cause elevated uric acid.) (C: Nephronophthisis is autosomal recessive and mostly a childhood disease.) (D: Medullary sponge kidney is usually sporadic and causes calcium stones.) Source: Ch 0327, ADTKD-UMOD"
+  },
+  {
+   "q": "A 36-year-old woman with a family history of autosomal dominant kidney failure has CKD with a bland sediment, gout, mild hyperkalemia and a low plasma renin. Which gene is most likely mutated?",
+   "options": [
+    "MUC1",
+    "UMOD",
+    "REN",
+    "HNF1B",
+    "FAN1"
+   ],
+   "answer": 2,
+   "explain": "ADTKD-REN patients have hyporeninemia with mild hyperkalemia and often hyperuricemia and gout. (A: MUC1 disease lacks hyperuricemia.) (B: UMOD disease causes hyperuricemia and gout but is not described with hyporeninemia or hyperkalemia.) (D: HNF1B causes renal cysts and diabetes syndrome and is a rare cause of ADTKD.) (E: FAN1 causes recessive karyomegalic tubulointerstitial nephritis.) Source: Ch 0327, Other Forms of Familial Tubulointerstitial Kidney Disease"
+  },
+  {
+   "q": "A 10-year-old with progressive CKD has small kidneys with corticomedullary cysts, absent proteinuria and an inactive urine sediment. Ophthalmologic examination shows retinitis pigmentosa. He has normal weight, no polydactyly and a normal neurologic examination. What is the most likely diagnosis?",
+   "options": [
+    "Senior-Loken syndrome",
+    "Joubert syndrome",
+    "Bardet-Biedl syndrome",
+    "Autosomal recessive polycystic kidney disease",
+    "ADTKD-MUC1"
+   ],
+   "answer": 0,
+   "explain": "Senior-Loken syndrome is defined by nephronophthisis (corticomedullary cysts, absent proteinuria, inactive sediment) with retinitis pigmentosa. (B: Joubert syndrome is defined by neurologic findings, including cerebellar vermis hypoplasia.) (C: Bardet-Biedl syndrome includes truncal obesity and polydactyly.) (D: ARPKD causes large echogenic kidneys, usually diagnosed in utero or neonatally.) (E: ADTKD-MUC1 causes slowly progressive CKD in adulthood.) Source: Ch 0327, Nephronophthisis"
+  },
+  {
+   "q": "A 35-year-old woman has recurrent calcium phosphate and calcium oxalate kidney stones, recurrent urinary tract infections and a reduced urine concentrating ability. She has no family history of kidney disease. Imaging shows cystic dilatation of the medullary collecting ducts. What is the most likely diagnosis?",
+   "options": [
+    "Autosomal dominant polycystic kidney disease",
+    "Medullary sponge kidney",
+    "Autosomal recessive polycystic kidney disease",
+    "Karyomegalic tubulointerstitial nephritis",
+    "Mesoamerican nephropathy"
+   ],
+   "answer": 1,
+   "explain": "Medullary sponge kidney is a usually sporadic cystic dilatation of the collecting ducts, associated with calcium phosphate and calcium oxalate stones, reduced concentrating ability and more UTIs. (A: In ADPKD, more than half of stones are uric acid, and the disease is autosomal dominant with bilaterally enlarged cystic kidneys.) (C: ARPKD presents in utero or in childhood with enlarged echogenic kidneys.) (D: Karyomegalic tubulointerstitial nephritis is a rare recessive cause of progressive kidney failure with karyomegaly on biopsy.) (E: Mesoamerican nephropathy occurs in Central America with a male predominance.) Source: Ch 0327, Medullary Sponge Kidney"
+  },
+  {
+   "q": "A 50-year-old man with ADPKD has reached end-stage kidney disease. His kidneys are massively enlarged, and he has had recurrent renal cyst infections. He is being evaluated for transplantation. Which step is most appropriate?",
+   "options": [
+    "Peritoneal dialysis as the preferred bridge to transplant",
+    "Lower his systolic blood pressure target to 110 mmHg",
+    "Surgical decompression of a single cyst",
+    "Pretransplant nephrectomy",
+    "A short antibiotic course at each infection"
+   ],
+   "answer": 3,
+   "explain": "Patients with very large polycystic kidneys and recurrent renal cyst infection may require pretransplant or bilateral nephrectomy to accommodate the allograft and reduce pain. (A: Peritoneal dialysis may be unsuitable with massive kidneys (small intra-abdominal space, hernia, back pain).) (B: A systolic target of 110 mmHg may worsen progression and does not address graft space or infection.) (C: Cyst decompression is occasionally used for chronic pain, not for recurrent infection before transplant.) (E: Cyst infection often requires 4–6 weeks of lipid-soluble antibiotics.) Source: Ch 0327, Treatment: ADPKD"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0328-tubulointerstitial-diseases-of-the-kidney",
+ "name": "Tubulointerstitial Diseases of the Kidney (Harrison Ch 328)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 328: Tubulointerstitial Diseases of the Kidney.",
+ "chapter": "Nephrology",
+ "flashcards": [
+  {
+   "front": "Acute vs chronic TIN — typical presentation?",
+   "back": "Acute: AKI, active sediment (leukocytes, cellular casts), sometimes flank pain. Chronic: indolent tubular dysfunction (polyuria, Fanconi, type IV RTA), progressive azotemia"
+  },
+  {
+   "front": "Tubular defects of chronic TIN?",
+   "back": "Nephrogenic DI (polyuria); Fanconi (glycosuria, phosphaturia, aminoaciduria, hypokalemia, type II RTA); type IV RTA (non-anion-gap acidosis + hyperkalemia)"
+  },
+  {
+   "front": "Proteinuria in chronic TIN?",
+   "back": "Modest, rarely >2 g/d; nephrotic-range albuminuria suggests secondary FSGS"
+  },
+  {
+   "front": "Most common cause of AIN today?",
+   "back": "Allergic reaction to a drug"
+  },
+  {
+   "front": "Major drug classes causing AIN (Table 328-1)?",
+   "back": "Antibiotics (β-lactams, sulfonamides, quinolones, vancomycin, rifampin…), NSAIDs/COX-2 inhibitors, diuretics, anticonvulsants, checkpoint inhibitors, PPIs, H2 blockers, allopurinol, mesalazine"
+  },
+  {
+   "front": "Classic presentation of drug-induced AIN — and how common?",
+   "back": "Fever, rash, peripheral eosinophilia + oliguric AKI 7–10 days after methicillin/β-lactam; the exception, not the rule"
+  },
+  {
+   "front": "NSAID-induced AIN — how does it differ?",
+   "back": "Fever, rash, eosinophilia rare; AKI with heavy proteinuria common"
+  },
+  {
+   "front": "Rifampin AIN pattern?",
+   "back": "Severe, rapid-onset AIN on reintroduction after a drug-free period"
+  },
+  {
+   "front": "Urinalysis in AIN?",
+   "back": "Pyuria with WBC casts and hematuria"
+  },
+  {
+   "front": "Role of urinary eosinophils in AIN?",
+   "back": "Neither sensitive nor specific — testing not recommended"
+  },
+  {
+   "front": "Is biopsy needed to diagnose AIN?",
+   "back": "Generally no — unexplained AKI + exposure to an offending agent usually suffices"
+  },
+  {
+   "front": "First-line treatment of allergic AIN?",
+   "back": "Discontinue the offending agent"
+  },
+  {
+   "front": "When to give glucocorticoids in allergic AIN?",
+   "back": "Not required in most; reserve for severe AKI with dialysis imminent, or if function keeps worsening after stopping the drug"
+  },
+  {
+   "front": "AIN not improving 1 week after drug withdrawal with atypical features — next step (Fig. 328-1)?",
+   "back": "Kidney biopsy"
+  },
+  {
+   "front": "Absolute indications for steroids/immunosuppressives in IN (Table 328-2)?",
+   "back": "Sjögren's, sarcoidosis, SLE IN, adults with TINU, IgG4-related IN, idiopathic/granulomatous IN"
+  },
+  {
+   "front": "Most common renal manifestation of Sjögren's?",
+   "back": "Lymphocytic TIN — with distal RTA and nephrogenic DI"
+  },
+  {
+   "front": "TINU — demographics?",
+   "back": "<5% of AIN; females 3:1; median onset age 15"
+  },
+  {
+   "front": "TINU hallmark features?",
+   "back": "Lymphocytic IN + painful anterior uveitis (often bilateral, blurred vision, photophobia); eye symptoms coincide/precede in only one-third"
+  },
+  {
+   "front": "TINU labs and diagnosis?",
+   "back": "Elevated creatinine, sterile pyuria, mild proteinuria, Fanconi features, high ESR; serologies negative — diagnosis of exclusion"
+  },
+  {
+   "front": "TINU course and treatment?",
+   "back": "Self-limited in children, relapsing in adults; oral glucocorticoids ± maintenance methotrexate/azathioprine/mycophenolate"
+  },
+  {
+   "front": "Lupus with predominant tubulointerstitial disease — presentation?",
+   "back": "Azotemia and type IV RTA rather than glomerulonephritis"
+  },
+  {
+   "front": "Granulomatous IN — must exclude before steroids?",
+   "back": "Tuberculosis; also consider sarcoidosis (hypercalcemia)"
+  },
+  {
+   "front": "IgG4-related AIN — features and first-line therapy?",
+   "back": "IgG4+ plasma cell infiltrate; pancreatitis, sclerosing cholangitis, retroperitoneal fibrosis, pseudotumors; glucocorticoids"
+  },
+  {
+   "front": "Checkpoint inhibitor AIN — incidence and timing?",
+   "back": "2% monotherapy, up to 5% dual therapy; creatinine rise usually within 15 weeks (up to 2 months after last dose)"
+  },
+  {
+   "front": "Checkpoint inhibitor AIN — management?",
+   "back": "Corticosteroids, stop other inciting drugs (PPIs, NSAIDs), hold checkpoint inhibitor until recovery; rechallenge possible in some"
+  },
+  {
+   "front": "Most common setting of infection-associated AIN today?",
+   "back": "Immunocompromised — kidney transplant recipients with BK polyomavirus reactivation"
+  },
+  {
+   "front": "Does pyelonephritis usually cause AKI?",
+   "back": "No — only if bilateral or with septic shock"
+  },
+  {
+   "front": "Crystal nephropathy drugs and crystal appearance?",
+   "back": "Sulfadiazine: 'sheaf of wheat'; indinavir/atazanavir: needle-shaped clusters; IV acyclovir: red-green birefringent needles"
+  },
+  {
+   "front": "Crystal nephropathy — precipitant and treatment?",
+   "back": "Hypovolemia; saline repletion + drug withdrawal (reversible)"
+  },
+  {
+   "front": "Acute urate nephropathy — prevention vs established oliguria?",
+   "back": "Prophylactic allopurinol reduces risk but no benefit once lysis has occurred; oliguria usually needs hemodialysis or rasburicase"
+  },
+  {
+   "front": "Acute phosphate nephropathy — cause and prevention?",
+   "back": "Oral Phosphosoda (bowel prep) → calcium phosphate deposition; avoid in CKD and hypovolemia"
+  },
+  {
+   "front": "Causes of calcium oxalate tubulointerstitial injury?",
+   "back": "Ethylene glycol, enteric hyperoxaluria (ileal resection, small-bowel bypass), hereditary hyperoxaluria"
+  },
+  {
+   "front": "When to suspect light chain cast nephropathy?",
+   "back": "Myeloma AKI not recovering after correcting precipitant, or any elderly patient with unexplained AKI"
+  },
+  {
+   "front": "Mechanism of myeloma cast nephropathy?",
+   "back": "Light chains + Tamm-Horsfall protein form distal tubular casts → obstruction, giant cell reaction, fibrosis"
+  },
+  {
+   "front": "Clinical clues to myeloma kidney?",
+   "back": "Anemia, bone pain, hypercalcemia, abnormally narrow anion gap"
+  },
+  {
+   "front": "High spot urine protein with negative dipstick suggests?",
+   "back": "Bence-Jones protein (dipstick detects albumin, not light chains)"
+  },
+  {
+   "front": "Tests for suspected myeloma kidney?",
+   "back": "Serum and urine protein electrophoresis + immunofixation; serum/urine free light chains"
+  },
+  {
+   "front": "Treatment of light chain cast nephropathy?",
+   "back": "Correct hypovolemia/hypercalcemia, stop nephrotoxins, treat plasma cell dyscrasia; plasmapheresis of questionable value"
+  },
+  {
+   "front": "Reflux nephropathy in adults — presentation?",
+   "back": "CKD found on routine evaluation or pregnancy; childhood bed-wetting/UTIs; hypertension, mild-moderate proteinuria, bland sediment"
+  },
+  {
+   "front": "Reflux nephropathy ultrasound?",
+   "back": "Asymmetric small kidneys, irregular outlines, thinned cortices, compensatory hypertrophy"
+  },
+  {
+   "front": "Reflux nephropathy — treatment by age?",
+   "back": "Ureteral reimplantation for young children with persistent high-grade reflux (not adolescents/adults after scarring); ACEI/ARB ± SGLT2i and BP control"
+  },
+  {
+   "front": "Early renal signs of sickle cell disease?",
+   "back": "Polyuria (concentrating defect) or type IV RTA; microalbuminuria → nephrology and/or low-dose ACEI"
+  },
+  {
+   "front": "Major causes of papillary necrosis (Table 328-3)?",
+   "back": "Analgesic nephropathy, sickle cell nephropathy, diabetes with UTI, prolonged NSAIDs (rare)"
+  },
+  {
+   "front": "Analgesic nephropathy — features and late risk?",
+   "back": "Phenacetin compounds; papillary necrosis, small scarred kidneys with papillary calcifications; urothelial cancer risk at ESRD"
+  },
+  {
+   "front": "Aristolochic acid nephropathy — features?",
+   "back": "Chinese herbal/Balkan endemic; fibrosis with few cells, bland sediment, disproportionate anemia; very high upper-tract urothelial cancer risk"
+  },
+  {
+   "front": "Lithium renal effects?",
+   "back": "Most common: nephrogenic DI (via ENaC entry, aquaporin downregulation); chronic TIN after >10–20 y, distal tubule/collecting duct microcysts"
+  },
+  {
+   "front": "Lithium nephropathy — prevention/management?",
+   "back": "Monitor kidney function and levels (preferably <1 meq/L); amiloride for lithium nephrogenic DI"
+  },
+  {
+   "front": "Chronic calcineurin inhibitor nephrotoxicity?",
+   "back": "Slow GFR decline, hypertension, hyperkalemia; 'striped' fibrosis, arteriolar hyalinosis"
+  },
+  {
+   "front": "Lead nephropathy — triad and diagnosis?",
+   "back": "Saturnine gout, hypertension, CKD; urinary lead after chelating-agent infusion (or bone fluoroscopy); chelation slows decline"
+  },
+  {
+   "front": "Hypercalcemic and hypokalemic nephropathy hallmarks?",
+   "back": "Hypercalcemia: concentrating defect, nephrocalcinosis; hypokalemia: vacuolar tubular degeneration, cysts — correct early to prevent progression"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 67-year-old man treated with nafcillin for 9 days for MSSA bacteremia develops a rise in creatinine from 1.0 to 3.1 mg/dL. Urinalysis shows pyuria, white blood cell casts and microscopic hematuria. He has no rash or fever. Creatinine continues to rise slowly over the next 2 days but he is not near needing dialysis. What is the most appropriate next step?",
+   "options": [
+    "Discontinue nafcillin (the likely offending agent)",
+    "Send urine for eosinophils to confirm the diagnosis",
+    "Start high-dose glucocorticoids immediately while continuing nafcillin",
+    "Perform plasmapheresis",
+    "Start rasburicase"
+   ],
+   "answer": 0,
+   "explain": "Discontinuing the offending agent often reverses allergic AIN, and the classic fever-rash-eosinophilia triad is the exception rather than the rule. Glucocorticoids are not required in most cases and are reserved for severe AKI when dialysis is imminent. (B: Urinary eosinophils are neither sensitive nor specific for AIN, so testing is not recommended.) (C: Withdrawal of the offending agent is the core of treatment; glucocorticoids are not required in most cases.) (D: The chapter mentions plasmapheresis only for light chain cast nephropathy, where its value is questionable.) (E: Rasburicase treats acute urate nephropathy from tumor lysis.) Source: Ch 0328, Allergic Interstitial Nephritis"
+  },
+  {
+   "q": "A 58-year-old woman with osteoarthritis has taken a nonsteroidal anti-inflammatory drug daily for 4 months. She now has a creatinine of 2.6 mg/dL and 3+ protein on urinalysis. She has no fever, rash or eosinophilia. Which diagnosis is most consistent with this presentation?",
+   "options": [
+    "Analgesic nephropathy from phenacetin",
+    "NSAID-induced acute interstitial nephritis",
+    "Acute urate nephropathy",
+    "Light chain cast nephropathy",
+    "Classic β-lactam allergic interstitial nephritis"
+   ],
+   "answer": 1,
+   "explain": "In NSAID-induced AIN, fever, rash and eosinophilia are rare, but acute kidney injury with heavy proteinuria is common. (A: Analgesic nephropathy results from long-term compound preparations containing phenacetin and causes papillary necrosis.) (C: Acute urate nephropathy typically follows tumor lysis with uric acid crystals in the urine.) (D: Light chain cast nephropathy occurs with myeloma or monoclonal gammopathy, with clues such as anemia, bone pain and hypercalcemia.) (E: The classic β-lactam picture includes fever, rash and eosinophilia 7–10 days into treatment.) Source: Ch 0328, Clinical Features"
+  },
+  {
+   "q": "A 16-year-old girl has 4 weeks of fever, weight loss and arthralgia. Her creatinine is 1.9 mg/dL, urinalysis shows sterile pyuria, mild proteinuria and glycosuria with normal blood glucose, and her ESR is elevated. Antinuclear, anti-Ro and anti-La antibodies are negative. Two weeks later she develops painful red eyes with photophobia. What is the most likely diagnosis?",
+   "options": [
+    "Sjögren's syndrome",
+    "IgG4-related systemic disease",
+    "Tubulointerstitial nephritis with uveitis",
+    "Acute bacterial pyelonephritis",
+    "Lithium-associated nephropathy"
+   ],
+   "answer": 2,
+   "explain": "TINU has a median onset age of 15 and affects females more often. Systemic symptoms, elevated creatinine, sterile pyuria, mild proteinuria, Fanconi features and high ESR should raise suspicion. Eye symptoms precede or accompany kidney disease in only one-third, and serologies are usually negative. (A: Sjögren's is strongly supported by positive anti-Ro and anti-La, which are negative here.) (B: IgG4-related disease involves organs such as the pancreas, bile ducts and retroperitoneum, with pseudotumors.) (D: Acute bacterial pyelonephritis does not generally cause AKI unless bilateral or with septic shock, and the pyuria here is sterile.) (E: Lithium nephropathy follows prolonged lithium use.) Source: Ch 0328, Tubulointerstitial Nephritis with Uveitis"
+  },
+  {
+   "q": "A 72-year-old man presents with AKI after a week of vomiting. His creatinine does not improve after volume repletion. He has anemia, back pain and a calcium of 11.8 mg/dL, and his anion gap is abnormally narrow. A spot urine shows a high protein concentration, but the urine dipstick is negative for protein. What is the most likely explanation for the dipstick result?",
+   "options": [
+    "The patient has nephrotic-range albuminuria",
+    "Dipsticks overestimate light chains",
+    "Hypercalcemia interferes with the dipstick",
+    "The urine contains immunoglobulin light chains, which the dipstick does not detect",
+    "The proteinuria is due to tubular Tamm-Horsfall protein alone"
+   ],
+   "answer": 3,
+   "explain": "Urinary dipsticks detect albumin but not immunoglobulin light chains. A high spot urine protein with a negative dipstick strongly suggests Bence-Jones protein, as in light chain cast nephropathy. (A: Albuminuria would be detected by the dipstick.) (B: Dipsticks do not detect light chains at all.) (C: The chapter gives hypercalcemia as a clinical clue to myeloma, not as a dipstick interference.) (E: Tamm-Horsfall protein is secreted and aggregates with light chains to form casts; the chapter does not attribute this test pattern to it.) Source: Ch 0328, Light Chain Cast Nephropathy"
+  },
+  {
+   "q": "A 54-year-old man with acute lymphoblastic leukemia is started on cytotoxic chemotherapy without prophylaxis. Two days later he is oliguric, with a markedly elevated uric acid and birefringent uric acid crystals with hematuria in the urine. Which treatment is most likely to be required to rapidly lower uric acid and restore kidney function?",
+   "options": [
+    "Start allopurinol",
+    "Start glucocorticoids",
+    "Plasmapheresis",
+    "Oral sodium phosphate",
+    "Hemodialysis or rasburicase"
+   ],
+   "answer": 4,
+   "explain": "Once oliguria has developed in acute urate nephropathy, alkaline diuresis may be of some benefit, but emergent hemodialysis or rasburicase is usually required to rapidly lower uric acid and restore kidney function. (A: Prophylactic allopurinol reduces risk but is of no benefit once tumor lysis has occurred.) (B: Glucocorticoids treat immune-mediated interstitial nephritis, not tubular urate obstruction.) (C: Plasmapheresis is discussed only for light chain cast nephropathy.) (D: Oral sodium phosphate (Phosphosoda) causes acute phosphate nephropathy.) Source: Ch 0328, Crystal Deposition Disorders and Obstructive Tubulopathies"
+  },
+  {
+   "q": "A 49-year-old man with HIV develops flank pain and a rising creatinine shortly after starting an antiretroviral regimen that includes indinavir during a bout of diarrheal illness. Urine microscopy shows individual and parallel clusters of needle-shaped crystals. What is the most appropriate management?",
+   "options": [
+    "Saline volume repletion and withdrawal of the drug",
+    "Immediate hemodialysis",
+    "Urinary alkalinization with continued indinavir",
+    "Ureteral reimplantation",
+    "Chelation therapy"
+   ],
+   "answer": 0,
+   "explain": "Crystal-induced AKI from indinavir is generally precipitated by hypovolemia and is reversible with saline volume repletion and drug withdrawal. (B: The lesion is reversible with volume repletion and withdrawal; the chapter does not call for dialysis.) (C: Alkalinization is discussed for uric acid, and continuing the drug leaves the cause in place.) (D: Ureteral reimplantation is for young children with persistent high-grade vesicoureteral reflux.) (E: Chelation is for lead nephropathy.) Source: Ch 0328, Crystal Deposition Disorders and Obstructive Tubulopathies"
+  },
+  {
+   "q": "A 28-year-old woman in her first pregnancy is found to have a creatinine of 1.7 mg/dL, hypertension and 1.2 g/d proteinuria with a bland urine sediment. She recalls prolonged bed-wetting and several urinary tract infections as a child. Ultrasound shows asymmetric small kidneys with irregular outlines and thin cortices. What is the most likely diagnosis?",
+   "options": [
+    "Autosomal dominant polycystic kidney disease",
+    "Reflux nephropathy",
+    "Acute interstitial nephritis",
+    "Hypercalcemic nephropathy",
+    "Light chain cast nephropathy"
+   ],
+   "answer": 1,
+   "explain": "Reflux nephropathy often goes unnoticed until early adulthood, when CKD is found on routine evaluation or during pregnancy. Patients give a history of bed-wetting or recurrent childhood UTIs, with hypertension, mild-moderate proteinuria, bland sediment and asymmetric small, irregular kidneys. (A: Polycystic kidney disease is listed with the cystic/inherited disorders; the chapter's described imaging here is scarring, not cysts.) (C: AIN presents with AKI and an active sediment with leukocytes and cellular casts.) (D: Hypercalcemic nephropathy causes a concentrating defect and nephrocalcinosis.) (E: Light chain cast nephropathy occurs with myeloma or monoclonal gammopathy.) Source: Ch 0328, Vesicoureteral Reflux and Reflux Nephropathy"
+  },
+  {
+   "q": "A 32-year-old man has reflux nephropathy diagnosed after an incidental finding of CKD, with persistent proteinuria and hypertension. A voiding study shows ongoing reflux. Which intervention is most likely to slow further loss of kidney function?",
+   "options": [
+    "Surgical reimplantation of the ureters",
+    "Long-term antibiotic prophylaxis to keep the urine sterile",
+    "Angiotensin-converting enzyme inhibitor with aggressive blood pressure control",
+    "Glucocorticoids",
+    "Bilateral nephroureterectomy"
+   ],
+   "answer": 2,
+   "explain": "Aggressive control of blood pressure and glomerular hyperfiltration with an ACEI or ARB reduces proteinuria and may significantly forestall further deterioration. (A: Ureteral reimplantation is ineffective and not indicated in adolescents or adults after scarring has occurred.) (B: A recent study found no benefit of sterile urine on scarring, and bilateral disease progresses despite no ongoing infection.) (D: Glucocorticoids are for immune-mediated interstitial nephritis.) (E: Bilateral nephroureterectomy is considered in aristolochic acid nephropathy at ESRD because of cancer risk.) Source: Ch 0328, Treatment: Vesicoureteral Reflux and Reflux Nephropathy"
+  },
+  {
+   "q": "A 45-year-old woman who took an herbal weight-loss preparation for several years has progressive CKD. Biopsy shows extensive interstitial fibrosis with few inflammatory cells, the urine sediment is bland, and her anemia is severe relative to her degree of kidney dysfunction. For which complication does she need ongoing surveillance?",
+   "options": [
+    "Retroperitoneal fibrosis",
+    "Nephrogenic diabetes insipidus",
+    "Renal cell carcinoma from cyst formation",
+    "Upper urinary tract urothelial cancer",
+    "Saturnine gout"
+   ],
+   "answer": 3,
+   "explain": "Aristolochic acid nephropathy (Chinese herbal nephropathy) causes fibrosis with few cells, bland sediment and disproportionate anemia. It carries a very high incidence of upper urinary tract urothelial cancer, warranting surveillance with CT, ureteroscopy and urine cytology. (A: Retroperitoneal fibrosis is a feature of IgG4-related systemic disease.) (B: Nephrogenic DI is the most common renal effect of lithium.) (C: The chapter ties AAN's cancer risk to the urothelium, not cysts.) (E: Saturnine gout is part of the triad of lead nephropathy.) Source: Ch 0328, Aristolochic Acid Nephropathy"
+  },
+  {
+   "q": "A 52-year-old man with bipolar disorder has taken lithium for 18 years and has had several episodes of lithium toxicity. His creatinine has risen slowly to 1.8 mg/dL with minimal proteinuria and normal blood pressure. Which kidney biopsy finding is highly characteristic of his likely diagnosis?",
+   "options": [
+    "Granulomas with multinucleated giant cells",
+    "Distal tubular casts surrounded by giant cell reaction",
+    "Dense IgG4-positive plasma cell infiltrate",
+    "Striped interstitial fibrosis with arteriolar hyalinosis",
+    "Small cysts or dilation of the distal tubule and collecting duct"
+   ],
+   "answer": 4,
+   "explain": "In lithium-associated nephropathy, small cysts or dilation of the distal tubule and collecting duct are highly characteristic, with fibrosis out of proportion to glomerular disease and a sparse lymphocytic infiltrate. (A: Granulomas with giant cells define granulomatous interstitial nephritis.) (B: Distal tubular casts with giant cell reaction are light chain cast nephropathy.) (C: IgG4-positive plasma cells define IgG4-related disease.) (D: Striped fibrosis with arteriolar hyalinosis is calcineurin inhibitor nephrotoxicity.) Source: Ch 0328, Lithium-Associated Nephropathy"
+  },
+  {
+   "q": "A 58-year-old man who demolishes old buildings and removes lead paint presents with recurrent gout, hypertension and a creatinine of 2.0 mg/dL. Which test is preferred to assess his total body lead burden?",
+   "options": [
+    "Urinary lead after infusion of a chelating agent",
+    "A single blood lead level",
+    "Kidney biopsy",
+    "Serum uric acid level",
+    "Urine protein electrophoresis"
+   ],
+   "answer": 0,
+   "explain": "Evaluating lead burden is not as simple as a blood test; the preferred methods are urinary lead after infusion of a chelating agent or radiographic fluoroscopy of bone. (B: The chapter states that lead burden is not assessed as straightforwardly as ordering a blood test.) (C: Biopsy in chronic TIN rarely provides a specific diagnosis.) (D: Hyperuricemia is an early sign of lead nephropathy but does not measure lead burden.) (E: Protein electrophoresis is for detecting a monoclonal band.) Source: Ch 0328, Heavy Metal (Lead) Nephropathy"
+  },
+  {
+   "q": "A 60-year-old liver transplant recipient maintained on tacrolimus for 10 years has a slow, progressive decline in GFR, mild proteinuria and hypertension. Which laboratory abnormality is relatively common in this condition?",
+   "options": [
+    "Hypokalemia",
+    "Hyperkalemia",
+    "Hypercalcemia",
+    "Narrow anion gap",
+    "Peripheral eosinophilia"
+   ],
+   "answer": 1,
+   "explain": "Chronic calcineurin inhibitor nephrotoxicity causes slow irreversible GFR decline, mild proteinuria and hypertension. Hyperkalemia is relatively common, partly from tubular resistance to aldosterone. (A: Hypokalemia is the cause of hypokalemic nephropathy, not a feature of CNI toxicity.) (C: Hypercalcemia causes hypercalcemic nephropathy.) (D: A narrow anion gap is a clue to light chain cast nephropathy.) (E: Peripheral eosinophilia supports allergic AIN.) Source: Ch 0328, Calcineurin Inhibitor Nephrotoxicity"
+  },
+  {
+   "q": "A 66-year-old man with melanoma started combination immune checkpoint inhibitor therapy 10 weeks ago. He also takes omeprazole. His creatinine has risen from 0.9 to 3.4 mg/dL, and biopsy shows acute interstitial inflammation. What is the most appropriate management?",
+   "options": [
+    "Continue checkpoint inhibitors and start a loop diuretic",
+    "Permanently discontinue all cancer therapy",
+    "Corticosteroids, stop omeprazole, and hold checkpoint inhibitors until kidney function recovers",
+    "Plasmapheresis",
+    "Urinary alkalinization"
+   ],
+   "answer": 2,
+   "explain": "For severe AKI from checkpoint inhibitor AIN, treatment includes corticosteroids, discontinuation of potential inciting medications such as PPIs, and avoiding further checkpoint inhibitor doses until kidney function recovers. (A: Further checkpoint inhibitor doses should be avoided until recovery.) (B: Reinitiation of checkpoint inhibitors may be possible in some cases.) (D: Plasmapheresis is discussed only for light chain cast nephropathy, where its value is questionable.) (E: Alkalinization is discussed for uric acid disorders.) Source: Ch 0328, AIN Associated with the Use of Immune Checkpoint Inhibitors"
+  },
+  {
+   "q": "A 40-year-old man presents with features of acute interstitial nephritis that follow a protracted, relapsing course. Kidney biopsy shows a chronic infiltrate with granulomas and multinucleated giant cells. Before glucocorticoids are started, which condition should be ruled out?",
+   "options": [
+    "Sjögren's syndrome",
+    "IgG4-related disease",
+    "Lithium toxicity",
+    "Tuberculosis",
+    "BK polyomavirus infection"
+   ],
+   "answer": 3,
+   "explain": "Tuberculosis should be ruled out before starting treatment in granulomatous interstitial nephritis, because it too is a rare cause. (A: Sjögren's causes lymphocytic TIN, not a granulomatous lesion.) (B: IgG4-related disease shows a dense IgG4-positive plasma cell infiltrate.) (C: Lithium nephropathy shows fibrosis with a sparse infiltrate and microcysts.) (E: BK polyomavirus is a cause of infection-associated AIN in transplant recipients; the chapter names TB as the granulomatous cause to exclude.) Source: Ch 0328, Granulomatous Interstitial Nephritis"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0329-thrombotic-renovascular-disorders",
+ "name": "Thrombotic Renovascular Disorders (Harrison Ch 329)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 329: Thrombotic Renovascular Disorders.",
+ "chapter": "Nephrology",
+ "flashcards": [
+  {
+   "front": "Thrombotic microangiopathy (TMA) — definition?",
+   "back": "Endothelial injury in terminal arterioles/capillaries with platelet and hyaline thrombi; usually with MAHA (thrombocytopenia + schistocytes), but not always"
+  },
+  {
+   "front": "Late renal sequela after recovery from acute TMA?",
+   "back": "Secondary focal segmental glomerulosclerosis"
+  },
+  {
+   "front": "Most common HUS variant?",
+   "back": "Shiga toxin–producing E. coli (STEC, D+, EHEC) HUS — mostly children <5 y"
+  },
+  {
+   "front": "STEC HUS — typical prodrome?",
+   "back": "Diarrhea (often bloody) within 1 week before MAHA in >80%; abdominal pain, cramping, vomiting; fever typically absent"
+  },
+  {
+   "front": "Organisms producing Shiga toxins?",
+   "back": "Certain E. coli strains (O157:H7 most common in US/Europe) and Shigella dysenteriae"
+  },
+  {
+   "front": "Shiga toxin receptor in the kidney?",
+   "back": "Globotriaosylceramide (Gb3), richly expressed on renal microvasculature"
+  },
+  {
+   "front": "STEC HUS — treatment?",
+   "back": "Supportive care; plasma exchange not effective"
+  },
+  {
+   "front": "STEC infection in children — which drugs increase HUS incidence?",
+   "back": "Antimotility agents and antibiotics"
+  },
+  {
+   "front": "Pneumococcal HUS — mechanism?",
+   "back": "S. pneumoniae neuraminidase exposes the Thomsen-Friedenreich antigen; preformed IgM binds → severe MAHA"
+  },
+  {
+   "front": "Pneumococcal (neuraminidase) HUS — treatment and what to avoid?",
+   "back": "Antibiotics + washed red cells (± plasmapheresis); avoid plasma and whole blood (contain IgM, worsen MAHA)"
+  },
+  {
+   "front": "Atypical HUS — mechanism and complement pattern?",
+   "back": "Complement (alternative pathway) dysregulation, congenital or acquired; low C3, normal C4"
+  },
+  {
+   "front": "Most common defect in atypical HUS?",
+   "back": "Factor H deficiency (often C-terminal missense mutations impairing C3b binding)"
+  },
+  {
+   "front": "DEAP HUS?",
+   "back": "Autoimmune aHUS: autoantibody to factor H, often with an 84-kb CFHR1/CFHR3 deletion; severe renal injury, often ESRD"
+  },
+  {
+   "front": "Atypical HUS — approved drugs?",
+   "back": "Anti-C5 antibodies eculizumab and ravulizumab (plasma infusion/exchange helps some types)"
+  },
+  {
+   "front": "TTP — pathophysiology?",
+   "back": "Absent/markedly reduced ADAMTS13 → ultra-large vWF multimers → microthrombi and RBC shearing"
+  },
+  {
+   "front": "Current definition of TTP?",
+   "back": "MAHA with ADAMTS13 activity <5–10%"
+  },
+  {
+   "front": "TTP pentad — how often complete?",
+   "back": "MAHA, thrombocytopenia, neurologic symptoms, fever, renal failure; full pentad in <5% of immune TTP"
+  },
+  {
+   "front": "Triggers that unmask TTP in ADAMTS13 deficiency?",
+   "back": "Inflammatory triggers: infection, surgery, pancreatitis, pregnancy"
+  },
+  {
+   "front": "Congenital TTP — name, typical late presentation, treatment?",
+   "back": "Upshaw-Schülman syndrome; may present in adulthood, especially pregnancy; plasma infusion replaces ADAMTS13"
+  },
+  {
+   "front": "Immune TTP — epidemiology?",
+   "back": "Median onset 40 y; >9× more common in Black patients; ~3× more common in women"
+  },
+  {
+   "front": "Immune TTP — mortality untreated vs treated?",
+   "back": ">90% untreated; ~20% die in the first month despite modern therapy"
+  },
+  {
+   "front": "Immune TTP (and DEAP HUS) — first-line treatment?",
+   "back": "Plasma exchange (removes antibody, replaces ADAMTS13) + prednisone; rituximab for refractory cases"
+  },
+  {
+   "front": "Caplacizumab?",
+   "back": "Anti-vWF (A1 domain) antibody fragment blocking platelet binding; approved for iTTP with plasma exchange + immunosuppression"
+  },
+  {
+   "front": "Drugs causing dose-dependent (endothelial) TMA?",
+   "back": "Proteasome inhibitors (bortezomib, carfilzomib), mitomycin C, gemcitabine; cyclosporine, tacrolimus, sirolimus, interferon"
+  },
+  {
+   "front": "Quinine-associated TMA — features?",
+   "back": "Antibody-mediated, can follow a single dose after prior exposure; antibodies to platelets/cells but not ADAMTS13; more common in women"
+  },
+  {
+   "front": "Drug-induced endothelial TMA — treatment?",
+   "back": "Stop the drug (no response to plasma exchange); C5 inhibitor trial if refractory"
+  },
+  {
+   "front": "HSCT-associated TMA — key facts?",
+   "back": "~8% after allogeneic HSCT, usually within 100 days; 75% mortality at 3 months; ADAMTS13 usually >10%; plasma exchange helps <25%"
+  },
+  {
+   "front": "HSCT-associated TMA — management?",
+   "back": "Stop calcineurin inhibitors; treat infection or sinusoidal obstruction syndrome; eculizumab reported"
+  },
+  {
+   "front": "Cancer-associated TMA — treatment?",
+   "back": "Treat the malignancy; no role for plasma exchange, steroids or immunosuppression"
+  },
+  {
+   "front": "HIV-related TMA — diagnosis and treatment?",
+   "back": "Advanced AIDS/low CD4; ADAMTS13 normal; renal biopsy needed for diagnosis; effective antiviral therapy"
+  },
+  {
+   "front": "Scleroderma renal crisis — presentation?",
+   "back": "AKI, abrupt hypertension, normal urine sediment; MAHA in >half; coagulopathy rare"
+  },
+  {
+   "front": "Scleroderma renal crisis — frequency in diffuse vs limited SSc?",
+   "back": "12% diffuse vs 2% limited"
+  },
+  {
+   "front": "Scleroderma renal crisis — antibody risk markers?",
+   "back": "Anti-RNA polymerase I/III, speckled ANA; anti-U3-RNP in young patients; anticentromere is a negative predictor"
+  },
+  {
+   "front": "Scleroderma renal crisis — first-line therapy and BP target?",
+   "back": "ACE inhibitor; lower SBP by 20 and DBP by 10 mmHg every 24 h until normal"
+  },
+  {
+   "front": "Scleroderma renal crisis — role of ARBs?",
+   "back": "Less effective at preventing renal failure; only if ACE inhibitor–intolerant"
+  },
+  {
+   "front": "Scleroderma renal crisis on dialysis — ACE inhibitor and transplant timing?",
+   "back": "Continue ACE inhibitor (higher renal recovery, ~50% at median 1 y); delay transplant 2 years"
+  },
+  {
+   "front": "Antiphospholipid syndrome — highest-risk antibody profile?",
+   "back": "Triple positive: lupus anticoagulant + anticardiolipin + anti-β2GPI"
+  },
+  {
+   "front": "APLS — kidney biopsy vs blood findings?",
+   "back": "TMA common on biopsy, but MAHA and platelet consumption usually absent"
+  },
+  {
+   "front": "APLS — anticoagulant of choice?",
+   "back": "Lifelong warfarin, INR 2–3; DOACs never after arterial thrombosis (add antiplatelet for arterial events)"
+  },
+  {
+   "front": "Catastrophic APLS — treatment?",
+   "back": "Anticoagulation + glucocorticoids + plasma exchange and/or IVIG; rituximab/eculizumab if refractory"
+  },
+  {
+   "front": "HELLP syndrome — epidemiology and timing?",
+   "back": "0.2–0.9% of pregnancies, 10–20% of severe preeclampsia; mostly 3rd trimester, 30% postpartum, ~20% without preeclampsia"
+  },
+  {
+   "front": "HELLP — organ that defines it and its feared complication?",
+   "back": "Liver: subcapsular hematoma with spontaneous rupture"
+  },
+  {
+   "front": "HELLP vs TTP — distinguishing labs?",
+   "back": "ADAMTS13 only mildly reduced (30–60%, not <10%); antithrombin III decreased and D-dimer elevated in HELLP, not TTP"
+  },
+  {
+   "front": "HELLP — management?",
+   "back": "Delivery (key), magnesium sulfate, treat hypertension; plasma exchange no benefit unless TTP not yet excluded"
+  },
+  {
+   "front": "POEMS syndrome — mandatory criteria and other major criteria?",
+   "back": "Polyneuropathy + monoclonal gammopathy (lambda >95%); plus elevated VEGF, Castleman disease or sclerotic bone lesions"
+  },
+  {
+   "front": "Sickle cell nephropathy — medullary sequelae?",
+   "back": "Vasa recta occlusion → hyposthenuria, hematuria, papillary necrosis (also in sickle trait)"
+  },
+  {
+   "front": "Why are NSAIDs particularly harmful in sickle cell disease?",
+   "back": "Renal blood flow/GFR depend on prostaglandins"
+  },
+  {
+   "front": "Sickle cell nephropathy — screening and proteinuria significance?",
+   "back": "BP, urine albumin-to-creatinine ratio, metabolic panel; nephrotic-range proteinuria predicts progression (ACE inhibitors reduce proteinuria)"
+  },
+  {
+   "front": "Renal vein thrombosis — presentation and side?",
+   "back": "Flank pain, hematuria, rapid GFR decline, proteinuria (or silent); left more common; two-thirds bilateral"
+  },
+  {
+   "front": "Renal vein thrombosis — classic nephrotic association, imaging, treatment?",
+   "back": "Membranous nephropathy; CTA ~100% sensitive (Doppler US screen); anticoagulation + treat cause"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 3-year-old boy develops pallor and decreased urine output 5 days after the onset of bloody diarrhea. He is afebrile. Labs show hemoglobin 7.8 g/dL, platelets 42,000/µL, schistocytes on the smear and a creatinine of 2.6 mg/dL. Stool testing detects Shiga toxin. What is the most appropriate management?",
+   "options": [
+    "Daily plasma exchange",
+    "Antibiotic therapy to eradicate the organism",
+    "Supportive care",
+    "Eculizumab",
+    "Loperamide to control the diarrhea"
+   ],
+   "answer": 2,
+   "explain": "STEC HUS is treated with supportive measures; plasma exchange has not been found effective. (A: Plasma exchange has not been found effective in STEC HUS.) (B: Antibiotics increase the incidence of HUS among children.) (D: Eculizumab and ravulizumab are approved for atypical (complement-mediated) HUS, not STEC HUS.) (E: Antimotility agents increase the incidence of HUS among children.) Source: Ch 0329, Treatment: Hemolytic-Uremic Syndrome/Thrombotic Thrombocytopenic Purpura"
+  },
+  {
+   "q": "A 38-year-old woman presents with confusion, petechiae, hemoglobin 8.1 g/dL, platelets 11,000/µL and schistocytes. ADAMTS13 activity is <5%, and an inhibitory anti-ADAMTS13 antibody is detected. What is the most appropriate initial treatment?",
+   "options": [
+    "Plasma exchange with fresh-frozen plasma plus prednisone",
+    "Eculizumab",
+    "Plasma infusion alone",
+    "Evaluation for and treatment of an underlying malignancy",
+    "Washed red cells and antibiotics"
+   ],
+   "answer": 0,
+   "explain": "Immune TTP responds to plasma exchange plus prednisone. Plasma exchange removes the autoantibody and replaces ADAMTS13. (B: Anti-C5 antibodies are approved for atypical HUS.) (C: Plasma infusion alone is usually sufficient in congenital TTP, where there is no autoantibody to remove.) (D: Treating the malignancy is the management of cancer-associated TMA.) (E: Washed red cells and antibiotics are for neuraminidase-associated (pneumococcal) HUS.) Source: Ch 0329, Treatment: Hemolytic-Uremic Syndrome/Thrombotic Thrombocytopenic Purpura"
+  },
+  {
+   "q": "A 2-year-old girl with pneumococcal pneumonia develops severe microangiopathic hemolytic anemia and acute kidney injury. Her hemoglobin is 6.2 g/dL. Which transfusion approach is appropriate?",
+   "options": [
+    "Whole-blood transfusion",
+    "Fresh-frozen plasma infusion to replace consumed factors",
+    "Eculizumab with packed red cells",
+    "Washed red cells, avoiding plasma and whole blood",
+    "Caplacizumab with platelet support"
+   ],
+   "answer": 3,
+   "explain": "In neuraminidase-associated HUS, give antibiotics and washed red cells. Plasma and whole blood contain IgM, which may worsen MAHA. (A: Whole blood contains IgM, which may exacerbate MAHA.) (B: Plasma contains IgM and should be avoided.) (C: Anti-C5 therapy is approved for atypical HUS, not pneumococcal HUS.) (E: Caplacizumab is approved for immune TTP.) Source: Ch 0329, Hemolytic-Uremic Syndrome"
+  },
+  {
+   "q": "A 29-year-old man has microangiopathic hemolytic anemia, thrombocytopenia and acute kidney injury without preceding diarrhea. His brother had a similar illness. ADAMTS13 activity is 68%. Serum C3 is low and C4 is normal. Which therapy is approved for his condition?",
+   "options": [
+    "Caplacizumab",
+    "Eculizumab",
+    "Supportive care only, as for STEC HUS",
+    "Washed red cells and antibiotics",
+    "Discontinuation of calcineurin inhibitors"
+   ],
+   "answer": 1,
+   "explain": "Familial HUS with low C3, normal C4 and preserved ADAMTS13 suggests complement-mediated (atypical) HUS. The anti-C5 antibodies eculizumab and ravulizumab are approved for aHUS. (A: Caplacizumab is approved for immune TTP, defined by ADAMTS13 activity <5–10%.) (C: Supportive care alone is the treatment of STEC HUS, which follows diarrhea.) (D: Washed red cells and antibiotics are for pneumococcal HUS.) (E: Stopping calcineurin inhibitors is the management of HSCT-associated TMA.) Source: Ch 0329, Treatment: Hemolytic-Uremic Syndrome/Thrombotic Thrombocytopenic Purpura"
+  },
+  {
+   "q": "A 66-year-old man receiving gemcitabine for pancreatic cancer develops rising creatinine, hemolysis with schistocytes and thrombocytopenia. ADAMTS13 activity is 55%, and there is no evidence of cancer progression. What is the most appropriate first step?",
+   "options": [
+    "Plasma exchange",
+    "Plasma exchange plus prednisone",
+    "Caplacizumab",
+    "Plasma infusion",
+    "Discontinuation of gemcitabine"
+   ],
+   "answer": 4,
+   "explain": "Gemcitabine causes dose-dependent endothelial (toxic) TMA. It typically does not respond to plasma exchange and is treated by stopping the drug, with a C5 inhibitor trial if refractory. (A: Drug-induced endothelial TMA typically does not respond to plasma exchange.) (B: Plasma exchange plus prednisone treats immune TTP and DEAP HUS.) (C: Caplacizumab is approved for immune TTP.) (D: Plasma infusion replaces ADAMTS13 in congenital TTP; ADAMTS13 is not deficient here.) Source: Ch 0329, Drug-induced TMA"
+  },
+  {
+   "q": "A 24-year-old woman at 26 weeks of gestation, in her first pregnancy, develops microangiopathic hemolytic anemia and a platelet count of 18,000/µL. Blood pressure and liver enzymes are normal. ADAMTS13 activity is <5%, and no anti-ADAMTS13 antibody is detected. Her mother recalls that she had unexplained low platelets as a newborn. Which diagnosis is most likely?",
+   "options": [
+    "Congenital TTP (Upshaw-Schülman syndrome)",
+    "HELLP syndrome",
+    "STEC hemolytic-uremic syndrome",
+    "DEAP hemolytic-uremic syndrome",
+    "HIV-related thrombotic microangiopathy"
+   ],
+   "answer": 0,
+   "explain": "Congenital TTP (Upshaw-Schülman syndrome) is congenital ADAMTS13 deficiency. It can start in the first weeks of life or present in adulthood, especially during pregnancy. (B: In HELLP, ADAMTS13 is reduced by 30–60% but not to TTP levels (<10%), and liver enzymes are elevated.) (C: STEC HUS follows diarrhea, often bloody.) (D: DEAP HUS is caused by an autoantibody to factor H, not ADAMTS13 deficiency.) (E: ADAMTS13 activity is not reduced in HIV-related TMA.) Source: Ch 0329, Thrombotic Thrombocytopenic Purpura"
+  },
+  {
+   "q": "Sixty days after an HLA-mismatched allogeneic stem cell transplant, a 52-year-old woman on tacrolimus develops >4% schistocytes, a sudden rise in LDH, falling haptoglobin and worsening creatinine. ADAMTS13 activity is 40%. There is no infection. What is the most appropriate next step?",
+   "options": [
+    "Plasma exchange plus prednisone",
+    "Caplacizumab",
+    "Discontinuation of the calcineurin inhibitor",
+    "Plasma infusion",
+    "Rituximab"
+   ],
+   "answer": 2,
+   "explain": "In HSCT-associated TMA, calcineurin inhibitors should be discontinued, and infections or sinusoidal obstruction syndrome treated. (A: Most patients have >10% ADAMTS13 activity, and plasma exchange is beneficial in <25%.) (B: Caplacizumab is approved for immune TTP.) (D: Plasma infusion replaces ADAMTS13 in congenital TTP.) (E: Rituximab is used in refractory immune TTP.) Source: Ch 0329, Hematopoietic Stem Cell Transplantation–Associated Thrombotic Microangiopathy"
+  },
+  {
+   "q": "A 47-year-old woman with diffuse systemic sclerosis presents with headache and a blood pressure of 196/112 mmHg. Creatinine has risen from 0.8 to 2.4 mg/dL. Urine sediment is bland, and the smear shows schistocytes. What is the most appropriate treatment?",
+   "options": [
+    "An angiotensin II receptor blocker as first-line therapy",
+    "IV antihypertensive therapy to normalize the blood pressure within hours",
+    "Renal biopsy before starting antihypertensive therapy",
+    "An ACE inhibitor, lowering BP by about 20/10 mmHg every 24 hours",
+    "IV iloprost as first-line therapy"
+   ],
+   "answer": 3,
+   "explain": "ACE inhibition is first-line for scleroderma renal crisis. The goal is to lower systolic and diastolic BP by 20 and 10 mmHg every 24 h until BP is normal. (A: ARBs are less effective at preventing renal failure and are used only with ACE inhibitor intolerance.) (B: The goal is a gradual reduction of 20/10 mmHg every 24 h.) (C: Biopsy is recommended for atypical renal involvement, especially when hypertension is absent.) (E: IV iloprost has been used in Europe, but ACE inhibition is first-line.) Source: Ch 0329, Progressive Systemic Sclerosis (Scleroderma)"
+  },
+  {
+   "q": "A 55-year-old man with scleroderma renal crisis has required hemodialysis for 3 weeks despite ACE inhibitor therapy. He asks about the plan for his medications and for a kidney transplant. Which approach is recommended?",
+   "options": [
+    "Stop the ACE inhibitor, since he is now on dialysis",
+    "Continue the ACE inhibitor and defer transplantation for 2 years",
+    "List him for kidney transplantation now",
+    "Switch the ACE inhibitor to an angiotensin II receptor blocker",
+    "Start bosentan as standard therapy"
+   ],
+   "answer": 1,
+   "explain": "ACE inhibitors are continued after dialysis starts, because patients on them have higher renal recovery. Transplant is not recommended for 2 years, since recovery may be delayed. (A: ACE inhibitors are continued even after starting dialysis.) (C: Transplantation is deferred for 2 years after dialysis starts.) (D: ARBs are less effective and are reserved for ACE inhibitor intolerance.) (E: Bosentan has only been investigated in this disease.) Source: Ch 0329, Progressive Systemic Sclerosis (Scleroderma)"
+  },
+  {
+   "q": "A 41-year-old woman is newly diagnosed with diffuse systemic sclerosis. Her rheumatologist orders an antibody panel to estimate her risk of scleroderma renal crisis. Which antibody is associated with an increased risk?",
+   "options": [
+    "Anti–RNA polymerase III",
+    "Anticentromere antibody",
+    "Anti-ADAMTS13 antibody",
+    "Anti–factor H antibody",
+    "Lupus anticoagulant"
+   ],
+   "answer": 0,
+   "explain": "Scleroderma renal crisis is associated with antibodies to RNA polymerases I and III and a speckled ANA. (B: Anticentromere antibody is a negative predictor of scleroderma renal crisis.) (C: Anti-ADAMTS13 antibody defines immune TTP.) (D: Anti–factor H antibody defines DEAP HUS.) (E: Lupus anticoagulant is an antiphospholipid antibody.) Source: Ch 0329, Progressive Systemic Sclerosis (Scleroderma)"
+  },
+  {
+   "q": "A 39-year-old woman has an ischemic stroke. She is positive for lupus anticoagulant, anticardiolipin and anti-β2 glycoprotein I antibodies on repeat testing. What is the most appropriate long-term antithrombotic therapy?",
+   "options": [
+    "A direct oral anticoagulant",
+    "Warfarin (INR 2–3) for 6 months",
+    "Lifelong warfarin (INR 2–3), often with added antiplatelet therapy",
+    "Antiplatelet therapy alone",
+    "Plasma exchange and IV immunoglobulin"
+   ],
+   "answer": 2,
+   "explain": "APLS requires lifelong anticoagulation, with warfarin (INR 2–3) preferred. Antiplatelet therapy is often added after arterial events, and triple positivity carries the highest thrombosis risk. (A: DOACs should never be used in patients with arterial thrombotic events.) (B: Anticoagulation in APLS is lifelong.) (D: Treatment of APLS is anticoagulation; antiplatelet therapy is an addition to warfarin.) (E: Plasma exchange and IVIG are part of catastrophic APLS management.) Source: Ch 0329, Antiphospholipid Syndrome"
+  },
+  {
+   "q": "A 31-year-old woman at 34 weeks of gestation with preeclampsia develops hemolysis, an AST of 410 U/L and platelets of 62,000/µL. Which additional finding best supports HELLP syndrome rather than TTP?",
+   "options": [
+    "ADAMTS13 activity <10%",
+    "Normal D-dimer",
+    "Normal antithrombin III",
+    "Elevated D-dimer with decreased antithrombin III",
+    "A documented episode of MAHA before pregnancy"
+   ],
+   "answer": 3,
+   "explain": "Antithrombin III is decreased and D-dimer elevated in HELLP syndrome but not in TTP. (A: ADAMTS13 <10% is the TTP range; in HELLP it is reduced only by 30–60%.) (B: A normal D-dimer fits TTP; it is elevated in HELLP.) (C: Antithrombin III is decreased in HELLP, not in TTP.) (E: A history of MAHA before pregnancy points toward a primary MAHA such as TTP or aHUS.) Source: Ch 0329, HELLP Syndrome"
+  },
+  {
+   "q": "A 28-year-old woman at 33 weeks of gestation has HELLP syndrome with severe hypertension, worsening thrombocytopenia and right upper quadrant pain. TTP has been excluded. What is the key component of management?",
+   "options": [
+    "Daily plasma exchange",
+    "Delivery, with magnesium sulfate and blood pressure control",
+    "Eculizumab",
+    "Expectant management until 37 weeks",
+    "Caplacizumab"
+   ],
+   "answer": 1,
+   "explain": "Delivery is the key component of HELLP treatment, with magnesium sulfate for seizure prophylaxis and treatment of hypertension. Serious maternal complications call for prompt delivery. (A: Plasma exchange has no benefit in HELLP once TTP is excluded.) (C: Eculizumab has been reported only in a small number of cases, with indications undetermined.) (D: Prompt delivery is recommended when there are serious maternal or fetal complications.) (E: Caplacizumab is approved for immune TTP.) Source: Ch 0329, HELLP Syndrome"
+  },
+  {
+   "q": "A 46-year-old man with nephrotic syndrome from membranous nephropathy develops left flank pain, gross hematuria and a rapid rise in creatinine. CT angiography confirms renal vein thrombosis. He has no bleeding risk factors. What is the most appropriate treatment?",
+   "options": [
+    "Nephrectomy",
+    "Suprarenal inferior vena cava filter",
+    "Endovascular thrombolysis as first-line therapy",
+    "Serial Doppler ultrasonography without treatment",
+    "Anticoagulation plus treatment of the underlying nephrotic syndrome"
+   ],
+   "answer": 4,
+   "explain": "Treatment of renal vein thrombosis is anticoagulation plus therapy for the underlying cause, here nephrotic syndrome from membranous nephropathy. (A: Nephrectomy is reserved for life-threatening complications.) (B: Suprarenal IVC filters are considered only when anticoagulation cannot be given.) (C: Endovascular thrombolysis may be considered in severe cases.) (D: Doppler ultrasonography is a diagnostic screening test, not a substitute for anticoagulation.) Source: Ch 0329, Renal Vein Thrombosis"
+  }
+ ]
+},
+{
  "id": "harrison-ch0330-nephrolithiasis",
  "name": "Nephrolithiasis (Harrison Ch 330)",
  "blurb": "Step 2 CK review of Harrison's 22e Chapter 330: Nephrolithiasis.",
@@ -74259,6 +75771,380 @@ const HARRISON_TOPICS = [
    ],
    "answer": 4,
    "explain": "Potassium citrate (or bicarbonate) raises urine citrate. Sodium salts are avoided because sodium raises urine calcium. (A: Sodium raises urine calcium.) (B: Wrong agent.) (C: Wrong agent.) (D: Raises oxalate.) Source: Ch 0330, Calcium Oxalate"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0331-urinary-tract-obstruction",
+ "name": "Urinary Tract Obstruction (Harrison Ch 331)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 331: Urinary Tract Obstruction.",
+ "chapter": "Nephrology",
+ "flashcards": [
+  {
+   "front": "Level of obstruction causing unilateral vs bilateral hydronephrosis?",
+   "back": "Above the bladder → unilateral hydroureter/hydronephrosis; at or below the bladder → bilateral"
+  },
+  {
+   "front": "Common normal narrowing sites where obstruction occurs?",
+   "back": "Ureteropelvic junction, ureterovesical junction, bladder neck, urethral meatus"
+  },
+  {
+   "front": "Most common cause of bilateral hydronephrosis in boys?",
+   "back": "Posterior urethral valves"
+  },
+  {
+   "front": "Most common congenital cause of UTO in children?",
+   "back": "Abnormal insertion of the ureter into the bladder (also UPJ narrowing)"
+  },
+  {
+   "front": "Natural history of vesicoureteral reflux without UTI or bladder neck obstruction?",
+   "back": "Often resolves with age"
+  },
+  {
+   "front": "Indications for ureteral reinsertion in vesicoureteral reflux?",
+   "back": "Severe reflux unlikely to resolve, deteriorating renal function, or recurrent UTIs despite chronic antimicrobial therapy"
+  },
+  {
+   "front": "Complications of severe vesicoureteral reflux in childhood?",
+   "back": "Prenatal hydronephrosis, recurrent UTIs, hypertension, renal scarring"
+  },
+  {
+   "front": "Predominant causes of UTO in adults?",
+   "back": "Pelvic tumors, calculi, urethral stricture"
+  },
+  {
+   "front": "Lymphoma type particularly linked to ureteral obstruction?",
+   "back": "Follicular lymphoma"
+  },
+  {
+   "front": "Obstetric clue to fetal lower urinary tract obstruction (LUTO)?",
+   "back": "Oligohydramnios or anhydramnios (amniotic fluid comes from fetal urine)"
+  },
+  {
+   "front": "Consequence of untreated fetal LUTO; treatment that improved survival?",
+   "back": "Pulmonary hypoplasia and death in infancy (kidney failure later); vesicoamniotic shunting"
+  },
+  {
+   "front": "Drug classes causing urinary retention?",
+   "back": "α-Adrenergic agents, anticholinergics, opiates"
+  },
+  {
+   "front": "Retention with sudden fecal incontinence, severe low back pain and saddle anesthesia?",
+   "back": "Possible cauda equina syndrome — emergency evaluation"
+  },
+  {
+   "front": "Why does hydronephrosis occur in pregnancy, and which side?",
+   "back": "Progesterone relaxes renal pelvic smooth muscle + uterine compression of the ureter; more often right"
+  },
+  {
+   "front": "Bedside tests for lower tract obstruction?",
+   "back": "Urinary flow measurement and postvoid residual (bladder volume by bedside ultrasound)"
+  },
+  {
+   "front": "What determines the severity of obstructive flank pain?",
+   "back": "Rate of distention, more than degree"
+  },
+  {
+   "front": "Flank pain that occurs only with micturition?",
+   "back": "Pathognomonic of vesicoureteral reflux"
+  },
+  {
+   "front": "Acute renal failure with anuria — which obstruction to suspect?",
+   "back": "Complete bilateral obstruction"
+  },
+  {
+   "front": "Settings in which obstruction causes azotemia?",
+   "back": "Bladder outlet obstruction, bilateral pelvic/ureteric obstruction, or unilateral obstruction of a solitary functioning kidney"
+  },
+  {
+   "front": "Acute partial bilateral UTO mimics which condition?",
+   "back": "Prerenal azotemia (high BUN:creatinine, concentrated urine, Na retention)"
+  },
+  {
+   "front": "Urine output pattern in prolonged partial UTO?",
+   "back": "Polyuria and nocturia (loss of medullary hypertonicity, impaired concentrating ability)"
+  },
+  {
+   "front": "Type of diabetes insipidus in UTO?",
+   "back": "Acquired nephrogenic DI — aquaporin-2 dysregulation; does not respond to vasopressin"
+  },
+  {
+   "front": "Azotemic patient with wide fluctuations in urine output?",
+   "back": "Suspect intermittent or partial UTO"
+  },
+  {
+   "front": "Acid-base and electrolyte syndrome of partial bilateral UTO?",
+   "back": "Acquired distal RTA with hyperkalemia and renal salt wasting (hyperkalemic hyperchloremic acidosis)"
+  },
+  {
+   "front": "Azotemia + hyperkalemia + metabolic acidosis?",
+   "back": "Consider urinary tract obstruction"
+  },
+  {
+   "front": "Stones from urea-splitting bacteria in obstructed urine?",
+   "back": "Struvite (magnesium ammonium phosphate), may be staghorn"
+  },
+  {
+   "front": "Cause of hypertension in acute unilateral vs chronic bilateral UTO?",
+   "back": "Unilateral: renin release from the involved kidney; chronic bilateral: CKD with extracellular volume expansion"
+  },
+  {
+   "front": "Infrequent hematologic complication of obstructive uropathy?",
+   "back": "Erythrocytosis (increased erythropoietin)"
+  },
+  {
+   "front": "Urine sediment in obstruction with marked azotemia?",
+   "back": "Often normal (may show hematuria, pyuria, bacteriuria)"
+  },
+  {
+   "front": "First step for suspected UTO in unexplained renal failure (Fig. 331-1)?",
+   "back": "Insert a bladder catheter; diuresis = obstruction below the bladder neck → urologic evaluation"
+  },
+  {
+   "front": "Ultrasound sensitivity/specificity for hydronephrosis; false positives?",
+   "back": "~90%; false positives with diuresis, renal cysts, extrarenal pelvis"
+  },
+  {
+   "front": "When may ultrasound miss hydronephrosis despite obstruction?",
+   "back": "Obstruction <48 h, volume contraction, staghorn calculi, retroperitoneal fibrosis, infiltrative renal disease"
+  },
+  {
+   "front": "Test of choice for acute flank pain?",
+   "back": "Noncontrast CT (Hounsfield units also separate calcium from uric acid stones)"
+  },
+  {
+   "front": "Imaging that gives differential renal function?",
+   "back": "Radionuclide scan — helps choose which kidney to decompress in bilateral obstruction"
+  },
+  {
+   "front": "Urography approaches without contrast-AKI risk?",
+   "back": "Retrograde (cystoscopic ureteral catheter, usually tried first) or antegrade (percutaneous; immediate decompression)"
+  },
+  {
+   "front": "Best test for vesicoureteral reflux and bladder neck/urethral obstruction?",
+   "back": "Voiding cystourethrography"
+  },
+  {
+   "front": "Management of UTO complicated by infection?",
+   "back": "Immediate relief of obstruction (nephrostomy, ureteral/urethral/suprapubic catheter); prolonged antibiotics may be needed"
+  },
+  {
+   "front": "Timing of surgery for obstruction without infection?",
+   "back": "Often delayed until acid-base, fluid and electrolyte status restored"
+  },
+  {
+   "front": "Indications for elective relief of obstruction?",
+   "back": "Urinary retention, recurrent UTIs, persistent pain, progressive loss of renal function"
+  },
+  {
+   "front": "Renal colic drug therapy per Harrison?",
+   "back": "Anti-inflammatory medication (edema contributes) ± α-blockers; NSAIDs carry renal risk, opiates risky in renal impairment"
+  },
+  {
+   "front": "Risk of α-blockers before cataract surgery?",
+   "back": "Intraoperative floppy iris syndrome"
+  },
+  {
+   "front": "Treatment of functional obstruction from neurogenic bladder?",
+   "back": "Frequent voiding plus cholinergic drugs"
+  },
+  {
+   "front": "Recovery after complete obstruction by duration?",
+   "back": "Partial GFR return after 1–2 weeks; recovery unlikely after 8 weeks"
+  },
+  {
+   "front": "Complete obstruction with infection — how fast can the kidney be lost?",
+   "back": "Within days"
+  },
+  {
+   "front": "Postobstructive diuresis follows relief of what?",
+   "back": "Bilateral (not unilateral) complete obstruction"
+  },
+  {
+   "front": "Mechanisms of postobstructive diuresis?",
+   "back": "Correction of volume expansion, natriuretic factors, depressed tubular reabsorption, urea osmotic diuresis"
+  },
+  {
+   "front": "Urine sign of electrolyte-free water excretion?",
+   "back": "Urine [Na+] + [K+] < serum [Na+]"
+  },
+  {
+   "front": "Fluid strategy to avoid sustaining postobstructive diuresis?",
+   "back": "Replace IV fluids in amounts less than urinary losses (more aggressive if hypovolemic, hypotensive or electrolyte disturbance)"
+  },
+  {
+   "front": "Typical IV fluid for postobstructive diuresis; electrolyte risk?",
+   "back": "Often 0.45% saline; free-water loss with urea → hypernatremia"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 74-year-old man with known prostatic enlargement presents with acute kidney injury and has passed no urine for 18 hours. The cause of his renal failure is otherwise unexplained. What is the first step in evaluating him for urinary tract obstruction?",
+   "options": [
+    "Insert a bladder catheter",
+    "Noncontrast CT of the abdomen and pelvis",
+    "Magnetic resonance urography",
+    "Intravenous urogram",
+    "Radionuclide renal scan"
+   ],
+   "answer": 0,
+   "explain": "In unexplained renal failure with suspected UTO, a bladder catheter is inserted first (Fig. 331-1). Diuresis indicates obstruction below the bladder neck and leads to urologic evaluation; no diuresis leads to ultrasound. (B: CT follows ultrasound to identify the site and etiology of obstruction.) (C: MR urography is not superior to CT, and some gadolinium agents are risky in renal insufficiency.) (D: Newer imaging has replaced the once standard intravenous urogram.) (E: Radionuclide scans give less anatomic detail; they are used for differential renal function.) Source: Ch 0331, Diagnosis"
+  },
+  {
+   "q": "A newborn boy has bilateral hydronephrosis and a distended bladder on ultrasound. What is the most likely cause?",
+   "options": [
+    "Ureteropelvic junction narrowing",
+    "Posterior urethral valves",
+    "Retrocaval ureter",
+    "Vesicoureteral reflux that will resolve with age",
+    "Retroperitoneal fibrosis"
+   ],
+   "answer": 1,
+   "explain": "Posterior urethral valves are the most common cause of bilateral hydronephrosis in boys. (A: UPJ narrowing lies above the bladder, so it causes unilateral hydronephrosis.) (C: A retrocaval ureter is a ureteral lesion above the bladder, giving unilateral involvement.) (D: Reflux without infection or outlet obstruction often resolves with age; it is not the most common cause of bilateral hydronephrosis in boys.) (E: Retroperitoneal fibrosis is an acquired extrinsic ureteral cause, not a congenital one.) Source: Ch 0331, Etiology"
+  },
+  {
+   "q": "A 45-year-old woman has had 12 hours of excruciating left flank pain radiating to the labia. Renal ultrasound shows no hydronephrosis. What is the best next imaging study?",
+   "options": [
+    "No further imaging, because ultrasound excludes obstruction",
+    "Magnetic resonance urography",
+    "Noncontrast CT",
+    "Intravenous urogram",
+    "Radionuclide renal scan"
+   ],
+   "answer": 2,
+   "explain": "Noncontrast CT is the test of choice for acute flank pain. Hydronephrosis may be absent on ultrasound when obstruction is <48 h old. (A: Ultrasound is only ~90% sensitive, and early obstruction (<48 h) may show no hydronephrosis.) (B: MR urography is not superior to CT.) (D: The intravenous urogram has been replaced by CT.) (E: Radionuclide scans give less anatomic detail than CT.) Source: Ch 0331, Diagnosis"
+  },
+  {
+   "q": "A 66-year-old man has had slowly progressive partial bilateral ureteral obstruction from a pelvic tumor. Which laboratory pattern is most characteristic?",
+   "options": [
+    "Hypokalemic metabolic alkalosis",
+    "Hyponatremia with maximally concentrated urine",
+    "Hypokalemic distal renal tubular acidosis",
+    "Hyperkalemic, hyperchloremic metabolic acidosis",
+    "Hypercalcemia with nephrocalcinosis"
+   ],
+   "answer": 3,
+   "explain": "Partial bilateral UTO causes acquired distal RTA, hyperkalemia and salt wasting: a hyperkalemic, hyperchloremic acidosis (Table 331-2). (A: Distal H+ secretion is impaired, causing acidosis, not alkalosis.) (B: Chronic obstruction lowers medullary osmolarity and concentrating ability.) (C: Decreased ENaC function reduces K+ secretion, so potassium rises rather than falls.) (E: The chapter does not link obstruction to hypercalcemia; nephrocalcinosis appears only as a scout-film finding.) Source: Ch 0331, Clinical Features and Pathophysiology"
+  },
+  {
+   "q": "A 70-year-old man has a urethral catheter placed for complete urinary retention with bilateral hydronephrosis. Over the next hours his urine output is 400 mL/h. He is normotensive and his serum electrolytes are normal. How should his intravenous fluids be managed?",
+   "options": [
+    "Replace every milliliter of urine output with intravenous fluid",
+    "Withhold all intravenous fluids",
+    "Give vasopressin to reduce the urine output",
+    "Give large-volume isotonic saline boluses",
+    "Replace intravenous fluids in amounts less than urinary losses"
+   ],
+   "answer": 4,
+   "explain": "Postobstructive diuresis usually abates once retained salt and water are excreted. Iatrogenic volume expansion can sustain it, so IV fluids are replaced in amounts less than urinary losses. (A: Matching all losses can cause or sustain the diuresis through iatrogenic volume expansion.) (B: Urine losses still need guided partial replacement; severe salt and water loss can cause dehydration and vascular collapse.) (C: The concentrating defect after obstruction is nephrogenic and does not respond to vasopressin.) (D: Aggressive fluid management is reserved for hypovolemia, hypotension or electrolyte disturbances, none of which he has.) Source: Ch 0331, Postobstructive Diuresis"
+  },
+  {
+   "q": "After relief of bilateral ureteral obstruction, a patient's urine sodium plus potassium concentration is 70 mmol/L, while serum sodium is 146 mmol/L. What does this finding indicate?",
+   "options": [
+    "Excretion of electrolyte-free water, risking hypernatremia",
+    "Isotonic saline diuresis that will not change serum sodium",
+    "Syndrome of inappropriate ADH secretion",
+    "Recovery of medullary concentrating ability",
+    "Ongoing complete obstruction"
+   ],
+   "answer": 0,
+   "explain": "When urine Na+ + K+ is lower than serum Na+, the urine contains electrolyte-free water. Free-water loss with urea can cause hypernatremia. (B: Hypotonic urine changes serum sodium; it is not an isotonic diuresis.) (C: ADH is suppressed after relief of obstruction, not inappropriately secreted.) (D: Hypotonic urine reflects persisting loss of concentrating ability.) (E: Copious urine flow indicates the obstruction has been relieved.) Source: Ch 0331, Postobstructive Diuresis"
+  },
+  {
+   "q": "A 9-year-old girl has recurrent urinary tract infections. She reports right flank pain that occurs only while she is urinating. What is the most likely diagnosis?",
+   "options": [
+    "Ureteropelvic junction obstruction",
+    "Vesicoureteral reflux",
+    "Obstructing ureteral calculus",
+    "Neurogenic bladder",
+    "Ureterocele"
+   ],
+   "answer": 1,
+   "explain": "Flank pain that occurs only with micturition is pathognomonic of vesicoureteral reflux. (A: Chronic UPJ narrowing may produce little or no pain.) (C: A ureteral stone causes excruciating, sometimes intermittent renal colic, not pain only during voiding.) (D: Neurogenic bladder presents with lower urinary tract symptoms such as frequency, urgency and incomplete emptying.) (E: A ureterocele is a congenital cause of obstruction without the pathognomonic voiding pain.) Source: Ch 0331, Clinical Features and Pathophysiology"
+  },
+  {
+   "q": "A 28-year-old woman in the third trimester of pregnancy has mild right hydronephrosis on ultrasound, with no infection or stone. What explains this finding?",
+   "options": [
+    "Retroperitoneal fibrosis",
+    "Vesicoureteral reflux",
+    "Progesterone relaxation of renal pelvic smooth muscle plus ureteral compression by the uterus",
+    "Accidental ureteral ligation",
+    "Congenital ureteropelvic junction narrowing"
+   ],
+   "answer": 2,
+   "explain": "Hydronephrosis in pregnancy results from progesterone relaxing renal pelvic smooth muscle and from uterine compression of the ureter, more often on the right. (A: Retroperitoneal fibrosis is a pathologic extrinsic cause, not the explanation in normal pregnancy.) (B: Reflux is mainly a childhood cause and often resolves with age.) (D: Ureteral ligation follows pelvic or colonic surgery.) (E: UPJ narrowing is a congenital malformation, not a pregnancy effect.) Source: Ch 0331, Etiology"
+  },
+  {
+   "q": "A 52-year-old woman has fever, rigors and hypotension. CT shows an obstructing left ureteral stone with hydronephrosis, and urinalysis shows pyuria and bacteriuria. Besides antibiotics, what is the most appropriate management?",
+   "options": [
+    "Antibiotics alone, with elective stone treatment once afebrile",
+    "Correct fluid and electrolyte status before any intervention",
+    "Nephrectomy",
+    "Urgent drainage by nephrostomy or ureteral catheter",
+    "α-Adrenergic blocker and observation"
+   ],
+   "answer": 3,
+   "explain": "UTO complicated by infection needs immediate relief of obstruction to prevent generalized sepsis, by nephrostomy or ureteral, urethral or suprapubic catheter. (A: Delaying relief in infected obstruction risks sepsis and progressive renal damage.) (B: Waiting to restore acid-base and fluid status applies when infection is not present.) (C: Nephrectomy is for chronic or recurrent infection in a poorly functioning obstructed kidney.) (E: α-Blockers may help renal colic but do not relieve an infected obstruction.) Source: Ch 0331, Treatment"
+  },
+  {
+   "q": "A 50-year-old man has complete unilateral ureteral obstruction from accidental ligation during colonic surgery, recognized 10 days later. There is no infection. What outcome can be expected after decompression?",
+   "options": [
+    "No recovery, since obstruction lasted longer than 7 days",
+    "Full recovery in all cases",
+    "Recovery so unlikely that nephrectomy is indicated",
+    "Decompression is not indicated without infection",
+    "Partial return of glomerular filtration rate may follow"
+   ],
+   "answer": 4,
+   "explain": "Partial return of GFR may follow relief of complete obstruction of 1–2 weeks' duration. Without definite irreversibility, every effort should be made to decompress. (A: Recovery becomes unlikely only after about 8 weeks.) (B: Recovery depends on whether irreversible renal damage has occurred.) (C: Nephrectomy is for chronic or recurrent infection in a poorly functioning kidney.) (D: Elective relief is recommended for progressive loss of renal function, and decompression should be attempted.) Source: Ch 0331, Prognosis"
+  },
+  {
+   "q": "A 63-year-old man with chronic partial urinary tract obstruction has polyuria that does not improve after vasopressin is given. What is the main mechanism?",
+   "options": [
+    "Dysregulation of aquaporin-2 water channels in the collecting duct",
+    "Deficient vasopressin secretion",
+    "Ongoing osmotic diuresis from retained urea",
+    "Increased proximal tubular sodium reabsorption",
+    "Increased medullary hypertonicity"
+   ],
+   "answer": 0,
+   "explain": "Dysregulated aquaporin-2 channels in the collecting duct cause polyuria that does not improve with vasopressin: acquired nephrogenic diabetes insipidus. (B: The defect is renal, as shown by the lack of response to vasopressin.) (C: Urea osmotic diuresis occurs after relief of obstruction, when GFR improves.) (D: Proximal tubular salt reabsorption is downregulated in UTO.) (E: Prolonged obstruction causes loss of medullary hypertonicity.) Source: Ch 0331, Clinical Features and Pathophysiology"
+  },
+  {
+   "q": "A 68-year-old man with lower urinary tract symptoms from benign prostatic hyperplasia is scheduled for cataract surgery. Which BPH drug class should his ophthalmologist be told about?",
+   "options": [
+    "5α-Reductase inhibitors",
+    "α-Adrenergic blockers",
+    "Cholinergic drugs",
+    "Anticholinergic drugs",
+    "Opiates"
+   ],
+   "answer": 1,
+   "explain": "α-Adrenergic blockers, used for BPH, carry a risk of intraoperative floppy iris syndrome during cataract surgery. (A: 5α-Reductase inhibitors treat BPH, but the floppy iris warning is tied to α-blockers.) (C: Cholinergic drugs are used for neurogenic bladder, not BPH.) (D: Anticholinergic drugs cause urinary retention; they are not BPH treatment.) (E: Opiates can cause urinary retention and are not BPH treatment.) Source: Ch 0331, Treatment"
+  },
+  {
+   "q": "A 40-year-old man develops new hypertension during acute unilateral ureteral obstruction. What is the usual mechanism?",
+   "options": [
+    "Extracellular volume expansion from chronic kidney disease",
+    "Erythrocytosis from increased erythropoietin",
+    "Increased renin release by the obstructed kidney",
+    "Increased vasodilator prostaglandins",
+    "Increased natriuretic peptide release"
+   ],
+   "answer": 2,
+   "explain": "Hypertension is frequent in acute and subacute unilateral obstruction and usually results from increased renin release by the involved kidney. (A: Volume expansion with CKD drives hypertension in chronic bilateral obstruction.) (B: Erythrocytosis is an infrequent complication, not the cause of hypertension.) (D: Vasodilator prostaglandins rise in acute obstruction; they do not raise blood pressure.) (E: Natriuretic peptides promote salt loss; they are not the cause of hypertension.) Source: Ch 0331, Clinical Features and Pathophysiology"
+  },
+  {
+   "q": "A 58-year-old woman with a partially obstructed right kidney has recurrent urinary tract infections with urea-splitting bacteria. Imaging shows a staghorn calculus. What is the most likely stone composition?",
+   "options": [
+    "Calcium oxalate",
+    "Uric acid",
+    "Calcium phosphate",
+    "Magnesium ammonium phosphate (struvite)",
+    "Blood clot"
+   ],
+   "answer": 3,
+   "explain": "Urea-splitting bacteria in obstructed urine are associated with struvite (magnesium ammonium phosphate) calculi, which may take a staghorn form. (A: Calcium oxalate stones are distinguished by CT radiodensity; the chapter does not link them to urea-splitting infection.) (B: Uric acid stones are distinguished from calcium stones by HU; they are not the infection stone.) (C: Calcium phosphate stones are not the stone linked to urea-splitting bacteria.) (E: Blood clots are an intrinsic cause of ureteral obstruction, not a calculus.) Source: Ch 0331, Clinical Features and Pathophysiology"
   }
  ]
 },
@@ -75047,6 +76933,384 @@ const HARRISON_TOPICS = [
    ],
    "answer": 3,
    "explain": "Salvage options include rifabutin triple, levofloxacin triple, or high-dose dual therapy. Consider culture and susceptibility after two failures. Don't repeat clarithromycin. (A: Resistance is likely.) (B: Doesn't eradicate.) (C: Treatment should continue.) (E: Serology can't assess persistence after treatment.) Source: Ch 0335, Therapy of H. pylori; Table 335-5"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0336-disorders-of-absorption",
+ "name": "Disorders of Absorption (Harrison Ch 336)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 336: Disorders of Absorption.",
+ "chapter": "Gastroenterology",
+ "flashcards": [
+  {
+   "front": "Three phases of nutrient processing disrupted in malabsorption?",
+   "back": "Luminal (digestive), mucosal (absorptive), postmucosal (delivery via lymphatics/portal blood)"
+  },
+  {
+   "front": "Normal 24-h stool weight/volume?",
+   "back": "<200 g or <200 mL"
+  },
+  {
+   "front": "Definition of steatorrhea?",
+   "back": "Stool fat excretion >7% of dietary fat; bulky, malodorous stools"
+  },
+  {
+   "front": "Gold standard test for steatorrhea?",
+   "back": "72-h fecal fat collection on a 100-g fat diet"
+  },
+  {
+   "front": "Malabsorptive vs secretory diarrhea with fasting?",
+   "back": "Malabsorptive diarrhea is precipitated by eating and resolves or decreases at night/fasting; secretory (e.g., enterotoxigenic E. coli) continues"
+  },
+  {
+   "front": "How are medium-chain triglycerides absorbed?",
+   "back": "Directly into portal blood, intact; no micelles or pancreatic lipolysis needed (useful in lymphatic disorders)"
+  },
+  {
+   "front": "Fat-soluble vitamins lost in steatorrhea, most common?",
+   "back": "A, E, D, K; vitamin D (very common) and K most common"
+  },
+  {
+   "front": "Lab used as the functional marker of vitamin K deficiency?",
+   "back": "Elevated PT/INR"
+  },
+  {
+   "front": "Where are bile acids reabsorbed?",
+   "back": "Only the ileum (Na-dependent transport); pool ~4 g, ~0.5 g/day lost and resynthesized"
+  },
+  {
+   "front": "Ileal disease/resection <100 cm vs >100 cm — diarrhea type?",
+   "back": "<100 cm: bile acid spillage into colon → secretory diarrhea; >100 cm: losses exceed hepatic synthesis → bile acid deficiency and fat malabsorption"
+  },
+  {
+   "front": "Bile acid diarrhea vs fatty acid diarrhea — treatment response?",
+   "back": "Bile acid (limited ileal disease): responds to cholestyramine, not low-fat diet. Fatty acid (extensive): responds to low-fat diet, not cholestyramine; steatorrhea >20 g"
+  },
+  {
+   "front": "Primary bile acid diarrhea — mechanism and treatment?",
+   "back": "Subset of IBS-D/functional diarrhea; reduced ileal FGF19 → ↑ hepatic bile acid synthesis → colonic spillage; bile acid sequestrants"
+  },
+  {
+   "front": "Conditions predisposing to small-intestinal bacterial overgrowth?",
+   "back": "Scleroderma, pseudo-obstruction, blind loops (Roux-en-Y, Billroth II), strictures/Crohn's, jejunal diverticulosis, ileocecal valve resection, PPI hypochlorhydria"
+  },
+  {
+   "front": "How does SIBO cause steatorrhea?",
+   "back": "Bacterial deconjugation of bile acids → proximal absorption → luminal bile acid deficiency"
+  },
+  {
+   "front": "Vitamin pattern in SIBO?",
+   "back": "Low B12 (bacterial consumption → macrocytic anemia, neuropathy) with normal or elevated folate (bacterial synthesis)"
+  },
+  {
+   "front": "SIBO — gold standard vs practical diagnosis?",
+   "back": "Duodenal aspirate titers (gold standard, rarely available); lactulose or glucose breath hydrogen test (false positives); often empiric antibiotics"
+  },
+  {
+   "front": "SIBO treatment?",
+   "back": "Correct anatomy (blind loops, strictures, diverticula); rifaximin or metronidazole, doxycycline, amoxicillin-clavulanate, cephalosporins for several weeks; may need rotating antibiotics"
+  },
+  {
+   "front": "Most common brush border disaccharidase deficiency?",
+   "back": "Lactase deficiency (adult hypolactasia is the genetic wild type)"
+  },
+  {
+   "front": "First diagnostic step for suspected lactose intolerance?",
+   "back": "Lactose-exclusion diet and assess for resolution; tolerance or breath hydrogen test if ambiguous"
+  },
+  {
+   "front": "Key counseling when eliminating lactose?",
+   "back": "Calcium and vitamin D supplementation (dairy is a main calcium source); dietitian for hidden lactose; OTC lactase option"
+  },
+  {
+   "front": "Glucose-galactose malabsorption — defect and treatment?",
+   "back": "AR SLC5A1 (SGLT1) loss of function → severe congenital diarrhea; remove glucose/galactose, substitute fructose (GLUT5)"
+  },
+  {
+   "front": "Abetalipoproteinemia — defect and findings?",
+   "back": "MTP mutation → no chylomicrons; acanthocytes, neurologic symptoms, steatorrhea; lipid-laden enterocytes postprandially with normal villi"
+  },
+  {
+   "front": "Celiac disease — antigen and autoantibody target?",
+   "back": "Gluten (wheat, rye, barley, some oats); tissue transglutaminase"
+  },
+  {
+   "front": "Celiac prevalence in first-degree relatives?",
+   "back": "10–15%"
+  },
+  {
+   "front": "Role of HLA-DQ2/DQ8 testing in celiac disease?",
+   "back": "Not diagnostic (25–35% of population carry them), but negative test has NPV >99% — useful if already gluten-free"
+  },
+  {
+   "front": "Celiac screening test of choice and what to add?",
+   "back": "TTG-IgA plus total serum IgA (IgA deficiency gives false negatives)"
+  },
+  {
+   "front": "Celiac serology if IgA deficient?",
+   "back": "TTG-IgG or deamidated gliadin peptide (DGP)-IgG"
+  },
+  {
+   "front": "How is celiac disease confirmed in adults?",
+   "back": "Small-intestinal biopsy: villus blunting, crypt hyperplasia, increased intraepithelial lymphocytes (Marsh classification)"
+  },
+  {
+   "front": "Nonclassic presentations of celiac disease?",
+   "back": "Isolated iron-deficiency anemia, osteoporosis, abnormal liver enzymes, migraine, ataxia, bloating"
+  },
+  {
+   "front": "Conditions associated with celiac disease?",
+   "back": "Dermatitis herpetiformis (IgA skin deposits), type 1 DM, autoimmune thyroid disease, Down and Turner syndromes"
+  },
+  {
+   "front": "Why is celiac diarrhea both malabsorptive and secretory?",
+   "back": "Villus atrophy (steatorrhea, lactase deficiency) plus crypt hyperplasia with fluid hypersecretion"
+  },
+  {
+   "front": "Complications of celiac disease?",
+   "back": "Refractory celiac, enteropathy-associated T-cell lymphoma, hyposplenism, small-bowel adenocarcinoma"
+  },
+  {
+   "front": "Definition of refractory celiac disease?",
+   "back": "Persistent symptoms and villus atrophy after 1 year of strict gluten-free diet, with negative serology"
+  },
+  {
+   "front": "Type 2 refractory celiac — feature and risk?",
+   "back": "Clonal CD3+ intraepithelial lymphocytes with monoclonal TCR-γ rearrangement; T-cell lymphoma in 33–50% at 5 years"
+  },
+  {
+   "front": "Most common cause of persistent celiac activity?",
+   "back": "Dietary nonadherence or inadvertent gluten exposure"
+  },
+  {
+   "front": "Celiac with persistent symptoms but healed biopsy — consider?",
+   "back": "IBS, microscopic colitis, SIBO, lactose or fructose intolerance"
+  },
+  {
+   "front": "Whipple's disease — organism and stain?",
+   "back": "Tropheryma whipplei, gram-positive non-acid-fast rod; PAS-positive macrophages in lamina propria"
+  },
+  {
+   "front": "Whipple's disease classic presentation?",
+   "back": "Middle-aged man: arthralgias (>80%, ~6 years before GI symptoms), weight loss, diarrhea, abdominal pain; later CNS and cardiac involvement"
+  },
+  {
+   "front": "Whipple's disease diagnosis and treatment?",
+   "back": "Small-bowel biopsy with PCR, PAS staining, immunohistochemistry; prolonged antibiotics; relapses often with CNS involvement"
+  },
+  {
+   "front": "Tropical sprue — key diagnostic requirements?",
+   "back": "Chronic diarrhea + malabsorption (two unrelated substances) in tropical resident/visitor, abnormal biopsy, and infection excluded (no cysts/trophozoites in 3 stool samples)"
+  },
+  {
+   "front": "Tropical sprue vs celiac on biopsy and diet?",
+   "back": "Tropical sprue: uniform severity throughout small bowel, more lamina propria mononuclear cells; no response to gluten-free diet"
+  },
+  {
+   "front": "Tropical sprue treatment?",
+   "back": "Broad-spectrum antibiotics (tetracycline up to 6 months) plus folic acid"
+  },
+  {
+   "front": "Short-bowel syndrome and intestinal failure definitions?",
+   "back": "SBS: <200 cm residual small bowel. Intestinal failure: persistent PN dependence, usually <100 cm with no colon in continuity"
+  },
+  {
+   "front": "Why are calcium oxalate stones common in short bowel with intact colon?",
+   "back": "Fatty acids saponify calcium, freeing oxalate for colonic absorption → hyperoxaluria"
+  },
+  {
+   "front": "Short-bowel drug therapy?",
+   "back": "Loperamide/diphenoxylate-atropine; PPI or H2 blocker in first year for gastric hypersecretion; antibiotics for SIBO; teduglutide (GLP-2 analogue) for PN-dependent patients"
+  },
+  {
+   "front": "Diet in short bowel with colon in continuity?",
+   "back": "Low-fat, high complex carbohydrate (colonic SCFA salvage); 3–4× normal calories; early feeding; daily multivitamin"
+  },
+  {
+   "front": "Protein-losing enteropathy — diagnostic pattern and test?",
+   "back": "Edema, low albumin AND globulin without renal/liver disease; elevated stool alpha-1 antitrypsin (not valid for gastric loss); lymphopenia"
+  },
+  {
+   "front": "Idiopathic protein-losing enteropathy without GI disease — look for?",
+   "back": "Cardiac disease: Fontan physiology, right-sided valve disease, chronic pericarditis"
+  },
+  {
+   "front": "Intestinal lymphangiectasia treatment?",
+   "back": "Low-fat, high-protein diet plus medium-chain triglycerides; support stockings"
+  },
+  {
+   "front": "Stool osmotic gap interpretation?",
+   "back": ">50–100 → osmotic diarrhea (e.g., malabsorbed lactose); <50 → secretory"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 29-year-old woman has bloating, intermittent diarrhea and iron-deficiency anemia that has not responded to oral iron. Celiac disease is suspected. What is the best initial screening approach?",
+   "options": [
+    "Tissue transglutaminase IgA plus total serum IgA",
+    "HLA-DQ2/DQ8 typing",
+    "Urinary D-xylose test",
+    "72-hour fecal fat collection",
+    "Duodenal aspirate for bacterial titers"
+   ],
+   "answer": 0,
+   "explain": "Tissue transglutaminase IgA is the screening test of choice, and total serum IgA should also be measured to detect false-negative results from IgA deficiency. (B: HLA-DQ2/DQ8 is carried by 25–35% of the population, so it is not useful for diagnosis; only a negative result helps rule celiac out.) (C: The D-xylose test reflects proximal mucosal function but has fallen out of use and is not specific for celiac disease.) (D: The 72-hour fecal fat documents steatorrhea, not its cause.) (E: Duodenal aspirate is the gold standard for bacterial overgrowth, not celiac disease.) Source: Ch 0336, Celiac Disease — Diagnosis"
+  },
+  {
+   "q": "A 34-year-old man with Crohn's disease had 60 cm of terminal ileum resected. He now has watery diarrhea, without steatorrhea. Which treatment is most likely to reduce his diarrhea?",
+   "options": [
+    "Low-fat diet",
+    "Medium-chain triglyceride supplementation",
+    "Cholestyramine",
+    "Gluten-free diet",
+    "Teduglutide"
+   ],
+   "answer": 2,
+   "explain": "Ileal disease or resection under 100 cm causes bile acid spillage into the colon and a secretory diarrhea; liver synthesis compensates, so steatorrhea is absent or mild and cholestyramine works. (A: A low-fat diet helps fatty acid diarrhea after extensive resection, not bile acid diarrhea (Table 336-4).) (B: Medium-chain triglycerides are used for lymphatic disorders such as lymphangiectasia.) (D: A gluten-free diet treats celiac disease.) (E: Teduglutide is for short-bowel patients dependent on parenteral nutrition or IV fluids.) Source: Ch 0336, Ileal Resection or Ileal Disease (Table 336-4)"
+  },
+  {
+   "q": "A 45-year-old woman had 150 cm of ileum resected for Crohn's disease. She has diarrhea with fecal fat of 30 g/day, and cholestyramine did not help. Which intervention is most appropriate?",
+   "options": [
+    "Increase the cholestyramine dose",
+    "Low-fat diet",
+    "Gluten-free diet",
+    "Lactase supplementation",
+    "Tetracycline plus folic acid"
+   ],
+   "answer": 1,
+   "explain": "Resection of more than 100 cm of ileum causes bile acid losses that exceed hepatic synthesis, so fat malabsorption dominates (steatorrhea >20 g). This fatty acid diarrhea responds to a low-fat diet, not to cholestyramine. (A: Fatty acid diarrhea does not respond to cholestyramine; binding bile acids would further deplete the reduced pool.) (C: A gluten-free diet treats celiac disease, not bile acid deficiency.) (D: Lactase supplementation treats lactose intolerance.) (E: Tetracycline plus folic acid treats tropical sprue.) Source: Ch 0336, Ileal Resection or Ileal Disease (Table 336-4)"
+  },
+  {
+   "q": "A 61-year-old woman with scleroderma has bloating, diarrhea and paresthesias. Labs show a macrocytic anemia with a low vitamin B12 and an elevated serum folate. What is the most likely cause of her malabsorption?",
+   "options": [
+    "Celiac disease",
+    "Tropical sprue",
+    "Whipple's disease",
+    "Small-intestinal bacterial overgrowth",
+    "Lactase deficiency"
+   ],
+   "answer": 3,
+   "explain": "Scleroderma causes stasis and bacterial overgrowth. Bacteria consume B12 (macrocytic anemia, neuropathy) and synthesize folate, so serum folate may be elevated. (A: Celiac disease classically causes iron deficiency from duodenal disease; elevated folate is not a feature.) (B: Tropical sprue causes folate deficiency, not elevated folate.) (C: Whipple's disease presents with arthralgias, weight loss and diarrhea and is not linked to scleroderma.) (E: Lactase deficiency affects lactose absorption only and does not cause B12 deficiency.) Source: Ch 0336, Small-Intestinal Bacterial Overgrowth"
+  },
+  {
+   "q": "A 50-year-old woman with celiac disease has had ongoing diarrhea and weight loss despite 18 months of a strict gluten-free diet. Serology is negative. Biopsy shows persistent villus atrophy with clonal CD3+ intraepithelial lymphocytes carrying a monoclonal T-cell receptor gamma rearrangement. Which complication is she at greatest risk of?",
+   "options": [
+    "Dermatitis herpetiformis",
+    "Ménétrier's disease",
+    "Abetalipoproteinemia",
+    "Tropical sprue",
+    "Enteropathy-associated T-cell lymphoma"
+   ],
+   "answer": 4,
+   "explain": "This is type 2 refractory celiac disease (clonal CD3+ intraepithelial lymphocytes with monoclonal TCR-γ rearrangement). It carries a worse prognosis because T-cell lymphoma develops in 33–50% of cases within 5 years. (A: Dermatitis herpetiformis is an associated IgA-mediated skin disorder, not the defining risk of type 2 refractory disease.) (B: Ménétrier's disease is a hypertrophic gastropathy of the stomach, unrelated to celiac disease.) (C: Abetalipoproteinemia is an inherited MTP mutation, not a complication of celiac disease.) (D: Tropical sprue is a separate tropical malabsorption syndrome.) Source: Ch 0336, Refractory Celiac Disease"
+  },
+  {
+   "q": "A 54-year-old man has had joint pains for about 6 years. He now has diarrhea, abdominal pain, weight loss and new memory problems. Duodenal biopsy shows macrophages in the lamina propria that stain positive on periodic acid–Schiff. What is the diagnosis?",
+   "options": [
+    "Whipple's disease",
+    "Celiac disease",
+    "Intestinal lymphangiectasia",
+    "Amyloidosis",
+    "Crohn's disease"
+   ],
+   "answer": 0,
+   "explain": "Whipple's disease (Tropheryma whipplei) classically occurs in middle-aged men. Arthralgias precede GI symptoms by an average of 6 years, CNS involvement follows, and biopsy shows PAS-positive macrophages. (B: Celiac disease shows villus blunting, crypt hyperplasia and intraepithelial lymphocytes.) (C: Lymphangiectasia shows dilated lymphatics and clubbed villi.) (D: Amyloidosis shows amyloid deposits identified by Congo red staining.) (E: Crohn's disease shows noncaseating granulomas.) Source: Ch 0336, Whipple's Disease (Table 336-6)"
+  },
+  {
+   "q": "A 27-year-old woman with biopsy-proven celiac disease improved on a gluten-free diet, but her diarrhea and bloating have returned over 3 months. Her tissue transglutaminase IgA, which had normalized, is again elevated. What is the most likely cause?",
+   "options": [
+    "Refractory celiac disease",
+    "Inadvertent gluten exposure or dietary nonadherence",
+    "Enteropathy-associated T-cell lymphoma",
+    "Tropical sprue",
+    "Nonceliac gluten sensitivity"
+   ],
+   "answer": 1,
+   "explain": "The most common cause of residual disease activity is dietary nonadherence or inadvertent gluten exposure. Rising serology after normalization points to ongoing gluten intake. (A: Refractory celiac disease requires persistent disease after 1 year of strict diet with negative serology.) (C: T-cell lymphoma is associated with type 2 refractory disease, and serology would not explain it.) (D: Tropical sprue does not cause rising celiac serology and requires tropical residence or travel.) (E: Nonceliac gluten sensitivity has negative serology and negative biopsies.) Source: Ch 0336, Celiac Disease — Therapy and Follow-Up"
+  },
+  {
+   "q": "A 24-year-old man reports bloating, gas and loose stools after meals containing dairy. He is otherwise well, with a normal examination. What is the most appropriate initial diagnostic step?",
+   "options": [
+    "Lactose breath hydrogen test",
+    "Upper endoscopy with small-bowel biopsy",
+    "Trial of a lactose-exclusion diet",
+    "Lactose tolerance test with serial serum glucose",
+    "Genetic testing for the lactase persistence allele"
+   ],
+   "answer": 2,
+   "explain": "A common initial approach is a lactose-exclusion diet with assessment for symptom resolution, a rapid and generally effective diagnostic and therapeutic method. (A: The breath hydrogen test is used if dietary exclusion gives ambiguous results.) (B: Biopsy is not part of the initial approach to suspected lactose intolerance.) (D: The lactose tolerance test is reserved for ambiguous results after dietary exclusion.) (E: Adult hypolactasia is the common genetic wild type, and the chapter does not use genetic testing for diagnosis.) Source: Ch 0336, Lactose Intolerance — Diagnosis"
+  },
+  {
+   "q": "A 23-year-old man with a Fontan circulation has diarrhea and leg edema. Serum albumin and globulins are both low, and he has lymphopenia. Urinalysis and liver tests are normal. Which test best confirms protein loss into the intestine?",
+   "options": [
+    "24-hour urine protein",
+    "Urinary D-xylose test",
+    "Sudan III stain of a spot stool",
+    "Stool alpha-1 antitrypsin",
+    "Stool elastase"
+   ],
+   "answer": 3,
+   "explain": "Alpha-1 antitrypsin resists proteolysis; elevated stool alpha-1 antitrypsin (spot or 24-hour) is diagnostic of protein loss into the intestine. Fontan physiology is an increasingly common cause. (A: Proteinuria would point to kidney disease, and loss of both albumin and globulin with normal urinalysis points to GI loss.) (B: D-xylose measures proximal carbohydrate absorption, not protein loss.) (C: Sudan III detects fecal fat qualitatively.) (E: Stool elastase diagnoses pancreatic insufficiency.) Source: Ch 0336, Protein-Losing Enteropathy — Diagnosis"
+  },
+  {
+   "q": "A 58-year-old man has short-bowel syndrome after extensive small-bowel resection, with his colon intact and in continuity. He develops recurrent calcium oxalate kidney stones. What is the mechanism?",
+   "options": [
+    "Malabsorbed fatty acids bind luminal calcium, freeing oxalate for absorption in the colon",
+    "Gastric acid hypersecretion after resection",
+    "Vitamin D deficiency from fat malabsorption",
+    "Bacterial deconjugation of bile acids in the residual small bowel",
+    "Loss of vitamin B12 absorption from ileal resection"
+   ],
+   "answer": 0,
+   "explain": "With an intact colon, calcium is saponified by luminal fatty acids, freeing oxalate to be absorbed in the colon and causing hyperoxaluria and calcium oxalate stones. (B: Gastric hypersecretion causes the massive early diarrhea and is treated with acid blockers in the first year.) (C: Vitamin D deficiency causes osteoporosis in short-bowel syndrome.) (D: Bile acid deconjugation in bacterial overgrowth causes steatorrhea.) (E: Loss of B12 absorption causes macrocytic anemia and neuropathy.) Source: Ch 0336, Short-Bowel Syndrome — Long-Term Complications"
+  },
+  {
+   "q": "A 40-year-old man moved from Puerto Rico 3 months ago. He has chronic diarrhea, steatorrhea, weight loss, and low folate and B12 levels. Three stool samples show no cysts or trophozoites. Small-bowel biopsy resembles celiac disease, with similar severity throughout the small intestine, and a gluten-free diet has not helped. What is the most appropriate treatment?",
+   "options": [
+    "Stricter gluten-free diet",
+    "Tetracycline plus folic acid",
+    "Cholestyramine",
+    "Teduglutide",
+    "Medium-chain triglyceride diet"
+   ],
+   "answer": 1,
+   "explain": "This is tropical sprue: malabsorption in a resident of a tropical area, infection excluded in three stool samples, and a celiac-like biopsy of uniform severity that does not respond to a gluten-free diet. Broad-spectrum antibiotics (tetracycline for up to 6 months) plus folic acid are most often curative. (A: A gluten-free diet produces no clinical or histologic improvement in tropical sprue.) (C: Cholestyramine treats bile acid diarrhea from limited ileal disease.) (D: Teduglutide is for short-bowel patients dependent on parenteral nutrition.) (E: Medium-chain triglycerides are used in intestinal lymphangiectasia.) Source: Ch 0336, Tropical Sprue"
+  },
+  {
+   "q": "A 35-year-old woman started a strict gluten-free diet 6 months ago on her own because of bloating. She now wants to know whether she could have celiac disease. Which test is most useful to rule it out?",
+   "options": [
+    "Tissue transglutaminase IgA",
+    "Duodenal biopsy now",
+    "HLA-DQ2/DQ8 typing",
+    "Urinary D-xylose test",
+    "Lactulose breath hydrogen test"
+   ],
+   "answer": 2,
+   "explain": "HLA-DQ2/DQ8 is necessary for celiac disease, so a negative test has a negative predictive value above 99%. This is particularly helpful when patients stopped gluten before serologic or endoscopic testing. (A: The chapter notes serology is used to confirm gluten-free compliance, so it may be negative after gluten withdrawal.) (B: Biopsy after gluten withdrawal may show healing, which is why HLA typing is favored in this situation.) (D: The D-xylose test reflects proximal mucosal function and is not specific for celiac disease.) (E: Lactulose breath hydrogen testing evaluates bacterial overgrowth.) Source: Ch 0336, Celiac Disease — Epidemiology and Genetics"
+  },
+  {
+   "q": "A 30-year-old woman has chronic diarrhea that stops when she fasts. A spot stool sample is sent for sodium and potassium, and the calculated stool osmotic gap is 125 mOsm/kg. What does this indicate?",
+   "options": [
+    "Secretory diarrhea",
+    "Diarrhea from proctitis",
+    "An invalid result, because measured stool osmolality is required",
+    "Osmotic diarrhea from unmeasured osmoles, such as malabsorbed lactose",
+    "Bile acid–induced colonic secretion"
+   ],
+   "answer": 3,
+   "explain": "A stool osmotic gap above 50–100 indicates unmeasured osmoles such as malabsorbed lactose, diagnosing osmotic diarrhea. Resolution with fasting also fits. (A: A gap below 50 suggests a secretory component.) (B: Proctitis causes frequent, small, low-volume stools and is assessed by stool volume, not the osmotic gap.) (C: Measured stool osmolality is often inaccurate, which is why the gap is calculated from sodium and potassium.) (E: Bile acid diarrhea is secretory and would give a low gap.) Source: Ch 0336, Laboratory Examination"
+  },
+  {
+   "q": "A 19-year-old man has steatorrhea, neurologic symptoms and acanthocytes on the blood smear. A biopsy taken after a meal shows normal villi, but the absorptive cells are vacuolated with fat; a repeat biopsy after a prolonged fast is normal. What is the diagnosis?",
+   "options": [
+    "Celiac disease",
+    "Intestinal lymphangiectasia",
+    "Agammaglobulinemia",
+    "Whipple's disease",
+    "Abetalipoproteinemia"
+   ],
+   "answer": 4,
+   "explain": "Abetalipoproteinemia (MTP mutation, no chylomicrons) causes acanthocytes, neurologic symptoms and steatorrhea. Biopsy shows normal villi with lipid-laden absorptive cells postprandially that clear after a fast. (A: Celiac disease shows short or absent villi and crypt hypertrophy.) (B: Lymphangiectasia shows dilated lymphatics and clubbed villi.) (C: Agammaglobulinemia shows absent plasma cells, with normal or flat villi.) (D: Whipple's disease shows PAS-positive macrophages.) Source: Ch 0336, Abetalipoproteinemia (Table 336-6)"
   }
  ]
 },
@@ -76089,6 +78353,280 @@ const HARRISON_TOPICS = [
  ]
 },
 {
+ "id": "harrison-ch0340-mesenteric-vascular-insufficiency",
+ "name": "Mesenteric Vascular Insufficiency (Harrison Ch 340)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 340: Mesenteric Vascular Insufficiency.",
+ "chapter": "Gastroenterology",
+ "flashcards": [
+  {
+   "front": "Mortality of acute mesenteric ischemia (AMI)?",
+   "back": "High: >50% (50–80% with acute presentation); timeliness of diagnosis and treatment is the key survival factor"
+  },
+  {
+   "front": "Causes of AMI and their approximate shares?",
+   "back": "SMA embolus ~50%; acute-on-chronic thrombosis 25–30%; nonocclusive ~20%; mesenteric venous thrombosis <10%"
+  },
+  {
+   "front": "Sources of mesenteric emboli?",
+   "back": "Heart in >75%: AF, recent MI, infective endocarditis, valvular disease; also soft plaque and recent cardiac/vascular catheterization"
+  },
+  {
+   "front": "Hallmark symptom of AMI?",
+   "back": "Severe, acute, nonremitting abdominal pain out of proportion to exam (95%)"
+  },
+  {
+   "front": "Why is AMI pain out of proportion to exam?",
+   "back": "Ischemia starts in the mucosa and progresses toward the serosa; peritonitis appears late"
+  },
+  {
+   "front": "Embolic vs thrombotic AMI — typical patient?",
+   "back": "Embolic: older adult with AF, prior embolism or endocarditis. Thrombotic: atherosclerosis, often prior chronic mesenteric ischemia"
+  },
+  {
+   "front": "Gold-standard imaging for suspected AMI?",
+   "back": "CT angiography with ≤1-mm cuts"
+  },
+  {
+   "front": "Immediate medical treatment of embolic/thrombotic AMI?",
+   "back": "ICU, fluids, broad-spectrum antibiotics, immediate heparin bolus + therapeutic drip, correct electrolytes, surgical consult"
+  },
+  {
+   "front": "Should ECG/echo or normal labs delay surgery in suspected AMI?",
+   "back": "No — operate on high clinical suspicion despite normal labs; ECG/echo must not delay surgery"
+  },
+  {
+   "front": "CTA shows embolic SMA occlusion — next step?",
+   "back": "Emergent laparotomy: SMA arteriotomy with Fogarty embolectomy, resect nonviable bowel"
+  },
+  {
+   "front": "Bowel pattern in SMA embolus?",
+   "back": "Proximal jejunum spared; remainder of small bowel to transverse colon ischemic"
+  },
+  {
+   "front": "Questionable bowel viability after revascularization?",
+   "back": "Second-look laparotomy in 24–48 h"
+  },
+  {
+   "front": "Acute-on-chronic mesenteric thrombosis — site and consequence?",
+   "back": "SMA orifice → entire small bowel compromised"
+  },
+  {
+   "front": "Acute-on-chronic thrombosis treatment?",
+   "back": "Individualized revascularization (endovascular stenting, suction thrombectomy/thrombolysis, open or hybrid) + bowel viability assessment"
+  },
+  {
+   "front": "Nonocclusive mesenteric ischemia (NOMI) mechanism?",
+   "back": "Mesenteric arteriolar vasospasm from severe physiologic stress (shock, hypovolemia)"
+  },
+  {
+   "front": "Who gets NOMI?",
+   "back": "Age >50 with MI, CHF, aortic insufficiency, renal/liver disease, especially during cardiovascular surgery"
+  },
+  {
+   "front": "Drugs that precipitate NOMI?",
+   "back": "Vasoconstrictors: digoxin, α-adrenergic agonists, cocaine"
+  },
+  {
+   "front": "Most prevalent GI complication of cardiovascular surgery?",
+   "back": "Nonocclusive mesenteric ischemia"
+  },
+  {
+   "front": "Ischemic colitis after aortic repair — incidence?",
+   "back": "5–9% after elective repair; triples after emergent repair"
+  },
+  {
+   "front": "Do lactate/leukocytosis distinguish reversible ischemia from necrosis?",
+   "back": "No — they support advanced ischemia only"
+  },
+  {
+   "front": "Management of NOMI?",
+   "back": "ICU resuscitation, broad-spectrum antibiotics, support cardiac output, avoid vasoconstrictors; NO anticoagulation; select patients intramesenteric vasodilators (papaverine, prostaglandins, nitroglycerin)"
+  },
+  {
+   "front": "Colonic watershed areas most prone to ischemia?",
+   "back": "Griffiths' point (splenic flexure) and Sudeck's point (descending/sigmoid)"
+  },
+  {
+   "front": "Grades of ischemic colitis at colonoscopy?",
+   "back": "Mild: erythema. Moderate: pale ulcers, muscular extension. Severe: black/green mucosa = full-thickness necrosis"
+  },
+  {
+   "front": "Optimal treatment of severe ischemic colitis?",
+   "back": "Resection of ischemic bowel with proximal stoma"
+  },
+  {
+   "front": "Causes of mesenteric venous thrombosis?",
+   "back": "Inherited thrombophilia (factor V Leiden, prothrombin mutation, protein C/S or antithrombin deficiency, APS); malignancy, hematologic disorders, oral contraceptives"
+  },
+  {
+   "front": "Diagnosis of mesenteric venous thrombosis?",
+   "back": "CT (delayed) venous phase: diffuse bowel-wall thickening and splanchnic thrombus"
+  },
+  {
+   "front": "Treatment of mesenteric venous thrombosis?",
+   "back": "IV therapeutic anticoagulation, antibiotics, electrolytes; surgery only for peritonitis/perforation"
+  },
+  {
+   "front": "Inherited thrombophilia found after mesenteric venous thrombosis?",
+   "back": "Lifelong anticoagulation"
+  },
+  {
+   "front": "Classic presentation of chronic mesenteric ischemia?",
+   "back": "Intestinal angina: postprandial crampy epigastric pain, fear of eating, weight loss, malnourished with atherosclerosis"
+  },
+  {
+   "front": "How many vessels must be stenosed for chronic intestinal angina?",
+   "back": "Typically two of three (celiac, SMA, IMA); SMA most worrisome"
+  },
+  {
+   "front": "Screening test for chronic mesenteric ischemia?",
+   "back": "Fasting mesenteric duplex ultrasound; negative scan virtually excludes it; high SMA velocity ~80% PPV"
+  },
+  {
+   "front": "Gold-standard imaging for chronic mesenteric ischemia?",
+   "back": "Thin-sliced CT angiography"
+  },
+  {
+   "front": "Medical therapy for chronic mesenteric ischemia?",
+   "back": "Smoking cessation, antiplatelet and lipid-lowering therapy; cardiac/vascular evaluation before intervention"
+  },
+  {
+   "front": "First-line revascularization for chronic mesenteric ischemia?",
+   "back": "Endovascular stenting (SMA key target); ~80% long-term success"
+  },
+  {
+   "front": "When is open bypass preferred in chronic mesenteric ischemia?",
+   "back": "Severe calcification, long lesions, small vessels, failed endovascular, or younger healthier patients"
+  },
+  {
+   "front": "Retrograde open mesenteric stenting (ROMS) advantage?",
+   "back": "Laparotomy allows bowel assessment/resection; faster than bypass; no prosthetic graft in a contaminated abdomen"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 78-year-old woman with atrial fibrillation not on anticoagulation develops sudden, severe, constant abdominal pain. She is writhing, but her abdomen is soft with only mild tenderness. Labs, including lactate, are normal. Which statement best guides management?",
+   "options": [
+    "Normal labs make acute mesenteric ischemia unlikely, so observe and repeat labs",
+    "An echocardiogram should be obtained before any surgical decision",
+    "A high clinical suspicion of acute mesenteric ischemia justifies proceeding despite normal labs",
+    "Peritoneal signs are required before mesenteric ischemia is considered",
+    "Mesenteric duplex ultrasound should be performed after a meal"
+   ],
+   "answer": 2,
+   "explain": "The decision to operate is often made on a high index of suspicion from the history and exam despite normal laboratory findings. Pain out of proportion to exam occurs in 95% of AMI. (A: Labs may be normal in AMI; waiting increases mortality, and timeliness is the key survival factor.) (B: ECG and echocardiogram may be useful but should not delay surgical therapy.) (D: Peritonitis is a late finding; early AMI shows pain out of proportion to exam.) (E: Duplex is a CMI screening tool and must be done fasting; CT angiography is the gold standard for AMI.) Source: Ch 0340, Presentation, Evaluation, and Management"
+  },
+  {
+   "q": "In the patient above, CT angiography confirms an embolic occlusion of the superior mesenteric artery. Heparin has been started. What is the next step?",
+   "options": [
+    "Emergent laparotomy with SMA embolectomy and resection of nonviable bowel",
+    "Intramesenteric papaverine infusion and observation",
+    "Elective endovascular stenting after 6 weeks of anticoagulation",
+    "Anticoagulation alone, operating only if perforation occurs",
+    "Colonoscopy to grade mucosal ischemia"
+   ],
+   "answer": 0,
+   "explain": "If CT angiography verifies acute embolic SMA occlusion, surgical exploration should not be delayed: embolectomy with a Fogarty catheter, resect nonviable bowel and preserve viable bowel. (B: Intramesenteric vasodilators are for nonocclusive (vasospastic) ischemia.) (C: Delayed elective stenting fits chronic mesenteric ischemia, not an acute embolus.) (D: Anticoagulation alone with surgery reserved for perforation is the approach to mesenteric venous thrombosis.) (E: Colonoscopy grades ischemic colitis; it does not treat SMA embolism.) Source: Ch 0340, Presentation, Evaluation, and Management"
+  },
+  {
+   "q": "At laparotomy for an acute SMA embolus, the embolus is removed. Several segments of small bowel remain of questionable viability. What is recommended?",
+   "options": [
+    "Resect all questionable bowel at the first operation",
+    "Rely on Doppler flow at the antimesenteric border as definitive proof of viability",
+    "Close and begin intramesenteric vasodilators",
+    "Start long-term warfarin and avoid further surgery",
+    "Leave questionable bowel and perform a second-look laparotomy in 24–48 h"
+   ],
+   "answer": 4,
+   "explain": "Nonviable bowel is resected; questionable bowel should undergo a second-look laparotomy in 24–48 h. (A: The goal is to preserve all viable bowel, so questionable bowel is reassessed rather than resected.) (B: Palpation and Doppler at the antimesenteric border are not definitive indicators of viability.) (C: Vasodilators are for nonocclusive ischemia, and questionable bowel still needs reassessment.) (D: Avoiding reoperation risks leaving necrotic bowel; the chapter recommends a second look.) Source: Ch 0340, Presentation, Evaluation, and Management"
+  },
+  {
+   "q": "A 67-year-old man in the ICU after emergent repair of a ruptured abdominal aortic aneurysm requires escalating vasopressors. He develops abdominal distention and bloody stools. CT shows patent mesenteric arteries and veins. Which management approach is recommended?",
+   "options": [
+    "Therapeutic heparin drip to prevent mesenteric thrombosis",
+    "Resuscitation to maintain hemodynamics with broad-spectrum antibiotics, without anticoagulation",
+    "Immediate Fogarty embolectomy of the superior mesenteric artery",
+    "Lifelong anticoagulation after hypercoagulability testing",
+    "Endovascular stenting of the SMA origin"
+   ],
+   "answer": 1,
+   "explain": "This is nonocclusive mesenteric ischemia (shock, vasopressors, after emergent aortic repair, patent vessels). Treatment is resuscitation and broad-spectrum antibiotics; anticoagulation is not recommended because the goal is maintaining hemodynamics. (A: Anticoagulation is not recommended in nonocclusive ischemia.) (C: Fogarty embolectomy treats an embolic SMA occlusion; the arteries here are patent.) (D: Hypercoagulability testing and lifelong anticoagulation apply to mesenteric venous thrombosis with an inherited disorder.) (E: SMA stenting treats atherosclerotic stenosis (chronic or acute-on-chronic), not vasospasm.) Source: Ch 0340, Nonocclusive Mesenteric Ischemia"
+  },
+  {
+   "q": "Colonoscopy in the patient above shows black and green discoloration of the sigmoid mucosa. What is the optimal treatment?",
+   "options": [
+    "Intramesenteric nitroglycerin infusion",
+    "Repeat colonoscopy in 48 h",
+    "Therapeutic heparin and observation",
+    "Resection of the ischemic bowel with a proximal stoma",
+    "Endovascular stenting of the inferior mesenteric artery"
+   ],
+   "answer": 3,
+   "explain": "Black or green mucosa indicates severe ischemic colitis with full-thickness necrosis. Ischemic colitis is optimally treated by resecting the ischemic bowel and forming a proximal stoma. (A: Vasodilators may reverse spasm in select patients but cannot restore necrotic bowel.) (B: Full-thickness necrosis needs resection, not repeat observation.) (C: Anticoagulation is not recommended in nonocclusive ischemia.) (E: IMA stenting is a secondary target in chronic mesenteric ischemia, not treatment for necrotic colon.) Source: Ch 0340, Nonocclusive Mesenteric Ischemia"
+  },
+  {
+   "q": "A 34-year-old woman taking oral contraceptives presents with 4 days of vague abdominal pain, nausea and vomiting. Exam shows distention, mild tenderness and dehydration, without peritoneal signs. CT in the delayed venous phase shows diffuse bowel-wall thickening and thrombus in the superior mesenteric vein. What is the initial treatment?",
+   "options": [
+    "IV therapeutic anticoagulation with antibiotics and electrolyte correction",
+    "Immediate exploratory laparotomy with bowel resection",
+    "Intramesenteric papaverine infusion",
+    "Fogarty embolectomy of the superior mesenteric artery",
+    "Antiplatelet and lipid-lowering therapy"
+   ],
+   "answer": 0,
+   "explain": "Mesenteric venous thrombosis is treated with IV therapeutic anticoagulation, broad-spectrum antibiotics and correction of electrolytes. (B: Surgery is not performed unless there is peritonitis and/or bowel perforation.) (C: Intramesenteric vasodilators are for nonocclusive ischemia.) (D: Fogarty embolectomy treats arterial SMA embolus.) (E: Antiplatelet and lipid-lowering therapy treats atherosclerotic chronic mesenteric ischemia.) Source: Ch 0340, Mesenteric Venous Thrombosis"
+  },
+  {
+   "q": "The patient above recovers. Testing reveals factor V Leiden. What is recommended for anticoagulation?",
+   "options": [
+    "Stop anticoagulation once the bowel-wall thickening resolves",
+    "Switch to antiplatelet therapy",
+    "Anticoagulate only during future pregnancies",
+    "Anticoagulate only if a second thrombosis occurs",
+    "Lifelong anticoagulation"
+   ],
+   "answer": 4,
+   "explain": "Hypercoagulability testing should be performed; if an inherited disorder is diagnosed, lifelong anticoagulation is recommended. (A: Inherited thrombophilia calls for lifelong, not time-limited, anticoagulation.) (B: The chapter recommends anticoagulation, not antiplatelet therapy, for venous thrombosis.) (C: Lifelong anticoagulation is recommended, not anticoagulation limited to pregnancy.) (D: The recommendation follows the inherited-disorder diagnosis, not a second event.) Source: Ch 0340, Mesenteric Venous Thrombosis"
+  },
+  {
+   "q": "A 66-year-old woman who smokes has 9 months of dull, crampy epigastric pain starting after meals. She now avoids eating and has lost weight. She has peripheral arterial disease. Upper endoscopy and colonoscopy are normal. Fasting mesenteric duplex ultrasound is negative. What does this result imply?",
+   "options": [
+    "CT angiography is required because duplex cannot evaluate the SMA",
+    "The duplex should be repeated after a meal to confirm",
+    "Mesenteric ischemia is virtually excluded",
+    "Chronic mesenteric ischemia is confirmed",
+    "Endovascular stenting should proceed"
+   ],
+   "answer": 2,
+   "explain": "A negative mesenteric duplex scan virtually precludes the diagnosis of mesenteric ischemia. (A: Duplex evaluates SMA flow; a high SMA peak velocity has ~80% PPV.) (B: The test should be done fasting; feeding increases bowel gas and limits visualization.) (D: A negative scan argues against, not for, the diagnosis.) (E: Revascularization requires a confirmed lesion; a negative duplex virtually excludes disease.) Source: Ch 0340, Presentation, Evaluation, and Management"
+  },
+  {
+   "q": "In a different patient with the same symptoms, CT angiography shows a short, mildly calcified stenosis at the SMA origin and an occluded celiac artery. He has had full cardiac and vascular evaluation and is on smoking cessation, antiplatelet and lipid-lowering therapy. What is the first-line revascularization?",
+   "options": [
+    "Antegrade bypass from the supraceliac aorta",
+    "Endovascular angioplasty and stenting of the SMA",
+    "Retrograde bypass from the external iliac artery",
+    "Intramesenteric vasodilator infusion",
+    "Endovascular treatment of the inferior mesenteric artery alone"
+   ],
+   "answer": 1,
+   "explain": "In suitable lesions, endovascular treatment is first-line, especially short stenoses with minimal–moderate calcification. SMA anatomy is the key determinant; stenting has ~80% long-term success. (A: Open bypass is for lesions not amenable to endovascular therapy (severe calcification, long lesions, small vessels, failure) or younger, healthier patients.) (C: Retrograde iliac bypass is an open option with the same indications as A.) (D: Intramesenteric vasodilators treat nonocclusive vasospasm, not atherosclerotic stenosis.) (E: The celiac axis and IMA are secondary targets, used when the SMA is unsuitable.) Source: Ch 0340, Presentation, Evaluation, and Management"
+  },
+  {
+   "q": "A watershed area at the splenic flexure is a common site of colonic ischemia. What is this area called?",
+   "options": [
+    "Sudeck's point",
+    "Arc of Riolan",
+    "Ligament of Treitz",
+    "Griffiths' point",
+    "Marginal artery"
+   ],
+   "answer": 3,
+   "explain": "Griffiths' point (splenic flexure) and Sudeck's point (descending/sigmoid colon) are watershed areas and the most common locations of colonic ischemia. (A: Sudeck's point is the descending/sigmoid watershed.) (B: The arc of Riolan is a collateral channel labeled in Fig. 340-1, not the named watershed point.) (C: The ligament of Treitz is where bowel inspection begins at laparotomy.) (E: The marginal artery is a collateral vessel labeled in Fig. 340-1, not the watershed point.) Source: Ch 0340, Anatomy and Pathophysiology"
+  }
+ ]
+},
+{
  "id": "harrison-ch0341-acute-intestinal-obstruction",
  "name": "Acute Intestinal Obstruction (Harrison Ch 341)",
  "blurb": "Step 2 CK review of Harrison's 22e Chapter 341: Acute Intestinal Obstruction.",
@@ -76601,6 +79139,384 @@ const HARRISON_TOPICS = [
    ],
    "answer": 2,
    "explain": "Secondary peritonitis from a perforated viscus (free air) is a surgical emergency. Treat with resuscitation, antibiotics and surgical correction. (A: Not appropriate.) (B: Not appropriate.) (D: Delays treatment.) (E: Not appropriate.) Source: Ch 0342, Acute Peritonitis"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0344-vitamin-and-trace-mineral-deficiency-and-excess",
+ "name": "Vitamin and Trace Mineral Deficiency and Excess (Harrison Ch 344)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 344: Vitamin and Trace Mineral Deficiency and Excess.",
+ "chapter": "Gastroenterology",
+ "flashcards": [
+  {
+   "front": "Vitamins with large body stores (deficiency takes ≥1 year) vs rapid depletion (weeks)?",
+   "back": "Large: B12 and vitamin A. Weeks: folate and thiamine"
+  },
+  {
+   "front": "Western causes of thiamine deficiency?",
+   "back": "Alcoholism and chronic illness (e.g., cancer); also hyperemesis, eating disorders, bariatric surgery, chronic diuretics, parenteral glucose in malnourished"
+  },
+  {
+   "front": "Why give thiamine when refeeding an alcoholic patient?",
+   "back": "Carbohydrate repletion without thiamine can precipitate acute thiamine deficiency with lactic acidosis"
+  },
+  {
+   "front": "Wet vs dry beriberi?",
+   "back": "Wet: enlarged heart, tachycardia, high-output heart failure, edema. Dry: symmetric motor/sensory neuropathy, ↓ reflexes, legs worst, trouble rising from a squat"
+  },
+  {
+   "front": "Wernicke's encephalopathy features vs Wernicke-Korsakoff?",
+   "back": "Horizontal nystagmus, ophthalmoplegia, cerebellar ataxia, mental impairment; add memory loss and confabulatory psychosis = Wernicke-Korsakoff"
+  },
+  {
+   "front": "Lab test for thiamine deficiency?",
+   "back": "Erythrocyte transketolase activity with/without thiamine pyrophosphate; >25% stimulation (activity coefficient 1.25) is abnormal"
+  },
+  {
+   "front": "Treatment of acute thiamine deficiency?",
+   "back": "200 mg IV three times daily until no further improvement, then 10 mg/d orally; also correct magnesium (needed for thiamine activation)"
+  },
+  {
+   "front": "Response time after thiamine in Wernicke/beriberi?",
+   "back": "Cardiovascular and ophthalmoplegic improvement within 24 h; Korsakoff psychosis may persist or be permanent"
+  },
+  {
+   "front": "Riboflavin deficiency findings?",
+   "back": "Magenta tongue, angular stomatitis, cheilosis, seborrhea, corneal vascularization"
+  },
+  {
+   "front": "Pellagra causes in North America?",
+   "back": "Alcoholism, Hartnup disease (tryptophan malabsorption), carcinoid syndrome (tryptophan → serotonin), isoniazid"
+  },
+  {
+   "front": "Pellagra clinical features?",
+   "back": "Pigmented scaling rash of sun-exposed skin (Casal's necklace), bright red glossitis, diarrhea, dementia — 'four Ds' incl. death"
+  },
+  {
+   "front": "Pellagra treatment?",
+   "back": "Nicotinamide or nicotinic acid 100–200 mg orally three times daily for up to 4 weeks"
+  },
+  {
+   "front": "Niacin toxicity?",
+   "back": "Prostaglandin-mediated facial flushing (aspirin premedication helps, tachyphylaxis); hepatotoxicity (most serious, sustained-release); glucose intolerance, hyperuricemia, macular edema; ↑ rhabdo with statins"
+  },
+  {
+   "front": "Vitamin B6 deficiency features?",
+   "back": "Peripheral neuropathy, seizures (infants), depression, confusion, glossitis, microcytic hypochromic anemia (ALA synthase needs PLP)"
+  },
+  {
+   "front": "Drugs causing B6 deficiency, and prevention with isoniazid?",
+   "back": "Isoniazid, L-dopa, penicillamine, cycloserine; give pyridoxine with isoniazid to prevent neuropathy"
+  },
+  {
+   "front": "B6 caution with L-dopa?",
+   "back": "Do not give vitamin B6 with L-dopa — it interferes with the drug"
+  },
+  {
+   "front": "Vitamin B6 toxicity?",
+   "back": "Severe sensory neuropathy (may be unable to walk), usually reversible on stopping; upper limit 100 mg/d"
+  },
+  {
+   "front": "Scurvy features?",
+   "back": "Fatigue, petechiae, ecchymoses, perifollicular hemorrhages, coiled hairs, inflamed bleeding gums, joint/visceral bleeding, poor wound healing"
+  },
+  {
+   "front": "Scurvy treatment and response?",
+   "back": "Vitamin C 200 mg/d; symptoms improve within several days"
+  },
+  {
+   "front": "High-dose vitamin C hazards?",
+   "back": "GI upset (>2 g), oxalate stones (avoid with stones/renal insufficiency), hemolysis in G6PD deficiency, false-negative guaiac (>1 g/d), possible iron overload"
+  },
+  {
+   "front": "Biotin deficiency causes?",
+   "back": "Biotinidase deficiency, raw egg-white diets (avidin), biotin-free parenteral nutrition with short bowel"
+  },
+  {
+   "front": "High-dose biotin and lab tests?",
+   "back": "Interferes with streptavidin-biotin immunoassays: false-positive free T4/T3; false-negative TSH, troponin, β-hCG"
+  },
+  {
+   "front": "Choline deficiency and toxicity?",
+   "back": "Deficiency (choline-free TPN): fatty liver, ↑ aminotransferases, muscle damage. Toxicity: hypotension, sweating, salivation, fishy body odor"
+  },
+  {
+   "front": "Xerophthalmia spectrum (vitamin A)?",
+   "back": "Night blindness, conjunctival xerosis with Bitot's spots, corneal ulceration, keratomalacia → blindness"
+  },
+  {
+   "front": "Vitamin A deficiency cutoff and assessment caveat?",
+   "back": "Serum retinol <0.70 μmol/L (20 μg/dL); measure inflammation (CRP) simultaneously or deficiency is overestimated"
+  },
+  {
+   "front": "Treatment of xerophthalmia?",
+   "back": "Vitamin A 60 mg (200,000 IU) orally in oily solution; same dose repeated 1 and 14 days later; half dose at 6–11 months"
+  },
+  {
+   "front": "Children hospitalized with measles — vitamin A?",
+   "back": "Two 60-mg doses on 2 consecutive days"
+  },
+  {
+   "front": "Acute vitamin A toxicity?",
+   "back": "↑ Intracranial pressure, vertigo, diplopia, bulging fontanels, seizures, exfoliative dermatitis (polar bear liver)"
+  },
+  {
+   "front": "Chronic vitamin A toxicity?",
+   "back": "Dry skin, alopecia, bone pain, hypercalcemia, hyperlipidemia, pseudotumor cerebri with papilledema, liver fibrosis with portal hypertension"
+  },
+  {
+   "front": "Vitamin A and pregnancy?",
+   "back": "Excess → abortion, craniofacial and cardiac malformations; ≤3 mg/d; avoid topical retinoids; contraception ≥1 year after 13-cis-retinoic acid"
+  },
+  {
+   "front": "β-Carotene supplements in smokers?",
+   "back": "Avoid — high doses increased lung cancer in intervention trials"
+  },
+  {
+   "front": "Carotenemia vs jaundice?",
+   "back": "Yellow palmar/plantar creases but sclerae spared; >30 mg β-carotene/d; hypothyroid patients susceptible; clears in 30–60 days"
+  },
+  {
+   "front": "25(OH) vitamin D level sufficient for bone health?",
+   "back": ">20 ng/mL (≥50 nmol/L); some advocate >30 ng/mL"
+  },
+  {
+   "front": "Vitamin D deficiency risk factors?",
+   "back": "Old age, little sun, dark skin, fat malabsorption, obesity, gastric bypass"
+  },
+  {
+   "front": "Vitamin D deficiency treatment and RDA?",
+   "back": "50,000 IU/week orally for 6–8 weeks, then 800 IU/d; RDA 600 IU/d (800 IU/d if >70 years)"
+  },
+  {
+   "front": "Vitamin D toxicity?",
+   "back": "High 1,25(OH)2D and calcium; stop vitamin D and calcium, treat hypercalcemia; upper limit 4000 IU/d"
+  },
+  {
+   "front": "Who develops vitamin E deficiency?",
+   "back": "Only severe prolonged fat malabsorption: cholestasis, celiac, bowel resection, bariatric surgery, cystic fibrosis, abetalipoproteinemia, α-tocopherol transport protein defect"
+  },
+  {
+   "front": "Vitamin E deficiency features?",
+   "back": "Spinocerebellar and posterior column signs: areflexia, ataxia, ↓ vibration/position; ophthalmoplegia, myopathy, pigmented retinopathy; hemolytic anemia in CF children"
+  },
+  {
+   "front": "High-dose vitamin E risks?",
+   "back": ">800 mg/d impairs platelets and vitamin K — contraindicated with warfarin/antiplatelets; >400 mg/d may ↑ mortality and prostate cancer"
+  },
+  {
+   "front": "Vitamin K deficiency in adults — causes?",
+   "back": "Small-bowel disease (celiac, Crohn's), biliary obstruction, bowel resection, broad-spectrum antibiotics; orlistat alters INR on warfarin"
+  },
+  {
+   "front": "Newborn vitamin K prophylaxis and why?",
+   "back": "0.5–1 mg IM at delivery; low stores, low breast-milk K, sterile gut, immature liver → bleeding days 1–7"
+  },
+  {
+   "front": "Vitamin K deficiency treatment; PT unchanged after vitamin K means?",
+   "back": "10 mg parenterally (chronic malabsorption 1–2 mg/d oral); PT not improving → not vitamin K deficiency (e.g., liver cell destruction)"
+  },
+  {
+   "front": "Zinc deficiency features?",
+   "back": "Growth retardation, hypogeusia, alopecia, dermatitis, diarrhea, immune dysfunction, hypogonadism/dwarfism (severe)"
+  },
+  {
+   "front": "Acrodermatitis enteropathica?",
+   "back": "Autosomal recessive zinc malabsorption: diarrhea, alopecia, wasting, depression, vesiculopustular crusting rash of extremities, face, perineum"
+  },
+  {
+   "front": "Chronic high-dose zinc and intranasal zinc risks?",
+   "back": "150–450 mg/d → secondary copper deficiency (hypochromic anemia, impaired immunity); intranasal zinc → irreversible anosmia"
+  },
+  {
+   "front": "Copper-deficiency anemia — key features and causes?",
+   "back": "Refractory to iron; malabsorption, nephrotic syndrome, high-dose zinc (e.g., Wilson's therapy), premature infants on milk"
+  },
+  {
+   "front": "Menkes vs Wilson's disease genes?",
+   "back": "Menkes: X-linked ATP7A (kinky hair, low copper/ceruloplasmin, aneurysms). Wilson's: ATP7B (copper in liver and brain)"
+  },
+  {
+   "front": "Keshan disease?",
+   "back": "Endemic cardiomyopathy from selenium deficiency (China) in children and young women"
+  },
+  {
+   "front": "Selenosis?",
+   "back": "Brittle/lost hair and nails, garlic breath, rash, myopathy, irritability"
+  },
+  {
+   "front": "Chromium: deficiency and toxic form?",
+   "back": "Deficiency: impaired glucose tolerance. Chromium-6 (stainless steel welding): lung carcinogen, liver/kidney/CNS damage"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 52-year-old man with alcohol use disorder is admitted malnourished and confused. He has horizontal nystagmus, bilateral lateral rectus weakness and a wide-based ataxic gait. What is the most appropriate initial treatment?",
+   "options": [
+    "Thiamine 200 mg IV three times daily",
+    "Dextrose infusion alone, with vitamins once he is eating",
+    "Nicotinamide 100 mg orally three times daily",
+    "Pyridoxine 50 mg orally daily",
+    "Vitamin B12 injection alone"
+   ],
+   "answer": 0,
+   "explain": "Wernicke's encephalopathy (nystagmus, ophthalmoplegia, ataxia, mental impairment) is treated with thiamine 200 mg IV three times daily until no further improvement, then 10 mg/d orally. (B: Carbohydrate repletion without thiamine can precipitate acute thiamine deficiency with lactic acidosis.) (C: Nicotinamide treats pellagra.) (D: Pyridoxine treats vitamin B6 deficiency, which causes neuropathy and seizures, not Wernicke's.) (E: Vitamin B12 deficiency causes megaloblastic anemia and loss of vibration/position sense, not ophthalmoplegia.) Source: Ch 0344, Thiamine (Vitamin B1)"
+  },
+  {
+   "q": "A 45-year-old man from a region where corn is the dietary staple has diarrhea, memory loss and a pigmented, scaling rash on his forearms, face and in a ring around his neck. Which condition can cause this syndrome through increased conversion of tryptophan to serotonin?",
+   "options": [
+    "Hartnup disease",
+    "Carcinoid syndrome",
+    "Celiac disease",
+    "Abetalipoproteinemia",
+    "Biotinidase deficiency"
+   ],
+   "answer": 1,
+   "explain": "In carcinoid syndrome, tryptophan is diverted to serotonin, which can cause pellagra. (A: Hartnup disease causes pellagra through defective intestinal and renal tryptophan absorption, not serotonin conversion.) (C: Celiac disease is cited for malabsorption of vitamins A, E and K, not as a pellagra cause.) (D: Abetalipoproteinemia causes vitamin E deficiency.) (E: Biotinidase deficiency causes biotin deficiency.) Source: Ch 0344, Niacin (Vitamin B3)"
+  },
+  {
+   "q": "A 30-year-old man starts isoniazid for latent tuberculosis. Which supplement should be given concurrently to prevent peripheral neuropathy?",
+   "options": [
+    "Thiamine",
+    "Folate",
+    "Pyridoxine",
+    "Vitamin E",
+    "Biotin"
+   ],
+   "answer": 2,
+   "explain": "Pyridoxine should be given concurrently with isoniazid to avoid neuropathy. (A: Thiamine deficiency is linked to alcoholism, diuretics and bariatric surgery, not isoniazid.) (B: The folate-depleting drugs listed are sulfasalazine, pyrimethamine and triamterene.) (D: Vitamin E deficiency occurs only with severe fat malabsorption or genetic defects.) (E: Biotin deficiency results from biotinidase deficiency, raw egg whites or biotin-free parenteral nutrition.) Source: Ch 0344, Pyridoxine (Vitamin B6)"
+  },
+  {
+   "q": "A 38-year-old woman has taken 500 mg/d of vitamin B6 for premenstrual symptoms for 2 years. She now has numbness of both feet and difficulty walking. Nerve conduction studies show a sensory neuropathy. What is the most appropriate management?",
+   "options": [
+    "Increase the vitamin B6 dose",
+    "Start levodopa",
+    "Add isoniazid",
+    "Stop the vitamin B6 supplement",
+    "Start thiamine 200 mg IV"
+   ],
+   "answer": 3,
+   "explain": "High-dose vitamin B6 causes severe sensory neuropathy, which in most cases is reversible upon stopping the high intake. (A: Higher doses would worsen the toxicity; the upper limit is 100 mg/d.) (B: Vitamin B6 interferes with levodopa; levodopa does not treat B6 toxicity.) (C: Isoniazid causes B6 deficiency and is not a treatment for toxicity.) (E: Thiamine treats beriberi and Wernicke's, not B6-induced neuropathy.) Source: Ch 0344, Pyridoxine (Vitamin B6)"
+  },
+  {
+   "q": "A 72-year-old man who lives alone and eats almost no fruit or vegetables has fatigue, swollen bleeding gums, perifollicular hemorrhages and corkscrew hairs on his legs. Which treatment is expected to improve his symptoms within several days?",
+   "options": [
+    "Vitamin K 10 mg parenterally",
+    "Nicotinic acid 2 g/d",
+    "Vitamin A 60 mg orally",
+    "Zinc 60 mg twice daily",
+    "Vitamin C 200 mg/d"
+   ],
+   "answer": 4,
+   "explain": "Scurvy (bleeding gums, perifollicular hemorrhages, coiled hairs) improves within several days of vitamin C 200 mg/d. (A: Vitamin K deficiency causes bleeding with an elevated PT, not coiled hairs or gum disease.) (B: Nicotinic acid at 2 g/d is a lipid treatment, not a scurvy treatment.) (C: Vitamin A treats xerophthalmia.) (D: Zinc treats zinc deficiency (hypogeusia, dermatitis, alopecia).) Source: Ch 0344, Vitamin C"
+  },
+  {
+   "q": "A 33-year-old woman takes high-dose biotin supplements for her hair. She presents with chest pain, and her high-sensitivity troponin result is unexpectedly normal. How might the supplement affect laboratory testing?",
+   "options": [
+    "It can cause false-negative troponin and TSH results on streptavidin-biotin immunoassays",
+    "It causes a true elevation of serum free T4",
+    "It causes false-positive pregnancy tests",
+    "It raises troponin by causing myocarditis",
+    "It has no effect on immunoassays"
+   ],
+   "answer": 0,
+   "explain": "High-dose biotin interferes with streptavidin-biotin immunoassays, causing false-negative TSH, troponin and β-hCG results and false-positive free T4/T3 results. (B: The free T4 elevation is a false-positive assay artifact, not a true elevation.) (C: The β-hCG pregnancy test is falsely negative, not positive.) (D: Biotin is not described as causing myocarditis; no toxicity is known.) (E: Assay interference is specifically described.) Source: Ch 0344, Biotin"
+  },
+  {
+   "q": "A 4-year-old boy in a region with endemic vitamin A deficiency is hospitalized with severe measles. What vitamin A regimen should he receive?",
+   "options": [
+    "A single 15-mg dose",
+    "Two 60-mg doses on 2 consecutive days",
+    "3 mg daily for 3 months",
+    "1500 μg three times a week for 4 weeks",
+    "No vitamin A until the measles resolves"
+   ],
+   "answer": 1,
+   "explain": "Children hospitalized with measles should receive two 60-mg doses of vitamin A on 2 consecutive days. (A: 15 mg/d for 1 month is the regimen for malabsorption-related deficiency.) (C: 3 mg daily for at least 3 months is for mothers with night blindness or Bitot's spots.) (D: 1500 μg three times weekly for 4 weeks is for extremely low-birth-weight infants.) (E: Severe measles can cause secondary vitamin A deficiency, so treatment should not be withheld.) Source: Ch 0344, Vitamin A — Treatment"
+  },
+  {
+   "q": "A 28-year-old woman with a long history of taking high-dose vitamin A supplements has headache, papilledema, dry skin, alopecia and bone pain. Her serum calcium is elevated. Which additional complication of chronic vitamin A intoxication should be evaluated?",
+   "options": [
+    "Pellagra",
+    "Keshan cardiomyopathy",
+    "Liver fibrosis with portal hypertension",
+    "Megaloblastic anemia",
+    "Acrodermatitis enteropathica"
+   ],
+   "answer": 2,
+   "explain": "Chronic vitamin A intoxication can cause liver fibrosis with portal hypertension, along with hypercalcemia, bone pain and pseudotumor cerebri. (A: Pellagra is niacin deficiency.) (B: Keshan cardiomyopathy is due to selenium deficiency.) (D: Megaloblastic anemia is due to folate or B12 deficiency.) (E: Acrodermatitis enteropathica is a disorder of zinc absorption.) Source: Ch 0344, Vitamin A — Toxicity"
+  },
+  {
+   "q": "A 40-year-old woman has yellow discoloration of the palms and soles. Her sclerae are white, and she eats large amounts of carrots daily. Which underlying condition makes patients particularly susceptible to this finding?",
+   "options": [
+    "Hyperthyroidism",
+    "Hemochromatosis",
+    "Wilson's disease",
+    "Hypothyroidism",
+    "Cystic fibrosis"
+   ],
+   "answer": 3,
+   "explain": "Hypothyroid patients are particularly susceptible to carotenemia because of impaired breakdown of carotene to vitamin A. (A: The chapter cites hypothyroidism, not hyperthyroidism.) (B: Hemochromatosis is a concern with high-dose vitamin C (iron overload).) (C: Wilson's disease causes copper accumulation.) (E: Cystic fibrosis is linked to vitamin E deficiency.) Source: Ch 0344, Vitamin A — Carotenemia"
+  },
+  {
+   "q": "A 67-year-old man with atrial fibrillation on warfarin plans to start a high-dose vitamin E supplement (1000 mg/d). What is the main concern?",
+   "options": [
+    "Reduced platelet aggregation and interference with vitamin K metabolism",
+    "Prothrombotic effect that counteracts warfarin",
+    "Hypercalcemia",
+    "Sensory neuropathy",
+    "Kidney stones from oxalate"
+   ],
+   "answer": 0,
+   "explain": "Vitamin E >800 mg/d may reduce platelet aggregation and interfere with vitamin K metabolism, so it is contraindicated with warfarin and antiplatelet agents. (B: The effect potentiates bleeding; it does not counteract warfarin.) (C: Hypercalcemia is a feature of vitamin A or D toxicity.) (D: Sensory neuropathy is a feature of vitamin B6 toxicity.) (E: Oxalate stones are a concern with high-dose vitamin C.) Source: Ch 0344, Vitamin E — Toxicity"
+  },
+  {
+   "q": "A 49-year-old woman with chronic cholestatic liver disease has a prolonged prothrombin time. After 10 mg of parenteral vitamin K, her prothrombin time is unchanged. What does this most likely indicate?",
+   "options": [
+    "The vitamin K dose was too low and should be repeated orally",
+    "The prolonged prothrombin time is not due to vitamin K deficiency",
+    "She has a congenital factor VIII deficiency",
+    "She is taking excess vitamin E",
+    "She has fat malabsorption requiring higher-dose vitamin K"
+   ],
+   "answer": 1,
+   "explain": "If an elevated PT does not improve during vitamin K therapy, the abnormality is not the result of vitamin K deficiency; in liver disease, liver cell destruction can prolong the PT. (A: 10 mg parenterally is the standard treatment dose.) (C: Factor VIII is not vitamin K–dependent, and nothing suggests a congenital disorder.) (D: Excess vitamin E is not suggested by the history.) (E: Parenteral dosing bypasses malabsorption; the lack of response points away from vitamin K deficiency.) Source: Ch 0344, Vitamin K"
+  },
+  {
+   "q": "A 26-year-old man with Wilson's disease has been treated with high-dose oral zinc for several years. He now has anemia that does not respond to oral iron. Which deficiency is most likely?",
+   "options": [
+    "Vitamin B6",
+    "Folate",
+    "Copper",
+    "Selenium",
+    "Vitamin C"
+   ],
+   "answer": 2,
+   "explain": "Copper-deficiency anemia, refractory to iron, occurs in Wilson's disease patients treated with chronic high-dose zinc, which interferes with copper absorption. (A: B6 deficiency causes microcytic anemia but is linked to isoniazid and alcohol, not zinc.) (B: Folate deficiency causes megaloblastic anemia and is linked to alcohol and specific drugs.) (D: Selenium deficiency causes cardiomyopathy (Keshan disease).) (E: Vitamin C deficiency causes scurvy.) Source: Ch 0344, Copper"
+  },
+  {
+   "q": "A 6-month-old infant has diarrhea, alopecia and a vesiculopustular, crusting rash around the mouth, perineum and extremities. The parents are related. Which nutrient's impaired absorption causes this disorder?",
+   "options": [
+    "Vitamin A",
+    "Copper",
+    "Riboflavin",
+    "Zinc",
+    "Niacin"
+   ],
+   "answer": 3,
+   "explain": "Acrodermatitis enteropathica is an autosomal recessive disorder of zinc absorption, with diarrhea, alopecia and a vesiculopustular crusting rash of the extremities, face and perineum. (A: Vitamin A deficiency causes xerophthalmia, night blindness and follicular hyperkeratosis.) (B: Copper disorders (Menkes) cause kinky hair, low ceruloplasmin and aneurysms.) (C: Riboflavin deficiency causes angular stomatitis and magenta tongue.) (E: Niacin deficiency causes pellagra with a photosensitive rash.) Source: Ch 0344, Zinc"
+  },
+  {
+   "q": "A 9-year-old girl from a low-selenium region of China develops heart failure, and echocardiography shows a dilated cardiomyopathy. What is the most likely diagnosis?",
+   "options": [
+    "Menkes kinky hair syndrome",
+    "Wet beriberi",
+    "Scurvy",
+    "Selenosis",
+    "Keshan disease"
+   ],
+   "answer": 4,
+   "explain": "Keshan disease is an endemic cardiomyopathy in children and young women in low-selenium regions of China. (A: Menkes syndrome is an X-linked copper disorder (ATP7A).) (B: Wet beriberi causes high-output heart failure from thiamine deficiency, not linked to low selenium.) (C: Scurvy is vitamin C deficiency with bleeding features.) (D: Selenosis is selenium excess (hair and nail loss, garlic breath).) Source: Ch 0344, Selenium"
   }
  ]
 },
