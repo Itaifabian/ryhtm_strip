@@ -79521,6 +79521,1104 @@ const HARRISON_TOPICS = [
  ]
 },
 {
+ "id": "harrison-ch0347-approach-to-the-patient-with-liver-disease",
+ "name": "Approach to the Patient with Liver Disease (Harrison Ch 347)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 347: Approach to the Patient with Liver Disease.",
+ "chapter": "Gastroenterology",
+ "flashcards": [
+  {
+   "front": "Three goals of evaluating a patient with liver disease?",
+   "back": "Etiologic diagnosis (incl. pattern), grading (severity/activity), staging (point in natural history, e.g. precirrhotic vs cirrhotic)"
+  },
+  {
+   "front": "Three clinical patterns of liver disease, with examples?",
+   "back": "Hepatocellular (viral hepatitis, alcohol); cholestatic/obstructive (gallstone or malignant obstruction, PBC, some drugs); mixed (cholestatic viral hepatitis, many drugs)"
+  },
+  {
+   "front": "Most common and most characteristic symptom of liver disease, and its pattern?",
+   "back": "Fatigue; after activity, rarely after rest ('afternoon' not 'morning' fatigue); intermittent"
+  },
+  {
+   "front": "Liver diseases typically causing severe RUQ pain?",
+   "back": "Gallbladder disease, liver abscess, severe sinusoidal obstruction syndrome (occasionally acute hepatitis)"
+  },
+  {
+   "front": "Itching as the presenting symptom before jaundice suggests?",
+   "back": "Chronic cholestatic disease: primary biliary cholangitis or sclerosing cholangitis (also early in obstructive jaundice/drug cholestasis)"
+  },
+  {
+   "front": "Bilirubin level below which jaundice is rarely detectable?",
+   "back": "<43 μmol/L (2.5 mg/dL); may stay detectable below this during recovery"
+  },
+  {
+   "front": "Which jaundice symptom usually comes first?",
+   "back": "Darkening of the urine, before scleral icterus"
+  },
+  {
+   "front": "Jaundice WITHOUT dark urine suggests?",
+   "back": "Indirect (unconjugated) hyperbilirubinemia: hemolysis, Gilbert (common, benign), Crigler-Najjar (rare, severe)"
+  },
+  {
+   "front": "Gilbert syndrome: prevalence and triggers?",
+   "back": "Up to 5% of the population; jaundice more noticeable after fasting and with stress"
+  },
+  {
+   "front": "Single most common risk factor for hepatitis C?",
+   "back": "Injection drug use (even in the remote past)"
+  },
+  {
+   "front": "Sexual transmission: hepatitis B/D vs C?",
+   "back": "Common for B and D; uncommon for C"
+  },
+  {
+   "front": "Transfusion dates that are risk factors for chronic viral hepatitis?",
+   "back": "Before 1992 → hepatitis C (anti-HCV screening); before 1986 → hepatitis B (anti-HBc screening)"
+  },
+  {
+   "front": "Risk factors for hepatitis A?",
+   "back": "Travel to developing areas, exposure to jaundiced persons, exposure to young children in day care"
+  },
+  {
+   "front": "Prevention of vertical hepatitis B transmission?",
+   "back": "Passive and active immunization of the infant at birth; antiviral therapy in 2nd/3rd trimester if maternal HBV DNA >200,000 IU/mL"
+  },
+  {
+   "front": "Vertical hepatitis C: frequency and prevention?",
+   "back": "Uncommon; no reliable prevention; more with HIV co-infection, prolonged/difficult labor, early membrane rupture, internal fetal monitoring, high viral load"
+  },
+  {
+   "front": "Autochthonous hepatitis E in developed countries: genotype, source, typical patient?",
+   "back": "Genotypes 3 and 4 (swine, wild animals; occasionally undercooked pork or game); mostly elderly men without risk factors"
+  },
+  {
+   "front": "Who develops chronic hepatitis E?",
+   "back": "Immunosuppressed people (transplant recipients, chemotherapy, HIV): abnormal enzymes without hepatitis B or C markers"
+  },
+  {
+   "front": "Daily alcohol intake associated with alcohol-related liver disease?",
+   "back": "Probably >2 drinks (22–30 g) per day in women, >3 drinks (33–45 g) in men; cirrhosis usually after ≥10 years of heavy drinking"
+  },
+  {
+   "front": "CAGE questions and interpretation?",
+   "back": "Cut down, Annoyed, Guilty, Eye-opener; one 'yes' raises suspicion, more than one strongly indicates abuse/dependence"
+  },
+  {
+   "front": "Childhood/adolescent liver disease + family history of liver or neuropsychiatric disease → investigate?",
+   "back": "Wilson disease"
+  },
+  {
+   "front": "Adult liver disease + family history of cirrhosis, diabetes or endocrine failure → next steps?",
+   "back": "Suspect hemochromatosis: iron studies; if abnormal, HFE genotyping (C282Y, H63D)"
+  },
+  {
+   "front": "Family history of emphysema in a liver patient → test?",
+   "back": "α1 antitrypsin level; if low, Pi genotype"
+  },
+  {
+   "front": "Most reliable physical finding in the liver examination?",
+   "back": "Hepatic tenderness"
+  },
+  {
+   "front": "Splenomegaly in chronic liver disease suggests?",
+   "back": "Underlying cirrhosis (confirm by ultrasound)"
+  },
+  {
+   "front": "Definition of hepatic failure?",
+   "back": "Signs or symptoms of hepatic encephalopathy in severe acute or chronic liver disease"
+  },
+  {
+   "front": "Major criterion for acute liver failure?",
+   "back": "Hepatic encephalopathy appearing during acute hepatitis (poor prognosis)"
+  },
+  {
+   "front": "Precipitants of encephalopathy in chronic liver disease?",
+   "back": "GI bleeding, overdiuresis, uremia, dehydration, electrolyte imbalance, infection, constipation, narcotic analgesics"
+  },
+  {
+   "front": "Trail-making test for encephalopathy?",
+   "back": "Connect 25 numbered circles; normal 15–30 s, considerably longer in early encephalopathy"
+  },
+  {
+   "front": "Hepatopulmonary syndrome: triad, hallmark and screening test?",
+   "back": "Liver disease + hypoxemia + pulmonary AV shunting; platypnea-orthodeoxia (worse upright); pulse oximetry screens"
+  },
+  {
+   "front": "Skin and eye signs pointing to specific liver diseases?",
+   "back": "Kayser-Fleischer rings → Wilson; slate-gray skin → hemochromatosis; palpable purpura → HCV cryoglobulinemia; xanthomas/hyperpigmentation → PBC/PSC; Dupuytren/parotid → alcohol"
+  },
+  {
+   "front": "Most common causes of acute liver disease?",
+   "back": "Viral hepatitis (A, B, C), drug-induced liver injury, cholangitis, alcohol-related liver disease"
+  },
+  {
+   "front": "Most common causes of chronic liver disease (order)?",
+   "back": "Hepatitis C, alcohol, nonalcoholic steatohepatitis, hepatitis B, autoimmune hepatitis, PSC, PBC, hemochromatosis, Wilson"
+  },
+  {
+   "front": "Initial liver test battery?",
+   "back": "ALT, AST, alkaline phosphatase, direct and total bilirubin, albumin, prothrombin time (γGT to confirm hepatic origin of AlkP)"
+  },
+  {
+   "front": "Autoantibodies for PBC, PSC and autoimmune hepatitis?",
+   "back": "PBC: antimitochondrial (+ high IgM); PSC: P-ANCA (+ cholangiography); AIH: ANA, smooth-muscle, LKM (+ high IgG)"
+  },
+  {
+   "front": "Diagnostic tests: acute hepatitis B vs chronic hepatitis B vs acute hepatitis A?",
+   "back": "Acute B: HBsAg + anti-HBc IgM; chronic B: HBsAg + HBeAg and/or HBV DNA; A: anti-HAV IgM"
+  },
+  {
+   "front": "Diagnostic tests for Wilson disease and α1 antitrypsin disease?",
+   "back": "Wilson: low ceruloplasmin, high urinary copper, high hepatic copper; α1AT: low level, PiZZ or PiSZ"
+  },
+  {
+   "front": "Fig. 347-1: acute vs chronic, and liver test patterns?",
+   "back": "Acute <6 months, chronic >6 months; hepatitic ↑↑ALT; mixed ↑ALT + ↑AlkP; cholestatic ↑↑AlkP, ↑↑γGT, ↑ALT"
+  },
+  {
+   "front": "When is biopsy used in acute vs chronic liver disease?",
+   "back": "Acute: only if diagnosis unclear after evaluation; chronic: often valuable for diagnosis, grading and staging"
+  },
+  {
+   "front": "First-line imaging for suspected obstructive jaundice?",
+   "back": "Ultrasound or CT (highly sensitive for biliary dilation)"
+  },
+  {
+   "front": "Test of choice to quantify liver fat; and the initial screening test?",
+   "back": "MRI–proton density fat fraction (quantitative); ultrasound for initial screening (CT not recommended)"
+  },
+  {
+   "front": "MRCP vs ERCP?",
+   "back": "MRCP: no contrast/radiation, faster, no pancreatitis risk, better than US/CT for choledocholithiasis; ERCP better for ampullary lesions and PSC and allows biopsy, brushings, therapy"
+  },
+  {
+   "front": "Recommended imaging for HCC screening and surveillance interval in cirrhosis?",
+   "back": "Ultrasound every 6–12 months (optimal regimen not established); lesions → contrast US, CT or MRI (LI-RADS)"
+  },
+  {
+   "front": "Adequate liver biopsy size for fibrosis staging?",
+   "back": "1.5–2 cm length with 10 portal tracts"
+  },
+  {
+   "front": "Why don't aminotransferases reliably grade disease? Examples.",
+   "back": "Can be normal in HBsAg carriers or mild/fluctuating hepatitis B, in chronic hepatitis C with moderate activity; unreliable in alcoholic and nonalcoholic steatohepatitis"
+  },
+  {
+   "front": "Often the first lab sign of worsening fibrosis; and why elastography can mislead?",
+   "back": "Mild thrombocytopenia; elastography measures stiffness (raised by inflammation, edema, necrosis, infiltrating cells), not fibrosis; mild-moderate fibrosis needs biopsy"
+  },
+  {
+   "front": "FIB-4 and transient elastography cutoffs (advanced fibrosis / cirrhosis)?",
+   "back": "FIB-4 (age, AST, ALT, platelets) >1.45 / >3.25; TE >7.3 kPa / >15 kPa"
+  },
+  {
+   "front": "Child-Pugh components and classes?",
+   "back": "Bilirubin, albumin, PT/INR, ascites, encephalopathy; A 5–6, B 7–9, C 10–15; ≥7 = decompensated (historic transplant listing)"
+  },
+  {
+   "front": "MELD: purpose and variables?",
+   "back": "Predicts short-term mortality awaiting transplant and after TIPS; INR, bilirubin, creatinine (+ sodium); sets US listing priority; PELD if <12 years"
+  },
+  {
+   "front": "General measures for any patient with liver disease?",
+   "back": "Limit or stop alcohol; hepatitis A and B vaccines + HCV screening; minimize medications (suspect drugs in unexplained flares)"
+  },
+  {
+   "front": "Variceal management once cirrhosis is diagnosed?",
+   "back": "Upper endoscopy; large varices → chronic beta blocker or endoscopic obliteration"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 24-year-old man notices mild yellowing of his eyes after fasting for 2 days during a stressful exam week. His urine is normal in color, his stools are normal, and he feels well. Examination is otherwise normal. Which diagnosis is most likely?",
+   "options": [
+    "Primary biliary cholangitis",
+    "Acute hepatitis A",
+    "Gilbert syndrome",
+    "Choledocholithiasis",
+    "Drug-induced cholestasis"
+   ],
+   "answer": 2,
+   "explain": "Jaundice without dark urine usually indicates indirect (unconjugated) hyperbilirubinemia. Gilbert syndrome is the common, benign form, affecting up to 5% of people, and its jaundice is more noticeable after fasting and with stress. (A: PBC is a chronic cholestatic disease, often presenting with itching before jaundice.) (B: In hepatitis, patients usually notice dark urine before scleral icterus.) (D: Biliary obstruction is cholestatic; severe cholestasis lightens the stools, and itching appears early.) (E: Drug-induced cholestasis causes early itching and a cholestatic picture, not isolated indirect hyperbilirubinemia.) Source: Ch 0347, Clinical History"
+  },
+  {
+   "q": "A 58-year-old man with long-standing cirrhosis and portal hypertension reports shortness of breath that worsens when he sits or stands up and eases when he lies down. Which test is a reliable screen for the most likely complication?",
+   "options": [
+    "Pulse oximetry",
+    "Trail-making test",
+    "Transient elastography",
+    "Upper endoscopy",
+    "Magnetic resonance cholangiopancreatography"
+   ],
+   "answer": 0,
+   "explain": "Hepatopulmonary syndrome (liver disease, hypoxemia, pulmonary AV shunting) causes platypnea and orthodeoxia. Pulse oximetry is a reliable screening test. (B: The trail-making test assesses hepatic encephalopathy.) (C: Transient elastography measures liver stiffness to stage fibrosis.) (D: Upper endoscopy screens for varices.) (E: MRCP images the biliary tree.) Source: Ch 0347, Physical Examination"
+  },
+  {
+   "q": "A 61-year-old woman with cirrhosis has a bilirubin of 2.5 mg/dL, albumin of 2.8 g/dL and INR of 1.5. Her ascites is easily controlled, and she has no encephalopathy. What are her Child-Pugh score and class?",
+   "options": [
+    "Score 6, class A",
+    "Score 11, class C",
+    "Score 7, class B",
+    "Score 8, class B",
+    "Score 9, class B"
+   ],
+   "answer": 4,
+   "explain": "Bilirubin 2.5 mg/dL = 2, albumin 2.8 g/dL = 3, INR 1.5 = 1, easily controlled ascites = 2, no encephalopathy = 1. The total of 9 is class B (7–9). (A: Class A (5–6) would need near-normal values in most factors.) (B: Class C requires a score of 10–15.) (C: A score of 7 undercounts the albumin and ascites points.) (D: A score of 8 undercounts by one point.) Source: Ch 0347, Grading and Staging (Table 347-6)"
+  },
+  {
+   "q": "A 40-year-old man is examined for suspected acute hepatitis. Which physical finding does the chapter describe as perhaps the most reliable in the liver examination?",
+   "options": [
+    "Hepatomegaly estimated by percussion",
+    "Hepatic tenderness",
+    "Spider angiomata",
+    "Palmar erythema",
+    "Splenomegaly"
+   ],
+   "answer": 1,
+   "explain": "Hepatic tenderness is perhaps the most reliable physical finding in the liver examination, sought by percussive comparison of the right and left upper quadrants. (A: Hepatomegaly is not very reliable, because liver size and shape vary and percussion and palpation are imprecise.) (C: Spider angiomata also occur in normal individuals and in pregnancy.) (D: Palmar erythema also occurs in normal individuals and in pregnancy.) (E: Splenomegaly is subtle and suggests underlying cirrhosis rather than reliably reflecting the liver.) Source: Ch 0347, Physical Examination"
+  },
+  {
+   "q": "A 16-year-old girl has elevated aminotransferases. Her uncle had liver disease, and her mother has a neuropsychiatric illness. Slit-lamp examination shows a golden-brown ring at the periphery of the cornea. Which tests should be ordered?",
+   "options": [
+    "Iron saturation and serum ferritin",
+    "α1 antitrypsin level",
+    "Antimitochondrial antibody",
+    "Serum ceruloplasmin and urinary copper",
+    "P-ANCA"
+   ],
+   "answer": 3,
+   "explain": "Severe liver disease in adolescence with a family history of liver disease or neuropsychiatric disturbance should prompt investigation for Wilson disease. Kayser-Fleischer rings support it. Tests are low ceruloplasmin and high urinary copper. (A: Iron studies screen for hemochromatosis, suggested by adult-onset disease with a family history of cirrhosis, diabetes or endocrine failure.) (B: α1 antitrypsin testing is prompted by a family history of emphysema.) (C: Antimitochondrial antibody diagnoses primary biliary cholangitis.) (E: P-ANCA is used for primary sclerosing cholangitis.) Source: Ch 0347, Clinical History; Table 347-3"
+  },
+  {
+   "q": "A 50-year-old man has mildly elevated ALT on an insurance screening. He received a blood transfusion after a car accident in 1989. He denies injection drug use, has had one lifetime sexual partner, and has not traveled. Which test is most appropriate?",
+   "options": [
+    "Anti-HCV and HCV RNA",
+    "Anti-HAV IgM",
+    "HBsAg and anti-HDV",
+    "Anti-HEV IgM",
+    "Antimitochondrial antibody"
+   ],
+   "answer": 0,
+   "explain": "Transfusion before 1992, when sensitive anti-HCV screening was introduced, is an important risk factor for chronic hepatitis C. Hepatitis C is diagnosed with anti-HCV and HCV RNA. (B: Anti-HAV IgM diagnoses hepatitis A, whose risk factors are travel, jaundiced contacts and day-care exposure.) (C: Hepatitis D requires HBsAg; his transfusion postdates 1986 anti-HBc screening and he has no other B/D risk.) (D: Hepatitis E is uncommon in developed nations and is not linked to transfusion in the chapter.) (E: Antimitochondrial antibody is for primary biliary cholangitis, not viral risk.) Source: Ch 0347, Clinical History; Table 347-3"
+  },
+  {
+   "q": "A 55-year-old kidney transplant recipient on immunosuppression has had abnormal serum aminotransferases for more than 6 months. HBsAg, anti-HBc and anti-HCV are negative, and he has not traveled. Which infection should be specifically considered?",
+   "options": [
+    "Hepatitis A",
+    "Hepatitis D",
+    "Hepatitis E",
+    "Gilbert syndrome",
+    "Hepatitis C"
+   ],
+   "answer": 2,
+   "explain": "Hepatitis E can become chronic in immunosuppressed people such as transplant recipients, presenting with abnormal enzymes without markers of hepatitis B or C. (A: Hepatitis A is listed among causes of acute liver disease; the chapter describes chronic infection in immunosuppressed hosts for hepatitis E.) (B: Hepatitis D is diagnosed with HBsAg plus anti-HDV; a negative HBsAg argues against it.) (D: Gilbert syndrome is an inherited conjugation defect causing indirect hyperbilirubinemia, not raised aminotransferases.) (E: Hepatitis C is diagnosed with anti-HCV, which is negative here.) Source: Ch 0347, Clinical History"
+  },
+  {
+   "q": "A 35-year-old man has chronic cholestatic liver tests (markedly raised alkaline phosphatase and γGT) and a positive P-ANCA. Cholangiography is planned to evaluate primary sclerosing cholangitis. Which procedure does the chapter consider more valuable for this indication?",
+   "options": [
+    "Magnetic resonance cholangiopancreatography",
+    "Endoscopic retrograde cholangiopancreatography",
+    "Contrast-enhanced CT",
+    "Transient elastography",
+    "Doppler ultrasound"
+   ],
+   "answer": 1,
+   "explain": "MRCP and ERCP are the procedures of choice for the biliary tree, but ERCP is considered more valuable for ampullary lesions and primary sclerosing cholangitis. It also allows brushings and therapy. (A: MRCP is useful for bile duct obstruction and congenital anomalies, but the chapter rates ERCP more valuable for PSC.) (C: Contrast CT is a procedure of choice for hepatic masses, not cholangiography.) (D: Transient elastography measures liver stiffness.) (E: Doppler ultrasound assesses hepatic vasculature and shunts.) Source: Ch 0347, Diagnostic Imaging"
+  },
+  {
+   "q": "A 63-year-old woman has newly diagnosed cirrhosis from chronic hepatitis C. Which approach to hepatocellular carcinoma surveillance does the chapter describe as appropriate?",
+   "options": [
+    "Contrast CT every 3 months",
+    "Serum α-fetoprotein alone once a year",
+    "MRI–proton density fat fraction once a year",
+    "Liver ultrasound every 6–12 months",
+    "No surveillance until symptoms develop"
+   ],
+   "answer": 3,
+   "explain": "Cirrhosis warrants screening and long-term surveillance for HCC. The optimal regimen is not established, but liver ultrasound every 6–12 months is an appropriate approach. (A: Ultrasound is the recommended screening modality; CT is for investigating lesions found on screening.) (B: α-fetoprotein >500 ng/mL is a diagnostic test for HCC in Table 347-3; ultrasound is the recommended surveillance modality.) (C: MRI–proton density fat fraction quantifies liver fat.) (E: Cirrhosis warrants surveillance; only patients without advanced fibrosis need not be screened.) Source: Ch 0347, Nonspecific Issues in Management"
+  },
+  {
+   "q": "A 66-year-old man with cirrhosis is brought in with new confusion and asterixis. Other causes of altered mental status have been excluded. Over the past 2 weeks he received a hepatitis A vaccine, started a beta blocker for large varices, had a surveillance liver ultrasound, has continued abstaining from alcohol, and has been constipated for 5 days. Which is the most likely precipitant of his encephalopathy?",
+   "options": [
+    "Hepatitis A vaccination",
+    "Beta blocker for large varices",
+    "Surveillance liver ultrasound",
+    "Continued alcohol abstinence",
+    "Constipation"
+   ],
+   "answer": 4,
+   "explain": "In chronic liver disease, encephalopathy is usually triggered by a complication such as GI bleeding, overdiuresis, uremia, dehydration, electrolyte imbalance, infection, constipation or narcotic analgesics. (A: Hepatitis A vaccination is recommended for all patients with liver disease not already vaccinated.) (B: Chronic beta blocker therapy is recommended when large varices are found.) (C: Liver ultrasound every 6–12 months is the recommended HCC surveillance.) (D: Abstinence is encouraged for all patients with cirrhosis.) Source: Ch 0347, Physical Examination; Nonspecific Issues in Management"
+  },
+  {
+   "q": "A 57-year-old woman with long-standing chronic hepatitis C is found to have a palpable spleen, confirmed on ultrasound, and a platelet count that has fallen mildly over 2 years. What do these findings most suggest?",
+   "options": [
+    "Advanced fibrosis or cirrhosis",
+    "Acute liver failure",
+    "An inactive carrier state",
+    "Hepatopulmonary syndrome",
+    "Gilbert syndrome"
+   ],
+   "answer": 0,
+   "explain": "Splenomegaly in chronic liver disease suggests underlying cirrhosis, and mild thrombocytopenia is often the first indication of worsening fibrosis. (B: Acute liver failure is defined by hepatic encephalopathy appearing during acute hepatitis.) (C: The inactive carrier state is a pattern of hepatitis B with HBsAg and normal aminotransferases.) (D: Hepatopulmonary syndrome requires hypoxemia and pulmonary AV shunting.) (E: Gilbert syndrome causes indirect hyperbilirubinemia.) Source: Ch 0347, Physical Examination; Grading and Staging"
+  },
+  {
+   "q": "A 48-year-old man with obesity has a bright liver on ultrasound. His physician wants a quantitative measure of liver fat to monitor his response to therapy. Which test is the test of choice, if available?",
+   "options": [
+    "Ultrasound",
+    "Computed tomography",
+    "MRI–proton density fat fraction",
+    "Transient elastography with controlled attenuation parameter",
+    "Endoscopic retrograde cholangiopancreatography"
+   ],
+   "answer": 2,
+   "explain": "MRI–proton density fat fraction gives a direct, highly sensitive and specific assessment of liver fat and is the test of choice for quantitative assessment if available. (A: Ultrasound is the initial screening test but gives an imprecise, qualitative assessment, especially of mild steatosis.) (B: CT is not recommended for assessing liver fat because of radiation and low sensitivity for mild fat.) (D: Transient elastography with CAP is an alternative screening test, with no reliable cutoff for diagnosing liver fat.) (E: ERCP visualizes the biliary tree.) Source: Ch 0347, Diagnostic Imaging (Table 347-4)"
+  },
+  {
+   "q": "A 29-year-old woman at 20 weeks' gestation is HBsAg positive with an HBV DNA of 2,000,000 IU/mL. What does the chapter recommend to prevent transmission to her infant?",
+   "options": [
+    "Immunize the infant only once maternal HBV DNA becomes undetectable",
+    "Antiviral therapy in the second or third trimester, plus passive and active immunization of the infant at birth",
+    "No intervention, because there is no reliable means of preventing vertical spread",
+    "Infant immunization only, because antiviral therapy is not indicated at this viral load",
+    "Avoidance of internal fetal monitoring as the sole preventive measure"
+   ],
+   "answer": 1,
+   "explain": "Vertical hepatitis B is prevented by passive and active immunization of the infant at birth. Antiviral therapy in the second or third trimester is recommended when maternal HBV DNA is >200,000 IU/mL. (A: Immunization is given at birth, not delayed.) (C: The lack of reliable prevention applies to vertical hepatitis C.) (D: Her viral load exceeds 200,000 IU/mL, so antiviral therapy is recommended.) (E: Internal fetal monitoring is linked to hepatitis C transmission, not a stand-alone hepatitis B prevention.) Source: Ch 0347, Clinical History"
+  },
+  {
+   "q": "A 42-year-old man with chronic hepatitis B has an acute flare with ALT 20 times the upper limit of normal. Transient elastography during the flare reads 16 kPa. How should this result be interpreted?",
+   "options": [
+    "Cirrhosis is confirmed, and no further assessment of stage is needed",
+    "The result excludes advanced fibrosis",
+    "Elastography is unaffected by disease activity, so the value is reliable",
+    "Inflammation can raise liver stiffness, so the value may overestimate fibrosis",
+    "Elastography directly measures hepatic collagen content"
+   ],
+   "answer": 3,
+   "explain": "Elastography measures liver stiffness, not fibrosis per se, and can be affected by inflammation, edema, hepatocyte necrosis and intrasinusoidal cellularity. During a severe flare the value may overstate fibrosis. (A: Noninvasive markers are affected by disease activity, so a single value during a flare cannot confirm cirrhosis.) (B: 16 kPa exceeds the Table 347-5 cutoffs; it does not exclude advanced fibrosis.) (C: The chapter states that even elastography is limited by disease activity.) (E: Elastography measures the speed of a shear wave through liver tissue, not collagen content.) Source: Ch 0347, Grading and Staging"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0348-evaluation-of-liver-function",
+ "name": "Evaluation of Liver Function (Harrison Ch 348)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 348: Evaluation of Liver Function.",
+ "chapter": "Gastroenterology",
+ "flashcards": [
+  {
+   "front": "Why are aminotransferases and alkaline phosphatase not true 'liver function' tests?",
+   "back": "They detect liver cell damage or interference with bile flow, not hepatic function"
+  },
+  {
+   "front": "Standard liver test battery?",
+   "back": "Bilirubin, aminotransferases, alkaline phosphatase, albumin, prothrombin time; >1 abnormal or persistently abnormal → liver disease likely"
+  },
+  {
+   "front": "Direct fraction below which bilirubin is considered all indirect?",
+   "back": "<15% of total"
+  },
+  {
+   "front": "Isolated unconjugated hyperbilirubinemia — causes and first step?",
+   "back": "Hemolysis, Gilbert's, Crigler-Najjar; work up for hemolysis"
+  },
+  {
+   "front": "Isolated unconjugated hyperbilirubinemia, no hemolysis, otherwise healthy?",
+   "back": "Gilbert's syndrome; no further evaluation required"
+  },
+  {
+   "front": "Conjugated hyperbilirubinemia implies?",
+   "back": "Liver or biliary tract disease (almost always)"
+  },
+  {
+   "front": "Rate-limiting step in bilirubin metabolism?",
+   "back": "Transport of conjugated bilirubin into the bile canaliculi (not conjugation)"
+  },
+  {
+   "front": "Isolated hyperbilirubinemia with >15% direct, normal other tests?",
+   "back": "Dubin-Johnson or Rotor syndrome"
+  },
+  {
+   "front": "Prognostic roles of total bilirubin?",
+   "back": "Viral hepatitis damage; alcoholic hepatitis outcome; MELD; severity of drug-induced injury; PBC"
+  },
+  {
+   "front": "Meaning of bilirubin in the urine?",
+   "back": "Conjugated bilirubin → liver disease or obstructive jaundice (unconjugated is albumin-bound, not filtered)"
+  },
+  {
+   "front": "Urine bilirubin — false positive and recovery timing?",
+   "back": "Phenothiazines (Ictotest); urine clears before serum during recovery"
+  },
+  {
+   "front": "Why is ALT more specific than AST?",
+   "back": "ALT is found primarily in liver; AST also in heart, skeletal muscle, kidney, brain, RBCs etc."
+  },
+  {
+   "front": "Prognostic value of absolute aminotransferase level in acute hepatitis?",
+   "back": "None — poor correlation with degree of damage; necrosis not required for release"
+  },
+  {
+   "front": "Aminotransferases up to 300 IU/L?",
+   "back": "Nonspecific — any liver disorder"
+  },
+  {
+   "front": "Minimal ALT elevation in asymptomatic blood donors — likely cause?",
+   "back": "Fatty liver disease"
+  },
+  {
+   "front": "Three causes of aminotransferases >1000 IU/L?",
+   "back": "Viral hepatitis, ischemic injury (prolonged hypotension, acute heart failure), toxin/drug-induced injury"
+  },
+  {
+   "front": "AST:ALT ratio suggesting alcohol-related liver disease?",
+   "back": ">2:1 suggestive, >3:1 highly suggestive; AST rarely >300, ALT often normal"
+  },
+  {
+   "front": "Why is ALT low in alcohol-related liver disease?",
+   "back": "Alcohol-induced pyridoxal phosphate deficiency"
+  },
+  {
+   "front": "AST:ALT ratio in chronic viral hepatitis/NAFLD and with cirrhosis?",
+   "back": "Typically <1; rises to >1 as cirrhosis develops"
+  },
+  {
+   "front": "Aminotransferases 1000–2000 briefly with biliary colic?",
+   "back": "Acute passage of a gallstone into the CBD; falls quickly to a cholestatic pattern"
+  },
+  {
+   "front": "Why is GGT less specific for cholestasis than ALP or 5′-nucleotidase?",
+   "back": "Diffuse location (endoplasmic reticulum and bile duct epithelium)"
+  },
+  {
+   "front": "Physiologic causes of raised alkaline phosphatase?",
+   "back": "Age >60 (1–1.5×), blood types O/B after fatty meal (intestinal), growing children (bone), late pregnancy (placental)"
+  },
+  {
+   "front": "Alkaline phosphatase >4× normal — causes?",
+   "back": "Cholestatic disorders, infiltrative disease (cancer, amyloidosis), rapid bone turnover (Paget's)"
+  },
+  {
+   "front": "How to confirm liver origin of isolated elevated ALP?",
+   "back": "5′-nucleotidase or GGT (most available); electrophoretic fractionation (most precise)"
+  },
+  {
+   "front": "Causes of isolated ALP elevation of liver origin?",
+   "back": "Early cholestasis, tumor/granulomata; PBC, sclerosing cholangitis, Hodgkin's, diabetes, hyperthyroidism, CHF, amyloidosis"
+  },
+  {
+   "front": "Isolated liver-origin ALP — next steps?",
+   "back": "Ultrasound, review drugs, check AMA; dilated ducts → MRCP; not dilated/AMA+ → liver biopsy"
+  },
+  {
+   "front": "Does ALP level distinguish intra- from extrahepatic cholestasis?",
+   "back": "No"
+  },
+  {
+   "front": "Albumin half-life and implication?",
+   "back": "18–20 days — poor marker of acute/mild dysfunction"
+  },
+  {
+   "front": "Albumin <3 g/dL in hepatitis suggests?",
+   "back": "Chronic liver disease"
+  },
+  {
+   "front": "Nonhepatic causes of hypoalbuminemia?",
+   "back": "Malnutrition, protein-losing enteropathy, nephrotic syndrome, chronic infection (IL-1/TNF)"
+  },
+  {
+   "front": "Immunoglobulin patterns in chronic liver disease?",
+   "back": "Polyclonal IgG (>100% ↑) → autoimmune hepatitis; IgM → PBC; IgA → alcoholic liver disease"
+  },
+  {
+   "front": "Clotting factor NOT made by hepatocytes?",
+   "back": "Factor VIII (vascular endothelium)"
+  },
+  {
+   "front": "Single best acute measure of hepatic synthetic function?",
+   "back": "Clotting factors / prothrombin time (rapid turnover: factor VII half-life 6 h)"
+  },
+  {
+   "front": "Factors measured by PT vs vitamin K–dependent factors?",
+   "back": "PT: II, V, VII, X; vitamin K–dependent: II, VII, IX, X"
+  },
+  {
+   "front": "Prolonged PT — distinguish vitamin K deficiency from liver disease?",
+   "back": "Vitamin K deficiency (obstruction, malabsorption) corrects with parenteral vitamin K; hepatocellular disease fails to correct"
+  },
+  {
+   "front": "PT finding of poor prognosis in acute viral hepatitis?",
+   "back": ">5 s above control, not corrected by parenteral vitamin K"
+  },
+  {
+   "front": "MELD 3.0 components?",
+   "back": "INR, total bilirubin, creatinine, albumin, sodium"
+  },
+  {
+   "front": "Blood ammonia — usefulness?",
+   "back": "Poor correlation with encephalopathy and hepatic function; arterial level correlates with outcome in fulminant hepatic failure"
+  },
+  {
+   "front": "Indications for liver biopsy?",
+   "back": "Unexplained hepatocellular disease, possible AIH, unexplained hepatomegaly/splenomegaly, uncharacterized lesions, FUO, lymphoma staging"
+  },
+  {
+   "front": "First step in cholestasis before biopsy?",
+   "back": "Assess biliary tree for obstruction (ultrasound) — biopsy is not the initial procedure"
+  },
+  {
+   "front": "Liver biopsy with significant ascites or prolonged INR?",
+   "back": "Transjugular approach"
+  },
+  {
+   "front": "FibroTest components?",
+   "back": "Haptoglobin, bilirubin, GGT, apolipoprotein A-I, α2-macroglobulin"
+  },
+  {
+   "front": "FIB-4 inputs?",
+   "back": "Age, ALT, AST, platelet count"
+  },
+  {
+   "front": "Transient elastography vs MR elastography?",
+   "back": "TE: ultrasound stiffness; MRE superior for staging but needs MRI, costlier"
+  },
+  {
+   "front": "First test for cholestatic liver tests and for suspected Budd-Chiari?",
+   "back": "Ultrasound (Doppler for Budd-Chiari)"
+  },
+  {
+   "front": "Hepatocellular pattern of chronically abnormal tests — workup?",
+   "back": "Drugs, HCV Ab, HBsAg, iron/TIBC/ferritin, ANA, SPEP, ceruloplasmin if <40, ultrasound for fat; then celiac, biopsy"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A healthy 24-year-old man has a total bilirubin of 2.4 mg/dL found on routine testing, with 8% direct. Aminotransferases, alkaline phosphatase, albumin and prothrombin time are normal, and a hemolysis workup is negative. What is the most appropriate next step?",
+   "options": [
+    "No further evaluation; attribute it to Gilbert's syndrome",
+    "Right upper quadrant ultrasound to look for dilated ducts",
+    "Liver biopsy",
+    "MRCP",
+    "Antimitochondrial antibody testing"
+   ],
+   "answer": 0,
+   "explain": "In the absence of hemolysis, an isolated unconjugated hyperbilirubinemia (<15% direct) in an otherwise healthy patient can be attributed to Gilbert's syndrome, and no further evaluation is required. (B: Ultrasound is the first test when liver tests suggest cholestasis, which they do not here.) (C: Biopsy is for hepatocellular disease of uncertain cause and similar indications, not Gilbert's.) (D: MRCP is used for dilated ducts in the cholestatic workup.) (E: AMA is checked in the cholestatic pathway when ducts are not dilated.) Source: Ch 0348, Serum Bilirubin"
+  },
+  {
+   "q": "A 52-year-old man has AST 260 IU/L and ALT 80 IU/L, with an elevated GGT. Which diagnosis does this pattern most strongly suggest?",
+   "options": [
+    "Acute viral hepatitis",
+    "Alcohol-related liver disease",
+    "Ischemic hepatitis",
+    "Acute common bile duct obstruction",
+    "Nonalcoholic fatty liver disease without cirrhosis"
+   ],
+   "answer": 1,
+   "explain": "An AST:ALT ratio >2:1 is suggestive, and >3:1 highly suggestive, of alcohol-related liver disease; AST is rarely >300 IU/L. (A: Most acute hepatocellular disorders have ALT higher than or equal to AST.) (C: Ischemic injury causes striking elevations >1000 IU/L.) (D: Acute CBD stone passage briefly raises aminotransferases to 1000–2000 IU/L.) (E: The AST:ALT ratio is typically <1 in NAFLD before cirrhosis.) Source: Ch 0348, Enzymes That Reflect Damage to Hepatocytes"
+  },
+  {
+   "q": "A 66-year-old woman is admitted with septic shock and prolonged hypotension. Two days later her AST is 3200 IU/L and ALT is 2800 IU/L. Which category of disorder does an aminotransferase level above 1000 IU/L almost always indicate?",
+   "options": [
+    "Infiltrative disease from tumor or granulomata",
+    "Uncomplicated chronic hepatitis",
+    "Extensive hepatocellular injury, such as ischemic injury",
+    "Chronic cholestatic disease",
+    "Gilbert's syndrome"
+   ],
+   "answer": 2,
+   "explain": "Aminotransferases >1000 IU/L occur almost exclusively with extensive hepatocellular injury: viral hepatitis, ischemic injury (prolonged hypotension or acute heart failure) or toxin/drug injury. (A: Infiltrative disease gives normal to slightly elevated aminotransferases (Table 348-1).) (B: Chronic hepatocellular disorders usually have aminotransferases <300 IU.) (D: Cholestasis gives normal to moderate elevations, rarely >500 IU.) (E: Gilbert's syndrome has normal aminotransferases.) Source: Ch 0348, Enzymes That Reflect Damage to Hepatocytes"
+  },
+  {
+   "q": "A 45-year-old woman has a sudden episode of severe right upper quadrant pain. Six hours later her ALT is 1400 IU/L. Over the next days the aminotransferases fall rapidly while alkaline phosphatase and bilirubin rise. What is the most likely explanation?",
+   "options": [
+    "Acute viral hepatitis",
+    "Toxin- or drug-induced liver injury",
+    "Autoimmune hepatitis",
+    "Passage of a gallstone into the common bile duct",
+    "Alcohol-related hepatitis"
+   ],
+   "answer": 3,
+   "explain": "During the acute phase of biliary obstruction from a gallstone passing into the CBD, aminotransferases can briefly reach 1000–2000 IU/L, then decrease quickly as tests evolve to a cholestatic pattern. (A: Viral hepatitis can exceed 1000 IU/L, but the rapid evolution to a cholestatic pattern is characteristic of stone passage.) (B: Drug-induced injury causes high levels but the chapter does not describe this rapid shift to cholestasis.) (C: Autoimmune hepatitis is suggested by prolonged hepatitis and raised IgG.) (E: In alcohol-related disease the AST is rarely >300 IU/L.) Source: Ch 0348, Enzymes That Reflect Damage to Hepatocytes"
+  },
+  {
+   "q": "A 34-year-old woman in the third trimester of a normal pregnancy has an alkaline phosphatase of 2× normal. Her bilirubin, aminotransferases and GGT are normal. What is the most likely source of the alkaline phosphatase?",
+   "options": [
+    "Bile canalicular injury",
+    "Bone growth",
+    "Intestinal isoenzyme after a fatty meal",
+    "Hepatic infiltration by granulomata",
+    "The placenta"
+   ],
+   "answer": 4,
+   "explain": "Alkaline phosphatase is elevated late in normal pregnancy because of the influx of placental alkaline phosphatase. (A: Normal GGT and bilirubin argue against a liver (cholestatic) source.) (B: Bone alkaline phosphatase rises in children and adolescents with rapid bone growth.) (C: Intestinal ALP rises after fatty meals in blood types O and B.) (D: Granulomatous infiltration is a liver source, which a normal GGT argues against.) Source: Ch 0348, Enzymes That Reflect Cholestasis"
+  },
+  {
+   "q": "An asymptomatic 50-year-old man has an isolated alkaline phosphatase of 3× normal; bilirubin and aminotransferases are normal. Which test is the most available and best-substantiated way to determine whether the enzyme is of liver origin?",
+   "options": [
+    "Serum 5′-nucleotidase or GGT",
+    "Serum albumin",
+    "Prothrombin time",
+    "Blood ammonia",
+    "AST:ALT ratio"
+   ],
+   "answer": 0,
+   "explain": "The second, best-substantiated and most available approach to the source of ALP is measuring serum 5′-nucleotidase or GGT; electrophoretic fractionation is the most precise. (B: Albumin measures biosynthetic function, not the source of ALP.) (C: The PT measures clotting factor synthesis.) (D: Ammonia correlates poorly with hepatic function.) (E: The AST:ALT ratio concerns hepatocellular injury patterns.) Source: Ch 0348, Enzymes That Reflect Cholestasis"
+  },
+  {
+   "q": "A 58-year-old woman has jaundice and an alkaline phosphatase of 6× normal. Her team debates whether the very high alkaline phosphatase indicates extrahepatic obstruction rather than intrahepatic cholestasis. Which statement is correct?",
+   "options": [
+    "Values >4× normal indicate extrahepatic obstruction",
+    "The level of alkaline phosphatase does not help distinguish intrahepatic from extrahepatic cholestasis",
+    "Values >4× normal indicate primary biliary cholangitis",
+    "Intrahepatic cholestasis never raises the alkaline phosphatase above 3× normal",
+    "A very high alkaline phosphatase excludes malignant obstruction"
+   ],
+   "answer": 1,
+   "explain": "The level of ALP elevation does not distinguish intrahepatic from extrahepatic cholestasis; values are similar in cancer, CBD stone, stricture and intrahepatic causes such as drugs, PBC and sepsis. (A: Values >4× normal also occur with intrahepatic cholestasis and infiltrative disease.) (C: >4× normal occurs in many cholestatic and infiltrative disorders, not specifically PBC.) (D: Intrahepatic cholestasis (drugs, PBC, sepsis) produces similarly increased values.) (E: Obstructive jaundice from cancer produces similar values.) Source: Ch 0348, Enzymes That Reflect Cholestasis"
+  },
+  {
+   "q": "A 40-year-old man with chronic pancreatitis and steatorrhea has an INR of 2.1. Albumin and aminotransferases are normal. Which finding best supports vitamin K deficiency rather than hepatocellular disease as the cause?",
+   "options": [
+    "A prolonged PT that worsens over 48 hours",
+    "An elevated factor VIII level",
+    "Correction of the PT after parenteral vitamin K",
+    "An albumin of 3.8 g/dL",
+    "An elevated blood ammonia"
+   ],
+   "answer": 2,
+   "explain": "PT prolongation from vitamin K deficiency (obstructive jaundice, fat malabsorption) corrects with parenteral vitamin K; in chronic hepatocellular disease it fails to correct. (A: Progressive prolongation does not distinguish the two causes.) (B: Factor VIII is made by vascular endothelium, not hepatocytes.) (D: Normal albumin is consistent with either cause in an acute setting, since albumin changes slowly.) (E: Ammonia correlates poorly with hepatic function.) Source: Ch 0348, Coagulation Factors"
+  },
+  {
+   "q": "A 29-year-old woman has acute hepatitis with an AST of 1800 IU/L. Which laboratory finding is the single best acute measure of her hepatic synthetic function?",
+   "options": [
+    "Serum albumin",
+    "Serum aminotransferase level",
+    "Serum alkaline phosphatase",
+    "Prothrombin time",
+    "Blood ammonia"
+   ],
+   "answer": 3,
+   "explain": "Because of their rapid turnover, clotting factors, measured by the prothrombin time, are the single best acute measure of hepatic synthetic function. (A: Albumin's 18–20-day half-life makes it a poor indicator of acute dysfunction.) (B: Aminotransferase levels reflect injury, not function, and have no prognostic significance.) (C: Alkaline phosphatase reflects cholestasis, not synthesis.) (E: Ammonia correlates poorly with hepatic function.) Source: Ch 0348, Coagulation Factors"
+  },
+  {
+   "q": "A 38-year-old woman has 4 months of fatigue, ALT 420 IU/L and a polyclonal increase in IgG to more than twice normal. Viral serologies are negative. Which diagnosis should this immunoglobulin pattern raise?",
+   "options": [
+    "Autoimmune hepatitis",
+    "Primary biliary cholangitis",
+    "Alcohol-related liver disease",
+    "Gilbert's syndrome",
+    "Hemolysis"
+   ],
+   "answer": 0,
+   "explain": "Diffuse polyclonal increases in IgG are common in autoimmune hepatitis; increases >100% should alert the clinician to it. (B: IgM increases are common in primary biliary cholangitis.) (C: IgA increases occur in alcoholic liver disease.) (D: Gilbert's syndrome causes an isolated unconjugated hyperbilirubinemia with normal tests.) (E: Hemolysis causes isolated unconjugated hyperbilirubinemia, not hepatitis.) Source: Ch 0348, Serum Globulins"
+  },
+  {
+   "q": "A 61-year-old man with cirrhosis presents with confusion. A resident proposes measuring the venous blood ammonia to confirm and grade hepatic encephalopathy. What does the chapter say about this use?",
+   "options": [
+    "Blood ammonia correlates closely with the severity of encephalopathy",
+    "There is very poor correlation between blood ammonia and the presence or severity of acute encephalopathy",
+    "A normal ammonia excludes encephalopathy",
+    "Ammonia accurately reflects hepatic synthetic function",
+    "Ammonia is only elevated when hepatic function is severely impaired"
+   ],
+   "answer": 1,
+   "explain": "There is very poor correlation between the presence or severity of acute encephalopathy and blood ammonia, and also poor correlation with hepatic function. (A: The chapter states the correlation is very poor.) (C: Given the poor correlation, ammonia cannot be used this way.) (D: Ammonia correlates poorly with hepatic function.) (E: Ammonia can be elevated with portal hypertension and shunting despite near-normal hepatic function.) Source: Ch 0348, Ammonia"
+  },
+  {
+   "q": "A 55-year-old woman has a cholestatic pattern of liver tests: alkaline phosphatase 5× normal and bilirubin 3.2 mg/dL. What is the most appropriate first diagnostic test?",
+   "options": [
+    "Percutaneous liver biopsy",
+    "Antimitochondrial antibody alone",
+    "Ultrasound of the liver and biliary tree",
+    "Liver biopsy via the transjugular route",
+    "FibroTest"
+   ],
+   "answer": 2,
+   "explain": "Ultrasonography is the first test when liver tests suggest cholestasis, to look for dilated intra- or extrahepatic ducts or gallstones. (A: Liver biopsy should not be the initial procedure in cholestasis; the biliary tree is assessed first.) (B: AMA is checked after ultrasound shows the ducts are not dilated.) (D: The transjugular route is for patients with ascites or prolonged INR, and biopsy is not the first step anyway.) (E: FibroTest estimates fibrosis; it does not assess biliary obstruction.) Source: Ch 0348, Ultrasonography"
+  },
+  {
+   "q": "A 49-year-old man with suspected autoimmune hepatitis needs a liver biopsy, but he has significant ascites and a prolonged INR. What is the most appropriate approach?",
+   "options": [
+    "Percutaneous biopsy under local anesthesia",
+    "Abandon tissue diagnosis entirely",
+    "Diagnose by serum alkaline phosphatase level",
+    "Transjugular liver biopsy",
+    "Rely on the blood ammonia level"
+   ],
+   "answer": 3,
+   "explain": "Significant ascites and prolonged INR contraindicate percutaneous biopsy; the biopsy can be performed via the transjugular approach. (A: Percutaneous biopsy is contraindicated here.) (B: Prolonged hepatitis with possible autoimmune hepatitis is an indication of proven value for biopsy.) (C: ALP does not diagnose autoimmune hepatitis.) (E: Ammonia correlates poorly with hepatic function and does not diagnose AIH.) Source: Ch 0348, Liver Biopsy"
+  },
+  {
+   "q": "A 52-year-old man with MASLD has an AST of 48 IU/L, ALT of 62 IU/L and a platelet count of 160,000/μL. His physician wants a simple noninvasive fibrosis estimate from routine laboratory values. Which index uses age, ALT, AST and platelet count?",
+   "options": [
+    "FibroTest",
+    "Enhanced Liver Fibrosis test",
+    "MELD 3.0 score",
+    "Transient elastography",
+    "FIB-4 index"
+   ],
+   "answer": 4,
+   "explain": "FIB-4 is calculated from age, ALT, AST and platelet count and is validated in HCV, HBV and MASLD. (A: FibroTest uses haptoglobin, bilirubin, GGT, apolipoprotein A-I and α2-macroglobulin.) (B: ELF uses type III procollagen peptide, hyaluronic acid and TIMP-1.) (C: MELD 3.0 uses INR, bilirubin, creatinine, albumin and sodium to measure decompensation.) (D: Transient elastography measures liver stiffness by ultrasound, not laboratory values.) Source: Ch 0348, Noninvasive Tests to Detect Hepatic Fibrosis"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0349-the-hyperbilirubinemias",
+ "name": "The Hyperbilirubinemias (Harrison Ch 349)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 349: The Hyperbilirubinemias.",
+ "chapter": "Gastroenterology",
+ "flashcards": [
+  {
+   "front": "Main source of bilirubin?",
+   "back": "Hemoglobin of senescent red cells (70–90%); bilirubin is the end product of heme degradation"
+  },
+  {
+   "front": "How is unconjugated bilirubin carried in plasma?",
+   "back": "Tightly bound to albumin (insoluble in water)"
+  },
+  {
+   "front": "Enzyme that conjugates bilirubin?",
+   "back": "UGT1A1 (bilirubin-UDP-glucuronosyltransferase) → mono- and diglucuronides; conjugation is obligatory for biliary excretion"
+  },
+  {
+   "front": "Canalicular transporter for conjugated bilirubin, and its disease?",
+   "back": "MRP2 (ABCC2) — mutated in Dubin-Johnson syndrome"
+  },
+  {
+   "front": "UGT1 gene: mutation in exons 2–5 vs in exon A1?",
+   "back": "Exons 2–5: all UGT1 isoforms affected (e.g., CN-IA); exon A1: only bilirubin conjugation affected (CN-IB)"
+  },
+  {
+   "front": "Why no bilirubin in urine with unconjugated hyperbilirubinemia?",
+   "back": "Unconjugated bilirubin is albumin-bound (not filtered) and has no tubular secretion; only conjugates appear in urine"
+  },
+  {
+   "front": "Effect of renal failure on conjugated hyperbilirubinemia?",
+   "back": "Jaundice is amplified — the kidney acts as an overflow valve for conjugated bilirubin"
+  },
+  {
+   "front": "Maximum sustained bilirubin from hemolysis alone?",
+   "back": "~4 mg/dL (68 μmol/L); marrow can only increase output ~8-fold. Higher implies hepatic dysfunction"
+  },
+  {
+   "front": "Direct-reacting fraction in pure hemolysis?",
+   "back": "≤15% of total bilirubin"
+  },
+  {
+   "front": "Gallstone complication of chronic hemolysis?",
+   "back": "Pigment (bilirubin) stones → cholecystitis, biliary obstruction"
+  },
+  {
+   "front": "Causes of ineffective erythropoiesis raising bilirubin?",
+   "back": "Thalassemia major, B12/folate megaloblastic anemia, congenital erythropoietic porphyria, lead poisoning, dyserythropoietic anemias (up to 70% of bilirubin)"
+  },
+  {
+   "front": "Drugs that impair hepatic bilirubin uptake?",
+   "back": "Rifampin, novobiocin, flavaspidic acid, cholecystographic contrast; resolves on stopping"
+  },
+  {
+   "front": "Drugs that inhibit UGT1A1 (unconjugated hyperbilirubinemia)?",
+   "back": "Atazanavir (and indinavir), novobiocin, chloramphenicol, gentamicin, pregnanediol"
+  },
+  {
+   "front": "Physiologic neonatal jaundice: timing and peak?",
+   "back": "Days 2–5; peak typically <5–10 mg/dL; normal by 2 weeks"
+  },
+  {
+   "front": "Neonatal bilirubin level conferring kernicterus risk?",
+   "back": "Rapid rise or >20 mg/dL (340 μmol/L); bilirubin crosses immature BBB, deposits in basal ganglia"
+  },
+  {
+   "front": "Treatments for severe neonatal unconjugated hyperbilirubinemia?",
+   "back": "Phototherapy (water-soluble photoisomers excreted into bile) and exchange transfusion"
+  },
+  {
+   "front": "Breast milk jaundice vs Lucey-Driscoll syndrome?",
+   "back": "Breast milk: fatty acids in milk inhibit conjugation (or ↑ enterohepatic circulation). Lucey-Driscoll: UGT1A1 inhibitor in maternal serum"
+  },
+  {
+   "front": "Crigler-Najjar I: bilirubin, UGT1A1 and phenobarbital?",
+   "back": "20–45 mg/dL from birth, lifelong; UGT1A1 absent; no response to phenobarbital"
+  },
+  {
+   "front": "Crigler-Najjar I: liver tests, bile and urine?",
+   "back": "Normal aminotransferases/ALP, no hemolysis; bile pale with almost no glucuronides; no urinary bilirubin"
+  },
+  {
+   "front": "Crigler-Najjar I inheritance and type IA vs IB?",
+   "back": "Autosomal recessive; IA (majority) common-exon mutation, other drugs' glucuronidation also defective; IB exon A1, bilirubin only"
+  },
+  {
+   "front": "Crigler-Najjar I outcome and definitive treatment?",
+   "back": "Kernicterus in infancy before phototherapy; late kernicterus after febrile illness; early liver transplantation is best hope"
+  },
+  {
+   "front": "Crigler-Najjar II: UGT1A1 and bile?",
+   "back": "UGT1A1 ≤10% of normal; bile pigmented with characteristic ↑ monoglucuronides"
+  },
+  {
+   "front": "Test distinguishing CN-II from CN-I?",
+   "back": "Phenobarbital lowers bilirubin by >25% in CN-II (to ~3–5 mg/dL, not normal); no response in CN-I"
+  },
+  {
+   "front": "Why give phenobarbital in CN-II?",
+   "back": "Kernicterus can occur with intercurrent illness or fasting (↑ bilirubin, ↓ albumin); a single bedtime dose often suffices"
+  },
+  {
+   "front": "Gilbert syndrome: typical lab picture?",
+   "back": "Mild unconjugated hyperbilirubinemia (usually <3 mg/dL), otherwise normal liver tests and histology"
+  },
+  {
+   "front": "What raises bilirubin in Gilbert syndrome?",
+   "back": "Fasting/reduced calories, stress, fatigue, alcohol, intercurrent illness"
+  },
+  {
+   "front": "Gilbert: UGT1A1 activity and phenobarbital response?",
+   "back": "10–35% of normal; phenobarbital normalizes bilirubin"
+  },
+  {
+   "front": "Gilbert syndrome prevalence and age at diagnosis?",
+   "back": "Up to 8%; usually at/after puberty or adulthood on routine labs"
+  },
+  {
+   "front": "Usual Western genetic basis of Gilbert syndrome?",
+   "back": "Homozygous extra TA in UGT1A1 promoter (A[TA]7TAA); autosomal recessive; necessary but not sufficient"
+  },
+  {
+   "front": "Chemotherapy drug dangerous in Gilbert syndrome?",
+   "back": "Irinotecan (CPT-11): SN-38 glucuronidated by UGT1A1 → intractable diarrhea, myelosuppression"
+  },
+  {
+   "front": "HIV drugs causing hyperbilirubinemia, worst in Gilbert?",
+   "back": "Atazanavir and indinavir (UGT1A1 inhibition)"
+  },
+  {
+   "front": "Can conjugated/unconjugated fractions separate intrahepatic vs extrahepatic cholestasis?",
+   "back": "No; fractionation mainly separates parenchymal/obstructive (mixed) from inherited/hemolytic (unconjugated) disorders"
+  },
+  {
+   "front": "Dubin-Johnson: bilirubin pattern and other labs?",
+   "back": "Predominantly conjugated, typically 2–5 mg/dL, with bilirubinuria; ALP and aminotransferases normal"
+  },
+  {
+   "front": "What unmasks Dubin-Johnson in women?",
+   "back": "Pregnancy or oral contraceptives (also intercurrent illness)"
+  },
+  {
+   "front": "Dubin-Johnson liver histology?",
+   "back": "Dark coarsely granular lysosomal pigment in centrilobular hepatocytes; liver may be grossly black"
+  },
+  {
+   "front": "Dubin-Johnson urinary coproporphyrins?",
+   "back": "Total normal, but ≥80% isomer I (normally ~75% isomer III)"
+  },
+  {
+   "front": "Dubin-Johnson gene and inheritance?",
+   "back": "ABCC2 (MRP2); autosomal recessive"
+  },
+  {
+   "front": "Rotor syndrome vs Dubin-Johnson?",
+   "back": "Rotor: no liver pigment, gallbladder visualized, total urinary coproporphyrin ↑ with isomer I <70%, no BSP reflux"
+  },
+  {
+   "front": "Rotor syndrome defect and drug concern?",
+   "back": "Combined OATP1B1 + OATP1B3 deficiency; possible toxicity of drugs they take up, e.g., statins"
+  },
+  {
+   "front": "Pruritus in Dubin-Johnson/Rotor?",
+   "back": "No — bile acids normal"
+  },
+  {
+   "front": "BRIC: clinical pattern?",
+   "back": "Recurrent episodes of pruritus and jaundice (↑ ALP, conjugated bilirubin) lasting weeks–months, complete resolution between; early episodes mimic viral hepatitis"
+  },
+  {
+   "front": "BRIC prognosis and treatment?",
+   "back": "No cirrhosis; treatment symptomatic only; transplant rarely for disabling symptoms"
+  },
+  {
+   "front": "PFIC1 (Byler's disease)?",
+   "back": "FIC1 (ATP8B1) mutation; infantile cholestasis → malnutrition, growth failure, end-stage liver disease in childhood"
+  },
+  {
+   "front": "PFIC2 and PFIC3 defects?",
+   "back": "PFIC2: BSEP (ABCB11) bile acid exporter; PFIC3: MDR3 (ABCB4) phospholipid excretion"
+  },
+  {
+   "front": "Which PFIC has high serum GGT?",
+   "back": "Only PFIC3 (MDR3); GGT normal/mildly ↑ in BRIC and PFIC1/2"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 19-year-old man is noted to be mildly jaundiced after 2 days of a viral illness with poor oral intake. Total bilirubin is 2.8 mg/dL, almost entirely unconjugated. Aminotransferases, alkaline phosphatase and albumin are normal, and there is no evidence of hemolysis. Repeat testing a month later shows a bilirubin of 1.1 mg/dL. What is the most likely diagnosis?",
+   "options": [
+    "Gilbert syndrome",
+    "Dubin-Johnson syndrome",
+    "Crigler-Najjar syndrome type I",
+    "Rotor syndrome",
+    "Isolated hemolysis"
+   ],
+   "answer": 0,
+   "explain": "Gilbert syndrome causes mild, fluctuating unconjugated hyperbilirubinemia (usually <3 mg/dL) with normal liver tests; it rises with reduced caloric intake and intercurrent illness, and values are often temporarily normal. (B: Dubin-Johnson causes predominantly conjugated hyperbilirubinemia with bilirubinuria.) (C: CN-I causes 20–45 mg/dL from the neonatal period, lifelong.) (D: Rotor syndrome causes predominantly conjugated hyperbilirubinemia.) (E: The stem excludes hemolysis, and isolated hemolysis would not produce this fasting-related fluctuation with normal tests.) Source: Ch 0349, Gilbert Syndrome"
+  },
+  {
+   "q": "A 40-year-old man with a chronic hemolytic anemia has a total bilirubin of 9 mg/dL, of which 45% is direct-reacting. What is the best interpretation?",
+   "options": [
+    "Hemolysis alone accounts for this level",
+    "There is concomitant hepatic dysfunction",
+    "Coexisting Gilbert syndrome explains the direct fraction",
+    "He has Crigler-Najjar syndrome type I",
+    "Ineffective erythropoiesis explains the pattern"
+   ],
+   "answer": 1,
+   "explain": "Hemolysis alone cannot sustain bilirubin above ~4 mg/dL, because the marrow can raise output only eightfold; higher values imply concomitant hepatic dysfunction. Pure hemolysis also keeps the direct fraction ≤15%. (A: Hemolysis alone is capped at ~4 mg/dL with a direct fraction ≤15%.) (C: Gilbert syndrome causes unconjugated hyperbilirubinemia and would not raise the direct-reacting fraction.) (D: CN-I presents from the neonatal period with 20–45 mg/dL unconjugated bilirubin.) (E: Ineffective erythropoiesis produces only modest unconjugated hyperbilirubinemia.) Source: Ch 0349, Increased Bilirubin Production"
+  },
+  {
+   "q": "A 2-month-old infant of consanguineous parents has had unconjugated hyperbilirubinemia of 25–30 mg/dL since the first days of life. Aminotransferases and alkaline phosphatase are normal, there is no hemolysis, bile is nearly colorless, and a trial of phenobarbital produces no change in bilirubin. Phototherapy has been started. What offers the best hope of preventing brain injury and death?",
+   "options": [
+    "Lifelong nightly phenobarbital",
+    "Observation, since levels normalize by 2 weeks of age",
+    "Early liver transplantation",
+    "Isolated hepatocyte transplantation as the established standard",
+    "Stopping breastfeeding"
+   ],
+   "answer": 2,
+   "explain": "This is CN-I (lifelong 20–45 mg/dL, normal liver tests, colorless bile, no phenobarbital response). Early liver transplantation remains the best hope to prevent brain injury and death. (A: CN-I does not respond to phenobarbital or other enzyme inducers.) (B: Normalization by 2 weeks describes physiologic neonatal jaundice; CN-I persists for life.) (D: Isolated hepatocyte transplantation has been used only in a small number of cases.) (E: Breast milk jaundice is a different, conjugation-inhibiting effect of milk fatty acids; it does not cause lifelong 25–30 mg/dL levels.) Source: Ch 0349, Crigler-Najjar Syndrome, Type I"
+  },
+  {
+   "q": "A 6-year-old child has an unconjugated bilirubin of 12 mg/dL with normal aminotransferases, normal alkaline phosphatase and no hemolysis. The differential is Crigler-Najjar type I vs type II. Which finding favors type II?",
+   "options": [
+    "Normal serum aminotransferases",
+    "Absence of hemolysis",
+    "Autosomal recessive inheritance",
+    "A fall in serum bilirubin of more than 25% on phenobarbital",
+    "Normal hepatic histology"
+   ],
+   "answer": 3,
+   "explain": "A >25% fall in serum bilirubin with enzyme inducers such as phenobarbital distinguishes CN-II from CN-I. (A: Routine liver tests are normal in both types.) (B: Neither type has hemolysis.) (C: Both are predominantly autosomal recessive.) (E: Hepatic histology is normal in both.) Source: Ch 0349, Crigler-Najjar Syndrome, Type II"
+  },
+  {
+   "q": "A 15-year-old with Crigler-Najjar syndrome type II takes phenobarbital and has a stable bilirubin of 4 mg/dL. He asks why he must keep taking it. What is the main reason the drug is recommended?",
+   "options": [
+    "It normalizes the serum bilirubin",
+    "It prevents progression to cirrhosis",
+    "It restores UGT1A1 activity to normal",
+    "It prevents hemolysis",
+    "Kernicterus can occur during intercurrent illness or fasting"
+   ],
+   "answer": 4,
+   "explain": "Kernicterus, though uncommon in CN-II, has occurred in adolescents and adults during intercurrent illness or fasting, which raise bilirubin and lower albumin; phenobarbital is therefore widely recommended. (A: On phenobarbital, bilirubin does not return to normal; it typically stays at 3–5 mg/dL.) (B: CN-II has normal hepatic histology and other liver tests; cirrhosis is not its course.) (C: The bilirubin response is often not accompanied by measurable UGT1A1 induction.) (D: CN-II occurs without hemolysis.) Source: Ch 0349, Crigler-Najjar Syndrome, Type II"
+  },
+  {
+   "q": "A 55-year-old man with metastatic colon cancer has long-standing mild unconjugated hyperbilirubinemia attributed to Gilbert syndrome. Which agent, whose active metabolite is glucuronidated specifically by bilirubin-UDP-glucuronosyltransferase, has caused intractable diarrhea and myelosuppression in such patients?",
+   "options": [
+    "Irinotecan (CPT-11)",
+    "A statin",
+    "Phenobarbital",
+    "An estrogen-containing oral contraceptive",
+    "Chloramphenicol"
+   ],
+   "answer": 0,
+   "explain": "Irinotecan's active metabolite SN-38 is glucuronidated specifically by UGT1A1; in Gilbert syndrome it has caused intractable diarrhea and myelosuppression. (B: Statin toxicity is the concern in Rotor syndrome, because OATP1B1/1B3 mediate statin uptake.) (C: Phenobarbital lowers bilirubin to normal in Gilbert syndrome.) (D: Oral contraceptives worsen Dubin-Johnson syndrome.) (E: Chloramphenicol inhibits UGT1A1, but the chapter does not describe this toxicity profile for it.) Source: Ch 0349, Gilbert Syndrome"
+  },
+  {
+   "q": "A 24-year-old woman develops jaundice 2 months after starting an oral contraceptive. Bilirubin is 4 mg/dL, predominantly conjugated, with bilirubinuria. Alkaline phosphatase and aminotransferases are normal, and she has no pruritus. Liver biopsy shows dark, coarsely granular pigment in centrilobular hepatocytes. What is the diagnosis?",
+   "options": [
+    "Rotor syndrome",
+    "Dubin-Johnson syndrome",
+    "Benign recurrent intrahepatic cholestasis",
+    "Gilbert syndrome",
+    "Progressive familial intrahepatic cholestasis type 3"
+   ],
+   "answer": 1,
+   "explain": "Dubin-Johnson syndrome: predominantly conjugated hyperbilirubinemia with otherwise normal tests, unmasked by oral contraceptives or pregnancy, and dark pigment in centrilobular hepatocytes. (A: In Rotor syndrome the liver has no increased pigmentation.) (C: BRIC episodes have itching and raised alkaline phosphatase.) (D: Gilbert syndrome is unconjugated, with no bilirubinuria.) (E: PFIC3 presents with severe childhood cholestasis and high GGT.) Source: Ch 0349, Dubin-Johnson Syndrome"
+  },
+  {
+   "q": "A 30-year-old man has mild conjugated hyperbilirubinemia with bilirubinuria and otherwise normal liver tests. Which urinary coproporphyrin result supports Dubin-Johnson syndrome over Rotor syndrome?",
+   "options": [
+    "Markedly increased total coproporphyrin, with isomer I under 70%",
+    "Normal total coproporphyrin, with about 75% isomer III",
+    "Normal total coproporphyrin, with at least 80% isomer I",
+    "Absent urinary coproporphyrin",
+    "Increased total coproporphyrin, with at least 80% isomer III"
+   ],
+   "answer": 2,
+   "explain": "In Dubin-Johnson syndrome, total urinary coproporphyrin is normal but ≥80% is isomer I. (A: A substantially increased total with isomer I usually <70% is the Rotor pattern.) (B: About 75% isomer III is the normal pattern.) (D: Total coproporphyrin content is normal in Dubin-Johnson, not absent.) (E: The Dubin-Johnson shift is toward isomer I, not isomer III.) Source: Ch 0349, Dubin-Johnson Syndrome; Rotor Syndrome"
+  },
+  {
+   "q": "A 35-year-old woman has Rotor syndrome due to combined deficiency of OATP1B1 and OATP1B3. Which drug class raises particular concern for toxicity because these transporters normally mediate its hepatic uptake?",
+   "options": [
+    "Irinotecan",
+    "Oral contraceptives",
+    "Phenobarbital",
+    "Statins",
+    "HIV protease inhibitors"
+   ],
+   "answer": 3,
+   "explain": "OATP1B1 and OATP1B3 normally mediate hepatic uptake of drugs such as statins, so drug toxicity must be considered in Rotor syndrome. (A: Irinotecan toxicity relates to UGT1A1 deficiency (Gilbert syndrome).) (B: Oral contraceptives worsen Dubin-Johnson syndrome.) (C: Phenobarbital is an enzyme inducer used in CN-II.) (E: HIV protease inhibitors (indinavir, atazanavir) cause hyperbilirubinemia by inhibiting UGT1A1.) Source: Ch 0349, Rotor Syndrome"
+  },
+  {
+   "q": "A 28-year-old man has his third episode of intense pruritus and jaundice, with high alkaline phosphatase and conjugated bilirubin. Two earlier episodes, each lasting several weeks, were diagnosed as acute viral hepatitis and resolved completely. Between episodes his examination and liver tests are normal. Which statement about his condition is correct?",
+   "options": [
+    "It does not lead to cirrhosis, and treatment during episodes is symptomatic",
+    "A specific drug can prevent or shorten the episodes",
+    "It progresses to end-stage liver disease in childhood or early adulthood",
+    "Phenobarbital normalizes his bilirubin between episodes",
+    "Early liver transplantation is needed to prevent brain injury"
+   ],
+   "answer": 0,
+   "explain": "BRIC is benign: it does not lead to cirrhosis or end-stage liver disease, and treatment during episodes is symptomatic. (B: No specific treatment prevents or shortens episodes.) (C: Progression to end-stage liver disease in childhood describes PFIC1 (Byler's disease).) (D: Phenobarbital normalizing bilirubin describes Gilbert syndrome; BRIC is normal between episodes anyway.) (E: Transplantation to prevent brain injury applies to CN-I; in BRIC, transplant has been used only for disabling symptoms.) Source: Ch 0349, Benign Recurrent Intrahepatic Cholestasis"
+  },
+  {
+   "q": "A well term newborn develops jaundice on day 3. Total bilirubin is 8 mg/dL, almost all unconjugated. There is no hemolysis. What course is expected?",
+   "options": [
+    "Lifelong unconjugated hyperbilirubinemia",
+    "Decline to normal adult concentrations within about 2 weeks",
+    "Need for exchange transfusion at the current level",
+    "Progression to predominantly conjugated hyperbilirubinemia",
+    "Persistence until a maternal serum inhibitor is cleared"
+   ],
+   "answer": 1,
+   "explain": "Physiologic neonatal jaundice appears between days 2 and 5, peaks typically below 5–10 mg/dL, and declines to adult levels within 2 weeks. (A: Lifelong hyperbilirubinemia describes Crigler-Najjar syndrome.) (C: Kernicterus risk arises with a rapid rise or levels >20 mg/dL.) (D: Transient conjugated neonatal hyperbilirubinemia occurs especially with hemolysis, which is absent.) (E: A maternal serum UGT1A1 inhibitor describes Lucey-Driscoll syndrome, not routine physiologic jaundice.) Source: Ch 0349, Physiologic Neonatal Jaundice"
+  },
+  {
+   "q": "A premature infant's unconjugated bilirubin rises rapidly to 22 mg/dL. What is the principal danger at this level?",
+   "options": [
+    "Tubular injury as the kidney excretes unconjugated bilirubin",
+    "Formation of pigment gallstones",
+    "Bilirubin crossing the immature blood-brain barrier and depositing in the basal ganglia",
+    "Progressive hepatic fibrosis",
+    "Overflow of bilirubin into the urine"
+   ],
+   "answer": 2,
+   "explain": "A rapidly rising level or >20 mg/dL puts the infant at risk of kernicterus: bilirubin crosses the immature blood-brain barrier and precipitates in the basal ganglia. (A: Unconjugated bilirubin is not filtered or secreted by the kidney.) (B: Pigment stones follow prolonged hemolysis.) (D: Neonatal jaundice reflects immature bilirubin disposition, not hepatic fibrosis.) (E: Unconjugated bilirubin does not appear in urine.) Source: Ch 0349, Physiologic Neonatal Jaundice"
+  },
+  {
+   "q": "A 3-year-old child has severe cholestasis since infancy with pruritus and growth failure. Serum GGT is markedly elevated, and bile shows decreased phospholipids. Which gene is most likely mutated?",
+   "options": [
+    "ATP8B1 (FIC1)",
+    "ABCB11 (BSEP)",
+    "ABCC2 (MRP2)",
+    "ABCB4 (MDR3)",
+    "SLCO1B1 and SLCO1B3 (OATP1B1/1B3)"
+   ],
+   "answer": 3,
+   "explain": "PFIC3 results from MDR3 (ABCB4) mutation, which impairs canalicular phospholipid excretion; it is the only PFIC with high serum GGT. (A: FIC1 mutations (PFIC1, BRIC1) have normal GGT.) (B: BSEP mutations (PFIC2, BRIC2) have normal GGT.) (C: MRP2 mutation causes Dubin-Johnson syndrome, without cholestasis.) (E: OATP1B1/1B3 deficiency causes Rotor syndrome, without cholestasis.) Source: Ch 0349, Progressive Familial Intrahepatic Cholestasis"
+  },
+  {
+   "q": "A 70-year-old man with conjugated hyperbilirubinemia from biliary obstruction develops acute kidney failure, after which his jaundice deepens further without new liver injury. What best explains this?",
+   "options": [
+    "Loss of renal tubular secretion of unconjugated bilirubin",
+    "Reduced glomerular filtration of albumin-bound unconjugated bilirubin",
+    "Increased enterohepatic circulation of urobilinogen",
+    "Inhibition of the canalicular transporter MRP2",
+    "Loss of renal excretion of filtered conjugated bilirubin, which normally acts as an overflow valve"
+   ],
+   "answer": 4,
+   "explain": "Conjugated bilirubin is filtered at the glomerulus, so the kidney acts as an overflow valve; renal failure amplifies the jaundice of conjugated hyperbilirubinemia. (A: There is no tubular mechanism for renal secretion of unconjugated bilirubin.) (B: Unconjugated bilirubin is too tightly bound to albumin to be filtered at all.) (C: Urobilinogen enterohepatic circulation is a gut process, not the renal overflow mechanism.) (D: MRP2 deficiency is the Dubin-Johnson defect, not a consequence of renal failure.) Source: Ch 0349, Renal Excretion of Bilirubin Conjugates"
+  }
+ ]
+},
+{
  "id": "harrison-ch0350-acute-viral-hepatitis",
  "name": "Acute Viral Hepatitis (Harrison Ch 350)",
  "blurb": "Step 2 CK review of Harrison's 22e Chapter 350: Acute Viral Hepatitis.",
@@ -79923,6 +81021,384 @@ const HARRISON_TOPICS = [
    ],
    "answer": 1,
    "explain": "Anti-HCV without HCV RNA means spontaneous or treatment-induced recovery. Antibody doesn't protect against reinfection. (A: Requires RNA.) (C: Requires RNA.) (D: There is no vaccine.) (E: RNA appears before antibody.) Source: Ch 0350, Laboratory Features"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0351-toxic-and-drug-induced-hepatitis",
+ "name": "Toxic and Drug-Induced Hepatitis (Harrison Ch 351)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 351: Toxic and Drug-Induced Hepatitis.",
+ "chapter": "Gastroenterology",
+ "flashcards": [
+  {
+   "front": "Most common cause of acute liver failure overall (per Ch 351)?",
+   "back": "Drug-induced liver injury (DILI); acetaminophen is the most common cause in the Western world"
+  },
+  {
+   "front": "Direct toxic vs idiosyncratic hepatotoxicity?",
+   "back": "Direct: predictable, dose-dependent, short latency (hours), reproducible morphology. Idiosyncratic: rare (1 in 10³–10⁵), unpredictable, not clearly dose-dependent, typically 5–90 days after starting"
+  },
+  {
+   "front": "Examples of direct hepatotoxins?",
+   "back": "Acetaminophen, carbon tetrachloride and trichloroethylene (centrilobular necrosis), Amanita phalloides (massive necrosis; ~10 mg lethal = one mushroom)"
+  },
+  {
+   "front": "Hepatic 'adaptation' — what and which drugs?",
+   "back": "Mild transient aminotransferase rises that resolve despite continued use: INH, valproate, phenytoin, statins"
+  },
+  {
+   "front": "Drugs whose idiosyncratic DILI characteristically shows hypersensitivity features?",
+   "back": "Phenytoin and TMP-SMX (rash, fever, arthralgia, eosinophilia)"
+  },
+  {
+   "front": "Four drugs causing autoimmune hepatitis-like DILI with positive ANA?",
+   "back": "Nitrofurantoin, minocycline, hydralazine, α-methyldopa"
+  },
+  {
+   "front": "Most common morphologic form of idiosyncratic DILI?",
+   "back": "Hepatocellular: spotty lobular necrosis with lymphocytic infiltrate resembling acute viral hepatitis (e.g. INH, ciprofloxacin)"
+  },
+  {
+   "front": "Spectrum of drug-induced cholestasis with examples?",
+   "back": "Bland (estrogens, 17α-androgens); inflammatory (amoxicillin-clavulanate, oxacillin, erythromycin estolate); sclerosing cholangitis (intrahepatic floxuridine); vanishing bile duct syndrome (carbamazepine, levofloxacin)"
+  },
+  {
+   "front": "R value — definition and cutoffs?",
+   "back": "ALT ÷ alk phos, each as multiple of ULN: >5 hepatocellular; 2–5 mixed; <2 cholestatic"
+  },
+  {
+   "front": "Drug cause of hepatic veno-occlusive disease?",
+   "back": "High-dose cyclophosphamide, melphalan or busulfan before bone marrow transplant (sinusoidal injury); also pyrrolizidine alkaloids"
+  },
+  {
+   "front": "Nodular regenerative hyperplasia — what and causes?",
+   "back": "Portal hypertension without cirrhosis; oxaliplatin chemotherapy, excess vitamin A"
+  },
+  {
+   "front": "Drugs implicated in cirrhosis?",
+   "back": "Methotrexate, tamoxifen, amiodarone"
+  },
+  {
+   "front": "Oral contraceptive liver effects?",
+   "back": "Cholestasis without necrosis/fat/hypersensitivity (genetic susceptibility, more with prior cholestasis of pregnancy); FNH, adenoma, rarely HCC, Budd-Chiari"
+  },
+  {
+   "front": "Peliosis hepatis — drug causes?",
+   "back": "Anabolic or contraceptive steroids (blood-filled cysts)"
+  },
+  {
+   "front": "Drugs causing hepatic granulomas?",
+   "back": "Sulfonamides, quinidine, diltiazem, carbamazepine, allopurinol"
+  },
+  {
+   "front": "Drugs causing fatty liver (Table 351-2)?",
+   "back": "Amiodarone, high-dose IV tetracycline, valproic acid, zidovudine/dideoxynucleosides, methotrexate, asparaginase, tamoxifen"
+  },
+  {
+   "front": "Hy's Law?",
+   "back": "Jaundice during a phase 3 drug trial predicts serious hepatotoxicity: ~10 jaundice cases per 1 case of acute liver failure"
+  },
+  {
+   "front": "How is DILI diagnosed?",
+   "back": "Presumptive: temporal association, biochemical type, extrahepatic features, drug's track record, and exclusion of other causes (RUCAM/DILIN/RECAM aids)"
+  },
+  {
+   "front": "Does chronic liver disease increase DILI frequency?",
+   "back": "Generally no (outcome may be worse); exceptions include aspirin, methotrexate, INH, antiretrovirals, BMT conditioning with hepatitis C"
+  },
+  {
+   "front": "When to stop a suspected hepatotoxic drug?",
+   "back": "At the first sign of an adverse reaction or when aminotransferases reach 5× ULN; continued use despite symptoms is linked to death"
+  },
+  {
+   "front": "DILI → acute liver failure: frequency and outcome?",
+   "back": "10% of DILI; <30% recover spontaneously; >40% undergo transplantation"
+  },
+  {
+   "front": "Specific therapy for DILI?",
+   "back": "Largely supportive except NAC for acetaminophen; NAC helped non-acetaminophen ALF (early encephalopathy) but not FDA-approved; steroids/silibinin/ursodiol of uncertain value"
+  },
+  {
+   "front": "Acetaminophen toxic doses?",
+   "back": "Single 10–15 g may injure; ≥25 g usually fatal fulminant; 8 g/d over several days → liver failure; as low as 2 g in chronic alcohol use"
+  },
+  {
+   "front": "Acetaminophen toxic metabolite and detoxification?",
+   "back": "CYP2E1 → NAPQI, detoxified by glutathione to mercapturic acid; excess forms protein adducts → centrilobular necrosis"
+  },
+  {
+   "front": "What potentiates acetaminophen hepatotoxicity?",
+   "back": "Chronic alcohol (induces CYP2E1, lowers glutathione), phenobarbital, INH, starvation/poor oral intake (low glutathione)"
+  },
+  {
+   "front": "Timeline of acetaminophen poisoning?",
+   "back": "4–12 h: N/V, diarrhea, abdominal pain, shock; 24–48 h: GI symptoms abate, liver injury appears; 3–5 days: peak, liver failure"
+  },
+  {
+   "front": "Biochemical signature of acetaminophen hepatotoxicity?",
+   "back": "Aminotransferases often >10,000 IU/L with LOW bilirubin (hyperacute injury)"
+  },
+  {
+   "front": "Acetaminophen levels predicting outcome?",
+   "back": ">300 μg/mL at 4 h predicts severe damage; <150 μg/mL makes injury highly unlikely"
+  },
+  {
+   "front": "Thresholds for NAC on the nomogram (Ch 351)?",
+   "back": ">200 μg/mL at 4 h or >100 μg/mL at 8 h (level drawn 4–8 h after ingestion)"
+  },
+  {
+   "front": "Timing of NAC?",
+   "back": "Start within 8 h; may be partly effective up to 24–36 h; also used when injury has evolved; give presumptively if overdose suspected"
+  },
+  {
+   "front": "IV NAC regimen (Ch 351)?",
+   "back": "140 mg/kg loading over 1 h, then 70 mg/kg every 4 h for 15–20 doses"
+  },
+  {
+   "front": "NAC mechanism?",
+   "back": "Sulfhydryl donor that repletes glutathione"
+  },
+  {
+   "front": "Charcoal/cholestyramine in acetaminophen overdose?",
+   "back": "Not effective >30 min after ingestion; do gastric lavage before other oral agents"
+  },
+  {
+   "front": "Predictor of need for transplant in acetaminophen ALF?",
+   "back": "Early arterial lactate >3.5 mmol/L"
+  },
+  {
+   "front": "Kidney injury in severe acetaminophen toxicity?",
+   "back": "Nearly 75%; virtually always self-limited"
+  },
+  {
+   "front": "FDA acetaminophen safety changes?",
+   "back": "Max daily dose lowered from 4 g to 3 g (less with chronic alcohol); ≤325 mg per tablet in opioid combinations"
+  },
+  {
+   "front": "INH hepatotoxicity — frequency and adaptation?",
+   "back": "10% get early aminotransferase rises, mostly mild (ALT <200) and resolving on continued therapy"
+  },
+  {
+   "front": "INH hepatotoxicity risk factors?",
+   "back": "Age (rises after 35, highest >50, lowest <20), alcoholism, barbiturates, rifampin, pyrazinamide; latency up to 6 months"
+  },
+  {
+   "front": "Best way to limit fatal INH hepatitis?",
+   "back": "Teach patients to report nausea, fatigue or jaundice and stop INH — most deaths follow continued use despite symptoms (monthly LFTs questioned)"
+  },
+  {
+   "front": "Valproate hepatotoxicity — who, histology, treatment?",
+   "back": "Mainly children (mitochondrial enzyme defects, POLG mutations); microvesicular fat + centrilobular necrosis; IV carnitine may help"
+  },
+  {
+   "front": "Nitrofurantoin hepatotoxicity?",
+   "back": "Chronic hepatitis identical to autoimmune hepatitis (ANA, ASMA), often after repeated courses for cystitis; may need steroids; can have pulmonary fibrosis"
+  },
+  {
+   "front": "Most common cause of DILI in the US and Europe?",
+   "back": "Amoxicillin-clavulanate: mixed/cholestatic injury, may start after the drug is stopped; can cause vanishing bile duct syndrome"
+  },
+  {
+   "front": "Amiodarone hepatotoxicity?",
+   "back": "Aminotransferase rises in 15–50%; rare 'pseudoalcoholic' injury (steatosis, Mallory hyaline, cirrhosis); lamellar bodies on EM; persists months after stopping"
+  },
+  {
+   "front": "Young man with cholestatic jaundice, ALT <100, bilirubin >20 mg/dL?",
+   "back": "Anabolic steroid (androgen) use — most common CAM liver injury; bland cholestasis, resolves over weeks to months"
+  },
+  {
+   "front": "TMP-SMX hepatotoxicity?",
+   "back": "Several weeks latency, eosinophilia/rash/DRESS; from sulfamethoxazole; higher risk with HIV"
+  },
+  {
+   "front": "Statins and liver tests?",
+   "back": "Rises >3× in 1–2%; routine LFT monitoring unnecessary; needn't stop for isolated asymptomatic rises; safe in HCV and fatty liver"
+  },
+  {
+   "front": "Herbal and dietary supplement DILI?",
+   "back": ">20% of US DILI; weight-loss products most common after anabolic steroids; pyrrolizidine alkaloids → veno-occlusive injury"
+  },
+  {
+   "front": "Checkpoint inhibitor hepatitis?",
+   "back": "Weeks after ipilimumab/pembrolizumab/nivolumab; ANA+; steroid-responsive; often can restart therapy"
+  },
+  {
+   "front": "Antiretroviral combination to avoid in HIV/HCV on ribavirin?",
+   "back": "Didanosine or stavudine — severe mitochondrial toxicity and lactic acidosis"
+  },
+  {
+   "front": "HBV co-infection risk with HAART?",
+   "back": "Withdrawing the anti-HBV agent (e.g. tenofovir) can cause immune-mediated hepatitis on reconstitution"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 24-year-old woman is brought in confused. ALT is 9200 IU/L, AST 8100 IU/L and total bilirubin 1.4 mg/dL. Her roommate found empty pill bottles, but the patient denies taking any overdose. Which is the most appropriate next step?",
+   "options": [
+    "Liver biopsy to establish the cause before treatment",
+    "Start N-acetylcysteine now on a presumptive diagnosis",
+    "Withhold treatment until she admits the ingestion",
+    "High-dose glucocorticoids",
+    "Ursodeoxycholic acid"
+   ],
+   "answer": 1,
+   "explain": "Very high aminotransferases with a low bilirubin are the signature of acetaminophen injury. Even when the overdose is denied, a presumptive diagnosis is reasonable, and N-acetylcysteine is safe and effective. (A: DILI is a presumptive diagnosis; biopsy is not needed before giving the proven antidote.) (C: Denial of overdose or altered mentation is expected and should not delay presumptive treatment.) (D: Glucocorticoids are of uncertain value even for DILI with allergic features, and have no role here.) (E: Ursodeoxycholic acid is of uncertain value for cholestatic DILI, not acetaminophen injury.) Source: Ch 0351, Acetaminophen Hepatotoxicity"
+  },
+  {
+   "q": "A 50-year-old man has new liver test abnormalities after starting a drug. ALT is 3× the upper limit of normal and alkaline phosphatase is 4× the upper limit of normal. What are his R value and injury pattern?",
+   "options": [
+    "R = 0.75; hepatocellular",
+    "R = 1.3; mixed",
+    "R = 5.3; hepatocellular",
+    "R = 0.75; cholestatic",
+    "R = 2.5; mixed"
+   ],
+   "answer": 3,
+   "explain": "R = ALT ÷ alkaline phosphatase, each as a multiple of the upper limit of normal: 3 ÷ 4 = 0.75. An R value below 2.0 indicates cholestatic injury. (A: R = 0.75 is correct, but hepatocellular injury needs R >5.0.) (B: 1.3 is a miscalculation, and mixed injury needs R between 2.0 and 5.0.) (C: 5.3 is a miscalculation; ALT is lower than alkaline phosphatase here.) (E: 2.5 is a miscalculation.) Source: Ch 0351, Liver Injury Caused by Drugs"
+  },
+  {
+   "q": "A 23-year-old male bodybuilder has 3 weeks of anorexia, malaise and deep jaundice. ALT is 85 IU/L, alkaline phosphatase is moderately elevated and bilirubin is 24 mg/dL. Viral serologies are negative. What is the most likely cause?",
+   "options": [
+    "Anabolic steroid–containing supplement",
+    "Acetaminophen overdose",
+    "Isoniazid hepatitis",
+    "Statin hepatotoxicity",
+    "Trimethoprim-sulfamethoxazole hypersensitivity"
+   ],
+   "answer": 0,
+   "explain": "In a young man, jaundice with a cholestatic rather than hepatitic profile almost invariably turns out to be androgen use. Aminotransferases are usually below 100 IU/L and bilirubin often exceeds 20 mg/dL. (B: Acetaminophen gives aminotransferases often above 10,000 IU/L with a low bilirubin.) (C: Isoniazid causes hepatocellular injury resembling viral hepatitis.) (D: Statins cause asymptomatic aminotransferase rises; meaningful injury is rare.) (E: TMP-SMX injury is mainly hepatocellular with eosinophilia and rash, which he lacks.) Source: Ch 0351, Anabolic Steroids"
+  },
+  {
+   "q": "A 55-year-old man started isoniazid for latent tuberculosis 3 weeks ago. He feels well. Routine testing shows ALT 120 IU/L (upper limit of normal 40), with normal bilirubin. Which is the most appropriate management?",
+   "options": [
+    "Stop isoniazid permanently",
+    "Liver biopsy",
+    "Continue isoniazid and teach him to report nausea, fatigue or jaundice",
+    "Add glucocorticoids",
+    "Start N-acetylcysteine"
+   ],
+   "answer": 2,
+   "explain": "About 10% of INH recipients develop early, mild (ALT <200 IU/L) aminotransferase rises that resolve despite continued therapy. This adaptation allows continuing INH if symptoms and progressive rises do not follow; teaching patients to report symptoms may limit serious outcomes best. (A: Stopping is indicated at the first sign of an adverse reaction or at 5× the upper limit of normal; he is asymptomatic at 3×.) (B: Biopsy is not needed for a mild, adaptive rise.) (D: Glucocorticoids have no role in adaptive aminotransferase rises.) (E: N-acetylcysteine is the antidote for acetaminophen, not INH.) Source: Ch 0351, Isoniazid Hepatotoxicity"
+  },
+  {
+   "q": "A 62-year-old woman with recurrent cystitis has taken repeated antibiotic courses over 2 years. She now has fatigue, a chronic cough and dyspnea. Aminotransferases are elevated, with positive antinuclear and smooth muscle antibodies, and biopsy looks identical to autoimmune hepatitis. Which drug is most likely responsible?",
+   "options": [
+    "Amoxicillin-clavulanate",
+    "Trimethoprim-sulfamethoxazole",
+    "Ciprofloxacin",
+    "Atorvastatin",
+    "Nitrofurantoin"
+   ],
+   "answer": 4,
+   "explain": "Nitrofurantoin, often reused for recurrent cystitis in women, can cause chronic hepatitis indistinguishable from autoimmune hepatitis, with ANA and smooth muscle antibodies. Interstitial pulmonary fibrosis with chronic cough and dyspnea may accompany it. (A: Amoxicillin-clavulanate causes mixed or cholestatic injury, not an autoimmune phenotype.) (B: TMP-SMX causes hepatocellular injury with eosinophilia, rash and hypersensitivity features.) (C: Ciprofloxacin causes hepatocellular injury resembling viral hepatitis.) (D: Clinically meaningful statin hepatotoxicity is rare and not autoimmune.) Source: Ch 0351, Nitrofurantoin Hepatotoxicity"
+  },
+  {
+   "q": "A 68-year-old man finished a course of amoxicillin-clavulanate for community-acquired pneumonia 10 days ago. He now has jaundice and pruritus with a predominantly cholestatic profile. Which feature best fits amoxicillin-clavulanate hepatotoxicity?",
+   "options": [
+    "Prominent rash and eosinophilia",
+    "Onset after the drug has already been stopped",
+    "Aminotransferases above 10,000 IU/L",
+    "Positive antinuclear and smooth muscle antibodies",
+    "Microvesicular steatosis with lactic acidosis"
+   ],
+   "answer": 1,
+   "explain": "Amoxicillin-clavulanate hepatotoxicity has a relatively long latency, so injury may begin after the drug is withdrawn. It causes mixed or mainly cholestatic injury with prolonged jaundice and pruritus. (A: Rash is quite uncommon with amoxicillin-clavulanate; eosinophilia and rash are typical of TMP-SMX.) (C: Aminotransferases above 10,000 IU/L are characteristic of acetaminophen.) (D: Autoantibodies point to nitrofurantoin, minocycline, hydralazine or methyldopa.) (E: Microvesicular steatosis with lactic acidosis reflects mitochondrial toxicity (e.g. valproate, older antiretrovirals).) Source: Ch 0351, Amoxicillin-Clavulanate Hepatotoxicity"
+  },
+  {
+   "q": "A 6-year-old girl on sodium valproate for seizures develops jaundice and encephalopathy. Liver biopsy shows microvesicular fat and centrilobular bridging necrosis. Which host factor most increases susceptibility to this injury?",
+   "options": [
+    "A mitochondrial enzyme deficiency, such as a DNA polymerase γ1 mutation",
+    "Glutathione depletion from starvation",
+    "CYP2E1 induction by alcohol",
+    "A genetic defect in canalicular transporter proteins",
+    "Chronic hepatitis C infection"
+   ],
+   "answer": 0,
+   "explain": "Valproate hepatotoxicity is more common in persons with mitochondrial enzyme deficiencies and is linked to mutations in mitochondrial DNA polymerase γ1. (B: Starvation lowers glutathione and potentiates acetaminophen toxicity.) (C: Alcohol induction of CYP2E1 potentiates acetaminophen toxicity.) (D: Canalicular transporter defects underlie estrogen-induced cholestasis and cholestasis of pregnancy.) (E: Hepatitis C is an exception for BMT conditioning regimens, not valproate.) Source: Ch 0351, Sodium Valproate Hepatotoxicity"
+  },
+  {
+   "q": "A 30-year-old man took an unknown amount of acetaminophen. His plasma level 8 h after ingestion is 160 μg/mL. Which is the most appropriate next step?",
+   "options": [
+    "No treatment, because the level is below 200 μg/mL",
+    "Activated charcoal alone",
+    "Repeat the level in 24 h before deciding",
+    "Start N-acetylcysteine",
+    "Immediate listing for liver transplantation"
+   ],
+   "answer": 3,
+   "explain": "N-acetylcysteine is indicated for levels above 200 μg/mL at 4 h or above 100 μg/mL at 8 h. A level of 160 μg/mL at 8 h exceeds the 8-h threshold. (A: The 200 μg/mL threshold applies at 4 h; at 8 h the threshold is 100 μg/mL.) (B: Charcoal is not effective more than 30 min after ingestion.) (C: Therapy should begin within 8 h; waiting loses benefit.) (E: Transplantation is considered only if liver failure develops despite N-acetylcysteine.) Source: Ch 0351, Treatment: Acetaminophen Overdosage"
+  },
+  {
+   "q": "A 58-year-old woman with fatty liver disease takes atorvastatin. Routine testing shows an asymptomatic, isolated ALT of twice the upper limit of normal. Which is the most appropriate management?",
+   "options": [
+    "Stop the statin permanently",
+    "Monthly liver tests for as long as she takes statins",
+    "Continue the statin",
+    "Liver biopsy",
+    "Switch to nicotinic acid"
+   ],
+   "answer": 2,
+   "explain": "Experts advised that liver test monitoring is unnecessary in statin users and that statins need not be stopped for asymptomatic isolated aminotransferase rises. Statins are safe in hepatic steatosis. (A: Statin hepatotoxicity is not increased in steatosis, and isolated rises do not require stopping.) (B: Routine liver test monitoring was judged unnecessary.) (D: Biopsy is not indicated for an isolated asymptomatic rise.) (E: Nicotinic acid itself causes mixed hepatitis/cholestatic injury (Table 351-2).) Source: Ch 0351, HMG-CoA Reductase Inhibitors"
+  },
+  {
+   "q": "A 35-year-old woman has acute liver failure after an acetaminophen overdose despite N-acetylcysteine. Which early finding best identifies a patient highly likely to need liver transplantation?",
+   "options": [
+    "Acute kidney injury",
+    "Arterial lactate above 3.5 mmol/L",
+    "Aminotransferases above 10,000 IU/L",
+    "A low serum bilirubin",
+    "An acetaminophen level below 150 μg/mL"
+   ],
+   "answer": 1,
+   "explain": "Early arterial lactate above 3.5 mmol/L distinguishes patients with acetaminophen acute liver failure highly likely to need transplantation. (A: Acute kidney injury occurs in nearly 75% of severe cases and is virtually always self-limited.) (C: Aminotransferases above 10,000 IU/L are common in acetaminophen injury and do not identify transplant need.) (D: A low bilirubin is part of the typical hyperacute signature.) (E: A level below 150 μg/mL suggests liver injury is highly unlikely.) Source: Ch 0351, Treatment: Acetaminophen Overdosage"
+  },
+  {
+   "q": "A 60-year-old man receiving pembrolizumab for metastatic melanoma develops active hepatitis 5 weeks into treatment, with a positive ANA. His tumor is responding. Which is the most appropriate management?",
+   "options": [
+    "Permanently stop pembrolizumab",
+    "N-acetylcysteine",
+    "Ursodeoxycholic acid",
+    "Liver transplant evaluation",
+    "Glucocorticoids, holding pembrolizumab temporarily"
+   ],
+   "answer": 4,
+   "explain": "Checkpoint inhibitor hepatitis appears within weeks, is associated with a positive ANA and responds to glucocorticoids. The agent may be halted temporarily and is often restarted, and tolerated better, if the tumor is responding. (A: In many cases the agent can be restarted, so permanent cessation is not required.) (B: N-acetylcysteine is the antidote for acetaminophen.) (C: Ursodeoxycholic acid is of uncertain value for cholestatic DILI.) (D: Few deaths occur, and the hepatitis responds to glucocorticoids.) Source: Ch 0351, Checkpoint Inhibitor and Other Immunotherapies for Cancer"
+  },
+  {
+   "q": "A 52-year-old man who drinks heavily every day took 4 g/d of acetaminophen for 4 days for a toothache and now has severe hepatocellular injury. Which mechanism best explains his heightened susceptibility?",
+   "options": [
+    "Alcohol induces CYP2E1 and suppresses glutathione, increasing toxic NAPQI",
+    "Excess glucuronide and sulfate conjugates directly injure hepatocytes",
+    "An HLA-linked idiosyncratic immune reaction",
+    "Blockade of bile canalicular transport pumps",
+    "A mitochondrial DNA polymerase mutation"
+   ],
+   "answer": 0,
+   "explain": "Alcohol induces CYP2E1, increasing formation of the toxic metabolite NAPQI, and suppresses hepatic glutathione. In chronic alcohol users the toxic dose may be as low as 2 g. (B: Sulfate and glucuronide conjugates are innocuous.) (C: Acetaminophen is a direct, dose-related toxin, not an idiosyncratic one.) (D: Canalicular pump injury underlies cholestatic reactions, not centrilobular necrosis.) (E: Mitochondrial DNA polymerase mutations relate to valproate toxicity.) Source: Ch 0351, Acetaminophen Hepatotoxicity"
+  },
+  {
+   "q": "A 47-year-old woman drinks a Chinese herbal tea containing comfrey every day. She develops hepatomegaly and ascites. Which liver lesion is most likely?",
+   "options": [
+    "Massive hepatic necrosis",
+    "Peliosis hepatis",
+    "Vanishing bile duct syndrome",
+    "Veno-occlusive (sinusoidal obstruction) injury",
+    "Hepatic granulomas"
+   ],
+   "answer": 3,
+   "explain": "Comfrey contains pyrrolizidine alkaloids, which often contaminate Chinese herbal preparations and cause veno-occlusive injury leading to sinusoidal hepatic vein obstruction. (A: Massive hepatic necrosis is typical of *Amanita phalloides*.) (B: Peliosis hepatis is linked to anabolic or contraceptive steroids.) (C: Vanishing bile duct syndrome is linked to carbamazepine, levofloxacin and amoxicillin-clavulanate.) (E: Granulomas are linked to sulfonamides, quinidine and allopurinol.) Source: Ch 0351, Alternative and Complementary Medicines"
+  },
+  {
+   "q": "During a phase 3 trial of a new drug, 30 participants develop jaundice from hepatocellular injury. According to Hy's Law, about how many cases of acute liver failure would be expected?",
+   "options": [
+    "30",
+    "None",
+    "3",
+    "15",
+    "300"
+   ],
+   "answer": 2,
+   "explain": "Hy's Law describes a 10:1 ratio between jaundice cases and acute liver failure in drug trials, so 30 jaundice cases predict about 3 cases of liver failure. (A: That would be a 1:1 ratio.) (B: Jaundice in a phase 3 trial signals that serious liver injury is likely.) (D: That would be a 2:1 ratio.) (E: That reverses the 10:1 ratio.) Source: Ch 0351, Liver Injury Caused by Drugs"
   }
  ]
 },
@@ -82091,6 +83567,762 @@ const HARRISON_TOPICS = [
  ]
 },
 {
+ "id": "harrison-ch0362-primary-immune-deficiency-diseases",
+ "name": "Primary Immune Deficiency Diseases (Harrison Ch 362)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 362: Primary Immune Deficiency Diseases.",
+ "chapter": "Allergy & Immunology",
+ "flashcards": [
+  {
+   "front": "Infection pattern → immune defect: recurrent sinus/bronchial infections?",
+   "back": "Antibody (B-cell) defect"
+  },
+  {
+   "front": "Infection pattern → immune defect: viral, recurrent Candida, opportunistic infections?",
+   "back": "T-cell defect"
+  },
+  {
+   "front": "Infection pattern → immune defect: skin infections and deep-seated abscesses?",
+   "back": "Innate (phagocyte) defect, e.g. CGD; also AD hyper-IgE syndrome"
+  },
+  {
+   "front": "Infection pattern → immune defect: invasive bacterial infections?",
+   "back": "Complement deficiency, innate signaling defect, asplenia or antibody defect"
+  },
+  {
+   "front": "Relative frequency of PID categories?",
+   "back": "B-cell (antibody) 60–70%; T-cell ~20%; innate ~10%"
+  },
+  {
+   "front": "Severe congenital neutropenia: count, hallmark and diagnosis?",
+   "back": "Neutrophils <500/μL from birth; ABSENCE OF PUS; bone marrow shows block at promyelocyte stage"
+  },
+  {
+   "front": "Most common gene in SCN, and its two caveats on G-CSF?",
+   "back": "ELANE (50%); some refractory to G-CSF (→ HSCT); G-CSF-treated ELANE patients at risk of AML"
+  },
+  {
+   "front": "SCN treatment?",
+   "back": "Hygiene, oral/dental care, TMP-SMX prophylaxis, subcutaneous G-CSF; HSCT if refractory"
+  },
+  {
+   "front": "WHIM syndrome?",
+   "back": "Warts, hypogammaglobulinemia, infections, myelokathexis; CXCR4 gain of function (cells retained in marrow)"
+  },
+  {
+   "front": "Asplenia: infections, diagnosis, prevention?",
+   "back": "Fulminant encapsulated bacteria; abdominal US + Howell-Jolly bodies; twice-daily oral penicillin + vaccination"
+  },
+  {
+   "front": "Leukocyte adhesion deficiency: clues?",
+   "back": "Pus-free infections, impaired wound healing, delayed umbilical cord separation, marked leukocytosis >30,000/μL"
+  },
+  {
+   "front": "LAD treatment?",
+   "back": "Severe: HSCT (gene therapy considered); anti-IL-17A mitigates inflammatory complications"
+  },
+  {
+   "front": "CGD: defect and inheritance?",
+   "back": "NADPH oxidase → no ROS in phagolysosome; ~70% X-linked recessive (gp91phox), 30% autosomal"
+  },
+  {
+   "front": "CGD: typical organisms?",
+   "back": "Catalase-positive bacteria (S. aureus, Serratia), Burkholderia cepacia, Aspergillus (molds), mycobacteria in some regions"
+  },
+  {
+   "front": "CGD: sites of infection and noninfectious lesions?",
+   "back": "Abscesses in lymph nodes, liver, lungs; skin folliculitis; sterile granulomas → obstruction (bladder, pylorus), colitis, restrictive lung disease"
+  },
+  {
+   "front": "CGD diagnostic test?",
+   "back": "ROS production assay: dihydrorhodamine (DHR) or nitroblue tetrazolium (NBT)"
+  },
+  {
+   "front": "CGD prophylaxis and cure?",
+   "back": "TMP-SMX + daily itraconazole (IFN-γ controversial); HSCT is established curative therapy"
+  },
+  {
+   "front": "CGD liver abscess management?",
+   "back": "Antibiotics together with glucocorticoids"
+  },
+  {
+   "front": "Mendelian susceptibility to mycobacterial disease?",
+   "back": "IL-12–IFN-γ axis defects → narrow susceptibility to TB/NTM (and Salmonella); consider in persistent mycobacterial infection; IFN-γ bypasses IL-12/IL-12R defect"
+  },
+  {
+   "front": "Isolated herpes simplex encephalitis in a child — PID?",
+   "back": "TLR3 pathway defect (TLR3, UNC93B, TRIF, TBK1, TRAF3) → defective type I IFN"
+  },
+  {
+   "front": "Recurrent invasive Neisseria infection — which complement defects?",
+   "back": "Lytic phase C5–C8 (C9 less) or alternative pathway (factor D, properdin)"
+  },
+  {
+   "front": "Classic pathway complement deficiency (C1q, C1r, C1s, C4, C2) — risks?",
+   "back": "Invasive/respiratory bacterial infections and autoimmunity, notably SLE"
+  },
+  {
+   "front": "Complement deficiency screening and prevention?",
+   "back": "CH50 (classic) and AP50 (alternative); vaccination + daily oral penicillin"
+  },
+  {
+   "front": "SCID: age and presentation?",
+   "back": "3–6 months: oral candidiasis, failure to thrive, protracted diarrhea, P. jirovecii pneumonia; live-vaccine infection (rotavirus, disseminated BCG)"
+  },
+  {
+   "front": "SCID: clues on routine tests?",
+   "back": "Lymphopenia (>90%) and absent thymic shadow on chest x-ray"
+  },
+  {
+   "front": "SCID newborn screening test?",
+   "back": "TREC (T-cell receptor excision circles) on the Guthrie card"
+  },
+  {
+   "front": "Most frequent SCID type?",
+   "back": "γc (X-linked) or JAK3 (AR) deficiency: T−NK−B+ (30–40%)"
+  },
+  {
+   "front": "ADA deficiency SCID?",
+   "back": "T−B−NK−; bone dysplasia (abnormal costochondral junctions/metaphyses) and neurologic defects; treat HSCT, gene therapy or pegylated enzyme"
+  },
+  {
+   "front": "RAG1/RAG2/Artemis SCID phenotype?",
+   "back": "T−B− (NK+), autosomal recessive (V(D)J recombination defect)"
+  },
+  {
+   "front": "SCID treatment?",
+   "back": "Anti-infectives, Ig replacement, nutrition; curative HSCT; gene therapy (X-SCID, ADA, Artemis)"
+  },
+  {
+   "front": "DiGeorge's syndrome with complete athymia: diagnosis and treatment?",
+   "back": "FISH for hemizygous 22q deletion; thymic graft (athymic in ~1%)"
+  },
+  {
+   "front": "Omenn syndrome?",
+   "back": "Hypomorphic RAG1/2 (Artemis, IL-7Rα): erythroderma, alopecia, hepatosplenomegaly, eosinophilia, oligoclonal T lymphocytosis, low B cells → HSCT"
+  },
+  {
+   "front": "Ataxia-telangiectasia: immune defect and clue?",
+   "back": "Low IgA, IgG2 deficiency, progressive T-cell defect; consider in young child with IgA deficiency + recurrent infections (ataxia may appear only at 3–4 y)"
+  },
+  {
+   "front": "Ataxia-telangiectasia: gene, diagnosis, cancer risk?",
+   "back": "ATM; cytogenetics: chromosome 7 and 14 rearrangements; very high lymphoma/leukemia risk"
+  },
+  {
+   "front": "AD hyper-IgE (STAT3) features?",
+   "back": "Skin + lung infections with pneumatoceles, high IgE, facial dysmorphism, retained primary teeth, hyperextensibility, scoliosis, osteoporosis; defective TH17"
+  },
+  {
+   "front": "AR hyper-IgE (DOCK8)?",
+   "back": "Bacterial skin/respiratory infections, severe pox virus and HPV skin infections, severe allergy, low T/B cells → HSCT"
+  },
+  {
+   "front": "Hyper-IgM from CD40L deficiency: labs and infections?",
+   "back": "Low IgG/IgA/IgE, normal/high IgM; X-linked; P. jirovecii, Cryptosporidium diarrhea/cholangitis, Toxoplasma brain infection"
+  },
+  {
+   "front": "Wiskott-Aldrich syndrome triad and smear finding?",
+   "back": "Recurrent bacterial infections, eczema, thrombocytopenic bleeding; X-linked; SMALL platelets"
+  },
+  {
+   "front": "WAS complications and treatment?",
+   "back": "Autoimmunity, lymphoma (EBV); antibiotics, IgG, eczema care; splenectomy CONTRAINDICATED; HSCT curative"
+  },
+  {
+   "front": "Why B-cell deficiencies rarely cause infection before 6 months?",
+   "back": "Transplacental maternal IgG in the last trimester"
+  },
+  {
+   "front": "X-linked agammaglobulinemia?",
+   "back": "BTK (85%): <1% B cells, very low all Ig; sinopulmonary infection, chronic enteroviral meningoencephalitis; test BTK in monocytes; Ig replacement"
+  },
+  {
+   "front": "CVID?",
+   "back": "Adult-onset low Ig + poor vaccine responses; B cells often normal; granulomas, splenomegaly, colitis, autoimmunity, lymphoma; TACI mutations in 10%"
+  },
+  {
+   "front": "IgA deficiency?",
+   "back": "Most common PID (1 in 600); mostly asymptomatic; ↑ allergy, atopy, autoimmunity; may progress to CVID → monitor Ig levels"
+  },
+  {
+   "front": "Ig replacement: principles?",
+   "back": "Based on infections not labs alone; IV every 3–4 weeks or SC weekly, equally effective; IgG half-life 21–28 days"
+  },
+  {
+   "front": "Ig replacement in complete IgA deficiency?",
+   "back": "Risk of anti-IgA antibodies → anaphylaxis; use IgA-free IgG preparations"
+  },
+  {
+   "front": "HLH features and most frequent trigger?",
+   "back": "Fever, hepatosplenomegaly, cytopenias, hypofibrinogenemia, high triglycerides, hyperferritinemia, hemophagocytosis; EBV"
+  },
+  {
+   "front": "XLP?",
+   "back": "SAP (SH2D1A) deficiency: HLH after EBV, CVID-like hypogammaglobulinemia, lymphoma"
+  },
+  {
+   "front": "HLH treatment?",
+   "back": "Etoposide or anti-T-cell antibodies (JAK1/IFN-γ targeting an option), then HSCT (only cure)"
+  },
+  {
+   "front": "ALPS hallmark and features?",
+   "back": "CD4−CD8− TCRαβ+ T cells; splenomegaly, lymphadenopathy, autoimmune cytopenias (70%); defective Fas apoptosis"
+  },
+  {
+   "front": "IPEX?",
+   "back": "FOXP3 (X-linked), absent Tregs: enteropathy, autoimmune cytopenias, diabetes, rash → HSCT"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 6-year-old boy has had recurrent folliculitis, a *Staphylococcus aureus* liver abscess and, now, *Aspergillus* pneumonia. His maternal uncle had similar infections. Neutrophil count is normal. Which test is most likely to establish the diagnosis?",
+   "options": [
+    "Dihydrorhodamine (DHR) fluorescence assay of neutrophils",
+    "CH50 and AP50 assays",
+    "Intracellular BTK staining of monocytes",
+    "Bone marrow examination for a promyelocyte maturation block",
+    "Serum IgE level"
+   ],
+   "answer": 0,
+   "explain": "Deep abscesses in macrophage-rich organs, folliculitis, catalase-positive bacteria and *Aspergillus* in an X-linked pattern suggest CGD. Diagnosis rests on assays of ROS production (DHR or NBT). (B: CH50/AP50 screen for complement deficiencies, which cause invasive bacterial (including Neisseria) infections, not abscesses with molds.) (C: Absent BTK in monocytes identifies X-linked agammaglobulinemia, which causes sinopulmonary infections.) (D: A promyelocyte block is the marrow finding of severe congenital neutropenia; his neutrophil count is normal.) (E: Raised IgE points to hyper-IgE syndrome, WAS or T-cell immunodeficiency.) Source: Ch 0362, Chronic Granulomatous Diseases"
+  },
+  {
+   "q": "A state program wants to identify infants with severe combined immunodeficiency before they acquire infections. Which test is used for newborn screening?",
+   "options": [
+    "CH50 on cord blood",
+    "Quantification of T-cell receptor excision circles (TREC) on the Guthrie card",
+    "Serum IgG level at birth",
+    "Nitroblue tetrazolium (NBT) assay",
+    "Abdominal ultrasonography for spleen size"
+   ],
+   "answer": 1,
+   "explain": "TREC quantification on the Guthrie card is a reliable newborn screening test for SCID, allowing therapy before infection. (A: CH50 tests the classic complement pathway.) (C: Serum Ig levels are used to diagnose B-cell PIDs; maternal IgG crosses the placenta in the last trimester.) (D: The NBT assay detects CGD.) (E: Spleen ultrasonography evaluates asplenia.) Source: Ch 0362, Severe Combined Immunodeficiencies"
+  },
+  {
+   "q": "A 19-year-old man is hospitalized with his second episode of *Neisseria meningitidis* meningitis with bacteremia. He has no history of sinopulmonary infections, abscesses or opportunistic infections. Which disorder is most likely?",
+   "options": [
+    "Chronic granulomatous disease",
+    "X-linked agammaglobulinemia",
+    "Deficiency of a lytic-phase complement component (C5–C8)",
+    "Severe congenital neutropenia",
+    "DiGeorge's syndrome"
+   ],
+   "answer": 2,
+   "explain": "Deficiency of a lytic-phase component (C5, C6, C7, C8, and less so C9) predisposes to systemic Neisseria infection, because complement lysis is critical against this organism. (A: CGD causes deep abscesses with catalase-positive bacteria and fungi.) (B: Antibody deficiency causes recurrent sinopulmonary infections, which he lacks.) (D: SCN causes pus-free infections at body orifices and wounds from birth.) (E: DiGeorge's syndrome causes T-cell deficiency with viral and opportunistic infections.) Source: Ch 0362, Complement Deficiency"
+  },
+  {
+   "q": "A 30-year-old woman has recurrent pneumonias, low serum IgG, complete absence of IgA and some residual antibody production. Immunoglobulin replacement is planned. What precaution is most important?",
+   "options": [
+    "Give IV infusions weekly, since IV dosing is needed more often than subcutaneous dosing",
+    "Use the subcutaneous route only, since IV replacement is less effective",
+    "Delay replacement until bronchiectasis is documented",
+    "Use an IgA-free IgG preparation",
+    "Add G-CSF to prevent infusion reactions"
+   ],
+   "answer": 3,
+   "explain": "In complete IgA deficiency with residual antibody production, IgA in IgG preparations can induce anti-IgA antibodies that trigger anaphylaxis, so IgA-free IgG preparations should be used. (A: IV infusions are given every 3–4 weeks; subcutaneous dosing is typically weekly.) (B: The IV and subcutaneous routes appear equally safe and effective.) (C: Replacement is guided by infections, and she already has recurrent pneumonias; the goal is to prevent chronic lung disease.) (E: G-CSF is used in severe congenital neutropenia.) Source: Ch 0362, Immunoglobulin Replacement"
+  },
+  {
+   "q": "A 14-month-old boy has severe eczema, recurrent otitis media and petechiae. His platelet count is low and the smear shows small platelets. Which diagnosis is most likely?",
+   "options": [
+    "Autosomal dominant hyper-IgE syndrome",
+    "X-linked agammaglobulinemia",
+    "Chronic granulomatous disease",
+    "DiGeorge's syndrome",
+    "Wiskott-Aldrich syndrome"
+   ],
+   "answer": 4,
+   "explain": "WAS (X-linked) classically combines recurrent bacterial infections, eczema and bleeding from thrombocytopenia; small platelets on the smear are typical. (A: AD hyper-IgE presents with skin and lung infections with pneumatoceles, dysmorphism and skeletal features.) (B: XLA causes sinopulmonary infections without thrombocytopenia or eczema.) (C: CGD causes deep abscesses and granulomas.) (D: DiGeorge's syndrome is a thymic defect causing T-cell deficiency.) Source: Ch 0362, Wiskott-Aldrich Syndrome"
+  },
+  {
+   "q": "A 3-year-old girl survived fulminant pneumococcal sepsis. Her blood smear shows Howell-Jolly bodies, and abdominal ultrasound finds no spleen. Which preventive regimen is recommended?",
+   "options": [
+    "Twice-daily oral penicillin plus appropriate vaccination",
+    "Trimethoprim-sulfamethoxazole plus daily itraconazole",
+    "Subcutaneous G-CSF",
+    "Interferon-γ",
+    "Thymic graft"
+   ],
+   "answer": 0,
+   "explain": "Asplenia predisposes to fulminant encapsulated bacterial infection; twice-daily oral penicillin and appropriate vaccination usually prevent fatal outcomes. (B: TMP-SMX plus itraconazole is CGD prophylaxis.) (C: G-CSF treats severe congenital neutropenia.) (D: IFN-γ can bypass IL-12/IL-12R deficiency in MSMD.) (E: A thymic graft is for athymic DiGeorge's syndrome.) Source: Ch 0362, Asplenia"
+  },
+  {
+   "q": "A 2-year-old boy has recurrent sinopulmonary infections. Labs show IgA deficiency and IgG2 deficiency. Over the next 18 months he develops an unsteady gait and conjunctival telangiectasias. Which test supports the diagnosis?",
+   "options": [
+    "FISH for a hemizygous chromosome 22q deletion",
+    "Cytogenetic analysis showing excess rearrangements of chromosomes 7 and 14",
+    "Dihydrorhodamine assay",
+    "Intracellular BTK staining of monocytes",
+    "CH50 assay"
+   ],
+   "answer": 1,
+   "explain": "Ataxia-telangiectasia (low IgA, IgG2 deficiency, ataxia and telangiectasia appearing by 3–4 years) is diagnosed by cytogenetics showing excess rearrangements, mostly of chromosomes 7 and 14. (A: The 22q deletion identifies DiGeorge's syndrome.) (C: DHR detects CGD.) (D: BTK staining identifies X-linked agammaglobulinemia, which lacks ataxia and telangiectasia.) (E: CH50 screens for classic-pathway complement deficiency.) Source: Ch 0362, T-Cell Primary Immunodeficiencies with DNA Repair Defects"
+  },
+  {
+   "q": "A 10-month-old boy has had three pneumonias and recurrent otitis since 7 months of age. Blood B cells are <1% of normal, and all immunoglobulin isotypes are very low. T-cell counts are normal. Which diagnosis is most likely?",
+   "options": [
+    "Common variable immunodeficiency",
+    "Selective IgA deficiency",
+    "X-linked agammaglobulinemia",
+    "Hyper-IgM syndrome",
+    "Severe combined immunodeficiency"
+   ],
+   "answer": 2,
+   "explain": "Agammaglobulinemia has <1% of normal B cells and very low Ig; 85% of cases are X-linked (BTK). Infections rarely start before 6 months because of maternal IgG. (A: CVID is recognized mostly in adults, and B cells are often normal.) (B: IgA deficiency is mostly asymptomatic and involves IgA alone.) (D: Hyper-IgM has normal or elevated IgM.) (E: SCID involves absent T cells, with oral candidiasis, diarrhea and opportunistic infections.) Source: Ch 0362, Agammaglobulinemia"
+  },
+  {
+   "q": "A 16-year-old girl has had recurrent staphylococcal skin abscesses and pneumonias complicated by pneumatoceles. She has scoliosis and retained primary teeth, and her serum IgE is markedly elevated. Which gene is most likely mutated?",
+   "options": [
+    "DOCK8",
+    "BTK",
+    "WASP",
+    "STAT3",
+    "FOXP3"
+   ],
+   "answer": 3,
+   "explain": "AD hyper-IgE syndrome (heterozygous STAT3 mutation) causes recurrent skin and lung infections with pneumatoceles, retained primary teeth, scoliosis and high IgE. (A: DOCK8 deficiency (AR) causes severe pox virus and HPV skin infections, severe allergy and low T and B counts, without the skeletal and dental features.) (B: BTK mutation causes X-linked agammaglobulinemia in boys.) (C: WASP mutation causes X-linked WAS (eczema, thrombocytopenia).) (E: FOXP3 mutation causes IPEX (enteropathy, autoimmunity).) Source: Ch 0362, Autosomal Dominant Hyper-IgE Syndrome"
+  },
+  {
+   "q": "A 15-year-old boy develops fever, hepatosplenomegaly, pancytopenia, hypofibrinogenemia and marked hyperferritinemia 3 weeks after EBV infectious mononucleosis. A maternal uncle died of a similar illness after mononucleosis. Deficiency of which protein is most likely?",
+   "options": [
+    "FOXP3",
+    "Fas",
+    "Bruton tyrosine kinase",
+    "AIRE",
+    "SAP (SH2D1A)"
+   ],
+   "answer": 4,
+   "explain": "This is HLH after EBV in a boy with an X-linked family history: XLP, caused by SH2D1A mutation encoding SAP. (A: FOXP3 loss causes IPEX (enteropathy, cytopenias, diabetes).) (B: Fas defects cause ALPS (chronic lymphoproliferation and autoimmunity).) (C: BTK loss causes agammaglobulinemia.) (D: AIRE loss causes APECED (endocrine autoimmunity and Candida).) Source: Ch 0362, Hemophagocytic Lymphohistiocytosis"
+  },
+  {
+   "q": "A 5-year-old boy has chronic splenomegaly, diffuse lymphadenopathy and autoimmune hemolytic anemia. Flow cytometry shows that 12% of blood T cells are CD4−CD8− TCRαβ+. What is the underlying mechanism?",
+   "options": [
+    "Defective Fas-mediated lymphocyte apoptosis",
+    "Defective NADPH oxidase activity",
+    "Defective CD40 ligand signaling",
+    "Adenylate kinase 2 deficiency",
+    "Absent β2 integrin"
+   ],
+   "answer": 0,
+   "explain": "ALPS (splenomegaly, lymphadenopathy, autoimmune cytopenias, CD4−CD8− TCRαβ+ T cells) results from defective Fas-mediated apoptosis. (B: NADPH oxidase deficiency causes CGD.) (C: CD40L deficiency causes hyper-IgM with opportunistic infections.) (D: Adenylate kinase 2 deficiency causes reticular dysgenesis.) (E: β2 integrin deficiency causes LAD I.) Source: Ch 0362, Autoimmune Lymphoproliferative Syndrome"
+  },
+  {
+   "q": "A 4-week-old infant still has the umbilical cord attached and has a spreading periumbilical infection without pus. The white blood cell count is 45,000/μL, mostly granulocytes. Which defect is most likely?",
+   "options": [
+    "ELANE mutation",
+    "β2 integrin deficiency",
+    "NADPH oxidase deficiency",
+    "CXCR4 gain-of-function mutation",
+    "C5 deficiency"
+   ],
+   "answer": 1,
+   "explain": "Pus-free infection, delayed umbilical cord separation and hyperleukocytosis >30,000/μL suggest LAD; LAD I is caused by β2 integrin mutations. (A: ELANE mutations cause severe congenital neutropenia (<500/μL), not leukocytosis.) (C: NADPH oxidase deficiency causes CGD, with deep abscesses rather than delayed cord separation.) (D: CXCR4 gain of function causes WHIM syndrome with neutropenia.) (E: Lytic-phase complement deficiency causes systemic Neisseria infection.) Source: Ch 0362, Leukocyte Adhesion Deficiency"
+  },
+  {
+   "q": "A 2-year-old boy has *Pneumocystis jirovecii* pneumonia. Serum IgG and IgA are very low, and IgM is elevated. Later he develops protracted *Cryptosporidium* diarrhea. Which diagnosis is most likely?",
+   "options": [
+    "Activation-induced deaminase (AID) deficiency",
+    "X-linked agammaglobulinemia",
+    "CD40 ligand deficiency",
+    "Selective IgA deficiency",
+    "Common variable immunodeficiency"
+   ],
+   "answer": 2,
+   "explain": "Hyper-IgM with opportunistic infections (*P. jirovecii*, *Cryptosporidium*) indicates CD40L deficiency, which is mostly X-linked and affects both B and T cells. (A: AID deficiency affects only B cells (often with enlarged lymphoid organs); the opportunistic infections reflect CD40L's role in activating other CD40-expressing cells.) (B: XLA has very low IgM as well.) (D: IgA deficiency does not lower IgG or raise IgM.) (E: CVID is defined by low levels of one or more isotypes and is recognized mostly in adults; elevated IgM with opportunistic infections points to CD40L deficiency.) Source: Ch 0362, CD40 Ligand and CD40 Deficiencies"
+  },
+  {
+   "q": "A newborn with a positive screening test is confirmed to have X-linked (γc) SCID. He is uninfected and otherwise well. Which treatment is curative in most cases?",
+   "options": [
+    "Interferon-γ",
+    "Subcutaneous G-CSF",
+    "Splenectomy",
+    "Allogeneic hematopoietic stem cell transplantation",
+    "Thymic graft"
+   ],
+   "answer": 3,
+   "explain": "In most SCID cases curative treatment relies on HSCT, which has very high curative potential in patients in reasonably good condition. (A: IFN-γ can bypass IL-12/IL-12R deficiency in MSMD.) (B: G-CSF treats severe congenital neutropenia.) (C: Splenectomy is contraindicated in WAS because of infection risk.) (E: A thymic graft restores T-cell differentiation in athymic DiGeorge's syndrome, not SCID.) Source: Ch 0362, Severe Combined Immunodeficiencies"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0363-urticaria-angioedema-and-allergic-rhinitis",
+ "name": "Urticaria, Angioedema, and Allergic Rhinitis (Harrison Ch 363)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 363: Urticaria, Angioedema, and Allergic Rhinitis.",
+ "chapter": "Allergy & Immunology",
+ "flashcards": [
+  {
+   "front": "Urticaria vs angioedema: tissue level?",
+   "back": "Urticaria: superficial dermis. Angioedema: deep dermis and subcutaneous tissue; ~40% have both"
+  },
+  {
+   "front": "Typical urticarial wheal?",
+   "back": "Well-circumscribed, erythematous raised serpiginous borders, blanched centre; intensely pruritic; lasts <24 h; migrates; no bruising or scarring"
+  },
+  {
+   "front": "Angioedema features vs urticaria?",
+   "back": "Dramatic swelling, more pain than pruritus, minimal erythema; resolves over hours to days"
+  },
+  {
+   "front": "Acute vs chronic urticaria cutoff?",
+   "back": "Acute <6 weeks; chronic >6 weeks"
+  },
+  {
+   "front": "Usual causes of acute vs chronic urticaria?",
+   "back": "Acute: food, environmental or drug allergen, or viral infection. Chronic: often spontaneous with no identifiable cause"
+  },
+  {
+   "front": "Drug causes of acute urticaria/angioedema (Table 363-1)?",
+   "back": "Antimicrobials, NSAIDs, radiocontrast, opioids, ACE inhibitors, DPP-4 inhibitors"
+  },
+  {
+   "front": "Demographics of chronic urticaria?",
+   "back": "Third to fifth decades; women > men; slight predominance with atopy"
+  },
+  {
+   "front": "Dermatographism?",
+   "back": "Linear wheal and flare after brisk stroke with a firm object; 2–5% of population; peaks 2nd–3rd decades; not atopy-related; usually <5 years"
+  },
+  {
+   "front": "Cholinergic urticaria?",
+   "back": "Small (1–2 mm) wheals with large surrounding erythema; triggered by fever, hot bath/shower or exercise (rise in core temperature)"
+  },
+  {
+   "front": "Exercise-induced anaphylaxis vs cholinergic urticaria?",
+   "back": "Conventional-size wheals, not induced by passive heating; may be food-dependent (IgE to α-5 gliadin of wheat); can progress to laryngeal angioedema or vascular collapse"
+  },
+  {
+   "front": "Cold urticaria: test and danger?",
+   "back": "Ice cube on volar forearm → wheal within minutes; immersion in cold water (swimming) can cause vascular collapse; cryoglobulins/cold agglutinins in up to 5%"
+  },
+  {
+   "front": "Aquagenic urticaria association?",
+   "back": "Water of any temperature; sometimes polycythemia vera"
+  },
+  {
+   "front": "How long do inducible urticaria lesions last?",
+   "back": "Usually <2 h (cold, cholinergic, dermatographism), vs crops of 12–36 h in ordinary urticaria"
+  },
+  {
+   "front": "Most common sites and dangerous sites of angioedema?",
+   "back": "Periorbital and perioral; laryngeal (life-threatening obstruction) and GI (colic → unnecessary surgery)"
+  },
+  {
+   "front": "Autoimmune chronic urticaria: frequency and antibodies?",
+   "back": "Up to 45%; autoantibodies to IgE or the FcεRI α chain; associated with antithyroid (peroxidase/thyroglobulin) antibodies"
+  },
+  {
+   "front": "Urticaria from immune complexes?",
+   "back": "Serum sickness and hypocomplementemic urticarial vasculitis"
+  },
+  {
+   "front": "ACE inhibitor angioedema: frequency, mechanism, risk factors?",
+   "back": "0.2–0.7% of users; delayed bradykinin degradation; Black race, organ transplant, female sex, smoking, older age"
+  },
+  {
+   "front": "Features of bradykinin-mediated angioedema (ACEi or C1INH deficiency)?",
+   "back": "No urticaria or pruritus, frequent GI involvement, symptoms last >24 h"
+  },
+  {
+   "front": "Hereditary angioedema genetics and types?",
+   "back": "Autosomal dominant, fully penetrant, SERPING1; type 1 (~85%) low C1INH; type 2 dysfunctional C1INH; type 3 normal C1INH (e.g., factor XII mutation)"
+  },
+  {
+   "front": "Clinical clues to HAE?",
+   "back": "Childhood/adolescent onset, family history, no pruritus or urticaria, recurrent abdominal colic, laryngeal edema, no response to H1 antihistamines"
+  },
+  {
+   "front": "Complement findings in HAE?",
+   "back": "C4 and C2 chronically low, falling further in attacks; low C1INH antigen (type 1) or function (type 2); type 3 normal complement"
+  },
+  {
+   "front": "Acquired vs hereditary C1INH deficiency?",
+   "back": "Acquired: no family history, low C1 function and C1q as well as C1INH, C4, C2; occurs with lymphoproliferative or autoimmune disease"
+  },
+  {
+   "front": "Chronic urticaria workup when history and exam unrevealing?",
+   "back": "No testing or limited testing: CBC with eosinophils, ESR or CRP; most have no lab abnormality"
+  },
+  {
+   "front": "When to biopsy urticaria?",
+   "back": "Lesions lasting >36 h, scarring, or painful rather than pruritic → urticarial vasculitis (infiltrate, nuclear debris, venular fibrinoid necrosis)"
+  },
+  {
+   "front": "Extra workup for isolated angioedema?",
+   "back": "Basic chemistries, LFTs and complement levels; paraprotein testing as guided"
+  },
+  {
+   "front": "Flushing plus hyperpigmented papules that urticate on stroking?",
+   "back": "Suspect mastocytosis"
+  },
+  {
+   "front": "First-line therapy for urticaria?",
+   "back": "Nonsedating H1 antihistamine (loratadine, fexofenadine) or low-sedating (cetirizine); can increase up to four times daily"
+  },
+  {
+   "front": "Chronic urticaria failing H1 antihistamines?",
+   "back": "Omalizumab (anti-IgE) is the next line; H2 blocker or montelukast may add benefit; cyclosporine for severe refractory CSU"
+  },
+  {
+   "front": "Glucocorticoids in urticaria?",
+   "back": "Topical: no value. Systemic: generally avoided in idiopathic, allergic and inducible urticaria; useful in pressure urticaria, urticarial vasculitis, idiopathic angioedema, refractory chronic urticaria"
+  },
+  {
+   "front": "Persistent urticarial vasculitis add-on agents?",
+   "back": "Hydroxychloroquine, dapsone or colchicine, before or with systemic glucocorticoids"
+  },
+  {
+   "front": "Approved HAE prophylaxis?",
+   "back": "Plasma-derived C1INH, lanadelumab (anti-kallikrein antibody), berotralstat (oral kallikrein inhibitor); older option attenuated androgens"
+  },
+  {
+   "front": "Acute HAE attack treatment?",
+   "back": "Plasma-derived or recombinant C1INH, icatibant (B2 receptor antagonist), ecallantide (kallikrein inhibitor); FFP if newer agents unavailable"
+  },
+  {
+   "front": "Preoperative HAE prophylaxis and its contraindication?",
+   "back": "ε-Aminocaproic acid; contraindicated with thrombotic tendency or arterial atherosclerosis"
+  },
+  {
+   "front": "Treatment of acquired C1INH deficiency?",
+   "back": "Treat the underlying autoimmune disease or malignancy"
+  },
+  {
+   "front": "Allergic rhinitis diagnosis requires?",
+   "back": "Symptoms temporally related to allergen exposure plus documented sensitization (specific IgE)"
+  },
+  {
+   "front": "Pollen seasons in temperate North America?",
+   "back": "Trees March–May; grasses June–early July; weeds mid-August–early October"
+  },
+  {
+   "front": "Exam findings in allergic rhinitis and complications?",
+   "back": "Pale, boggy nasal mucosa; edematous conjunctiva; obstruction of sinus ostia/eustachian tubes → sinusitis, otitis media"
+  },
+  {
+   "front": "Pollen-associated food allergy syndrome?",
+   "back": "Oropharyngeal itch/mild swelling after plant foods cross-reacting with tree, grass or weed pollen"
+  },
+  {
+   "front": "NARES vs vasomotor rhinitis?",
+   "back": "NARES: eosinophilic discharge, anosmia, chronic sinusitis, no sensitization. Vasomotor: nonspecific triggers (odors, temperature, position), no eosinophilia or allergy"
+  },
+  {
+   "front": "Drugs causing rhinitis?",
+   "back": "Topical α-agonist sprays (rhinitis medicamentosa), β-blockers, ACE inhibitors, hydralazine, α1-blockers, estrogens, progesterone, NSAIDs, gabapentin, PDE-5 inhibitors, psychotropics"
+  },
+  {
+   "front": "Nasal neutrophilia suggests?",
+   "back": "Infection (eosinophils suggest allergy)"
+  },
+  {
+   "front": "Skin prick test vs serum specific IgE?",
+   "back": "Skin test rapid and reliable with high predictive value; serum specific IgE less sensitive but highly specific"
+  },
+  {
+   "front": "Intradermal allergy test drawback?",
+   "back": "More sensitive than prick but less dependable — some asymptomatic people react"
+  },
+  {
+   "front": "Most effective drug for persistent allergic rhinitis?",
+   "back": "Intranasal glucocorticoids — relieve congestion and ocular symptoms; up to 70% relief; side effect local irritation"
+  },
+  {
+   "front": "Oral H1 antihistamines in allergic rhinitis?",
+   "back": "Effective for itch, sneezing, watery rhinorrhea and eye symptoms; less effective for nasal congestion; ~one-third symptom reduction"
+  },
+  {
+   "front": "Topical α-adrenergic decongestant limitation?",
+   "back": "Rebound: 7–14 days of use can cause rhinitis medicamentosa; also hypertension"
+  },
+  {
+   "front": "Pseudoephedrine contraindications?",
+   "back": "Narrow-angle glaucoma, urinary retention, uncontrolled hypertension, cerebrovascular disease, marked CAD, first-trimester pregnancy; causes insomnia"
+  },
+  {
+   "front": "Montelukast, cromolyn and ipratropium in rhinitis?",
+   "back": "Montelukast less effective, neuropsychiatric warnings; cromolyn prophylactic mast cell stabilizer; ipratropium reduces rhinorrhea"
+  },
+  {
+   "front": "Allergen immunotherapy: duration, safety, monitoring?",
+   "back": "SCIT 3–5 years; 2–3% systemic reactions/year → observe ≥30 min; SLIT fewer systemic reactions (dust mite, grass, ragweed only)"
+  },
+  {
+   "front": "Immunotherapy contraindications and cautions?",
+   "back": "Significant cardiovascular disease, unstable asthma; caution with β-blockers (severe anaphylaxis reported)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 19-year-old woman has had recurrent episodes of facial swelling and crampy abdominal pain since age 13. Each episode lasts 2–3 days. She has never had hives or itching, and high-dose cetirizine has not helped. Her father has similar episodes. Which test is most appropriate to establish the diagnosis?",
+   "options": [
+    "Complete blood count with eosinophil count",
+    "Total serum IgE",
+    "Serum C4 with C1 inhibitor level and function",
+    "Antithyroid peroxidase antibodies",
+    "Skin biopsy of an affected area"
+   ],
+   "answer": 2,
+   "explain": "Childhood onset, family history, no urticaria or pruritus, recurrent abdominal colic and no response to H1 antihistamines suggest HAE. Diagnosis depends on low C1INH antigen or function; C4 and C2 are chronically depleted. (A: CBC with eosinophils is the limited workup for chronic urticaria, which she does not have.) (B: Total IgE is used in allergic rhinitis and is not diagnostic; HAE is bradykinin-mediated.) (D: Antithyroid antibodies are associated with autoimmune chronic urticaria, not isolated angioedema.) (E: Biopsy is for suspected urticarial vasculitis (lesions >36 h, scarring, painful).) Source: Ch 0363, Diagnosis (Urticaria and Angioedema)"
+  },
+  {
+   "q": "A 58-year-old Black man taking lisinopril for 2 years presents with marked swelling of the lips and tongue. He has no hives or itching and no new foods or medications. What is the mechanism of his swelling?",
+   "options": [
+    "Delayed degradation of bradykinin",
+    "IgE-mediated mast cell degranulation",
+    "Autoantibodies against the α chain of FcεRI",
+    "Immune complex deposition in venules",
+    "Autoantibody consumption of C1 inhibitor due to lymphoproliferative disease"
+   ],
+   "answer": 0,
+   "explain": "ACE inhibitors cause angioedema in 0.2–0.7% of users by delaying bradykinin degradation; Black race and older age are risk factors. (B: IgE-mediated angioedema typically comes with urticaria and pruritus; bradykinin-mediated angioedema lacks them.) (C: Autoantibodies to FcεRI cause autoimmune chronic urticaria.) (D: Immune complexes cause serum sickness and urticarial vasculitis.) (E: Acquired C1INH deficiency occurs with lymphoproliferative or autoimmune disease, not ACE inhibitor use.) Source: Ch 0363, Isolated Angioedema"
+  },
+  {
+   "q": "A 24-year-old man gets itchy hives whenever he takes a hot shower, has a fever or exercises. The lesions are tiny (1–2 mm) wheals surrounded by a large area of redness and fade within an hour. What is the most likely diagnosis?",
+   "options": [
+    "Dermatographism",
+    "Cold urticaria",
+    "Food-dependent exercise-induced anaphylaxis",
+    "Cholinergic urticaria",
+    "Pressure urticaria"
+   ],
+   "answer": 3,
+   "explain": "Cholinergic urticaria has small (1–2 mm) wheals with a large area of erythema, triggered by fever, hot baths/showers or exercise (rise in core temperature). (A: Dermatographism is a linear wheal at the site of a firm stroke.) (B: Cold urticaria occurs at cold-exposed areas.) (C: Exercise-induced anaphylaxis has conventional-size wheals and is not induced by passive heating.) (E: Pressure urticaria follows sustained pressure (straps, belts, manual labor).) Source: Ch 0363, Predisposing Factors and Etiology"
+  },
+  {
+   "q": "A 40-year-old woman has had daily itchy wheals for 6 months with no identifiable trigger. Symptoms persist despite a nonsedating H1 antihistamine increased to four times daily, plus an H2 antagonist and montelukast. What is the next line of therapy?",
+   "options": [
+    "Topical glucocorticoid cream",
+    "Omalizumab",
+    "Long-term daily oral prednisone",
+    "Doxepin",
+    "Diphenhydramine at bedtime"
+   ],
+   "answer": 1,
+   "explain": "For chronic urticaria failing first-line options, omalizumab (anti-IgE) is the next line of therapy. (A: Topical glucocorticoids are of no value in urticaria.) (C: Systemic glucocorticoids are generally avoided in idiopathic urticaria because of long-term toxicity.) (D: Doxepin works when H1 antihistamines fail but is less effective than omalizumab and sedating.) (E: Diphenhydramine is an older sedating antihistamine with anticholinergic effects; she has already failed maximal H1 therapy.) Source: Ch 0363, Treatment: Urticaria and Angioedema"
+  },
+  {
+   "q": "A 52-year-old woman has recurrent urticarial lesions that each last 3–4 days, burn rather than itch, and leave marks as they resolve. What is the most appropriate next step?",
+   "options": [
+    "Increase her H1 antihistamine to four times daily",
+    "Serum allergen-specific IgE panel",
+    "No testing; reassure that chronic urticaria rarely has a lab abnormality",
+    "Start omalizumab",
+    "Skin biopsy of a lesion"
+   ],
+   "answer": 4,
+   "explain": "Urticarial lesions lasting >36 h, scarring, and painful rather than pruritic warrant biopsy for urticarial vasculitis. (A: Escalating antihistamines treats ordinary urticaria; these features point to vasculitis.) (B: Specific IgE testing is history-directed for acute allergen-triggered urticaria.) (C: The \"no testing\" option applies to ordinary chronic urticaria with an unrevealing history and exam, not to these red flags.) (D: Omalizumab is for chronic urticaria failing first-line treatment, not for suspected vasculitis.) Source: Ch 0363, Diagnosis (Urticaria and Angioedema)"
+  },
+  {
+   "q": "A 20-year-old competitive swimmer develops hives on her hands after holding a cold drink. An ice cube placed on her volar forearm produces a wheal within minutes. Which counseling point is most important?",
+   "options": [
+    "Avoid eating wheat before exercise",
+    "Avoid hot baths and showers",
+    "Immersion in cold water can cause vascular collapse",
+    "Avoid NSAIDs",
+    "Avoid contact with latex"
+   ],
+   "answer": 2,
+   "explain": "Cold urticaria is local at cold-exposed areas but can progress to vascular collapse with immersion in cold water (swimming). (A: Wheat (α-5 gliadin) is linked to food-dependent exercise-induced anaphylaxis.) (B: Hot baths and showers trigger cholinergic urticaria.) (D: NSAIDs are a cause of acute drug-induced urticaria, not cold urticaria.) (E: Latex causes contact urticaria.) Source: Ch 0363, Predisposing Factors and Etiology"
+  },
+  {
+   "q": "A 30-year-old man has persistent allergic rhinitis with nasal congestion as his most bothersome symptom, plus itchy eyes. Which single drug class is most effective for his symptoms?",
+   "options": [
+    "Intranasal glucocorticoid",
+    "Oral long-acting H1 antihistamine",
+    "Montelukast",
+    "Daily oxymetazoline nasal spray",
+    "Cromolyn nasal spray"
+   ],
+   "answer": 0,
+   "explain": "Intranasal glucocorticoids are the most effective drugs for persistent rhinitis and relieve nasal congestion as well as ocular symptoms. (B: Oral H1 antihistamines are less efficacious for nasal congestion.) (C: Montelukast is less effective than antihistamines and nasal glucocorticoids.) (D: Topical α-adrenergic decongestants cause rebound; 7–14 days of use can lead to rhinitis medicamentosa.) (E: Cromolyn is a prophylactic mast cell stabilizer, used for mild symptoms or before known exposure.) Source: Ch 0363, Treatment: Allergic Rhinitis"
+  },
+  {
+   "q": "A 35-year-old woman started oxymetazoline nasal spray for a cold 3 weeks ago. The cold has resolved, but her nasal congestion is now worse and she cannot stop the spray. Nasal smear shows no eosinophils. What is the most likely diagnosis?",
+   "options": [
+    "Nonallergic rhinitis with eosinophilia syndrome (NARES)",
+    "Vasomotor rhinitis",
+    "Gustatory rhinitis",
+    "Rhinitis medicamentosa",
+    "Perennial allergic rhinitis"
+   ],
+   "answer": 3,
+   "explain": "Prolonged topical α-adrenergic decongestant use causes rebound congestion (rhinitis medicamentosa); 7–14 days of use can be enough. (A: NARES has prominent eosinophilic discharge, anosmia and chronic sinusitis.) (B: Vasomotor rhinitis is triggered by nonspecific stimuli such as odors, temperature and position changes.) (C: Gustatory rhinitis occurs while eating or drinking alcohol.) (E: Allergic rhinitis requires symptoms related to allergen exposure plus documented sensitization.) Source: Ch 0363, Diagnosis (Allergic Rhinitis)"
+  },
+  {
+   "q": "A 50-year-old man with grass-pollen allergic rhinitis is being considered for subcutaneous allergen immunotherapy. Which of his medications warrants particular caution during immunotherapy?",
+   "options": [
+    "Intranasal glucocorticoid",
+    "β-adrenergic blocker",
+    "Omalizumab",
+    "Oral cetirizine",
+    "Cromolyn nasal spray"
+   ],
+   "answer": 1,
+   "explain": "Severe anaphylaxis has occurred after immunotherapy in patients taking β-blockers, so immunotherapy should be conducted with caution in them. (A: Intranasal glucocorticoids are standard rhinitis therapy in the stepwise approach.) (C: Omalizumab can be used with immunotherapy to enhance safety and efficacy.) (D: Oral antihistamines are standard first-line rhinitis therapy.) (E: Cromolyn is a prophylactic rhinitis therapy.) Source: Ch 0363, Immunotherapy"
+  },
+  {
+   "q": "A 22-year-old man with known hereditary angioedema arrives with rapidly progressing laryngeal swelling during an acute attack. Which drug is appropriate to treat the attack?",
+   "options": [
+    "High-dose H1 antihistamine",
+    "Systemic glucocorticoid",
+    "Icatibant",
+    "Lanadelumab",
+    "ε-Aminocaproic acid"
+   ],
+   "answer": 2,
+   "explain": "Icatibant, a bradykinin 2 receptor antagonist, is used to treat an acute HAE attack, as are C1INH and ecallantide. (A: HAE characteristically fails to respond to H1 antagonists.) (B: Systemic glucocorticoids are listed for idiopathic angioedema, not for bradykinin-mediated HAE attacks.) (D: Lanadelumab is approved for prophylaxis of HAE attacks.) (E: ε-Aminocaproic acid is used for preoperative prophylaxis.) Source: Ch 0363, Bradykinin-Mediated Angioedema"
+  },
+  {
+   "q": "A 64-year-old man with chronic lymphocytic leukemia has developed recurrent episodes of angioedema without urticaria. There is no family history of angioedema. C1 inhibitor, C4 and C2 are low. Which additional finding distinguishes his condition from hereditary angioedema?",
+   "options": [
+    "Low C4 between attacks",
+    "Low C2 during attacks",
+    "Absence of pruritus",
+    "Low C1q",
+    "Failure to respond to H1 antihistamines"
+   ],
+   "answer": 3,
+   "explain": "Acquired C1INH deficiency has the same clinical features as HAE but no family history, and sera show reduced C1 function and C1q protein in addition to C1INH, C4 and C2. (A: Chronically low C4 occurs in HAE too.) (B: C2 falls during attacks in HAE too.) (C: Absence of pruritus characterizes all bradykinin-mediated angioedema.) (E: Failure to respond to H1 antagonists is also typical of HAE.) Source: Ch 0363, Diagnosis (Urticaria and Angioedema)"
+  },
+  {
+   "q": "A 28-year-old woman has sneezing and itchy eyes around cats. A skin prick test is planned, and her physician also considers a serum cat-specific IgE assay. Compared with the skin test, how does the serum specific IgE assay perform?",
+   "options": [
+    "Less sensitive but highly specific",
+    "More sensitive and more specific",
+    "More sensitive but less specific",
+    "Less sensitive and less specific",
+    "A positive total IgE replaces the need for either test"
+   ],
+   "answer": 0,
+   "explain": "Compared with the skin test, the serum specific IgE assay is less sensitive but has high specificity. (B: The skin test, not the serum assay, is the more sensitive test.) (C: The serum assay is the less sensitive test, and its specificity is high.) (D: Its specificity is high, not low.) (E: Total IgE may be moderately raised but demonstration of allergen-specific IgE is critical for diagnosis.) Source: Ch 0363, Diagnosis (Allergic Rhinitis)"
+  },
+  {
+   "q": "A 45-year-old man has chronic nasal obstruction, loss of smell and chronic sinusitis. His nasal discharge is full of eosinophils. Skin prick tests and serum specific IgE to common inhalant allergens are negative. What is the most likely diagnosis?",
+   "options": [
+    "Perennial allergic rhinitis",
+    "Nonallergic rhinitis with eosinophilia syndrome (NARES)",
+    "Vasomotor rhinitis",
+    "Rhinitis medicamentosa",
+    "Gustatory rhinitis"
+   ],
+   "answer": 1,
+   "explain": "NARES occurs in the middle decades with nasal obstruction, anosmia, chronic sinusitis and prominent eosinophilic discharge without allergen sensitization. (A: Allergic rhinitis requires documented sensitization, which is absent here.) (C: Vasomotor rhinitis occurs without tissue eosinophilia.) (D: Rhinitis medicamentosa follows prolonged topical α-adrenergic spray use.) (E: Gustatory rhinitis occurs with eating or alcohol.) Source: Ch 0363, Diagnosis (Allergic Rhinitis)"
+  },
+  {
+   "q": "A 38-year-old woman has had itchy, migrating wheals almost daily for 8 weeks. Each lesion fades within a day without marks. She has no angioedema, takes no medications, and her history and examination reveal no trigger. Which initial laboratory approach is appropriate?",
+   "options": [
+    "Food-specific IgE panel",
+    "Complement C4 and C1 inhibitor levels",
+    "Skin biopsy",
+    "Serum paraprotein studies",
+    "No testing, or limited testing with a CBC with eosinophils and an ESR or CRP"
+   ],
+   "answer": 4,
+   "explain": "If history and exam are unrevealing in chronic urticaria, guidelines allow no testing or limited testing (CBC with eosinophils, ESR or CRP); most chronic urticaria has no lab abnormality. (A: Allergen-specific IgE testing is history-directed for acute urticaria with a suspected trigger.) (B: Complement levels are added for isolated angioedema without urticaria.) (C: Biopsy is for lesions lasting >36 h, scarring or painful lesions.) (D: Paraprotein testing is guided by the presentation of isolated angioedema.) Source: Ch 0363, Diagnosis (Urticaria and Angioedema)"
+  }
+ ]
+},
+{
  "id": "harrison-ch0364-anaphylaxis",
  "name": "Anaphylaxis (Harrison Ch 364)",
  "blurb": "Step 2 CK review of Harrison's 22e Chapter 364: Anaphylaxis.",
@@ -82719,6 +84951,272 @@ const HARRISON_TOPICS = [
  ]
 },
 {
+ "id": "harrison-ch0369-antiphospholipid-syndrome",
+ "name": "Antiphospholipid Syndrome (Harrison Ch 369)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 369: Antiphospholipid Syndrome.",
+ "chapter": "Rheumatology",
+ "flashcards": [
+  {
+   "front": "Antiphospholipid syndrome (APS) — definition?",
+   "back": "Autoantibody-mediated acquired thrombophilia: recurrent arterial/venous thrombosis, microvascular manifestations and/or pregnancy morbidity; mainly young females"
+  },
+  {
+   "front": "Primary vs secondary APS?",
+   "back": "Primary: alone; secondary: with another autoimmune disease, mainly SLE"
+  },
+  {
+   "front": "Main antigen targets of antiphospholipid antibodies?",
+   "back": "Phospholipid-binding plasma proteins: β2-glycoprotein I (β2GPI) and prothrombin"
+  },
+  {
+   "front": "Anti-β2GPI antibody linked to higher thrombotic risk?",
+   "back": "Anti–domain I IgG"
+  },
+  {
+   "front": "Lupus anticoagulant — in vitro behavior?",
+   "back": "Prolongs clotting time; NOT corrected by adding normal plasma"
+  },
+  {
+   "front": "Three steps of lupus anticoagulant testing?",
+   "back": "1) Screening with aPTT and dilute Russell viper venom test; 2) mixing study; 3) confirmation"
+  },
+  {
+   "front": "Caveat for LA testing?",
+   "back": "Interpret with caution in patients on anticoagulation"
+  },
+  {
+   "front": "Suspected APS but classical aPL negative — extra test?",
+   "back": "Antiphosphatidylserine/prothrombin antibodies"
+  },
+  {
+   "front": "aPL and APS in SLE?",
+   "back": "One-third of SLE patients have aPL; 10–15% of them develop APS"
+  },
+  {
+   "front": "aPL in the general population?",
+   "back": "1–5%; rises with age (thrombotic significance in the elderly questionable)"
+  },
+  {
+   "front": "Triggers for aPL formation?",
+   "back": "Endothelial injury: infection, oxidative stress, surgery or trauma, on an HLA-linked genetic background"
+  },
+  {
+   "front": "Venous manifestations of APS?",
+   "back": "DVT (lower limbs) → PE; pulmonary artery thrombosis → pulmonary hypertension; hepatic vein → Budd-Chiari; cerebral venous thrombosis; retinal, renal, mesenteric veins"
+  },
+  {
+   "front": "Most common arterial territory in APS and its presentations?",
+   "back": "Brain: TIA, stroke, migraines, cognitive dysfunction"
+  },
+  {
+   "front": "Livedo reticularis vs livedo racemosa?",
+   "back": "Reticularis: lace-like, regular mottled purplish pattern; racemosa: broken, irregular, asymmetric pattern"
+  },
+  {
+   "front": "aPL-nephropathy — features and histology?",
+   "back": "HTN, proteinuria (mild–nephrotic), hematuria, mild renal insufficiency; acute TMA in glomeruli/arterioles; chronic fibrous intimal hyperplasia, arteriolar occlusion, focal cortical atrophy"
+  },
+  {
+   "front": "Obstetric manifestations of APS?",
+   "back": "Prefetal (<10 wk) or fetal death, preeclampsia/eclampsia, placental insufficiency (IUGR, abnormal umbilical Doppler, placental infarcts)"
+  },
+  {
+   "front": "Libman-Sacks endocarditis?",
+   "back": "Small (usually <1 cm) valve vegetations of organized platelet-fibrin microthrombi with fibroblasts and macrophages"
+  },
+  {
+   "front": "Main hematologic manifestations of APS?",
+   "back": "Thrombocytopenia (~30%) and autoimmune hemolytic anemia (~10%)"
+  },
+  {
+   "front": "Most frequent APS manifestations (Table 369-1)?",
+   "back": "DVT 39%, arthralgias 39%, early fetal loss 35% of pregnancies, thrombocytopenia 30%, livedo reticularis 24%, stroke 20%"
+  },
+  {
+   "front": "When to test for aPL?",
+   "back": "Thrombosis, stroke at age <55, or pregnancy morbidity — especially with livedo reticularis or thrombocytopenia"
+  },
+  {
+   "front": "2023 ACR/EULAR APS classification threshold?",
+   "back": "≥3 points clinical AND ≥3 points laboratory; manifestations with equally or more likely other causes not counted"
+  },
+  {
+   "front": "Laboratory titer and timing for APS classification?",
+   "back": "LA, aCL and/or anti-β2GPI at moderate (40–79 U) or high (≥80 U) titer on two occasions 12 weeks apart"
+  },
+  {
+   "front": "Highest-scoring laboratory finding in ACR/EULAR APS criteria?",
+   "back": "High (≥80 U) IgG aCL AND anti-β2GPI: 7 points (persistent LA: 5)"
+  },
+  {
+   "front": "Differential of livedo reticularis with leg ulcers?",
+   "back": "Vessel wall: atherosclerosis, PAN, SLE, cryoglobulinemia, lymphoma; lumen: myeloproliferative disorders, hypercholesterolemia, other thrombophilias"
+  },
+  {
+   "front": "Catastrophic APS — definite criteria?",
+   "back": "All four: thrombosis in ≥3 organs/systems; onset <1 week; histologic small-vessel thrombosis in ≥1 organ; aPL present"
+  },
+  {
+   "front": "CAPS differential diagnosis (TMA picture)?",
+   "back": "TTP, HUS, DIC, heparin-induced thrombocytopenia"
+  },
+  {
+   "front": "High-risk aPL profile?",
+   "back": "IgG (vs IgM), double/triple positivity, moderate-high titer, persistent positivity"
+  },
+  {
+   "front": "Anticoagulation after first venous thrombosis in APS?",
+   "back": "Lifelong vitamin K antagonist, INR 2.0–3.0 (unprovoked VTE)"
+  },
+  {
+   "front": "Anticoagulation after arterial thrombosis in APS?",
+   "back": "Lifelong VKA: INR 3.0–4.0, or INR 2.0–3.0 ± low-dose aspirin (75–100 mg/d), by thrombotic/bleeding profile"
+  },
+  {
+   "front": "DOACs in APS?",
+   "back": "Increase arterial events vs VKA, especially with triple positivity or prior arterial thrombosis"
+  },
+  {
+   "front": "Pregnancy: obstetric APS vs thrombotic APS regimen?",
+   "back": "Obstetric APS: low-dose aspirin + prophylactic LMWH; thrombotic APS: low-dose aspirin + therapeutic LMWH"
+  },
+  {
+   "front": "Recurrent obstetric APS despite standard therapy?",
+   "back": "Increase LMWH to therapeutic dose, or hydroxychloroquine 400 mg/d, or low-dose prednisolone in first trimester"
+  },
+  {
+   "front": "Asymptomatic high-risk aPL profile (or SLE) without events?",
+   "back": "Prophylactic low-dose aspirin"
+  },
+  {
+   "front": "Treatment of catastrophic APS?",
+   "back": "Glucocorticoids + heparin + plasma exchange or IVIG, plus treat triggers (e.g., infection); refractory: rituximab or eculizumab"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 32-year-old woman has an unprovoked left femoral DVT. Lupus anticoagulant and high-titer IgG anticardiolipin are positive on two occasions 12 weeks apart. What is the recommended long-term anticoagulation?",
+   "options": [
+    "Apixaban indefinitely",
+    "Warfarin for 3 months, then low-dose aspirin",
+    "Lifelong vitamin K antagonist with a target INR of 2.0–3.0",
+    "Lifelong vitamin K antagonist with a target INR of 4.0–5.0",
+    "Prophylactic-dose LMWH for 6 months"
+   ],
+   "answer": 2,
+   "explain": "After the first thrombosis, APS patients should receive a VKA for life, with INR 2.0–3.0 for unprovoked venous thrombosis. (A: DOACs increase the risk of arterial events in APS compared with VKAs.) (B: VKA therapy is lifelong after the first thrombotic event, not time-limited.) (D: The chapter's highest INR target is 3.0–4.0, and only for arterial thrombosis.) (E: LMWH regimens are given for pregnancy; nonpregnant thrombotic APS needs a lifelong VKA.) Source: Ch 0369, Treatment"
+  },
+  {
+   "q": "A 26-year-old woman has had two pregnancy losses at 8 weeks. A plasma clotting test is prolonged and does not correct when normal plasma is added. Which antibody does this finding indicate?",
+   "options": [
+    "Lupus anticoagulant",
+    "Anti-β2GPI IgM measured by ELISA",
+    "Anticardiolipin IgG measured by ELISA",
+    "Antiphosphatidylserine/prothrombin antibody",
+    "Anti–domain V β2GPI antibody"
+   ],
+   "answer": 0,
+   "explain": "Lupus anticoagulant prolongs clotting time in vitro, and this is not corrected by adding normal plasma. (B: Anti-β2GPI antibodies are measured by ELISA, not by a clotting-time test.) (C: Anticardiolipin antibodies are measured by ELISA, not by a clotting-time test.) (D: Antiphosphatidylserine/prothrombin testing is for suspected APS when classical aPL are absent.) (E: Domain V is where β2GPI's antithrombotic function resides; anti–domain I IgG is the antibody linked to thrombotic risk.) Source: Ch 0369, Definitions"
+  },
+  {
+   "q": "A 45-year-old man with known APS develops, over 4 days, acute kidney injury, respiratory failure and confusion. Platelets are 35 × 10⁹/L with schistocytes, and skin biopsy shows small-vessel thrombosis. aPL remain positive. What is the most appropriate treatment?",
+   "options": [
+    "Switch warfarin to a direct oral anticoagulant",
+    "Low-dose aspirin alone",
+    "Glucocorticoids alone",
+    "Rituximab as initial monotherapy",
+    "Glucocorticoids, heparin and plasma exchange or IVIG, plus treatment of triggers"
+   ],
+   "answer": 4,
+   "explain": "This is catastrophic APS: thrombosis in ≥3 organs in <1 week, small-vessel thrombosis on histology and aPL. Treatment combines glucocorticoids, heparin and plasma exchange or IVIG, with management of triggers such as infection. (A: DOACs increase the risk of arterial events in APS.) (B: Low-dose aspirin is used for primary prophylaxis in high-risk aPL carriers, not for CAPS.) (C: Glucocorticoids are one part of combination therapy, not sufficient alone.) (D: Rituximab is an option for refractory CAPS, not first-line monotherapy.) Source: Ch 0369, Treatment"
+  },
+  {
+   "q": "A 38-year-old woman with APS had an ischemic stroke 1 year ago on warfarin. Her team proposes switching to a direct oral anticoagulant for convenience. Her aPL profile is triple positive. What does the chapter state about DOACs in this setting?",
+   "options": [
+    "They are preferred after arterial events because of lower bleeding risk",
+    "They increase the risk of arterial events, especially with triple positivity or prior arterial thrombosis",
+    "They are equivalent to VKAs when the prior event was arterial",
+    "They are recommended only with added low-dose aspirin",
+    "They are contraindicated only in pregnancy"
+   ],
+   "answer": 1,
+   "explain": "DOACs have been shown to increase the risk of arterial events, especially with triple positivity or previous arterial thrombosis. (A: The chapter does not prefer DOACs after arterial events; it reports higher arterial risk.) (C: A meta-analysis found the prior thrombosis type did not change the increased arterial odds with DOACs vs VKAs.) (D: Low-dose aspirin is paired with a VKA (INR 2.0–3.0) after arterial thrombosis, not with a DOAC.) (E: The chapter's caution about DOACs concerns arterial events, not pregnancy specifically.) Source: Ch 0369, Treatment"
+  },
+  {
+   "q": "A 29-year-old woman with SLE has never had thrombosis or pregnancy complications. Testing shows persistent high-titer IgG anticardiolipin and anti-β2GPI plus lupus anticoagulant. What does the chapter recommend?",
+   "options": [
+    "No treatment until a first event",
+    "Lifelong warfarin with INR 2.0–3.0",
+    "Therapeutic LMWH",
+    "Prophylactic low-dose aspirin",
+    "Hydroxychloroquine 400 mg/d instead of antithrombotic therapy"
+   ],
+   "answer": 3,
+   "explain": "For asymptomatic individuals or SLE patients with a high-risk aPL profile and no previous thrombosis or pregnancy morbidity, prophylactic low-dose aspirin is recommended. (A: Prophylaxis is recommended for a high-risk profile even before any event.) (B: Lifelong VKA is started after the first thrombotic event.) (C: Therapeutic LMWH is for pregnant women with thrombotic APS.) (E: Hydroxychloroquine is an option for recurrent obstetric complications despite standard treatment.) Source: Ch 0369, Treatment"
+  },
+  {
+   "q": "A 34-year-old woman with obstetric APS (no prior thrombosis) is now 6 weeks pregnant. What regimen is recommended?",
+   "options": [
+    "Low-dose aspirin plus prophylactic-dose LMWH",
+    "Low-dose aspirin plus therapeutic-dose LMWH",
+    "Warfarin with INR 2.0–3.0",
+    "Low-dose aspirin alone",
+    "A direct oral anticoagulant"
+   ],
+   "answer": 0,
+   "explain": "In pregnant women with a history of obstetric APS, low-dose aspirin plus prophylactic-dose LMWH is recommended. (B: Therapeutic LMWH with aspirin is for thrombotic APS in pregnancy.) (C: The chapter's pregnancy regimens use LMWH plus aspirin, not VKAs.) (D: Aspirin alone is the primary prophylaxis for nonpregnant high-risk carriers.) (E: The chapter's pregnancy regimens use LMWH plus aspirin; DOACs raise arterial risk in APS.) Source: Ch 0369, Treatment"
+  },
+  {
+   "q": "Under the 2023 ACR/EULAR classification criteria, which combination is required to classify a patient as having APS?",
+   "options": [
+    "Any one clinical event plus any positive aPL test",
+    "≥3 clinical points only, if lupus anticoagulant is positive once",
+    "≥3 points from clinical domains and ≥3 points from laboratory domains",
+    "Two positive aPL tests 6 weeks apart, regardless of clinical events",
+    "≥6 total points from either domain"
+   ],
+   "answer": 2,
+   "explain": "The 2023 ACR/EULAR criteria require at least 3 points from clinical domains and 3 points from laboratory domains. (A: Both domains need ≥3 points; a single event plus any test may not reach this.) (B: Laboratory points are required, and a one-time positive LA scores only 1 point.) (D: Antibody positivity must be on two occasions 12 weeks apart, and clinical points are also required.) (E: The threshold applies to each domain separately, not to a combined total.) Source: Ch 0369, Diagnosis and Differential Diagnosis"
+  },
+  {
+   "q": "A 41-year-old man has a lace-like purplish skin pattern on his legs, recurrent DVT and a platelet count of 90 × 10⁹/L. Which antibody profile carries the highest thrombotic risk, according to the chapter?",
+   "options": [
+    "A single low-titer IgM anticardiolipin",
+    "A transiently positive lupus anticoagulant",
+    "A single moderate-titer IgM anti-β2GPI",
+    "Low-titer IgG anticardiolipin on one occasion",
+    "Persistent moderate-high titer IgG with positivity for two or three classical antibodies"
+   ],
+   "answer": 4,
+   "explain": "Risk rises with IgG (vs IgM), two or three classical antibodies (vs one), moderate-high titer (vs low) and persistent positivity. (A: IgM, single and low titer are all lower-risk features.) (B: Persistence of positivity marks higher risk; transient positivity does not.) (C: A single IgM antibody is a lower-risk profile.) (D: Low titer and a single measurement are lower-risk features.) Source: Ch 0369, Treatment"
+  },
+  {
+   "q": "A 50-year-old woman with APS has multiorgan thrombosis with microangiopathic hemolytic anemia and severe thrombocytopenia. Besides catastrophic APS, which group of conditions belongs in the differential diagnosis?",
+   "options": [
+    "Myeloproliferative disorders, hypercholesterolemia and lymphoma",
+    "Cryoglobulinemia, polyarteritis nodosa and atherosclerosis",
+    "Budd-Chiari syndrome, pulmonary hypertension and cerebral venous thrombosis",
+    "TTP, HUS, DIC and heparin-induced thrombocytopenia",
+    "Autoimmune hemolytic anemia, osteoporosis and avascular necrosis"
+   ],
+   "answer": 3,
+   "explain": "Thrombotic microangiopathy is typical of CAPS, so the differential includes TTP, HUS, DIC and HIT. (A: These are causes of livedo reticularis from disorders of the vascular lumen (and wall, for lymphoma).) (B: These are causes of livedo reticularis from disorders of the vascular wall.) (C: These are venous manifestations of APS itself.) (E: These are hematologic and musculoskeletal manifestations of APS itself.) Source: Ch 0369, Diagnosis and Differential Diagnosis"
+  },
+  {
+   "q": "A 30-year-old woman with obstetric APS has had a third pregnancy loss despite low-dose aspirin and prophylactic LMWH. Which is an alternative option named in the chapter?",
+   "options": [
+    "Switch to warfarin during the first trimester",
+    "Add hydroxychloroquine 400 mg/d",
+    "Switch to a direct oral anticoagulant",
+    "Stop LMWH and continue aspirin alone",
+    "Plasma exchange throughout pregnancy"
+   ],
+   "answer": 1,
+   "explain": "When obstetric complications recur despite standard treatment, options are raising LMWH to therapeutic dose, hydroxychloroquine 400 mg/d, or low-dose prednisolone in the first trimester. (A: The chapter's pregnancy regimens use LMWH plus aspirin, not VKAs.) (C: DOACs increase arterial events in APS and are not among the listed options.) (D: The listed escalation increases the LMWH dose rather than stopping it.) (E: Plasma exchange is part of CAPS treatment, not obstetric APS.) Source: Ch 0369, Treatment"
+  }
+ ]
+},
+{
  "id": "harrison-ch0370-rheumatoid-arthritis",
  "name": "Rheumatoid Arthritis (Harrison Ch 370)",
  "blurb": "Step 2 CK review of Harrison's 22e Chapter 370: Rheumatoid Arthritis.",
@@ -83089,6 +85587,1020 @@ const HARRISON_TOPICS = [
    ],
    "answer": 4,
    "explain": "After TNF failure, switching to a biologic with a different mechanism (e.g., abatacept, or rituximab especially if seropositive) may be more effective than another TNF inhibitor. (A: Inadequate.) (B: Not supported.) (C: Inappropriate.) (D: Inappropriate.) Source: Ch 0370, Approach to the Patient; Rituximab"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0371-acute-rheumatic-fever",
+ "name": "Acute Rheumatic Fever (Harrison Ch 371)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 371: Acute Rheumatic Fever.",
+ "chapter": "Rheumatology",
+ "flashcards": [
+  {
+   "front": "Cause of acute rheumatic fever (ARF)?",
+   "back": "Autoimmune reaction to group A Streptococcus infection (throat; skin infection also implicated)"
+  },
+  {
+   "front": "Which ARF manifestation persists after the others resolve?",
+   "back": "Cardiac valvular damage = rheumatic heart disease (RHD)"
+  },
+  {
+   "front": "Peak age of initial ARF vs peak RHD prevalence?",
+   "back": "ARF: children 5–14 y (rare >30 y); RHD prevalence peaks at 25–40 y"
+  },
+  {
+   "front": "Sex association of ARF vs RHD?",
+   "back": "ARF: no clear sex association; RHD more common in females (up to 2×)"
+  },
+  {
+   "front": "Most common acquired heart disease in children in low- and middle-income countries?",
+   "back": "Rheumatic heart disease"
+  },
+  {
+   "front": "Leading theory of ARF pathogenesis?",
+   "back": "Molecular mimicry: antibodies/T cells against streptococcal (mainly M protein) antigens cross-react with heart valve tissue"
+  },
+  {
+   "front": "Latent period between streptococcal infection and ARF?",
+   "back": "~3 weeks (1–5 weeks); chorea and indolent carditis up to 6 months"
+  },
+  {
+   "front": "Most common clinical features of ARF and their frequency?",
+   "back": "Polyarthritis 60–75%, carditis 50–75%; chorea <2–30%; erythema marginatum and SC nodules <5%"
+  },
+  {
+   "front": "Proportion of ARF patients who progress to RHD?",
+   "back": "Up to 75%"
+  },
+  {
+   "front": "Valve almost always affected in rheumatic carditis?",
+   "back": "Mitral (sometimes with aortic); isolated aortic disease is rare"
+  },
+  {
+   "front": "Characteristic valve lesion of new rheumatic carditis vs late disease?",
+   "back": "Early: mitral regurgitation (± AR); later, usually after recurrences: thickening, calcification, stenosis"
+  },
+  {
+   "front": "ECG/auscultatory signs of myocardial involvement in ARF?",
+   "back": "PR prolongation (first-degree AV block, rarely higher) and softened S1"
+  },
+  {
+   "front": "Best way to detect asymptomatic RHD?",
+   "back": "Echocardiography (auscultation poorly sensitive and specific); echo screening of school children in high-prevalence areas"
+  },
+  {
+   "front": "Echo appearance of chronic rheumatic mitral valve?",
+   "back": "Thickened anterior leaflet with restricted tip and doming → 'hockey stick' / 'elbow' deformity"
+  },
+  {
+   "front": "WHF 2023 echo Stage A RHD?",
+   "back": "Age ≤20 only: mild MR or AR without morphologic features"
+  },
+  {
+   "front": "WHF echo Stage C vs D RHD?",
+   "back": "Both: moderate/severe MR or AR, any MS/AS, pulmonary HTN or ↓LV function; D = established complications (surgery, HF, arrhythmia, stroke, endocarditis)"
+  },
+  {
+   "front": "Typical arthritis of ARF?",
+   "back": "Migratory (over hours), asymmetric polyarthritis of large joints (knees, ankles, hips, elbows); severe pain"
+  },
+  {
+   "front": "Joint response to treatment in ARF?",
+   "back": "Highly responsive to salicylates and NSAIDs"
+  },
+  {
+   "front": "Why may ARF present as aseptic monoarthritis?",
+   "back": "Anti-inflammatory drugs started early, before the migratory pattern develops"
+  },
+  {
+   "front": "Features of Sydenham's chorea?",
+   "back": "Often isolated, long latent period, mainly females; darting tongue, upper limbs, may be hemichorea; emotional lability/OCD traits"
+  },
+  {
+   "front": "Duration of Sydenham's chorea movements?",
+   "back": "Usually resolve within 6 weeks; sometimes up to 6 months"
+  },
+  {
+   "front": "Why echo every patient with chorea?",
+   "back": ">50% of patients presenting with chorea have carditis"
+  },
+  {
+   "front": "Erythema marginatum?",
+   "back": "Pink macules clearing centrally with serpiginous edge; evanescent; trunk/limbs, almost never face"
+  },
+  {
+   "front": "Subcutaneous nodules of ARF?",
+   "back": "Painless mobile 0.5–2 cm lumps over bony prominences; appear 2–3 weeks after onset; associated with carditis"
+  },
+  {
+   "front": "Fever in ARF?",
+   "back": "Most cases (usually ≥39°C); rare in pure chorea"
+  },
+  {
+   "front": "When is evidence of preceding strep infection NOT required for ARF diagnosis?",
+   "back": "Chorea and low-grade (indolent) carditis"
+  },
+  {
+   "front": "Serologic tests for preceding group A strep infection?",
+   "back": "Antistreptolysin O (ASO) and anti-DNase B"
+  },
+  {
+   "front": "Jones criteria: initial vs recurrent ARF?",
+   "back": "Initial: 2 major or 1 major + 2 minor. Recurrent: 2 major, 1 major + 2 minor, or 3 minor (all need evidence of strep infection)"
+  },
+  {
+   "front": "Jones major criteria?",
+   "back": "Carditis (clinical and/or subclinical echo valvulitis), arthritis, chorea, erythema marginatum, SC nodules"
+  },
+  {
+   "front": "Jones arthritis criterion: low-risk vs moderate/high-risk populations?",
+   "back": "Low risk: polyarthritis only. Moderate/high risk: monoarthritis or polyarthritis, or polyarthralgia (major)"
+  },
+  {
+   "front": "Jones minor criteria: low-risk vs moderate/high-risk populations?",
+   "back": "Low: polyarthralgia, fever ≥38.5°C, ESR ≥60 and/or CRP ≥3.0 mg/dL. High: monoarthralgia, fever ≥38°C, ESR ≥30 and/or CRP ≥3.0. Both: prolonged PR"
+  },
+  {
+   "front": "When can prolonged PR count as a Jones minor criterion?",
+   "back": "Only when carditis is not counted as a major criterion"
+  },
+  {
+   "front": "Investigations always requested in suspected ARF?",
+   "back": "ECG, echocardiogram, CBC, CRP, streptococcal serology (ASO, anti-DNase B)"
+  },
+  {
+   "front": "Does any ARF treatment prevent RHD?",
+   "back": "No — treatment is symptomatic, except heart failure therapy (lifesaving in severe carditis)"
+  },
+  {
+   "front": "Antibiotic for all ARF patients?",
+   "back": "Penicillin: oral penicillin V or amoxicillin for 10 days, or single IM benzathine penicillin G 1.2 million units (600,000 if ≤27 kg)"
+  },
+  {
+   "front": "Role of aspirin/NSAIDs in ARF?",
+   "back": "Arthritis, arthralgia, fever once diagnosis confirmed; no proven value in carditis or chorea"
+  },
+  {
+   "front": "Signs of salicylate toxicity during ARF treatment?",
+   "back": "Nausea, vomiting, tinnitus → lower the dose"
+  },
+  {
+   "front": "NSAID many clinicians now prefer over aspirin in ARF, and why?",
+   "back": "Naproxen — may be safer, twice-daily dosing"
+  },
+  {
+   "front": "Fever and arthritis returning within 3 weeks of stopping NSAIDs in ARF?",
+   "back": "Rebound, not a recurrence — restart anti-inflammatories briefly"
+  },
+  {
+   "front": "Glucocorticoids in ARF?",
+   "back": "Controversial; often used for severe carditis with heart failure (prednisone 1–2 mg/kg/d, max 80 mg, ≤3 weeks)"
+  },
+  {
+   "front": "Treatment of severe Sydenham's chorea?",
+   "back": "Carbamazepine or valproate preferred to haloperidol; steroids for severe/refractory; IVIG only if refractory. Mild: calm environment"
+  },
+  {
+   "front": "Follow-up after acute ARF?",
+   "back": "Inflammatory markers every 1–2 weeks until normal; repeat echo at 1 month; registry entry and secondary prophylaxis"
+  },
+  {
+   "front": "Primary prevention of ARF?",
+   "back": "Treat streptococcal sore throat with penicillin within 9 days of onset — prevents almost all ARF"
+  },
+  {
+   "front": "Mainstay of ARF/RHD control?",
+   "back": "Secondary prophylaxis, ideally via a register-based control program"
+  },
+  {
+   "front": "Best agent for secondary prophylaxis?",
+   "back": "Benzathine penicillin G IM every 4 weeks (every 2–3 weeks if very high risk); oral penicillin V less effective"
+  },
+  {
+   "front": "Secondary prophylaxis if penicillin-allergic?",
+   "back": "Erythromycin twice daily"
+  },
+  {
+   "front": "Duration of secondary prophylaxis: ARF without carditis?",
+   "back": "5 years after last attack or until age 21 (whichever longer)"
+  },
+  {
+   "front": "Duration of secondary prophylaxis: carditis without residual valve disease?",
+   "back": "10 years after last attack or until age 21 (whichever longer)"
+  },
+  {
+   "front": "Duration of secondary prophylaxis: persistent valvular disease?",
+   "back": "10 years after last attack or until age 40 (whichever longer); sometimes lifelong"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 12-year-old boy had acute rheumatic fever with carditis 1 year ago. Follow-up echocardiography now shows no residual valvular disease. Per the AHA recommendations, how long should secondary prophylaxis continue?",
+   "options": [
+    "10 years after the last attack or until age 21, whichever is longer",
+    "5 years after the last attack or until age 21, whichever is longer",
+    "10 years after the last attack or until age 40, whichever is longer",
+    "Lifelong",
+    "Until 1 year after the acute episode"
+   ],
+   "answer": 0,
+   "explain": "Per Table 371-4, rheumatic fever with carditis but no residual valvular disease needs prophylaxis for 10 years after the last attack or until age 21, whichever is longer. (B: 5 years or age 21 applies to rheumatic fever without carditis.) (C: 10 years or age 40 applies to persistent valvular disease.) (D: Lifelong prophylaxis is sometimes used with persistent valvular disease.) (E: Recurrence risk stays dramatically higher than in the general population, so prophylaxis is long-term.) Source: Ch 0371, Secondary Prevention (Table 371-4)"
+  },
+  {
+   "q": "A 10-year-old girl from a community with a high incidence of rheumatic fever has a hot, swollen left knee. Her temperature is 38.2°C and her ESR is 40 mm/h. Antistreptolysin O titer is elevated. Echocardiography is normal and no other joints are involved. How should the Jones criteria be applied?",
+   "options": [
+    "ARF cannot be diagnosed, because monoarthritis is not a major criterion in any population",
+    "Initial ARF is diagnosed: 1 major (monoarthritis) plus 2 minor criteria (fever ≥38°C, ESR ≥30 mm/h)",
+    "ARF requires at least 2 major manifestations for an initial episode",
+    "ARF can be diagnosed only if the PR interval is also prolonged",
+    "ARF can be diagnosed only with a positive throat culture"
+   ],
+   "answer": 1,
+   "explain": "In moderate- and high-risk populations, monoarthritis is a major criterion, and fever ≥38°C and ESR ≥30 mm/h are minor criteria. One major plus two minor criteria, with evidence of preceding streptococcal infection, diagnoses initial ARF. (A: Monoarthritis is a major criterion in moderate- and high-risk populations; only low-risk populations require polyarthritis.) (C: An initial episode can be diagnosed with 2 major, or 1 major plus 2 minor, manifestations.) (D: A prolonged PR interval is only one of the minor criteria and is not required.) (E: Most cases have a negative throat culture, so serologic evidence is usually used.) Source: Ch 0371, Confirming the Diagnosis (Table 371-2)"
+  },
+  {
+   "q": "An 11-year-old girl has 3 weeks of involuntary darting tongue movements, jerky movements of the right arm and new emotional lability. She is afebrile, and her streptococcal serology is not elevated. What is the most important next step in her workup?",
+   "options": [
+    "Exclude ARF, because evidence of preceding streptococcal infection is required",
+    "Start high-dose aspirin",
+    "Echocardiography",
+    "Start haloperidol",
+    "Give intravenous immunoglobulin"
+   ],
+   "answer": 2,
+   "explain": "More than 50% of patients presenting with chorea have carditis, so echocardiography should be part of the workup. (A: Chorea is an exception to the need for evidence of preceding streptococcal infection, because it can appear many months later.) (B: Salicylates and NSAIDs have no proven value in chorea.) (D: In severe chorea, carbamazepine or sodium valproate is preferred to haloperidol.) (E: IVIG is not recommended except in severe chorea refractory to other treatments.) Source: Ch 0371, Chorea"
+  },
+  {
+   "q": "A 9-year-old boy with a first episode of acute rheumatic fever has a new murmur. Which valve lesion is the characteristic manifestation of carditis in a previously unaffected patient?",
+   "options": [
+    "Isolated aortic stenosis",
+    "Primary tricuspid regurgitation",
+    "Mitral stenosis",
+    "Mitral regurgitation",
+    "Pulmonary stenosis"
+   ],
+   "answer": 3,
+   "explain": "Early valvular damage causes regurgitation, and the mitral valve is almost always affected. Mitral regurgitation, sometimes with aortic regurgitation, is the characteristic manifestation of new carditis. (A: Isolated aortic valve involvement is rare.) (B: Tricuspid damage is usually secondary to increased pulmonary pressures from left-sided disease.) (C: Stenosis develops over ensuing years, usually after recurrent episodes.) (E: Pulmonary valve damage is usually secondary to increased pulmonary pressures.) Source: Ch 0371, Heart Involvement"
+  },
+  {
+   "q": "A 14-year-old girl with ARF polyarthritis was treated with naproxen for 4 weeks, which was then stopped. Two weeks later she has low-grade fever, recurrent joint pain and a raised ESR, with no new streptococcal infection. What is the best management?",
+   "options": [
+    "Diagnose recurrent ARF and plan lifelong prophylaxis",
+    "Start prednisone 1–2 mg/kg per day",
+    "Give intravenous immunoglobulin",
+    "Prescribe several months of strict bed rest",
+    "Briefly restart the anti-inflammatory medication"
+   ],
+   "answer": 4,
+   "explain": "Fever, joint manifestations and elevated acute-phase reactants can recur up to 3 weeks after anti-inflammatory medication is stopped. This does not indicate a recurrence and is managed by briefly restarting the anti-inflammatory agent. (A: This rebound is not a recurrence of ARF.) (B: Glucocorticoids are used mainly for severe carditis with heart failure, not for this rebound.) (C: IVIG is reserved for severe refractory chorea.) (D: Long-term bed rest is no longer widely practiced; gradual mobilization begins once symptoms are controlled.) Source: Ch 0371, Treatment: Salicylates and NSAIDs"
+  },
+  {
+   "q": "A 16-year-old in a high-incidence region has a sore throat that began 4 days ago, with a positive rapid test for group A Streptococcus. Which statement about preventing ARF is correct?",
+   "options": [
+    "A course of penicillin started within 9 days of sore throat onset prevents almost all ARF",
+    "Antibiotics prevent ARF only if started within 24 hours of symptom onset",
+    "Antibiotics do not change ARF risk; only a vaccine can prevent it",
+    "Treating streptococcal skin infection has been proven to prevent ARF",
+    "High-dose aspirin started now will prevent carditis"
+   ],
+   "answer": 0,
+   "explain": "Primary prophylaxis, meaning timely, complete penicillin treatment of streptococcal sore throat, prevents almost all cases of ARF if started within 9 days of sore throat onset. (B: The window is 9 days, not 24 hours.) (C: A vaccine is still in development; primary prophylaxis with antibiotics is the current mainstay.) (D: There is no proof that treating streptococcal skin infection prevents ARF, although impetigo is associated with it.) (E: Salicylates have no proven value in carditis.) Source: Ch 0371, Primary Prevention"
+  },
+  {
+   "q": "A 15-year-old boy is recovering from his first episode of ARF. He has no drug allergies. Which regimen is the best secondary prophylaxis?",
+   "options": [
+    "Oral penicillin V twice daily, the most effective option",
+    "Intramuscular benzathine penicillin G every 4 weeks",
+    "Subcutaneous benzathine penicillin G, per current guidelines",
+    "Erythromycin twice daily",
+    "A single 10-day course of amoxicillin"
+   ],
+   "answer": 1,
+   "explain": "The best antibiotic for secondary prophylaxis is benzathine penicillin G delivered intramuscularly every 4 weeks. (A: Oral penicillin V twice daily is less effective than benzathine penicillin G.) (C: Subcutaneous delivery may have advantages but is not yet recommended in guidelines.) (D: Erythromycin is the option for penicillin-allergic patients.) (E: A 10-day course treats the precipitating infection; recurrence prevention needs long-term prophylaxis.) Source: Ch 0371, Secondary Prevention"
+  },
+  {
+   "q": "A 13-year-old girl with Sydenham's chorea has movements so severe that she cannot feed or dress herself. Which drug is preferred for controlling the movements?",
+   "options": [
+    "Haloperidol",
+    "Aspirin",
+    "Carbamazepine or sodium valproate",
+    "Intravenous immunoglobulin as first-line therapy",
+    "No drug; a calm environment only"
+   ],
+   "answer": 2,
+   "explain": "In severe chorea, carbamazepine or sodium valproate is preferred to haloperidol. (A: Haloperidol is less preferred than carbamazepine or valproate.) (B: Salicylates have no proven value in chorea.) (D: IVIG is not recommended except for severe chorea refractory to other treatments.) (E: A calm environment is sufficient only for milder cases.) Source: Ch 0371, Treatment: Chorea"
+  },
+  {
+   "q": "A 9-year-old boy has fever 3 weeks after a sore throat. Which pattern of joint involvement would most support acute rheumatic fever?",
+   "options": [
+    "Symmetric polyarthritis of the small joints of the hands",
+    "Painless swelling of one hip lasting several months",
+    "Inflammatory back pain involving the spine",
+    "Asymmetric large-joint arthritis migrating from joint to joint over hours",
+    "Mild joint discomfort that does not limit activity"
+   ],
+   "answer": 3,
+   "explain": "ARF arthritis is typically a migratory polyarthritis, moving between joints over hours. It almost always affects large joints (knees, ankles, hips, elbows) and is asymmetric. (A: ARF almost always affects large joints and is asymmetric.) (B: The pain is severe, and joint involvement migrates rather than persisting in one joint.) (C: ARF affects the large peripheral joints.) (E: The pain is severe and usually disabling until anti-inflammatory medication is started.) Source: Ch 0371, Joint Involvement"
+  },
+  {
+   "q": "A 10-year-old with ARF develops painless, mobile, 1-cm lumps over the elbows and occiput 3 weeks after onset of illness. Which manifestation are these lumps commonly associated with?",
+   "options": [
+    "Carditis",
+    "Sydenham's chorea",
+    "Erythema marginatum on the face",
+    "Aseptic monoarthritis",
+    "Absence of fever"
+   ],
+   "answer": 0,
+   "explain": "Subcutaneous nodules are painless, small, mobile lumps over bony prominences. They appear 2–3 weeks after onset and are commonly associated with carditis. (B: Sydenham's chorea commonly occurs in the absence of other manifestations.) (C: Erythema marginatum almost never involves the face.) (D: Aseptic monoarthritis is linked to early anti-inflammatory treatment, not to nodules.) (E: Fever occurs in most cases of ARF.) Source: Ch 0371, Skin Manifestations"
+  },
+  {
+   "q": "A 17-year-old who had ARF at age 11 lives in a low-incidence country. He now has polyarthralgia, a temperature of 38.7°C and an ESR of 72 mm/h, and his antistreptolysin O titer is newly elevated. Examination and echocardiography show no carditis, arthritis, chorea or skin findings. How should he be classified?",
+   "options": [
+    "Not ARF, because at least one major manifestation is required",
+    "Recurrent ARF, because 3 minor manifestations suffice with evidence of preceding streptococcal infection",
+    "Recurrent ARF only if echocardiography shows subclinical valvulitis",
+    "Not ARF, because the initial-episode threshold of 1 major plus 2 minor is not met",
+    "Not diagnosable without a positive throat culture"
+   ],
+   "answer": 1,
+   "explain": "For recurrent ARF, the Jones criteria accept 2 major, or 1 major plus 2 minor, or 3 minor manifestations, with evidence of preceding streptococcal infection. In a low-risk population, polyarthralgia, fever ≥38.5°C and ESR ≥60 mm/h are three minor criteria. (A: Recurrent ARF can be diagnosed from 3 minor manifestations alone.) (C: Echocardiographic valvulitis is not required for the 3-minor pathway.) (D: The initial-episode threshold does not apply; recurrences have their own, lower threshold.) (E: Serologic evidence is usually used, because most cases have a negative throat culture.) Source: Ch 0371, Confirming the Diagnosis (Table 371-2)"
+  },
+  {
+   "q": "On school echocardiographic screening in a high-risk region, an asymptomatic 14-year-old has mild mitral regurgitation without any morphologic valve features. Other causes of valve disease are excluded. How is this classified under the 2023 World Heart Federation staging?",
+   "options": [
+    "Stage B",
+    "Stage C",
+    "Stage A",
+    "Stage D",
+    "\"Definite\" RHD"
+   ],
+   "answer": 2,
+   "explain": "Stage A, the minimal echocardiographic criteria for RHD, applies only to people aged ≤20 years and is mild MR or AR without morphologic features. (A: Stage B requires mild regurgitation plus morphologic features, or mild regurgitation of both mitral and aortic valves.) (B: Stage C requires moderate or severe regurgitation, any stenosis, pulmonary hypertension or decreased LV function.) (D: Stage D adds established clinical complications.) (E: The guidelines replaced the old \"definite,\" \"borderline\" and \"latent\" categories.) Source: Ch 0371, Heart Involvement (Table 371-1)"
+  },
+  {
+   "q": "The parents of a 10-year-old with ARF and mild carditis ask which part of the acute treatment will reduce the chance of permanent valve damage. Which statement is accurate?",
+   "options": [
+    "High-dose aspirin prevents progression of carditis",
+    "Glucocorticoids have been shown in meta-analyses to improve carditis outcomes",
+    "Intravenous immunoglobulin improves the outcome of carditis",
+    "No treatment of the acute episode has been proven to alter the likelihood or severity of RHD",
+    "Long-term strict bed rest prevents valvular damage"
+   ],
+   "answer": 3,
+   "explain": "No treatment for ARF has been proven to alter the likelihood of developing RHD or its severity. Acute treatment is symptomatic, except heart failure therapy. (A: Salicylates and NSAIDs have no proven value in the treatment of carditis.) (B: Two meta-analyses failed to show a benefit of glucocorticoids on carditis outcomes.) (C: IVIG showed no benefit on the short- or long-term outcome of carditis.) (E: Long-term bed rest is no longer widely practiced.) Source: Ch 0371, Treatment: Acute Rheumatic Fever"
+  },
+  {
+   "q": "A 19-year-old woman with rheumatic heart disease needs secondary prophylaxis but has a penicillin allergy. Which agent is recommended?",
+   "options": [
+    "Oral penicillin V twice daily",
+    "Benzathine penicillin G every 2 weeks",
+    "Amoxicillin daily",
+    "No prophylaxis, because her risk of recurrence is low",
+    "Erythromycin twice daily"
+   ],
+   "answer": 4,
+   "explain": "Penicillin-allergic patients can receive erythromycin twice daily for secondary prophylaxis. (A: Oral penicillin V is a penicillin and is unsuitable in penicillin allergy.) (B: Benzathine penicillin G is a penicillin; 2-weekly dosing is for particularly high-risk patients without allergy.) (C: Amoxicillin is a penicillin.) (D: Patients with ARF have a dramatically higher recurrence risk and need long-term prophylaxis.) Source: Ch 0371, Secondary Prevention"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0372-systemic-sclerosis-scleroderma-and-related-disorders",
+ "name": "Systemic Sclerosis (Scleroderma) and Related Disorders (Harrison Ch 372)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 372: Systemic Sclerosis (Scleroderma) and Related Disorders.",
+ "chapter": "Rheumatology",
+ "flashcards": [
+  {
+   "front": "Three cardinal pathogenic processes of systemic sclerosis?",
+   "back": "Diffuse microangiopathy, inflammation/autoimmunity, and visceral/vascular fibrosis; autoimmunity and vascular reactivity early, fibrosis and atrophy late"
+  },
+  {
+   "front": "Limited vs diffuse cutaneous SSc — extent of skin involvement?",
+   "back": "lcSSc: fingers, distal to elbows, face; trunk spared, slow. dcSSc: fingers, extremities, face AND trunk, rapid progression"
+  },
+  {
+   "front": "Raynaud's timing in limited vs diffuse SSc?",
+   "back": "lcSSc: precedes other features by years; dcSSc: onset coincides with skin involvement (weeks–months)"
+  },
+  {
+   "front": "Characteristic autoantibodies of lcSSc vs dcSSc?",
+   "back": "lcSSc: anti-centromere. dcSSc: anti-topoisomerase I (Scl-70) and anti-RNA polymerase III"
+  },
+  {
+   "front": "CREST syndrome components?",
+   "back": "Calcinosis cutis, Raynaud's, Esophageal dysmotility, Sclerodactyly, Telangiectasia (subset of lcSSc)"
+  },
+  {
+   "front": "SSc sine scleroderma?",
+   "back": "Raynaud's + characteristic SSc visceral/lab features (digital ischemia, telangiectasia, esophageal dysmotility, ILD/PAH, renal crisis) WITHOUT skin thickening; ~10% of SSc"
+  },
+  {
+   "front": "ACR/EULAR criterion sufficient alone to classify SSc?",
+   "back": "Bilateral skin thickening of the fingers extending proximal to the MCP joints (score 9)"
+  },
+  {
+   "front": "SSc epidemiology: sex ratio and peak onset?",
+   "back": "Female:male 4.6:1; peak onset in women 65–74 years; earlier onset and worse disease in Black patients"
+  },
+  {
+   "front": "Environmental/drug triggers linked to SSc or SSc-like illness?",
+   "back": "Silica, polyvinyl chloride, organic solvents; bleomycin, pentazocine, cocaine, PD-1 checkpoint inhibitors; radiation therapy"
+  },
+  {
+   "front": "Do smoking or silicone breast implants increase SSc risk?",
+   "back": "No — smoking does not (unlike RA); large studies found no increased SSc with silicone implants"
+  },
+  {
+   "front": "Primary Raynaud's disease vs secondary Raynaud's — distinguishing features?",
+   "back": "Primary: no underlying cause, family history, no digital necrosis/ulcers, negative ANA, normal nailfold capillaries. Secondary: older, more severe, digital ulcers/loss of digits"
+  },
+  {
+   "front": "Nailfold capillaroscopy in secondary (SSc) Raynaud's?",
+   "back": "Widened irregular loops, dilated lumens, microhemorrhages, capillary dropout (vs evenly spaced parallel loops in primary)"
+  },
+  {
+   "front": "Raynaud's color sequence and triggers?",
+   "back": "Pallor → cyanosis → hyperemia on rewarming; triggered by cold, emotional stress, vibration"
+  },
+  {
+   "front": "Drugs that can cause or worsen Raynaud's?",
+   "back": "Beta blockers, cisplatin, bleomycin"
+  },
+  {
+   "front": "Early edematous phase of dcSSc?",
+   "back": "Puffy fingers, soft tissue swelling, pruritus, hyperpigmentation, carpal tunnel, arthralgia → then fibrotic phase with induration and contractures"
+  },
+  {
+   "front": "Period of greatest risk for irreversible lung and renal damage in dcSSc?",
+   "back": "First 4 years from disease onset"
+  },
+  {
+   "front": "VEDOSS?",
+   "back": "Very early diagnosis of SSc: puffy fingers + Raynaud's + SSc-specific autoantibodies; generally progresses to frank disease"
+  },
+  {
+   "front": "Facial features of established SSc?",
+   "back": "Taut shiny skin, thin lips, perioral radial furrows, microstomia, beaked nose, expressionless facies"
+  },
+  {
+   "front": "Digital pits and acro-osteolysis in SSc?",
+   "back": "Pits: scars of healed ischemic fingertip ulcers. Acro-osteolysis: resorption of terminal phalanges from digital ischemia"
+  },
+  {
+   "front": "Calcinosis cutis in SSc — labs, typical patient, composition?",
+   "back": "Normal serum calcium and phosphate; long-standing anti-centromere lcSSc; calcium hydroxyapatite; fingers, forearms, olecranon/prepatellar bursae"
+  },
+  {
+   "front": "Telangiectasia number in SSc correlates with?",
+   "back": "Severity of microvascular disease, including PAH"
+  },
+  {
+   "front": "Leading causes of SSc-related death?",
+   "back": "ILD and pulmonary vascular disease (PAH) — together the majority; PAH alone ~30% of deaths"
+  },
+  {
+   "front": "Risk factors for significant SSc-ILD?",
+   "back": "Male sex, African-American race, diffuse skin disease, severe GERD, anti-topoisomerase I; low FVC/DLCO at presentation. Anti-centromere = lower risk"
+  },
+  {
+   "front": "When does SSc-ILD progress fastest?",
+   "back": "First 3–5 years (FVC can fall 30%/year); new ILD is rare in long-standing disease"
+  },
+  {
+   "front": "Typical HRCT and histology of SSc-ILD?",
+   "back": "Bilateral lower-lobe subpleural reticulation and ground-glass; honeycombing uncommon. NSIP pattern most common (better prognosis than UIP)"
+  },
+  {
+   "front": "PFT clue to pulmonary vascular disease in SSc?",
+   "back": "DLCO reduced out of proportion to lung volumes (or isolated low DLCO); anemia can also do this"
+  },
+  {
+   "front": "SSc-ILD monitoring in high-risk patients?",
+   "back": "Baseline HRCT, then PFTs every 3–6 months; serial HRCT not recommended"
+  },
+  {
+   "front": "First-line therapy for progressive SSc-ILD?",
+   "back": "Mycophenolate mofetil (preferred over cyclophosphamide — fewer side effects); add nintedanib if progression despite immunotherapy"
+  },
+  {
+   "front": "Cyclophosphamide toxicities?",
+   "back": "Marrow suppression, opportunistic infections, hemorrhagic cystitis, bladder cancer, premature ovarian failure, late malignancy"
+  },
+  {
+   "front": "Definition of PAH used in SSc chapter?",
+   "back": "mPAP >20 mmHg, PCWP ≤15 mmHg, PVR >2.0 Wood units"
+  },
+  {
+   "front": "Risk factors for SSc-associated PAH?",
+   "back": "Limited cutaneous disease, older age at onset, many telangiectasias, anti-centromere, anti-U3-RNP (fibrillarin), anti-B23"
+  },
+  {
+   "front": "PAH screening in SSc — when, how, what values?",
+   "back": "At diagnosis and annually; Doppler echo: PASP >40 mmHg at rest or TR jet >3 m/s suggests PAH; confirm with right heart catheterization"
+  },
+  {
+   "front": "SSc-PAH vs idiopathic PAH prognosis?",
+   "back": "Worse prognosis and poorer treatment response despite more favorable hemodynamics (concurrent ILD/cardiac disease); untreated 3-year survival <50%"
+  },
+  {
+   "front": "Initial PAH therapy in SSc?",
+   "back": "Oral endothelin-1 receptor antagonist (bosentan) or PDE-5 inhibitor (sildenafil); combination often needed; O2 if hypoxemic; prostacyclins IV/SC/inhaled"
+  },
+  {
+   "front": "GERD mechanisms in SSc, and which Raynaud's drugs worsen it?",
+   "back": "↓ LES pressure, poor esophageal clearance, delayed gastric emptying; calcium channel blockers and PDE inhibitors aggravate reflux"
+  },
+  {
+   "front": "Antireflux surgery in SSc?",
+   "back": "Avoid Nissen fundoplication — can cause secondary achalasia; use lifestyle measures and PPIs (often high dose)"
+  },
+  {
+   "front": "GAVE in SSc?",
+   "back": "Gastric antral vascular ectasia ('watermelon stomach'): acute or recurrent GI bleeding, chronic iron-deficiency anemia; endoscopic laser/argon plasma photocoagulation (often recurs)"
+  },
+  {
+   "front": "Small intestinal bacterial overgrowth in SSc — consequences and treatment?",
+   "back": "Bloating, diarrhea, malabsorption (B12, vitamin D, fat, protein); short courses of rotating antibiotics (metronidazole, erythromycin, rifaximin)"
+  },
+  {
+   "front": "Intestinal pseudo-obstruction in SSc?",
+   "back": "Pain, nausea, vomiting with radiographic obstruction from dysmotility; must be distinguished from mechanical obstruction; often responds to supportive care/IV nutrition"
+  },
+  {
+   "front": "Scleroderma renal crisis — presentation?",
+   "back": "Accelerated hypertension (generally >150/90) with progressive oliguric AKI, MAHA with schistocytes, moderate thrombocytopenia, mild proteinuria/hematuria; ~10% normotensive (poor outcome)"
+  },
+  {
+   "front": "Risk factors for scleroderma renal crisis?",
+   "back": "Early disease (<4 years), diffuse/progressive skin, anti-RNA polymerase III, glucocorticoids, African-American race, male sex; anti-centromere protective"
+  },
+  {
+   "front": "Harbingers of impending scleroderma renal crisis?",
+   "back": "Tendon friction rubs, pericardial effusion, new unexplained anemia, thrombocytopenia"
+  },
+  {
+   "front": "Prevention of scleroderma renal crisis in high-risk patients?",
+   "back": "Daily home BP monitoring; avoid nephrotoxic drugs; glucocorticoids only if essential and low dose (prednisone <10 mg/d)"
+  },
+  {
+   "front": "Treatment of scleroderma renal crisis?",
+   "back": "Hospitalize; short-acting ACE inhibitor titrated to rapidly normalize BP; add ARB/CCB/others if needed; eculizumab may be considered"
+  },
+  {
+   "front": "Scleroderma renal crisis outcomes?",
+   "back": "Up to 2/3 need dialysis; 30–50% eventually stop; transplant if still on dialysis after 2 years. Poor outcome: oliguria or creatinine >3 mg/dL at presentation"
+  },
+  {
+   "front": "Tendon friction rubs in SSc — significance?",
+   "back": "Coarse leathery crepitus on passive motion (dcSSc); ↑ risk of renal and cardiac complications and reduced survival"
+  },
+  {
+   "front": "Raynaud's therapy in SSc?",
+   "back": "Warmth, avoid cold/vasospastic drugs; extended-release dihydropyridine CCB (amlodipine); ARB (losartan) effective — ACE inhibitors are not; refractory: prazosin, sildenafil, topical nitroglycerin, IV prostaglandins"
+  },
+  {
+   "front": "Drug that reduces new ischemic digital ulcers in SSc?",
+   "back": "Bosentan (endothelin-1 receptor antagonist)"
+  },
+  {
+   "front": "Mixed connective tissue disease?",
+   "back": "lcSSc + SLE/polymyositis/RA features with high-titer anti-U1-RNP; Raynaud's, puffy fingers, myalgia; often steroid-responsive, better prognosis than SSc"
+  },
+  {
+   "front": "Eosinophilic fasciitis vs SSc?",
+   "back": "Abrupt 'peau d'orange' induration sparing fingers; no Raynaud's, organ involvement or SSc antibodies; fascial fibrosis with eosinophils on full-thickness biopsy; responds to glucocorticoids"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 48-year-old man with diffuse cutaneous systemic sclerosis diagnosed 14 months ago was recently started on high-dose prednisone for arthralgia. He presents with headache and blurred vision. BP is 192/108 mmHg, creatinine has risen from 0.9 to 2.4 mg/dL over 3 days, platelets are 92,000/µL, and the smear shows fragmented red cells. Which treatment should be started promptly?",
+   "options": [
+    "IV high-dose glucocorticoids",
+    "An angiotensin II receptor blocker as sole first-line therapy",
+    "A short-acting ACE inhibitor titrated to rapid normalization of blood pressure",
+    "Metoprolol",
+    "Emergency hemodialysis, deferring blood pressure treatment"
+   ],
+   "answer": 2,
+   "explain": "This is scleroderma renal crisis: accelerated hypertension, AKI, thrombocytopenia and microangiopathic hemolysis in early diffuse disease, with glucocorticoid exposure as a risk factor. Treatment is prompt titration of a short-acting ACE inhibitor to rapidly normalize BP. (A: Glucocorticoid use is associated with scleroderma renal crisis and should be minimized.) (B: ARBs are added for persistent hypertension despite an ACE inhibitor, not used as first-line monotherapy.) (D: Selective β-blockers such as metoprolol can precipitate vasospasm in SSc.) (E: Up to two-thirds eventually need dialysis, but ACE inhibitor treatment should start promptly; outcome depends on renal damage at the time aggressive therapy begins.) Source: Ch 0372, Treatment of Renal Crisis"
+  },
+  {
+   "q": "A 57-year-old woman has rapidly progressive skin thickening of her hands, forearms and trunk over 6 months, with joint contractures and palpable tendon friction rubs. Breast cancer was diagnosed 4 months before the skin changes began. Which autoantibody is she most likely to have?",
+   "options": [
+    "Anti-RNA polymerase III",
+    "Anti-centromere",
+    "Anti-Th/To",
+    "Anti-U1-RNP",
+    "Anti-PM/Scl"
+   ],
+   "answer": 0,
+   "explain": "Anti-RNA polymerase III is associated with rapidly progressive diffuse skin involvement, tendon friction rubs, joint contractures, renal crisis and contemporaneous cancers such as breast cancer. (B: Anti-centromere is associated with limited cutaneous SSc, calcinosis, digital ulcers and isolated PAH.) (C: Anti-Th/To is associated with lcSSc, ILD and PAH.) (D: Anti-U1-RNP is associated with mixed connective tissue disease.) (E: Anti-PM/Scl is associated with lcSSc, calcinosis, ILD and myositis overlap.) Source: Ch 0372, Laboratory Evaluation and Biomarkers (Table 372-4)"
+  },
+  {
+   "q": "A 22-year-old woman has episodes of finger pallor then cyanosis when cold. Her mother has the same symptoms. She has never had digital ulcers. Which additional finding would most strongly support primary Raynaud's disease rather than Raynaud's phenomenon secondary to SSc?",
+   "options": [
+    "Nailfold capillary dropout with microhemorrhages",
+    "Pitting scars on the fingertips",
+    "Onset at age 50 with prolonged, painful episodes",
+    "A negative ANA with evenly spaced, parallel nailfold capillary loops",
+    "A positive anti-centromere antibody"
+   ],
+   "answer": 3,
+   "explain": "Primary Raynaud's disease is supported by no underlying cause, a family history, no digital necrosis or ulceration, and a negative ANA; nailfold capillaries are normal, evenly spaced parallel loops. (A: Distorted capillaries with microhemorrhages and dropout indicate secondary Raynaud's.) (B: Digital pits are scars of ischemic fingertip ulcers, which argue against primary disease.) (C: Secondary Raynaud's tends to occur at an older age and is more severe, with frequent, prolonged, painful episodes.) (E: Anti-centromere is an SSc-specific autoantibody.) Source: Ch 0372, Raynaud's Phenomenon"
+  },
+  {
+   "q": "A 66-year-old woman with limited cutaneous SSc for 12 years and anti-centromere antibodies reports 6 months of progressive exertional dyspnea. Lungs are clear; FVC is 92% predicted and DLCO is 41% predicted. Doppler echocardiography estimates a pulmonary artery systolic pressure of 58 mmHg. What is the next step to confirm the suspected diagnosis?",
+   "options": [
+    "Start nintedanib",
+    "Right heart catheterization",
+    "Repeat echocardiography in 1 year",
+    "Surgical lung biopsy",
+    "Rely on an elevated NT-proBNP level"
+   ],
+   "answer": 1,
+   "explain": "Echo suggests PAH (PASP >40 mmHg), and an isolated low DLCO with preserved FVC fits pulmonary vascular disease. Because echo can over- or underestimate pressures, cardiac catheterization is required to confirm PAH, assess severity and exclude postcapillary causes. (A: Nintedanib is an antifibrotic for SSc-ILD; her FVC is preserved.) (C: Annual echo is for screening; suspected PAH needs confirmation now.) (D: Surgical lung biopsy is indicated only for atypical chest imaging findings in ILD.) (E: NT-proBNP correlates with PAH but is not specific; it also rises in other right and left heart disease.) Source: Ch 0372, Pulmonary Arterial Hypertension"
+  },
+  {
+   "q": "A 44-year-old man with diffuse cutaneous SSc diagnosed 18 months ago and anti-topoisomerase I antibodies has worsening exertional dyspnea and bibasilar Velcro crackles. HRCT shows extensive lower-lobe subpleural reticulation and ground-glass opacities, and FVC is 62% predicted. Which therapy is generally preferred to slow his lung disease?",
+   "options": [
+    "High-dose prednisone",
+    "D-penicillamine",
+    "Serial HRCT every 3 months without therapy",
+    "Hydroxychloroquine",
+    "Mycophenolate mofetil"
+   ],
+   "answer": 4,
+   "explain": "Cyclophosphamide and mycophenolate both slow lung function decline in SSc-ILD. Mycophenolate is generally preferred because cyclophosphamide has more frequent side effects. (A: Glucocorticoids do not influence progression of internal organ involvement and raise the risk of renal crisis.) (B: An RCT of D-penicillamine found no difference between standard and very-low doses.) (C: With extensive ILD and FVC <70%, therapy should be started; serial HRCT is not recommended.) (D: Hydroxychloroquine for SSc is not well supported by the literature.) Source: Ch 0372, Treatment of SSc-Associated Interstitial Lung Disease"
+  },
+  {
+   "q": "A 52-year-old woman with limited cutaneous SSc has frequent Raynaud's attacks but no digital ulcers. Extended-release amlodipine caused intolerable ankle edema and worsened her reflux. She also has mild hypertension. Which agent is an effective alternative for her Raynaud's phenomenon?",
+   "options": [
+    "Lisinopril",
+    "Metoprolol",
+    "Losartan",
+    "Digital sympathectomy",
+    "Bosentan"
+   ],
+   "answer": 2,
+   "explain": "ARBs such as losartan are effective and well tolerated for Raynaud's phenomenon in SSc. (A: ACE inhibitors do not reduce the frequency or severity of Raynaud's episodes.) (B: Selective β-blockers such as metoprolol can precipitate vasospasm.) (D: Digital sympathectomy is considered only for severe ongoing ischemia.) (E: Bosentan reduces the risk of new ischemic digital ulcers; she has none.) Source: Ch 0372, Vascular Therapy"
+  },
+  {
+   "q": "A 61-year-old woman with long-standing SSc has abdominal bloating, chronic diarrhea and weight loss. Hemoglobin is 10.4 g/dL with an MCV of 108 fL, and her vitamin B12 level is low. Which treatment best addresses the most likely cause?",
+   "options": [
+    "Short courses of rotating broad-spectrum antibiotics such as rifaximin and metronidazole",
+    "Nissen fundoplication",
+    "Endoscopic argon plasma photocoagulation",
+    "High-dose proton pump inhibitor alone",
+    "Oral iron replacement"
+   ],
+   "answer": 0,
+   "explain": "Bloating, diarrhea, weight loss and macrocytic anemia with B12 deficiency suggest small intestinal bacterial overgrowth from gut dysmotility. Short courses of rotating broad-spectrum antibiotics (metronidazole, erythromycin, rifaximin) can eradicate it. (B: Nissen fundoplication is for reflux and should generally be avoided in SSc because it can cause secondary achalasia.) (C: Endoscopic photocoagulation treats bleeding GAVE.) (D: PPIs treat reflux, not bacterial overgrowth.) (E: Macrocytic anemia here reflects B12 deficiency from bacterial overgrowth; microcytic anemia suggests GI blood loss.) Source: Ch 0372, Treatment of Gastrointestinal Complications"
+  },
+  {
+   "q": "A 59-year-old woman with limited cutaneous SSc has recurrent melena and iron-deficiency anemia. Upper endoscopy shows red, striped vascular lesions in the gastric antrum. What is the appropriate treatment for these lesions?",
+   "options": [
+    "Rotating broad-spectrum antibiotics",
+    "Nissen fundoplication",
+    "Octreotide",
+    "Endoscopic laser or argon plasma photocoagulation",
+    "Erythromycin as a prokinetic"
+   ],
+   "answer": 3,
+   "explain": "Gastric antral vascular ectasia (\"watermelon stomach\") causes recurrent GI bleeding and iron-deficiency anemia; it is treated with endoscopic laser or argon plasma photocoagulation, though it commonly recurs. (A: Rotating antibiotics treat small intestinal bacterial overgrowth.) (B: Nissen fundoplication is an antireflux procedure that should generally be avoided in SSc.) (C: Octreotide is used for small-bowel hypomotility.) (E: Prokinetics such as erythromycin address dysmotility and gastroparesis, not vascular bleeding.) Source: Ch 0372, Treatment of Gastrointestinal Complications"
+  },
+  {
+   "q": "A 49-year-old woman with SSc has persistent heartburn and regurgitation despite once-daily PPI therapy. She asks about antireflux surgery. What is the most appropriate recommendation?",
+   "options": [
+    "Refer for Nissen fundoplication",
+    "Reinforce lifestyle measures and increase the PPI dose; avoid fundoplication",
+    "Stop the PPI and start a calcium channel blocker",
+    "Obtain a barium study to assess gastric involvement before deciding",
+    "Add sildenafil to improve esophageal motility"
+   ],
+   "answer": 1,
+   "explain": "Reflux in SSc is managed with head-of-bed elevation, small frequent meals and avoiding late meals, alcohol and caffeine; PPIs may need relatively high doses. Nissen fundoplication can cause secondary achalasia and generally should be avoided. (A: Fundoplication can result in secondary achalasia in SSc.) (C: Calcium channel blockers can further aggravate reflux.) (D: Barium studies are neither sensitive nor specific for gastric involvement in SSc.) (E: Phosphodiesterase inhibitors can further aggravate reflux.) Source: Ch 0372, Treatment of Gastrointestinal Complications"
+  },
+  {
+   "q": "A 46-year-old man with diffuse cutaneous SSc diagnosed 10 months ago has coarse, leathery crepitus palpable over his knees and ankles on passive movement. This finding is associated with an increased risk of which outcome?",
+   "options": [
+    "Calcinosis cutis",
+    "Isolated pulmonary arterial hypertension",
+    "Renal and cardiac complications and reduced survival",
+    "Primary biliary cirrhosis",
+    "Erosive pannus formation at the wrists"
+   ],
+   "answer": 2,
+   "explain": "Tendon friction rubs (coarse, leathery crepitus on passive movement), seen with large-joint contractures in dcSSc, are associated with increased risk of renal and cardiac complications and reduced survival. (A: Calcinosis cutis is most common in long-standing anti-centromere-positive lcSSc.) (B: Isolated PAH is typical of lcSSc.) (D: Primary biliary cirrhosis occurs mainly in limited cutaneous disease.) (E: Unlike rheumatoid arthritis, pannus formation is uncommon in SSc.) Source: Ch 0372, Musculoskeletal Complications"
+  },
+  {
+   "q": "A 45-year-old man has 3 weeks of abrupt, symmetric skin induration of the forearms and thighs. The skin has a coarse cobblestone \"peau d'orange\" appearance, and his fingers are spared. He has no Raynaud's phenomenon, and SSc-specific autoantibodies are negative. Peripheral blood shows marked eosinophilia. What is the most likely diagnosis?",
+   "options": [
+    "Eosinophilic fasciitis",
+    "Diffuse cutaneous SSc",
+    "Mixed connective tissue disease",
+    "Morphea",
+    "Limited cutaneous SSc"
+   ],
+   "answer": 0,
+   "explain": "Eosinophilic fasciitis causes abrupt skin induration with a \"peau d'orange\" appearance, spares the fingers, and lacks Raynaud's, internal organ involvement and SSc autoantibodies; peripheral eosinophilia is prominent in the acute phase. (B: dcSSc starts in the fingers (sclerodactyly) and is accompanied by Raynaud's phenomenon.) (C: MCTD begins with Raynaud's, puffy fingers and myalgia with anti-U1-RNP.) (D: Morphea presents as circular patches of thick skin and is more common in children.) (E: In lcSSc, Raynaud's precedes skin involvement, which involves the fingers.) Source: Ch 0372, Eosinophilic Fasciitis"
+  },
+  {
+   "q": "A 28-year-old woman has Raynaud's phenomenon, puffy fingers and myalgia. Over the past year she has developed a malar rash and polyarthritis. ESR is elevated, with hypergammaglobulinemia, and she has high-titer anti-U1-RNP antibodies. What is the most likely diagnosis?",
+   "options": [
+    "Systemic lupus erythematosus",
+    "Diffuse cutaneous SSc",
+    "Polymyositis",
+    "Mixed connective tissue disease",
+    "Eosinophilic fasciitis"
+   ],
+   "answer": 3,
+   "explain": "MCTD is lcSSc-like disease coexisting with features of SLE, polymyositis and RA, with high-titer anti-U1-RNP. The typical presentation is Raynaud's, puffy fingers and myalgia, later with SLE-like rash and arthritis; ESR and gammaglobulins are elevated. (A: SLE rash can occur in MCTD, but the overlap with puffy fingers, myalgia and high-titer anti-U1-RNP defines MCTD.) (B: dcSSc is associated with anti-topoisomerase I or anti-RNA polymerase III, not anti-U1-RNP.) (C: Myositis is one component of the MCTD overlap.) (E: Eosinophilic fasciitis lacks Raynaud's and spares the fingers.) Source: Ch 0372, Mixed Connective Tissue Disease"
+  },
+  {
+   "q": "A 70-year-old woman with limited cutaneous SSc for 20 years has hard nodules on her finger pads and over the olecranon; one is draining chalky white material. Serum calcium and phosphate are normal. Which autoantibody is she most likely to have?",
+   "options": [
+    "Anti-topoisomerase I (Scl-70)",
+    "Anti-centromere",
+    "Anti-RNA polymerase III",
+    "Anti-U1-RNP",
+    "Anti-U3-RNP (fibrillarin)"
+   ],
+   "answer": 1,
+   "explain": "Calcinosis cutis (dystrophic hydroxyapatite deposits with normal calcium and phosphate) is most common in long-standing anti-centromere-positive lcSSc. (A: Anti-topoisomerase I is associated with diffuse skin, early ILD and renal crisis.) (C: Anti-RNA polymerase III is associated with rapidly progressive diffuse skin, renal crisis and cancer.) (D: Anti-U1-RNP is associated with MCTD.) (E: Anti-U3-RNP is associated with PAH, ILD, renal crisis, GI involvement and myositis.) Source: Ch 0372, Skin Features"
+  },
+  {
+   "q": "A 50-year-old man was diagnosed 6 months ago with diffuse cutaneous SSc with rapidly progressive skin thickening and anti-RNA polymerase III antibodies. His blood pressure and creatinine are normal. Which counseling is most important to reduce harm from his highest-risk complication?",
+   "options": [
+    "Start high-dose prednisone to slow skin progression",
+    "Have blood pressure checked once a year",
+    "Obtain HRCT every 3 months",
+    "Start nintedanib for his skin thickening",
+    "Check blood pressure at home daily and avoid all but essential, low-dose glucocorticoids"
+   ],
+   "answer": 4,
+   "explain": "Early diffuse disease with progressive skin and anti-RNA polymerase III makes him high risk for scleroderma renal crisis. High-risk patients should monitor BP daily and report changes, and glucocorticoids should be used only when absolutely necessary and at low doses. (A: Glucocorticoids do not alter skin progression and raise the risk of renal crisis.) (B: Annual checks would miss a crisis; high-risk patients need daily monitoring.) (C: Serial HRCT is not recommended for ILD monitoring.) (D: Nintedanib slows lung function decline in SSc-ILD but has no significant benefit on skin.) Source: Ch 0372, Treatment of Renal Crisis"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0373-sj-gren-s-disease",
+ "name": "Sjögren's Disease (Harrison Ch 373)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 373: Sjögren's Disease.",
+ "chapter": "Rheumatology",
+ "flashcards": [
+  {
+   "front": "Sjögren's disease — core pathology?",
+   "back": "Lymphocytic infiltration of exocrine glands (xerostomia, keratoconjunctivitis sicca) plus profound B-cell hyperactivity"
+  },
+  {
+   "front": "Sjögren's — who is affected and prevalence?",
+   "back": "Middle-aged women (F:M 10–20:1); prevalence ~0.5–1%; earlier onset → more aggressive, more systemic disease and autoantibodies"
+  },
+  {
+   "front": "Rheumatic diseases most often associated with secondary Sjögren's?",
+   "back": "Rheumatoid arthritis, limited scleroderma, SLE"
+  },
+  {
+   "front": "Typical autoantibodies in Sjögren's?",
+   "back": "Rheumatoid factor, anti-Ro52/Ro60 (SSA) and anti-La (SSB), ANA; with hypergammaglobulinemia and ↑ ESR (each in ~two-thirds)"
+  },
+  {
+   "front": "Oral symptoms of Sjögren's?",
+   "back": "Difficulty swallowing dry food, burning mouth, ↑ dental caries, denture problems"
+  },
+  {
+   "front": "Oral exam in severe Sjögren's?",
+   "back": "Dry, erythematous, sticky mucosa; atrophic filiform papillae with a deeply fissured tongue; saliva not expressible or cloudy"
+  },
+  {
+   "front": "Frequency of parotid/major salivary gland enlargement in Sjögren's?",
+   "back": "Two-thirds (intermittent or persistent)"
+  },
+  {
+   "front": "Typical ocular complaint in Sjögren's?",
+   "back": "Sandy or gritty feeling under the eyelids (also burning, thick strands at inner canthi, ↓ tearing, photosensitivity)"
+  },
+  {
+   "front": "Tests for keratoconjunctivitis sicca?",
+   "back": "Schirmer's I test (tear flow); tear breakup time or lysozyme; slit lamp after lissamine green or Rose Bengal staining"
+  },
+  {
+   "front": "Biopsy that confirms Sjögren's?",
+   "back": "Labial minor salivary gland biopsy — focal lymphocytic infiltrates (focus score ≥1 per 4 mm²)"
+  },
+  {
+   "front": "Proportion of Sjögren's patients with extraglandular disease?",
+   "back": "One-third"
+  },
+  {
+   "front": "Arthritis in primary Sjögren's?",
+   "back": "Arthralgias/arthritis in ~60%; nonerosive"
+  },
+  {
+   "front": "Raynaud's in Sjögren's?",
+   "back": "~37%; precedes sicca in one-third"
+  },
+  {
+   "front": "Kidney involvement in Sjögren's?",
+   "back": "Interstitial nephritis (periepithelial) → hyposthenuria, tubular dysfunction ± RTA; untreated acidosis → nephrocalcinosis"
+  },
+  {
+   "front": "Glomerular disease in Sjögren's?",
+   "back": "Membranoproliferative GN (immune complex) with mixed type II or III cryoglobulinemia"
+  },
+  {
+   "front": "Lung involvement in Sjögren's?",
+   "back": "Dry cough, rarely dyspnea; small airway disease (bronchitis sicca) or lymphocytic interstitial pneumonitis"
+  },
+  {
+   "front": "Immune complex vasculitis in Sjögren's?",
+   "back": "Small-vessel vasculitis, mainly palpable purpura; rarely urticaria, skin ulcers, mononeuritis multiplex"
+  },
+  {
+   "front": "Lymphoma in Sjögren's — type and frequency?",
+   "back": "~6%; highest risk of any autoimmune disease; mostly extranodal low-grade marginal zone B-cell (glandular MALT)"
+  },
+  {
+   "front": "Lymphoma risk factors in Sjögren's (Fig. 373-2)?",
+   "back": "Clinical: parotid enlargement, severe tongue atrophy, palpable purpura. Lab: RF, anti-Ro/La, low C4, monoclonal gammopathy"
+  },
+  {
+   "front": "Poor survival features of Sjögren's lymphoma?",
+   "back": "B symptoms, lymph node mass >7 cm, intermediate/high histologic grade"
+  },
+  {
+   "front": "Imaging to exclude suspected lymphoma in Sjögren's?",
+   "back": "FDG-PET/CT"
+  },
+  {
+   "front": "Special autoantibodies in Sjögren's and their meaning?",
+   "back": "Anticentromere → limited scleroderma picture; AMA → autoimmune cholangitis; anti-21-hydroxylase → blunted adrenal response; anti-CCP → arthritis; anticalponin-3 → neuropathy"
+  },
+  {
+   "front": "Drug class recently reported to trigger Sjögren's?",
+   "back": "PD-1/PD-L1 checkpoint inhibitors"
+  },
+  {
+   "front": "Workup to exclude Sjögren's mimics?",
+   "back": "HCV and HIV testing, chest x-ray (sarcoidosis), protein electrophoresis, IgG4 levels, thyroid autoantibodies; labial biopsy"
+  },
+  {
+   "front": "Sjögren's vs HIV sicca vs sarcoidosis on salivary histology?",
+   "back": "Sjögren's: CD4+ T-cell infiltrates; HIV: CD8+ T-cell infiltrates (young men, no anti-Ro/La); sarcoidosis: granulomas"
+  },
+  {
+   "front": "Exclusions before classifying Sjögren's (2016 ACR-EULAR)?",
+   "back": "Head/neck radiation, active HCV, AIDS, sarcoidosis, amyloidosis, GVHD, IgG4-related disease"
+  },
+  {
+   "front": "Objective items in the 2016 ACR-EULAR Sjögren's criteria?",
+   "back": "Anti-Ro; biopsy focus score ≥1; ocular staining score ≥5 (van Bijsterveld ≥4); Schirmer's ≤5 mm/5 min; unstimulated saliva ≤0.1 mL/min"
+  },
+  {
+   "front": "Drugs to avoid in Sjögren's?",
+   "back": "Drying drugs: diuretics, antihypertensives, anticholinergics, antidepressants"
+  },
+  {
+   "front": "Secretagogues for sicca in Sjögren's?",
+   "back": "Oral pilocarpine 5 mg three times daily or cevimeline 30 mg three times daily"
+  },
+  {
+   "front": "Treatment of corneal ulceration in Sjögren's?",
+   "back": "Eye patching, boric acid ointment, cyclosporine eye drops"
+  },
+  {
+   "front": "Treatment of arthralgias/mild arthritis in Sjögren's?",
+   "back": "Hydroxychloroquine 200–400 mg daily and/or methotrexate 0.2–0.3 mg/kg weekly"
+  },
+  {
+   "front": "Treatment of RTA in Sjögren's?",
+   "back": "Oral sodium bicarbonate 0.5–2 mmol/kg in four divided doses"
+  },
+  {
+   "front": "Treatment of systemic Sjögren's (purpura, persistent arthritis)?",
+   "back": "Glucocorticoids and rituximab (anti-CD20)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 52-year-old woman with Sjögren's disease is followed in rheumatology clinic. Which finding most increases her risk of developing lymphoma?",
+   "options": [
+    "Raynaud's phenomenon",
+    "Arthralgias of the small hand joints",
+    "Palpable purpura",
+    "Fatigability and myalgias",
+    "Dry cough"
+   ],
+   "answer": 2,
+   "explain": "Palpable purpura is a clinical risk factor for lymphoma (Fig. 373-2), along with parotid enlargement and severe tongue atrophy. (A: Raynaud's is a nonspecific extraglandular manifestation, not a listed lymphoma risk factor.) (B: Arthralgias/arthritis are nonspecific manifestations, not a listed lymphoma risk factor.) (D: Fatigability/myalgias are nonspecific manifestations, not a listed lymphoma risk factor.) (E: Dry cough reflects periepithelial lung involvement, not a listed lymphoma risk factor.) Source: Ch 0373, Clinical Manifestations (Fig. 373-2)"
+  },
+  {
+   "q": "A 26-year-old man has bilateral parotid enlargement, dry mouth and dry eyes. Anti-Ro and anti-La antibodies are negative. A labial salivary gland biopsy shows lymphoid infiltrates made up of CD8+ T lymphocytes, without granulomas. What is the most likely diagnosis?",
+   "options": [
+    "HIV infection with sicca syndrome",
+    "Sjögren's disease",
+    "Sarcoidosis",
+    "MALT lymphoma",
+    "Drug-induced xerostomia"
+   ],
+   "answer": 0,
+   "explain": "HIV-associated sicca is predominant in young males, lacks anti-Ro/La, has CD8+ T-cell salivary infiltrates and positive HIV serology (Table 373-3). (B: Sjögren's predominates in middle-aged women, has autoantibodies and CD4+ T-cell infiltrates.) (C: Sarcoidosis shows granulomas in the salivary glands.) (D: Sjögren's-associated lymphomas are marginal zone B-cell lymphomas, not CD8+ T-cell infiltrates.) (E: Drugs cause xerostomia but are not listed among causes of bilateral parotid enlargement (Table 373-2).) Source: Ch 0373, Diagnosis and Differential Diagnosis (Table 373-3)"
+  },
+  {
+   "q": "A 44-year-old woman with Sjögren's disease has a non-anion-gap metabolic acidosis and dilute urine. Renal involvement is attributed to interstitial nephritis. Which treatment does the chapter recommend for this complication?",
+   "options": [
+    "Oral pilocarpine",
+    "Hydroxychloroquine",
+    "Cyclosporine eye drops",
+    "Methotrexate",
+    "Oral sodium bicarbonate"
+   ],
+   "answer": 4,
+   "explain": "Patients with renal tubular acidosis should receive oral sodium bicarbonate (0.5–2 mmol/kg in four divided doses); untreated acidosis may lead to nephrocalcinosis. (A: Pilocarpine is a secretagogue for sicca manifestations.) (B: Hydroxychloroquine is used for arthralgias and mild arthritis.) (C: Cyclosporine eye drops are used for corneal ulcerations.) (D: Methotrexate is used for arthralgias and mild arthritis.) Source: Ch 0373, Treatment"
+  },
+  {
+   "q": "A 49-year-old woman has 6 months of dry eyes and dry mouth with intermittent parotid swelling. Which test provides histopathologic confirmation of focal lymphocytic infiltrates?",
+   "options": [
+    "Schirmer's I test",
+    "Labial minor salivary gland biopsy",
+    "Sialometry",
+    "FDG-PET/CT",
+    "Chest x-ray"
+   ],
+   "answer": 1,
+   "explain": "Biopsy of the labial minor salivary gland allows histopathologic confirmation of focal lymphocytic infiltrates. (A: Schirmer's I test measures tear flow.) (C: Sialometry measures salivary flow, not histology.) (D: FDG-PET/CT is a tool to exclude lymphoma when suspected.) (E: Chest x-ray is used to rule out sarcoidosis.) Source: Ch 0373, Clinical Manifestations"
+  },
+  {
+   "q": "A 55-year-old woman with Sjögren's disease has troublesome xerostomia despite frequent sips of water. She has no systemic manifestations. Which agent is used to stimulate salivary secretion?",
+   "options": [
+    "Hydroxychloroquine",
+    "Rituximab",
+    "Glucocorticoids",
+    "Pilocarpine",
+    "An anticholinergic agent"
+   ],
+   "answer": 3,
+   "explain": "Oral pilocarpine (5 mg thrice daily) or cevimeline stimulates secretions and improves sicca manifestations; both are well tolerated. (A: Hydroxychloroquine is used for arthralgias and mild arthritis.) (B: Rituximab is used for systemic disease, particularly purpura and persistent arthritis.) (C: Glucocorticoids are used for systemic disease.) (E: Anticholinergics decrease secretions and should be avoided.) Source: Ch 0373, Treatment"
+  },
+  {
+   "q": "A 50-year-old woman with Sjögren's disease is found to have a cholestatic liver profile. Which autoantibody connotes liver involvement in the form of autoimmune cholangitis?",
+   "options": [
+    "Antimitochondrial antibody",
+    "Anticentromere antibody",
+    "Anti-21-hydroxylase antibody",
+    "Anticalponin-3 antibody",
+    "Anti-aquaporin 4 antibody"
+   ],
+   "answer": 0,
+   "explain": "Antimitochondrial antibodies may connote liver involvement in the form of autoimmune cholangitis. (B: Anticentromere antibodies occur with a limited scleroderma–like picture.) (C: Anti-21-hydroxylase antibodies occur with a blunted adrenal response.) (D: Anticalponin-3 antibodies are associated with peripheral neuropathy.) (E: Anti-aquaporin 4 antibodies are described in a few cases of myelitis.) Source: Ch 0373, Clinical Manifestations — laboratory"
+  },
+  {
+   "q": "A 61-year-old man being treated for metastatic melanoma develops new dry eyes and dry mouth. He has never received head and neck radiation. Anti-Ro antibodies are positive and a labial biopsy shows focal lymphocytic infiltrates. Which therapy most likely triggered his disease?",
+   "options": [
+    "Head and neck irradiation",
+    "Rituximab",
+    "A PD-1/PD-L1 checkpoint inhibitor",
+    "Hydroxychloroquine",
+    "Methotrexate"
+   ],
+   "answer": 2,
+   "explain": "Cases of Sjögren's disease have recently been triggered by PD-1/PD-L1 checkpoint inhibitors. (A: Head and neck radiation causes xerostomia and must be excluded, but he never received it.) (B: Rituximab is a treatment for systemic Sjögren's disease.) (D: Hydroxychloroquine is a treatment for arthralgias and mild arthritis.) (E: Methotrexate is a treatment for arthralgias and mild arthritis.) Source: Ch 0373, Diagnosis and Differential Diagnosis"
+  },
+  {
+   "q": "A 47-year-old woman with long-standing Sjögren's disease develops palpable purpura, hematuria and proteinuria. Serum cryoglobulins are detected, and kidney biopsy shows glomerular disease. Which renal lesion is expected?",
+   "options": [
+    "Interstitial nephritis from periepithelial lymphocytic infiltration",
+    "Nephrocalcinosis from untreated acidosis",
+    "Glandular MALT lymphoma infiltration",
+    "Hyposthenuria from tubular dysfunction",
+    "Membranoproliferative glomerulonephritis"
+   ],
+   "answer": 4,
+   "explain": "Immune complex–mediated disease includes membranoproliferative glomerulonephritis associated with mixed type II or III cryoglobulinemia, alongside purpura. (A: Interstitial nephritis is a periepithelial tubular lesion, not glomerular.) (B: Nephrocalcinosis is a complication of untreated tubular acidosis.) (C: Sjögren's lymphoma is mostly glandular MALT lymphoma, not a glomerular lesion.) (D: Hyposthenuria reflects tubular dysfunction from interstitial nephritis.) Source: Ch 0373, Clinical Manifestations"
+  },
+  {
+   "q": "A 58-year-old woman with Sjögren's disease is diagnosed with lymphoma. Which feature is associated with decreased survival?",
+   "options": [
+    "Parotid gland enlargement",
+    "Lymph node mass >7 cm in diameter",
+    "Low C4 complement level",
+    "Detection on labial minor salivary gland biopsy",
+    "Anti-Ro/SSA antibodies"
+   ],
+   "answer": 1,
+   "explain": "Survival is decreased with B symptoms, lymph node mass >7 cm and intermediate or high histologic grade. (A: Parotid enlargement is a risk factor for developing lymphoma, not a survival marker.) (C: Low C4 is a risk factor for developing lymphoma, not a survival marker.) (D: Most lymphomas are detected incidentally on labial biopsy; this is not a survival marker.) (E: Anti-Ro/SSA is a risk factor for developing lymphoma, not a survival marker.) Source: Ch 0373, Clinical Manifestations — lymphoma"
+  },
+  {
+   "q": "A 43-year-old woman with Sjögren's disease has arthralgias and mild arthritis of the small hand joints. She has no purpura or other systemic disease. What is the most appropriate treatment for her joint symptoms?",
+   "options": [
+    "Rituximab",
+    "Pilocarpine",
+    "Oral sodium bicarbonate",
+    "Hydroxychloroquine",
+    "Cyclosporine eye drops"
+   ],
+   "answer": 3,
+   "explain": "Hydroxychloroquine (and/or methotrexate) is helpful for arthralgias and mild arthritis. (A: Rituximab is for systemic disease, particularly purpura and persistent arthritis.) (B: Pilocarpine stimulates secretions for sicca.) (C: Sodium bicarbonate treats renal tubular acidosis.) (E: Cyclosporine eye drops treat corneal ulcerations.) Source: Ch 0373, Treatment"
   }
  ]
 },
@@ -84161,6 +87673,762 @@ const HARRISON_TOPICS = [
    ],
    "answer": 3,
    "explain": "Propylthiouracil and hydralazine have the best evidence for causing ANCA-associated vasculitis. Discontinue the drug, then treat based on severity. (A: The causative drug must be stopped.) (B: The causative drug must be stopped.) (C: Hydralazine also causes ANCA vasculitis.) (E: Not indicated without anti-GBM or the most fulminant disease.) Source: Ch 0375, Drug-Induced Vasculitis"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0377-inflammatory-myopathies",
+ "name": "Inflammatory Myopathies (Harrison Ch 377)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 377: Inflammatory Myopathies.",
+ "chapter": "Rheumatology",
+ "flashcards": [
+  {
+   "front": "Five major inflammatory myopathies?",
+   "back": "Dermatomyositis, polymyositis, immune-mediated necrotizing myopathy (IMNM), antisynthetase syndrome (ASyS), inclusion body myositis (IBM)"
+  },
+  {
+   "front": "Most common cause of myopathy in patients aged >50?",
+   "back": "Inclusion body myositis (always adult-onset; more common in men)"
+  },
+  {
+   "front": "Which inflammatory myopathy is quite rare in isolation?",
+   "back": "Idiopathic polymyositis without an overlap syndrome"
+  },
+  {
+   "front": "Weakness with fasciculations, fatigability, or sensory symptoms suggests?",
+   "back": "Fasciculations/atrophy → neurogenic (ALS); fatigable → NMJ (myasthenia); sensory → spinal cord or polyneuropathy"
+  },
+  {
+   "front": "Scapular winging, calf hypertrophy and early contractures suggest?",
+   "back": "Muscular dystrophy (especially with family history)"
+  },
+  {
+   "front": "Clinical triad diagnostic of dermatomyositis?",
+   "back": "Heliotrope rash + Gottron papules + dilated nailfold capillaries"
+  },
+  {
+   "front": "Forearm flexor and quadriceps atrophy/weakness in a patient >50?",
+   "back": "Most likely inclusion body myositis"
+  },
+  {
+   "front": "Most sensitive lab marker of muscle destruction; meaning of CK >2000 U/L?",
+   "back": "Serum CK; markedly elevated CK is almost always due to a myopathy"
+  },
+  {
+   "front": "When is muscle biopsy mandatory, and which muscle to biopsy?",
+   "back": "Every suspected PM (to exclude IBM, others); a clinically affected but not too weak muscle (MRC 4/5), not end-stage"
+  },
+  {
+   "front": "When can IMNM be diagnosed without biopsy?",
+   "back": "Compatible clinical features plus anti-HMGCR or anti-SRP antibodies"
+  },
+  {
+   "front": "Severe myalgia and fatigue with normal strength on exam?",
+   "back": "Inflammatory myopathy unlikely; consider polymyalgia rheumatica in older patients"
+  },
+  {
+   "front": "Cutaneous signs of dermatomyositis?",
+   "back": "Heliotrope (eyelid, periorbital edema), Gottron sign/papules (extensor joints, knuckles), V-sign, shawl sign, nail bed telangiectasias, calcinosis"
+  },
+  {
+   "front": "Amyopathic vs hypomyopathic DM?",
+   "back": "Amyopathic: rash only; hypomyopathic: rash with minimal muscle disease"
+  },
+  {
+   "front": "Malignancy risk in adult dermatomyositis?",
+   "back": "~15% within the first 2–3 years → cancer vigilance"
+  },
+  {
+   "front": "CK and aldolase in DM?",
+   "back": "CK elevated in 70–80%; aldolase may be raised in 10% of those with normal CK"
+  },
+  {
+   "front": "Anti-Mi-2 in DM?",
+   "back": "15–20%; acute onset, florid rash, prominent weakness; good treatment response and favorable prognosis"
+  },
+  {
+   "front": "Anti-MDA5 in DM?",
+   "back": "Amyopathic DM (up to 65%); palmar rash, ischemic skin ulcers, rapidly progressive ILD"
+  },
+  {
+   "front": "Anti-TIF1-γ (p155) in DM?",
+   "back": "Adult cancer-associated DM (89% specific, 70% sensitive) → search for cancer"
+  },
+  {
+   "front": "Anti-NXP-2 in DM?",
+   "back": "Calcinosis, subcutaneous edema, distal weakness, dysphagia, and cancer"
+  },
+  {
+   "front": "Anti-SAE in DM?",
+   "back": "Cancer in 14–57%; mostly rash with normal CK; ILD usually mild"
+  },
+  {
+   "front": "Characteristic DM muscle biopsy finding and better stain?",
+   "back": "Perifascicular atrophy (only ~50%); MxA immunostaining is more sensitive and highly specific"
+  },
+  {
+   "front": "Current view of DM pathogenesis?",
+   "back": "Type I interferon (likely IFN-β) toxicity; MSAs probably directly pathogenic — not primary antibody attack on endothelium"
+  },
+  {
+   "front": "DM prognosis and poor prognostic features?",
+   "back": "5-year survival 70–93% without malignancy; worse with older age, ILD, cardiac disease, late/inadequate treatment"
+  },
+  {
+   "front": "Polymyositis clinical course and treatment need?",
+   "back": "Symmetric proximal weakness over weeks–months; improves with immunotherapy but usually needs lifelong treatment"
+  },
+  {
+   "front": "Overlap syndromes and their exception?",
+   "back": "Myositis with scleroderma, MCTD, Sjögren's, SLE, RA — usually immunotherapy-responsive, except Sjögren's with IBM"
+  },
+  {
+   "front": "Anti-HMGCR myopathy vs toxic statin myopathy?",
+   "back": "Anti-HMGCR IMNM does NOT improve after stopping statins; can occur without statins in young patients (mimics limb-girdle dystrophy)"
+  },
+  {
+   "front": "Anti-SRP myopathy course?",
+   "back": "Subacute, aggressive and relatively refractory; needs aggressive immunotherapy"
+  },
+  {
+   "front": "IMNM CK, EMG and biopsy?",
+   "back": "CK usually >10× normal; EMG may show myotonic discharges; biopsy: necrotic/regenerating fibers with few inflammatory cells"
+  },
+  {
+   "front": "Treatment of choice for anti-HMGCR myopathy?",
+   "back": "IVIG monotherapy often effective; also perform a malignancy workup"
+  },
+  {
+   "front": "Antisynthetase syndrome features?",
+   "back": "Myositis, nonerosive arthritis, ILD, Raynaud's, mechanic hands, fever + anti-aminoacyl-tRNA synthetase antibodies"
+  },
+  {
+   "front": "Most common myositis-specific antibody?",
+   "back": "Antisynthetase antibodies (25–35%), especially anti-Jo-1 (histidyl-tRNA synthetase)"
+  },
+  {
+   "front": "Best test for ILD in antisynthetase syndrome; PFT pattern?",
+   "back": "Spiral chest CT (honeycombing); reduced FVC and diffusion capacity"
+  },
+  {
+   "front": "ASyS biopsy vs DM?",
+   "back": "Perimysial fragmentation staining with alkaline phosphatase; more perifascicular necrosis (DM: more atrophy)"
+  },
+  {
+   "front": "ASyS with ILD — treatment and cancer risk?",
+   "back": "Can be difficult; aggressive therapy often with early rituximab; no increased malignancy risk"
+  },
+  {
+   "front": "IBM pattern of weakness?",
+   "back": "Slowly progressive, often asymmetric; early wrist/finger flexors and quadriceps; dysphagia common"
+  },
+  {
+   "front": "IBM CK and specific antibody?",
+   "back": "CK normal or mildly ↑ (usually <10×); anti-cN-1A — highly specific among myopathies"
+  },
+  {
+   "front": "IBM blood and EMG findings?",
+   "back": "Large granular lymphocytes, low CD4/CD8 ratio; EMG large long motor units that can mimic neurogenic disease"
+  },
+  {
+   "front": "IBM muscle MRI vs polymyositis?",
+   "back": "IBM: FDP, vastus medialis/lateralis with rectus femoris sparing; PM: edema notably in rectus femoris"
+  },
+  {
+   "front": "IBM biopsy hallmarks?",
+   "back": "Endomysial CD8+ T cells invading nonnecrotic fibers, rimmed vacuoles (absent in 20–30%), COX-negative fibers, p62 inclusions, TDP-43 extrusion"
+  },
+  {
+   "front": "IBM treatment and prognosis?",
+   "back": "Not responsive to immunotherapy; physical/occupational and swallowing therapy; scooter/wheelchair in ~10–15 years; no cancer risk"
+  },
+  {
+   "front": "First-line treatment of DM, PM, ASyS, IMNM?",
+   "back": "High-dose glucocorticoids (prednisone 0.75–1.5 mg/kg, up to 100 mg; IV methylprednisolone 1 g daily × 3 days first if severe or ILD/myocarditis)"
+  },
+  {
+   "front": "When to start a second-line agent with steroids from the outset?",
+   "back": "Severe weakness, myocarditis/ILD, high steroid-complication risk (diabetes, osteoporosis, postmenopausal), IMNM"
+  },
+  {
+   "front": "When to add a second-line agent to prednisone alone?",
+   "back": "No significant improvement after 2–4 months, or cannot taper to a low dose"
+  },
+  {
+   "front": "Prednisone taper and monitoring principle?",
+   "back": "High dose until strength normalizes/plateaus (3–6 months), then taper; adjust by objective exam, not CK or symptoms"
+  },
+  {
+   "front": "No response to adequate high-dose prednisone — next step?",
+   "back": "Consider alternative diagnosis (IBM, inflammatory dystrophy) and repeat muscle biopsy"
+  },
+  {
+   "front": "Steroid myopathy vs myositis relapse?",
+   "back": "Steroid myopathy: weak on high dose, normal CK, cushingoid, no EMG irritability; relapse: weak during taper, rising CK, spontaneous activity"
+  },
+  {
+   "front": "Second-line agents of choice: general vs ILD?",
+   "back": "Methotrexate generally (faster acting); mycophenolate for myositis with ILD"
+  },
+  {
+   "front": "IVIG role in dermatomyositis?",
+   "back": "Effective in RCT (ProDERM) → FDA-approved; can be first-line in DM"
+  },
+  {
+   "front": "Azathioprine limitations?",
+   "back": "6–18 months to benefit; ~12% systemic reaction needing discontinuation; prescreen TPMT deficiency"
+  },
+  {
+   "front": "Checkpoint inhibitor myositis — features and management?",
+   "back": "After 1–2 cycles; axial/proximal weakness, may have myocarditis and MG overlap; stop the inhibitor, give glucocorticoids or IVIG"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 68-year-old man has had 3 years of slowly progressive difficulty gripping objects and climbing stairs. Examination shows asymmetric weakness and atrophy of the finger flexors and quadriceps, and he reports occasional choking on solid food. CK is 3 times the upper limit of normal. Which diagnosis is most likely?",
+   "options": [
+    "Polymyositis",
+    "Dermatomyositis",
+    "Inclusion body myositis",
+    "Immune-mediated necrotizing myopathy",
+    "Antisynthetase syndrome"
+   ],
+   "answer": 2,
+   "explain": "IBM presents after 50, more often in men, with slowly progressive, often asymmetric weakness of the finger/wrist flexors and quadriceps. Dysphagia is common, and CK is normal or mildly elevated (usually <10× normal). (A: PM causes symmetric proximal weakness worsening over weeks to months.) (B: DM has a characteristic rash and proximal > distal weakness.) (D: IMNM causes symmetric proximal weakness with CK usually >10× normal.) (E: ASyS features ILD, arthritis, Raynaud's, mechanic hands and fever with proximal weakness.) Source: Ch 0377, Inclusion Body Myositis"
+  },
+  {
+   "q": "A 59-year-old woman presents with proximal weakness, a heliotrope rash and Gottron papules. Which antibody result would most strongly call for enhanced vigilance for an underlying cancer?",
+   "options": [
+    "Anti-TIF1-γ",
+    "Anti-Mi-2",
+    "Anti-Jo-1",
+    "Anti-cN-1A",
+    "Anti-SRP"
+   ],
+   "answer": 0,
+   "explain": "Anti-TIF1-γ (p155) antibodies are found in adult cancer-associated DM (89% specificity, 70% sensitivity), so cancer vigilance is especially important. (B: Anti-Mi-2 is associated with a good response to therapy and a favorable prognosis.) (C: Anti-Jo-1 marks the antisynthetase syndrome, which has no apparent increase in malignancy risk.) (D: Anti-cN-1A is a biomarker of IBM, which has no known increase in malignancy risk.) (E: Anti-SRP marks an aggressive, refractory necrotizing myopathy, not cancer-associated DM.) Source: Ch 0377, Dermatomyositis — Laboratory Features"
+  },
+  {
+   "q": "A 63-year-old man developed proximal weakness while taking a statin. The statin was stopped 3 months ago, but his weakness has progressed. CK is 25 times normal, and anti-HMGCR antibodies are positive. Which treatment is most likely to be effective as a single agent?",
+   "options": [
+    "Observation, since the myopathy resolves after statin withdrawal",
+    "Physical and occupational therapy alone",
+    "Rituximab as initial therapy",
+    "Prednisone alone, adding a second agent only after 2–4 months",
+    "Intravenous immunoglobulin"
+   ],
+   "answer": 4,
+   "explain": "Anti-HMGCR myopathy is often responsive to IVIG monotherapy, which may be the treatment of choice. (A: Unlike toxic statin myopathy, anti-HMGCR myopathy does not improve when statins are stopped.) (B: Physical and occupational therapy alone is the mainstay for IBM, which does not respond to immunotherapy.) (C: Rituximab is used after triple therapy (prednisone, methotrexate, IVIG) fails in IMNM.) (D: IMNM patients are started on a second-line agent with glucocorticoids from the outset because their myositis is difficult to treat.) Source: Ch 0377, Immune-Mediated Necrotizing Myopathy — Prognosis"
+  },
+  {
+   "q": "A 50-year-old woman with dermatomyositis improved during the first 6 weeks of prednisone 60 mg daily. Over the past 3 weeks, still on the full dose, her proximal weakness has worsened. She has new ecchymoses and a rounded face. CK is normal, and EMG shows no abnormal spontaneous activity. What is the most likely explanation?",
+   "options": [
+    "Relapse of dermatomyositis",
+    "Steroid myopathy",
+    "Coexisting inclusion body myositis",
+    "Conversion to anti-SRP necrotizing myopathy",
+    "Development of an anti-SAE cancer-associated myositis"
+   ],
+   "answer": 1,
+   "explain": "Weakness developing on high-dose prednisone with a normal CK, features of steroid excess (ecchymoses, moon facies) and no membrane irritability on EMG suggests steroid myopathy. (A: Relapse causes weakness during the taper, with rising CK and abnormal spontaneous activity on EMG.) (C: IBM causes slowly progressive weakness over years, not a decline over weeks on high-dose steroids.) (D: Anti-SRP myopathy has markedly elevated CK (usually >10× normal).) (E: Anti-SAE is a DM antibody associated with cancer and mostly skin disease, not this steroid-excess picture.) Source: Ch 0377, Glucocorticoids (relapse vs steroid myopathy)"
+  },
+  {
+   "q": "A 47-year-old woman with biopsy-confirmed polymyositis also has interstitial lung disease on chest CT. Prednisone is started. Which additional management is preferred?",
+   "options": [
+    "Add azathioprine",
+    "Add methotrexate",
+    "Continue prednisone alone and reassess at 2–4 months",
+    "Add mycophenolate mofetil",
+    "Add rapamycin"
+   ],
+   "answer": 3,
+   "explain": "Mycophenolate is the second-line treatment of choice for myositis with ILD, and other organ involvement such as ILD is an indication to start a second-line agent with glucocorticoids. (A: Azathioprine usually takes 6–18 months to show benefit.) (B: Methotrexate's major side effects include ILD and pulmonary fibrosis.) (C: Organ involvement such as ILD is a reason to start a second-line agent from the outset, not to wait.) (E: Rapamycin is being studied in IBM trials.) Source: Ch 0377, Mycophenolate Mofetil"
+  },
+  {
+   "q": "A 44-year-old woman has proximal muscle weakness, fever, Raynaud's phenomenon, nonerosive arthritis and cracked, rough skin on the radial fingers. CT shows interstitial lung disease. Which antibody is most likely?",
+   "options": [
+    "Anti-Jo-1",
+    "Anti-Mi-2",
+    "Anti-cN-1A",
+    "Anti-HMGCR",
+    "Anti-TIF1-γ"
+   ],
+   "answer": 0,
+   "explain": "Myositis, nonerosive arthritis, ILD, Raynaud's, mechanic hands and fever define the antisynthetase syndrome; anti-Jo-1 is the most common aminoacyl-tRNA synthetase antibody. (B: Anti-Mi-2 is associated with acute DM with a florid rash and a favorable prognosis.) (C: Anti-cN-1A is a biomarker for IBM.) (D: Anti-HMGCR marks a necrotizing myopathy, often statin-associated.) (E: Anti-TIF1-γ marks cancer-associated DM.) Source: Ch 0377, Antisynthetase Syndrome"
+  },
+  {
+   "q": "A 41-year-old woman has a Gottron rash but normal strength. She has painful palmar papules, ischemic ulcers on her fingertips, and dyspnea that has worsened over 4 weeks. Which antibody is most likely?",
+   "options": [
+    "Anti-Mi-2",
+    "Anti-NXP-2",
+    "Anti-MDA5",
+    "Anti-SAE",
+    "Anti-SRP"
+   ],
+   "answer": 2,
+   "explain": "Anti-MDA5 is found in up to 65% of clinically amyopathic DM and is associated with palmar rash, severe ischemic skin ulceration and rapidly progressive ILD. (A: Anti-Mi-2 is associated with prominent weakness and a florid rash.) (B: Anti-NXP-2 is associated with calcinosis, subcutaneous edema, distal weakness and dysphagia.) (D: ILD in anti-SAE DM is usually mild, unlike anti-MDA5 amyopathic DM.) (E: Anti-SRP marks a necrotizing myopathy with marked weakness and high CK.) Source: Ch 0377, Dermatomyositis — Laboratory Features"
+  },
+  {
+   "q": "A 52-year-old man has suspected polymyositis without rash or myositis-specific antibodies. Strength is MRC grade 2/5 in the deltoids, 4/5 in the biceps, and 5/5 in the quadriceps. What is the best next diagnostic step?",
+   "options": [
+    "Biopsy of the deltoid, the weakest muscle",
+    "Biopsy of the biceps",
+    "Biopsy of the quadriceps",
+    "No biopsy; start glucocorticoids empirically",
+    "Skin biopsy"
+   ],
+   "answer": 1,
+   "explain": "Biopsy is required in every suspected PM to exclude IBM and other myopathies. The muscle should be clinically affected but not too weak (e.g., MRC 4/5). (A: Biopsying a very weak muscle may show only end-stage muscle.) (C: A clinically affected muscle is preferred; the quadriceps here is normal.) (D: A muscle biopsy should be performed in every case of suspected PM.) (E: Skin biopsy shows interface dermatitis in DM; this patient has no rash.) Source: Ch 0377, Diagnostic Approach"
+  },
+  {
+   "q": "A 66-year-old man with melanoma received two cycles of an anti-PD-1 checkpoint inhibitor. He now has neck and proximal limb weakness, myalgia and markedly elevated CK. What is the most appropriate management?",
+   "options": [
+    "Continue the checkpoint inhibitor and recheck CK in 4 weeks",
+    "Stop the checkpoint inhibitor; no further therapy is needed since recovery occurs within days",
+    "Switch to an anti-CTLA-4 agent",
+    "Stop the checkpoint inhibitor and give glucocorticoids or IVIG",
+    "Physical therapy alone"
+   ],
+   "answer": 3,
+   "explain": "In checkpoint inhibitor myositis, the inhibitor should be discontinued, and most patients need concurrent glucocorticoids or IVIG. (A: The chapter says the checkpoint inhibitor should be discontinued.) (B: Patients generally improve over several months, and most require glucocorticoids or IVIG.) (C: Anti-CTLA-4 agents are also checkpoint inhibitors that can cause myositis.) (E: Physical therapy alone is the mainstay for IBM, not for this immune-mediated myositis.) Source: Ch 0377, Myositis Associated with Checkpoint Inhibitors"
+  },
+  {
+   "q": "A 55-year-old woman with dermatomyositis has been on high-dose prednisone for 5 months. Her strength has returned to normal on objective examination and has been stable. Her CK has risen slightly since last month. What is the best management?",
+   "options": [
+    "Increase prednisone back to the starting dose because of the CK rise",
+    "Add a second-line agent because of the CK rise",
+    "Repeat the muscle biopsy",
+    "Stop prednisone abruptly",
+    "Continue the prednisone taper based on the objective examination"
+   ],
+   "answer": 4,
+   "explain": "Dose adjustments of prednisone and other immunotherapies are based primarily on the objective clinical examination, not on CK levels or subjective response. (A: CK changes alone do not drive dose adjustments.) (B: A second-line agent is added for failure to improve or inability to taper, not for a CK rise in a patient with normal strength.) (C: Repeat biopsy is considered when there is no response to adequate high-dose prednisone.) (D: Prednisone is tapered gradually (5 mg every 2–4 weeks, then 2.5 mg below 20 mg), not stopped abruptly.) Source: Ch 0377, Glucocorticoids"
+  },
+  {
+   "q": "A 45-year-old man with anti-SRP necrotizing myopathy remains severely weak despite 4 months of prednisone plus methotrexate. What is the next step?",
+   "options": [
+    "Add intravenous immunoglobulin",
+    "Stop immunotherapy and reclassify the disease as limb-girdle muscular dystrophy",
+    "Start rapamycin",
+    "Start a complement inhibitor",
+    "Physical therapy alone"
+   ],
+   "answer": 0,
+   "explain": "Many patients with IMNM need triple therapy with prednisone, methotrexate and IVIG, and then rituximab if that fails. (B: The progressive course with atrophy can lead to a misdiagnosis of limb-girdle dystrophy; aggressive immunotherapy is usually required.) (C: Rapamycin is being studied in IBM trials.) (D: A complement inhibitor trial in anti-HMGCR and anti-SRP myopathy showed no efficacy.) (E: Physical therapy alone is the mainstay for IBM, which does not respond to immunotherapy.) Source: Ch 0377, Treatment of Inflammatory Myopathies"
+  },
+  {
+   "q": "A 57-year-old man diagnosed with polymyositis has shown no improvement after 4 months of adequate high-dose prednisone. What is the most appropriate next step?",
+   "options": [
+    "Increase prednisone above 100 mg daily",
+    "Add rituximab",
+    "Reconsider the diagnosis and repeat the muscle biopsy",
+    "Switch to azathioprine and reassess in 1 month",
+    "Titrate prednisone to normalize the CK"
+   ],
+   "answer": 2,
+   "explain": "When there is no response to an adequate trial of high-dose prednisone, alternative diagnoses (e.g., IBM or an inflammatory muscular dystrophy) and a repeat muscle biopsy should be considered. (A: Prednisone is dosed at 0.75–1.5 mg/kg up to 100 mg.) (B: Rituximab is reserved for patients refractory to prednisone and at least one other second-line agent.) (D: Azathioprine usually needs 6–18 months before benefit, and the diagnosis itself is in question.) (E: Dosing is based on the objective clinical examination, not CK levels.) Source: Ch 0377, Glucocorticoids"
+  },
+  {
+   "q": "A 36-year-old woman reports weakness that worsens with repeated effort. On examination, sustained upgaze produces ptosis, and strength in the deltoids falls with repeated testing. CK is normal. Where is the lesion most likely?",
+   "options": [
+    "Muscle (dermatomyositis)",
+    "Neuromuscular junction",
+    "Anterior horn cell",
+    "Muscle (muscular dystrophy)",
+    "Muscle (inclusion body myositis)"
+   ],
+   "answer": 1,
+   "explain": "Fatigable weakness on examination points to a neuromuscular junction defect such as myasthenia gravis. (A: DM causes proximal weakness with a characteristic rash, and CK is elevated in 70–80%.) (C: Anterior horn cell disease (e.g., ALS) is suggested by atrophy with fasciculations.) (D: Muscular dystrophy is suggested by scapular winging, calf hypertrophy or atrophy and early contractures.) (E: IBM causes slowly progressive finger flexor and quadriceps weakness after age 50.) Source: Ch 0377, Diagnostic Approach"
+  },
+  {
+   "q": "Azathioprine is planned as a steroid-sparing agent for a patient with polymyositis. Which pretreatment test is recommended?",
+   "options": [
+    "Serum CK",
+    "B-cell count",
+    "Spiral chest CT",
+    "Thiopurine methyltransferase (TPMT) deficiency screening",
+    "Urinalysis"
+   ],
+   "answer": 3,
+   "explain": "Patients can be prescreened for TPMT deficiency, which is associated with severe bone marrow toxicity from azathioprine. (A: CK is monitored during treatment but does not predict azathioprine toxicity.) (B: B-cell counts are checked by some before repeat rituximab courses.) (C: Spiral chest CT best shows ILD in antisynthetase syndrome.) (E: Urinalysis is monitored with cyclophosphamide.) Source: Ch 0377, Azathioprine"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0379-sarcoidosis",
+ "name": "Sarcoidosis (Harrison Ch 379)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 379: Sarcoidosis.",
+ "chapter": "Rheumatology",
+ "flashcards": [
+  {
+   "front": "Defining histology of sarcoidosis?",
+   "back": "Nonnecrotizing (noncaseating) granulomatous inflammation; tightly formed"
+  },
+  {
+   "front": "Organ most often involved in sarcoidosis?",
+   "back": "Lungs (>90%); about half also have extrapulmonary involvement"
+  },
+  {
+   "front": "Highest-incidence populations for sarcoidosis?",
+   "back": "African Americans (35.5/100,000) and Northern Europeans (24/100,000); women > men (≤2:1)"
+  },
+  {
+   "front": "Peak age of sarcoidosis?",
+   "back": "35–45 years (significant share after 55; men earlier than women)"
+  },
+  {
+   "front": "Smoking and sarcoidosis risk?",
+   "back": "Smoking is consistently associated with REDUCED odds of sarcoidosis"
+  },
+  {
+   "front": "Sex differences in sarcoid manifestations?",
+   "back": "Women: erythema nodosum, ocular, musculoskeletal, neurologic; men: hypercalcemia"
+  },
+  {
+   "front": "Leading cause of sarcoid death: U.S./Europe vs Japan?",
+   "back": "U.S./Europe: pulmonary fibrosis/respiratory; Japan: cardiac involvement"
+  },
+  {
+   "front": "Immunopathogenic hallmark of sarcoidosis?",
+   "back": "CD4+ TH1 polarization (IFN-γ) after MHC antigen presentation; altered Treg/TH17 linked to persistence/fibrosis"
+  },
+  {
+   "front": "Löfgren syndrome?",
+   "back": "Fever, erythema nodosum, ankle arthralgias, bilateral hilar lymphadenopathy; excellent prognosis"
+  },
+  {
+   "front": "Heerfordt syndrome?",
+   "back": "Facial nerve palsy, fever, anterior uveitis, bilateral parotid enlargement"
+  },
+  {
+   "front": "Prognosis of Löfgren/Heerfordt syndromes?",
+   "back": "Spontaneous remission in up to 80%; EN and fever remit within ~6 weeks; nodes may take >1 year; immunosuppression rarely needed"
+  },
+  {
+   "front": "Three criteria for diagnosing sarcoidosis?",
+   "back": "Compatible clinical picture + nonnecrotizing granulomas in ≥1 tissue + exclusion of other granulomatous causes"
+  },
+  {
+   "front": "Serum biomarker that establishes sarcoidosis?",
+   "back": "None — no well-established diagnostic serum biomarker"
+  },
+  {
+   "front": "Preferred biopsy approach with hilar/mediastinal adenopathy?",
+   "back": "Bronchoscopy with EBUS-guided lymph node sampling (high yield, low risk); noninvasive sites: skin, conjunctiva, superficial nodes"
+  },
+  {
+   "front": "BAL finding supporting sarcoidosis?",
+   "back": "Lymphocytosis with CD4:CD8 >3.5 (normal ratio does not exclude); BAL also excludes infection"
+  },
+  {
+   "front": "When may biopsy be deferred in suspected sarcoid?",
+   "back": "Classic Löfgren, Heerfordt or lupus pernio; asymptomatic symmetric bilateral hilar adenopathy (shared decision) — close follow-up"
+  },
+  {
+   "front": "Role of FDG PET-CT in sarcoidosis?",
+   "back": "Identify active inflammation and a biopsy site in difficult cases; cardiac PET if cardiac MRI unavailable/inconclusive"
+  },
+  {
+   "front": "Granuloma comparison: sarcoid vs infection vs HP?",
+   "back": "Sarcoid: tight, nonnecrotizing; TB/fungal: tight with necrotizing center; hypersensitivity pneumonitis: loose, nonnecrotizing"
+  },
+  {
+   "front": "Key mimics to exclude before diagnosing sarcoidosis?",
+   "back": "TB/atypical mycobacteria, endemic fungi; HP, chronic beryllium disease, silicosis; drug reactions (checkpoint inhibitors, TNF-α antagonists, interferon, ART); ANCA vasculitis, CVID-GLILD, IgG4; tumor-associated reactions"
+  },
+  {
+   "front": "Baseline tests for every new sarcoid patient?",
+   "back": "PFTs, chest imaging, eye exam, ECG; creatinine, alkaline phosphatase, calcium, CBC (vitamin D levels if assessing metabolism)"
+  },
+  {
+   "front": "PFT patterns in pulmonary sarcoidosis?",
+   "back": "Often normal; restriction in advanced disease; airflow obstruction in up to one-third"
+  },
+  {
+   "front": "Scadding stages 1–4?",
+   "back": "1: BHL only; 2: BHL + parenchyma; 3: parenchyma without nodes; 4: fibrosis with distortion/volume loss"
+  },
+  {
+   "front": "What do Scadding stages predict?",
+   "back": "Overall resolution rates only — NOT activity, progression or extrapulmonary involvement"
+  },
+  {
+   "front": "Classic chest CT of sarcoidosis?",
+   "back": "Upper-lobe, perilymphatic small nodules (subpleural, bronchovascular, septal), hilar/mediastinal nodes, conglomerate masses"
+  },
+  {
+   "front": "Complications of fibrotic pulmonary sarcoidosis?",
+   "back": "Cavities, chronic pulmonary aspergillosis/aspergilloma, pulmonary hypertension, obstruction; leading cause of death"
+  },
+  {
+   "front": "Does lung severity predict cardiac sarcoidosis?",
+   "back": "No — ask every patient about cardiac symptoms and get an ECG"
+  },
+  {
+   "front": "Most common cause of death in cardiac sarcoidosis?",
+   "back": "Sudden death (can be the first presentation); VT is the most frequent tachyarrhythmia"
+  },
+  {
+   "front": "Cardiac sarcoid in young patients — what presentations?",
+   "back": "New AV block, cardiomyopathy, ventricular dysrhythmias"
+  },
+  {
+   "front": "Preferred imaging for cardiac sarcoidosis?",
+   "back": "Enhanced cardiac MRI; cardiac PET/CT if MRI unavailable, contraindicated or inconclusive (biopsy insensitive — patchy)"
+  },
+  {
+   "front": "Nuclear perfusion pattern in cardiac sarcoid vs CAD?",
+   "back": "Defects that reverse with exercise/dipyridamole — 'reverse redistribution'"
+  },
+  {
+   "front": "Sarcoid patient with rhythm disturbance — next step?",
+   "back": "Prompt electrophysiology referral (mapping/devices) plus immunosuppression and standard therapy"
+  },
+  {
+   "front": "Sarcoid pulmonary hypertension: WHO group and when to suspect?",
+   "back": "Group 5; dyspnea out of proportion, extensive parenchymal disease, desaturation on 6MWT, low DLCO; confirm with right heart catheterization"
+  },
+  {
+   "front": "Most common neurosarcoid manifestation?",
+   "back": "Cranial neuropathy — facial and optic nerves; facial palsy carries a good prognosis"
+  },
+  {
+   "front": "Preferred test for neurosarcoidosis and typical findings?",
+   "back": "Gadolinium MRI: leptomeningeal/parenchymal enhancement, periventricular white matter lesions; predilection for base of brain/hypothalamus-pituitary"
+  },
+  {
+   "front": "CSF in neurosarcoidosis?",
+   "back": "Mononuclear pleocytosis and/or high protein; ACE, sIL-2R, low glucose, oligoclonal bands not diagnostic; CSF excludes infection"
+  },
+  {
+   "front": "Lupus pernio?",
+   "back": "Indurated violaceous plaques of nose, cheeks, lips, ears; African-American women; marks severe chronic disease (bone cysts, fibrosis)"
+  },
+  {
+   "front": "Most common ocular sarcoid lesion and the emergency?",
+   "back": "Uveitis, often bilateral; optic neuropathy = emergency needing immediate immunosuppression"
+  },
+  {
+   "front": "Most common lab abnormality in hepatic sarcoidosis?",
+   "back": "Elevated alkaline phosphatase (LFTs abnormal in up to one-third); high bilirubin → significant progressive disease"
+  },
+  {
+   "front": "Bone lesions of sarcoidosis on x-ray?",
+   "back": "Lacy, reticular osteolytic lesions (often asymptomatic)"
+  },
+  {
+   "front": "Mechanism of hypercalcemia in sarcoidosis?",
+   "back": "Unregulated calcitriol production by activated macrophages/granulomas → ↑ gut absorption and bone resorption with LOW PTH"
+  },
+  {
+   "front": "Frequency of hypercalcemia vs hypercalciuria in sarcoid?",
+   "back": "Hypercalcemia 10–20%; hypercalciuria up to 50%"
+  },
+  {
+   "front": "Management of sarcoid hypercalcemia?",
+   "back": "Limit vitamin D, avoid excess sunlight, hydrate; urgent corticosteroids if severe/symptomatic"
+  },
+  {
+   "front": "Main cause of renal dysfunction in sarcoidosis?",
+   "back": "Hypercalcemia/nephrocalcinosis (granulomatous interstitial nephritis less common, steroid-responsive)"
+  },
+  {
+   "front": "Natural history of sarcoidosis?",
+   "back": "Just over half resolve spontaneously; 30–40% chronic needing treatment; death 1–5%"
+  },
+  {
+   "front": "Adverse prognostic factors in sarcoidosis?",
+   "back": "Lupus pernio, chronic uveitis, older age, chronic hypercalcemia/nephrocalcinosis, African origin, PH, fibrosis, sinus disease, cystic bone lesions, neuro or cardiac involvement"
+  },
+  {
+   "front": "Serum ACE in sarcoidosis?",
+   "back": "Low sensitivity — not diagnostic/prognostic; roughly tracks granuloma burden for monitoring"
+  },
+  {
+   "front": "Treatment for asymptomatic stage I sarcoidosis?",
+   "back": "None — high spontaneous resolution; monitor"
+  },
+  {
+   "front": "First-line therapy dose for sarcoidosis needing treatment?",
+   "back": "Prednisone 0.5 mg/kg/d or ~20–40 mg/d for 4 weeks, then taper to maintenance ideally <10 mg/d; ~1 year total"
+  },
+  {
+   "front": "Preferred second-line (steroid-sparing) agent?",
+   "back": "Methotrexate (7.5–20 mg/wk with folic acid; avoid with significant alcohol); others: azathioprine, leflunomide, mycophenolate"
+  },
+  {
+   "front": "Hydroxychloroquine and TNF inhibitors in sarcoidosis?",
+   "back": "HCQ for skin or hypercalcemia, not lung; infliximab for refractory disease (screen TB, avoid in HF); etanercept ineffective — do not use"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 32-year-old Swedish woman presents in spring with fever, tender red nodules on both shins and painful swollen ankles. Chest x-ray shows symmetric bilateral hilar lymphadenopathy without parenchymal opacities. Which management is most appropriate?",
+   "options": [
+    "Close clinical follow-up without biopsy or immunosuppression",
+    "Prednisone 40 mg/d for 4 weeks",
+    "Mediastinoscopy to obtain lymph node tissue",
+    "Methotrexate 15 mg weekly",
+    "Infliximab infusion"
+   ],
+   "answer": 0,
+   "explain": "Classic Löfgren syndrome (fever, erythema nodosum, ankle arthralgias, bilateral hilar lymphadenopathy) can be diagnosed without lymph node sampling; it has an excellent prognosis and immunosuppression is rarely needed. Close follow-up is still recommended. (B: Immunosuppressive therapy is rarely necessary in Löfgren syndrome, which remits spontaneously in up to 80%.) (C: Mediastinoscopy is reserved for when less invasive procedures are nondiagnostic; in classic Löfgren sampling may not be needed at all.) (D: Methotrexate is a second-line agent for steroid failure or intolerance.) (E: TNF inhibitors are for refractory disease after second-line therapies fail.) Source: Ch 0379, Establishing a Diagnosis"
+  },
+  {
+   "q": "A 45-year-old man with pulmonary sarcoidosis has a serum calcium of 12.1 mg/dL. Which mechanism and hormone pattern best explain his hypercalcemia?",
+   "options": [
+    "Elevated PTH driving renal calcitriol production",
+    "Unregulated calcitriol production by activated macrophages, with low PTH",
+    "Elevated PTH with low calcitriol",
+    "Increased renal 1-α-hydroxylase activity under PTH control",
+    "Granulomatous destruction of bone with normal vitamin D metabolism and rare hypercalciuria"
+   ],
+   "answer": 1,
+   "explain": "Activated macrophages and granulomas convert vitamin D to calcitriol without regulation, increasing intestinal absorption and bone resorption and raising calcium despite low PTH. (A: PTH is low, not elevated, in sarcoid hypercalcemia.) (C: Calcitriol production is increased, and PTH is low.) (D: Normal renal 1-α-hydroxylase activity is PTH-controlled; the sarcoid conversion occurs unregulated in macrophages.) (E: Vitamin D metabolism is abnormal, and hypercalciuria is common (up to 50%).) Source: Ch 0379, Hypercalcemia"
+  },
+  {
+   "q": "A 38-year-old woman with biopsy-proven pulmonary sarcoidosis has palpitations, and her ECG shows new second-degree AV block. Her lung disease is mild. Which test is preferred to evaluate for cardiac involvement?",
+   "options": [
+    "Endomyocardial biopsy",
+    "Thallium-201 scintigraphy",
+    "Enhanced cardiac MRI",
+    "High-resolution chest CT",
+    "Serum angiotensin-converting enzyme level"
+   ],
+   "answer": 2,
+   "explain": "Enhanced cardiac MRI is the preferred diagnostic tool, with high sensitivity and specificity for early myocardial involvement. (A: Biopsy lacks sensitivity because granulomas are patchy and predominantly basal; imaging has largely obviated it.) (B: Thallium or sestamibi scans were used historically; MRI is now preferred.) (D: Severity of pulmonary involvement does not predict cardiac sarcoidosis.) (E: Serum ACE has low sensitivity and is not a diagnostic tool.) Source: Ch 0379, Heart"
+  },
+  {
+   "q": "A 50-year-old African-American woman has indurated violaceous plaques on her nose, cheeks and ears that have been present for 2 years. What does this lesion indicate?",
+   "options": [
+    "Spontaneous remission within about 6 weeks",
+    "A nongranulomatous reactive lesion",
+    "A lesion seen most often in European women with Löfgren syndrome",
+    "More severe chronic disease, often with bone cysts and pulmonary fibrosis",
+    "Disease best treated with etanercept"
+   ],
+   "answer": 3,
+   "explain": "Lupus pernio (violaceous plaques of the nose, cheeks, lips and ears) is most common in African-American women and is associated with more severe disease, including bone cysts, pulmonary fibrosis and a prolonged course. (A: Remission within about 6 weeks describes erythema nodosum and fever in Löfgren syndrome.) (B: Erythema nodosum is the nongranulomatous lesion; lupus pernio is a chronic granulomatous lesion.) (C: Erythema nodosum, not lupus pernio, is common in Europeans and women and is a feature of Löfgren syndrome.) (E: Etanercept is ineffective for sarcoidosis and should not be used.) Source: Ch 0379, Cutaneous"
+  },
+  {
+   "q": "A 40-year-old man has bilateral hilar lymphadenopathy found incidentally on a preoperative chest x-ray. EBUS sampling shows nonnecrotizing granulomas, and cultures are negative. He has no symptoms; PFTs, ECG, eye exam, calcium and liver tests are normal. What is the most appropriate next step?",
+   "options": [
+    "Prednisone 0.5 mg/kg/d",
+    "Methotrexate with folic acid",
+    "Inhaled corticosteroids",
+    "Hydroxychloroquine",
+    "No treatment, with monitoring"
+   ],
+   "answer": 4,
+   "explain": "Treatment is not indicated for asymptomatic stage I disease, which has a high rate of spontaneous resolution. (A: Oral corticosteroids are reserved for significant symptoms, disfigurement or impending organ damage.) (B: Methotrexate is second-line therapy for those needing treatment who fail or cannot tolerate steroids.) (C: Inhaled steroids are only considered for very mild cough and have not been shown to benefit the wider population.) (D: Hydroxychloroquine is not recommended for lung disease.) Source: Ch 0379, Treatment"
+  },
+  {
+   "q": "A 55-year-old woman with progressive pulmonary sarcoidosis has been on prednisone for 8 months. Every attempt to taper below 15 mg/d causes worsening dyspnea, and she has developed diabetes. She does not drink alcohol and has normal liver and renal function. Which agent should be added?",
+   "options": [
+    "Methotrexate",
+    "Etanercept",
+    "Hydroxychloroquine",
+    "Increase prednisone to 60 mg/d",
+    "Infliximab"
+   ],
+   "answer": 0,
+   "explain": "Methotrexate is the most recommended second-line, steroid-sparing therapy for inability to taper corticosteroids; it is contraindicated with significant alcohol use, which she does not have. (B: Etanercept has been shown to be ineffective in sarcoidosis.) (C: Hydroxychloroquine is effective for skin disease or hypercalcemia, not pulmonary disease.) (D: Higher steroid doses are not more effective and increase morbidity; her diabetes argues for steroid sparing.) (E: TNF inhibitors are considered after second-line therapies have been exhausted.) Source: Ch 0379, Steroid-Sparing Therapies"
+  },
+  {
+   "q": "A 34-year-old woman with known sarcoidosis develops sudden loss of vision in one eye. Examination indicates optic neuropathy. What is the most appropriate management?",
+   "options": [
+    "Observation, because sarcoid eye disease usually resolves spontaneously",
+    "Immediate initiation of immunosuppressive therapy",
+    "Routine ophthalmology follow-up in 3–6 months",
+    "Hydroxychloroquine",
+    "Brain biopsy before any treatment"
+   ],
+   "answer": 1,
+   "explain": "Optic neuropathy can cause sudden permanent vision loss and should be treated as an emergency with immediate immunosuppressive therapy. (A: Ocular sarcoidosis can cause permanent vision loss; optic neuropathy is not managed expectantly.) (C: Any change in visual symptoms warrants prompt ophthalmologic evaluation, and this is an emergency.) (D: Hydroxychloroquine is used for skin disease or hypercalcemia and itself requires eye monitoring.) (E: Neural tissue biopsy is only occasionally needed for diagnostic uncertainty; diagnosis can rest on a nonneurologic site.) Source: Ch 0379, Eye Involvement"
+  },
+  {
+   "q": "A lung biopsy is obtained in a patient with suspected sarcoidosis. Which histologic finding most strongly suggests an alternative diagnosis such as infection?",
+   "options": [
+    "Tightly formed nonnecrotizing granulomas",
+    "Asteroid bodies within giant cells",
+    "Abundant necrosis within the granulomas",
+    "Schaumann bodies",
+    "CD4+ T lymphocytes interspersed in the granuloma center"
+   ],
+   "answer": 2,
+   "explain": "Sarcoid granulomas are nonnecrotizing (punctate necrosis is rare); more abundant necrosis strongly indicates alternative causes such as infection. (A: Tightly formed nonnecrotizing granulomas are the sarcoid hallmark.) (B: Asteroid bodies are inclusions that occasionally appear in sarcoid granulomas.) (D: Schaumann bodies are also recognized sarcoid inclusions.) (E: CD4+ T cells interspersed in the center are a feature of the sarcoid granuloma.) Source: Ch 0379, Pathology"
+  },
+  {
+   "q": "A 60-year-old man with Scadding stage 4 sarcoidosis has dyspnea out of proportion to his stable lung imaging, desaturates on a 6-minute walk test and has a low DLCO. Echocardiography suggests elevated pulmonary pressures. Which test establishes the diagnosis?",
+   "options": [
+    "Repeat echocardiography in 3 months",
+    "Enhanced cardiac MRI",
+    "Chest radiograph to restage the disease",
+    "Right heart catheterization",
+    "BAL CD4:CD8 ratio"
+   ],
+   "answer": 3,
+   "explain": "Right heart catheterization is the gold standard for diagnosing pulmonary hypertension; echocardiography is a screening test. (A: Echo is the noninvasive screen, not the diagnostic standard.) (B: Cardiac MRI is the preferred test for cardiac sarcoid myocardial involvement, not for confirming PH.) (C: Scadding stages describe the chest radiograph pattern and do not diagnose PH.) (E: A high BAL CD4:CD8 ratio supports a diagnosis of sarcoidosis, not pulmonary hypertension.) Source: Ch 0379, Pulmonary Artery Hypertension"
+  },
+  {
+   "q": "A 42-year-old woman with sarcoidosis is evaluated for possible neurosarcoidosis. Which neurologic manifestation is most common?",
+   "options": [
+    "Seizures",
+    "Peripheral neuropathy",
+    "Spinal cord involvement",
+    "Hypothalamic-pituitary dysfunction",
+    "Cranial neuropathy, particularly facial or optic nerve"
+   ],
+   "answer": 4,
+   "explain": "Cranial nerve involvement, particularly of the facial and optic nerves, is the most common manifestation of neurosarcoidosis. (A: Seizures are a rare presentation.) (B: Peripheral neuropathy is listed among other, less common findings.) (C: Spinal cord involvement is also among the less common findings.) (D: Hypothalamic-pituitary inflammation occurs (base-of-brain predilection) but is not the most common manifestation.) Source: Ch 0379, Nervous System Involvement"
+  },
+  {
+   "q": "In a patient with established systemic sarcoidosis, which serum test is too insensitive for diagnosis but roughly correlates with granuloma burden and has been used to monitor disease activity?",
+   "options": [
+    "Serum angiotensin-converting enzyme",
+    "BAL CD4:CD8 ratio",
+    "Scadding radiographic stage",
+    "HLA haplotype",
+    "CSF oligoclonal bands"
+   ],
+   "answer": 0,
+   "explain": "Serum ACE, derived from macrophages, has low sensitivity for diagnosis but correlates roughly with granulomatous burden and has been used to monitor systemic activity. (B: The BAL CD4:CD8 ratio supports diagnosis but does not correlate with progression, and it is not a serum test.) (C: Scadding stages do not predict activity or progression.) (D: HLA haplotypes are associated with phenotypes but lack clinical utility in an individual.) (E: CSF oligoclonal bands can be seen in neurosarcoidosis but are not diagnostic or used to track systemic activity.) Source: Ch 0379, Predictive Value of Serum, Bronchoalveolar Lavage, and Genetics"
+  },
+  {
+   "q": "A 47-year-old man with sarcoidosis has mild asymptomatic hypercalcemia and hypercalciuria. Which advice is most appropriate?",
+   "options": [
+    "Start vitamin D supplements",
+    "Monitor vitamin D intake, avoid excessive sunlight and stay well hydrated",
+    "Increase sun exposure to suppress calcitriol",
+    "Restrict fluid intake",
+    "Refer for parathyroidectomy"
+   ],
+   "answer": 1,
+   "explain": "Patients with hypercalcemia should monitor vitamin D intake, avoid excessive sunlight and maintain hydration; severe symptomatic cases need urgent corticosteroids. (A: Extra vitamin D provides more substrate for unregulated calcitriol production.) (C: Excessive sunlight should be avoided.) (D: Hydration should be maintained, not restricted.) (E: PTH is low in sarcoid hypercalcemia; the source is macrophage calcitriol.) Source: Ch 0379, Hypercalcemia"
+  },
+  {
+   "q": "A 49-year-old man has cardiac sarcoidosis with reduced LV function. Which factor is a recognized predictor of sudden death?",
+   "options": [
+    "Severity of pulmonary involvement",
+    "Scadding radiographic stage",
+    "Sustained ventricular tachycardia",
+    "Elevated serum ACE",
+    "History of erythema nodosum"
+   ],
+   "answer": 2,
+   "explain": "Predictors of sudden death in cardiac sarcoidosis include severity of heart failure, LV end-diastolic diameter and sustained ventricular tachycardia. (A: Severity of pulmonary involvement does not predict cardiac sarcoidosis.) (B: Scadding stages do not predict extrapulmonary involvement.) (D: Serum ACE lacks sensitivity and is not a listed sudden-death predictor.) (E: Erythema nodosum is part of Löfgren syndrome, which carries an excellent prognosis.) Source: Ch 0379, Heart"
+  },
+  {
+   "q": "A 44-year-old woman with pulmonary sarcoidosis improved on prednisone started at 30 mg/d and tapered over 1 year. Three months after stopping, her dyspnea and spirometry worsen again. What is the recommended approach?",
+   "options": [
+    "Switch to etanercept",
+    "Observe, since relapses resolve spontaneously",
+    "Restart prednisone at 80 mg/d",
+    "Retreat with the last known effective regimen",
+    "Inhaled corticosteroids alone"
+   ],
+   "answer": 3,
+   "explain": "Relapses are treated with the last known effective dosing regimen. (A: Etanercept is ineffective in sarcoidosis.) (B: Relapses are common and require treatment when they recur with worsening function.) (C: Higher starting doses are not more effective and add morbidity.) (E: Inhaled steroids have not been shown to benefit the larger sarcoidosis population.) Source: Ch 0379, Treatment — Duration of Treatment"
   }
  ]
 },
