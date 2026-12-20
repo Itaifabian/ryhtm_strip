@@ -88433,6 +88433,384 @@ const HARRISON_TOPICS = [
  ]
 },
 {
+ "id": "harrison-ch0382-approach-to-articular-and-musculoskeletal-disorders",
+ "name": "Approach to Articular and Musculoskeletal Disorders (Harrison Ch 382)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 382: Approach to Articular and Musculoskeletal Disorders.",
+ "chapter": "Rheumatology",
+ "flashcards": [
+  {
+   "front": "Three musculoskeletal 'red flag' diagnoses?",
+   "back": "Septic arthritis, acute crystal-induced arthritis (e.g., gout), fracture — suspected by acute monoarticular or focal pain"
+  },
+  {
+   "front": "Four questions that characterize a musculoskeletal complaint?",
+   "back": "Articular vs nonarticular; inflammatory vs noninflammatory; acute vs chronic; localized (mono) vs widespread (poly)"
+  },
+  {
+   "front": "Exam features of an articular disorder?",
+   "back": "Deep/diffuse pain, limited ACTIVE and PASSIVE range of motion, swelling, crepitation, instability, locking, deformity"
+  },
+  {
+   "front": "Exam features of a nonarticular (periarticular) disorder?",
+   "back": "Pain on active but not passive motion, focal tenderness adjacent to the joint; seldom swelling, crepitus, instability or deformity"
+  },
+  {
+   "front": "Passive range of motion exceeds active — think?",
+   "back": "Periarticular process: tendinitis, tendon rupture or myopathy"
+  },
+  {
+   "front": "Inflammatory vs noninflammatory stiffness?",
+   "back": "Inflammatory (RA, PMR): hours, improves with activity. Noninflammatory (OA): gel phenomenon ≤45 min, worse with activity"
+  },
+  {
+   "front": "Laboratory clues to inflammation?",
+   "back": "Elevated ESR/CRP, thrombocytosis, anemia of chronic disease, hypoalbuminemia"
+  },
+  {
+   "front": "Acute vs chronic musculoskeletal complaint cutoff?",
+   "back": "Acute ≤6 weeks; chronic >6 weeks. Acute arthropathies tend to be infectious, crystal-induced or reactive"
+  },
+  {
+   "front": "Joint-count definitions?",
+   "back": "Monoarticular 1; oligo/pauciarticular 2–3; polyarticular ≥4"
+  },
+  {
+   "front": "Patterns of evolution: additive, intermittent, migratory — examples?",
+   "back": "Additive: RA, psoriatic arthritis. Intermittent: crystal, Lyme. Migratory: rheumatic fever, gonococcal or viral arthritis"
+  },
+  {
+   "front": "Common causes of musculoskeletal pain in patients <60 vs >60?",
+   "back": "<60: repetitive strain, gout (men), RA, spondyloarthritis. >60: OA, gout/pseudogout, PMR, osteoporotic fracture"
+  },
+  {
+   "front": "Age groups: SLE/gonococcal vs RA/fibromyalgia vs OA/PMR?",
+   "back": "Young adults: SLE, gonococcal arthritis. Middle age: fibromyalgia, RA. Elderly: OA, PMR"
+  },
+  {
+   "front": "Joint distribution of RA vs spondyloarthritis/reactive arthritis/gout?",
+   "back": "RA: symmetric polyarticular, upper extremities, spine spared except cervical. SpA/ReA/gout: asymmetric oligoarticular; ReA and gout start in lower extremities"
+  },
+  {
+   "front": "Comorbidity–musculoskeletal links (diabetes, renal failure, myeloma, glucocorticoids)?",
+   "back": "Diabetes → carpal tunnel; renal insufficiency → gout; myeloma → spinal pain; glucocorticoids → osteonecrosis, septic arthritis"
+  },
+  {
+   "front": "Drugs/agents raising uric acid (Table 382-2)?",
+   "back": "Diuretics, aspirin, cytotoxics, cyclosporine, tacrolimus, alcohol, pyrazinamide, ethambutol, fructose drinks, nicotinic acid"
+  },
+  {
+   "front": "Classic drugs causing drug-induced lupus?",
+   "back": "Hydralazine, procainamide, quinidine, phenytoin, isoniazid, methyldopa, chlorpromazine, tetracyclines, TNF inhibitors, others"
+  },
+  {
+   "front": "Fibromyalgia: core features?",
+   "back": "Pain amplification with sleep disturbance, lowered pain thresholds, many symptoms, few exam/lab abnormalities; tender points (epicondyles, trochanteric/anserine bursae, trapezius, supraspinatus)"
+  },
+  {
+   "front": "Lab pitfalls in the elderly?",
+   "back": "ESR rises with age; low-titer RF and ANA in up to 15% of elderly"
+  },
+  {
+   "front": "Who need NOT be admitted with rheumatic complaints?",
+   "back": "Widespread pain, serologic abnormalities, or initiation of new therapies"
+  },
+  {
+   "front": "Palpation: effusion vs synovial hypertrophy vs bony hypertrophy?",
+   "back": "Effusion fluctuant; synovial hypertrophy grape-like compressibility; bony hypertrophy firm 'as a nut'"
+  },
+  {
+   "front": "Bulge sign detects?",
+   "back": "Small to moderate knee effusions (<100 mL)"
+  },
+  {
+   "front": "Muscle strength grades 0–5?",
+   "back": "0 none; 1 trace; 2 gravity eliminated; 3 against gravity only; 4 against gravity + resistance; 5 normal"
+  },
+  {
+   "front": "Hand joint associations: DIP, PIP, MCP, 1st CMC?",
+   "back": "DIP: OA, psoriatic/reactive. PIP: OA, SLE, RA, PsA. MCP: RA, pseudogout, hemochromatosis. 1st CMC: OA"
+  },
+  {
+   "front": "Heberden's vs Bouchard's nodes?",
+   "back": "Bony hypertrophy of OA: Heberden's at DIP, Bouchard's at PIP"
+  },
+  {
+   "front": "Swan neck / boutonnière vs lateral PIP/DIP subluxation?",
+   "back": "Swan neck/boutonnière: RA. Lateral/medial subluxation: inflammatory OA or psoriatic arthritis"
+  },
+  {
+   "front": "Clue to psoriatic arthritis in an OA-like DIP pattern?",
+   "back": "Inflammation (warmth, synovial swelling) with nail pitting or onycholysis, ± carpal involvement"
+  },
+  {
+   "front": "Hemochromatosis arthropathy clue?",
+   "back": "Bony hypertrophy at 2nd and 3rd MCPs with chondrocalcinosis or episodic inflammatory wrist arthritis"
+  },
+  {
+   "front": "Causes of dactylitis (sausage digit)?",
+   "back": "Psoriatic arthritis, spondyloarthritis, juvenile spondylitis, MCTD, systemic sclerosis, sarcoidosis, sickle cell disease"
+  },
+  {
+   "front": "de Quervain's tenosynovitis: tendons and test?",
+   "back": "Abductor pollicis longus/extensor pollicis brevis sheath; overuse or after pregnancy; Finkelstein's test (thumb in fist + ulnar deviation → radial wrist pain)"
+  },
+  {
+   "front": "Carpal tunnel: distribution, tests, confirmation?",
+   "back": "Median nerve: thumb, 2nd, 3rd, radial 4th finger ± thenar atrophy; Durkan's (30 s compression) or Tinel's; confirm with nerve conduction studies"
+  },
+  {
+   "front": "Shoulder pain referred from viscera?",
+   "back": "Cervical spine, Pancoast tumor, gallbladder, liver, diaphragm"
+  },
+  {
+   "front": "Rotator cuff tendinitis features and tests?",
+   "back": "Pain on active (not passive) abduction, lateral deltoid and night pain, impingement; Neer test; drop arm test (supraspinatus); confirm with MRI or ultrasound"
+  },
+  {
+   "front": "Most commonly damaged rotator cuff muscle?",
+   "back": "Supraspinatus"
+  },
+  {
+   "front": "Anserine bursitis location?",
+   "back": "Anteromedial proximal tibia (sartorius, gracilis, semitendinosus insertion); tender in fibromyalgia, obesity, knee OA"
+  },
+  {
+   "front": "Meniscal tear: symptoms and McMurray findings?",
+   "back": "Locking, buckling, giving way, joint-line tenderness; click on inward rotation → lateral meniscus, outward rotation → medial meniscus"
+  },
+  {
+   "front": "Cruciate ligament tear clues and test?",
+   "back": "Acute pain/swelling after trauma, grossly bloody aspirate; drawer sign (anterior → ACL, posterior → PCL)"
+  },
+  {
+   "front": "True hip joint pain vs most 'hip pain'?",
+   "back": "True hip: anterior/groin, worse with adduction or rotation. Most 'hip pain': posterior gluteal from lumbosacral spine (L4–S1)"
+  },
+  {
+   "front": "Trochanteric vs iliopsoas bursitis?",
+   "back": "Trochanteric: lateral point tenderness, no swelling. Iliopsoas: groin/anterior thigh pain worse with hyperextension; hip held flexed and externally rotated"
+  },
+  {
+   "front": "Indications for laboratory evaluation?",
+   "back": "Monoarticular, traumatic or inflammatory presentation; neurologic findings; systemic features; chronic >6 weeks without response to symptomatic care"
+  },
+  {
+   "front": "Normal ESR/CRP and active inflammatory disease?",
+   "back": "Nearly 50% of active SLE and RA have normal ESR and CRP"
+  },
+  {
+   "front": "Serum urate during an acute gout attack; treatment target?",
+   "back": "Normal in up to 50% during an attack; urate-lowering target <6 mg/dL (<5 with tophi)"
+  },
+  {
+   "front": "RF vs anti-CCP in suspected RA?",
+   "back": "Order both; comparably sensitive, anti-CCP more specific; high titers or double positivity → more severe erosive disease"
+  },
+  {
+   "front": "ANA sensitivity and specificity for lupus?",
+   "back": "Very sensitive, poorly specific: only 1–2% of positive ANAs are due to lupus; positive in 5% of adults, up to 15% elderly, up to 80% thyroid disease"
+  },
+  {
+   "front": "ANA pattern most specific for lupus and its antigen?",
+   "back": "Peripheral (rim) pattern — anti-dsDNA (50% of SLE)"
+  },
+  {
+   "front": "Centromere ANA pattern?",
+   "back": "Limited cutaneous SSc/CREST (75%), PBC, Sjögren's, thyroiditis"
+  },
+  {
+   "front": "Synovial fluid: noninflammatory vs inflammatory vs septic WBC?",
+   "back": "Noninflammatory <2000/μL (mononuclear); inflammatory 2000–50,000 (PMN); septic usually >50,000 with >75% PMNs"
+  },
+  {
+   "front": "Gout vs pseudogout crystals?",
+   "back": "Urate: long needles, negatively birefringent, intracellular. CPPD: short rhomboid, positively birefringent"
+  },
+  {
+   "front": "Synovial fluid tests with no diagnostic value?",
+   "back": "Glucose, protein, LDH, lactic acid, autoantibodies"
+  },
+  {
+   "front": "Special synovial fluid testing: suspected gonococcal arthritis; chronic monoarthritis?",
+   "back": "Gonococcal: NAAT for N. gonorrhoeae/C. trachomatis. Chronic monoarthritis: culture for M. tuberculosis and fungi. Note crystals and infection can coexist"
+  },
+  {
+   "front": "Best imaging: osteonecrosis, urate deposits, large-vessel vasculitis?",
+   "back": "Osteonecrosis: MRI (x-ray may be near normal). Urate/tophi: dual-energy CT. Large-vessel vasculitis/undiagnosed fever: FDG-PET/CT"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 67-year-old man develops abrupt pain, warmth and swelling of the right knee over 1 day. He has no history of trauma. What is the most important next step in evaluation?",
+   "options": [
+    "Arthrocentesis with synovial fluid analysis",
+    "Serum uric acid level",
+    "Antinuclear antibody testing",
+    "Plain radiograph of the knee",
+    "MRI of the knee"
+   ],
+   "answer": 0,
+   "explain": "Aspiration and analysis of synovial fluid are always indicated in acute monoarthritis, a red-flag presentation (septic arthritis, gout, pseudogout). (B: Up to 50% of patients have a normal serum uric acid during an acute gout attack, and urate cannot exclude infection.) (C: Serologies should be ordered only when there is clinical evidence for a specific diagnosis.) (D: Early radiography is rarely helpful in acute arthritis, showing at most soft tissue swelling or juxtaarticular demineralization.) (E: Imaging does not replace synovial fluid analysis, which is always indicated in acute monoarthritis.) Source: Ch 0382, Laboratory Investigations"
+  },
+  {
+   "q": "A 58-year-old woman has a hot, swollen left knee. Synovial fluid is opaque and purulent with a WBC count of 78,000/μL, 92% polymorphonuclear leukocytes, low viscosity and no crystals under polarized microscopy. What is the most likely diagnosis?",
+   "options": [
+    "Osteoarthritis",
+    "Septic arthritis",
+    "Hemarthrosis from coagulopathy",
+    "Posttraumatic noninflammatory effusion",
+    "Pseudogout"
+   ],
+   "answer": 1,
+   "explain": "Septic fluid is opaque and purulent, with a WBC count usually >50,000/μL, >75% polymorphonuclear leukocytes and low viscosity. (A: Osteoarthritis gives noninflammatory fluid: clear, viscous, WBC <2000/μL.) (C: Hemarthrosis yields hemorrhagic fluid.) (D: Traumatic effusions are noninflammatory, with normal viscosity.) (E: Pseudogout is diagnosed by short, rhomboid, positively birefringent CPPD crystals, which are absent here.) Source: Ch 0382, Laboratory Investigations (Fig. 382-6)"
+  },
+  {
+   "q": "A 55-year-old manual laborer has right shoulder pain over the lateral deltoid that wakes him at night and worsens with overhead work. Pain occurs with active abduction but not when the examiner abducts the arm passively. Raising the arm into forced flexion with the scapula stabilized produces pain before 180°. What is the most likely diagnosis?",
+   "options": [
+    "Glenohumeral arthritis",
+    "Bicipital tendinitis",
+    "Rotator cuff (supraspinatus) tendinitis",
+    "Acromioclavicular osteoarthritis",
+    "Pain referred from a Pancoast tumor"
+   ],
+   "answer": 2,
+   "explain": "Rotator cuff tendinitis causes pain on active (not passive) abduction, lateral deltoid and night pain, and impingement; the Neer test is positive when pain occurs before 180° of forward flexion. (A: Arthritis is suggested by pain on movement in all planes, active and passive.) (B: Bicipital tendinitis is identified by tenderness over the tendon in the bicipital groove.) (D: AC joint disease shows local pain or bony hypertrophy on palpation of the AC joint.) (E: Referred pain from a Pancoast tumor would not produce impingement signs or pain limited to active abduction.) Source: Ch 0382, Shoulder Pain"
+  },
+  {
+   "q": "A 31-year-old woman, 3 months postpartum, has pain at the radial side of her wrist. Placing her flexed thumb inside a clenched fist and then deviating the hand toward the ulnar side reproduces sharp radial wrist pain. She has no paresthesias. What is the most likely diagnosis?",
+   "options": [
+    "Carpal tunnel syndrome",
+    "Osteoarthritis of the first carpometacarpal joint",
+    "Rheumatoid arthritis",
+    "de Quervain's tenosynovitis",
+    "Gonococcal extensor tenosynovitis"
+   ],
+   "answer": 3,
+   "explain": "de Quervain's tenosynovitis causes radial wrist pain, often after pregnancy or overuse, and is diagnosed with Finkelstein's test as described. (A: Carpal tunnel syndrome causes paresthesias in the median distribution and is suggested by Durkan's test or Tinel's sign.) (B: First CMC OA causes pain at the base of the thumb, with or without bony swelling.) (C: RA is an additive, symmetric polyarthritis of the PIP, MCP and wrist joints.) (E: Gonococcal tenosynovitis causes swelling over the dorsum of the hand and wrist.) Source: Ch 0382, Hand Pain"
+  },
+  {
+   "q": "A 62-year-old man has acute pain and swelling of the right ankle. His serum uric acid is 6.1 mg/dL. Arthrocentesis shows inflammatory fluid with long, needle-shaped, negatively birefringent intracellular crystals. What is the diagnosis?",
+   "options": [
+    "Pseudogout",
+    "Septic arthritis",
+    "Rheumatoid arthritis",
+    "Osteoarthritis",
+    "Gout"
+   ],
+   "answer": 4,
+   "explain": "Monosodium urate crystals are long, needle-shaped, negatively birefringent and usually intracellular. Up to 50% of patients have a normal serum urate during an acute attack. (A: CPPD crystals of pseudogout are short, rhomboid and positively birefringent.) (B: Septic arthritis is diagnosed by Gram stain and culture, not urate crystals (though the two can occasionally coexist).) (C: RA gives inflammatory fluid without crystals.) (D: OA gives noninflammatory fluid.) Source: Ch 0382, Laboratory Investigations"
+  },
+  {
+   "q": "A 45-year-old woman has 2 years of widespread aches, poor sleep, fatigue, migraines and irritable bowel symptoms. Examination shows tenderness over the trapezius, epicondyles and trochanteric bursae, with no joint swelling. She asks for a \"full arthritis blood panel.\" What is the most appropriate approach?",
+   "options": [
+    "Consider fibromyalgia and avoid screening serologic batteries",
+    "Order ANA and rheumatoid factor to screen for autoimmune disease",
+    "Order ANCA and complement levels",
+    "Obtain a whole-body radionuclide bone scan",
+    "Repeat a serologic panel every 3 months"
+   ],
+   "answer": 0,
+   "explain": "Fibromyalgia is a common masquerader with widespread pain, sleep disturbance, many comorbidities and tender points, but few exam or lab abnormalities. Early consideration avoids needless investigation; lab tests should not be used to screen vague complaints. (B: RF and ANA have poor predictive value as screening tests when pretest probability is low.) (C: ANCA and complement are likewise ordered only for a specific suspected diagnosis.) (D: Indiscriminate imaging is rarely useful; scintigraphy is reserved for selected uses such as occult arthritis in undiagnosed polyarthralgia.) (E: There is little value in repeated or serial serologic testing.) Source: Ch 0382, Fibromyalgia; Laboratory Investigations"
+  },
+  {
+   "q": "A 52-year-old woman has Raynaud's phenomenon, sclerodactyly, telangiectasias, subcutaneous calcinosis and esophageal dysmotility. Which ANA immunofluorescence pattern is most expected?",
+   "options": [
+    "Peripheral (rim)",
+    "Centromere",
+    "Nucleolar",
+    "Diffuse",
+    "Speckled, anti-Jo-1"
+   ],
+   "answer": 1,
+   "explain": "A centromere pattern is seen in 75% of CREST (limited cutaneous systemic sclerosis). (A: The rim pattern (anti-dsDNA) is specific for lupus.) (C: Nucleolar patterns are seen in diffuse cutaneous systemic sclerosis or inflammatory myositis.) (D: The diffuse pattern is nonspecific.) (E: Anti-Jo-1 is associated with polymyositis with pneumonitis and arthritis.) Source: Ch 0382, Laboratory Investigations (Table 382-4)"
+  },
+  {
+   "q": "A 40-year-old woman has 10 weeks of symmetric swelling of the MCP and PIP joints and the wrists, with morning stiffness lasting hours. Which serologic strategy is recommended?",
+   "options": [
+    "Rheumatoid factor alone, since it is the more specific test",
+    "ANA alone",
+    "Rheumatoid factor and anti-CCP antibodies together",
+    "ANCA",
+    "Antistreptolysin O titer"
+   ],
+   "answer": 2,
+   "explain": "When considering RA, both RF and anti-CCP should be obtained, as they are complementary; they are comparably sensitive, and anti-CCP is more specific. (A: RF is only moderately specific (also positive in chronic infection, SLE, Sjögren's, chronic organ disease); anti-CCP is the more specific test.) (B: ANA is poorly specific and is aimed at lupus.) (D: ANCA testing is for suspected vasculitis.) (E: ASO testing is not part of the RA evaluation.) Source: Ch 0382, Laboratory Investigations"
+  },
+  {
+   "q": "A 64-year-old man reports \"hip pain\" located anteriorly over the inguinal ligament and radiating to the groin. It worsens with adduction and rotation of the hip. Where is the pain most likely coming from?",
+   "options": [
+    "Trochanteric bursitis",
+    "Lumbosacral radiculopathy",
+    "Iliopsoas bursitis",
+    "The hip joint itself",
+    "Anserine bursitis"
+   ],
+   "answer": 3,
+   "explain": "True hip joint pain is located anteriorly over the inguinal ligament, may radiate to the groin, and worsens with adduction or rotation. (A: Trochanteric bursitis causes lateral pain with point tenderness over the bursa.) (B: Most \"hip pain\" is posterior gluteal with posterolateral thigh radiation from lumbosacral spine disease.) (C: Iliopsoas bursitis pain worsens with hyperextension; patients hold the hip flexed and externally rotated.) (E: Anserine bursitis causes pain at the anteromedial proximal tibia, at the knee.) Source: Ch 0382, Hip Pain"
+  },
+  {
+   "q": "A 22-year-old soccer player twists his knee and develops acute pain and swelling. Aspiration yields grossly bloody fluid. With the knee partially flexed and the foot stabilized, the tibia moves forward relative to the femur compared with the other knee. What is the most likely injury?",
+   "options": [
+    "Medial meniscus tear",
+    "Posterior cruciate ligament tear",
+    "Prepatellar bursitis",
+    "Anserine bursitis",
+    "Anterior cruciate ligament tear"
+   ],
+   "answer": 4,
+   "explain": "Cruciate damage is suggested by acute pain and swelling after trauma with a grossly bloody aspirate; anterior movement on the drawer test indicates ACL damage. (A: Meniscal tears cause locking, buckling or giving way, with joint-line tenderness or a positive McMurray test.) (B: Posterior movement on the drawer test indicates PCL damage.) (C: Prepatellar bursitis is a superficial bursal swelling over the inferior patella.) (D: Anserine bursitis causes anteromedial proximal tibial pain.) Source: Ch 0382, Knee Pain"
+  },
+  {
+   "q": "A 79-year-old woman with knee osteoarthritis has no rash, synovitis, serositis or systemic symptoms. Routine labs ordered elsewhere show an ESR of 38 mm/h, a low-titer positive ANA and a low-titer positive rheumatoid factor. What is the best interpretation?",
+   "options": [
+    "Likely nonpathologic results common in the elderly; no autoimmune workup without clinical evidence",
+    "Diagnostic of systemic lupus erythematosus",
+    "Diagnostic of rheumatoid arthritis",
+    "Repeat the ANA and RF serially to follow the titers",
+    "Admit to the hospital to evaluate for vasculitis"
+   ],
+   "answer": 0,
+   "explain": "In the elderly, the ESR rises with age and low-titer RF and ANA occur in up to 15%; tests should confirm a clinical diagnosis rather than screen. (B: Only 1–2% of positive ANAs are due to lupus, and she has no clinical features of SLE.) (C: Low-titer RF also occurs with age and chronic disease; she has no synovitis.) (D: There is little value to repeated or serial serologic testing.) (E: Patients need not be admitted for serologic abnormalities.) Source: Ch 0382, The Elderly Patient; Laboratory Investigations"
+  },
+  {
+   "q": "A 50-year-old man has bilateral hand pain with firm bony enlargement of the second and third MCP joints. Radiographs show chondrocalcinosis. He has had episodes of inflammatory wrist arthritis. Which diagnosis should be considered?",
+   "options": [
+    "Primary osteoarthritis",
+    "Hemochromatosis",
+    "Rheumatoid arthritis",
+    "Psoriatic arthritis",
+    "Systemic lupus erythematosus"
+   ],
+   "answer": 1,
+   "explain": "Hemochromatosis should be considered with bony hypertrophy of the second and third MCP joints plus chondrocalcinosis or episodic inflammatory wrist arthritis. (A: OA typically involves the DIP, PIP and first CMC joints.) (C: RA causes symmetric synovial (not bony) hypertrophy at the PIP, MCP and wrist joints.) (D: Psoriatic arthritis involves DIP and PIP joints with inflammation and nail pitting or onycholysis.) (E: SLE is associated with PIP involvement.) Source: Ch 0382, Hand Pain (Fig. 382-3)"
+  },
+  {
+   "q": "A 45-year-old woman taking high-dose glucocorticoids develops right hip pain. A plain radiograph shows only mild sclerosis of the femoral head. Which test is most appropriate next?",
+   "options": [
+    "Repeat plain radiograph in 6 months",
+    "Dual-energy CT",
+    "MRI of the hip",
+    "FDG-PET/CT",
+    "111In-labeled WBC scan"
+   ],
+   "answer": 2,
+   "explain": "MRI is a sensitive means of detecting osteonecrosis; in the chapter's example, a glucocorticoid-treated patient's x-ray showed only mild sclerosis while T1 MRI was diagnostic. (A: Waiting delays a diagnosis that MRI can make now.) (B: Dual-energy CT identifies uric acid deposition and tophi.) (D: FDG-PET/CT is useful for undiagnosed fever, systemic illness or suspected large-vessel vasculitis.) (E: 111In-WBC scanning is used for suspected septic or prosthetic joint infection.) Source: Ch 0382, Diagnostic Imaging"
+  },
+  {
+   "q": "A 48-year-old man has had a swollen left knee for 4 months. Synovial fluid shows inflammatory fluid (WBC 18,000/μL), no crystals, and a negative Gram stain and routine culture. Which additional synovial fluid test is indicated?",
+   "options": [
+    "Synovial fluid glucose and LDH",
+    "Synovial fluid autoantibodies",
+    "Serum ANA panel",
+    "Culture for Mycobacterium tuberculosis and fungi",
+    "No further testing; treat as osteoarthritis"
+   ],
+   "answer": 3,
+   "explain": "Synovial fluid from patients with chronic monoarthritis should also be cultured for M. tuberculosis and fungi. (A: Synovial glucose and LDH have no diagnostic value.) (B: Synovial autoantibodies have no diagnostic value.) (C: Serologies should not be used as screening tests without a specific suspected diagnosis.) (E: Inflammatory fluid (WBC 2000–50,000/μL) excludes a noninflammatory OA effusion.) Source: Ch 0382, Laboratory Investigations; Clinical History"
+  }
+ ]
+},
+{
  "id": "harrison-ch0383-osteoarthritis",
  "name": "Osteoarthritis (Harrison Ch 383)",
  "blurb": "Step 2 CK review of Harrison's 22e Chapter 383: Osteoarthritis.",
@@ -89225,6 +89603,2110 @@ const HARRISON_TOPICS = [
    ],
    "answer": 0,
    "explain": "Milwaukee shoulder is a destructive apatite arthropathy of elderly shoulders with hemorrhagic effusions and low WBC (<2000). Clumps are nonbirefringent and stain with alizarin red S. (B: Negatively birefringent crystals with inflammatory fluid.) (C: High WBC.) (D: Inflammatory fluid.) (E: Visible weakly positive crystals.) Source: Ch 0384, Calcium Apatite Deposition Disease"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0385-fibromyalgia",
+ "name": "Fibromyalgia (Harrison Ch 385)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 385: Fibromyalgia.",
+ "chapter": "Rheumatology",
+ "flashcards": [
+  {
+   "front": "Core features of fibromyalgia?",
+   "back": "Chronic widespread musculoskeletal pain and tenderness, plus fatigue, unrefreshing sleep, cognitive dysfunction, anxiety, depression"
+  },
+  {
+   "front": "Prevalence and sex distribution of fibromyalgia?",
+   "back": "~2% worldwide (~4% women, <1% men); F:M ~8:1 in clinic, ~3:1 in population studies"
+  },
+  {
+   "front": "FM prevalence in RA or SLE?",
+   "back": "Up to 30% (vs ~2% of general population)"
+  },
+  {
+   "front": "Risk factors for fibromyalgia besides rheumatic disease?",
+   "back": "Sleep disturbance, physical inactivity, overweight/obesity"
+  },
+  {
+   "front": "Definition of 'widespread pain' in FM?",
+   "back": "Above and below the waist, on both sides of the body, and involving the axial skeleton (neck, back or chest)"
+  },
+  {
+   "front": "Minimum symptom duration for FM diagnosis?",
+   "back": "At least 3 months (pain most of the day on most days)"
+  },
+  {
+   "front": "Bedside clues to increased pain sensitivity in FM?",
+   "back": "Pain from blood pressure cuff pressure; skin roll tenderness; tender points"
+  },
+  {
+   "front": "Old ACR FM classification vs newer criteria?",
+   "back": "Old: ≥11 of 18 tender points. Newer: no tender points; patient-reported widespread pain plus neuropsychological symptoms"
+  },
+  {
+   "front": "2016 FM diagnostic criteria (Fig. 385-1)?",
+   "back": "WPI ≥7 + SSS ≥5 (or WPI 4–6 + SSS ≥9); generalized pain in ≥4 of 5 regions; symptoms ≥3 months"
+  },
+  {
+   "front": "Components of the FM Symptom Severity Score (max 12)?",
+   "back": "Fatigue, trouble thinking/remembering, waking unrefreshed (0–3 each); plus 1 each for abdominal pain/cramps, depression, headache in past 6 months"
+  },
+  {
+   "front": "Peripheral pain generators that can trigger FM?",
+   "back": "Arthritis, bursitis, tendinitis, neuropathies; subtler: joint hypermobility, scoliosis"
+  },
+  {
+   "front": "Effect of exercise/unaccustomed activity on FM symptoms?",
+   "back": "Often worsens pain, stiffness and fatigue — yet graded exercise is the most helpful treatment"
+  },
+  {
+   "front": "Typical FM sleep complaint?",
+   "back": "Trouble falling/staying asleep, early waking; wakes unrefreshed (RLS and sleep apnea may coexist)"
+  },
+  {
+   "front": "Lifetime prevalence of mood disorders in FM?",
+   "back": "Approaches 80%; depression is neither necessary nor sufficient — screen for depressed mood and anhedonia"
+  },
+  {
+   "front": "Chronic overlapping pain conditions linked to FM?",
+   "back": "ME/chronic fatigue syndrome, TMD, chronic headache, IBS, interstitial cystitis, pelvic pain syndromes"
+  },
+  {
+   "front": "When has FM emerged on top of RA or OA?",
+   "back": "Pain beyond what the triggering condition explains, new neuropsychological symptoms, tenderness on exam → treat central pain"
+  },
+  {
+   "front": "Psychosocial associations of FM?",
+   "back": "Onset/flares with perceived stress; high prior exposure to violence — consider PTSD"
+  },
+  {
+   "front": "Lab and imaging findings in uncomplicated FM?",
+   "back": "Normal — testing aims at other diagnoses, pain generators and comorbidities"
+  },
+  {
+   "front": "Routine tests for new chronic widespread pain (Table 385-2)?",
+   "back": "ESR or CRP, CBC, TSH"
+  },
+  {
+   "front": "Imaging advice in FM?",
+   "back": "Radiographs sparingly, only for inflammatory arthritis; avoid spine MRI unless inflammatory spine disease or neurologic signs; no repeat testing unless symptoms change"
+  },
+  {
+   "front": "Inflammatory differential of FM (Table 385-1)?",
+   "back": "Polymyalgia rheumatica, RA, spondyloarthritides, SLE, Sjögren's"
+  },
+  {
+   "front": "Central mechanism of FM pain?",
+   "back": "Altered afferent processing and impaired descending noxious inhibition → hyperalgesia and allodynia"
+  },
+  {
+   "front": "Primary goal of FM treatment?",
+   "back": "Improved function and quality of life, not elimination of pain; discourage illness behaviors"
+  },
+  {
+   "front": "Most consistently helpful FM treatment?",
+   "back": "Physical activity/exercise: start low-level aerobic, advance slowly; water-based or supervised if inactive; strength training later"
+  },
+  {
+   "front": "FDA-approved devices for FM?",
+   "back": "A laser therapy device and TENS (TENS reduces movement-evoked pain and fatigue)"
+  },
+  {
+   "front": "Role of glucocorticoids/NSAIDs in FM?",
+   "back": "Help inflammatory triggers only; not effective for FM symptoms"
+  },
+  {
+   "front": "Opioids in FM?",
+   "back": "Avoid strong opioids (no efficacy, worsen symptoms); tramadol has some efficacy but generally discouraged"
+  },
+  {
+   "front": "FM drug when pain + sleep disturbance dominate?",
+   "back": "Cyclobenzaprine, amitriptyline, or gabapentin/pregabalin"
+  },
+  {
+   "front": "FM drug when pain + fatigue, anxiety or depression?",
+   "back": "Duloxetine or milnacipran"
+  },
+  {
+   "front": "FDA-approved FM drugs (Table 385-3)?",
+   "back": "Duloxetine, milnacipran, pregabalin"
+  },
+  {
+   "front": "Duloxetine and pregabalin dosing in FM?",
+   "back": "Duloxetine 60 mg/d (start 30 mg/d × 1 week); pregabalin 150–450 mg/d (start 75 mg bid ≥1 week)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 42-year-old woman has had diffuse pain for 8 months, above and below the waist on both sides and in her neck and back. She wakes unrefreshed and has trouble concentrating. Examination shows tenderness to blood pressure cuff inflation but no synovitis. Which statement about her laboratory evaluation is correct?",
+   "options": [
+    "An elevated ESR is expected and supports the diagnosis",
+    "A positive ANA is typical and confirms the diagnosis",
+    "Routine laboratory and radiographic tests are expected to be normal",
+    "Spine MRI is required to establish the diagnosis",
+    "CPK is typically elevated, reflecting muscle inflammation"
+   ],
+   "answer": 2,
+   "explain": "Routine laboratory and radiographic tests are normal in FM without comorbidities; testing looks for other diagnoses, pain generators and comorbidities. (A: Normal routine tests are expected; ESR or CRP is checked to exclude inflammatory causes.) (B: ANA is tested to look for other diagnoses such as connective tissue disease, not to confirm FM.) (D: Spine MRI is particularly discouraged unless there are features of inflammatory spine disease or neurologic symptoms.) (E: CPK is checked for other diagnoses; FM testing is normal without comorbidities.) Source: Ch 0385, Laboratory or Radiographic Testing"
+  },
+  {
+   "q": "A 50-year-old man has chronic widespread pain, fatigue and poor sleep. His primary care physician is applying the 2016 fibromyalgia diagnostic criteria. Which finding is required, along with the index thresholds and generalized pain, for the diagnosis?",
+   "options": [
+    "Symptoms present at a similar level for at least 3 months",
+    "At least 11 of 18 tender points on examination",
+    "A normal ESR and CRP",
+    "A history of major depressive disorder",
+    "Symptoms that improve with exercise"
+   ],
+   "answer": 0,
+   "explain": "The 2016 criteria require WPI/SSS thresholds, generalized pain in at least 4 of 5 regions, and symptoms at a similar level for at least 3 months. (B: Tender points were the older ACR criteria; newer criteria eliminate them.) (C: Inflammatory markers are tested to exclude other diagnoses but are not a diagnostic criterion.) (D: Depression is neither necessary nor sufficient for the diagnosis.) (E: Pain, stiffness and fatigue often worsen with exercise or unaccustomed activity.) Source: Ch 0385, Pain and Tenderness (Fig. 385-1)"
+  },
+  {
+   "q": "A 38-year-old woman newly diagnosed with fibromyalgia asks what the main goal of treatment will be. Which response reflects the chapter's approach?",
+   "options": [
+    "Complete elimination of pain within 3 months",
+    "Normalization of tender-point counts",
+    "Frequent scheduled physician visits to reassess pain",
+    "Resolution of inflammatory markers",
+    "Improved function and quality of life rather than elimination of pain"
+   ],
+   "answer": 4,
+   "explain": "The physician should focus on improved function and quality of life rather than elimination of pain. (A: Elimination of pain is explicitly not the focus.) (B: Tenderness is a continuous variable; tender-point counts are not a treatment goal.) (C: Illness behaviors such as frequent physician visits should be discouraged.) (D: Routine tests are normal in FM; inflammatory markers are not a treatment target.) Source: Ch 0385, Nonpharmacologic Treatment"
+  },
+  {
+   "q": "A 45-year-old woman with fibromyalgia has been physically inactive for years and is deconditioned. Which initial exercise plan is most appropriate?",
+   "options": [
+    "High-intensity interval training started at full intensity",
+    "A supervised or water-based low-level aerobic program, advanced slowly",
+    "Strength training first, with aerobic exercise added after strength goals",
+    "Complete rest until pain resolves, then resume activity",
+    "Exercise only during symptom-free periods"
+   ],
+   "answer": 1,
+   "explain": "Begin low-level aerobic exercise with slow, consistent advancement; physically inactive patients may do best in supervised or water-based programs at the start. (A: The chapter advises starting at low levels, not full intensity.) (C: Strength training may be recommended after patients reach their aerobic goals.) (D: Physical activity and exercise are consistently the most helpful strategies.) (E: Exercise is a consistent strategy with slow, steady advancement, not limited to symptom-free periods.) Source: Ch 0385, Nonpharmacologic Treatment"
+  },
+  {
+   "q": "A 55-year-old woman with fibromyalgia has severe widespread pain despite exercise. She asks for oxycodone because \"nothing else works.\" What does the chapter advise about strong opioid analgesics in fibromyalgia?",
+   "options": [
+    "They are first-line when pain is severe",
+    "They are effective but should be limited to 3 months",
+    "They are preferred when sleep disturbance coexists",
+    "They should be avoided because they lack efficacy and their adverse effects can worsen symptoms and function",
+    "They are appropriate if combined with an NSAID"
+   ],
+   "answer": 3,
+   "explain": "Strong opioids have no demonstrated efficacy in FM and have adverse effects that can worsen both symptoms and function. (A: Strong opioids are to be avoided in FM.) (B: They have no demonstrated efficacy in FM.) (C: For pain with sleep disturbance, the chapter suggests cyclobenzaprine, amitriptyline or gabapentin/pregabalin.) (E: NSAIDs are not effective against FM-related symptoms, and strong opioids are to be avoided.) Source: Ch 0385, Pharmacologic Approaches"
+  },
+  {
+   "q": "A 47-year-old woman with fibromyalgia reports widespread pain together with marked fatigue and depressed mood. Which single agent may be the best first choice?",
+   "options": [
+    "Duloxetine",
+    "Prednisone",
+    "Ibuprofen",
+    "Cyclobenzaprine",
+    "Tramadol"
+   ],
+   "answer": 0,
+   "explain": "For pain associated with fatigue, anxiety or depression, drugs with both analgesic and antidepressant effects, such as duloxetine or milnacipran, may be the best first choice. (B: Glucocorticoids are not effective against FM-related symptoms.) (C: NSAIDs are not effective against FM-related symptoms.) (D: Cyclobenzaprine is suggested when pain and sleep disturbance dominate.) (E: Tramadol use is generally discouraged because of opioid-related adverse effects.) Source: Ch 0385, Pharmacologic Approaches"
+  },
+  {
+   "q": "A 52-year-old woman with fibromyalgia has pain dominated by severe difficulty falling and staying asleep. Which agent is most appropriate to address both domains with one drug?",
+   "options": [
+    "Milnacipran",
+    "Prednisone",
+    "Pregabalin",
+    "Naproxen",
+    "Oxycodone"
+   ],
+   "answer": 2,
+   "explain": "When pain and sleep disturbance dominate, an agent with analgesic and sleep-promoting effects is desirable: cyclobenzaprine, amitriptyline, or gabapentin/pregabalin. (A: Milnacipran is suggested when pain is associated with fatigue, anxiety or depression.) (B: Glucocorticoids are not effective against FM-related symptoms.) (D: NSAIDs are not effective against FM-related symptoms.) (E: Strong opioids are to be avoided in FM.) Source: Ch 0385, Pharmacologic Approaches"
+  },
+  {
+   "q": "A 58-year-old woman with long-standing, well-controlled rheumatoid arthritis develops new pain in areas without synovitis, along with fatigue, poor sleep and diffuse tenderness. Her ESR and CRP are normal. What is the best next step?",
+   "options": [
+    "Escalate her disease-modifying therapy for presumed RA flare",
+    "Start long-term glucocorticoids",
+    "Order MRI of the entire spine",
+    "Repeat inflammatory markers monthly until they rise",
+    "Recognize comorbid fibromyalgia and treat central pain processes"
+   ],
+   "answer": 4,
+   "explain": "When pain extends beyond what the triggering condition explains, with neuropsychological symptoms or tenderness, FM has emerged and central pain processes should be treated rather than continuing to focus on peripheral or inflammatory pain. (A: The pain is outside what RA explains, and continued focus on inflammatory causes is what the chapter warns against.) (B: Glucocorticoids are not effective against FM-related symptoms.) (C: Spine MRI is discouraged without inflammatory spine features or neurologic symptoms.) (D: Repeat testing is discouraged unless the symptom complex changes.) Source: Ch 0385, Comorbid Conditions"
+  },
+  {
+   "q": "A 44-year-old woman with fibromyalgia evaluated thoroughly 1 year ago has unchanged symptoms. She requests repeat imaging of her spine. She has no neurologic symptoms and no features of inflammatory spine disease. What is the most appropriate response?",
+   "options": [
+    "Order lumbar spine MRI",
+    "Repeat testing is discouraged unless the symptom complex changes",
+    "Order whole-body PET-CT",
+    "Repeat the full laboratory panel annually",
+    "Order spine and joint radiographs to monitor progression"
+   ],
+   "answer": 1,
+   "explain": "After a thorough evaluation, repeat testing is discouraged unless the symptom complex changes. (A: Spine MRI is particularly discouraged without inflammatory spine features or neurologic symptoms.) (C: Repeat testing is discouraged after a thorough evaluation.) (D: Repeat testing is discouraged unless the symptom complex changes.) (E: Radiographs should be used very sparingly, only to diagnose inflammatory arthritis.) Source: Ch 0385, Laboratory or Radiographic Testing"
+  },
+  {
+   "q": "A researcher studying fibromyalgia uses psychophysical testing and functional MRI. Which finding best summarizes the mechanism these studies support?",
+   "options": [
+    "Active synovial inflammation in multiple joints",
+    "Primary muscle fiber necrosis",
+    "Elevated circulating inflammatory markers",
+    "Impaired descending noxious inhibitory control with hyperalgesia and allodynia",
+    "Destruction of peripheral nerves by autoantibodies as the proven cause"
+   ],
+   "answer": 3,
+   "explain": "Psychophysical testing shows altered afferent pain processing and impaired descending noxious inhibitory control, leading to hyperalgesia and allodynia; fMRI shows pain-region activation to innocuous stimuli. (A: Routine tests and exam are normal in FM without comorbidities; inflammatory arthritis is a differential diagnosis.) (B: The evidence implicates central pain processing, not muscle pathology.) (C: Routine laboratory tests, including ESR or CRP, are normal in uncomplicated FM.) (E: A possible autoimmune cause of peripheral nerve changes is only an early report, not proven.) Source: Ch 0385, Laboratory or Radiographic Testing (pathophysiology)"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0387-periarticular-disorders-of-the-extremities",
+ "name": "Periarticular Disorders of the Extremities (Harrison Ch 387)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 387: Periarticular Disorders of the Extremities.",
+ "chapter": "Rheumatology",
+ "flashcards": [
+  {
+   "front": "Most common form of bursitis?",
+   "back": "Subacromial (subdeltoid) bursitis — often accompanies rotator cuff tendinitis; anterolateral shoulder pain"
+  },
+  {
+   "front": "General treatment of bursitis?",
+   "back": "Avoid aggravating factors, rest, topical/systemic NSAID where appropriate, or local glucocorticoid injection; ultrasound can guide injection"
+  },
+  {
+   "front": "Acutely red, warm olecranon bursitis — next step?",
+   "back": "Aspirate the bursa: Gram stain, culture and urate crystals to exclude infection or gout"
+  },
+  {
+   "front": "Trochanteric bursitis (greater trochanteric pain syndrome) findings?",
+   "back": "Gluteus medius/minimus tendinopathy; lateral hip/upper thigh pain, tender posterior greater trochanter (worse lying on that side), pain on external rotation and resisted abduction"
+  },
+  {
+   "front": "Retrocalcaneal vs Achilles (subcutaneous calcaneal) bursitis?",
+   "back": "Retrocalcaneal: deep, between calcaneus and Achilles; linked to spondyloarthritis, RA, gout, trauma, repetition. Achilles: between skin and tendon; overuse and ill-fitting shoes"
+  },
+  {
+   "front": "Iliopsoas bursitis?",
+   "back": "Largest bursa in the body (anterior hip, under iliopsoas); pain worse with hip extension and flexion; distinguish from intra-articular hip pain"
+  },
+  {
+   "front": "Anserine bursitis?",
+   "back": "Medial tibia below the knee under the sartorius/gracilis/semitendinosus tendon; pain on stairs, tender ~5 cm below the medial joint line"
+  },
+  {
+   "front": "Prepatellar bursitis cause?",
+   "back": "Kneeling on hard surfaces; gout or infection can also occur there"
+  },
+  {
+   "front": "Ischial bursitis cause?",
+   "back": "Prolonged sitting on hard surfaces"
+  },
+  {
+   "front": "Major cause of a painful shoulder?",
+   "back": "Rotator cuff tendinitis (impingement syndrome)"
+  },
+  {
+   "front": "Rotator cuff tendon most often affected and why?",
+   "back": "Supraspinatus — impinged between humeral head and anterior acromion/coracoacromial ligament"
+  },
+  {
+   "front": "Impingement syndrome: activities and exam?",
+   "back": "Overhead/forward-flexion sports (baseball, tennis, swimming); dull ache disturbing sleep; painful arc 60°–120° on active abduction; tender lateral humeral head below acromion"
+  },
+  {
+   "front": "Impingement syndrome treatment?",
+   "back": "NSAIDs, local glucocorticoid injection, physical therapy; surgical subacromial decompression if refractory"
+  },
+  {
+   "front": "Rotator cuff tear symptoms and exam?",
+   "back": "Pain + weakness of abduction and external rotation; painful arc >90°, positive drop arm test, weak external rotation — no single finding is diagnostic"
+  },
+  {
+   "front": "How is a rotator cuff tear diagnosed?",
+   "back": "Ultrasound or MRI"
+  },
+  {
+   "front": "Rotator cuff tear: surgical referral when?",
+   "back": "Acute or acute-on-chronic moderate–severe tears with functional loss, or failure of conservative measures"
+  },
+  {
+   "front": "Risk factor for rotator cuff tears?",
+   "back": "Osteoarthritis; chronic tears in middle-aged/older patients"
+  },
+  {
+   "front": "Calcific tendinitis: deposit, site, age?",
+   "back": "Hydroxyapatite in tendon; shoulder (supraspinatus 63%); usually after age 40"
+  },
+  {
+   "front": "Calcific tendinitis presentation and diagnosis?",
+   "back": "Sudden severe shoulder pain from acute inflammation (or asymptomatic); radiograph or ultrasound"
+  },
+  {
+   "front": "Calcific tendinitis treatment?",
+   "back": "Mostly self-limited: PT and/or NSAIDs; refractory — ultrasound-guided needle aspiration/lavage, shock wave therapy, surgery"
+  },
+  {
+   "front": "Bicipital tendinitis findings?",
+   "back": "Anterior shoulder pain radiating down the biceps; tender bicipital groove; Yergason's test (pain on resisted supination, elbow 90°)"
+  },
+  {
+   "front": "Biceps long-head rupture: young active vs older patient?",
+   "back": "Young/active: surgical repair ASAP. Older: little pain, persistent biceps bulge from retraction — surgery usually unnecessary"
+  },
+  {
+   "front": "De Quervain's tenosynovitis: tendons and site?",
+   "back": "Abductor pollicis longus + extensor pollicis brevis at the radial styloid"
+  },
+  {
+   "front": "De Quervain's causes and test?",
+   "back": "Repetitive wrist twisting, pregnancy, holding baby with thumb out; Finkelstein test (thumb in fist, ulnar deviation → radial styloid pain)"
+  },
+  {
+   "front": "De Quervain's treatment?",
+   "back": "Wrist splint + NSAIDs; local glucocorticoid injection if severe or refractory"
+  },
+  {
+   "front": "Patellar tendinitis?",
+   "back": "Tenderness at lower pole of patella; pain jumping, stairs, deep squats; rest, ice, NSAIDs, then PT"
+  },
+  {
+   "front": "Drug classes causing tendinopathy?",
+   "back": "Quinolones, glucocorticoids, aromatase inhibitors, statins — Achilles/lower-extremity tendons most affected; may present as rupture"
+  },
+  {
+   "front": "Management of drug-induced tendinopathy?",
+   "back": "Withdraw the agent and avoid reintroduction; US/MRI to assess tendon; rupture may need surgery"
+  },
+  {
+   "front": "Iliotibial band syndrome: pain site and risk factors?",
+   "back": "Lateral femoral condyle (may radiate to hip); varus knee, distance running, poor shoes, uneven terrain"
+  },
+  {
+   "front": "Iliotibial band syndrome treatment caveat?",
+   "back": "Rest, NSAIDs, PT; glucocorticoid injection helps but no running for ≥2 weeks after; surgical release rarely"
+  },
+  {
+   "front": "Adhesive capsulitis: who and associations?",
+   "back": "Women >50; after reduced arm mobility (tendinitis, fracture, surgery); diabetes, chronic lung disease, MI, thyroid disease"
+  },
+  {
+   "front": "Adhesive capsulitis exam and diagnosis?",
+   "back": "Night pain; both active AND passive motion restricted; clinical diagnosis — no diagnostic findings on x-ray, US or MRI"
+  },
+  {
+   "front": "Adhesive capsulitis course, prevention and treatment?",
+   "back": "Improves spontaneously in 1–3 years, often with residual limitation; prevent with early mobilization; PT is the foundation (+ injection, NSAIDs, manipulation)"
+  },
+  {
+   "front": "Lateral epicondylitis mechanism?",
+   "back": "Repeated wrist extension and supination against resistance at the common extensor origin; usually not from tennis (weeding, suitcases, screwdriver)"
+  },
+  {
+   "front": "Lateral epicondylitis treatment essentials?",
+   "back": "Rest + NSAID; one-time glucocorticoid injection only (avoid repeats); PT after 4–6 weeks of rest; forearm band 2.5–5 cm below elbow"
+  },
+  {
+   "front": "Medial epicondylitis mechanism and exam?",
+   "back": "Repetitive resisted wrist flexion/pronation (golf, baseball); tender just distal to medial epicondyle; pain on resisted flexion-pronation with elbow extended"
+  },
+  {
+   "front": "Medial vs lateral epicondylitis frequency; surgery for medial?",
+   "back": "Medial much less common, age >35; flexor-origin release if debilitating after ≥1 year of treatment"
+  },
+  {
+   "front": "Plantar fasciitis classic symptom?",
+   "back": "Severe heel pain with first steps in the morning or after inactivity; tender at the calcaneal (medial tuberosity) attachment"
+  },
+  {
+   "front": "Plantar fasciitis risk factors?",
+   "back": "Obesity, pes planus or cavus, limited ankle dorsiflexion, prolonged standing, hard surfaces, faulty shoes, running changes"
+  },
+  {
+   "front": "Plantar fasciitis imaging?",
+   "back": "Clinical diagnosis; heel spurs on x-ray have little significance; US shows thickened hypoechoic fascia; MRI rarely needed"
+  },
+  {
+   "front": "Plantar fasciitis prognosis and treatment?",
+   "back": ">80% resolve within 12 months; stretching, ice, orthotics, night splint, short NSAID course"
+  },
+  {
+   "front": "Plantar fasciitis: glucocorticoid injection risk and surgery?",
+   "back": "Injection may increase plantar fascia rupture risk; fasciotomy only after ≥6–12 months of failed conservative therapy"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 52-year-old man has had 2 days of swelling over the back of his right elbow. The area over the olecranon is red and warm. Which is the most appropriate next step?",
+   "options": [
+    "Aspirate the bursa for Gram stain, culture and urate crystal examination",
+    "Inject a glucocorticoid into the bursa",
+    "Obtain an MRI of the elbow to establish the diagnosis",
+    "Fit a forearm band 2.5–5.0 cm below the elbow",
+    "Begin physical therapy to strengthen the extensor muscles"
+   ],
+   "answer": 0,
+   "explain": "An acutely inflamed olecranon bursa (redness and/or warmth) requires aspiration with Gram stain, culture and urate crystal examination to exclude infection or gout. (B: Glucocorticoid injection treats bursitis, but infection and gout must first be excluded in an acutely inflamed olecranon bursa.) (C: Bursitis is typically diagnosed by history and examination; MRI is not how infection or gout is excluded.) (D: The forearm band is used for lateral epicondylitis.) (E: Extensor strengthening is part of lateral epicondylitis treatment.) Source: Ch 0387, Bursitis"
+  },
+  {
+   "q": "A 56-year-old woman with diabetes mellitus has had gradually worsening right shoulder pain and stiffness for 4 months, with night pain that disturbs her sleep. Both active and passive shoulder movements are restricted in all directions. Shoulder imaging is ordered. Which finding is expected?",
+   "options": [
+    "A hydroxyapatite deposit in the supraspinatus tendon",
+    "No diagnostic findings on radiograph, ultrasound or MRI",
+    "A full-thickness rotator cuff tear on ultrasound",
+    "Urate crystals in aspirated subacromial bursal fluid",
+    "A retracted long head of the biceps tendon"
+   ],
+   "answer": 1,
+   "explain": "Adhesive capsulitis (more common in women over 50, associated with diabetes) is diagnosed by reduced active and passive range of motion; radiograph, ultrasound and MRI show no diagnostic findings and only exclude other conditions. (A: Hydroxyapatite deposits define calcific tendinitis, diagnosed by radiograph or ultrasound.) (C: A rotator cuff tear is established by ultrasound or MRI and presents with weakness of abduction and external rotation.) (D: Urate crystals are sought when an inflamed bursa may be due to gout.) (E: Retraction of the long head produces the biceps swelling of tendon rupture.) Source: Ch 0387, Adhesive Capsulitis"
+  },
+  {
+   "q": "A 24-year-old competitive swimmer has a dull ache in his shoulder that wakes him at night. Active abduction is especially painful between 60° and 120°, and there is tenderness over the lateral humeral head just below the acromion. Which tendon is most likely involved?",
+   "options": [
+    "Infraspinatus",
+    "Subscapularis",
+    "Supraspinatus",
+    "Long head of the biceps",
+    "Teres minor"
+   ],
+   "answer": 2,
+   "explain": "The supraspinatus is the rotator cuff tendon most often affected in impingement, because it is caught between the humeral head and the anterior acromion and coracoacromial ligament. (A: The infraspinatus tendon is less commonly involved.) (B: The subscapularis is part of the rotator cuff, but the chapter names the supraspinatus as most often affected.) (D: The long head of the biceps is less commonly involved.) (E: The teres minor is part of the rotator cuff, but the supraspinatus is the one most often affected.) Source: Ch 0387, Rotator Cuff Tendinitis and Impingement Syndrome"
+  },
+  {
+   "q": "A 31-year-old woman, 2 months postpartum, has pain at the base of the thumb when she lifts her baby with her thumb outstretched. There is swelling and tenderness over the radial styloid. With her thumb folded in her fist, ulnar deviation of the wrist reproduces the pain. What is the diagnosis?",
+   "options": [
+    "Lateral epicondylitis",
+    "Medial epicondylitis",
+    "Bicipital tendinitis",
+    "De Quervain's tenosynovitis",
+    "Calcific tendinitis"
+   ],
+   "answer": 3,
+   "explain": "Pain at the radial styloid with a positive Finkelstein test, in a parent holding a baby with the thumb outstretched, is De Quervain's tenosynovitis (abductor pollicis longus and extensor pollicis brevis). (A: Lateral epicondylitis causes pain over the lateral elbow.) (B: Medial epicondylitis causes pain over the medial elbow.) (C: Bicipital tendinitis causes anterior shoulder pain radiating down the biceps.) (E: Calcific tendinitis mainly involves the shoulder.) Source: Ch 0387, De Quervain's Tenosynovitis"
+  },
+  {
+   "q": "A 70-year-old man develops pain and swelling over his right Achilles tendon a week into a course of a quinolone antibiotic. The tendon is intact on ultrasound. Which is the most appropriate management?",
+   "options": [
+    "Inject a glucocorticoid around the Achilles tendon",
+    "Switch to a different quinolone antibiotic",
+    "Refer for immediate surgical repair of the tendon",
+    "Continue the antibiotic, because drug-induced tendinopathy rarely affects the Achilles",
+    "Stop the quinolone and avoid reintroducing it"
+   ],
+   "answer": 4,
+   "explain": "When a drug-induced tendinopathy is suspected, the agent should be withdrawn and not reintroduced where possible. (A: Glucocorticoids are themselves among the drug classes associated with tendinopathy.) (B: Quinolones as a class are associated with tendinopathy; the agent should not be reintroduced.) (C: Surgery may be needed for tendon rupture; this tendon is intact.) (D: Lower-extremity tendons, particularly the Achilles, are the ones most often affected.) Source: Ch 0387, Drug-Induced Tendinopathies"
+  },
+  {
+   "q": "A 45-year-old carpenter has lateral elbow pain that radiates into the forearm and is reproduced by shaking hands and opening doors. He has rested the elbow and taken an NSAID for 5 weeks, and the pain has eased. Which is the most appropriate next step?",
+   "options": [
+    "Physical therapy to strengthen and increase flexibility of the extensor muscles",
+    "Monthly local glucocorticoid injections",
+    "Surgical release of the extensor aponeurosis",
+    "A band placed around the wrist to unload the extensors",
+    "Return to unrestricted forcible wrist extension and supination"
+   ],
+   "answer": 0,
+   "explain": "After 4–6 weeks of rest, the patient with lateral epicondylitis should begin physical therapy to strengthen and increase flexibility of the extensor muscles. (B: Only a one-time glucocorticoid injection is considered; repeat injections should be avoided.) (C: Surgical release of the extensor aponeurosis is occasionally needed, in recalcitrant cases.) (D: The forearm band is placed 2.5–5.0 cm below the elbow, not at the wrist.) (E: Activities requiring forcible wrist extension and supination should be restricted.) Source: Ch 0387, Lateral Epicondylitis"
+  },
+  {
+   "q": "A 48-year-old obese nurse who stands all day has heel pain that is worst with her first steps in the morning. There is tenderness over the inferior heel at the calcaneal attachment of the plantar fascia. A foot radiograph obtained at an urgent care visit shows a heel spur. How should the radiograph be interpreted?",
+   "options": [
+    "The heel spur confirms plantar fasciitis",
+    "The heel spur is of little diagnostic significance; the diagnosis is clinical",
+    "MRI is required to establish the diagnosis",
+    "The heel spur indicates the need for plantar fasciotomy",
+    "Ultrasound would be expected to show a thinned plantar fascia"
+   ],
+   "answer": 1,
+   "explain": "Plantar fasciitis is usually diagnosed by history and examination; heel spurs on radiographs are of little diagnostic significance. (A: Heel spurs are of little diagnostic significance.) (C: MRI is sensitive but usually not required to establish the diagnosis.) (D: Plantar fasciotomy is reserved for failure of at least 6–12 months of conservative treatment.) (E: Ultrasound shows thickening of the fascia with diffuse hypoechogenicity.) Source: Ch 0387, Plantar Fasciitis"
+  },
+  {
+   "q": "A 40-year-old runner with plantar fasciitis has improved only partly after 4 months of stretching, ice and orthotics. She asks about surgery. Which statement is most accurate?",
+   "options": [
+    "Surgery is the first-line treatment for plantar fasciitis in runners",
+    "Most patients need surgery for the symptoms to resolve",
+    "Plantar fasciotomy is reserved for failure of at least 6–12 months of conservative treatment",
+    "Local glucocorticoid injection is ineffective for plantar fasciitis",
+    "Orthotics have no role in plantar fasciitis"
+   ],
+   "answer": 2,
+   "explain": "Plantar fasciotomy is reserved for patients who fail to improve after at least 6–12 months of conservative treatment. (A: Initial treatment is conservative: ice, heat, massage, stretching and eliminating inciting activities.) (B: Symptoms resolve within 12 months in more than 80% of patients.) (D: Local glucocorticoid injections have been shown to be efficacious, though they may raise the risk of fascia rupture.) (E: Orthotics provide medial arch support and can be effective.) Source: Ch 0387, Plantar Fasciitis"
+  },
+  {
+   "q": "A 63-year-old woman fell on her outstretched arm 3 days ago. She has shoulder pain with weakness of abduction and external rotation, and she cannot control lowering her arm from abduction. Which is the best way to establish the diagnosis?",
+   "options": [
+    "Plain shoulder radiograph",
+    "The drop arm test alone",
+    "Aspiration of the subacromial bursa for crystals",
+    "Ultrasound or MRI of the shoulder",
+    "Yergason's test"
+   ],
+   "answer": 3,
+   "explain": "The diagnosis of a rotator cuff tear is established by ultrasound or MRI. (A: Radiographs are used to diagnose calcific tendinitis, not to establish a rotator cuff tear.) (B: No single examination finding, including the drop arm test, can diagnose a torn rotator cuff.) (C: Bursal aspiration for crystals is used for acutely inflamed (e.g., olecranon) bursitis.) (E: Yergason's test elicits pain in bicipital tendinitis.) Source: Ch 0387, Rotator Cuff Tears"
+  },
+  {
+   "q": "A 50-year-old woman with diabetes has sudden, severe right shoulder pain. A radiograph shows a calcific deposit in the supraspinatus tendon. Which is the most appropriate initial management?",
+   "options": [
+    "Physical therapy and/or NSAIDs",
+    "Immediate surgical removal of the deposit",
+    "Extracorporeal shock wave therapy",
+    "Ultrasound-guided needle aspiration and lavage",
+    "Evaluation for an overuse injury as the cause"
+   ],
+   "answer": 0,
+   "explain": "Most cases of calcific tendinitis are self-limited and respond to conservative therapy with physical therapy and/or NSAIDs. (B: Surgery has been used only for refractory pain.) (C: Extracorporeal shock wave therapy has been used for refractory pain.) (D: Needle aspiration and lavage has been used for refractory pain.) (E: Calcific tendinitis is not thought to be due to overuse.) Source: Ch 0387, Calcific Tendinitis"
+  },
+  {
+   "q": "A 76-year-old man noticed a painless bulge in his upper arm after lifting a heavy box. Examination shows persistent swelling of the biceps from retraction of the long head of the biceps. Which is the most appropriate management?",
+   "options": [
+    "Urgent surgical repair of the tendon",
+    "Conservative care; surgery is usually not necessary",
+    "Yergason's test to confirm the rupture",
+    "Surgical decompression of the subacromial space",
+    "Delayed surgical repair once the swelling resolves"
+   ],
+   "answer": 1,
+   "explain": "In an older person, biceps rupture may cause little or no pain and is recognized by persistent biceps swelling from retraction of the long head; surgery is usually not necessary. (A: Prompt surgical repair is for an acute rupture in a healthy, active patient.) (C: Yergason's test elicits pain in bicipital tendinitis; the rupture is recognized by the retraction swelling.) (D: Subacromial decompression is for impingement refractory to conservative treatment.) (E: When repair is indicated, it should be done as soon as possible after the rupture.) Source: Ch 0387, Bicipital Tendinitis and Rupture"
+  },
+  {
+   "q": "A 58-year-old woman has pain over the lateral hip and upper thigh that is worst when she lies on that side. There is tenderness over the posterior aspect of the greater trochanter, and resisted hip abduction reproduces the pain. What is the most likely diagnosis?",
+   "options": [
+    "Iliopsoas bursitis",
+    "Ischial bursitis",
+    "Greater trochanteric pain syndrome",
+    "Iliotibial band syndrome",
+    "Anserine bursitis"
+   ],
+   "answer": 2,
+   "explain": "Lateral hip and upper thigh pain, worst lying on the side, with tenderness over the posterior greater trochanter and pain on resisted abduction, is trochanteric bursitis (greater trochanteric pain syndrome). (A: Iliopsoas bursitis causes anterior hip pain worsened by hip extension and flexion.) (B: Ischial bursitis typically follows prolonged sitting on hard surfaces.) (D: Iliotibial band syndrome causes pain over the lateral femoral condyle of the knee.) (E: Anserine bursitis causes pain over the medial tibia below the knee.) Source: Ch 0387, Bursitis"
+  },
+  {
+   "q": "A 29-year-old marathon runner with varus knees has burning pain over the lateral femoral condyle of the knee. He receives a glucocorticoid injection into the tender area. What advice should accompany the injection?",
+   "options": [
+    "Resume distance running the next day",
+    "Schedule surgical release of the iliotibial band now",
+    "Train on uneven terrain to strengthen the band",
+    "Avoid running for at least 2 weeks",
+    "Footwear does not affect this condition"
+   ],
+   "answer": 3,
+   "explain": "Glucocorticoid injection into the tender area can relieve iliotibial band syndrome, but running must be avoided for at least 2 weeks afterward. (A: Running must be avoided for at least 2 weeks after the injection.) (B: Surgical release is for rare patients in whom conservative treatment has failed.) (C: Running on uneven terrain is a predisposing factor.) (E: Poorly fitted shoes are a predisposing factor.) Source: Ch 0387, Iliotibial Band Syndrome"
+  },
+  {
+   "q": "A 41-year-old golfer has medial elbow pain radiating into the forearm. There is tenderness just distal to the medial epicondyle, and resisted wrist flexion and pronation with the elbow extended reproduces the pain. Microtears at which origin cause this condition?",
+   "options": [
+    "The common extensors at the lateral epicondyle",
+    "The supraspinatus at the humeral tuberosity",
+    "The abductor pollicis longus and extensor pollicis brevis",
+    "The long head of the biceps",
+    "The pronator teres and forearm flexors, especially flexor carpi radialis"
+   ],
+   "answer": 4,
+   "explain": "Medial epicondylitis results from repetitive resisted wrist flexion and pronation causing microtears at the origin of the pronator teres and forearm flexors, particularly the flexor carpi radialis. (A: The common extensor origin at the lateral epicondyle is involved in lateral epicondylitis.) (B: The supraspinatus is involved in rotator cuff impingement.) (C: These tendons are involved in De Quervain's tenosynovitis.) (D: The long head of the biceps is involved in bicipital tendinitis.) Source: Ch 0387, Medial Epicondylitis"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0391-hypopituitarism",
+ "name": "Hypopituitarism (Harrison Ch 391)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 391: Hypopituitarism.",
+ "chapter": "Endocrinology",
+ "flashcards": [
+  {
+   "front": "Usual sequence of anterior pituitary hormone loss with compression/destruction?",
+   "back": "GH → FSH/LH → TSH → ACTH"
+  },
+  {
+   "front": "Earliest presenting feature of hypopituitarism: children vs adults?",
+   "back": "Children: growth retardation; adults: hypogonadism"
+  },
+  {
+   "front": "Most common presenting feature of adult hypopituitarism?",
+   "back": "Hypogonadism (gonadotropin deficiency), even when other hormones are also deficient"
+  },
+  {
+   "front": "PROP1 mutation deficiencies?",
+   "back": "GH, PRL, TSH and gonadotropins (no spontaneous puberty); minority later ACTH"
+  },
+  {
+   "front": "Pit-1 mutation deficiencies?",
+   "back": "GH, PRL and TSH (growth failure, variable hypothyroidism)"
+  },
+  {
+   "front": "Kallmann syndrome?",
+   "back": "Defective hypothalamic GnRH synthesis + anosmia/hyposmia (olfactory bulb agenesis); X-linked KAL impairs GnRH neuron migration"
+  },
+  {
+   "front": "Kallmann presentation in males vs females?",
+   "back": "Males: delayed puberty, marked hypogonadism, micropenis; females: primary amenorrhea, no secondary sexual development"
+  },
+  {
+   "front": "Kallmann labs and GnRH response?",
+   "back": "Low LH/FSH and low testosterone/estradiol; repetitive GnRH restores gonadotropin responses (hypothalamic defect)"
+  },
+  {
+   "front": "Treatment of Kallmann/congenital GnRH deficiency?",
+   "back": "Males: hCG or testosterone; women: cyclic estrogen/progestin; fertility: gonadotropins or pulsatile SC GnRH pump"
+  },
+  {
+   "front": "Prader-Willi syndrome genetics and features?",
+   "back": "Deletion of paternal imprinted genes (SNRPN, NECDIN) on 15q; hypogonadotropic hypogonadism, hyperphagia-obesity, hypotonia, intellectual disability, adult-onset diabetes"
+  },
+  {
+   "front": "Bardet-Biedl syndrome?",
+   "back": "Intellectual disability, renal abnormalities, obesity, polydactyly/syndactyly, retinal degeneration (most blind by 30); GnRH deficiency common; ciliary genes"
+  },
+  {
+   "front": "Endocrine sequelae of traumatic brain injury/SAH?",
+   "back": "Hypothalamic or pituitary dysfunction in 25–40% → long-term periodic endocrine follow-up"
+  },
+  {
+   "front": "Hypothalamic infiltrative disorders and their endocrine hallmark?",
+   "back": "Sarcoidosis, histiocytosis X, amyloidosis, hemochromatosis; AVP deficiency in ~half; also hypogonadism, hyperprolactinemia"
+  },
+  {
+   "front": "Hypopituitarism after cranial irradiation: features?",
+   "back": "Up to 2/3 after ~50 Gy; develops over 5–15 years; mostly hypothalamic; GH lost first, then gonadotropins, TSH, ACTH → lifelong testing"
+  },
+  {
+   "front": "Lymphocytic hypophysitis: typical patient and findings?",
+   "back": "Postpartum woman: pituitary mass mimicking adenoma, mild hyperprolactinemia, headache/visual change, elevated ESR"
+  },
+  {
+   "front": "Lymphocytic hypophysitis: management principle?",
+   "back": "Consider before surgery for a postpartum pituitary mass; glucocorticoids for several months often resolve it"
+  },
+  {
+   "front": "Checkpoint inhibitor hypophysitis?",
+   "back": "Up to 20% with CTLA-4 inhibitors (ipilimumab); also PD-1/PD-L1 (may be delayed); HLA-DQ0602; replace hormones and immunotherapy can continue"
+  },
+  {
+   "front": "Pituitary apoplexy: settings?",
+   "back": "Preexisting adenoma, postpartum (Sheehan's), diabetes, hypertension, sickle cell anemia, acute shock; pregnancy hyperplasia raises risk"
+  },
+  {
+   "front": "Pituitary apoplexy: presentation?",
+   "back": "Severe headache with meningeal signs, bilateral visual changes, ophthalmoplegia; hypoglycemia, hypotension/shock, collapse — endocrine emergency"
+  },
+  {
+   "front": "Pituitary apoplexy: management?",
+   "back": "No visual loss/normal consciousness: high-dose glucocorticoids and observe; significant/progressive visual loss, CN palsy or LOC: urgent surgical decompression"
+  },
+  {
+   "front": "Empty sella: usual pituitary function?",
+   "back": "Usually normal (functional rim); often incidental; may go with intracranial hypertension; hypopituitarism can develop insidiously"
+  },
+  {
+   "front": "ACTH deficiency vs primary adrenal failure?",
+   "back": "Secondary: no hyperpigmentation and mineralocorticoid production relatively preserved"
+  },
+  {
+   "front": "Most common cause of ACTH deficiency?",
+   "back": "Glucocorticoid withdrawal after HPA axis suppression"
+  },
+  {
+   "front": "Isolated ACTH deficiency after resection of an ACTH-secreting adenoma means?",
+   "back": "Suppressed HPA axis — suggests surgical cure"
+  },
+  {
+   "front": "Lab pattern of central hypothyroidism?",
+   "back": "Low free T4 with low or inappropriately normal TSH"
+  },
+  {
+   "front": "Lab pattern of central hypogonadism?",
+   "back": "Low testosterone/estradiol with low or inappropriately normal LH/FSH (pulsatile → repeat/pooled samples)"
+  },
+  {
+   "front": "Most reliable test of ACTH reserve, and its contraindications?",
+   "back": "ACTH/cortisol during insulin-induced hypoglycemia; contraindicated with active CAD or seizure disorder; caution if adrenal insufficiency suspected"
+  },
+  {
+   "front": "Glucocorticoid replacement in ACTH deficiency?",
+   "back": "Hydrocortisone ≤20 mg/d in 2–3 doses (or prednisone 5 mg a.m.); increase several-fold in illness/stress; medical alert bracelet"
+  },
+  {
+   "front": "Thyroid replacement dose in central hypothyroidism (Table 391-3)?",
+   "back": "L-thyroxine 0.075–0.15 mg daily"
+  },
+  {
+   "front": "Acquired functional causes of hypogonadotropic hypogonadism?",
+   "back": "Anorexia nervosa, stress, starvation, extreme exercise — reversed by removing stressor or refeeding"
+  },
+  {
+   "front": "Hypogonadotropic hypogonadism in men: features?",
+   "back": "Decreased libido/potency, infertility, decreased muscle mass, reduced beard/body hair, soft testes, fine facial wrinkles; osteoporosis if untreated"
+  },
+  {
+   "front": "Next steps after documenting central hypogonadism?",
+   "back": "Sellar MRI and assessment of other pituitary functions"
+  },
+  {
+   "front": "Value of GnRH stimulation testing?",
+   "back": "Normal response → hypothalamic cause; absent response does not separate pituitary from hypothalamic — adds little except isolated GnRH deficiency"
+  },
+  {
+   "front": "Restoring fertility in hypogonadotropic men?",
+   "back": "hCG or hMG injections for 12–18 months; pulsatile GnRH pump for hypothalamic causes"
+  },
+  {
+   "front": "Isolated GH deficiency in children: features?",
+   "back": "Short stature, micropenis, increased fat, high-pitched voice, hypoglycemia"
+  },
+  {
+   "front": "Short child: delayed vs normal bone age?",
+   "back": "Delayed → hormonal or systemic disorder; normal → genetic cartilage dysplasia/growth plate disorder"
+  },
+  {
+   "front": "When to evaluate short stature comprehensively?",
+   "back": "Height >3 SD below mean for age, or decelerating growth rate"
+  },
+  {
+   "front": "Estimating final height from parents?",
+   "back": "Midparental height +6.5 cm (boys) or −6.5 cm (girls)"
+  },
+  {
+   "front": "Why not use random GH to diagnose deficiency, and what before testing?",
+   "back": "GH is pulsatile; use provocative tests (normal >7 μg/L in children); ensure adrenal and thyroid replacement first"
+  },
+  {
+   "front": "Laron syndrome?",
+   "back": "GH receptor mutation: normal/high GH, low GHBP, low IGF-1, growth failure → treat with IGF-1"
+  },
+  {
+   "front": "Nutritional or psychosocial short stature?",
+   "back": "Malnutrition/diabetes/CKD: normal/high GH, low IGF-1; psychosocial: delayed speech, hyperphagia, blunted GH — nurturing environment restores growth"
+  },
+  {
+   "front": "GH therapy in children: dose and effect?",
+   "back": "0.02–0.05 mg/kg/d SC → ~10 cm/year; correct adrenal deficit first; also helps Turner syndrome and chronic renal failure"
+  },
+  {
+   "front": "Childhood GH deficiency on transition to adulthood?",
+   "back": "Retest; up to 20% are GH sufficient as adults"
+  },
+  {
+   "front": "Who should be tested for adult GH deficiency?",
+   "back": "Pituitary surgery, pituitary/hypothalamic tumor or granulomas, cranial irradiation, radiologic pituitary lesion, childhood GH therapy"
+  },
+  {
+   "front": "Diagnosis of adult GH deficiency?",
+   "back": "Insulin hypoglycemia test: peak GH <3 μg/L; IGF-1 low-normal in ~25% so not diagnostic"
+  },
+  {
+   "front": "Clinical features of adult GH deficiency?",
+   "back": "Central fat, ↓ lean mass, dyslipidemia, LV dysfunction, ↓ BMD/fractures, poor quality of life; hypopituitarism ~3× CV mortality"
+  },
+  {
+   "front": "Contraindications to GH replacement?",
+   "back": "Active neoplasm, intracranial hypertension, uncontrolled diabetes and retinopathy"
+  },
+  {
+   "front": "Adult GH dosing and target?",
+   "back": "Start 0.1–0.2 mg/d, titrate (max 1.25 mg/d) to mid-normal age/sex IGF-1; women need more, elderly less"
+  },
+  {
+   "front": "Side effects of GH replacement?",
+   "back": "Fluid retention, arthralgia, carpal tunnel (~30%); myalgias/paresthesia (≤40%); worsened insulin resistance initially — monitor insulin users"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 29-year-old woman develops a severe headache, failure to lactate and persistent fatigue 3 weeks after delivery. MRI shows a prominent pituitary mass that resembles an adenoma, PRL is mildly elevated and the ESR is raised. What is the most appropriate next consideration before any surgery?",
+   "options": [
+    "Lymphocytic hypophysitis, treated with glucocorticoids",
+    "Craniopharyngioma, requiring transsphenoidal resection",
+    "Empty sella syndrome, requiring no follow-up",
+    "Kallmann syndrome, treated with pulsatile GnRH",
+    "Pituitary metastasis from breast carcinoma"
+   ],
+   "answer": 0,
+   "explain": "Lymphocytic hypophysitis occurs most often in postpartum women, with a pituitary mass resembling an adenoma, mildly elevated PRL and a raised ESR. It should be considered before unnecessary surgery and often resolves after several months of glucocorticoids. (B: The chapter singles out hypophysitis, not craniopharyngioma, for a postpartum woman with a new pituitary mass.) (C: An empty sella is an incidental finding with usually normal function, not a prominent mass.) (D: Kallmann syndrome is congenital GnRH deficiency presenting with absent puberty.) (E: Metastases are a listed cause, but the postpartum setting, mild PRL rise and raised ESR point to hypophysitis.) Source: Ch 0391, Lymphocytic Hypophysitis"
+  },
+  {
+   "q": "A 54-year-old man with a known pituitary macroadenoma has sudden severe headache, neck stiffness and new bilateral visual loss that is worsening over hours, with ophthalmoplegia. MRI shows sellar hemorrhage. Besides glucocorticoids, what is the most appropriate management?",
+   "options": [
+    "Observation with high-dose glucocorticoids alone",
+    "Urgent surgical decompression",
+    "Dopamine agonist therapy",
+    "Stereotactic radiotherapy",
+    "Repeat MRI in 3 months"
+   ],
+   "answer": 1,
+   "explain": "Significant or progressive visual loss, cranial nerve palsy or loss of consciousness in apoplexy requires urgent surgical decompression; visual recovery worsens with delay. (A: Conservative management with high-dose glucocorticoids is for patients without visual loss or impaired consciousness.) (C: The chapter does not use dopamine agonists for apoplexy.) (D: Irradiation is itself a cause of hypopituitarism and is not acute apoplexy treatment.) (E: Delay worsens visual recovery; severe deficits are indications for early surgery.) Source: Ch 0391, Pituitary Apoplexy"
+  },
+  {
+   "q": "A 24-year-old man has never gone through puberty. He has a micropenis and cannot smell coffee. LH, FSH and testosterone are all low. Repetitive GnRH administration restores normal LH and FSH responses. Where is the defect?",
+   "options": [
+    "Testicular Leydig cells",
+    "Pituitary gonadotropes",
+    "Hypothalamic GnRH neurons",
+    "The androgen receptor",
+    "The posterior pituitary"
+   ],
+   "answer": 2,
+   "explain": "Kallmann syndrome is defective hypothalamic GnRH synthesis with anosmia; repetitive GnRH restores normal pituitary gonadotropin responses, pointing to a hypothalamic defect. (A: Primary testicular failure would raise LH and FSH.) (B: Gonadotropes respond normally to GnRH here.) (D: Androgen receptor defects are not described; testosterone is low, not high.) (E: The posterior pituitary secretes AVP, not gonadotropins.) Source: Ch 0391, Kallmann Syndrome"
+  },
+  {
+   "q": "A 62-year-old man has fatigue, anorexia and nausea after stopping long-term prednisone. Cortisol and ACTH are both low. Which finding would be expected, in contrast to primary adrenal failure?",
+   "options": [
+    "Hyperkalemia from mineralocorticoid deficiency",
+    "Hyperpigmentation of skin creases",
+    "Elevated plasma ACTH",
+    "Absent hyperpigmentation with relatively preserved mineralocorticoid production",
+    "Hypoglycemia cannot occur"
+   ],
+   "answer": 3,
+   "explain": "Unlike primary adrenal failure, hypocortisolism from pituitary failure usually lacks hyperpigmentation and mineralocorticoid deficiency. Glucocorticoid withdrawal is the most common cause. (A: Mineralocorticoid production is relatively preserved in ACTH deficiency.) (B: Hyperpigmentation is absent in secondary adrenal insufficiency.) (C: ACTH is inappropriately low, not elevated.) (E: Secondary adrenal insufficiency occasionally causes hypoglycemia.) Source: Ch 0391, ACTH Deficiency"
+  },
+  {
+   "q": "A 66-year-old woman with a pituitary macroadenoma has fatigue and cold intolerance. Free T4 is low and TSH is 1.8 mU/L (normal range). How should these results be interpreted?",
+   "options": [
+    "Normal thyroid function",
+    "Primary hypothyroidism",
+    "Euthyroid sick syndrome requiring no evaluation",
+    "Intact pituitary function, because TSH is within the normal range",
+    "Secondary (central) hypothyroidism"
+   ],
+   "answer": 4,
+   "explain": "Low free thyroxine with a low or inappropriately normal TSH suggests secondary hypothyroidism. (A: Free T4 is low, so function is not normal.) (B: Primary hypothyroidism would raise TSH.) (C: With a pituitary mass, the pattern indicates pituitary insufficiency.) (D: A normal TSH is inappropriate when free T4 is low, which indicates pituitary insufficiency.) Source: Ch 0391, Laboratory Investigation"
+  },
+  {
+   "q": "A 35-year-old man underwent pituitary surgery for an adenoma 2 years ago. He now has low energy, central weight gain, an increased waist-to-hip ratio and raised LDL cholesterol. His IGF-1 is low-normal. Which test best establishes adult GH deficiency?",
+   "options": [
+    "Insulin-induced hypoglycemia test, with a peak GH <3 μg/L",
+    "A single random GH level",
+    "Serum IGF-1 alone",
+    "A GnRH stimulation test",
+    "A TRH stimulation test"
+   ],
+   "answer": 0,
+   "explain": "The most validated test for adult GH deficiency is insulin-induced hypoglycemia; AGHD is a peak GH <3 μg/L. (B: GH is pulsatile, so random levels do not distinguish deficiency.) (C: About 25% of GH-deficient adults have low-normal IGF-1, so it is not diagnostic.) (D: GnRH testing assesses gonadotropes.) (E: TRH testing assesses TSH and PRL.) Source: Ch 0391, Adult GH Deficiency — Laboratory Investigation"
+  },
+  {
+   "q": "A 58-year-old man with confirmed adult GH deficiency asks about GH replacement. Which condition is a contraindication to starting therapy?",
+   "options": [
+    "Prior pituitary surgery",
+    "Active neoplasm",
+    "Childhood-onset GH deficiency",
+    "Low bone mineral density",
+    "Female sex"
+   ],
+   "answer": 1,
+   "explain": "Contraindications to GH therapy are an active neoplasm, intracranial hypertension, and uncontrolled diabetes and retinopathy. (A: Pituitary surgery is a predisposing factor that warrants testing, not a contraindication.) (C: Childhood-onset deficiency calls for retesting, not avoidance.) (D: Reduced BMD is a feature of AGHD that GH improves gradually.) (E: Women need higher doses, not avoidance.) Source: Ch 0391, Treatment: Adult GH Deficiency"
+  },
+  {
+   "q": "A 47-year-old woman on ipilimumab for metastatic melanoma develops headache and fatigue. Testing shows low cortisol with low ACTH and low free T4 with low TSH. Which statement about her management is correct?",
+   "options": [
+    "Immunotherapy must be stopped permanently before replacement can start",
+    "Hormone replacement is ineffective in checkpoint inhibitor hypophysitis",
+    "Hormone replacement, with or without high-dose glucocorticoids, can be tolerated with continued immunotherapy",
+    "Transsphenoidal surgery is first-line",
+    "The condition occurs only with PD-1 inhibitors"
+   ],
+   "answer": 2,
+   "explain": "Pituitary hormone replacement, with or without high-dose glucocorticoids, may be safely tolerated with continued immunotherapy. (A: The chapter states immunotherapy can continue.) (B: Replacement is the treatment.) (D: Surgery is not described for checkpoint inhibitor hypophysitis.) (E: It occurs in up to 20% on CTLA-4 inhibitors such as ipilimumab, as well as with PD-1/PD-L1 inhibitors.) Source: Ch 0391, Immunotherapy and Hypophysitis"
+  },
+  {
+   "q": "A 12-year-old boy received whole-brain irradiation (median skull base dose ~50 Gy) at age 6. Which statement best describes his risk of hypopituitarism?",
+   "options": [
+    "It occurs within weeks of therapy or not at all",
+    "It usually reflects primary destruction of pituitary cells",
+    "ACTH deficiency is the most common first deficit",
+    "GH deficiency is most common; up to two-thirds develop hormone insufficiency over 5–15 years",
+    "Risk is independent of radiation dose"
+   ],
+   "answer": 3,
+   "explain": "Up to two-thirds develop hormone insufficiency after a median 50 Gy to the skull base, over 5–15 years; GH deficiency is most common. (A: Hypopituitarism develops over 5–15 years.) (B: It usually reflects hypothalamic damage.) (C: ACTH deficiency comes last in the usual order.) (E: Risk correlates strongly with dose and time since treatment.) Source: Ch 0391, Cranial Irradiation"
+  },
+  {
+   "q": "An 8-year-old boy is short with normal growth velocity history until recently. Bone age is markedly delayed. Before GH stimulation testing, which step is required?",
+   "options": [
+    "A single random GH level to screen",
+    "Start empiric GH therapy for 3 months",
+    "Perform pituitary biopsy",
+    "Treat with IGF-1 first",
+    "Ensure adequate adrenal and thyroid hormone replacement"
+   ],
+   "answer": 4,
+   "explain": "Adequate adrenal and thyroid hormone replacement should be assured before GH testing. (A: Random GH does not distinguish normal from deficient children because secretion is pulsatile.) (B: Diagnosis requires provocative testing before treatment.) (C: Pituitary MRI, not biopsy, evaluates structural lesions.) (D: IGF-1 therapy is for GH receptor mutations.) Source: Ch 0391, Disorders of Growth — Laboratory Investigation"
+  },
+  {
+   "q": "A 10-year-old boy has severe growth failure. GH levels are high, GH-binding protein is low and IGF-1 is low. Which treatment is appropriate?",
+   "options": [
+    "Recombinant IGF-1",
+    "Recombinant GH at standard dose",
+    "GHRH analog",
+    "Glucocorticoids",
+    "GnRH agonist alone"
+   ],
+   "answer": 0,
+   "explain": "GH insensitivity (Laron syndrome) shows normal or high GH, low GHBP and low IGF-1; IGF-1 treatment bypasses the defective GH receptor. (B: GH acts through the defective receptor.) (C: GHRH stimulates GH, which is already high.) (D: Glucocorticoids do not address GH receptor defects.) (E: GnRH agonists delay puberty in selected GH-treated children.) Source: Ch 0391, GH Insensitivity; Treatment: Disorders of Growth"
+  },
+  {
+   "q": "A 19-year-old man was treated with GH from age 7 for childhood-onset GH deficiency and has reached final height. What is the most appropriate next step regarding GH therapy?",
+   "options": [
+    "Continue GH lifelong without testing",
+    "Retest GH secretion to confirm adult GH deficiency",
+    "Stop GH permanently with no testing",
+    "Switch to IGF-1 therapy",
+    "Measure IGF-1 alone to decide"
+   ],
+   "answer": 1,
+   "explain": "Childhood-onset GH deficiency must be retested in adulthood; up to 20% are GH sufficient on repeat testing. (A: Retesting is required to affirm adult deficiency.) (C: Some remain GH deficient and may benefit.) (D: IGF-1 is for GH receptor defects.) (E: IGF-1 is not precise enough for diagnosis.) Source: Ch 0391, Adult GH Deficiency — Laboratory Investigation"
+  },
+  {
+   "q": "A 41-year-old man with central hypogonadism (low testosterone, low-normal LH and FSH) wants to father a child. Which treatment restores fertility?",
+   "options": [
+    "Testosterone gel",
+    "Intramuscular testosterone enanthate",
+    "hCG or hMG injections over 12–18 months",
+    "Aromatase inhibitor",
+    "Cyclic estrogen and progesterone"
+   ],
+   "answer": 2,
+   "explain": "Gonadotropin injections (hCG or hMG) over 12–18 months restore fertility; pulsatile GnRH is an option for hypothalamic causes. (A: Testosterone replaces androgens but does not restore fertility.) (B: Testosterone enanthate likewise replaces androgen only.) (D: Aromatase inhibitors are mentioned only to limit epiphyseal closure in children.) (E: Cyclic estrogen/progesterone is replacement for women.) Source: Ch 0391, Treatment: Gonadotropin Deficiency"
+  },
+  {
+   "q": "A 50-year-old man on hydrocortisone 15 mg/d for ACTH deficiency from a pituitary adenoma develops pneumonia with fever. What is the correct adjustment?",
+   "options": [
+    "Stop hydrocortisone during the infection",
+    "Add intranasal desmopressin",
+    "Keep the same dose because ACTH deficiency spares stress responses",
+    "Increase the glucocorticoid dose several-fold during the illness",
+    "Halve the dose to avoid cushingoid effects"
+   ],
+   "answer": 3,
+   "explain": "Glucocorticoid doses should be increased several-fold during acute illness or stress. (A: Stopping risks adrenal crisis.) (B: Desmopressin replaces AVP; it does not address the increased glucocorticoid need.) (C: ACTH-deficient patients cannot mount a stress response.) (E: Lower maintenance doses are for avoiding cushingoid effects at baseline, not during illness.) Source: Ch 0391, Treatment: ACTH Deficiency"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0392-pituitary-tumor-syndromes",
+ "name": "Pituitary Tumor Syndromes (Harrison Ch 392)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 392: Pituitary Tumor Syndromes.",
+ "chapter": "Endocrinology",
+ "flashcards": [
+  {
+   "front": "Classic visual field defect from a pituitary macroadenoma, and why?",
+   "back": "Bitemporal hemianopia, often worse superiorly — crossing nasal ganglion cell fibers are compressed at the ventral optic chiasm"
+  },
+  {
+   "front": "Cavernous sinus invasion by a pituitary mass causes?",
+   "back": "CN III, IV, VI palsies and V1/V2 involvement: diplopia, ptosis, ophthalmoplegia, facial numbness"
+  },
+  {
+   "front": "Pituitary stalk compression — first hormonal effect?",
+   "back": "Hyperprolactinemia (loss of dopamine delivery), later loss of other pituitary hormones"
+  },
+  {
+   "front": "Imaging study of choice for a sellar mass; role of CT?",
+   "back": "Gadolinium-enhanced T1 MRI (sagittal + coronal); CT only for bony erosion or calcification"
+  },
+  {
+   "front": "MRI clues to non-adenoma sellar masses?",
+   "back": "Meningioma: bony hyperostosis, enhances; craniopharyngioma: calcification, hypodense/cystic; Rathke's cyst: visible cyst wall"
+  },
+  {
+   "front": "Management of a small, nonsecreting pituitary incidentaloma?",
+   "back": "Serial MRI annually, then less often if no growth; consider resection for larger macroadenomas (~1/3 become invasive)"
+  },
+  {
+   "front": "Initial hormone screen for a suspected pituitary adenoma?",
+   "back": "PRL, IGF-1, 24-h UFC and/or 1-mg overnight dexamethasone test, α subunit/FSH/LH, thyroid function"
+  },
+  {
+   "front": "Main complications of transsphenoidal surgery?",
+   "back": "Transient AVP-D/hypopituitarism up to 20%; permanent AVP-D, CN damage, septal perforation or vision loss up to 10%; CSF leak 4%; mortality ~1%"
+  },
+  {
+   "front": "Major late effect of pituitary radiation and required follow-up?",
+   "back": ">50% lose GH, ACTH, TSH and/or gonadotropins within 10 years → lifelong pituitary hormone testing; also cerebrovascular mortality, optic neuritis ~2%"
+  },
+  {
+   "front": "Which pituitary tumors are generally unresponsive to medical therapy?",
+   "back": "Nonfunctioning adenomas → surgery and/or radiation"
+  },
+  {
+   "front": "Craniopharyngioma: origin, age and imaging?",
+   "back": "Rathke's pouch; suprasellar, cystic, partially calcified; >half present before age 20 with raised ICP, field defects, growth failure"
+  },
+  {
+   "front": "Craniopharyngioma: hormonal deficits and treatment?",
+   "back": "Hypopituitarism ~90%, AVP-D ~10%; surgery then radiation of residual tumor (~75% recur without radiotherapy); BRAF V600E (papillary) → BRAF ± MEK inhibitors"
+  },
+  {
+   "front": "Pituitary metastases: location, presentation, commonest source?",
+   "back": "Almost exclusively posterior pituitary → AVP-D can be the presenting feature; about half from breast cancer"
+  },
+  {
+   "front": "Microadenoma vs macroadenoma size?",
+   "back": "Micro <1 cm; macro ≥1 cm"
+  },
+  {
+   "front": "Most common pituitary adenoma type overall?",
+   "back": "Clinically nonfunctioning (mostly gonadotrope/null cell); about one-third of adenomas; usually macroadenoma at diagnosis"
+  },
+  {
+   "front": "MEN 1 pituitary involvement?",
+   "back": "MEN1/menin (11q13) tumor suppressor; parathyroid, pancreatic islet and pituitary tumors; prolactinoma most common pituitary tumor"
+  },
+  {
+   "front": "McCune-Albright syndrome?",
+   "back": "Postzygotic mosaic Gsα activation: polyostotic fibrous dysplasia, pigmented skin patches, acromegaly, adrenal adenomas, autonomous ovarian function"
+  },
+  {
+   "front": "Most common pituitary hypersecretion syndrome?",
+   "back": "Hyperprolactinemia (both sexes)"
+  },
+  {
+   "front": "PRL >200 μg/L indicates?",
+   "back": "Almost invariably a prolactinoma (after excluding pregnancy, drugs such as risperidone, hypothyroidism)"
+  },
+  {
+   "front": "Drug causes of hyperprolactinemia?",
+   "back": "Dopamine blockers (risperidone, phenothiazines, haloperidol, metoclopramide), methyldopa, verapamil, reserpine, opiates, H2 blockers, tricyclics, SSRIs, estrogens"
+  },
+  {
+   "front": "Systemic and physiologic causes of hyperprolactinemia?",
+   "back": "Pregnancy, lactation, sleep, chest wall stimulation/trauma (incl. zoster), stress; primary hypothyroidism (TRH), chronic renal failure (↓clearance), cirrhosis"
+  },
+  {
+   "front": "Hyperprolactinemia: women vs men presentation?",
+   "back": "Women: amenorrhea, galactorrhea (up to 80%), infertility, ↓bone density; men: ↓libido, impotence, infertility, visual loss (larger tumors), galactorrhea uncommon"
+  },
+  {
+   "front": "Galactorrhea: when abnormal and when to image the breast?",
+   "back": "Persisting >6 months after childbirth/weaning; bloody (esp. single-nipple) discharge → mammography or ultrasound"
+  },
+  {
+   "front": "Prolactin assay pitfalls?",
+   "back": "Very high PRL (>1000) falsely low (assay artifact) → dilute sample; macroprolactinemia falsely high (inactive aggregates)"
+  },
+  {
+   "front": "Workup after confirming hyperprolactinemia?",
+   "back": "Exclude pregnancy, drugs, hypothyroidism (TSH, T4), renal failure; MRI in all patients with hyperprolactinemia"
+  },
+  {
+   "front": "Pituitary mass with PRL <100 μg/L suggests?",
+   "back": "Nonfunctioning adenoma compressing the stalk — won't shrink with dopamine agonists even though PRL falls"
+  },
+  {
+   "front": "Prolactinoma epidemiology by size and sex?",
+   "back": "Micro F:M 20:1, macro ~1:1; men present with larger tumors; PRL >250 μg/L usually macroadenoma; ~5% of micro → macro"
+  },
+  {
+   "front": "Asymptomatic microprolactinoma, no fertility wish?",
+   "back": "No treatment needed; monitor serial PRL and MRI"
+  },
+  {
+   "front": "First-line treatment for symptomatic micro- and macroprolactinoma?",
+   "back": "Dopamine agonist (cabergoline or bromocriptine); macroadenoma: visual fields before starting; repeat MRI within 16 weeks"
+  },
+  {
+   "front": "Cabergoline efficacy and dose?",
+   "back": "0.5–1.0 mg twice weekly; normal PRL/gonadal function in ~80% of microadenomas, shrinks ~70% of macroprolactinomas; vision/headache improve within days"
+  },
+  {
+   "front": "Dopamine agonist side effects?",
+   "back": "Nausea, vomiting, postural hypotension after first dose; nasal stuffiness, constipation; impulse control/psychiatric effects up to 5%; get echocardiogram before standard-dose cabergoline (valvulopathy in Parkinson doses)"
+  },
+  {
+   "front": "Dopamine-agonist resistance in prolactinoma?",
+   "back": "~20% (especially men); options: surgery (normal PRL ~70% micro, 40% macro), radiation for aggressive tumors"
+  },
+  {
+   "front": "Prolactinoma and pregnancy: drug choice and plan?",
+   "back": "Bromocriptine (short-acting) preferred, not cabergoline; stop when pregnancy confirmed; macroadenomas (15–30% grow) need visual fields, restart drug if growth"
+  },
+  {
+   "front": "Acromegaly screening and confirmatory tests?",
+   "back": "Screen: age-matched IGF-1. Confirm: GH fails to suppress to <0.4 μg/L 1–2 h after 75-g oral glucose; random GH not useful"
+  },
+  {
+   "front": "Most common cause of GHRH-mediated (ectopic) acromegaly?",
+   "back": "Chest or abdominal carcinoid tumor → pituitary hyperplasia"
+  },
+  {
+   "front": "Clinical features of acromegaly?",
+   "back": "Frontal bossing, prognathism, widened incisor spacing, large hands/feet, coarse features, hyperhidrosis, carpal tunnel, arthropathy, macroglossia; gigantism if before epiphyseal closure"
+  },
+  {
+   "front": "Major comorbidities of acromegaly?",
+   "back": "Cardiomyopathy/LVH/hypertension (main mortality), sleep apnea >60%, diabetes 25%, colon polyps up to 1/3; survival ↓~10 years if uncontrolled"
+  },
+  {
+   "front": "First-line treatment of acromegaly and its outcome?",
+   "back": "Transsphenoidal surgery: remission ~70% micro, <50% macro; GH normal within an hour, IGF-1 within 3–4 days"
+  },
+  {
+   "front": "Somatostatin receptor ligands in acromegaly: use, efficacy, key side effects?",
+   "back": "Octreotide/lanreotide (± oral octreotide) after failed surgery or if declining it; normalize GH/IGF-1 ~50%; GI upset, gallbladder sludge/stones up to 30%, glucose intolerance"
+  },
+  {
+   "front": "Pegvisomant: mechanism, efficacy, monitoring?",
+   "back": "GH receptor antagonist; normalizes IGF-1 in ~70% but GH stays high (tumor untouched) → MRI for tumor size; liver enzymes"
+  },
+  {
+   "front": "Cushing's disease vs syndrome — frequency?",
+   "back": "Pituitary ACTH adenoma = 70% of endogenous Cushing's; iatrogenic glucocorticoids = most common cause of cushingoid features; F 5–10× M"
+  },
+  {
+   "front": "Most specific features of pathologic hypercortisolism?",
+   "back": "Central fat redistribution, thin skin with purple striae and bruising, proximal muscle weakness"
+  },
+  {
+   "front": "Clues to ectopic ACTH rather than pituitary Cushing's?",
+   "back": "Rapid onset, hyperpigmentation, severe myopathy, marked hypokalemia (K+ <3.3 in ~70–75% vs <10%), very high ACTH; male; carcinoid/small-cell lung cancer"
+  },
+  {
+   "front": "Screening tests for Cushing's syndrome?",
+   "back": "24-h urinary free cortisol, 1-mg overnight dexamethasone suppression, late-night salivary/serum cortisol"
+  },
+  {
+   "front": "Pituitary vs ectopic ACTH: high-dose dexamethasone and IPSS?",
+   "back": "Pituitary: cortisol suppresses <5 μg/dL on high dose; IPSS central:peripheral ACTH >2 basal, >3 after CRH (sensitivity >95%)"
+  },
+  {
+   "front": "Treatment of Cushing's disease and postoperative course?",
+   "back": "Selective transsphenoidal resection (~80% micro, <50% macro); postoperative ACTH deficiency up to 12 months → cortisol replacement"
+  },
+  {
+   "front": "Nelson's syndrome?",
+   "back": "After bilateral adrenalectomy with residual corticotrope tumor: rapid pituitary enlargement + hyperpigmentation (high ACTH); prophylactic radiation may prevent"
+  },
+  {
+   "front": "Medical therapy options for Cushing's disease and key toxicities?",
+   "back": "Pasireotide (hyperglycemia up to 70%), osilodrostat/metyrapone (11β-hydroxylase), ketoconazole (liver enzymes, gynecomastia), mifepristone (ACTH/cortisol stay high; hypokalemia); all risk adrenal insufficiency"
+  },
+  {
+   "front": "TSH-secreting adenoma: diagnosis and treatment?",
+   "back": "High free T4 with inappropriately normal/high TSH + pituitary mass (↑α subunit); exclude thyroid hormone resistance; surgery, then SRLs (± antithyroid drugs)"
+  },
+  {
+   "front": "Nonfunctioning macroadenoma management?",
+   "back": "Transsphenoidal surgery (vision improves in 70%); yearly MRI, ~15% recur in 5–6 years; radiotherapy for substantial residual; dopamine agonists and SRLs ineffective"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 46-year-old man has headaches and keeps bumping into door frames on both sides. MRI shows a 2.5-cm sellar mass with suprasellar extension lifting the optic chiasm. Which visual field defect is most characteristic?",
+   "options": [
+    "Bitemporal hemianopia, often more pronounced superiorly",
+    "Right homonymous hemianopia",
+    "Central scotoma in one eye only",
+    "Monocular nasal field loss",
+    "Bilateral inferior altitudinal defects"
+   ],
+   "answer": 0,
+   "explain": "Bitemporal hemianopia, often more pronounced superiorly, is the classic finding: crossing nasal ganglion cell fibers are vulnerable to compression of the ventral optic chiasm. (B: Homonymous hemianopia occurs only occasionally, from postchiasmal compression.) (C: The chapter lists scotoma among chiasmal effects, but the classic pattern of suprasellar extension is bitemporal loss.) (D: Prechiasmal compression causes monocular temporal (not nasal) field loss.) (E: Inferior altitudinal defects are not described; superior field loss predominates.) Source: Ch 0392, Ophthalmologic Evaluation"
+  },
+  {
+   "q": "A 29-year-old woman has 8 months of amenorrhea and bilateral galactorrhea. Pregnancy test is negative. Serum prolactin is 85 μg/L. She takes risperidone for schizophrenia. Before attributing the hyperprolactinemia to her medication, which additional test should be obtained?",
+   "options": [
+    "24-h urinary free cortisol",
+    "TSH and T4",
+    "Oral glucose tolerance test with GH measurement",
+    "Inferior petrosal sinus sampling",
+    "Bone scan"
+   ],
+   "answer": 1,
+   "explain": "Primary hypothyroidism causes mild hyperprolactinemia (compensatory TRH), so TSH and T4 should be measured to exclude it. (A: Urinary free cortisol screens for Cushing's disease, not a cause of hyperprolactinemia.) (C: The OGTT with GH confirms acromegaly, which she has no features of.) (D: Petrosal sinus sampling localizes ACTH secretion in Cushing's disease.) (E: Bone scanning is not part of the hyperprolactinemia evaluation.) Source: Ch 0392, Hyperprolactinemia — Laboratory Investigation"
+  },
+  {
+   "q": "A 34-year-old woman with amenorrhea and galactorrhea has a prolactin level of 310 μg/L and a 6-mm pituitary adenoma on MRI. She wants to restore her menses and does not plan pregnancy soon. What is the most appropriate initial treatment?",
+   "options": [
+    "Transsphenoidal resection",
+    "Stereotactic radiosurgery",
+    "Cabergoline",
+    "Octreotide LAR",
+    "Observation with yearly MRI only"
+   ],
+   "answer": 2,
+   "explain": "Dopamine agonists are the mainstay for symptomatic micro- and macroprolactinomas; cabergoline normalizes PRL and gonadal function in ~80% of microadenomas. (A: Surgery is reserved for dopamine resistance or intolerance, or invasive macroadenomas with vision not improving.) (B: Radiotherapy is reserved for aggressive tumors failing drugs and/or surgery.) (D: SRLs are for acromegaly and TSH-secreting tumors, not prolactinoma.) (E: Observation is for asymptomatic microadenomas when fertility is not desired; she is symptomatic.) Source: Ch 0392, Treatment: Prolactinoma"
+  },
+  {
+   "q": "A 41-year-old man has a 3-cm sellar mass compressing the optic chiasm, low testosterone and a prolactin level of 62 μg/L. A dopamine agonist is started; 3 months later prolactin is normal but the mass is unchanged in size. What is the most likely nature of the tumor?",
+   "options": [
+    "Macroprolactinoma responding as expected",
+    "Dopamine-resistant prolactinoma",
+    "Mammosomatotrope adenoma",
+    "Nonfunctioning adenoma compressing the pituitary stalk",
+    "TSH-secreting adenoma"
+   ],
+   "answer": 3,
+   "explain": "Stalk compression by a nonfunctioning adenoma raises PRL (usually modestly; <100 μg/L suggests this). Dopamine agonists lower PRL without shrinking the mass, so PRL suppression does not prove prolactinoma. (A: A macroprolactinoma this size usually has PRL >250 μg/L, and cabergoline shrinks ~70% of them.) (B: A dopamine-resistant prolactinoma would not show normalized PRL.) (C: Mammosomatotrope adenomas cause acromegaly with hyperprolactinemia; he has no acromegalic features.) (E: TSH-secreting adenomas present with goiter and hyperthyroidism.) Source: Ch 0392, Nonfunctioning and Gonadotropin-Producing Pituitary Adenomas"
+  },
+  {
+   "q": "A 30-year-old woman with a microprolactinoma controlled on a dopamine agonist wishes to conceive. Which plan follows the chapter?",
+   "options": [
+    "Switch to cabergoline because it is long-acting, and continue it throughout pregnancy",
+    "Stop all therapy and perform monthly pituitary MRI during pregnancy",
+    "Perform transsphenoidal surgery before conception in all cases",
+    "Start octreotide before conception",
+    "Use bromocriptine, with mechanical contraception for three cycles, and stop it once pregnancy is confirmed"
+   ],
+   "answer": 4,
+   "explain": "Short-acting bromocriptine is preferred when pregnancy is desired. Mechanical contraception through three cycles allows conception timing, and the drug is stopped when pregnancy is confirmed. (A: Because cabergoline is long-acting with high D2 affinity, it is not recommended when fertility is desired.) (B: MRI in pregnancy is reserved for symptomatic patients with severe headache and/or field defects.) (C: Surgery is not the routine approach; only ~5% of microadenomas enlarge significantly in pregnancy.) (D: SRLs are not prolactinoma therapy.) Source: Ch 0392, Pregnancy"
+  },
+  {
+   "q": "A 48-year-old man has enlarging hands, a widening gap between his lower incisors, heavy sweating and snoring. Which test is the best initial screening study for his suspected diagnosis?",
+   "options": [
+    "Age- and sex-matched serum IGF-1",
+    "Random serum growth hormone",
+    "24-h urinary free cortisol",
+    "Serum prolactin",
+    "Pituitary CT scan"
+   ],
+   "answer": 0,
+   "explain": "Age-matched serum IGF-1 is elevated in acromegaly and is the useful screening measure. (B: GH is pulsatile, so a single random GH neither diagnoses nor excludes acromegaly.) (C: Urinary free cortisol screens for Cushing's syndrome.) (D: PRL should be measured (elevated in ~25%) but does not screen for acromegaly.) (E: CT is reserved for bony erosion or calcification; MRI images the pituitary.) Source: Ch 0392, Acromegaly — Laboratory Investigation"
+  },
+  {
+   "q": "In a 50-year-old woman with suspected acromegaly and an elevated IGF-1, which result confirms the diagnosis?",
+   "options": [
+    "A single random GH above the reference range",
+    "Failure of GH to suppress below 0.4 μg/L within 1–2 h after a 75-g oral glucose load",
+    "A prolactin level twice the upper limit of normal",
+    "A low morning cortisol",
+    "An elevated α subunit"
+   ],
+   "answer": 1,
+   "explain": "Acromegaly is confirmed by failure of GH to suppress to <0.4 μg/L within 1–2 h of a 75-g oral glucose load. (A: Random GH is not useful because of pulsatile secretion.) (C: PRL is elevated in ~25% of acromegaly patients but is not diagnostic.) (D: ACTH reserve testing is usually deferred until after surgery and does not confirm acromegaly.) (E: α subunit elevation is a feature of nonfunctioning and TSH-secreting tumors.) Source: Ch 0392, Acromegaly — Laboratory Investigation"
+  },
+  {
+   "q": "A 44-year-old man with acromegaly from a GH-secreting macroadenoma remains uncontrolled after transsphenoidal surgery and then after a somatostatin receptor ligand. Pegvisomant is started and his IGF-1 normalizes. What monitoring is specifically required because of how this drug works?",
+   "options": [
+    "Serial GH levels to confirm tumor control",
+    "Monthly prolactin levels",
+    "MRI to monitor tumor size",
+    "Gallbladder ultrasound for drug-induced cholestasis",
+    "Serial oral glucose tolerance tests"
+   ],
+   "answer": 2,
+   "explain": "Pegvisomant blocks peripheral GH action, normalizing IGF-1 in ~70%, but does not target the adenoma, so tumor size must be monitored by MRI. (A: GH levels remain elevated on pegvisomant and cannot be used to judge control.) (B: Prolactin monitoring is not a pegvisomant requirement.) (D: Gallbladder sludge and stones are SRL side effects; pegvisomant causes reversible liver enzyme elevation.) (E: The OGTT confirms the diagnosis; it does not monitor pegvisomant.) Source: Ch 0392, GH Receptor Antagonist"
+  },
+  {
+   "q": "A 39-year-old woman is started on octreotide LAR for acromegaly. Months later she has right upper quadrant ultrasound for unrelated pain. Which finding is a recognized effect of her treatment?",
+   "options": [
+    "Hepatic adenoma",
+    "Portal vein thrombosis",
+    "Pancreatic pseudocyst",
+    "Gallbladder sludge or cholesterol gallstones",
+    "Hepatic steatosis from fat malabsorption"
+   ],
+   "answer": 3,
+   "explain": "SRLs attenuate gallbladder contractility; up to 30% develop echogenic sludge or asymptomatic cholesterol gallstones. (A: Hepatic adenoma is not an SRL effect in the chapter.) (B: Portal vein thrombosis is not described with SRLs.) (C: Pancreatic pseudocyst is not described with SRLs.) (E: SRLs can cause fat malabsorption with transient GI symptoms, but the chapter does not link this to steatosis.) Source: Ch 0392, Somatostatin Receptor Ligands — Side Effects"
+  },
+  {
+   "q": "A 52-year-old man has 4 months of rapidly progressive weakness, edema, hyperpigmentation and hypertension. Serum potassium is 2.8 mmol/L, 24-h urinary free cortisol and plasma ACTH are very high, and cortisol does not suppress on high-dose dexamethasone. What is the most likely source?",
+   "options": [
+    "Pituitary corticotrope microadenoma",
+    "Cortisol-producing adrenal adenoma",
+    "Exogenous glucocorticoid use",
+    "Adrenal carcinoma",
+    "Ectopic ACTH from a bronchial carcinoid or small-cell lung cancer"
+   ],
+   "answer": 4,
+   "explain": "Rapid onset, hyperpigmentation, severe myopathy, edema, marked hypokalemia (K+ <3.3 mmol/L in ~70% of ectopic vs <10% of pituitary), very high ACTH and no high-dose dexamethasone suppression point to ectopic ACTH. (A: Pituitary adenomas have slow onset, ACTH that is inappropriately (not very) high, and suppression on high-dose dexamethasone.) (B: Adrenal adenomas suppress ACTH.) (C: Exogenous glucocorticoids are ACTH-independent and suppress ACTH.) (D: Adrenal carcinoma is ACTH-independent, with suppressed ACTH.) Source: Ch 0392, Cushing's Disease — Presentation and Diagnosis"
+  },
+  {
+   "q": "A 35-year-old woman has ACTH-dependent Cushing's syndrome. Pituitary MRI with gadolinium shows no adenoma. Which test best confirms a pituitary source?",
+   "options": [
+    "Bilateral inferior petrosal sinus ACTH sampling before and after CRH",
+    "Repeat MRI without contrast",
+    "Late-night salivary cortisol",
+    "Basal plasma ACTH level",
+    "1-mg overnight dexamethasone suppression test"
+   ],
+   "answer": 0,
+   "explain": "MRI is insufficiently sensitive for tiny ACTH adenomas; bilateral inferior petrosal sinus sampling with CRH (central:peripheral >2 basal, >3 after CRH) confirms a pituitary source with >95% sensitivity. (B: Gadolinium-enhanced MRI is already the most sensitive pituitary MRI.) (C: Late-night salivary cortisol screens for hypercortisolism; it does not localize ACTH.) (D: Basal ACTH overlaps too much between pituitary and ectopic sources.) (E: The 1-mg overnight test screens for hypercortisolism.) Source: Ch 0392, Inferior Petrosal Venous Sampling"
+  },
+  {
+   "q": "A 40-year-old woman with Cushing's disease underwent bilateral adrenalectomy after failed pituitary surgery. Two years later she has darkening skin and headaches, and MRI shows a rapidly enlarging pituitary tumor. What is this condition?",
+   "options": [
+    "Pituitary apoplexy",
+    "Nelson's syndrome",
+    "Recurrent ectopic ACTH secretion",
+    "Adrenal rest tumor",
+    "Secondary adrenal insufficiency"
+   ],
+   "answer": 1,
+   "explain": "Adrenalectomy with residual corticotrope tissue predisposes to Nelson's syndrome: rapid pituitary tumor enlargement and pigmentation from high ACTH. (A: Apoplexy is intrapituitary hemorrhage, not progressive growth with pigmentation after adrenalectomy.) (C: Her source was documented as pituitary, and the enlarging pituitary tumor explains the findings.) (D: Adrenal rest tumors are not discussed; her pituitary is enlarging.) (E: Pigmentation here reflects high ACTH from the tumor; she is on lifelong replacement after adrenalectomy.) Source: Ch 0392, Treatment: Cushing's Disease"
+  },
+  {
+   "q": "A 55-year-old man with a goiter and thyrotoxicosis has an elevated free T4 with a TSH in the upper-normal range. MRI shows a 2-cm pituitary mass and the α subunit is elevated. After surgical debulking leaves residual tumor, which medical therapy normalizes TSH and shrinks the tumor in about half of patients?",
+   "options": [
+    "Cabergoline",
+    "Pegvisomant",
+    "A somatostatin receptor ligand",
+    "Mifepristone",
+    "Radioactive iodine as tumor therapy"
+   ],
+   "answer": 2,
+   "explain": "SRLs normalize TSH and α subunit hypersecretion, shrink the tumor in 50% and improve visual fields in 75% of TSH-secreting adenomas. (A: Dopamine agonists are only occasionally used for TSH-secreting tumors.) (B: Pegvisomant blocks GH action and is used for acromegaly.) (D: Mifepristone is a glucocorticoid receptor antagonist for Cushing's disease.) (E: Thyroid ablation lowers thyroid hormone levels but does not treat the pituitary tumor.) Source: Ch 0392, Treatment: TSH-Secreting Adenomas"
+  },
+  {
+   "q": "A 17-year-old boy has headache, vomiting, papilledema and short stature. CT shows a calcified, cystic suprasellar mass. Which feature is most expected with this lesion?",
+   "options": [
+    "Origin from the posterior pituitary with metastatic spread",
+    "Bony hyperostosis of the sella",
+    "Normal anterior pituitary function in most patients",
+    "Hypopituitarism in about 90% of patients",
+    "Excellent cure rate with surgery alone"
+   ],
+   "answer": 3,
+   "explain": "Craniopharyngiomas (calcified, cystic, suprasellar, most presenting before age 20 with raised intracranial pressure) cause hypopituitarism in ~90%. (A: Craniopharyngiomas arise from Rathke's pouch near the stalk; posterior pituitary deposits are typical of metastases.) (B: Bony hyperostosis suggests meningioma.) (C: Hypopituitarism is nearly universal, and most need lifelong replacement.) (E: Surgery alone cures fewer than half; ~75% recur without radiotherapy.) Source: Ch 0392, Craniopharyngiomas"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0393-disorders-of-the-neurohypophysis",
+ "name": "Disorders of the Neurohypophysis (Harrison Ch 393)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 393: Disorders of the Neurohypophysis.",
+ "chapter": "Endocrinology",
+ "flashcards": [
+  {
+   "front": "Where are the cell bodies of posterior pituitary AVP and oxytocin neurons?",
+   "back": "Paraventricular and supraoptic nuclei of the hypothalamus"
+  },
+  {
+   "front": "Main physiologic regulator of AVP secretion?",
+   "back": "Effective plasma osmolality (sodium and its anions) sensed by anteromedial hypothalamic osmoreceptors; insensitive to urea and glucose"
+  },
+  {
+   "front": "AVP osmotic set point and range to maximum antidiuresis?",
+   "back": "~275 mosmol/L (Na ~135 meq/L); levels only 2–4% higher give maximum antidiuresis"
+  },
+  {
+   "front": "Nonosmotic stimuli of AVP release?",
+   "back": "Fall in BP or volume loss >10–20%; nausea (50- to 100-fold rise, potent); acute hypoglycemia; glucocorticoid deficiency; smoking"
+  },
+  {
+   "front": "Does pain or stress raise AVP?",
+   "back": "No — only if it causes a vasovagal reaction with nausea and hypotension"
+  },
+  {
+   "front": "Mechanism of AVP antidiuresis?",
+   "back": "V2 receptor on principal cells → cAMP → aquaporin-2 inserted in apical membrane → water reabsorbed down medullary gradient"
+  },
+  {
+   "front": "Why can primary polydipsia mimic a renal concentrating defect?",
+   "back": "Low basal AVP stimulation washes out medullary hypertonicity, blunting the rise in urine osmolality after AVP"
+  },
+  {
+   "front": "Effect of pregnancy on AVP?",
+   "back": "Placental vasopressinase raises AVP clearance 3- to 4-fold → gestational AVP deficiency; remits weeks after delivery; DDAVP resists it"
+  },
+  {
+   "front": "Thirst vs AVP osmotic set point?",
+   "back": "Thirst osmostat set ~3% higher than AVP's — thirst comes after antidiuresis is maximal"
+  },
+  {
+   "front": "Main actions of oxytocin?",
+   "back": "Milk letdown with suckling; may facilitate labor; central role in attachment, bonding, empathy; little antidiuretic effect"
+  },
+  {
+   "front": "Definition of polyuria in diabetes insipidus workup?",
+   "back": "24-h urine >40–50 mL/kg (and/or >3 L/d) on unrestricted intake, after excluding glucosuria"
+  },
+  {
+   "front": "Is hypernatremia typical of AVP deficiency?",
+   "back": "No — uncommon unless thirst or access to water is also impaired"
+  },
+  {
+   "front": "New names for central and nephrogenic DI?",
+   "back": "AVP deficiency (central) and AVP resistance (nephrogenic)"
+  },
+  {
+   "front": "Most common genetic form of AVP deficiency?",
+   "back": "Autosomal dominant mutation in one allele of the AVP–neurophysin II gene"
+  },
+  {
+   "front": "Acquired causes of AVP deficiency?",
+   "back": "Trauma/surgery, craniopharyngioma, germinoma, metastases, ACoA aneurysm, histiocytosis, sarcoidosis, meningitis/TB, lymphocytic or IgG4 hypophysitis; often idiopathic"
+  },
+  {
+   "front": "Acquired causes of AVP resistance?",
+   "back": "Lithium, demeclocycline, cisplatin; hypercalcemia, hypokalemia; sarcoid, amyloid, myeloma; sickle cell; polycystic kidney disease, urethral obstruction"
+  },
+  {
+   "front": "Hereditary AVP resistance genes?",
+   "back": "X-linked AVPR2; autosomal recessive or dominant AQP2"
+  },
+  {
+   "front": "Wolfram syndrome gene in hereditary AVP deficiency?",
+   "back": "WFS1 (autosomal recessive type c)"
+  },
+  {
+   "front": "Who gets primary polydipsia?",
+   "back": "Psychiatric patients (especially chronic schizophrenia), compulsive drinkers, health enthusiasts; dipsogenic form = low thirst threshold"
+  },
+  {
+   "front": "Polyuria with low serum sodium (<135) suggests?",
+   "back": "Primary polydipsia"
+  },
+  {
+   "front": "Polyuria with high serum sodium — next step?",
+   "back": "Desmopressin test (2 μg SC, in hospital) with repeat urine osmolality: rise = AVP deficiency; no rise = AVP resistance"
+  },
+  {
+   "front": "Accuracy of the indirect water deprivation test?",
+   "back": "~70% overall, only 41% for primary polydipsia"
+  },
+  {
+   "front": "What is copeptin and why use it?",
+   "back": "C-terminal fragment of the AVP prohormone; stable ex vivo surrogate for AVP (AVP assays are impractical)"
+  },
+  {
+   "front": "Baseline copeptin >21.4 pmol/L without water deprivation?",
+   "back": "AVP resistance (nephrogenic)"
+  },
+  {
+   "front": "Hypertonic saline–stimulated copeptin interpretation (Fig. 393-4)?",
+   "back": "At Na ≥150 mmol/L: >4.9 pmol/L = primary polydipsia; <4.9 = AVP deficiency (~96.5% accuracy); needs close Na monitoring"
+  },
+  {
+   "front": "Imaging after diagnosing AVP deficiency?",
+   "back": "MRI of sella/suprasellar region; posterior pituitary bright spot often absent, but neither its absence nor presence is diagnostic"
+  },
+  {
+   "front": "Treatment of AVP deficiency?",
+   "back": "Desmopressin (DDAVP), a selective V2 agonist: SC/IV, nasal or oral; adult oral 100–400 μg bid–tid"
+  },
+  {
+   "front": "Most common complication of desmopressin and its prevention?",
+   "back": "Hyponatremia (<130 in 15%); 'desmopressin escape' — periodically delaying a dose to allow aquaresis"
+  },
+  {
+   "front": "Treatment of primary polydipsia?",
+   "back": "Graded fluid reduction; relieve mouth dryness (ice chips, hard candy); GLP-1 analogues show promise"
+  },
+  {
+   "front": "Treatment of AVP resistance?",
+   "back": "Thiazide and/or amiloride + low-sodium diet ± NSAIDs (nephrotoxic — monitor); stop offending drug"
+  },
+  {
+   "front": "Persistent lithium-induced AVP resistance — treatment and caution?",
+   "back": "Hydrochlorothiazide + amiloride; thiazide volume contraction lowers lithium excretion → lithium toxicity"
+  },
+  {
+   "front": "Adipsic hypernatremia — typical association?",
+   "back": "Coexists most often with AVP deficiency (adipsic DI) from anterior hypothalamic osmoreceptor damage"
+  },
+  {
+   "front": "Causes of hypodipsia/adipsia?",
+   "back": "Midline brain malformations, tumors and their surgery, ACoA aneurysms, head trauma, sarcoid, histiocytosis, AIDS, CMV; anti–subfornical organ antibodies"
+  },
+  {
+   "front": "Clinical features of adipsic hypernatremia?",
+   "back": "Recurrent hypertonic dehydration with hypovolemia, hypokalemia, rhabdomyolysis, hyperglycemia, thromboembolism, renal failure, obtundation"
+  },
+  {
+   "front": "Virtually diagnostic finding in adipsic hypernatremia?",
+   "back": "Denial of thirst and failure to drink when conscious, unrestrained and hypernatremic"
+  },
+  {
+   "front": "Acute management of hypodipsic hypernatremia?",
+   "back": "Oral water, or 0.45% saline or 5% dextrose; replace free water deficit + ongoing losses over 24–48 h; watch for rhabdomyolysis/renal failure"
+  },
+  {
+   "front": "Long-term plan for adipsic AVP deficiency?",
+   "back": "DDAVP; record eunatremic weight; 1.5–2 L/day; weigh daily and replace deficit; more fluid in heat; regular sodium checks"
+  },
+  {
+   "front": "Hallmark of SIAD and why no edema?",
+   "back": "Hypoosmolality; water retention triggers natriuresis so extracellular expansion is minimal"
+  },
+  {
+   "front": "Consequences of chronic mild hyponatremia?",
+   "back": "More falls and fractures, neurocognitive and neuromuscular symptoms, higher morbidity and mortality"
+  },
+  {
+   "front": "First step to exclude non-hypotonic hyponatremia?",
+   "back": "Serum osmolality — pseudohyponatremia (lipids, protein) or translocational (glucose, mannitol)"
+  },
+  {
+   "front": "Urine osmolality in primary polydipsia vs SIAD?",
+   "back": "Primary polydipsia: usually <100–200 mosm/L; SIAD: inappropriately concentrated"
+  },
+  {
+   "front": "Urine sodium <30 mmol/L in hyponatremia means?",
+   "back": "Low effective arterial blood volume (hypo- or hypervolemic); SIAD has ongoing renal sodium loss"
+  },
+  {
+   "front": "What must be excluded before diagnosing SIAD in euvolemic hyponatremia?",
+   "back": "Secondary adrenal insufficiency"
+  },
+  {
+   "front": "Role of AVP/copeptin in diagnosing SIAD?",
+   "back": "None — no diagnostic value"
+  },
+  {
+   "front": "SIAD with severe neurologic symptoms — treatment?",
+   "back": "100 mL 3% saline over ~15 min, repeat if needed, target initial Na rise 4–6 mmol"
+  },
+  {
+   "front": "First-line treatment of chronic SIAD and when it fails?",
+   "back": "Fluid restriction 500–1000 mL/d (all liquids); often fails if urine osmolality >500 mosm/L"
+  },
+  {
+   "front": "Second-line treatments for SIAD?",
+   "back": "Urea (30–60 g) or tolvaptan (V2 antagonist; low dose 7.5 mg to avoid overly rapid correction; liver risk at high doses)"
+  },
+  {
+   "front": "Demeclocycline in SIAD?",
+   "back": "Induces renal AVP resistance; unpredictable; GI upset, nephrotoxicity, photosensitive rash; not recommended by European guidelines"
+  },
+  {
+   "front": "Newer agent shown to raise sodium in SIAD?",
+   "back": "SGLT-2 inhibitors (glycosuria → osmotic water diuresis)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 34-year-old man has had polyuria and thirst for 3 months. His 24-h urine on unrestricted intake is 4.5 L (60 mL/kg) with no glucosuria. Serum sodium is 149 mmol/L. Which is the most appropriate next step to distinguish the cause?",
+   "options": [
+    "Desmopressin test with repeat urine osmolality",
+    "Water deprivation test",
+    "Fluid restriction to 1 L/d",
+    "Hypertonic saline infusion with copeptin",
+    "MRI of the sella before any further testing"
+   ],
+   "answer": 0,
+   "explain": "With polyuria and a high serum sodium, AVP deficiency or resistance is likely. A desmopressin test (2 μg SC, in hospital) with repeat urine osmolality determines which one. (B: The indirect water deprivation test has only ~70% accuracy and is not needed when sodium is already high.) (C: Fluid restriction treats primary polydipsia or SIAD and is unsafe with hypernatremic polyuria.) (D: Hypertonic saline copeptin testing separates AVP deficiency from primary polydipsia when sodium is normal.) (E: MRI is done once AVP deficiency has been diagnosed, to find the cause.) Source: Ch 0393, Diabetes Insipidus — Differential Diagnosis"
+  },
+  {
+   "q": "A 41-year-old woman with polyuria (24-h urine 5 L) has a serum sodium of 132 mmol/L and no glucosuria. She drinks several liters of water daily \"for her brain health.\" What is the most likely diagnosis?",
+   "options": [
+    "AVP deficiency",
+    "AVP resistance",
+    "Primary polydipsia",
+    "Gestational AVP deficiency",
+    "Syndrome of inappropriate antidiuresis"
+   ],
+   "answer": 2,
+   "explain": "Polyuria with sodium below the reference range (<135 mmol/L) suggests primary polydipsia, since these patients can drink themselves into hyponatremia. Health enthusiasts are an increasingly common group. (A: AVP deficiency raises plasma osmolality and sodium rather than lowering them.) (B: AVP resistance also raises plasma sodium.) (D: Gestational AVP deficiency occurs in pregnancy.) (E: SIAD is not a polyuric state; it impairs water excretion.) Source: Ch 0393, Diabetes Insipidus — Etiology; Differential Diagnosis"
+  },
+  {
+   "q": "A 52-year-old man with bipolar disorder on long-term lithium has polyuria. Baseline plasma copeptin, measured without prior water deprivation, is 35 pmol/L. What is the most likely diagnosis?",
+   "options": [
+    "AVP deficiency",
+    "AVP resistance",
+    "Primary polydipsia",
+    "Adipsic AVP deficiency",
+    "Syndrome of inappropriate antidiuresis"
+   ],
+   "answer": 1,
+   "explain": "A high baseline copeptin (>21.4 pmol/L) without prior water deprivation unequivocally identifies AVP resistance. Lithium is the most common drug cause. (A: AVP deficiency has low AVP and copeptin.) (C: Primary polydipsia suppresses AVP, so baseline copeptin is not high.) (D: Adipsic AVP deficiency is an AVP-deficient state.) (E: SIAD causes hyponatremia, not polyuria, and copeptin has no diagnostic value in it.) Source: Ch 0393, Diabetes Insipidus — Differential Diagnosis"
+  },
+  {
+   "q": "A 29-year-old woman with polyuria and normal serum sodium undergoes a hypertonic saline infusion. When plasma sodium reaches 151 mmol/L, stimulated copeptin is 2.1 pmol/L. Per the chapter's algorithm, what is the diagnosis?",
+   "options": [
+    "Primary polydipsia",
+    "AVP resistance",
+    "Normal physiology",
+    "AVP deficiency",
+    "Gestational AVP deficiency"
+   ],
+   "answer": 3,
+   "explain": "In the Fig. 393-4 algorithm, stimulated copeptin <4.9 pmol/L at a sodium above 150 mmol/L indicates AVP deficiency. Patients with primary polydipsia mount a normal AVP rise (>4.9). (A: Primary polydipsia gives a normal stimulated rise, above 4.9 pmol/L.) (B: AVP resistance is identified by a high baseline copeptin (>21.4 pmol/L).) (C: A normal response to hypernatremia is a steep rise in AVP.) (E: Gestational AVP deficiency is a pregnancy disorder of increased AVP breakdown.) Source: Ch 0393, Diabetes Insipidus — Differential Diagnosis (Fig. 393-4)"
+  },
+  {
+   "q": "A 31-year-old woman in her third trimester develops new polyuria and thirst. She has no prior history of polyuria. What mechanism explains this condition?",
+   "options": [
+    "Autoimmune infundibuloneurohypophysitis",
+    "Reduced renal V2 receptor expression",
+    "Downward resetting of the thirst threshold",
+    "Hypercalcemia-induced renal resistance",
+    "Placental vasopressinase degrading circulating AVP"
+   ],
+   "answer": 4,
+   "explain": "Gestational AVP deficiency results from an N-terminal aminopeptidase (vasopressinase) made by the placenta. It usually remits several weeks after delivery. (A: Lymphocytic infundibuloneurohypophysitis is an acquired cause of AVP deficiency unrelated to pregnancy.) (B: Reduced renal response to AVP defines AVP resistance (e.g., AVPR2 mutations).) (C: A downward-reset thirst threshold defines dipsogenic primary polydipsia.) (D: Hypercalcemia causes AVP resistance, not gestational AVP deficiency.) Source: Ch 0393, Diabetes Insipidus — Etiology"
+  },
+  {
+   "q": "A 45-year-old man with AVP deficiency after craniopharyngioma surgery is maintained on desmopressin. What is the most common complication of this therapy?",
+   "options": [
+    "Hyponatremia",
+    "Hypernatremia",
+    "Hypokalemia",
+    "Hepatotoxicity",
+    "Photosensitive rash"
+   ],
+   "answer": 0,
+   "explain": "Hyponatremia is the most common complication of desmopressin: mild in about a quarter, and <130 mmol/L in 15%. Desmopressin escape lowers the risk. (B: Desmopressin causes water retention, which lowers sodium.) (C: Hypokalemia is a cause of AVP resistance, not a desmopressin effect.) (D: Liver derangement is a concern with sustained high-dose tolvaptan.) (E: Photosensitive rash is a side effect of demeclocycline.) Source: Ch 0393, Diabetes Insipidus — Treatment"
+  },
+  {
+   "q": "A 58-year-old woman with lithium-induced AVP resistance persists with polyuria after lithium cannot be stopped. She is started on hydrochlorothiazide and amiloride. What specific risk must be monitored?",
+   "options": [
+    "Hypercalcemia from amiloride",
+    "Rapid correction of hyponatremia",
+    "Lithium toxicity from reduced lithium excretion",
+    "Liver function derangement",
+    "Hypoglycemia"
+   ],
+   "answer": 2,
+   "explain": "Plasma volume contraction from thiazides can decrease lithium excretion and predispose to lithium toxicity. (A: The chapter lists hypercalcemia as a cause of AVP resistance, not as an amiloride effect.) (B: Rapid sodium correction is the concern with tolvaptan in SIAD.) (D: Liver injury is linked to high-dose tolvaptan.) (E: Hypoglycemia is a stimulus of AVP release, not a thiazide risk.) Source: Ch 0393, Diabetes Insipidus — Treatment"
+  },
+  {
+   "q": "A 38-year-old man had surgical clipping of an anterior communicating artery aneurysm. Months later he is found confused with a serum sodium of 162 mmol/L. When awake and unrestrained, he denies thirst and does not drink spontaneously. What is the most likely diagnosis?",
+   "options": [
+    "Primary polydipsia",
+    "Adipsic (hypodipsic) hypernatremia",
+    "Syndrome of inappropriate antidiuresis",
+    "Gestational AVP deficiency",
+    "AVP resistance from hypokalemia"
+   ],
+   "answer": 1,
+   "explain": "ACoA aneurysms are a cause of hypodipsia/adipsia. Denial of thirst and failure to drink when conscious, unrestrained and hypernatremic are virtually diagnostic. (A: Primary polydipsia causes excessive drinking and low-normal sodium.) (C: SIAD causes hyponatremia.) (D: Gestational AVP deficiency occurs in pregnancy.) (E: AVP resistance alone rarely causes hypernatremia when thirst is intact.) Source: Ch 0393, Hypodipsic/Adipsic Hypernatremia"
+  },
+  {
+   "q": "A patient with adipsic AVP deficiency has been rehydrated and is ready for discharge. Which long-term strategy does the chapter recommend for regulating fluid intake?",
+   "options": [
+    "Drink only when thirsty",
+    "Fluid restriction to 500 mL/d",
+    "Tolvaptan 7.5 mg daily",
+    "Weigh daily and replace any deficit below the recorded eunatremic weight",
+    "Stop desmopressin to allow a free water diuresis"
+   ],
+   "answer": 3,
+   "explain": "Table 393-2 advises recording the eunatremic weight, weighing daily, and replacing an equivalent volume of fluid when weight falls below it, plus a baseline 1.5–2 L/day and regular sodium checks. (A: These patients lack thirst, so thirst cannot guide intake.) (B: Fluid restriction is SIAD treatment and would worsen hypernatremia.) (C: Tolvaptan is a second-line SIAD treatment.) (E: Table 393-2 begins with replacing AVP with DDAVP.) Source: Ch 0393, Hypodipsic/Adipsic Hypernatremia — Treatment (Table 393-2)"
+  },
+  {
+   "q": "A 70-year-old woman with small cell lung cancer becomes acutely confused and has a seizure. Serum sodium is 116 mmol/L, and she appears euvolemic. What is the most appropriate immediate treatment?",
+   "options": [
+    "100-mL bolus of 3% saline over about 15 minutes",
+    "Fluid restriction to 500–1000 mL/d",
+    "Oral urea 30 g",
+    "Tolvaptan 7.5 mg orally",
+    "Demeclocycline"
+   ],
+   "answer": 0,
+   "explain": "Severe neurologic symptoms call for urgent hypertonic saline: a 100-mL bolus of 3% NaCl over ~15 min, repeated as needed, aiming for an initial rise of 4–6 mmol. (B: Fluid restriction is first-line for chronic hyponatremia.) (C: Urea is a second-line chronic treatment.) (D: Tolvaptan is a second-line chronic treatment.) (E: Demeclocycline is an unpredictable alternative for chronic SIAD.) Source: Ch 0393, Treatment: Syndrome of Inappropriate Antidiuresis"
+  },
+  {
+   "q": "A 63-year-old man has chronic asymptomatic hyponatremia (sodium 128 mmol/L) from SIAD. Fluid restriction has failed, and his urine osmolality is 620 mosm/L. Which is a recommended second-line treatment?",
+   "options": [
+    "Oral sodium chloride tablets",
+    "Loop diuretic",
+    "Urea",
+    "Demeclocycline per European guidelines",
+    "Hypertonic saline infusion"
+   ],
+   "answer": 2,
+   "explain": "When fluid restriction is inadequate (often when urine osmolality is >500 mosm/L), second-line treatments are urea (30–60 g) or tolvaptan. (A: Oral sodium chloride tablets have questionable efficacy.) (B: Loop diuretics have questionable efficacy.) (D: European guidelines do not recommend demeclocycline because of side effects.) (E: Hypertonic saline is reserved for severe neurologic symptoms.) Source: Ch 0393, Treatment: Syndrome of Inappropriate Antidiuresis"
+  },
+  {
+   "q": "A 55-year-old woman has euvolemic hypotonic hyponatremia (serum sodium 127 mmol/L, serum osmolality 262 mosm/kg). Urine osmolality is 410 mosm/L and urine sodium 48 mmol/L. Before diagnosing SIAD, which condition must be excluded?",
+   "options": [
+    "Primary adrenal insufficiency causing hypervolemia",
+    "Secondary adrenal insufficiency",
+    "Hypothyroidism as the established main cause",
+    "Elevated plasma copeptin",
+    "Pseudohyponatremia from low lipids"
+   ],
+   "answer": 1,
+   "explain": "In euvolemic hyponatremia, secondary adrenal insufficiency should be excluded before SIAD is diagnosed. (A: Primary adrenal insufficiency is listed as a cause of hypovolemic hyponatremia.) (C: Evidence that hypothyroidism is a significant cause of hyponatremia is limited.) (D: Plasma AVP or copeptin has no diagnostic value in SIAD.) (E: Pseudohyponatremia is due to raised, not low, lipids or protein; the low serum osmolality here already shows hypotonicity.) Source: Ch 0393, Inappropriate Antidiuresis — Differential Diagnosis"
+  },
+  {
+   "q": "A 46-year-old man has a serum sodium of 125 mmol/L. Serum osmolality is 300 mosm/kg, and his plasma glucose is markedly elevated. What is the mechanism of his hyponatremia?",
+   "options": [
+    "Syndrome of inappropriate antidiuresis",
+    "Primary polydipsia",
+    "AVP resistance",
+    "Translocational hyponatremia",
+    "Hypovolemic sodium loss"
+   ],
+   "answer": 3,
+   "explain": "Serum osmolality excludes non-hypotonic hyponatremia. Raised glucose causes translocational hyponatremia with a normal or high serum osmolality. (A: SIAD is defined by hypoosmolality.) (B: Primary polydipsia causes hypotonic hyponatremia.) (C: AVP resistance causes polyuria with a tendency to raise sodium.) (E: Hypovolemic sodium loss causes hypotonic hyponatremia.) Source: Ch 0393, Inappropriate Antidiuresis — Differential Diagnosis"
+  },
+  {
+   "q": "A 50-year-old woman is evaluated for hyponatremia (sodium 129 mmol/L). Her urine osmolality is 90 mosm/L. Which diagnosis does this finding favor?",
+   "options": [
+    "Syndrome of inappropriate antidiuresis",
+    "Hypovolemia from diarrhea",
+    "Secondary adrenal insufficiency",
+    "Hypervolemia from cirrhosis",
+    "Primary polydipsia"
+   ],
+   "answer": 4,
+   "explain": "Urine osmolality distinguishes SIAD from primary polydipsia, in which urine osmolality is usually <100–200 mosm/L. (A: In SIAD the urine is inappropriately concentrated because AVP is elevated.) (B: Hypovolemia is identified by low urine sodium (<30 mmol/L), with AVP release driven by volume loss.) (C: Secondary adrenal insufficiency is a euvolemic mimic of SIAD.) (D: Cirrhosis causes hypervolemic hyponatremia with low urine sodium.) Source: Ch 0393, Inappropriate Antidiuresis — Differential Diagnosis"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0394-thyroid-gland-physiology-and-testing",
+ "name": "Thyroid Gland Physiology and Testing (Harrison Ch 394)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 394: Thyroid Gland Physiology and Testing.",
+ "chapter": "Endocrinology",
+ "flashcards": [
+  {
+   "front": "Nerve at risk in thyroid surgery and the consequence?",
+   "back": "Recurrent laryngeal nerve (along the lateral borders) — vocal cord paralysis"
+  },
+  {
+   "front": "Embryologic origin of a midline neck mass that rises with tongue protrusion?",
+   "back": "Thyroglossal duct cyst (thyroid migrates from the pharyngeal floor along the thyroglossal duct; also explains lingual thyroid)"
+  },
+  {
+   "front": "Clinical importance of thyroid C cells?",
+   "back": "Origin of medullary thyroid cancer; they make calcitonin, which has minimal role in human calcium homeostasis"
+  },
+  {
+   "front": "Incidence of congenital hypothyroidism and why screen?",
+   "back": "~1 in 4000 newborns; early replacement prevents severe developmental abnormalities"
+  },
+  {
+   "front": "Single most useful marker of thyroid hormone action?",
+   "back": "Serum TSH (a single measurement suffices; half-life ~50 min)"
+  },
+  {
+   "front": "Dominant regulator of TSH production?",
+   "back": "Thyroid hormone itself (negative feedback mainly via TRβ2); dopamine, glucocorticoids, somatostatin suppress TSH only at pharmacologic doses"
+  },
+  {
+   "front": "Normal vs Graves' 24-h radioiodine uptake?",
+   "back": "Normal 10–25% (iodine-replete); Graves' 70–90%"
+  },
+  {
+   "front": "Transporter mediating thyroid iodide uptake, and why it matters clinically?",
+   "back": "NIS (basolateral); selective expression allows isotope scanning, radioiodine therapy of hyperthyroidism and ablation of thyroid cancer"
+  },
+  {
+   "front": "Pendred syndrome?",
+   "back": "Pendrin mutation — defective iodine organification, goiter and sensorineural deafness"
+  },
+  {
+   "front": "Cretinism?",
+   "back": "Intellectual disability and growth retardation in untreated children in iodine-deficient regions; worsened by maternal deficiency"
+  },
+  {
+   "front": "Effect of iodine excess (supplements, kelp, shellfish)?",
+   "back": "Increased incidence of autoimmune thyroid disease"
+  },
+  {
+   "front": "ATA iodine recommendation in pregnancy and breastfeeding?",
+   "back": "Prenatal multivitamin with 150 μg iodine/day (RDA 220 μg pregnant, 290 μg breastfeeding)"
+  },
+  {
+   "front": "Most common cause of inherited hormone synthesis defects, and their phenotype?",
+   "back": "Recessive TPO or Tg mutations — congenital hypothyroidism with high TSH and a large goiter"
+  },
+  {
+   "front": "TSH receptor gain-of-function mutations cause?",
+   "back": "Germline: sporadic/familial hyperthyroidism with goiter; somatic: autonomously functioning nodules"
+  },
+  {
+   "front": "Wolff-Chaikoff effect?",
+   "back": "Excess iodide transiently inhibits organification; normal glands escape, but inhibition may persist in autoimmune thyroid disease"
+  },
+  {
+   "front": "Thyroid effect of acromegaly?",
+   "back": "↑GH/IGF-1 → goiter and multinodular goiter"
+  },
+  {
+   "front": "Five pregnancy factors altering thyroid function?",
+   "back": "hCG stimulates TSH-R; estrogen ↑TBG; immune changes; placental type III deiodinase; ↑urinary iodide loss"
+  },
+  {
+   "front": "TSH in first trimester of pregnancy?",
+   "back": "Falls reciprocally with the hCG rise (hCG weakly stimulates the TSH-R)"
+  },
+  {
+   "front": "Management of transient gestational hyperthyroidism with hyperemesis gravidarum?",
+   "back": "Parenteral fluids; antithyroid drugs NOT indicated unless Graves' is suspected"
+  },
+  {
+   "front": "Total and free T4 in pregnancy?",
+   "back": "Total T4/T3 ~1.5× higher; free T4 falls, often below nonpregnant range by third trimester — use trimester-specific ranges"
+  },
+  {
+   "front": "Universal thyroid screening in pregnancy?",
+   "back": "Not shown to benefit; targeted TSH testing (family/autoimmune history, type 1 DM, infertility, preterm delivery or miscarriage, symptoms, age >30)"
+  },
+  {
+   "front": "Levothyroxine dose change in pregnancy?",
+   "back": "Requirement increases by up to 45%"
+  },
+  {
+   "front": "Main carrier of thyroid hormone and fraction bound?",
+   "back": "TBG (~80% of bound hormone); ~99.98% of T4 and 99.7% of T3 are protein-bound"
+  },
+  {
+   "front": "Half-lives of T4 and T3; relative potency?",
+   "back": "T4 7 days, T3 2 days; T3 is the more potent hormone (binds receptor 10–15× more avidly)"
+  },
+  {
+   "front": "X-linked TBG deficiency labs and management?",
+   "back": "Very low total T4/T3, normal free hormone and TSH, euthyroid — do NOT treat to normalize total T4"
+  },
+  {
+   "front": "Why does estrogen (pregnancy, OCPs) raise total T4?",
+   "back": "↑TBG → ↑total T4/T3 with normal free levels; hypothyroid women need more L-thyroxine"
+  },
+  {
+   "front": "Familial dysalbuminemic hyperthyroxinemia (FDH)?",
+   "back": "AD albumin mutation (usually R218H) → ↑total T4, normal free T4, normal (not suppressed) TSH; euthyroid"
+  },
+  {
+   "front": "Things that impair T4→T3 conversion?",
+   "back": "Fasting, systemic illness/trauma, oral contrast, propylthiouracil, propranolol, amiodarone, glucocorticoids"
+  },
+  {
+   "front": "Source of reverse T3 in sick euthyroid syndrome?",
+   "back": "Type III deiodinase (activated in muscle and liver, especially with hypoperfusion)"
+  },
+  {
+   "front": "Consumptive hypothyroidism?",
+   "back": "Massive hemangiomas or tumors expressing type III deiodinase inactivate T4/T3"
+  },
+  {
+   "front": "MCT8 mutation?",
+   "back": "X-linked psychomotor retardation with low T4, high T3 and high TSH"
+  },
+  {
+   "front": "Resistance to thyroid hormone (TRβ) — labs and genetics?",
+   "back": "↑free T4/T3 with normal or ↑TSH; autosomal dominant (dominant negative); TRβ sequencing confirms"
+  },
+  {
+   "front": "Clinical features and treatment of TRβ RTH?",
+   "back": "Goiter, ADD, mild IQ reduction, delayed bone age, tachycardia; usually no treatment — avoid treating as hyperthyroidism"
+  },
+  {
+   "front": "Main differential of ↑free T4 with nonsuppressed TSH?",
+   "back": "Resistance to thyroid hormone vs TSH-secreting pituitary adenoma (and FDH/binding disorders)"
+  },
+  {
+   "front": "RTH from TRα mutation?",
+   "back": "Congenital-hypothyroid features (growth retardation, skeletal dysplasia, constipation); normal TSH, low/normal T4, normal/high T3"
+  },
+  {
+   "front": "Pemberton's sign?",
+   "back": "Neck vein distention and breathing difficulty on raising the arms — large retrosternal goiter"
+  },
+  {
+   "front": "Thyroid bruit or thrill means?",
+   "back": "Increased vascularity, as in hyperthyroidism"
+  },
+  {
+   "front": "Is thyroid ultrasound indicated with a normal thyroid exam?",
+   "back": "No"
+  },
+  {
+   "front": "Initial test for thyroid function and what a normal result means?",
+   "back": "TSH; normal TSH excludes a primary thyroid disorder (rare exceptions)"
+  },
+  {
+   "front": "Biotin and thyroid tests?",
+   "back": "High-dose biotin → falsely low TSH and falsely high T4/T3; stop ≥2 days before testing"
+  },
+  {
+   "front": "Suppressed TSH with normal free T4 — next test?",
+   "back": "Free T3 (T3 toxicosis in 2–5% of thyrotoxic patients)"
+  },
+  {
+   "front": "Drugs/conditions altering binding proteins (euthyroid)?",
+   "back": "↑TBG: estrogens, tamoxifen/SERMs, liver inflammation; ↓: androgens, nephrotic syndrome; interfere: phenytoin, carbamazepine, salicylates, NSAIDs"
+  },
+  {
+   "front": "Causes of TSH 0.01–0.1 without thyrotoxicosis?",
+   "back": "First-trimester pregnancy, recently treated hyperthyroidism (TSH suppressed for months), high-dose glucocorticoids or dopamine"
+  },
+  {
+   "front": "Thyroid testing in suspected pituitary/hypothalamic disease?",
+   "back": "Do not rely on TSH alone — central hypothyroidism has low to inappropriately normal TSH with low T4"
+  },
+  {
+   "front": "TPO antibodies: who has them?",
+   "back": "Almost all autoimmune hypothyroidism, up to 80% of Graves'; 5–15% of euthyroid women (↑ risk of later dysfunction)"
+  },
+  {
+   "front": "Uses of TRAb in Graves'?",
+   "back": "Remission more likely if it disappears after antithyroid drugs; >3× ULN in last trimester predicts fetal/neonatal thyrotoxicosis"
+  },
+  {
+   "front": "Serum thyroglobulin: factitious thyrotoxicosis and cancer follow-up?",
+   "back": "Low in thyrotoxicosis factitia (↑ in all other causes); after thyroidectomy + ablation should be <0.2 ng/mL — measurable = residual or recurrence"
+  },
+  {
+   "front": "Radioiodine scan patterns: Graves', toxic adenoma, thyroiditis/factitia?",
+   "back": "Graves': homogeneous ↑; toxic adenoma: focal ↑ with suppressed rest; thyroiditis, factitia, iodine load: very low uptake"
+  },
+  {
+   "front": "When is scintigraphy used for a thyroid nodule, and hot nodule management?",
+   "back": "Only if TSH is subnormal; hot nodules are almost never malignant → no FNA (cold ~5–10% malignant)"
+  },
+  {
+   "front": "Ultrasound patterns and cancer risk?",
+   "back": "Hypoechoic solid, irregular borders, punctate echogenic foci >90%; isoechoic solid 5–10%; spongiform or simple cyst <3% (no FNA)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 27-year-old woman who takes an estrogen-containing oral contraceptive has an elevated total T4 on routine testing. She feels well. Her free T4 and TSH are normal. What best explains the finding?",
+   "options": [
+    "Estrogen-induced increase in thyroxine-binding globulin",
+    "Graves' disease",
+    "T3 toxicosis",
+    "Resistance to thyroid hormone",
+    "TSH-secreting pituitary adenoma"
+   ],
+   "answer": 0,
+   "explain": "Estrogen (pregnancy, oral contraceptives) raises TBG, increasing total T4 and T3 while unbound hormone stays normal and the patient is euthyroid. (B: Graves' disease suppresses TSH and raises free hormone.) (C: T3 toxicosis has a suppressed TSH with elevated T3.) (D: RTH elevates unbound thyroid hormone with normal or elevated TSH.) (E: A TSH-secreting adenoma causes inappropriate TSH secretion with elevated thyroid hormone, not an isolated total T4 rise.) Source: Ch 0394, Abnormalities of Thyroid Hormone–Binding Proteins"
+  },
+  {
+   "q": "A 52-year-old man has palpitations and weight loss. His TSH is suppressed (<0.01 mIU/L), but his free T4 is normal. What is the most appropriate next test?",
+   "options": [
+    "TRH stimulation test",
+    "Free T3 level",
+    "Serum cholesterol",
+    "Repeat TSH in 6 months",
+    "Total T4 level"
+   ],
+   "answer": 1,
+   "explain": "2–5% of thyrotoxic patients have only an elevated T3 (T3 toxicosis), so unbound T3 should be measured when TSH is suppressed and free T4 is normal. (A: The TRH stimulation test is obsolete; failure of TSH to rise means the same as a suppressed basal TSH.) (C: End-organ tests such as serum cholesterol are insensitive and not useful.) (D: An abnormal TSH must be followed by thyroid hormone measurement to confirm the diagnosis, not by delay.) (E: Total hormone is affected by binding proteins; unbound assays are preferred.) Source: Ch 0394, Measurement of Thyroid Hormones"
+  },
+  {
+   "q": "A 24-year-old woman at 9 weeks' gestation has severe nausea and vomiting with dehydration. TSH is low and free T4 is mildly elevated. She has no goiter or eye findings, and TRAb is negative. What is the most appropriate management?",
+   "options": [
+    "Start an antithyroid drug",
+    "Start levothyroxine",
+    "Parenteral fluid replacement until the condition resolves",
+    "Interpret her tests with nonpregnant reference ranges and treat as hyperthyroidism",
+    "Measure serum cholesterol to judge her thyroid status"
+   ],
+   "answer": 2,
+   "explain": "hCG-induced transient gestational hyperthyroidism can accompany hyperemesis gravidarum. Antithyroid drugs are not indicated unless Graves' disease is suspected; parenteral fluid replacement usually suffices until it resolves. (A: Antithyroid drugs are not indicated without suspected Graves' disease.) (B: She is hyperthyroid; levothyroxine is for hypothyroidism.) (D: Trimester-specific reference ranges should be used; TSH normally falls in the first trimester.) (E: End-organ tests such as cholesterol are not useful measures of thyroid function.) Source: Ch 0394, Thyroid Function in Pregnancy"
+  },
+  {
+   "q": "A 34-year-old man has a goiter, attention deficit disorder and a resting heart rate of 105/min. Free T4 and free T3 are elevated, and TSH is in the upper normal range. His father has the same laboratory pattern. Pituitary MRI is normal. What is the most likely diagnosis?",
+   "options": [
+    "Graves' disease",
+    "Familial dysalbuminemic hyperthyroxinemia",
+    "X-linked TBG deficiency",
+    "Resistance to thyroid hormone due to a TRβ mutation",
+    "Toxic adenoma"
+   ],
+   "answer": 3,
+   "explain": "RTH (autosomal dominant TRβ mutation) causes elevated unbound thyroid hormone with inappropriately normal or elevated TSH, with goiter, attention deficit disorder and tachycardia; affected relatives share the pattern. (A: Graves' disease suppresses TSH.) (B: FDH raises total T4 but unbound hormone is normal.) (C: X-linked TBG deficiency lowers total hormone, with normal unbound levels.) (E: A toxic adenoma suppresses TSH.) Source: Ch 0394, Thyroid Hormone Resistance"
+  },
+  {
+   "q": "A 40-year-old woman taking a high-dose biotin supplement for hair growth has a low TSH and high free T4 on screening. She has no symptoms or signs of thyrotoxicosis. What is the most appropriate next step?",
+   "options": [
+    "Start an antithyroid drug",
+    "Radioiodine uptake scan",
+    "Thyroid ultrasound",
+    "Measure TPO antibodies",
+    "Stop biotin for at least 2 days and repeat the tests"
+   ],
+   "answer": 4,
+   "explain": "Biotin interferes with biotinylated TSH assays, giving falsely low TSH and falsely high T4 or T3. Patients should stop biotin at least 2 days before testing. (A: The results are likely artifactual; treating mistaken hyperthyroidism is inappropriate.) (B: Isotope scanning is for patients with confirmed thyrotoxicosis or functioning nodules.) (C: Ultrasound evaluates nodules and is not indicated when the thyroid exam is normal.) (D: TPO antibodies detect autoimmunity but do not resolve assay interference.) Source: Ch 0394, Measurement of Thyroid Hormones"
+  },
+  {
+   "q": "A 58-year-old man had transsphenoidal surgery for a pituitary macroadenoma 3 months ago. He now reports fatigue and cold intolerance. His TSH is 1.2 mIU/L (normal). Which test best assesses his thyroid status?",
+   "options": [
+    "Free T4",
+    "Repeat TSH",
+    "TRH stimulation test",
+    "Serum cholesterol",
+    "TPO antibodies"
+   ],
+   "answer": 0,
+   "explain": "Secondary hypothyroidism has a variable (low to high-normal) TSH that is inappropriate for the low T4, so TSH should not be used alone in hypothalamic or pituitary disease; measure free T4. (B: Repeating TSH repeats a test that is unreliable in pituitary disease.) (C: The TRH stimulation test is obsolete.) (D: Serum cholesterol is insensitive and not useful.) (E: TPO antibodies detect autoimmune thyroid disease, not central hypothyroidism.) Source: Ch 0394, Measurement of Thyroid Hormones"
+  },
+  {
+   "q": "A 31-year-old nurse has tremor, weight loss and tachycardia. TSH is suppressed and free T4 is high. The thyroid is not enlarged. Radioiodine uptake is very low, and serum thyroglobulin is low. What is the most likely diagnosis?",
+   "options": [
+    "Subacute thyroiditis",
+    "Thyrotoxicosis factitia",
+    "Graves' disease",
+    "Toxic multinodular goiter",
+    "Toxic adenoma"
+   ],
+   "answer": 1,
+   "explain": "Serum Tg is increased in all thyrotoxicosis except thyrotoxicosis factitia, which also has low radioiodine uptake because exogenous hormone suppresses TSH. (A: Thyroiditis also has low uptake, but Tg is particularly increased from tissue destruction.) (C: Graves' disease shows an enlarged gland with homogeneously increased uptake.) (D: Toxic MNG shows an enlarged gland with multiple areas of increased uptake.) (E: Toxic adenoma shows focal increased uptake.) Source: Ch 0394, Tests to Determine the Etiology of Thyroid Dysfunction; Radioiodine Uptake and Thyroid Scanning"
+  },
+  {
+   "q": "A 49-year-old woman has a 2-cm thyroid nodule on palpation. Her TSH is subnormal. What is the most appropriate next step?",
+   "options": [
+    "Fine-needle aspiration biopsy",
+    "TPO antibodies",
+    "Thyroid scintigraphy",
+    "Serum thyroglobulin",
+    "TRH stimulation test"
+   ],
+   "answer": 2,
+   "explain": "Scintigraphy is not routine for nodules but should be performed when TSH is subnormal, to find functioning nodules. Hot nodules are almost never malignant and do not need FNA. (A: FNA is not indicated for a hot nodule, so function should be defined first.) (B: TPO antibodies detect autoimmune thyroid disease, not nodule function.) (D: The main role of Tg is thyroid cancer follow-up.) (E: The TRH stimulation test is obsolete.) Source: Ch 0394, Radioiodine Uptake and Thyroid Scanning"
+  },
+  {
+   "q": "A 44-year-old woman with a normal TSH has a 1.5-cm thyroid nodule. Ultrasound shows a spongiform nodule made up of multiple small internal cystic areas. What is the most appropriate management?",
+   "options": [
+    "Ultrasound-guided fine-needle aspiration",
+    "Thyroid scintigraphy",
+    "Serum thyroglobulin",
+    "No fine-needle aspiration; this pattern carries a very low cancer risk",
+    "Fine-needle aspiration by palpation rather than ultrasound guidance"
+   ],
+   "answer": 3,
+   "explain": "Spongiform nodules and simple cysts carry <3% cancer risk; risk stratification systems recommend not performing FNA of spongiform nodules. (A: FNA of spongiform nodules is specifically avoided.) (B: Scintigraphy is used for nodules only when TSH is subnormal.) (C: Tg is used mainly in thyroid cancer follow-up.) (E: Ultrasound guidance lowers nondiagnostic and false-negative FNA rates, and FNA is not needed here.) Source: Ch 0394, Thyroid Ultrasound"
+  },
+  {
+   "q": "A 46-year-old woman had total thyroidectomy and radioiodine ablation for thyroid cancer. Anti-Tg antibodies are negative. Her serum thyroglobulin is 2.5 ng/mL. What does this result indicate?",
+   "options": [
+    "An expected normal postoperative value",
+    "Active thyroiditis in the remnant",
+    "Thyrotoxicosis factitia",
+    "Biotin interference with the assay",
+    "Incomplete ablation or recurrent cancer"
+   ],
+   "answer": 4,
+   "explain": "After total thyroidectomy and radioablation, Tg should be <0.2 ng/mL without anti-Tg antibodies; measurable levels indicate incomplete ablation or recurrent cancer. (A: The expected value is <0.2 ng/mL.) (B: Thyroiditis raises Tg in an intact gland with thyrotoxicosis, not in this setting.) (C: Thyrotoxicosis factitia lowers Tg.) (D: Biotin interference is described for biotinylated TSH antibody assays.) Source: Ch 0394, Tests to Determine the Etiology of Thyroid Dysfunction"
+  },
+  {
+   "q": "A 30-year-old woman with hypothyroidism on stable levothyroxine has just learned she is pregnant. What change in her thyroid hormone requirement is expected?",
+   "options": [
+    "An increase of up to 45%",
+    "A decrease, because hCG stimulates her thyroid",
+    "No change, because free T4 is constant in pregnancy",
+    "A decrease, because TBG falls in pregnancy",
+    "Levothyroxine should be stopped because maternal hormone crosses the placenta"
+   ],
+   "answer": 0,
+   "explain": "Thyroid hormone requirements rise by up to 45% in levothyroxine-treated hypothyroid women during pregnancy, partly because estrogen raises TBG. (B: hCG lowers TSH but does not reduce requirements in a treated hypothyroid woman.) (C: Free T4 progressively falls during pregnancy.) (D: TBG rises in pregnancy.) (E: Maternal hormone crossing the placenta supports the fetus; it does not replace maternal therapy.) Source: Ch 0394, Thyroid Function in Pregnancy"
+  },
+  {
+   "q": "A 29-year-old woman with Graves' disease is in her third trimester. Her TRAb level is 4 times the upper limit of normal. For which complication does this result predict risk?",
+   "options": [
+    "Postpartum thyroiditis",
+    "Fetal and neonatal thyrotoxicosis",
+    "Congenital hypothyroidism from TPO mutation",
+    "Persistent maternal Wolff-Chaikoff effect",
+    "Cretinism in the newborn"
+   ],
+   "answer": 1,
+   "explain": "The TRAb assay predicts fetal and neonatal thyrotoxicosis caused by transplacental passage of high maternal TRAb or TSI (>3× upper limit of normal) in the last trimester. (A: Postpartum thyroiditis is not what the TRAb level predicts.) (C: TPO mutations are recessive biosynthetic defects, unrelated to maternal antibodies.) (D: The Wolff-Chaikoff effect is iodide-induced inhibition of organification.) (E: Cretinism results from untreated iodine deficiency in early life.) Source: Ch 0394, Tests to Determine the Etiology of Thyroid Dysfunction"
+  },
+  {
+   "q": "A 72-year-old woman has a goiter whose lower borders cannot be felt. When she raises both arms above her head, her neck veins distend and she becomes short of breath. What does this finding indicate?",
+   "options": [
+    "Thyroglossal duct cyst",
+    "Lingual thyroid",
+    "Large retrosternal goiter",
+    "Toxic adenoma",
+    "Recurrent laryngeal nerve palsy"
+   ],
+   "answer": 2,
+   "explain": "If the lower borders are not felt, a goiter may be retrosternal. Large retrosternal goiters cause neck venous distention and difficulty breathing when the arms are raised (Pemberton's sign). (A: A thyroglossal cyst is a central mass above the thyroid that moves up with tongue protrusion.) (B: Lingual thyroid is ectopic tissue at the base of the tongue.) (D: A toxic adenoma is a hyperfunctioning nodule seen on scanning.) (E: Recurrent laryngeal nerve injury causes vocal cord paralysis.) Source: Ch 0394, Physical Examination"
+  },
+  {
+   "q": "A 10-year-old boy has a goiter and sensorineural hearing loss. Testing shows defective organification of iodine. Which gene is most likely mutated?",
+   "options": [
+    "Sodium iodide symporter (NIS)",
+    "TSH receptor (loss of function)",
+    "MCT8",
+    "Pendrin",
+    "Thyroid hormone receptor α"
+   ],
+   "answer": 3,
+   "explain": "Pendrin mediates iodine efflux into the follicular lumen. Pendred syndrome causes defective organification, goiter and sensorineural deafness. (A: NIS mutation is a rare cause of congenital hypothyroidism from impaired iodide uptake, without deafness.) (B: Loss-of-function TSH-R mutations cause thyroid hypoplasia, not goiter.) (C: MCT8 mutations cause X-linked psychomotor retardation with low T4 and high T3.) (E: TRα mutations cause growth retardation, skeletal dysplasia and constipation.) Source: Ch 0394, Iodine Metabolism and Transport"
   }
  ]
 },
@@ -90949,6 +93431,1888 @@ const HARRISON_TOPICS = [
    ],
    "answer": 3,
    "explain": "Nonclassic 21-hydroxylase deficiency causes PCOS-like hirsutism and oligomenorrhea. 17-hydroxyprogesterone is the diagnostic marker steroid. (A: Not the marker.) (B: Not the specific marker.) (C: Not relevant.) (E: Doesn't diagnose CAH.) Source: Ch 0398, Congenital Adrenal Hyperplasia"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0399-pheochromocytoma",
+ "name": "Pheochromocytoma (Harrison Ch 399)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 399: Pheochromocytoma.",
+ "chapter": "Endocrinology",
+ "flashcards": [
+  {
+   "front": "Pheochromocytoma vs paraganglioma (WHO)?",
+   "back": "Pheochromocytoma = adrenal tumor; paraganglioma = catecholamine/paraganglial tumor at any other site (head and neck, thoracic, retroperitoneal, pelvic)"
+  },
+  {
+   "front": "Rule of tens in pheochromocytoma?",
+   "back": "~10% bilateral, ~10% extra-adrenal, ~10% metastatic"
+  },
+  {
+   "front": "Fraction of PPGL patients with an inherited syndrome?",
+   "back": "25–33%; diagnosed a mean of ~15 years younger than sporadic cases"
+  },
+  {
+   "front": "Prevalence of pheochromocytoma among hypertensive patients?",
+   "back": "~0.1%"
+  },
+  {
+   "front": "Classic triad of pheochromocytoma?",
+   "back": "Episodic palpitations, headache and profuse sweating (~one-third); with hypertension makes pheo likely"
+  },
+  {
+   "front": "Dominant sign of pheochromocytoma?",
+   "back": "Hypertension — classically episodic, but sustained hypertension is also common"
+  },
+  {
+   "front": "Typical duration of a pheochromocytoma paroxysm?",
+   "back": "Usually <1 hour; patient anxious, pale, tachycardic"
+  },
+  {
+   "front": "Precipitants of pheochromocytoma paroxysms?",
+   "back": "Surgery, position change, exercise, pregnancy, urination (bladder pheo), drugs: tricyclics, opiates, metoclopramide"
+  },
+  {
+   "front": "Complications of catecholamine crisis?",
+   "back": "Heart failure, pulmonary edema, arrhythmias, intracranial hemorrhage"
+  },
+  {
+   "front": "Nonclassic pheo features in Table 399-1?",
+   "back": "Paradoxical response to antihypertensives, orthostatic hypotension, dilated cardiomyopathy, weight loss, hyperglycemia, erythrocytosis, hypercalcemia"
+  },
+  {
+   "front": "Why is pheochromocytoma called 'the great masquerader'?",
+   "back": "Highly variable presentation — may mimic panic attacks/psychiatric illness or be asymptomatic for years"
+  },
+  {
+   "front": "Two equally important steps in diagnosing pheo?",
+   "back": "Biochemical proof of catecholamine excess (traditionally first) and imaging localization"
+  },
+  {
+   "front": "Why measure metanephrines rather than catecholamines?",
+   "back": "Catecholamine release fluctuates, but most tumors continuously leak O-methylated metabolites (metanephrines)"
+  },
+  {
+   "front": "Most sensitive biochemical test for pheochromocytoma?",
+   "back": "Plasma free metanephrines (also less prone to stress/venipuncture false positives)"
+  },
+  {
+   "front": "Level of elevation that makes pheo highly likely?",
+   "back": "Values >3× the upper limit of normal, regardless of assay"
+  },
+  {
+   "front": "Borderline metanephrine elevation — interpretation and next step?",
+   "back": "Likely false positive (tumor rare): exclude dietary/drug causes, then repeat testing"
+  },
+  {
+   "front": "Drugs causing false-positive catecholamine/metanephrine tests?",
+   "back": "Levodopa withdrawal, sympathomimetics, diuretics, tricyclic antidepressants, alpha and beta blockers"
+  },
+  {
+   "front": "Urine test with highest specificity vs highest sensitivity?",
+   "back": "Total metanephrines: highest specificity; fractionated metanephrines: highest sensitivity (lower specificity)"
+  },
+  {
+   "front": "Optimal cross-sectional imaging for pheo/paraganglioma?",
+   "back": "Contrast CT or MRI (similar sensitivity); T2-weighted gadolinium MRI optimal and better for extra-adrenal tumors"
+  },
+  {
+   "front": "Unenhanced CT attenuation that makes pheo unlikely?",
+   "back": "<10 Hounsfield units"
+  },
+  {
+   "front": "Share of adrenal incidentalomas that are pheochromocytomas?",
+   "back": "~5%"
+  },
+  {
+   "front": "Functional imaging with >95% sensitivity and specificity?",
+   "back": "68Ga-DOTATATE and 18F-DOPA PET-CT — useful for hereditary syndromes and metastases"
+  },
+  {
+   "front": "MIBG scintigraphy: sensitivity vs specificity?",
+   "back": "Lower sensitivity (<85%) but very high specificity (>95%)"
+  },
+  {
+   "front": "Pheochromocytoma histology and stains?",
+   "back": "'Zellballen' nests; chief cells chromogranin/synaptophysin+, sustentacular cells S-100+"
+  },
+  {
+   "front": "Significance of absent SDHB immunostaining?",
+   "back": "Suggests a germline SDHx mutation"
+  },
+  {
+   "front": "Differential diagnosis of pheochromocytoma?",
+   "back": "Essential HTN, anxiety, cocaine/amphetamines, mastocytosis/carcinoid (usually no HTN), intracranial lesions, clonidine withdrawal, autonomic epilepsy, factitious crises"
+  },
+  {
+   "front": "Preoperative BP target before pheo resection?",
+   "back": "Consistently <160/90 mmHg"
+  },
+  {
+   "front": "Classic preoperative drug for pheochromocytoma?",
+   "back": "α-adrenergic blockade (oral phenoxybenzamine); chapter notes obligatory alpha blockade is now under discussion"
+  },
+  {
+   "front": "Why give salt and fluids before pheo surgery?",
+   "back": "Patients are volume-constricted — liberal salt and hydration avoid severe orthostasis"
+  },
+  {
+   "front": "Why not start with a β-blocker in pheochromocytoma?",
+   "back": "Risk of increased hypertension — not first-line"
+  },
+  {
+   "front": "Drugs for paroxysms while awaiting alpha blockade?",
+   "back": "Oral prazosin or IV phentolamine"
+  },
+  {
+   "front": "Intraoperative pheo hypertensive crisis vs hypotension?",
+   "back": "Crisis: nitroprusside infusion; hypotension: volume infusion"
+  },
+  {
+   "front": "Standard surgical approach for pheochromocytoma?",
+   "back": "Minimally invasive (laparoscopic/retroperitoneoscopic); consider adrenal-sparing surgery"
+  },
+  {
+   "front": "Why preserve adrenal cortex in hereditary pheo?",
+   "back": "To prevent Addison's disease — bilateral tumors are likely"
+  },
+  {
+   "front": "After bilateral cortex-sparing adrenal surgery, which test?",
+   "back": "ACTH test to exclude cortisol deficiency (and document catecholamine normalization)"
+  },
+  {
+   "front": "Large head and neck paraganglioma — alternative to surgery?",
+   "back": "Radiotherapy (surgery risks permanent cranial nerve/vessel damage)"
+  },
+  {
+   "front": "How is 'metastatic' pheochromocytoma defined?",
+   "back": "Lymph node or distant metastases (lungs, bone, liver) — histology alone cannot diagnose malignancy"
+  },
+  {
+   "front": "Frequency and 5-year survival of metastatic PPGL?",
+   "back": "~5–10% of PPGLs; 5-year survival 30–60%"
+  },
+  {
+   "front": "Treatment of choice for scintigraphically documented metastatic pheo?",
+   "back": "Nuclear medicine therapy: 131I-MIBG or 90Y/177Lu-labeled DOTATOC"
+  },
+  {
+   "front": "Pheochromocytoma in pregnancy — timing of removal?",
+   "back": "Endoscopic removal, preferably months 4–6 of gestation"
+  },
+  {
+   "front": "MEN 2A vs MEN 2B components?",
+   "back": "2A: MTC, pheo, hyperparathyroidism. 2B: aggressive MTC, pheo, mucosal neuromas, marfanoid habitus, no hyperparathyroidism"
+  },
+  {
+   "front": "Pheochromocytoma features in MEN 2?",
+   "back": "~50% of patients; nearly all benign, adrenal, often bilateral; may precede MTC"
+  },
+  {
+   "front": "RET carrier scheduled for prophylactic thyroidectomy — first?",
+   "back": "Exclude pheochromocytoma before any surgery"
+  },
+  {
+   "front": "VHL features and pheo frequency?",
+   "back": "Retinal/CNS hemangioblastomas, clear cell RCC, pancreatic NETs and cysts, endolymphatic sac tumors; pheo in 20–30%"
+  },
+  {
+   "front": "NF1 and pheochromocytoma?",
+   "back": "Pheo in only ~1% (mostly adrenal); NF1 testing not needed without clinical features of neurofibromatosis"
+  },
+  {
+   "front": "Inheritance quirk of SDHD, SDHAF2 and MAX?",
+   "back": "Tumors develop only when the mutation is inherited from the father"
+  },
+  {
+   "front": "Paraganglioma syndrome with the highest metastatic rate?",
+   "back": "PGL4 (SDHB) — about one-third develop metastases"
+  },
+  {
+   "front": "Head and neck paraganglioma — which gene most often?",
+   "back": "SDH subunit genes (~30%), most often SDHD"
+  },
+  {
+   "front": "Genetic testing standard for PPGL?",
+   "back": "Universal germline panel testing for all (up to 30% positive) plus clinical features and multigenerational family history"
+  },
+  {
+   "front": "Clinical clues pointing to RET vs VHL?",
+   "back": "MTC or elevated calcitonin → RET (MEN 2); visual impairment or cerebellar/spinal/renal tumors → VHL"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 41-year-old woman has had recurrent 20-minute episodes of pounding palpitations, headache and drenching sweats. Her blood pressure in clinic is 168/102 mmHg. Which test is the most sensitive for the suspected diagnosis?",
+   "options": [
+    "24-h urinary total metanephrines",
+    "Plasma catecholamines",
+    "Plasma free metanephrines",
+    "MIBG scintigraphy",
+    "Somatostatin receptor scintigraphy"
+   ],
+   "answer": 2,
+   "explain": "Plasma free metanephrines are the most sensitive test and are less susceptible to false-positive elevations from stress, including venipuncture. (A: Urinary total metanephrines have very high specificity but lower sensitivity (+++).) (B: Plasma catecholamines are less sensitive (+++) and less specific than plasma metanephrines.) (D: MIBG scintigraphy is an imaging test with lower sensitivity (++), used for localization, not initial biochemical diagnosis.) (E: Somatostatin receptor scintigraphy is a localization test with ++ sensitivity.) Source: Ch 0399, Diagnosis — Biochemical Testing"
+  },
+  {
+   "q": "A 52-year-old man taking a tricyclic antidepressant has hypertension and occasional palpitations. Plasma free metanephrines are mildly elevated, just above the upper limit of normal. What is the most appropriate next step?",
+   "options": [
+    "Exclude dietary and drug-related causes, then repeat the testing",
+    "Proceed directly to adrenalectomy",
+    "Start a β-blocker and recheck in 1 year",
+    "Order 131I-MIBG therapy",
+    "Diagnose pheochromocytoma, because any elevation is diagnostic"
+   ],
+   "answer": 0,
+   "explain": "Because tumors are rare, borderline elevations are likely false positives; exclude dietary and drug factors (such as tricyclic antidepressants) and then repeat testing. (B: Surgery requires documented catecholamine excess and imaging localization.) (C: β-blockers themselves can cause false-positive results and are not first-line in pheochromocytoma.) (D: 131I-MIBG therapy is for scintigraphically documented metastases.) (E: Only values about three times the upper limit of normal make the diagnosis highly likely.) Source: Ch 0399, Diagnosis — Biochemical Testing"
+  },
+  {
+   "q": "A 47-year-old man has a biochemically confirmed 4-cm adrenal pheochromocytoma and is scheduled for surgery. Which preoperative plan follows the classic approach described in the chapter?",
+   "options": [
+    "Propranolol alone as first-line therapy",
+    "Fluid restriction to prevent volume overload",
+    "Diuretic therapy to lower blood pressure",
+    "No blood pressure target before surgery",
+    "α-adrenergic blockade with liberal salt intake and hydration, aiming for BP consistently <160/90 mmHg"
+   ],
+   "answer": 4,
+   "explain": "Classically, BP is controlled with α-adrenergic blockade to consistently <160/90 mmHg; because patients are volume-constricted, liberal salt intake and hydration avoid severe orthostasis. (A: β-blockers should not be first-line because of the risk of increased hypertension.) (B: Patients are volume-constricted and need hydration, not restriction.) (C: Diuretics are not part of the preparation and can confound biochemical testing.) (D: The chapter specifies a target of consistently <160/90 mmHg.) Source: Ch 0399, Treatment"
+  },
+  {
+   "q": "A 35-year-old woman with a confirmed pheochromocytoma has just started oral phenoxybenzamine. Before adequate alpha blockade is achieved, she has a paroxysm with blood pressure 210/120 mmHg. Which drug is appropriate to manage the paroxysm?",
+   "options": [
+    "Metoclopramide",
+    "Intravenous phentolamine",
+    "Oral propranolol as the sole agent",
+    "A tricyclic antidepressant",
+    "An opiate analgesic"
+   ],
+   "answer": 1,
+   "explain": "Oral prazosin or intravenous phentolamine can be used to manage paroxysms while adequate alpha blockade is awaited. (A: Metoclopramide is a listed precipitant of paroxysms.) (C: β-blockers are not first-line because of the risk of increased hypertension.) (D: Tricyclic antidepressants can precipitate paroxysms.) (E: Opiates are listed among the medications that can precipitate paroxysms.) Source: Ch 0399, Treatment"
+  },
+  {
+   "q": "A 58-year-old woman has a 2.5-cm adrenal incidentaloma found on CT for abdominal pain. She has no symptoms of catecholamine excess. Which imaging feature makes pheochromocytoma unlikely?",
+   "options": [
+    "Enhancement on contrast CT",
+    "Size greater than 2 cm",
+    "High signal on T2-weighted MRI",
+    "Attenuation below 10 Hounsfield units on unenhanced CT",
+    "Uptake on 18F-DOPA PET"
+   ],
+   "answer": 3,
+   "explain": "Pheochromocytoma is unlikely if unenhanced CT shows an attenuation of <10 HU. (A: CT and MRI are performed with contrast for localization; enhancement does not exclude pheochromocytoma.) (B: The chapter gives no size threshold that excludes pheochromocytoma in an incidentaloma.) (C: T2-weighted gadolinium MRI is the optimal modality for detecting pheochromocytomas, not a reassuring sign.) (E: 18F-DOPA PET uptake supports a PPGL (sensitivity and specificity >95%).) Source: Ch 0399, Diagnostic Imaging"
+  },
+  {
+   "q": "A 24-year-old man has medullary thyroid carcinoma and a germline RET mutation. His surgeon plans total thyroidectomy next week. What must be done before the operation?",
+   "options": [
+    "Exclude pheochromocytoma biochemically",
+    "Test for NF1 mutations",
+    "Start a β-blocker",
+    "Measure serum calcitonin only",
+    "Perform cerebellar MRI to exclude hemangioblastoma"
+   ],
+   "answer": 0,
+   "explain": "In RET mutation carriers, pheochromocytomas should be excluded before any surgery, including thyroidectomy. (B: NF1 testing is not needed in the absence of clinical features of neurofibromatosis.) (C: β-blockers are not first-line treatment for pheochromocytoma.) (D: Calcitonin relates to MTC; it does not exclude a pheochromocytoma.) (E: Cerebellar hemangioblastomas belong to VHL, not MEN 2.) Source: Ch 0399, Pheochromocytoma-Associated Syndromes"
+  },
+  {
+   "q": "A 29-year-old man has a carotid body paraganglioma. His father had a jugular glomus tumor; his mother is healthy. Germline testing is pending. Which gene is most likely mutated?",
+   "options": [
+    "RET",
+    "NF1",
+    "SDHD",
+    "VHL",
+    "TMEM127"
+   ],
+   "answer": 2,
+   "explain": "Head and neck paragangliomas are associated with SDH subunit mutations, most often SDHD; SDHD tumors arise only in progeny of affected fathers, matching this paternal history. (A: Head and neck tumors are rare in RET carriers (0–4%).) (B: Head and neck tumors are rare in NF1 (0–4%).) (D: Head and neck tumors are rare in VHL carriers.) (E: Head and neck paragangliomas are rare in TMEM127 carriers.) Source: Ch 0399, Genetic Screening"
+  },
+  {
+   "q": "A 33-year-old woman has an extra-adrenal retroperitoneal paraganglioma. Germline testing is being considered. A mutation in which gene would carry the highest risk of metastatic disease?",
+   "options": [
+    "RET",
+    "SDHB",
+    "NF1",
+    "SDHC",
+    "MAX"
+   ],
+   "answer": 1,
+   "explain": "About one-third of patients with PGL4 (SDHB) develop metastases, the highest rate among the pheochromocytoma-associated syndromes. (A: Metastatic tumors are rare in RET carriers (0–4%), and MEN 2 pheos are nearly all benign.) (C: Metastases occur in NF1 but less often (5–19%).) (D: Metastatic tumors are rare in SDHC carriers (0–4%).) (E: MAX metastatic rate (20–39%) is lower than SDHB (40–59%) in Table 399-3.) Source: Ch 0399, Metastatic Pheochromocytoma"
+  },
+  {
+   "q": "During laparoscopic resection of a pheochromocytoma, the patient's blood pressure rises abruptly to 240/130 mmHg as the surgeon manipulates the tumor. What is the most appropriate intraoperative treatment?",
+   "options": [
+    "Volume infusion",
+    "A β-blocker given before any vasodilator",
+    "Metoclopramide",
+    "Nitroprusside infusion",
+    "Stop the operation and convert to radiotherapy"
+   ],
+   "answer": 3,
+   "explain": "Nitroprusside infusion is useful for intraoperative hypertensive crises, which occur especially at intubation and tumor manipulation. (A: Volume infusion treats intraoperative hypotension, not hypertension.) (B: β-blockers are not first-line in pheochromocytoma because of the risk of increased hypertension.) (C: Metoclopramide can precipitate paroxysms.) (E: Radiotherapy is an alternative for large head and neck paragangliomas, not for a crisis during adrenal surgery.) Source: Ch 0399, Treatment"
+  },
+  {
+   "q": "A 50-year-old man had a pheochromocytoma removed 4 years ago. He now has bone and lung metastases that take up MIBG on scintigraphy. What is the treatment of choice for these metastases?",
+   "options": [
+    "Repeat adrenalectomy alone",
+    "β-blocker monotherapy",
+    "Observation, because histology of the original tumor was benign",
+    "Bilateral cortex-sparing adrenalectomy",
+    "131I-MIBG nuclear medicine therapy"
+   ],
+   "answer": 4,
+   "explain": "Nuclear medicine therapy is the treatment of choice for scintigraphically documented metastases, preferably 131I-MIBG or radiolabeled DOTATOC. (A: Tumor mass reduction is one option, but nuclear medicine therapy is the treatment of choice for documented metastases.) (B: Alpha blockers, not β-blockers, are used for symptom control.) (C: Histology is insufficient to diagnose malignancy; metastases define metastatic disease.) (D: Cortex-sparing adrenalectomy is for adrenal tumors in hereditary disease, not distant metastases.) Source: Ch 0399, Metastatic Pheochromocytoma"
+  },
+  {
+   "q": "A 30-year-old woman at 10 weeks' gestation is found to have an adrenal pheochromocytoma. When is surgical removal preferably performed?",
+   "options": [
+    "Endoscopically in the fourth to sixth month of gestation",
+    "Only after delivery, never during pregnancy",
+    "In the first week after diagnosis, in the first trimester",
+    "At the time of cesarean delivery",
+    "Surgery is not an option; MIBG therapy is preferred"
+   ],
+   "answer": 0,
+   "explain": "Endoscopic removal, preferably in the fourth to sixth month of gestation, is possible and can be followed by uneventful childbirth. (B: The chapter describes removal during pregnancy as possible.) (C: The preferred window is the fourth to sixth month, not the first trimester.) (D: The chapter describes endoscopic removal during gestation, not at delivery.) (E: Nuclear medicine therapy is for metastatic disease.) Source: Ch 0399, Pheochromocytoma in Pregnancy"
+  },
+  {
+   "q": "A 22-year-old woman with VHL disease undergoes bilateral adrenal cortex–sparing surgery for bilateral pheochromocytomas. Besides documenting normalized catecholamines, which postoperative test is indicated?",
+   "options": [
+    "Serum calcitonin",
+    "Ophthalmoscopy",
+    "ACTH test to exclude cortisol deficiency",
+    "68Ga-DOTATATE PET within 24 hours",
+    "RET mutation analysis"
+   ],
+   "answer": 2,
+   "explain": "An ACTH test should be used to exclude cortisol deficiency when bilateral adrenal cortex–sparing surgery has been performed. (A: Calcitonin screens for MTC in MEN 2, not adrenal function.) (B: Ophthalmoscopy screens for retinal hemangioblastomas in VHL but does not assess cortisol after surgery.) (D: Functional PET is used for localization and metastases, not postoperative adrenal function.) (E: RET mutations cause MEN 2, not VHL.) Source: Ch 0399, Treatment"
+  },
+  {
+   "q": "A 44-year-old man has episodes of palpitations, headache and sweating that are reliably triggered by urination. Plasma metanephrines are markedly elevated. Where is the tumor most likely located?",
+   "options": [
+    "Carotid body",
+    "Urinary bladder",
+    "Glomus tympanicum",
+    "Thorax",
+    "Adrenal medulla, bilaterally"
+   ],
+   "answer": 1,
+   "explain": "Paroxysms may be precipitated by urination, particularly with bladder pheochromocytomas. (A: Carotid body tumors are head and neck paragangliomas, not linked to micturition.) (C: Tympanic paragangliomas present early with hearing loss and tinnitus.) (D: Thoracic tumors are not linked to urination-triggered episodes.) (E: Adrenal tumors are not the location tied to micturition in the chapter.) Source: Ch 0399, Clinical Features"
+  },
+  {
+   "q": "A 27-year-old man with a newly diagnosed adrenal pheochromocytoma had a cerebellar hemangioblastoma resected 3 years ago. Which tumor should he also be evaluated for?",
+   "options": [
+    "Medullary thyroid carcinoma",
+    "Parathyroid adenoma",
+    "Cutaneous neurofibromas",
+    "Clear cell renal carcinoma",
+    "Mucosal neuromas"
+   ],
+   "answer": 3,
+   "explain": "VHL predisposes to cerebellar hemangioblastomas, clear cell renal carcinomas and pheochromocytomas; recognizing a VHL pheo allows early detection of renal and other tumors. (A: Medullary thyroid carcinoma is the hallmark of MEN 2 (RET).) (B: Hyperparathyroidism is part of MEN 2A.) (C: Cutaneous neurofibromas indicate NF1.) (E: Mucosal neuromas are part of MEN 2B.) Source: Ch 0399, Pheochromocytoma-Associated Syndromes"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0400-multiple-endocrine-neoplasia-syndromes",
+ "name": "Multiple Endocrine Neoplasia Syndromes (Harrison Ch 400)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 400: Multiple Endocrine Neoplasia Syndromes.",
+ "chapter": "Endocrinology",
+ "flashcards": [
+  {
+   "front": "Inheritance of the MEN syndromes?",
+   "back": "Autosomal dominant (or sporadic); among MEON syndromes, McCune-Albright is the exception (postzygotic somatic mosaicism)"
+  },
+  {
+   "front": "Three ways to diagnose a MEN/MEON syndrome?",
+   "back": "Clinical (≥2 associated tumors); familial (1 tumor + first-degree relative with the syndrome); genetic (germline mutation, even if asymptomatic)"
+  },
+  {
+   "front": "Benefits of mutational analysis in MEN families?",
+   "back": "Confirms diagnosis; finds carriers needing screening; frees the ~50% of relatives without the mutation from screening"
+  },
+  {
+   "front": "MEN 1 classic triad?",
+   "back": "Parathyroid, pancreatic islet (enteropancreatic NET) and anterior pituitary tumors"
+  },
+  {
+   "front": "MEN 1 gene, location and protein?",
+   "back": "MEN1 on 11q13; menin, a tumor suppressor (Knudson two-hit, LOH in tumors); no genotype–phenotype correlation"
+  },
+  {
+   "front": "Most common feature of MEN 1?",
+   "back": "Primary hyperparathyroidism (~90%)"
+  },
+  {
+   "front": "MEN 1 hyperparathyroidism vs sporadic?",
+   "back": "Earlier onset (20–25 vs 55 y), M:F 1:1 (vs 1:3), multigland disease, usually mild hypercalcemia; parathyroid cancer rare"
+  },
+  {
+   "front": "Surgery for MEN 1 hyperparathyroidism?",
+   "back": "Subtotal (3.5-gland) parathyroidectomy; minimally invasive surgery not recommended (all glands affected); cinacalcet if surgery fails or contraindicated"
+  },
+  {
+   "front": "Why is preoperative parathyroid imaging of limited use in MEN 1?",
+   "back": "All glands may be affected — neck exploration may be needed regardless"
+  },
+  {
+   "front": "Prognosis of untreated MEN 1 and main cause of death?",
+   "back": "50% probability of death by age 50; malignant pancreatic NET or foregut carcinoid"
+  },
+  {
+   "front": "Most common functioning pancreatic NET in MEN 1?",
+   "back": "Gastrinoma (>50% of MEN 1 pancreatic NETs); ~20% of gastrinoma patients have MEN 1"
+  },
+  {
+   "front": "Major cause of morbidity and mortality in MEN 1?",
+   "back": "Gastrinoma (Zollinger-Ellison: recurrent/perforating ulcers, cachexia, diarrhea, steatorrhea)"
+  },
+  {
+   "front": "Diagnosis of gastrinoma and the MEN 1 pitfall?",
+   "back": "Elevated fasting gastrin + increased basal acid secretion; hypercalcemia itself raises gastrin"
+  },
+  {
+   "front": "Drugs of choice for MEN 1 gastrinoma?",
+   "back": "PPIs (omeprazole, lansoprazole) to reduce basal acid output (<10 mmol/L); some also need H2 blockers"
+  },
+  {
+   "front": "Surgery for gastrinoma in MEN 1?",
+   "back": "Controversial — tumors usually multiple/extrapancreatic, rarely cured; surgery for >2–2.5 cm or duodenal/isolated lesions; most favor nonsurgical management"
+  },
+  {
+   "front": "Most reliable test for insulinoma?",
+   "back": "Supervised 72-h fast: hypoglycemia with high insulin, C-peptide and proinsulin; exclude sulfonylureas in plasma/urine"
+  },
+  {
+   "front": "Insulinoma age in MEN 1 vs sporadic?",
+   "back": "MEN 1: usually <40 (some <20); sporadic: >40. First MEN 1 manifestation in 10%; ~4% of insulinomas have MEN 1"
+  },
+  {
+   "front": "Treatment of insulinoma?",
+   "back": "Surgery is optimal (enucleation to partial pancreatectomy); diet, diazoxide or octreotide not always successful"
+  },
+  {
+   "front": "Glucagonoma features?",
+   "back": "Necrolytic migratory erythema, weight loss, anemia, stomatitis, glucose intolerance; 50–80% metastatic at diagnosis"
+  },
+  {
+   "front": "VIPoma syndrome and diagnosis?",
+   "back": "WDHA (Verner-Morrison): watery diarrhea, hypokalemia, achlorhydria; exclude laxatives/diuretics, stool >0.5–1 L/d fasting, high VIP; usually pancreatic tail"
+  },
+  {
+   "front": "Nonfunctioning pancreatic NETs in MEN 1?",
+   "back": "Likely the most common enteropancreatic NET; diagnosed late → worse prognosis than insulinoma/gastrinoma; EUS most sensitive for small tumors"
+  },
+  {
+   "front": "Most common MEN 1 pituitary tumor?",
+   "back": "Prolactinoma (~60%); first MEN 1 manifestation in ~15%; treat as sporadic (cabergoline/bromocriptine, surgery)"
+  },
+  {
+   "front": "MEN 1 annual screening labs?",
+   "back": "Calcium, PTH, gastrin, fasting glucose + insulin, chromogranin A, PP, glucagon, VIP, prolactin, IGF-1 — from age ~5, lifelong"
+  },
+  {
+   "front": "MEN 1 screening imaging?",
+   "back": "Pituitary MRI every 3 y; pancreatic/adrenal MRI, CT or EUS annually; thymic/bronchial CT or MRI every 1–2 y (from 15)"
+  },
+  {
+   "front": "How are MEN 1 thymic/bronchial carcinoids screened?",
+   "back": "Imaging only (CT/MRI) — no consistent biochemical marker such as chromogranin A"
+  },
+  {
+   "front": "Thymic vs bronchial carcinoids in MEN 1?",
+   "back": "Thymic: men (smokers), very aggressive (~9.5 y median survival); bronchial: mostly women"
+  },
+  {
+   "front": "MEN 1 adrenal tumors — when to work up and operate?",
+   "back": "Biochemistry if symptoms or >1 cm; surgery if >4 cm, atypical imaging at 1–4 cm, or significant growth over 6 months"
+  },
+  {
+   "front": "Cutaneous MEN 1 clues in relatives?",
+   "back": "Facial angiofibromas, collagenomas, multiple lipomas"
+  },
+  {
+   "front": "Who should have MEN1 gene testing?",
+   "back": "Index case with ≥2 MEN 1 tumors; first-degree relatives of carriers; consider: parathyroid adenoma <30 y or multigland, gastrinoma/multiple pancreatic NETs at any age"
+  },
+  {
+   "front": "MEN 1 phenotype but no MEN1 mutation — consider?",
+   "back": "Phenocopies: HPT-JT (CDC73), FBHH (CaSR), FIPA (AIP), MEN 2 (RET), MEN 4 (CDKN1B)"
+  },
+  {
+   "front": "Relatives who test negative for the familial MEN1 mutation?",
+   "back": "General-population risk — no repeated screening needed"
+  },
+  {
+   "front": "MEN 2A components?",
+   "back": "MTC (~90%), pheochromocytoma (~50%, may be bilateral), parathyroid tumors (~20%); rarely Hirschsprung's, cutaneous lichen amyloidosis"
+  },
+  {
+   "front": "MEN 2B (MEN 3) components?",
+   "back": "MTC + pheochromocytoma + Marfanoid habitus, mucosal neuromas (lips, tongue, eyelids), medullated corneal fibers, megacolon/diverticula; no hyperparathyroidism"
+  },
+  {
+   "front": "Gene in MEN 2 and key codons?",
+   "back": "RET proto-oncogene (tyrosine kinase receptor): MEN 2A codon 634; FMTC codon 618; MEN 2B codon 918 (Met918Thr)"
+  },
+  {
+   "front": "Diagnostic marker for MTC?",
+   "back": "Elevated calcitonin (>90 pg/mL basal); neck US + FNA confirms; rising calcitonin = recurrence, doubling time = prognosis"
+  },
+  {
+   "front": "MTC clinical features?",
+   "back": "Neck mass; diarrhea (30%), flushing; ectopic ACTH → Cushing's; early cervical nodal metastases"
+  },
+  {
+   "front": "Prophylactic thyroidectomy timing in RET carriers?",
+   "back": "Total thyroidectomy by age <1–5 y by codon risk: codon 918 (MEN 2B) ASAP before 1 y; codon 634 before 5 y; moderate-risk based on calcitonin"
+  },
+  {
+   "front": "Step before any surgery in a RET carrier?",
+   "back": "Exclude pheochromocytoma (also in pregnant or pregnancy-planning women)"
+  },
+  {
+   "front": "Surgery for clinically evident MTC?",
+   "back": "Total thyroidectomy + bilateral central neck dissection; add lateral neck dissection if tumor >1 cm or central nodes involved"
+  },
+  {
+   "front": "Therapy for inoperable/metastatic MTC?",
+   "back": "RET/TKR inhibitors (vandetanib, cabozantinib, selpercatinib — most RET-selective and effective); surgery is the only cure"
+  },
+  {
+   "front": "Who should have RET testing?",
+   "back": "All patients with MTC; MTC + pheo; bilateral pheochromocytoma; unilateral pheo with raised calcitonin; family history of MEN 2"
+  },
+  {
+   "front": "Annual screening in RET carriers?",
+   "back": "Calcitonin + neck US (MTC), fractionated metanephrines (pheo), calcium + PTH (PHPT; not in MEN 2B)"
+  },
+  {
+   "front": "Pheochromocytoma in MEN 2 vs sporadic?",
+   "back": "Extra-adrenal and malignant tumors rare; diagnose with fractionated metanephrines; α + β blockade then adrenal-sparing endoscopic surgery"
+  },
+  {
+   "front": "De novo RET mutations?",
+   "back": "~50% of MEN 2B (5–10% of MEN 2A/MTC); always on the paternal allele"
+  },
+  {
+   "front": "MEN 4 and MEN 5 genes?",
+   "back": "MEN 4: CDKN1B (p27kip1) — MEN 1-like tumors; MEN 5: MAX — early-onset pheochromocytoma with pituitary/parathyroid tumors"
+  },
+  {
+   "front": "Hyperparathyroidism–jaw tumor syndrome?",
+   "back": "CDC73 (parafibromin): parathyroid tumors (15% carcinoma) + ossifying jaw fibromas, renal and uterine tumors; early parathyroidectomy"
+  },
+  {
+   "front": "von Hippel–Lindau features and mechanism?",
+   "back": "Retinal/CNS hemangioblastomas, renal/pancreatic cysts, RCC (70% lifetime), bilateral/extra-adrenal pheo; pVHL loss → HIF stabilization → VEGF"
+  },
+  {
+   "front": "NF1 endocrine features?",
+   "back": "Pheochromocytoma, periampullary carcinoid, precocious puberty (optic glioma into hypothalamus) — ~1% each; NF2 has no endocrine features"
+  },
+  {
+   "front": "Carney complex?",
+   "back": "Spotty pigmentation, cardiac/eyelid myxomas, Cushing's from PPNAD (thin, periodic), acromegaly, Sertoli cell tumors; PRKAR1A"
+  },
+  {
+   "front": "McCune-Albright triad and cause?",
+   "back": "Polyostotic fibrous dysplasia, café au lait spots, peripheral precocious puberty; postzygotic activating GNAS1 (Gsα) mosaicism"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 27-year-old man has kidney stones and a serum calcium of 11.2 mg/dL with an elevated PTH. His father had a prolactinoma and a pancreatic neuroendocrine tumor, and genetic testing confirms a germline MEN1 mutation. Which operation is recommended for his hyperparathyroidism?",
+   "options": [
+    "Subtotal (3.5-gland) parathyroidectomy",
+    "Minimally invasive excision of the single gland seen on sestamibi scan",
+    "Total thyroidectomy with central neck dissection",
+    "Unilateral neck exploration guided by ultrasound",
+    "No surgery; cinacalcet as first-line therapy"
+   ],
+   "answer": 0,
+   "explain": "Most specialist centers recommend subtotal (3.5-gland) parathyroidectomy for MEN 1 hyperparathyroidism, which usually involves all four glands. (B: Minimally invasive parathyroidectomy is not recommended because all four glands are usually affected; preoperative imaging is of limited benefit.) (C: Total thyroidectomy with central neck dissection is the operation for MTC in MEN 2, not MEN 1 hyperparathyroidism.) (D: Neck exploration may be required regardless of localization studies, because all glands may be involved.) (E: Calcimimetics are used when surgery is unsuccessful or contraindicated; surgery is the definitive treatment.) Source: Ch 0400, MEN 1 — Treatment: Parathyroid Tumors"
+  },
+  {
+   "q": "A 34-year-old woman with MEN 1 has recurrent duodenal ulcers and diarrhea. Fasting gastrin and basal acid output are both elevated, and imaging shows multiple small duodenal and pancreatic lesions. Which medical therapy is the drug of choice to control her acid hypersecretion?",
+   "options": [
+    "Octreotide",
+    "A parietal cell H+-K+-ATPase inhibitor such as omeprazole",
+    "Diazoxide",
+    "Streptozotocin with 5-fluorouracil",
+    "Cinacalcet"
+   ],
+   "answer": 1,
+   "explain": "Parietal cell H+-K+-ATPase inhibitors (omeprazole, lansoprazole) reduce acid output and are the drugs of choice for gastrinomas. (A: Octreotide is listed among options for disseminated gastrinoma, not as the first-line acid suppressant.) (C: Diazoxide is a medical treatment for insulinoma.) (D: Streptozotocin with 5-fluorouracil is chemotherapy for disseminated disease.) (E: Cinacalcet treats primary hyperparathyroidism when surgery fails or is contraindicated.) Source: Ch 0400, MEN 1 — Treatment: Gastrinoma"
+  },
+  {
+   "q": "A 22-year-old woman with known MEN 1 reports episodes of sweating, confusion and weight gain that occur after skipping meals or exercising and improve with juice. Which test is most reliable for establishing the diagnosis?",
+   "options": [
+    "Random serum gastrin",
+    "Plasma chromogranin A",
+    "Supervised 72-hour fast",
+    "Pituitary MRI",
+    "Somatostatin receptor scintigraphy"
+   ],
+   "answer": 2,
+   "explain": "The most reliable test for insulinoma is a supervised 72-hour fast, showing raised insulin (with C-peptide and proinsulin) during hypoglycemia. (A: Gastrin is the screening test for gastrinoma.) (B: Chromogranin A is used to screen for other pancreatic NETs.) (D: Pituitary MRI screens for pituitary tumors.) (E: Somatostatin receptor scintigraphy helps localize tumors and detect metastases, not diagnose insulin excess.) Source: Ch 0400, MEN 1 — Insulinoma"
+  },
+  {
+   "q": "A 15-year-old boy has a tall, thin Marfanoid build, bumpy lips and nodules on the tongue and eyelids, and severe constipation from megacolon. A thyroid nodule is found, and his calcitonin is markedly elevated. A germline mutation at which site is most likely?",
+   "options": [
+    "MEN1 gene on chromosome 11q13",
+    "RET codon 634",
+    "RET codon 618",
+    "RET codon 918",
+    "CDKN1B"
+   ],
+   "answer": 3,
+   "explain": "MTC with Marfanoid habitus, mucosal neuromas of the lips, tongue and eyelids, and megacolon is MEN 2B (MEN 3); ~95% have RET codon 918 mutations. (A: MEN1 mutations cause parathyroid, pancreatic and pituitary tumors.) (B: Codon 634 accounts for ~85% of MEN 2A mutations; MEN 2A lacks Marfanoid habitus and mucosal neuromas.) (C: Codon 618 is most common in MTC-only (FMTC) families.) (E: CDKN1B mutations cause MEN 4, with MEN 1-like tumors.) Source: Ch 0400, MEN 2 and MEN 3 — Clinical Manifestations"
+  },
+  {
+   "q": "A 38-year-old woman has a 2-cm thyroid nodule. FNA shows medullary thyroid carcinoma, and a germline RET codon 634 mutation is found. Total thyroidectomy with neck dissection is planned. Which step must be completed before surgery?",
+   "options": [
+    "Serum prolactin and IGF-1 measurement",
+    "Panoramic jaw radiograph",
+    "Supervised 72-hour fast",
+    "Pituitary MRI",
+    "Plasma or urinary fractionated metanephrines"
+   ],
+   "answer": 4,
+   "explain": "The presence of pheochromocytoma must be excluded before any surgical intervention in RET carriers; it is assessed with plasma or urinary fractionated metanephrines. (A: Prolactin and IGF-1 are MEN 1 pituitary screening tests.) (B: Panoramic jaw x-ray is HPT-JT screening.) (C: The 72-hour fast diagnoses insulinoma.) (D: Pituitary MRI is MEN 1 screening.) Source: Ch 0400, Table 400-4; Pheochromocytoma"
+  },
+  {
+   "q": "A 44-year-old man underwent total thyroidectomy 3 years ago for medullary thyroid carcinoma. He feels well, and neck ultrasound is unremarkable. Which laboratory test is most useful to detect recurrent or persistent disease and assess prognosis?",
+   "options": [
+    "Serum calcitonin",
+    "Plasma fractionated metanephrines",
+    "Serum PTH",
+    "Plasma VIP",
+    "Urinary free cortisol"
+   ],
+   "answer": 0,
+   "explain": "Elevated serum calcitonin is often the first sign of recurrence or persistent MTC, and the calcitonin doubling time helps determine prognosis. (B: Fractionated metanephrines screen for pheochromocytoma, not MTC.) (C: PTH is used to screen for primary hyperparathyroidism.) (D: VIP is measured for suspected VIPoma.) (E: Urinary free cortisol assesses Cushing's syndrome.) Source: Ch 0400, Medullary Thyroid Carcinoma"
+  },
+  {
+   "q": "A 35-year-old male smoker with MEN 1 asks how he will be screened for a thymic carcinoid. Which approach does the chapter recommend?",
+   "options": [
+    "Annual plasma chromogranin A",
+    "CT or MRI imaging every 1–2 years",
+    "Annual 24-hour urinary 5-HIAA",
+    "Routine octreotide scintigraphy each year",
+    "No screening, because thymic carcinoids in MEN 1 are indolent"
+   ],
+   "answer": 1,
+   "explain": "No hormonal or biochemical abnormality (e.g., chromogranin A) is consistently seen with thymic or bronchial carcinoids, so screening relies on CT or MRI every 1–2 years from age 15. (A: Chromogranin A is not consistently abnormal in thymic or bronchial carcinoids.) (C: The chapter states no biochemical screening test for these carcinoids (Table 400-3 lists \"None\").) (D: There is insufficient evidence to recommend routine octreotide scintigraphy.) (E: Thymic carcinoids in MEN 1 are particularly aggressive, especially in male smokers.) Source: Ch 0400, Carcinoid Tumors; Table 400-3"
+  },
+  {
+   "q": "The 12-year-old daughter of a woman with a known pathogenic MEN1 mutation undergoes genetic testing, which shows she does not carry the familial mutation. She is asymptomatic. What is the appropriate follow-up?",
+   "options": [
+    "Annual calcium, PTH, gastrin and prolactin for life",
+    "Pituitary MRI every 3 years",
+    "No repeated MEN 1 screening; her risk equals that of the general population",
+    "Repeat MEN1 genetic testing at age 18",
+    "Abdominal MRI annually until age 40"
+   ],
+   "answer": 2,
+   "explain": "Relatives who do not harbor the MEN1 mutation have a general-population risk of MEN 1 tumors and do not require repeated screening. (A: Lifelong annual biochemical screening is for mutation carriers.) (B: Pituitary MRI every 3 years is for mutation carriers.) (D: A negative test for the known familial mutation removes the need for further screening; repeat testing is not described.) (E: Annual abdominal imaging is for mutation carriers.) Source: Ch 0400, MEN 1 — Genetics and Screening"
+  },
+  {
+   "q": "A 31-year-old man has a cerebellar hemangioblastoma, a retinal hemangioblastoma, bilateral renal cysts with a 3-cm renal cell carcinoma, and bilateral adrenal pheochromocytomas. Loss of the tumor-suppressor protein in this disorder causes tumor growth mainly through which mechanism?",
+   "options": [
+    "Loss of menin-regulated transcription",
+    "Constitutive activation of the RET tyrosine kinase",
+    "Failure of neurofibromin to inactivate p21ras",
+    "Stabilization of hypoxia-inducible factors with VEGF overexpression",
+    "Activation of the Gsα subunit"
+   ],
+   "answer": 3,
+   "explain": "This is von Hippel–Lindau disease. Loss of pVHL stabilizes the HIF-1/HIF-2 complexes, causing VEGF overexpression and tumor angiogenesis. (A: Menin loss causes MEN 1.) (B: RET activation underlies MEN 2 and MEN 3.) (C: Neurofibromin failing to inactivate p21ras underlies NF1.) (E: Activating Gsα mutations cause McCune-Albright syndrome.) Source: Ch 0400, von Hippel–Lindau Disease"
+  },
+  {
+   "q": "A thin 24-year-old woman has osteoporosis, muscle wasting and spotty pigmentation of the lips and conjunctivae. She had an atrial myxoma removed at 19. Urinary free cortisol is only marginally elevated and fluctuates over weeks, and the circadian cortisol rhythm is lost. What is the most likely cause of her hypercortisolism?",
+   "options": [
+    "Corticotrope pituitary adenoma from MEN 1",
+    "Ectopic ACTH from medullary thyroid carcinoma",
+    "Adrenocortical carcinoma from MEN 1",
+    "Adrenal adenoma from a postzygotic GNAS1 mutation",
+    "Primary pigmented nodular adrenal disease (PPNAD) in Carney complex"
+   ],
+   "answer": 4,
+   "explain": "Spotty pigmentation, cardiac myxoma and Cushing's syndrome indicate Carney complex. PPNAD is its most common endocrine manifestation, often in thin patients with marginal, periodic hypercortisolism and loss of circadian rhythm. (A: MEN 1 corticotrope tumors are uncommon (5%), and MEN 1 does not cause myxomas or spotty pigmentation.) (B: Ectopic ACTH from MTC occurs in MEN 2, which has no myxomas or spotty pigmentation.) (C: Adrenocortical carcinoma occurs in ~1% of MEN 1 patients and does not explain myxomas or pigmentation.) (D: Adrenal Cushing's from GNAS1 mutations occurs in McCune-Albright syndrome, with fibrous dysplasia and café au lait spots rather than myxomas.) Source: Ch 0400, Carney Complex"
+  },
+  {
+   "q": "A 6-year-old girl has breast development and vaginal bleeding, large irregular café au lait macules, and multiple bone lesions consistent with polyostotic fibrous dysplasia. Which genetic mechanism underlies her disorder?",
+   "options": [
+    "Postzygotic activating GNAS1 (Gsα) mutation present only in affected tissues",
+    "Inherited loss-of-function germline mutation in PRKAR1A",
+    "Autosomal dominant germline mutation in NF1",
+    "Germline RET codon 918 mutation",
+    "Germline mutation in CDC73"
+   ],
+   "answer": 0,
+   "explain": "Polyostotic fibrous dysplasia, café au lait pigmentation and peripheral precocious puberty are McCune-Albright syndrome, caused by postzygotic activating Gsα (GNAS1) mutations found only in abnormal tissues. (B: PRKAR1A mutations cause Carney complex type 1.) (C: NF1 can cause precocious puberty via optic glioma, but not polyostotic fibrous dysplasia, and it is not mosaic.) (D: RET codon 918 causes MEN 2B.) (E: CDC73 mutations cause hyperparathyroidism–jaw tumor syndrome.) Source: Ch 0400, McCune-Albright Syndrome"
+  },
+  {
+   "q": "A 45-year-old woman with MEN 1 has a 5-cm left adrenal mass found on her annual pancreatic MRI. Biochemical tests show no hormone excess. Which management is indicated?",
+   "options": [
+    "Repeat imaging in 1 year",
+    "Surgical removal",
+    "No action, because MEN 1 adrenal tumors are always benign",
+    "Start an SSA such as octreotide",
+    "Repeat imaging in 6 months and operate only if it becomes functional"
+   ],
+   "answer": 1,
+   "explain": "Malignancy risk rises with size, and size >4 cm is an indication for surgery for MEN 1 adrenal tumors. (A: Observation is for small, benign-appearing nonfunctioning tumors; >4 cm meets the surgical threshold.) (C: Adrenocortical carcinoma occurs in >10% of MEN 1 adrenal tumors >1 cm.) (D: SSAs are used for carcinoids and pancreatic NETs, not nonfunctioning adrenal tumors.) (E: Function is not required; size >4 cm alone is a surgical indication.) Source: Ch 0400, Treatment: Adrenocortical Tumors"
+  },
+  {
+   "q": "A 29-year-old man has primary hyperparathyroidism and a fibro-osseous tumor of the mandible. His mother had parathyroid surgery and a uterine tumor. MEN1 testing is negative. Which statement about his likely syndrome is correct?",
+   "options": [
+    "It is caused by RET codon 634 mutations",
+    "Pituitary prolactinoma is its most common feature",
+    "Early parathyroidectomy is advisable because parathyroid carcinoma is more frequent",
+    "Medullary thyroid carcinoma develops in almost all carriers",
+    "It is due to postzygotic mosaicism"
+   ],
+   "answer": 2,
+   "explain": "Hyperparathyroidism with fibro-osseous jaw tumors and uterine tumors indicates HPT-JT (CDC73/parafibromin). About 15% of its parathyroid tumors are carcinomas, so early parathyroidectomy is advisable. (A: RET codon 634 mutations cause MEN 2A.) (B: Pituitary tumors are features of MEN 1, not HPT-JT.) (D: MTC in almost all carriers is a feature of MEN 2.) (E: Postzygotic mosaicism describes McCune-Albright syndrome; HPT-JT is autosomal dominant.) Source: Ch 0400, Hyperparathyroidism–Jaw Tumor Syndrome"
+  },
+  {
+   "q": "A 52-year-old man with MEN 2A has inoperable metastatic medullary thyroid carcinoma with liver and bone metastases. Which systemic agent does the chapter describe as the most RET-selective and most effective?",
+   "options": [
+    "Streptozotocin",
+    "Diazoxide",
+    "Cabergoline",
+    "Selpercatinib",
+    "Everolimus"
+   ],
+   "answer": 3,
+   "explain": "TKR inhibitors (vandetanib, cabozantinib, selpercatinib) improve progression-free survival in inoperable or metastatic MTC; selpercatinib is the most RET-selective and most effective. (A: Streptozotocin is chemotherapy for pancreatic NETs; other chemotherapy has limited efficacy in MTC.) (B: Diazoxide is a medical treatment for insulinoma.) (C: Cabergoline treats prolactinomas.) (E: Everolimus (an mTOR inhibitor) is listed for unresectable carcinoid tumors.) Source: Ch 0400, Treatment: Medullary Thyroid Carcinoma"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0403-disorders-of-the-testes-and-male-reproductive-system",
+ "name": "Disorders of the Testes and Male Reproductive System (Harrison Ch 403)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 403: Disorders of the Testes and Male Reproductive System.",
+ "chapter": "Endocrinology",
+ "flashcards": [
+  {
+   "front": "LH vs FSH targets in the testis?",
+   "back": "LH → Leydig cells → testosterone; FSH → Sertoli cells → spermatogenesis and inhibin B (selectively suppresses FSH)"
+  },
+  {
+   "front": "Selective FSH rise with low inhibin B indicates?",
+   "back": "Seminiferous tubule damage (e.g., radiation)"
+  },
+  {
+   "front": "First clinical sign of male puberty?",
+   "back": "Testicular growth; growth spurt occurs at testicular volume ~10–12 mL"
+  },
+  {
+   "front": "Effects requiring DHT vs not requiring DHT?",
+   "back": "DHT: external genitalia, prostate, hair. Not required: Wolffian ducts, muscle, bone, erythropoiesis, spermatogenesis"
+  },
+  {
+   "front": "Conditions lowering vs raising SHBG?",
+   "back": "Low: androgens, obesity, diabetes, hypothyroidism, nephrotic syndrome. High: estrogen, hyperthyroidism, aging, HIV, hepatitis B/C, chronic inflammation, some anticonvulsants"
+  },
+  {
+   "front": "Low testosterone: what separates primary from secondary hypogonadism?",
+   "back": "LH: high = primary (testicular); low or inappropriately normal = secondary (hypothalamic-pituitary)"
+  },
+  {
+   "front": "How should testosterone be measured to diagnose deficiency?",
+   "back": "Fasting early-morning total T by LC-MS/MS in a CDC-certified lab; repeat; consistently low + symptoms = deficiency"
+  },
+  {
+   "front": "Morning total T >400 vs 200–400 ng/dL?",
+   "back": ">400 makes deficiency unlikely; 200–400 → repeat total T and measure free T"
+  },
+  {
+   "front": "When is free testosterone by equilibrium dialysis needed?",
+   "back": "Older men and conditions altering SHBG (e.g., obesity) — total T misleading"
+  },
+  {
+   "front": "Workup of secondary (low/normal LH) hypogonadism?",
+   "back": "Rule out systemic illness/drugs; measure prolactin and ferritin; other pituitary hormones; pituitary MRI"
+  },
+  {
+   "front": "Low T with high LH — key test?",
+   "back": "Karyotype to exclude Klinefelter syndrome"
+  },
+  {
+   "front": "Common causes of acquired secondary hypogonadism?",
+   "back": "Sellar mass, hyperprolactinemia, chronic illness, hemochromatosis, excessive exercise; anabolic steroids, opioids, marijuana, glucocorticoids, alcohol"
+  },
+  {
+   "front": "Common causes of primary testicular failure?",
+   "back": "Klinefelter, HIV, uncorrected cryptorchidism, chemotherapy, radiation, orchiectomy, prior orchitis"
+  },
+  {
+   "front": "Opioids and the gonadal axis?",
+   "back": "Suppress LH and testosterone (dose-related, worst with long-acting e.g. methadone) via κ-opioid receptors → sexual dysfunction, osteoporosis"
+  },
+  {
+   "front": "Obesity and testosterone?",
+   "back": "↓ SHBG → low total T but free T usually normal; weight loss raises total and free T"
+  },
+  {
+   "front": "Most important test in male infertility; WHO lower limit for sperm concentration?",
+   "back": "Semen analysis (2–3 days abstinence, analyze within 1 h, repeat); 15 million/mL (volume 1.5 mL, total motility 40%, normal forms 4%)"
+  },
+  {
+   "front": "Azoospermia with normal FSH and normal testicular biopsy?",
+   "back": "Suggests vas deferens obstruction — possibly surgically correctable"
+  },
+  {
+   "front": "Who gets Y-chromosome microdeletion testing; which region is most common?",
+   "back": "Nonobstructive azoospermia or severe oligozoospermia (<5 million/mL); AZFc most common (oligozoospermia, better sperm retrieval); passed to sons via ICSI"
+  },
+  {
+   "front": "Male infertility management by severity?",
+   "back": "Mild (15–20 M/mL): expectant; moderate (10–15 M/mL): IUI ± IVF/ICSI; severe (<10 M/mL): IVF with ICSI or donor sperm"
+  },
+  {
+   "front": "Definition of precocious puberty in boys?",
+   "back": "Testicular enlargement >4 mL before age 9 with accelerated growth and bone age"
+  },
+  {
+   "front": "Central precocious puberty: workup and treatment?",
+   "back": "Inappropriately high LH/FSH → head MRI (e.g., hypothalamic hamartoma); long-acting GnRH analogue (best for height if started before age 6)"
+  },
+  {
+   "front": "Gonadotropin-independent precocity: high T + high 17-OHP vs high DHEAS vs neither?",
+   "back": "17-OHP: CAH; DHEAS: adrenal tumor (CT); neither: testicular US for Leydig cell tumor; then LH-receptor/Gsα mutation"
+  },
+  {
+   "front": "Familial male-limited precocious puberty (testotoxicosis)?",
+   "back": "AD activating LH-receptor mutation; high T, suppressed LH; treat with steroidogenesis inhibitors (ketoconazole), antiandrogens, aromatase inhibitors"
+  },
+  {
+   "front": "McCune-Albright syndrome?",
+   "back": "Somatic activating Gsα mutation: precocity, café au lait spots, polyostotic fibrous dysplasia, endocrine autonomy"
+  },
+  {
+   "front": "Definition and most common cause of delayed puberty in boys?",
+   "back": "No puberty by age 14; self-limited (constitutional) delay (~60%)"
+  },
+  {
+   "front": "Clues favoring congenital hypogonadotropic hypogonadism over self-limited delay?",
+   "back": "Micropenis or history of cryptorchidism (both have low T, low gonadotropins, delayed bone age)"
+  },
+  {
+   "front": "Kallmann syndrome?",
+   "back": "GnRH deficiency + anosmia/hyposmia from failed GnRH neuron migration; ANOS1 (KAL1, X-linked), FGFR1 (AD), CHD7, PROK2/PROKR2; renal agenesis, synkinesia, cleft lip/palate"
+  },
+  {
+   "front": "Most frequent identifiable cause of normosmic IHH?",
+   "back": "GnRH receptor (GNRHR) mutations"
+  },
+  {
+   "front": "DAX1 mutation?",
+   "back": "X-linked adrenal hypoplasia congenita: neonatal adrenal insufficiency + hypogonadotropic hypogonadism"
+  },
+  {
+   "front": "Klinefelter syndrome: karyotype, frequency, testes?",
+   "back": "47,XXY, ~1 in 600 males; small firm testes 1–2 mL, hyalinized tubules, azoospermia the rule"
+  },
+  {
+   "front": "Klinefelter: hormones and associated risks?",
+   "back": "Low T, high estradiol and LH → gynecomastia; ↑ breast cancer (periodic mammography), SLE, diabetes, osteoporosis, NHL; ↓ prostate cancer"
+  },
+  {
+   "front": "Klinefelter fertility?",
+   "back": "Testicular sperm extraction + ICSI; offer fertility counseling before starting testosterone"
+  },
+  {
+   "front": "Cryptorchidism: natural history, risks and timing of surgery?",
+   "back": "Half descend by 6–18 months (<1% by 9 months); ↑ malignancy, infertility, hernia, torsion; surgery at 6–18 months; distinguish retractile testes"
+  },
+  {
+   "front": "Mumps orchitis?",
+   "back": "Up to 1/4 of adult men with mumps, mostly unilateral, days after parotitis; semen recovers in 3/4 unilateral vs 1/3 bilateral"
+  },
+  {
+   "front": "Testicular radiation thresholds?",
+   "back": "<1 Gy transient; 1–2 Gy temporary azoospermia; >2 Gy permanent azoospermia; Leydig dysfunction only >20 Gy"
+  },
+  {
+   "front": "Before chemotherapy in young men?",
+   "back": "Fertility preservation (sperm cryopreservation); alkylating agents, cisplatin, carboplatin, doxorubicin carry moderate–high infertility risk"
+  },
+  {
+   "front": "Gynecomastia: mechanism and definition of true gynecomastia?",
+   "back": "↑ estrogen:androgen ratio; glandular tissue >4 cm, firm, often tender (vs fat)"
+  },
+  {
+   "front": "Physiologic gynecomastia occurs when?",
+   "back": "Newborn, puberty (up to 2/3 of boys), aging"
+  },
+  {
+   "front": "Drugs causing gynecomastia?",
+   "back": "Spironolactone, AR blockers (enzalutamide), GnRH agonists, ketoconazole, estrogens/digitalis, cimetidine, imatinib, some antiretrovirals"
+  },
+  {
+   "front": "Gynecomastia: high hCG vs very high estradiol with suppressed LH?",
+   "back": "hCG → testicular US and chest CT for germ cell tumor; high E2 + low LH → testicular/adrenal estrogen-secreting tumor"
+  },
+  {
+   "front": "Treatment of long-standing vs painful gynecomastia?",
+   "back": "Long-standing: surgery; painful when surgery not possible: tamoxifen 20 mg/d (anastrozole no better than placebo)"
+  },
+  {
+   "front": "TRAVERSE trial results?",
+   "back": "TRT in hypogonadal men with/at risk of CVD: no ↑ MACE or prostate cancer; ↑ VTE, atrial fibrillation, AKI, fractures; early PSA rise"
+  },
+  {
+   "front": "Who should be screened or treated for low testosterone with aging?",
+   "back": "No population screening; test only men with symptoms/signs; treat confirmed low T + symptoms individually"
+  },
+  {
+   "front": "Gonadotropin therapy for fertility in secondary hypogonadism?",
+   "back": "hCG 1500 IU IM 3×/week; add FSH (75 IU 3×/week) if sperm low after 6 months; best predictors: testicular volume and postpubertal onset"
+  },
+  {
+   "front": "Why avoid oral 17α-alkylated androgens; exception?",
+   "back": "Hepatotoxicity (cholestasis, peliosis, hepatic neoplasms); exception: hereditary angioedema"
+  },
+  {
+   "front": "Testosterone formulation pitfalls?",
+   "back": "Esters: peaks/troughs (mood swings); undecanoate IM: POME (observe 30 min); gels: transfer to partner/child (cover, wash hands)"
+  },
+  {
+   "front": "Contraindications to testosterone therapy?",
+   "back": "Prostate/breast cancer; hct ≥50%; hypercoagulable state; severe untreated OSA; uncontrolled HF; MI/stroke/ACS within 4 months; PSA >3 or nodule needs urology first"
+  },
+  {
+   "front": "TRT hematocrit and PSA rules?",
+   "back": "Hct >54% → stop, check hypoxia/sleep apnea, restart lower dose; urology if PSA rises >1.4 ng/mL in year 1 or >4 ng/mL (confirmed)"
+  },
+  {
+   "front": "Clues to anabolic steroid use?",
+   "back": "Very muscular man with high hemoglobin/hematocrit, suppressed LH/FSH, low HDL and SHBG, small testes, low sperm count"
+  },
+  {
+   "front": "Anabolic steroid withdrawal: features and treatment?",
+   "back": "Prolonged hypogonadism, depression/suicidality, dependence; restore axis with clomiphene 50 mg/d or hCG; treat body image disorder"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 45-year-old man has low libido, fatigue and fewer morning erections. Two fasting early-morning total testosterone levels by LC-MS/MS are 190 and 180 ng/dL. LH and FSH are in the low-normal range. He takes no medications and has no systemic illness. What is the most appropriate next step?",
+   "options": [
+    "Measure prolactin and ferritin and evaluate the pituitary",
+    "Obtain a karyotype",
+    "Start testosterone without further evaluation",
+    "Perform a testicular ultrasound",
+    "Perform a GnRH stimulation test"
+   ],
+   "answer": 0,
+   "explain": "Low testosterone with low or inappropriately normal LH is secondary hypogonadism. After systemic causes are excluded, measure prolactin and ferritin, evaluate other pituitary hormones and obtain a pituitary MRI. (B: A karyotype is for low testosterone with elevated LH (primary failure) to diagnose Klinefelter syndrome.) (C: Secondary hypogonadism needs evaluation for a sellar lesion, hyperprolactinemia or hemochromatosis before treatment.) (D: Testicular ultrasound is for evaluating tumors (e.g., precocity or gynecomastia), not hypogonadotropic hypogonadism.) (E: GnRH stimulation testing is rarely used now that sensitive LH assays are available.) Source: Ch 0403, Approach to the Patient: Testosterone Deficiency"
+  },
+  {
+   "q": "A 24-year-old tall man is evaluated for infertility. He has small, firm testes (2 mL each) and bilateral gynecomastia. Testosterone is low, and LH and FSH are elevated. Semen analysis shows azoospermia. What is the most appropriate diagnostic test?",
+   "options": [
+    "MRI of the pituitary",
+    "Karyotype",
+    "Y-chromosome microdeletion testing",
+    "GnRH stimulation test",
+    "Serum prolactin"
+   ],
+   "answer": 1,
+   "explain": "Small firm testes, gynecomastia, low testosterone with high LH and azoospermia suggest Klinefelter syndrome. A karyotype should be performed in men with low testosterone and elevated LH. (A: Pituitary MRI is for secondary (low or normal LH) hypogonadism.) (C: Y microdeletion testing is for nonobstructive azoospermia once other causes are considered; this picture fits Klinefelter syndrome.) (D: The GnRH test is rarely used and doesn't diagnose primary testicular failure.) (E: Prolactin is part of the workup for hypogonadotropic hypogonadism.) Source: Ch 0403, Klinefelter Syndrome"
+  },
+  {
+   "q": "A 52-year-old man with a BMI of 38 kg/m² has fatigue and low libido. Morning total testosterone by LC-MS/MS is low on two occasions, and SHBG is low. Which test best determines whether he is truly testosterone deficient?",
+   "options": [
+    "Repeat total testosterone in the late afternoon",
+    "Pituitary MRI",
+    "Free testosterone by equilibrium dialysis",
+    "Karyotype",
+    "Free testosterone by tracer analogue assay"
+   ],
+   "answer": 2,
+   "explain": "In obesity and other conditions that alter SHBG, total testosterone can be misleading. Free testosterone measured by equilibrium dialysis is needed to diagnose deficiency. (A: Testosterone is lower in the late afternoon; it should be measured in the early morning.) (B: Deficiency must be confirmed before pituitary imaging.) (D: A karyotype is for primary hypogonadism with elevated LH.) (E: Tracer analogue free testosterone methods are inaccurate.) Source: Ch 0403, Measurement of Unbound Testosterone Levels; Obesity"
+  },
+  {
+   "q": "A 28-year-old, highly muscular man has acne and a hematocrit of 55%. LH and FSH are suppressed, HDL cholesterol and SHBG are low, and his testes are small with a low sperm density. What is the most likely explanation?",
+   "options": [
+    "Klinefelter syndrome",
+    "Kallmann syndrome",
+    "Prolactin-secreting pituitary adenoma",
+    "Androgenic-anabolic steroid use",
+    "Primary testicular failure after mumps orchitis"
+   ],
+   "answer": 3,
+   "explain": "A highly muscular man with raised hemoglobin and hematocrit, suppressed LH and FSH, low HDL and SHBG, and small testes with low sperm density should raise suspicion of androgenic-anabolic steroid use. (A: Klinefelter syndrome causes elevated LH and FSH with undervirilization.) (B: Kallmann syndrome presents with absent puberty and anosmia, not muscularity with erythrocytosis.) (C: Prolactinoma causes hypogonadotropic hypogonadism but not erythrocytosis, low HDL or marked muscularity.) (E: Primary testicular failure causes elevated LH and FSH.) Source: Ch 0403, Approach to the Patient: Androgenic-Anabolic Steroids Use"
+  },
+  {
+   "q": "A 60-year-old man with confirmed hypogonadism has received testosterone cypionate 200 mg every 2 weeks for 4 months. His symptoms have improved, but his hematocrit is now 55%. What is the most appropriate management?",
+   "options": [
+    "Continue the same dose and recheck the hematocrit in 1 year",
+    "Switch to oral 17α-methyltestosterone",
+    "Refer for prostate biopsy",
+    "Switch to long-acting testosterone undecanoate without interruption",
+    "Stop testosterone, evaluate for hypoxia and sleep apnea, and restart later at a lower dose"
+   ],
+   "answer": 4,
+   "explain": "If hematocrit rises above 54%, testosterone should be stopped until it falls. The patient is evaluated for hypoxia and sleep apnea, then testosterone is reinitiated at a lower dose. (A: A hematocrit above 54% requires stopping therapy, not routine annual follow-up.) (B: Oral 17α-alkylated androgens should not be used for replacement because of hepatotoxicity.) (C: Prostate referral is triggered by PSA changes or prostate findings, not erythrocytosis.) (D: Therapy should be interrupted until the hematocrit falls.) Source: Ch 0403, Monitoring Potential Adverse Experiences; Table 403-5"
+  },
+  {
+   "q": "A 7-year-old boy has rapid linear growth, advanced bone age and testicular volumes of 8 mL bilaterally. LH and FSH are elevated for his age, and testosterone is in the pubertal range. What is the most appropriate next step?",
+   "options": [
+    "MRI of the head",
+    "CT of the adrenal glands",
+    "Testicular ultrasound for a Leydig cell tumor",
+    "Measurement of 17α-hydroxyprogesterone",
+    "Karyotype"
+   ],
+   "answer": 0,
+   "explain": "Testicular enlargement before age 9 with gonadotropins elevated for age indicates gonadotropin-dependent (central) precocious puberty. CNS lesions such as a hypothalamic hamartoma should be excluded with an MRI of the head. (B: Adrenal CT is for gonadotropin-independent precocity with elevated testosterone and DHEAS.) (C: Testicular ultrasound for a Leydig cell tumor is for gonadotropin-independent precocity with normal 17α-hydroxyprogesterone and DHEAS.) (D: 17α-hydroxyprogesterone is measured when LH is suppressed (gonadotropin-independent).) (E: The chapter does not use a karyotype in the evaluation of precocious puberty.) Source: Ch 0403, Approach to the Patient: Precocious Puberty"
+  },
+  {
+   "q": "A 6-year-old boy has pubic hair, phallic growth and accelerated growth. His testes are small. Testosterone and 17α-hydroxyprogesterone are elevated, and LH is suppressed. What is the most likely diagnosis?",
+   "options": [
+    "Idiopathic central precocious puberty",
+    "Congenital adrenal hyperplasia",
+    "Leydig cell tumor",
+    "McCune-Albright syndrome",
+    "Familial male-limited precocious puberty"
+   ],
+   "answer": 1,
+   "explain": "High testosterone and 17α-hydroxyprogesterone with suppressed LH suggest CAH. Poorly controlled CAH causes virilization with low LH and small testes. (A: Central precocious puberty has gonadotropins inappropriately elevated for age and testicular enlargement.) (C: A Leydig cell tumor is considered when testosterone is high without raised 17α-hydroxyprogesterone or DHEAS.) (D: McCune-Albright syndrome features café au lait spots and polyostotic fibrous dysplasia.) (E: Activating LH-receptor mutations are considered only after CAH, androgen exposure and adrenal and testicular tumors are excluded.) Source: Ch 0403, Congenital Adrenal Hyperplasia; Approach to the Patient: Precocious Puberty"
+  },
+  {
+   "q": "A 16-year-old boy has no signs of puberty. He cannot smell coffee or perfume and was born with one kidney. Testosterone, LH and FSH are low, and bone age is delayed. What is the most likely diagnosis?",
+   "options": [
+    "Self-limited (constitutional) delayed puberty",
+    "Klinefelter syndrome",
+    "Kallmann syndrome",
+    "Familial male-limited precocious puberty",
+    "Prader-Willi syndrome"
+   ],
+   "answer": 2,
+   "explain": "Absent puberty with low gonadotropins plus anosmia and renal agenesis fits Kallmann syndrome. This is GnRH deficiency from failed migration of GnRH neurons, as with ANOS1 mutations. (A: Self-limited delayed puberty also has low testosterone and gonadotropins but is not associated with anosmia or renal agenesis.) (B: Klinefelter syndrome is primary testicular failure with elevated LH and FSH.) (D: Familial male-limited precocious puberty causes premature, not delayed, androgenization.) (E: Prader-Willi syndrome features obesity, hypotonia, intellectual disability and small hands and feet.) Source: Ch 0403, Congenital Disorders Associated with Gonadotropin Deficiency"
+  },
+  {
+   "q": "A 32-year-old man is evaluated for infertility. He has normal virilization and testes of normal size. Testosterone, LH and FSH are normal. Repeated semen analyses show azoospermia, and a testicular biopsy shows normal spermatogenesis. What is the most likely cause?",
+   "options": [
+    "Sertoli cell–only syndrome",
+    "Klinefelter syndrome",
+    "Hypogonadotropic hypogonadism",
+    "Obstruction of the vas deferens",
+    "Germ cell arrest at the primary spermatocyte stage"
+   ],
+   "answer": 3,
+   "explain": "A normal testicular biopsy in an azoospermic man with a normal FSH suggests obstruction of the vas deferens, which may be surgically correctable. (A: Sertoli cell–only syndrome shows absent germ cells on biopsy.) (B: Klinefelter syndrome has small testes, hyalinized tubules and high gonadotropins.) (C: Hypogonadotropic hypogonadism has low testosterone with low or inappropriately normal LH.) (E: Germ cell arrest would appear on biopsy as arrested maturation, not normal spermatogenesis.) Source: Ch 0403, Testicular Biopsy"
+  },
+  {
+   "q": "A 30-year-old lean man has 2 months of tender, rapidly enlarging glandular breast tissue measuring 5 cm. He takes no medications. Testicular examination is unremarkable. Serum hCG is elevated. What is the most appropriate next step?",
+   "options": [
+    "Reassurance and follow-up with serial examinations",
+    "Tamoxifen 20 mg/d",
+    "Anastrozole",
+    "Karyotype",
+    "Testicular ultrasound and chest CT"
+   ],
+   "answer": 4,
+   "explain": "Recent, rapidly growing, tender gynecomastia over 4 cm in a lean man warrants evaluation. An elevated hCG calls for testicular ultrasound and chest CT to locate an hCG-producing tumor. (A: Serial follow-up suits long-standing, small (<4 cm) gynecomastia, not this presentation.) (B: Tamoxifen is for painful gynecomastia when surgery can't be done, after the cause is evaluated.) (C: Anastrozole was no more effective than placebo for established gynecomastia.) (D: A karyotype is obtained in men with very small testes; his examination is normal.) Source: Ch 0403, Pathologic Gynecomastia (Fig. 403-7)"
+  },
+  {
+   "q": "A 34-year-old man developed hypogonadotropic hypogonadism after surgery for a pituitary adenoma. He went through normal puberty and now wants to father a child. His testes are 15 mL. Which treatment is the most appropriate first step?",
+   "options": [
+    "hCG 1500 IU intramuscularly three times weekly",
+    "Transdermal testosterone gel",
+    "FSH injections alone",
+    "IVF with intracytoplasmic sperm injection",
+    "Oral 17α-methyltestosterone"
+   ],
+   "answer": 0,
+   "explain": "Gonadotropin therapy restores fertility in gonadotropin deficiency. Treatment usually begins with hCG alone, 1500 IU IM three times weekly being a reasonable starting dose. Postpubertal onset and larger testes predict success. (B: Testosterone replacement corrects androgen deficiency but doesn't restore fertility; gonadotropins are used for that.) (C: FSH is added only if sperm counts stay low after about 6 months of hCG.) (D: Secondary hypogonadism is highly amenable to gonadotropins; IVF/ICSI is reserved for severe defects.) (E: Oral 17α-alkylated androgens are hepatotoxic and should not be used for replacement.) Source: Ch 0403, Gonadotropins"
+  },
+  {
+   "q": "A 68-year-old man has symptoms of hypogonadism and two low morning testosterone levels. Digital rectal examination is normal, and his PSA is 3.8 ng/mL. He has no urinary symptoms. What is the most appropriate next step before considering testosterone therapy?",
+   "options": [
+    "Start testosterone and recheck PSA in 3–6 months",
+    "Urologic evaluation",
+    "Start testosterone gel, which does not affect PSA",
+    "Start testosterone, since TRAVERSE showed no increase in prostate cancer",
+    "Testosterone is permanently contraindicated at any PSA above 3 ng/mL"
+   ],
+   "answer": 1,
+   "explain": "Testosterone should not be given without further urologic evaluation to men with a PSA over 3 ng/mL, a palpable nodule or induration, or severe LUTS. (A: PSA >3 ng/mL requires urologic evaluation before starting.) (C: The chapter gives no formulation exemption; PSA rises after starting TRT.) (D: TRAVERSE findings don't remove the requirement for evaluation when PSA exceeds 3 ng/mL.) (E: PSA >3 is a condition for caution and evaluation, not an absolute contraindication.) Source: Ch 0403, Contraindications for Testosterone Administration"
+  },
+  {
+   "q": "A 66-year-old man with hypogonadism had a myocardial infarction 2 years ago. He asks about the cardiovascular safety of testosterone. Which statement reflects the TRAVERSE trial findings?",
+   "options": [
+    "Testosterone increased major adverse cardiovascular events",
+    "Testosterone reduced major adverse cardiovascular events",
+    "Major adverse cardiovascular events did not differ, but venous thromboembolism and atrial fibrillation were more frequent",
+    "High-grade prostate cancer was more frequent with testosterone",
+    "Testosterone improved cognition in men without cognitive deficits"
+   ],
+   "answer": 2,
+   "explain": "In TRAVERSE, MACE did not differ between testosterone and placebo. Testosterone was associated with more venous thromboembolism, atrial fibrillation, acute kidney injury and fractures. (A: The incidence of MACE did not differ between groups.) (B: No reduction in MACE was reported.) (D: High-grade and any prostate cancer were low and did not differ between groups.) (E: Testosterone does not improve memory or cognition in men without cognitive deficits.) Source: Ch 0403, Aging-Related Changes; Cardiovascular Risk"
+  },
+  {
+   "q": "A 14-month-old boy has had a unilateral undescended testis since birth. It is not palpable in the scrotum and cannot be pulled down on examination. What is the most appropriate management?",
+   "options": [
+    "Observe until puberty",
+    "No treatment, because this is a retractile testis",
+    "Re-examine at age 3 years",
+    "Surgical correction now",
+    "Delay surgery until after puberty to protect fertility"
+   ],
+   "answer": 3,
+   "explain": "Surgical correction of cryptorchidism is usually performed between 6 and 18 months of age. Undescended testes carry increased risks of malignancy, infertility, hernia and torsion, and most testes that will descend have done so by 9 months. (A: Waiting until puberty is outside the recommended 6–18-month window.) (B: A retractile testis can be pulled into the scrotum; this one cannot.) (C: Fewer than 1% remain undescended by 9 months, so further waiting is not expected to help.) (E: Unilateral cryptorchidism is associated with reduced sperm count even when corrected before puberty, so delay offers no fertility benefit.) Source: Ch 0403, Cryptorchidism"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0404-disorders-of-the-female-reproductive-system",
+ "name": "Disorders of the Female Reproductive System (Harrison Ch 404)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 404: Disorders of the Female Reproductive System.",
+ "chapter": "Endocrinology",
+ "flashcards": [
+  {
+   "front": "Why do germ cells fail to persist in 45,X Turner syndrome?",
+   "back": "They migrate normally, but survival needs pregranulosa cells that depend on both X chromosomes"
+  },
+  {
+   "front": "Ovarian germ cell number: peak and at birth?",
+   "back": "Peak 6–7 million at 20 weeks of gestation; 1–2 million primordial follicles at birth (nonrenewable pool)"
+  },
+  {
+   "front": "At what meiotic stage does the oocyte wait until ovulation?",
+   "back": "Prophase of the first meiotic division; meiosis resumes just before ovulation (LH surge)"
+  },
+  {
+   "front": "Role of AMH in follicle recruitment?",
+   "back": "Made by small preantral/early antral follicles; restrains FSH-driven recruitment, limiting follicles entering the growing pool"
+  },
+  {
+   "front": "AMH as a clinical marker?",
+   "back": "Marker of ovarian reserve (stable across the cycle, unlike inhibin B); peaks early twenties, falls by menopause; increased in PCOS"
+  },
+  {
+   "front": "When does the dominant follicle emerge, and what marks it?",
+   "back": "Within 5–7 days of menses onset; largest, many FSH receptors, high aromatase, high estradiol and inhibin A"
+  },
+  {
+   "front": "Two-cell model of ovarian estrogen synthesis?",
+   "back": "Theca cells (LH) make androstenedione/testosterone from cholesterol; granulosa cells (FSH, aromatase) convert them to estradiol"
+  },
+  {
+   "front": "Where are FSH vs LH receptors in the follicle?",
+   "back": "FSH: granulosa cells only; LH: theca cells, and granulosa cells only late (FSH-induced)"
+  },
+  {
+   "front": "Do ovarian stromal cells secrete androgens? Hyperthecosis?",
+   "back": "Stromal cells proliferate with androgens (PCOS) but do not secrete them; in hyperthecosis luteinized stromal theca cells make high androgens"
+  },
+  {
+   "front": "Main source of luteal progesterone?",
+   "back": "Luteinized granulosa cells of the corpus luteum (LH-dependent)"
+  },
+  {
+   "front": "How does early pregnancy maintain the corpus luteum?",
+   "back": "Trophoblast hCG binds the shared LH receptor, rescuing the corpus luteum until the luteal-placental shift (6–10 weeks)"
+  },
+  {
+   "front": "Progesterone effects used clinically?",
+   "back": "Secretory endometrium, thick viscous cervical mucus, inhibits uterine contractions, raises basal body temperature (ovulation marker)"
+  },
+  {
+   "front": "Estrogen vs progesterone in breast development?",
+   "back": "Estrogen: ductal system; progesterone: glandular development"
+  },
+  {
+   "front": "Why is bioavailable testosterone high in PCOS?",
+   "back": "Insulin, androgens and estrogens modulate binding-protein (e.g., SHBG) levels, contributing to high bioavailable testosterone"
+  },
+  {
+   "front": "Inhibin, activin and follistatin effects on FSH?",
+   "back": "Inhibin A/B inhibit FSH; activin stimulates FSH; follistatin inhibits FSH by binding activin"
+  },
+  {
+   "front": "Source of inhibin B vs inhibin A?",
+   "back": "Inhibin B: granulosa cells of small antral follicles (early follicular); inhibin A: dominant follicle and corpus luteum"
+  },
+  {
+   "front": "GnRH pulse frequency and LH vs FSH?",
+   "back": "Slow pulses favor FSH; faster, larger pulses favor LH"
+  },
+  {
+   "front": "Site of estrogen negative vs positive feedback in women?",
+   "back": "Negative: mainly hypothalamus (via KNDy neurons); positive: pituitary → LH surge (GnRH permissive)"
+  },
+  {
+   "front": "Why does only one follicle usually mature?",
+   "back": "Inhibin B, estradiol and inhibin A tightly restrain FSH; higher FSH (older age, exogenous gonadotropins) → multiple gestation"
+  },
+  {
+   "front": "What triggers the LH surge, and how long to ovulation?",
+   "back": "Exponential estradiol rise (positive feedback); surge precedes follicle rupture by 24–36 h"
+  },
+  {
+   "front": "What starts follicle recruitment for the next cycle?",
+   "back": "FSH rise in the late luteal phase as steroid and inhibin A feedback falls; ~20% rise suffices"
+  },
+  {
+   "front": "Kisspeptin/KNDy system in puberty?",
+   "back": "KISS1R (GPR54) mutations prevent puberty; neurokinin B (TAC3) stimulates and dynorphin inhibits GnRH via kisspeptin"
+  },
+  {
+   "front": "Anosmia plus hypogonadotropic hypogonadism — why linked?",
+   "back": "GnRH neurons migrate from the olfactory placode with olfactory neurons across the cribriform plate (Kallmann; Bosma arhinia)"
+  },
+  {
+   "front": "Mini-puberty of infancy?",
+   "back": "Postnatal FSH rise (much higher in girls) → estradiol and inhibin B without ovulation; axis quiet by 12–20 months"
+  },
+  {
+   "front": "Earliest gonadotropin pattern of puberty?",
+   "back": "LH and FSH pulses only during sleep; pulsatile LH is a faithful marker of GnRH secretion"
+  },
+  {
+   "front": "Normal menstrual cycle length and variability?",
+   "back": "~28 days (25–35); ±2 days cycle to cycle; bleeding 4–6 days; regular within 2–4 years of menarche"
+  },
+  {
+   "front": "Which phase sets cycle-length variability?",
+   "back": "Follicular phase; luteal phase is constant at 12–14 days"
+  },
+  {
+   "front": "Tests that ovulation occurred?",
+   "back": "Serum progesterone >3 ng/mL ~7 days after ovulation; BBT rise 0.24°C in second half; urinary LH surge (ovulation ~36 h later)"
+  },
+  {
+   "front": "Do absent premenstrual (moliminal) symptoms mean anovulation?",
+   "back": "No — they suggest ovulation when present, but absence cannot be used as evidence of anovulation"
+  },
+  {
+   "front": "Mittelschmerz?",
+   "back": "Midcycle pelvic discomfort thought due to rapid expansion of the dominant follicle at ovulation"
+  },
+  {
+   "front": "Sequence of female puberty?",
+   "back": "Thelarche usually first (~60%), then pubic/axillary hair (adrenarche, DHEA); menarche ~2 years after thelarche, average 12.5 years in US"
+  },
+  {
+   "front": "Peak growth velocity in girls and what ends growth?",
+   "back": "~7 cm/year (less than boys); estrogen-driven epiphyseal closure"
+  },
+  {
+   "front": "Definition of precocious puberty in girls?",
+   "back": "Secondary sexual characteristics before age 8 (follow-up favored over <7 white/<6 Black thresholds)"
+  },
+  {
+   "front": "Hallmarks of central precocious puberty?",
+   "back": "Pulsatile LH, 2–3-fold LH/FSH rise to GnRH/agonist, bone age advanced >2 SD, growth acceleration, progression"
+  },
+  {
+   "front": "Cause and treatment of central precocious puberty in girls?",
+   "back": "~85% idiopathic (exclude CNS lesions, e.g., hamartoma; cranial MRI); GnRH agonist to preserve adult height"
+  },
+  {
+   "front": "Familial central precocious puberty genes?",
+   "back": "Loss-of-function in imprinted MKRN3 and DLK1 (KISS1/KISS1R/PROKR2 activating — rare, not routine tests)"
+  },
+  {
+   "front": "Lab pattern of peripheral precocious puberty?",
+   "back": "Suppressed gonadotropins with elevated estradiol (GnRH-independent)"
+  },
+  {
+   "front": "Causes of peripheral precocious puberty?",
+   "back": "CAH, estrogen-producing adrenal/ovarian tumors, hCG-producing tumors, exogenous sex steroids (or lavender/tea-tree oil), McCune-Albright, aromatase excess"
+  },
+  {
+   "front": "Treatment of peripheral precocious puberty?",
+   "back": "Treat the cause; aromatase inhibitors, steroidogenesis inhibitors, ER blockers; watch for secondary central precocity (McCune-Albright, CAH)"
+  },
+  {
+   "front": "Premature thelarche?",
+   "back": "Breast development before age 2 without progression, bone-age advance or height loss"
+  },
+  {
+   "front": "Premature adrenarche — what to exclude and associations?",
+   "back": "Exclude late-onset CAH and androgen-secreting tumors; linked to obesity, hyperinsulinemia, later PCOS"
+  },
+  {
+   "front": "Precocious-only tests in puberty workup?",
+   "back": "17-hydroxyprogesterone, β-hCG, ACTH stimulation test"
+  },
+  {
+   "front": "Delayed puberty definition in girls?",
+   "back": "No secondary sexual characteristics by age 13"
+  },
+  {
+   "front": "Most common ovarian cause of delayed puberty?",
+   "back": "Turner syndrome (ovarian causes = 25–40% of delayed puberty in girls)"
+  },
+  {
+   "front": "Reversible causes of delayed puberty in girls?",
+   "back": "Systemic illness (celiac, renal), endocrinopathy (diabetes, hypothyroidism), low energy balance → functional HA; together ~25%"
+  },
+  {
+   "front": "Delayed-puberty-only tests?",
+   "back": "CBC, ESR/CRP, electrolytes/renal, liver enzymes, IGF-1/IGFBP-3, urinalysis, celiac panel, prolactin, karyotype"
+  },
+  {
+   "front": "Breast development in congenital hypogonadotropic hypogonadism?",
+   "back": "~50% have some breast development; 10% report 1–2 episodes of vaginal bleeding"
+  },
+  {
+   "front": "Must-not-miss in primary hypogonadotropic hypogonadism?",
+   "back": "Neuroanatomic (CNS) causes — less common in girls than boys but always rule out"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 7-year-old girl has had progressive breast development and pubic hair for 8 months, with recent growth acceleration. Bone age is advanced by more than 2 standard deviations. LH and FSH rise threefold after a GnRH agonist, and cranial MRI is normal. What is the mainstay of treatment?",
+   "options": [
+    "GnRH agonist therapy",
+    "Aromatase inhibitor",
+    "Estrogen receptor blocker",
+    "Observation, as for premature thelarche",
+    "Steroidogenesis inhibitor"
+   ],
+   "answer": 0,
+   "explain": "This is central precocious puberty (progression, growth acceleration, bone age >2 SD advanced, 2- to 3-fold LH/FSH response). GnRH agonists that desensitize the pituitary are the mainstay, to prevent premature epiphyseal closure and preserve adult height. (B: Aromatase inhibitors limit steroid effects in peripheral precocious puberty.) (C: ER blockers are used in peripheral precocious puberty.) (D: Premature thelarche occurs before age 2 without progression or bone-age advance.) (E: Steroidogenesis inhibitors are for peripheral precocious puberty.) Source: Ch 0404, Precocious Puberty"
+  },
+  {
+   "q": "A 6-year-old girl has breast development. Serum estradiol is elevated, and LH and FSH are suppressed. Which mechanism best explains her puberty?",
+   "options": [
+    "Early activation of the hypothalamic-pituitary-ovarian axis",
+    "A GnRH-independent source of estrogen",
+    "Loss-of-function mutation in MKRN3",
+    "Hypothalamic hamartoma",
+    "Activating mutation in KISS1R"
+   ],
+   "answer": 1,
+   "explain": "Suppressed gonadotropins with elevated estradiol define peripheral (GnRH-independent) precocious puberty. (A: Central precocious puberty shows pulsatile LH and an enhanced gonadotropin response, not suppressed gonadotropins.) (C: MKRN3 loss-of-function causes familial central precocious puberty.) (D: Hamartomas are central (GnRH-dependent) causes.) (E: Activating KISS1R mutations cause central precocious puberty.) Source: Ch 0404, Precocious Puberty"
+  },
+  {
+   "q": "A 15-year-old girl has no breast development. Her FSH is markedly elevated. Which cause of delayed puberty is most likely?",
+   "options": [
+    "Functional hypothalamic amenorrhea",
+    "Kallmann syndrome",
+    "Turner syndrome",
+    "Craniopharyngioma",
+    "Prolactinoma"
+   ],
+   "answer": 2,
+   "explain": "Elevated FSH means a hypergonadotropic (ovarian) cause. Ovarian causes account for 25–40% of delayed puberty in girls, most often Turner syndrome. (A: Functional hypothalamic amenorrhea is a hypogonadotropic cause.) (B: Kallmann syndrome is hypogonadotropic.) (D: Craniopharyngioma is a hypogonadotropic CNS cause.) (E: Prolactinoma is listed among hypogonadotropic causes.) Source: Ch 0404, Delayed Puberty"
+  },
+  {
+   "q": "A 30-year-old woman with regular 28-day cycles wants to confirm that she ovulates. Which finding provides evidence that ovulation occurred?",
+   "options": [
+    "Detection of a urinary LH surge",
+    "A normal serum AMH level",
+    "An early follicular phase rise in inhibin B",
+    "Serum progesterone >3 ng/mL about 7 days after presumed ovulation",
+    "A fall in basal body temperature in the second half of the cycle"
+   ],
+   "answer": 3,
+   "explain": "A serum progesterone >3 ng/mL about 7 days after ovulation is evidence that ovulation occurred. (A: The presence of an apparent LH surge does not guarantee that ovulation will occur.) (B: AMH is a marker of ovarian reserve, not of ovulation.) (C: Inhibin B rises with follicle recruitment in the early follicular phase, before ovulation.) (E: Progesterone raises basal body temperature (by 0.24°C) in the second half of the cycle.) Source: Ch 0404, Clinical Assessment of Ovarian Function"
+  },
+  {
+   "q": "A couple trying to conceive uses a urinary ovulation predictor kit, which turns positive this morning. When is ovulation expected?",
+   "options": [
+    "Within the next hour",
+    "In 5–7 days",
+    "In 12–14 days",
+    "In about 7 days",
+    "In about 36 hours"
+   ],
+   "answer": 4,
+   "explain": "Ovulation occurs about 36 h after the LH surge, so urinary LH can help time intercourse. (A: The LH surge precedes follicle rupture by 24–36 h, not minutes.) (B: 5–7 days after menses onset is when the dominant follicle emerges.) (C: 12–14 days is the length of the luteal phase.) (D: About 7 days after ovulation is when serum progesterone is measured.) Source: Ch 0404, Clinical Assessment of Ovarian Function"
+  },
+  {
+   "q": "A 32-year-old woman notes that her cycles vary from 26 to 34 days. Which part of the cycle accounts for most variability in cycle length?",
+   "options": [
+    "Follicular phase",
+    "Luteal phase",
+    "Duration of menstrual bleeding",
+    "Interval from the LH surge to follicle rupture",
+    "Timing of the luteal-placental shift"
+   ],
+   "answer": 0,
+   "explain": "The luteal phase is relatively constant at 12–14 days, so cycle-length variability comes mainly from the follicular phase. (B: The luteal phase is relatively constant at 12–14 days.) (C: Bleeding lasts 4–6 days in ovulatory cycles and does not set cycle length.) (D: The LH surge precedes rupture by a narrow 24–36 h.) (E: The luteal-placental shift happens only after conception (6–10 weeks).) Source: Ch 0404, Clinical Assessment of Ovarian Function"
+  },
+  {
+   "q": "A 28-year-old woman asks how her egg supply develops over life. Which statement about ovarian germ cells is correct?",
+   "options": [
+    "New oocytes form throughout reproductive life",
+    "Germ cell number peaks at about 6–7 million at 20 weeks of gestation and declines thereafter",
+    "Germ cell number peaks at puberty",
+    "About 1–2 million germ cells remain at menopause",
+    "Oocytes complete the first meiotic division before birth"
+   ],
+   "answer": 1,
+   "explain": "Germ cells reach a maximum of 6–7 million by 20 weeks of gestation, then decline by atresia; 1–2 million remain at birth. (A: The ovary appears to contain a nonrenewable pool of germ cells.) (C: The peak is at mid-gestation, not puberty.) (D: 1–2 million is the number at birth.) (E: The oocyte remains in prophase of the first meiotic division until just before ovulation.) Source: Ch 0404, Development of the Ovary and Early Follicular Growth"
+  },
+  {
+   "q": "A 34-year-old woman wants her ovarian reserve assessed and asks whether the blood test can be drawn on any day of her cycle. Which marker is preferred for this purpose?",
+   "options": [
+    "Inhibin B",
+    "Estradiol",
+    "Anti-müllerian hormone",
+    "LH pulse frequency",
+    "Progesterone"
+   ],
+   "answer": 2,
+   "explain": "AMH is a marker of ovarian reserve, with advantages over inhibin B because it is relatively stable across the menstrual cycle. (A: Inhibin B changes across the cycle with follicle recruitment.) (B: Estradiol rises across the follicular phase.) (D: Pulsatile LH is a marker of GnRH secretion, not ovarian reserve.) (E: Progesterone is used to show that ovulation occurred.) Source: Ch 0404, Ovarian Peptides"
+  },
+  {
+   "q": "A 24-year-old woman with irregular menses and hirsutism has a markedly elevated serum anti-müllerian hormone (AMH) level. What best explains the elevated AMH?",
+   "options": [
+    "Secretion of AMH by the corpus luteum",
+    "Secretion of AMH by proliferating stromal cells",
+    "Secretion of AMH by theca cells under LH stimulation",
+    "An abundance of small follicles",
+    "Approaching menopause"
+   ],
+   "answer": 3,
+   "explain": "AMH is produced by granulosa cells of small preantral and early antral follicles and is increased in PCOS because of the abundance of small follicles. (A: The corpus luteum secretes inhibin A, progesterone and relaxin, not AMH.) (B: Stromal cells proliferate in response to androgens but are not the AMH source.) (C: AMH comes from granulosa cells, not theca cells.) (E: AMH decreases markedly by menopause.) Source: Ch 0404, Ovarian Peptides"
+  },
+  {
+   "q": "A woman undergoing infertility treatment receives exogenous gonadotropins. Why does this treatment increase her risk of multiple gestation?",
+   "options": [
+    "Inhibin B rises and suppresses the dominant follicle",
+    "Progesterone triggers an early LH surge",
+    "Ovarian activin acts as an endocrine stimulator of FSH",
+    "AMH increases follicle sensitivity to FSH",
+    "It overrides the tight FSH negative feedback that normally lets only one follicle mature"
+   ],
+   "answer": 4,
+   "explain": "Precise negative feedback restraint of FSH is what allows only a single follicle to mature. Higher FSH from exogenous gonadotropins raises the risk of multiple gestation. (A: Inhibin B restrains FSH secretion; it does not suppress the dominant follicle.) (B: Low peri-ovulatory progesterone is not required for the surge and affects only its timing.) (C: Excess serum follistatin makes an endocrine role for ovarian activin unlikely.) (D: AMH restrains FSH action on follicle recruitment.) Source: Ch 0404, The Follicular Phase"
+  },
+  {
+   "q": "A 17-year-old girl has never had breast development and cannot smell. LH and FSH are low. What is the developmental basis of her condition?",
+   "options": [
+    "Failure of GnRH neurons to migrate from the olfactory placode",
+    "Loss of pregranulosa cells from absence of a second X chromosome",
+    "Galactosemia damaging the ovary",
+    "Autoimmune oophoritis",
+    "Loss-of-function mutation in MKRN3"
+   ],
+   "answer": 0,
+   "explain": "GnRH neurons arise in the olfactory placode and migrate across the cribriform plate with olfactory neurons. Failed migration causes hypogonadotropic hypogonadism with anosmia (Kallmann syndrome). (B: Loss of pregranulosa cell support is the Turner mechanism, which raises FSH.) (C: Galactosemia is a hypergonadotropic ovarian cause.) (D: Autoimmune oophoritis is a hypergonadotropic ovarian cause.) (E: MKRN3 loss-of-function causes central precocious puberty.) Source: Ch 0404, Hypothalamic and Pituitary Secretion"
+  },
+  {
+   "q": "A 29-year-old woman in the midluteal phase has a basal body temperature that rose after ovulation, and her cervical mucus has become thick and viscous. Which hormone is responsible for these changes?",
+   "options": [
+    "Estradiol",
+    "Progesterone",
+    "Inhibin A",
+    "Relaxin",
+    "FSH"
+   ],
+   "answer": 1,
+   "explain": "Progesterone increases the viscosity of cervical mucus and raises basal body temperature, a clinical marker of ovulation. (A: Estrogens thin the cervical mucus.) (C: Inhibin A selectively inhibits FSH.) (D: Relaxin promotes decidualization and endometrial vascularization.) (E: FSH drives follicle recruitment and aromatase activity, not mucus or temperature changes.) Source: Ch 0404, Ovarian Steroids"
+  },
+  {
+   "q": "A 7-year-old girl has pubic and axillary hair but no breast development. Her growth is normal, and puberty is not progressing. Which conditions must be distinguished from this presentation?",
+   "options": [
+    "Premature thelarche",
+    "Functional hypothalamic amenorrhea",
+    "Late-onset congenital adrenal hyperplasia or an androgen-secreting tumor",
+    "Turner syndrome",
+    "Kallmann syndrome"
+   ],
+   "answer": 2,
+   "explain": "Premature adrenarche without progressive pubertal development must be distinguished from late-onset congenital adrenal hyperplasia and androgen-secreting tumors. (A: Premature thelarche is breast development, usually before age 2.) (B: Functional hypothalamic amenorrhea is a cause of delayed puberty.) (D: Turner syndrome causes delayed puberty.) (E: Kallmann syndrome causes absent or delayed puberty.) Source: Ch 0404, Precocious Puberty"
+  },
+  {
+   "q": "A 14-year-old girl has no breast development, and her FSH is elevated. Which test belongs to the evaluation of delayed puberty but not to that of precocious puberty?",
+   "options": [
+    "17-Hydroxyprogesterone",
+    "β-hCG",
+    "ACTH stimulation test",
+    "Karyotype",
+    "GnRH agonist stimulation test"
+   ],
+   "answer": 3,
+   "explain": "Karyotype is among the tests for delayed puberty only; Turner syndrome is the most common ovarian cause. (A: 17-Hydroxyprogesterone is a precocious-puberty test.) (B: β-hCG is a secondary test for precocious puberty.) (C: The ACTH stimulation test is for precocious puberty.) (E: The GnRH/agonist stimulation test is used in both precocious and delayed puberty.) Source: Ch 0404, Disorders of Puberty (Table 404-2)"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0405-menstrual-disorders-and-pelvic-pain",
+ "name": "Menstrual Disorders and Pelvic Pain (Harrison Ch 405)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 405: Menstrual Disorders and Pelvic Pain.",
+ "chapter": "Endocrinology",
+ "flashcards": [
+  {
+   "front": "Normal menstrual cycle parameters?",
+   "back": "Every 21–35 days, lasting 4–7 days, up to 80 mL blood loss"
+  },
+  {
+   "front": "PALM-COEIN causes of abnormal uterine bleeding?",
+   "back": "Structural: polyp, adenomyosis, leiomyoma, malignancy/hyperplasia. Nonstructural: coagulopathy, ovulatory dysfunction, endometrial, iatrogenic, not yet classified"
+  },
+  {
+   "front": "When to evaluate primary amenorrhea?",
+   "back": "Age 15–16 with normal growth and secondary sex characteristics; age 13 without them or height <3rd percentile; age 12–13 with breasts and cyclic pelvic pain; within 2 years of breast development without menarche"
+  },
+  {
+   "front": "When to evaluate secondary amenorrhea/oligomenorrhea?",
+   "back": "3 months of amenorrhea (6 if cycles were irregular), intervals >35 or <21 days, or bleeding >7 days"
+  },
+  {
+   "front": "Most common cause of amenorrhea?",
+   "back": "Pregnancy — exclude in every case regardless of history"
+  },
+  {
+   "front": "First tests for a disorder of ovulation (after outflow causes excluded)?",
+   "back": "Pregnancy test, FSH (ovarian vs central), assessment of hyperandrogenism"
+  },
+  {
+   "front": "Normal puberty with a blind vagina — differential?",
+   "back": "Transverse vaginal septum or imperforate hymen, müllerian agenesis (MRKH; WNT4), androgen insensitivity syndrome"
+  },
+  {
+   "front": "Androgen insensitivity vs müllerian agenesis?",
+   "back": "AIS: 46,XY, absent pubic/axillary hair, testosterone in male range. Müllerian agenesis: normal hair, female testosterone"
+  },
+  {
+   "front": "Management of complete androgen insensitivity?",
+   "back": "Gonadectomy (gonadoblastoma risk) after breast development and growth spurt, then estrogen replacement; vaginal dilatation if needed"
+  },
+  {
+   "front": "5α-reductase type 2 deficiency vs AIS?",
+   "back": "Similar presentation but virilizes at puberty"
+  },
+  {
+   "front": "Asherman's syndrome?",
+   "back": "Intrauterine adhesions → secondary amenorrhea or hypomenorrhea; >90% from curettage for pregnancy complications; genital TB where endemic"
+  },
+  {
+   "front": "Outflow tract obstruction — presentation and timing of surgery?",
+   "back": "Cyclic lower abdominal pain or dysmenorrhea without menses; operate as soon as diagnosed (retrograde flow raises endometriosis risk)"
+  },
+  {
+   "front": "Hypogonadotropic hypogonadism — labs and key test for all?",
+   "back": "Low estrogen with normal or low LH/FSH; measure prolactin in every patient"
+  },
+  {
+   "front": "Postpartum causes of hypogonadotropic amenorrhea besides breastfeeding?",
+   "back": "Sheehan's syndrome (pituitary necrosis), lymphocytic hypophysitis"
+  },
+  {
+   "front": "Kallmann's syndrome?",
+   "back": "Isolated hypogonadotropic hypogonadism with anosmia (half of women with IHH)"
+  },
+  {
+   "front": "Functional hypothalamic amenorrhea — cause and diagnosis?",
+   "back": "Energy intake/expenditure mismatch and/or stress; diagnosis of exclusion: low gonadotropins, normal prolactin; exclude eating disorders, excess exercise, chronic disease"
+  },
+  {
+   "front": "Hypothalamic amenorrhea — when to get cranial MRI?",
+   "back": "Atypical history, headache, other hypothalamic signs, or any hyperprolactinemia (even mild)"
+  },
+  {
+   "front": "Primary ovarian insufficiency — definition and best marker?",
+   "back": "Ovarian failure before age 40 (~10% of secondary amenorrhea); elevated FSH (better than LH); AMH low; may wax and wane"
+  },
+  {
+   "front": "Workup of every patient with POI?",
+   "back": "Karyotype, adrenal (anti-cortical/21-hydroxylase) antibodies, TFTs and TPO antibodies, FMR1 premutation screen, bone density; NOT ovarian biopsy"
+  },
+  {
+   "front": "Why screen POI for FMR1 premutation?",
+   "back": "Fragile X premutation carriers get early ovarian insufficiency; male children with FMR1 mutations risk severe intellectual disability"
+  },
+  {
+   "front": "Most common chromosomal cause of POI?",
+   "back": "Turner's syndrome"
+  },
+  {
+   "front": "Fertility preservation before gonadotoxic chemo or pelvic radiation?",
+   "back": "Offer ovarian, oocyte or embryo cryopreservation"
+  },
+  {
+   "front": "Gonadotropin-secreting tumor in a reproductive-age woman?",
+   "back": "High (not low) estrogen, ovarian hyperstimulation or dysfunctional bleeding"
+  },
+  {
+   "front": "Hormone replacement in hypo- or hypergonadotropic amenorrhea?",
+   "back": "Low-dose estrogen/progesterone or OCPs until usual age of menopause (bone, cardiovascular); HA/anorexia also needs multidisciplinary care"
+  },
+  {
+   "front": "Fertility options: hypogonadotropic hypogonadism vs POI?",
+   "back": "Hypogonadotropic: exogenous FSH + LH. POI: oocyte donation (limited in Turner's by cardiovascular risk in pregnancy)"
+  },
+  {
+   "front": "Rotterdam criteria for PCOS (2023)?",
+   "back": "2 of 3: irregular menses (<8/yr); clinical or biochemical hyperandrogenism; polycystic ovaries (≥20 antral follicles or volume ≥10 cm³) or elevated AMH — after excluding other causes"
+  },
+  {
+   "front": "PCOS diagnosis in adolescents?",
+   "back": "Wait ≥3 years after menarche; use only irregular menses + hyperandrogenism (ultrasound and AMH not established)"
+  },
+  {
+   "front": "Disorders to exclude before diagnosing PCOS?",
+   "back": "Hypothyroidism, hyperprolactinemia, adrenal sources of androgen"
+  },
+  {
+   "front": "Is LH/FSH ratio part of PCOS diagnosis?",
+   "back": "No — LH is pulsatile, so a random ratio is not a criterion"
+  },
+  {
+   "front": "Long-term risks of PCOS?",
+   "back": "Metabolic syndrome, T2DM, dyslipidemia, HTN, CVD; endometrial hyperplasia/cancer (2–6×); depression/anxiety; OSA; steatotic liver disease"
+  },
+  {
+   "front": "First-line therapy for PCOS not seeking pregnancy?",
+   "back": "Combined hormonal contraceptive (lowest effective estrogen) — regulates cycles, lowers androgens via ↑SHBG; add antiandrogen if inadequate at 6 months"
+  },
+  {
+   "front": "Endometrial protection in PCOS?",
+   "back": "Progestin for 10–14 days at least every 3 months (medroxyprogesterone 10 mg or progesterone 200 mg daily) or levonorgestrel IUD"
+  },
+  {
+   "front": "First-line ovulation induction in PCOS?",
+   "back": "Letrozole, then clomiphene ± metformin; gonadotropins only by experts (hyperstimulation risk)"
+  },
+  {
+   "front": "Role of metformin in PCOS?",
+   "back": "Cardiometabolic prevention in overweight/obesity and for diabetes/IGT; NOT alone for endometrial protection, hirsutism, infertility, pregnancy loss or GDM prevention"
+  },
+  {
+   "front": "Share of pelvic pain due to GI causes?",
+   "back": "Up to 60%"
+  },
+  {
+   "front": "First priorities in acute pelvic pain?",
+   "back": "Identify life-threatening conditions (shock, peritoneal signs) and establish pregnancy status with β-hCG"
+  },
+  {
+   "front": "PID — presentation and risk factors?",
+   "back": "Recent bilateral lower abdominal pain, cervical motion tenderness, discharge; age <25, multiple partners, prior STI, recent uterine procedure"
+  },
+  {
+   "front": "Fitz-Hugh–Curtis syndrome?",
+   "back": "Perihepatitis with PID — right upper quadrant pain"
+  },
+  {
+   "front": "When to treat PID?",
+   "back": "Immediately on presumptive clinical diagnosis, even if mild or tests negative"
+  },
+  {
+   "front": "Outpatient PID regimen?",
+   "back": "Ceftriaxone 250 mg IM + doxycycline 100 mg PO twice daily for 14 days"
+  },
+  {
+   "front": "Indications for inpatient PID treatment?",
+   "back": "High fever, nausea/vomiting, severe abdominal pain, or tubo-ovarian abscess"
+  },
+  {
+   "front": "Chlamydia/gonorrhea screening recommendation?",
+   "back": "Annual C. trachomatis testing in sexually active women <25; C. trachomatis + N. gonorrhoeae in all at increased risk"
+  },
+  {
+   "front": "Ovarian torsion presentation and diagnosis?",
+   "back": "Acute unilateral intermittent pain; diagnosis of exclusion unless Doppler shows absent ovarian flow"
+  },
+  {
+   "front": "Ectopic pregnancy risk factors?",
+   "back": "Tubal disease or surgery, pelvic infection, prior ectopic, infertility, smoking, current IUD — many have none"
+  },
+  {
+   "front": "β-hCG kinetics and discriminatory zone?",
+   "back": "Doubles every 48 h; 99% of viable IUPs rise ≥53% in 2 days; discriminatory zone 1500–3000 IU/mL"
+  },
+  {
+   "front": "Management of ectopic pregnancy?",
+   "back": "Surgery if unstable, acute pain or intraperitoneal bleeding; methotrexate if stable and unruptured (~90% with multiple doses)"
+  },
+  {
+   "front": "Ruptured ovarian cyst management?",
+   "back": "Conservative if torsion not suspected; if surgery, cystectomy preserving the ovary; combined hormonal contraceptives for recurrent cysts"
+  },
+  {
+   "front": "Primary dysmenorrhea — mechanism and treatment?",
+   "back": "Prostaglandin-driven; NSAIDs started before menses for ≥2–3 days (>80% response) or hormonal contraceptives"
+  },
+  {
+   "front": "Endometriosis — diagnosis?",
+   "back": "Transvaginal ultrasound first; MRI more sensitive/specific; CA-125 low negative predictive value; laparoscopy is the gold standard"
+  },
+  {
+   "front": "Endometriosis — treatment ladder?",
+   "back": "Combined hormonal contraceptives or continuous progestin → laparoscopic resection → GnRH agonist with add-back or aromatase inhibitor"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 17-year-old girl has never had a menstrual period. She has normal breast development, but pubic and axillary hair are absent. Examination shows female external genitalia and a blind vaginal pouch. Serum testosterone is in the male range. What is the most likely diagnosis?",
+   "options": [
+    "Androgen insensitivity syndrome",
+    "Müllerian agenesis",
+    "Transverse vaginal septum",
+    "5α-reductase type 2 deficiency",
+    "Kallmann's syndrome"
+   ],
+   "answer": 0,
+   "explain": "Complete AIS is 46,XY with female external genitalia; absent pubic and axillary hair and a male-range testosterone distinguish it from müllerian agenesis. (B: Müllerian agenesis also gives a blind vagina, but pubic and axillary hair are present and testosterone is not in the male range.) (C: A transverse septum is an outflow obstruction, typically with cyclic pain and no menses; it does not explain absent hair or male-range testosterone.) (D: 5α-reductase type 2 deficiency presents similarly but virilizes at puberty.) (E: Kallmann's syndrome is hypogonadotropic hypogonadism with anosmia; it does not cause a blind vagina.) Source: Ch 0405, Disorders of the Uterus or Outflow Tract"
+  },
+  {
+   "q": "A 29-year-old woman has had no periods for 5 months. Seven months ago she had a curettage for retained products after a miscarriage. Her cycles were regular before. β-hCG is negative, and FSH, prolactin and TSH are normal. She has no hirsutism or acne. What is the most likely diagnosis?",
+   "options": [
+    "Polycystic ovary syndrome",
+    "Asherman's syndrome",
+    "Primary ovarian insufficiency",
+    "Functional hypothalamic amenorrhea",
+    "Sheehan's syndrome"
+   ],
+   "answer": 1,
+   "explain": "Asherman's syndrome (intrauterine adhesions) causes secondary amenorrhea; curettage for pregnancy complications accounts for >90% of cases. (A: PCOS causes oligo- or anovulation with or without hyperandrogenism; it does not follow curettage in a woman with previously regular cycles.) (C: POI has an elevated FSH.) (D: Functional hypothalamic amenorrhea has low gonadotropins and follows an energy mismatch or stress.) (E: Sheehan's syndrome is pituitary necrosis in the postpartum period, causing hypogonadotropic hypogonadism.) Source: Ch 0405, Disorders of the Uterus or Outflow Tract"
+  },
+  {
+   "q": "A 23-year-old distance runner has had no periods for 8 months. β-hCG is negative, and LH, FSH and estradiol are low. Functional hypothalamic amenorrhea is suspected. Which additional finding would most clearly call for a cranial MRI?",
+   "options": [
+    "Body mass index of 18 kg/m²",
+    "Training more than 15 hours per week",
+    "A mildly elevated prolactin level",
+    "Low LH and FSH levels",
+    "A low estradiol level"
+   ],
+   "answer": 2,
+   "explain": "Hyperprolactinemia, even if mild, necessitates cranial MRI to exclude a neuroanatomic cause, as do an atypical history, headache or other hypothalamic signs. (A: Low weight fits the energy mismatch that commonly causes functional HA.) (B: Excessive exercise is a typical cause of functional HA, not a reason for imaging.) (D: Low gonadotropins are expected in functional HA.) (E: Low estrogen is expected in amenorrhea from hypogonadotropic hypogonadism.) Source: Ch 0405, Hypogonadotropic Hypogonadism"
+  },
+  {
+   "q": "A 34-year-old woman has had irregular periods, hot flashes and vaginal dryness for a year. FSH is elevated on two occasions and β-hCG is negative. Primary ovarian insufficiency is diagnosed. Which further evaluation is indicated?",
+   "options": [
+    "Ovarian biopsy",
+    "A panel testing for all known genetic causes of POI",
+    "A repeat LH level, since LH is the more reliable marker of ovarian failure",
+    "Karyotype and FMR1 premutation screening",
+    "No further testing, since POI is usually of unknown cause"
+   ],
+   "answer": 3,
+   "explain": "Follow-up testing in all POI includes a karyotype, adrenal antibodies, thyroid function and TPO antibodies, FMR1 premutation screening and bone density. (A: Ovarian biopsy is not indicated.) (B: Routine testing for genetic causes other than FMR1 is not recommended.) (C: FSH is the better marker of ovarian failure; LH levels are more variable.) (E: Although POI is most often of unknown cause, further evaluation is indicated because of the associated health problems.) Source: Ch 0405, Hypergonadotropic Hypogonadism"
+  },
+  {
+   "q": "A 26-year-old woman has about 6 periods a year. She has no hirsutism or acne, and total and free testosterone are normal. TSH and prolactin are normal. Pelvic ultrasound shows 24 antral follicles in the right ovary. What can be concluded?",
+   "options": [
+    "PCOS cannot be diagnosed without hyperandrogenism",
+    "An LH/FSH ratio is needed to confirm PCOS",
+    "Ovarian volume must also be ≥10 cm³ before PCOS can be diagnosed",
+    "Diagnosis must wait 3 years to confirm the pattern",
+    "PCOS is confirmed as a non-hyperandrogenic phenotype"
+   ],
+   "answer": 4,
+   "explain": "Two of the three Rotterdam criteria confirm PCOS: irregular menses (<8 per year) and polycystic ovaries (≥20 antral follicles in one ovary). Without hyperandrogenism this is the non-hyperandrogenic phenotype, after excluding thyroid and prolactin disorders. (A: Hyperandrogenism is only one of three criteria; non-hyperandrogenic phenotypes exist.) (B: A random LH/FSH ratio is not a diagnostic criterion, because LH is pulsatile.) (C: ≥20 antral follicles or volume ≥10 cm³ is enough; both are not required.) (D: Waiting 3 years after menarche applies to adolescents, not a 26-year-old.) Source: Ch 0405, Polycystic Ovary Syndrome"
+  },
+  {
+   "q": "A 15-year-old girl had her first period 18 months ago. Since then her periods have been irregular, and she has hirsutism and acne. Ultrasound shows many small ovarian follicles. Her mother asks whether she has PCOS. Which statement is correct?",
+   "options": [
+    "Confirmation should wait until at least 3 years after menarche, and the ultrasound criterion is not used in adolescents",
+    "PCOS is confirmed now, by irregular menses plus polycystic ovaries on ultrasound",
+    "An elevated AMH level would confirm PCOS at her age",
+    "An LH/FSH ratio above 2 would confirm the diagnosis",
+    "Letrozole should be started to regulate her cycles"
+   ],
+   "answer": 0,
+   "explain": "In adolescents, wait at least 3 years after menarche before confirming PCOS, and use only the irregular menses and hyperandrogenism criteria; ultrasound and AMH criteria are not established at this age. (B: The ultrasound criterion is not used in adolescents, and she is <3 years past menarche.) (C: AMH criteria are not established for adolescents.) (D: The LH/FSH ratio is not a diagnostic criterion.) (E: Letrozole is first-line for ovulation induction, not cycle regulation.) Source: Ch 0405, Polycystic Ovary Syndrome"
+  },
+  {
+   "q": "A 28-year-old woman with PCOS has irregular periods, hirsutism and acne. She does not want to become pregnant. What is the first-line treatment?",
+   "options": [
+    "Metformin alone",
+    "A combined hormonal contraceptive with the lowest effective estrogen dose",
+    "Spironolactone as initial monotherapy",
+    "Letrozole",
+    "Cyclic progestin for 10–14 days every 3 months as the only treatment"
+   ],
+   "answer": 1,
+   "explain": "Combined hormonal contraceptives are first-line in PCOS without a pregnancy goal: they regulate cycles and lower androgens by raising SHBG. Use the lowest effective estrogen dose. (A: Metformin alone is not recommended for hyperandrogenic symptoms or endometrial protection.) (C: Antiandrogens such as spironolactone are considered after an inadequate response to contraceptives at 6 months.) (D: Letrozole is for ovulation induction in women seeking pregnancy.) (E: Cyclic progestin gives endometrial protection but does not lower androgens the way combined contraceptives do.) Source: Ch 0405, Treatment: Polycystic Ovary Syndrome"
+  },
+  {
+   "q": "A 31-year-old woman with PCOS and a BMI of 32 kg/m² wants to become pregnant. She is anovulatory, and lifestyle changes and prepregnancy counseling have begun. What is the first-line treatment for ovulation induction?",
+   "options": [
+    "Metformin alone",
+    "Clomiphene citrate",
+    "Letrozole",
+    "Injectable gonadotropins",
+    "A combined hormonal contraceptive"
+   ],
+   "answer": 2,
+   "explain": "Letrozole, an aromatase inhibitor, is the first-line treatment for ovulation induction in PCOS. (A: Metformin alone is not recommended for infertility.) (B: Clomiphene follows letrozole as the next option.) (D: Gonadotropins are used judiciously by experts because PCOS increases the risk of hyperstimulation.) (E: Combined hormonal contraceptives are first-line for women not attempting pregnancy.) Source: Ch 0405, Treatment: Polycystic Ovary Syndrome"
+  },
+  {
+   "q": "A 22-year-old woman has had bilateral lower abdominal pain for 3 days. Temperature is 37.8°C, and she is tolerating oral fluids. Examination shows cervical motion tenderness, adnexal tenderness and mucopurulent discharge. β-hCG is negative. NAATs for chlamydia and gonorrhea are pending. What is the most appropriate management?",
+   "options": [
+    "Wait for NAAT results before treating",
+    "Admit for inpatient intravenous therapy",
+    "Diagnostic laparoscopy to confirm PID before treatment",
+    "Ceftriaxone 250 mg IM plus 14 days of oral doxycycline, started now",
+    "Pelvic ultrasound before any treatment is given"
+   ],
+   "answer": 3,
+   "explain": "Treat PID immediately on diagnosis, even if presumptive or mild. Outpatients receive ceftriaxone 250 mg IM plus oral doxycycline 100 mg twice daily for 14 days. (A: A presumptive clinical diagnosis is enough to treat, even with negative tests, since other pathogens can cause PID.) (B: Inpatient therapy is for high fever, nausea and vomiting, severe pain or tubo-ovarian abscess, none of which she has.) (C: The diagnosis is established on symptoms and examination.) (E: Imaging is obtained based on symptoms or exam findings, or if there is no response to therapy; it should not delay treatment.) Source: Ch 0405, Treatment: Acute Pelvic Pain"
+  },
+  {
+   "q": "A 30-year-old woman has mild left lower quadrant pain and spotting 7 weeks after her last period. She is hemodynamically stable with no peritoneal signs. β-hCG is 3800 IU/mL. Transvaginal ultrasound shows no intrauterine pregnancy, a 2-cm left adnexal mass and no free fluid. What is the most appropriate management?",
+   "options": [
+    "Emergency salpingectomy",
+    "Conservative management as a threatened abortion",
+    "NSAIDs for pain",
+    "Ceftriaxone plus doxycycline",
+    "Methotrexate"
+   ],
+   "answer": 4,
+   "explain": "A clinically stable woman with an unruptured ectopic pregnancy may be treated with methotrexate, effective in ~90% with multiple doses. Her β-hCG is above the discriminatory zone with no intrauterine pregnancy and an adnexal mass. (A: Surgery is for acute pain, hemodynamic instability or intraperitoneal bleeding.) (B: Threatened abortion requires an intrauterine pregnancy with cardiac activity.) (C: NSAIDs are for pain from a degenerating fibroid.) (D: Ceftriaxone plus doxycycline treats PID and endometritis.) Source: Ch 0405, Treatment: Acute Pelvic Pain"
+  },
+  {
+   "q": "A 27-year-old woman with vaginal spotting has a β-hCG of 3500 IU/mL. Transvaginal ultrasound shows no intrauterine pregnancy. How should this be interpreted?",
+   "options": [
+    "A normal intrauterine pregnancy should be visible at this level, so ectopic pregnancy is a concern",
+    "The level is below the discriminatory zone, so a normal pregnancy is expected",
+    "This pattern defines threatened abortion",
+    "This suggests a ruptured ovarian cyst",
+    "A rise of at least 53% over 2 days would confirm an ectopic pregnancy"
+   ],
+   "answer": 0,
+   "explain": "The discriminatory zone (1500–3000 IU/mL) is the β-hCG level above which a normal intrauterine pregnancy should be seen on ultrasound. Its absence above this level raises concern for ectopic pregnancy. (B: 3500 IU/mL is above the discriminatory zone.) (C: Threatened abortion requires an intrauterine pregnancy with cardiac activity.) (D: A ruptured ovarian cyst does not explain a positive β-hCG.) (E: A rise of ≥53% over 2 days is seen in 99% of viable intrauterine pregnancies; it does not confirm an ectopic.) Source: Ch 0405, Acute Pelvic Pain"
+  },
+  {
+   "q": "A 27-year-old woman has sudden right-sided pelvic pain that comes and goes. β-hCG is negative. She has no fever or cervical motion tenderness. Ultrasound shows a 6-cm right ovarian cyst, and Doppler shows absent blood flow to the right ovary. What is the most likely diagnosis?",
+   "options": [
+    "Ruptured ovarian cyst",
+    "Ovarian torsion",
+    "Pelvic inflammatory disease",
+    "Ectopic pregnancy",
+    "Mittelschmerz"
+   ],
+   "answer": 1,
+   "explain": "Ovarian torsion presents with acute, unilateral, intermittent pain; it is a diagnosis of exclusion unless Doppler shows absent blood flow to the ovary, as here. (A: A ruptured cyst shows a simple, collapsed or hemorrhagic cyst, with or without free fluid, not absent flow.) (C: PID typically gives bilateral pain with cervical motion tenderness.) (D: Ectopic pregnancy is excluded by a negative β-hCG.) (E: Mittelschmerz is brief pain at ovulation, not absent ovarian blood flow.) Source: Ch 0405, Acute Pelvic Pain"
+  },
+  {
+   "q": "A 17-year-old girl has crampy lower midline pain that starts with each period and eases over 2 days, with nausea. Her periods have been regular for 3 years, and the pelvic examination is normal. Which treatment approach is most effective?",
+   "options": [
+    "An NSAID started once the pain peaks",
+    "Diagnostic laparoscopy",
+    "An NSAID started before menses begin and continued for at least 2–3 days",
+    "Vitamin D and fish oil supplements",
+    "A GnRH agonist with add-back therapy"
+   ],
+   "answer": 2,
+   "explain": "NSAIDs give >80% sustained response in dysmenorrhea. For best effect, start before menses begin and continue for at least 2–3 days. (A: Starting late loses the benefit of starting before menses.) (B: Laparoscopy is for suspected endometriosis that fails empiric treatment.) (D: Vitamins and fish oil have been suggested, but evidence is inadequate to recommend them.) (E: GnRH agonist with add-back is for endometriosis refractory to medical and surgical treatment.) Source: Ch 0405, Treatment: Chronic Pelvic Pain — Dysmenorrhea"
+  },
+  {
+   "q": "A 32-year-old woman has dysmenorrhea, painful intercourse and painful bowel movements. Examination shows tender nodules along the uterosacral ligaments. Transvaginal ultrasound and CA-125 are normal. Her pain persists despite 6 months of combined hormonal contraceptives. Which test is the gold standard for diagnosis?",
+   "options": [
+    "Repeat CA-125",
+    "Repeat transvaginal ultrasound",
+    "Pelvic MRI",
+    "Diagnostic laparoscopy",
+    "Serum anti-müllerian hormone"
+   ],
+   "answer": 3,
+   "explain": "Diagnostic laparoscopy is the gold standard for endometriosis and is done when empiric treatment fails; lesions can then be staged and ablated or excised. (A: CA-125 may be raised but has a low negative predictive value, so a normal level does not exclude disease.) (B: Transvaginal ultrasound is part of the initial workup, not the gold standard.) (C: MRI has higher sensitivity and specificity than ultrasound but is not the gold standard.) (E: AMH is used in PCOS and is low in POI; it is not an endometriosis test.) Source: Ch 0405, Chronic Pelvic Pain — Endometriosis"
   }
  ]
 },
