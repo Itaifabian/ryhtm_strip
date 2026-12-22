@@ -105189,6 +105189,1124 @@ const HARRISON_TOPICS = [
  ]
 },
 {
+ "id": "harrison-ch0452-trigeminal-neuralgia-bell-s-palsy-and-other-cranial-nerve-disorders",
+ "name": "Trigeminal Neuralgia, Bell's Palsy, and Other Cranial Nerve Disorders (Harrison Ch 452)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 452: Trigeminal Neuralgia, Bell's Palsy, and Other Cranial Nerve Disorders.",
+ "chapter": "Neurology",
+ "flashcards": [
+  {
+   "front": "Essential exam feature of trigeminal neuralgia?",
+   "back": "No objective sensory loss can be demonstrated; sensory loss suggests trigeminal neuropathy or a secondary cause"
+  },
+  {
+   "front": "Typical pain pattern of trigeminal neuralgia?",
+   "back": "Excruciating paroxysms (seconds to a minute or two) in lips, gums, cheek or chin; very rarely V1; triggered by speaking, chewing, smiling, touch (trigger zones)"
+  },
+  {
+   "front": "Usual cause of classic trigeminal neuralgia?",
+   "back": "Vascular compression of the trigeminal root near the pons, most often by the superior cerebellar artery"
+  },
+  {
+   "front": "Trigeminal neuralgia in a young adult or bilateral — key consideration?",
+   "back": "Multiple sclerosis (demyelinating plaque at the root entry zone in the pons), especially with subtle facial sensory loss"
+  },
+  {
+   "front": "Trigeminal neuralgia vs temporal arteritis?",
+   "back": "Temporal arteritis: superficial facial pain not shocklike, myalgias and systemic symptoms, elevated ESR or CRP"
+  },
+  {
+   "front": "Trigeminal neuralgia vs migraine or cluster headache?",
+   "back": "Migraine/cluster pain is deep-seated and steady, not superficial stabbing; cluster + trigeminal neuralgia = cluster-tic"
+  },
+  {
+   "front": "First-line drug for trigeminal neuralgia and its response rate?",
+   "back": "Carbamazepine — effective in ~50–75%"
+  },
+  {
+   "front": "Carbamazepine dosing in trigeminal neuralgia?",
+   "back": "Start 100 mg once daily with food, increase by 100 mg/day every 1–2 days to >50% relief; most need 200 mg four times daily; >1200 mg/day adds nothing"
+  },
+  {
+   "front": "Important carbamazepine side effects?",
+   "back": "Dizziness, imbalance, sedation, rare agranulocytosis"
+  },
+  {
+   "front": "Alternative to carbamazepine with less bone marrow toxicity?",
+   "back": "Oxcarbazepine (300–1200 mg bid), probably equally efficacious"
+  },
+  {
+   "front": "Most widely used surgery for drug-refractory trigeminal neuralgia?",
+   "back": "Microvascular decompression via suboccipital craniotomy (>70% efficacy, low recurrence; best for classic ticlike pain)"
+  },
+  {
+   "front": "Gamma knife radiosurgery for trigeminal neuralgia — outcome?",
+   "back": "Complete relief (sometimes delayed) in ~half; recurrence over 2–3 years in one-third; less effective than decompression but few serious complications"
+  },
+  {
+   "front": "Radiofrequency rhizotomy — key complications?",
+   "back": "Facial numbness, masseter weakness (esp. bilateral), corneal denervation with keratitis after V1 procedures; pain recurs in up to one-third"
+  },
+  {
+   "front": "Jaw deviates to one side on opening — which muscle is weak?",
+   "back": "The pterygoids on the side to which the jaw deviates (trigeminal motor/V3)"
+  },
+  {
+   "front": "Isolated numbness of the chin (mental neuropathy) — significance?",
+   "back": "May be the only manifestation of systemic malignancy"
+  },
+  {
+   "front": "Corneal anesthesia from V1 lesion — risk?",
+   "back": "Corneal ulceration (neurokeratitis)"
+  },
+  {
+   "front": "Lateral lower brainstem lesion: pattern of pain/temperature loss?",
+   "back": "Crossed: ipsilateral face, contralateral arm/trunk/leg (spinal tract of V next to spinothalamic tract)"
+  },
+  {
+   "front": "Facial palsy: forehead spared relative to lower face — lesion type?",
+   "back": "Supranuclear (central): upper face has bilateral cortical input; may see arm/leg weakness or aphasia"
+  },
+  {
+   "front": "Facial palsy with loss of taste on anterior two-thirds of tongue?",
+   "back": "Lesion in the middle-ear portion of the facial nerve"
+  },
+  {
+   "front": "Facial palsy with hyperacusis?",
+   "back": "Nerve to stapedius involved"
+  },
+  {
+   "front": "Facial palsy with deafness, tinnitus or dizziness?",
+   "back": "Lesion in the internal auditory meatus (CN VIII involved)"
+  },
+  {
+   "front": "Facial palsy plus ipsilateral abducens palsy and long-tract signs?",
+   "back": "Intrapontine lesion"
+  },
+  {
+   "front": "Bell's phenomenon?",
+   "back": "On attempted eyelid closure, the eye on the paralyzed side rolls upward"
+  },
+  {
+   "front": "Crocodile tears?",
+   "back": "Tearing with eating from aberrant regeneration of salivary parasympathetic fibers to the lacrimal gland"
+  },
+  {
+   "front": "Risk factors for Bell's palsy?",
+   "back": "Pregnancy and diabetes mellitus"
+  },
+  {
+   "front": "Time course of Bell's palsy onset?",
+   "back": "Fairly abrupt; maximal weakness by 48 h; pain behind the ear may precede it by a day or two"
+  },
+  {
+   "front": "Likely cause of most Bell's palsy?",
+   "back": "HSV-1 reactivation in the geniculate ganglion; VZV in up to one-third"
+  },
+  {
+   "front": "Most favorable prognostic sign in Bell's palsy?",
+   "back": "Incomplete paralysis in the first week (~80% recover within weeks to months)"
+  },
+  {
+   "front": "Bell's palsy: EMG denervation after 10 days means?",
+   "back": "Axonal degeneration; long delay (~3 months) before regeneration, which may be incomplete"
+  },
+  {
+   "front": "When can Bell's palsy be diagnosed clinically?",
+   "back": "Typical presentation, no risk factors/symptoms of other causes, no zoster lesions in the ear canal, otherwise normal neuro exam"
+  },
+  {
+   "front": "Tests for atypical facial palsy?",
+   "back": "ESR or CRP, diabetes testing, Lyme titer, HIV serology, ACE and chest imaging (sarcoid), LP (Guillain-Barré), MRI"
+  },
+  {
+   "front": "Glucocorticoid regimen for Bell's palsy?",
+   "back": "Prednisone 60–80 mg daily for 5 days, tapered over the next 5 days; modestly shortens recovery and improves outcome"
+  },
+  {
+   "front": "Antivirals in Bell's palsy?",
+   "back": "No added benefit over steroids alone in large RCTs; use if vesicles are seen in the palate or external auditory canal"
+  },
+  {
+   "front": "Eye care in Bell's palsy?",
+   "back": "Paper tape to depress the upper lid during sleep, artificial tears (prevent corneal drying)"
+  },
+  {
+   "front": "Ramsay Hunt syndrome?",
+   "back": "Zoster reactivation in the geniculate ganglion: severe facial palsy + vesicles in the external auditory canal; CN VIII often affected"
+  },
+  {
+   "front": "Lyme disease and facial palsy?",
+   "back": "Unilateral or bilateral palsy; ≥10% of facial palsy cases in endemic areas"
+  },
+  {
+   "front": "Causes of often-bilateral facial palsy?",
+   "back": "Sarcoidosis and Guillain-Barré syndrome"
+  },
+  {
+   "front": "Melkersson-Rosenthal syndrome?",
+   "back": "Recurrent facial paralysis + recurrent then permanent facial (labial) edema ± tongue plication"
+  },
+  {
+   "front": "Facial palsy with insidious, progressive course?",
+   "back": "Tumor invading the temporal bone (carotid body, cholesteatoma, dermoid)"
+  },
+  {
+   "front": "Hemifacial spasm: cause and treatment?",
+   "back": "Usually vascular compression of the facial nerve; botulinum toxin (3–4 months relief, repeatable); refractory → surgical decompression"
+  },
+  {
+   "front": "Glossopharyngeal neuralgia — features?",
+   "back": "Paroxysmal pain in the tonsillar fossa/throat radiating to the ear, triggered by swallowing or coughing; no deficit; may cause bradycardia/asystole, syncope"
+  },
+  {
+   "front": "Treatment of glossopharyngeal neuralgia?",
+   "back": "Carbamazepine first; if it fails, microvascular decompression or rhizotomy of IX and X fibers"
+  },
+  {
+   "front": "Signs of a unilateral intracranial vagus lesion?",
+   "back": "Ipsilateral palate droops and doesn't rise, lost gag and curtain movement, hoarse nasal voice, vocal cord fixed midway"
+  },
+  {
+   "front": "Most common causes of isolated vocal cord palsy?",
+   "back": "Intrathoracic disease damaging the (left) recurrent laryngeal nerve: aortic arch aneurysm, enlarged left atrium, mediastinal/bronchial tumors"
+  },
+  {
+   "front": "Spinal accessory nerve palsy — findings and usual cause?",
+   "back": "Little neck weakness; shoulder low, scapular winging, can't abduct >90°; often iatrogenic (neck surgery, jugular cannulation)"
+  },
+  {
+   "front": "Hypoglossal nerve lesion — tongue finding?",
+   "back": "Tongue deviates toward the lesion; atrophy and fasciculations after weeks to months"
+  },
+  {
+   "front": "Extramedullary vs intramedullary multiple cranial nerve palsies?",
+   "back": "Extramedullary: successive adjacent nerves, late tract signs, foramen erosion. Intramedullary: crossed cranial nerve and tract signs"
+  },
+  {
+   "front": "Cavernous sinus syndrome features?",
+   "back": "Orbital/facial pain, chemosis, fever, CN III/IV/VI palsies, V1 (± V2) involvement; can become bilateral"
+  },
+  {
+   "front": "Most frequent cause of cavernous sinus syndrome?",
+   "back": "Cavernous sinus thrombosis from infection: orbital cellulitis (often S. aureus), facial skin source, sinusitis (mucormycosis in diabetics)"
+  },
+  {
+   "front": "Tolosa-Hunt syndrome?",
+   "back": "Severe orbital pain + ophthalmoparesis + V1/V2 numbness with dramatic glucocorticoid response; prednisone 60 mg daily for 2 weeks then taper"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 68-year-old woman has had several weeks of brief, excruciating, electric jabs of pain in her right cheek and upper lip, each lasting a few seconds. Brushing her teeth or a draft of cold air sets them off. Neurologic examination, including facial sensation and corneal reflexes, is normal. What is the most appropriate initial treatment?",
+   "options": [
+    "Prednisone 60 mg daily",
+    "Microvascular decompression of the trigeminal nerve root",
+    "Carbamazepine, titrated gradually",
+    "Gamma knife radiosurgery of the trigeminal nerve root",
+    "Gabapentin up to 3600 mg daily"
+   ],
+   "answer": 2,
+   "explain": "This is classic trigeminal neuralgia (brief paroxysms, trigger zones, no sensory loss). Carbamazepine is the first-line drug, effective in ~50–75%, started at 100 mg daily and increased gradually. (A: Prednisone is used for Bell's palsy and Tolosa-Hunt syndrome, not trigeminal neuralgia.) (B: Surgery is offered if drug treatment fails.) (D: Gamma knife is a surgical option after failed drug therapy.) (E: Gabapentin \"may occasionally provide relief\" and is not first line.) Source: Ch 0452, Treatment: Trigeminal Neuralgia"
+  },
+  {
+   "q": "A 27-year-old woman has stabbing paroxysms of pain in her left jaw triggered by chewing. Careful examination reveals subtle reduction of pinprick sensation over the left chin. Two years ago she had an episode of painful monocular vision loss that resolved. What is the most likely cause of her facial pain?",
+   "options": [
+    "A demyelinating plaque near the trigeminal root entry zone in the pons",
+    "Compression of the trigeminal root by the superior cerebellar artery",
+    "Temporal arteritis",
+    "Cluster-tic syndrome",
+    "Idiopathic trigeminal neuropathy"
+   ],
+   "answer": 0,
+   "explain": "Trigeminal neuralgia in a young adult is a key clue to MS, where the cause is often a demyelinating plaque near the root entry zone of the fifth nerve in the pons, especially with subtle superimposed sensory loss. Her prior visual episode supports MS. (B: Vascular compression is the usual cause in later life (age-related sagging and vessel tortuosity).) (C: Temporal arteritis pain is not shocklike and comes with myalgias, systemic symptoms and elevated ESR or CRP.) (D: Cluster-tic is cluster headache associated with trigeminal neuralgia; she has no cluster headache.) (E: Idiopathic trigeminal neuropathy causes numbness and paresthesias, not paroxysmal stabbing pain.) Source: Ch 0452, Trigeminal Neuralgia — Differential Diagnosis"
+  },
+  {
+   "q": "A 34-year-old woman awoke with drooping of the left side of her face, which worsened over the next day. She had aching behind the left ear the day before. She cannot wrinkle her left forehead or close her left eye, and taste is reduced on the left anterior tongue. There are no vesicles in the ear canal or palate, and the rest of her neurologic exam is normal. Besides eye protection, what is the most appropriate treatment?",
+   "options": [
+    "Valacyclovir alone",
+    "No pharmacologic treatment, since ~80% recover",
+    "Botulinum toxin injection of the affected muscles",
+    "Prednisone 60–80 mg daily for 5 days, then tapered over 5 days",
+    "A cosmetic surgical procedure to restore facial symmetry"
+   ],
+   "answer": 3,
+   "explain": "A course of prednisone 60–80 mg daily for 5 days, tapered over the next 5 days, modestly shortens recovery and improves functional outcome in Bell's palsy. (A: Large RCTs found no added benefit of antivirals over steroids; they are used if vesicles are present.) (B: Steroids improve outcome, so withholding them is not best.) (C: Botulinum toxin treats hemifacial spasm and blepharospasm.) (E: Cosmetic surgery is for permanent paralysis.) Source: Ch 0452, Treatment: Bell's Palsy"
+  },
+  {
+   "q": "A 71-year-old man has sudden weakness of the right lower face and right arm. He can wrinkle both sides of his forehead and close both eyes tightly. He has difficulty finding words. What best explains the pattern of facial weakness?",
+   "options": [
+    "Bell's palsy of the right facial nerve",
+    "A lesion of corticobulbar pathways in the left hemisphere",
+    "A lesion of the right facial nerve in the middle ear",
+    "A lesion of the right facial nerve nucleus in the pons",
+    "A lesion of the right facial nerve at the stylomastoid foramen"
+   ],
+   "answer": 1,
+   "explain": "Sparing of the forehead and eye closure with lower facial weakness is the supranuclear pattern: the upper face is innervated from both motor cortices, the lower face only from the opposite hemisphere. Arm weakness and aphasia (dominant hemisphere) fit. (A: Bell's palsy is peripheral and paralyzes the forehead too.) (C: A middle-ear lesion is peripheral (forehead involved) with ipsilateral taste loss.) (D: Nuclear/intrapontine lesions are peripheral-type and usually involve the abducens nucleus.) (E: A stylomastoid foramen lesion paralyzes all muscles of facial expression, including the forehead.) Source: Ch 0452, Bell's Palsy — Differential Diagnosis"
+  },
+  {
+   "q": "A 66-year-old man develops severe right facial paralysis involving forehead and lower face, with right ear pain, tinnitus and reduced hearing. Examination shows vesicles in the right external auditory canal. What is the most likely diagnosis?",
+   "options": [
+    "Bell's palsy",
+    "Lyme disease",
+    "Melkersson-Rosenthal syndrome",
+    "Acoustic neuroma",
+    "Ramsay Hunt syndrome"
+   ],
+   "answer": 4,
+   "explain": "Ramsay Hunt syndrome is zoster reactivation in the geniculate ganglion: severe facial palsy with a vesicular eruption in the external auditory canal, often with eighth nerve involvement. (A: Bell's palsy requires absence of zoster lesions in the ear canal.) (B: Lyme facial palsy is not described with ear-canal vesicles.) (C: Melkersson-Rosenthal causes recurrent facial palsy with facial (labial) edema.) (D: Acoustic neuroma compresses the facial nerve gradually and causes no vesicles.) Source: Ch 0452, Bell's Palsy — Differential Diagnosis"
+  },
+  {
+   "q": "A 40-year-old man is seen 4 days after onset of a left facial palsy diagnosed as Bell's palsy. He asks about his chance of recovery. Which finding is the most favorable prognostic sign?",
+   "options": [
+    "Weakness that remains incomplete during the first week",
+    "Mild lymphocytosis in the cerebrospinal fluid",
+    "Uniform enhancement of the geniculate ganglion on MRI",
+    "Electromyographic evidence of denervation at day 10",
+    "Pain behind the ear that preceded the weakness"
+   ],
+   "answer": 0,
+   "explain": "The presence of incomplete paralysis in the first week is the most favorable prognostic sign. (B: Mild CSF lymphocytosis occurs in some cases and is not described as prognostic.) (C: Swelling and enhancement on MRI is a typical finding, not a prognostic sign.) (D: Denervation after 10 days indicates axonal degeneration, a long delay to regeneration and possibly incomplete recovery.) (E: Pain behind the ear commonly precedes the palsy and has no stated prognostic value.) Source: Ch 0452, Bell's Palsy — Clinical Manifestations"
+  },
+  {
+   "q": "A 63-year-old man has 2 months of hoarseness. Laryngoscopy shows an immobile left vocal cord. The palate elevates symmetrically, pharyngeal sensation and gag are normal, and he has no dysphagia. There are no other neurologic signs. Where is the lesion most likely located?",
+   "options": [
+    "The lateral medulla",
+    "The jugular foramen",
+    "The mediastinum",
+    "The posterior retroparotid space",
+    "The internal auditory meatus"
+   ],
+   "answer": 2,
+   "explain": "With no palatal/pharyngeal sensory loss, no palatal weakness and no dysphagia, the lesion is below the high cervical pharyngeal branches, usually the mediastinum. Intrathoracic disease (aortic arch aneurysm, enlarged left atrium, mediastinal or bronchial tumor) is the most frequent cause of isolated vocal cord palsy. (A: An intramedullary lesion brings ipsilateral cerebellar signs, crossed sensory loss and Horner's syndrome.) (B: An extramedullary lesion at the jugular foramen usually involves CN IX and XI as well.) (D: The retroparotid space gives IX–XII palsies with Horner's syndrome.) (E: The internal auditory meatus involves CN VII and VIII.) Source: Ch 0452, Dysphagia and Dysphonia"
+  },
+  {
+   "q": "A 52-year-old man with poorly controlled diabetes and sinusitis develops fever, severe left orbital pain, orbital swelling with chemosis, and diplopia. He has palsies of the left third, fourth and sixth cranial nerves and numbness of the left forehead. Visual acuity is preserved. What is the most likely diagnosis?",
+   "options": [
+    "Tolosa-Hunt syndrome",
+    "Orbital apex syndrome",
+    "Carotid-cavernous fistula",
+    "Cavernous sinus thrombosis",
+    "Jugular foramen syndrome"
+   ],
+   "answer": 3,
+   "explain": "Fever, orbital pain, chemosis and III/IV/VI palsies with V1 involvement are cavernous sinus syndrome; its most frequent cause is septic thrombosis, here from sinusitis in a diabetic (mucormycosis is especially implicated). (A: Tolosa-Hunt is a steroid-responsive granulomatous process, not a febrile infection with chemosis.) (B: Orbital apex lesions cause more prominent vision loss from optic nerve compression; his vision is preserved.) (C: A carotid-cavernous fistula may have an orbital bruit and is not febrile.) (E: Jugular foramen syndrome involves CN IX, X and XI.) Source: Ch 0452, Multiple Cranial Nerve Palsies"
+  },
+  {
+   "q": "A 58-year-old woman has brief, intense paroxysms of pain deep in the right side of her throat near the tonsil that radiate to the right ear. Attacks are triggered by swallowing and coughing, and twice she fainted during an attack. Examination shows no motor or sensory deficit. What is the most likely diagnosis?",
+   "options": [
+    "Trigeminal neuralgia",
+    "Glossopharyngeal neuralgia",
+    "Temporal arteritis",
+    "Jugular foramen syndrome",
+    "Tapia syndrome"
+   ],
+   "answer": 1,
+   "explain": "Glossopharyngeal neuralgia causes paroxysmal pain in the tonsillar fossa, sometimes radiating to the ear, triggered by swallowing or coughing, without deficit; bradycardia or asystole, hypotension and fainting are reported. (A: Trigeminal neuralgia involves lips, gums, cheek or chin, triggered by facial movement or touch.) (C: Temporal arteritis causes superficial facial pain with systemic symptoms.) (D: Jugular foramen syndrome produces deficits (hoarseness, palatal deviation, pharyngeal anesthesia, trapezius/SCM weakness).) (E: Tapia syndrome (X + XII after intubation) causes dysphonia and tongue deviation.) Source: Ch 0452, Glossopharyngeal Neuralgia"
+  },
+  {
+   "q": "A 49-year-old woman had a right neck lymph node dissection 3 months ago. Her right shoulder sits lower at rest, the scapula wings, and she cannot abduct her right arm above 90°. Head turning strength seems nearly normal, but no right sternocleidomastoid contraction is palpable during head turning. Which nerve is injured?",
+   "options": [
+    "Spinal accessory nerve (CN XI)",
+    "Hypoglossal nerve (CN XII)",
+    "Vagus nerve (CN X)",
+    "Glossopharyngeal nerve (CN IX)",
+    "Facial nerve (CN VII)"
+   ],
+   "answer": 0,
+   "explain": "Spinal accessory palsy causes little neck weakness (other muscles turn the head) but absent SCM contraction on palpation, a lowered shoulder, scapular winging and inability to abduct beyond 90°. It is often iatrogenic after neck surgery. (B: Hypoglossal lesions cause tongue deviation and atrophy.) (C: Vagus lesions cause hoarseness, palatal droop and dysphagia.) (D: CN IX carries pharyngeal and posterior-tongue sensation; motor only to stylopharyngeus.) (E: Facial nerve lesions weaken facial expression muscles.) Source: Ch 0452, Neck Weakness"
+  },
+  {
+   "q": "A 64-year-old man has 1 year of slowly progressive difficulty chewing, swallowing and speaking. He has weakness of the face, jaw, pharynx, neck and tongue with marked atrophy and fasciculations of the tongue. Sensation is normal. What is the most likely diagnosis?",
+   "options": [
+    "Myasthenia gravis",
+    "Guillain-Barré syndrome",
+    "Progressive bulbar palsy",
+    "Wernicke's encephalopathy",
+    "Fisher variant of Guillain-Barré syndrome"
+   ],
+   "answer": 2,
+   "explain": "Progressive bulbar palsy is a slowly progressive, purely motor disorder of multiple cranial nerve nuclei with weakness, atrophy and fasciculations of face, jaw, pharynx, neck and tongue; it is a form of motor neuron disease. (A: Pure motor syndromes **without** atrophy suggest myasthenia gravis.) (B: Guillain-Barré is a consideration when weakness evolves rapidly.) (D: Wernicke's encephalopathy causes severe ophthalmoplegia with brainstem signs.) (E: The Fisher variant causes ophthalmoparesis, ataxia and areflexia.) Source: Ch 0452, Multiple Cranial Nerve Palsies"
+  },
+  {
+   "q": "A 45-year-old woman has 2 weeks of severe, boring pain behind the right eye, double vision, and numbness of the right forehead and cheek. She is afebrile, with no chemosis or orbital bruit. MRI suggests granulomatous inflammation in the right cavernous sinus, and evaluation for infection, lymphoma and vasculitis is negative. What is the most appropriate treatment?",
+   "options": [
+    "Broad-spectrum intravenous antibiotics",
+    "Anticoagulation",
+    "Occlusion of the internal carotid artery",
+    "Oral prednisone 60 mg daily",
+    "Carbamazepine"
+   ],
+   "answer": 3,
+   "explain": "This is Tolosa-Hunt syndrome (severe orbital pain, ophthalmoparesis, V1–V2 numbness, granulomatous inflammation with mimics excluded). Response to glucocorticoids is dramatic; oral prednisone 60 mg daily is continued for 2 weeks then tapered. (A: Antibiotics are for infectious cavernous sinus thrombosis; she is afebrile with infection excluded.) (B: Anticoagulation may benefit primary thrombosis.) (C: Carotid repair or occlusion is for fistulas or aneurysms.) (E: Carbamazepine treats trigeminal and glossopharyngeal neuralgia.) Source: Ch 0452, Multiple Cranial Nerve Palsies — Tolosa-Hunt Syndrome"
+  },
+  {
+   "q": "A 57-year-old man has 1 year of painless, irregular, involuntary contractions of the muscles around his left eye and mouth. MRI shows a vessel contacting the left facial nerve at its exit from the pons. He wants treatment. What is the most appropriate initial therapy?",
+   "options": [
+    "Prednisone with a 10-day taper",
+    "Botulinum toxin injections into the affected muscles",
+    "Surgical decompression of the facial nerve",
+    "Carbamazepine",
+    "Paper tape to the upper lid at night and artificial tears"
+   ],
+   "answer": 1,
+   "explain": "Hemifacial spasm, usually from vascular compression of the facial nerve, responds to local botulinum toxin injections that relieve spasm for 3–4 months and can be repeated. (A: Glucocorticoids are for Bell's palsy.) (C: Surgical decompression is for refractory cases due to vascular compression.) (D: Carbamazepine has only anecdotal reports of success.) (E: Taping and artificial tears protect the cornea in Bell's palsy.) Source: Ch 0452, Other Motor Disorders of the Face"
+  },
+  {
+   "q": "A 60-year-old man with classic trigeminal neuralgia has had inadequate relief or intolerable side effects from carbamazepine, oxcarbazepine, phenytoin, lamotrigine and baclofen. He is otherwise healthy and wants the procedure with the best long-term results. High-resolution MRA shows a vessel contacting the trigeminal root. What is the most appropriate procedure?",
+   "options": [
+    "Gamma knife radiosurgery of the trigeminal root",
+    "Radiofrequency thermal rhizotomy",
+    "Percutaneous balloon compression of the trigeminal ganglion",
+    "Rhizotomy of glossopharyngeal and vagal fibers in the jugular bulb",
+    "Microvascular decompression via suboccipital craniotomy"
+   ],
+   "answer": 4,
+   "explain": "Microvascular decompression via suboccipital craniotomy is the most widely used surgery after drug failure, with >70% efficacy and low recurrence in responders; it works best for classic ticlike pain. (A: Gamma knife gives complete relief in only about half and is somewhat less effective than decompression.) (B: Radiofrequency rhizotomy has recurrence in up to one-third and frequent facial numbness.) (C: Balloon compression has similar relief rates to rhizotomy and commonly causes facial numbness.) (D: Rhizotomy in the jugular bulb treats glossopharyngeal neuralgia.) Source: Ch 0452, Treatment: Trigeminal Neuralgia"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0453-diseases-of-the-spinal-cord",
+ "name": "Diseases of the Spinal Cord (Harrison Ch 453)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 453: Diseases of the Spinal Cord.",
+ "chapter": "Neurology",
+ "flashcards": [
+  {
+   "front": "Hallmark of a spinal cord lesion on exam?",
+   "back": "A horizontal level below which sensory, motor and autonomic function is impaired"
+  },
+  {
+   "front": "Unilateral cord lesion: where is the lesion relative to the contralateral pain/temperature sensory level?",
+   "back": "1–2 segments above it (crossing fibers ascend 1–2 levels); a bilateral lesion is at the level"
+  },
+  {
+   "front": "Spinal shock?",
+   "back": "Flaccid, areflexic limbs after a severe acute transverse lesion, lasting days (rarely weeks) before spasticity; can mimic polyneuropathy"
+  },
+  {
+   "front": "Trunk sensory-level landmarks?",
+   "back": "Nipples = T4; umbilicus = T10"
+  },
+  {
+   "front": "Umbilical sensory level (T10 cord segment) lies beside which vertebral body?",
+   "back": "T7–T8 (lower thoracic cord is 2–3 levels above its vertebra)"
+  },
+  {
+   "front": "Myelopathy identical to B12-deficiency SCD — two other causes to check?",
+   "back": "Nitrous oxide exposure (irreversibly inhibits B12; recreational 'whippets') and copper deficiency (normal B12; after bariatric surgery or excess zinc; treat with oral copper 2 mg/d)"
+  },
+  {
+   "front": "Beevor's sign?",
+   "back": "Umbilicus moves up when the abdominal wall contracts: lower but not upper abdominal muscles paralyzed (T9–T10 lesion)"
+  },
+  {
+   "front": "Conus medullaris syndrome?",
+   "back": "Bilateral saddle anesthesia (S3–S5), prominent bladder/bowel dysfunction with lax anal tone, impotence, absent bulbocavernosus and anal reflexes; strength largely preserved"
+  },
+  {
+   "front": "Cauda equina vs conus lesion?",
+   "back": "Cauda equina: low back and radicular pain, asymmetric leg weakness and sensory loss, variable areflexia, relative sparing of bowel and bladder"
+  },
+  {
+   "front": "Brown-Séquard syndrome?",
+   "back": "Ipsilateral weakness and loss of position/vibration; contralateral loss of pain/temperature 1–2 levels below the lesion"
+  },
+  {
+   "front": "Central cord syndrome (cervical)?",
+   "back": "Arms weaker than legs; cape-distribution loss of pain/temperature with preserved touch, position and vibration"
+  },
+  {
+   "front": "Main causes of central cord syndrome?",
+   "back": "Spinal trauma, syringomyelia, intrinsic cord tumors"
+  },
+  {
+   "front": "Anterior cord syndrome?",
+   "back": "Anterior spinal artery infarction: loss of motor, pain/temperature and sphincter function below the level, with preserved vibration and position sense"
+  },
+  {
+   "front": "Foramen magnum lesion pattern?",
+   "back": "Crural (leg) paresis; compressive lesions cause 'around-the-clock' limb weakness with suboccipital pain"
+  },
+  {
+   "front": "Extramedullary vs intramedullary lesion clues?",
+   "back": "Extramedullary: radicular pain, early sacral sensory loss, early spastic legs. Intramedullary: burning poorly localized pain, sacral sparing, late corticospinal signs"
+  },
+  {
+   "front": "Extradural vs intradural mass: usual nature?",
+   "back": "Extradural usually malignant; intradural usually benign (meningioma, neurofibroma); long duration favors intradural"
+  },
+  {
+   "front": "First priority in acute myelopathy and initial test?",
+   "back": "Exclude treatable cord compression: urgent gadolinium MRI at the suspected level (often the whole spine)"
+  },
+  {
+   "front": "Most common source of cord compression from cancer in adults?",
+   "back": "Epidural metastases from the vertebral column (breast, lung, prostate, kidney, lymphoma, myeloma); thoracic spine most often"
+  },
+  {
+   "front": "Usual first symptom of spinal metastasis?",
+   "back": "Back pain — worse with movement, cough or sneeze and waking the patient at night; new thoracic pain is a red flag"
+  },
+  {
+   "front": "Why image the whole spine in metastatic cord compression?",
+   "back": "Up to 40% have asymptomatic epidural metastases at other levels"
+  },
+  {
+   "front": "MRI feature distinguishing vertebral infection from tumor?",
+   "back": "Infection often crosses the disk space to the adjacent vertebra; tumor does not"
+  },
+  {
+   "front": "Initial glucocorticoid for suspected neoplastic cord compression?",
+   "back": "Dexamethasone 10 mg IV (can be given before imaging), then 4 mg every 6 h orally until radiotherapy/surgery"
+  },
+  {
+   "front": "Surgery vs radiotherapy alone for single-level extradural tumor compression?",
+   "back": "Surgery followed by radiotherapy was more effective than radiotherapy alone in one trial"
+  },
+  {
+   "front": "When is biopsy of an epidural mass indicated?",
+   "back": "Only when there is no known primary cancer"
+  },
+  {
+   "front": "Prognosis of motor deficits in neoplastic cord compression?",
+   "back": "Ambulatory patients do well; deficits established >12 h rarely improve and beyond 48 h substantial recovery is unlikely"
+  },
+  {
+   "front": "Most common intradural extramedullary tumors?",
+   "back": "Meningiomas and neurofibromas (multiple neurofibromas suggest neurofibromatosis); treated by resection"
+  },
+  {
+   "front": "Tabes dorsalis features and treatment?",
+   "back": "Lancinating leg pains, sensory ataxia, leg areflexia, Romberg sign, Argyll Robertson pupils; IV penicillin G"
+  },
+  {
+   "front": "Classic triad of spinal epidural abscess?",
+   "back": "Midline back/neck pain, fever, progressive limb weakness"
+  },
+  {
+   "front": "Most common organism in spinal epidural abscess?",
+   "back": "Staphylococcus aureus (consider MRSA); TB (Pott's disease) in the developing world"
+  },
+  {
+   "front": "Treatment of spinal epidural abscess?",
+   "back": "Decompressive laminectomy with debridement + empiric vancomycin, ceftriaxone ± metronidazole before surgery; antibiotics for 6–8 weeks"
+  },
+  {
+   "front": "Lumbar puncture in suspected epidural abscess?",
+   "back": "Only if meningitis is suspected (<25%); plan the level to avoid passing through infected tissue"
+  },
+  {
+   "front": "Spinal epidural hematoma: predisposition and treatment?",
+   "back": "Anticoagulation, trauma, tumor, blood dyscrasias; reverse the coagulopathy and decompress surgically"
+  },
+  {
+   "front": "Hyperextension injury in an older patient with cervical spondylosis?",
+   "back": "Acute spondylitic myelopathy, often a central cord syndrome (arms > legs)"
+  },
+  {
+   "front": "Clues favoring ischemic vs inflammatory myelopathy?",
+   "back": "Ischemia: hyperacute onset with back/neck pain, anterior pattern. Inflammation: subacute, systemic symptoms, oligoclonal bands, multiple discrete lesions"
+  },
+  {
+   "front": "Where does hypotension or aortic cross-clamping infarct the cord?",
+   "back": "Upper thoracic watershed, typically T3–T4"
+  },
+  {
+   "front": "Autonomic hyperreflexia after cord injury?",
+   "back": "Lesions above T6: headache, flushing and sweating above the lesion with hypertension; triggered by bladder/bowel distention, UTI or ulcer below — remove the stimulus"
+  },
+  {
+   "front": "MRI signs of spinal cord infarction?",
+   "back": "Diffusion restriction, anterior 'pencil-like' T2 signal, anterior horn enhancement, axial 'owl's eyes'; adjacent vertebral body infarct"
+  },
+  {
+   "front": "Acute anticoagulation for presumed thromboembolic cord infarction?",
+   "back": "Not indicated (possible exception: TIA or stuttering incomplete infarction); antiphospholipid syndrome is anticoagulated"
+  },
+  {
+   "front": "Most common inflammatory cause of acute myelitis in the developed world?",
+   "back": "Multiple sclerosis — usually a partial, not transverse, cord syndrome"
+  },
+  {
+   "front": "Causes of recurrent myelitis?",
+   "back": "Immune-mediated diseases or HSV-2 infection"
+  },
+  {
+   "front": "Acute treatment of MS-associated myelitis?",
+   "back": "IV methylprednisolone 500 mg daily × 3 days, then oral prednisone 1 mg/kg/day with taper; plasma exchange if refractory and severe"
+  },
+  {
+   "front": "Neuromyelitis optica myelitis features?",
+   "back": "Longitudinally extensive lesion (≥3 vertebral segments), optic neuritis, CSF pleocytosis higher than MS, oligoclonal bands <20%"
+  },
+  {
+   "front": "Diagnostic antibody in NMO?",
+   "back": "Aquaporin-4 (present in 90%); some AQP-4–negative cases have MOG antibodies"
+  },
+  {
+   "front": "Spinal cord sarcoidosis clues?",
+   "back": "Dorsal subpial enhancement ('trident sign' on axial MRI); CSF low glucose in a minority helps distinguish it; systemic signs absent in nearly half"
+  },
+  {
+   "front": "Elsberg's syndrome?",
+   "back": "Recurrent sacral and cauda equina neuritis with genital herpes outbreaks (HSV-2)"
+  },
+  {
+   "front": "Treatment of suspected zoster or HSV myelitis?",
+   "back": "IV acyclovir 10 mg/kg q8h or oral valacyclovir 2 g tid for 10–14 days, started before confirmation"
+  },
+  {
+   "front": "Most common cause of myelopathy and gait difficulty in the elderly?",
+   "back": "Cervical spondylotic myelopathy (diagnosed by MRI; definitive treatment is surgical decompression)"
+  },
+  {
+   "front": "Dural AV fistula presentation?",
+   "back": "Middle-aged man with slowly or stepwise progressive myelopathy, worse with posture, exertion or Valsalva; diagnose by spinal angiography; treat by embolization/surgery"
+  },
+  {
+   "front": "Syringomyelia presentation?",
+   "back": "Cape-distribution dissociated sensory loss and areflexic arm weakness with hand wasting and painless burns; >50% have Chiari type 1"
+  },
+  {
+   "front": "Subacute combined degeneration: clinical clue and labs?",
+   "back": "Loss of vibration/position with areflexia plus Babinski signs; macrocytosis, low B12, elevated homocysteine and methylmalonic acid"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 62-year-old woman with a history of breast cancer has 3 weeks of thoracic back pain that is worse when she coughs and wakes her at night. Today she has new leg weakness and urinary hesitancy. What is the most appropriate next step?",
+   "options": [
+    "Dexamethasone 10 mg IV and urgent gadolinium MRI of the spine",
+    "Plain radiographs of the thoracic spine",
+    "Radionuclide bone scan",
+    "Lumbar puncture for cytology",
+    "Defer imaging for 24–48 h and reassess"
+   ],
+   "answer": 0,
+   "explain": "Pain is usually the first symptom of spinal metastasis; new myelopathy plus bladder symptoms means cord compression. Dexamethasone 10 mg IV can be given before imaging, and gadolinium MRI is the initial test (imaging the whole spine, since up to 40% have other epidural metastases). (B: Plain films miss 15–20% of vertebral metastases and paravertebral masses.) (C: Bone scans share the same limitation.) (D: LP does not image compression and does not belong to the initial workup.) (E: Deferring 24–48 h is acceptable only for radicular symptoms without myelopathy.) Source: Ch 0453, Neoplastic Spinal Cord Compression"
+  },
+  {
+   "q": "A 45-year-old man who injects drugs has 10 days of midline thoracic back pain and fever. Over the last day he has developed leg weakness. WBC, ESR and CRP are elevated, and MRI shows a dorsal epidural collection compressing the cord. What is the best management?",
+   "options": [
+    "Lumbar puncture to identify the organism before treatment",
+    "Decompressive laminectomy with debridement plus empiric vancomycin and ceftriaxone",
+    "IV antibiotics alone for 2 weeks",
+    "High-dose glucocorticoids and repeat MRI in 48 h",
+    "CT-guided biopsy of the adjacent vertebra before antibiotics"
+   ],
+   "answer": 1,
+   "explain": "Spinal epidural abscess is treated by decompressive laminectomy with debridement plus long-term antibiotics. Empiric vancomycin (staphylococci including MRSA, streptococci) and ceftriaxone (gram-negative bacilli) start before surgery. Once weakness appears, progression may be rapid and irreversible. (A: LP is needed only if meningitis is suspected; the organism is not cultured from CSF without meningitis.) (C: Antibiotics alone are reserved for contraindications to surgery, fixed deficits unlikely to improve or small abscesses with few neurologic signs; treatment lasts 6–8 weeks.) (D: Glucocorticoids are the treatment for neoplastic compression, not abscess.) (E: Delaying treatment risks permanent paralysis; aspiration at surgery provides the microbiology.) Source: Ch 0453, Spinal Epidural Abscess"
+  },
+  {
+   "q": "A 70-year-old man undergoes repair of a thoracoabdominal aortic aneurysm. On waking he has flaccid paraplegia, loss of pain and temperature sensation below the midthoracic level, and urinary retention. Vibration and joint position sense in the legs are normal. Which artery's territory is affected?",
+   "options": [
+    "Posterior spinal arteries",
+    "Vertebral artery at the foramen magnum",
+    "Anterior spinal artery",
+    "Radicular artery at C6 only",
+    "Basilar artery"
+   ],
+   "answer": 2,
+   "explain": "Anterior spinal artery infarction causes paraplegia, loss of pain and temperature sense and loss of sphincter control, with sparing of vibration and position sense (anterior cord syndrome). Aortic surgery and cross-clamping are recognized causes. (A: Posterior spinal artery infarction causes loss of posterior column function (vibration, position).) (B: Foramen magnum lesions produce crural paresis or an \"around-the-clock\" pattern, not this syndrome.) (D: A cervical feeder does not explain a midthoracic deficit; aortic surgery and cross-clamping infarct the upper thoracic anterior spinal artery territory (T3–T4).) (E: The basilar artery supplies the brainstem, not the cord.) Source: Ch 0453, Spinal Cord Infarction"
+  },
+  {
+   "q": "A 24-year-old man has a stab wound to the left side of the back. He has left leg weakness and loss of vibration and position sense in the left leg, with loss of pain and temperature sensation in the right leg. Which syndrome is this?",
+   "options": [
+    "Central cord syndrome",
+    "Anterior cord syndrome",
+    "Conus medullaris syndrome",
+    "Brown-Séquard syndrome",
+    "Foramen magnum syndrome"
+   ],
+   "answer": 3,
+   "explain": "Brown-Séquard hemicord syndrome: ipsilateral weakness (corticospinal) and loss of joint position and vibration (posterior column), with contralateral loss of pain and temperature (spinothalamic) one or two levels below. (A: Central cord syndrome gives arm-predominant weakness and cape-distribution dissociated sensory loss.) (B: Anterior cord syndrome is bilateral and spares vibration and position.) (C: Conus syndrome gives saddle anesthesia and sphincter dysfunction with preserved strength.) (E: Foramen magnum lesions produce leg weakness or an \"around-the-clock\" pattern with suboccipital pain.) Source: Ch 0453, Special Patterns of Spinal Cord Disease"
+  },
+  {
+   "q": "A 30-year-old woman has painless burns on her hands that she did not notice. Exam shows loss of pain and temperature sensation over the shoulders and upper arms with preserved light touch and vibration, wasting of the hand muscles and absent arm reflexes. Which finding is present in more than half of such cases?",
+   "options": [
+    "Herniated cervical disk",
+    "Dural arteriovenous fistula",
+    "HTLV-1 seropositivity",
+    "Low serum copper",
+    "Chiari type 1 malformation"
+   ],
+   "answer": 4,
+   "explain": "This is syringomyelia: cape-distribution dissociated sensory loss, areflexic arm weakness with wasting and unnoticed hand injuries. More than half of cases are associated with Chiari type 1 malformation. (A: Cervical disk and spondylotic disease cause radicular pain and long-tract signs, not this dissociated cape pattern.) (B: Dural AV fistulas are mostly at or below the midthoracic level and cause progressive leg-predominant myelopathy.) (C: HTLV-1 myelopathy is a slowly progressive spastic paraparesis.) (D: Low copper causes a subacute combined degeneration–like myelopathy.) Source: Ch 0453, Syringomyelia"
+  },
+  {
+   "q": "A 58-year-old man has progressive numbness of both feet and hands, unsteady gait and a positive Romberg sign. Ankle reflexes are absent but plantar responses are extensor. He takes no medications and follows a vegan diet. Which laboratory pattern confirms the diagnosis?",
+   "options": [
+    "Low serum copper with normal B12",
+    "Elevated very-long-chain fatty acids",
+    "Positive serum aquaporin-4 antibody",
+    "Low B12 with elevated homocysteine and methylmalonic acid",
+    "Positive serum HTLV-1 antibody"
+   ],
+   "answer": 3,
+   "explain": "Subacute combined degeneration: lost vibration and position sense, Romberg sign, and areflexia from neuropathy together with Babinski signs. Vegans are at risk. The diagnosis is confirmed by macrocytosis, low B12 and elevated homocysteine and methylmalonic acid. (A: Hypocupric myelopathy looks similar, but B12 is normal; this patient's dietary risk points to B12.) (B: Very-long-chain fatty acids are elevated in adrenomyeloneuropathy, an X-linked disorder with adrenal insufficiency.) (C: AQP-4 antibodies indicate NMO, an acute longitudinally extensive myelitis.) (E: HTLV-1 myelopathy is a spastic paraparesis without this sensory-predominant picture.) Source: Ch 0453, Subacute Combined Degeneration (Vitamin B12 Deficiency)"
+  },
+  {
+   "q": "A 55-year-old man has 2 years of slowly worsening leg stiffness and weakness, with periods of improvement. His symptoms worsen when he walks and improve with rest. Exam shows mixed upper and lower motor neuron signs in the legs and patchy sensory loss. MRI shows punctate flow voids along the dorsal thoracic cord. Which test is required for definitive diagnosis?",
+   "options": [
+    "Selective spinal angiography",
+    "Brain MRI and evoked potentials",
+    "CSF oligoclonal bands",
+    "Electromyography",
+    "Serum aquaporin-4 antibody"
+   ],
+   "answer": 0,
+   "explain": "This is a dural AV fistula: a middle-aged man with stepwise progressive myelopathy, claudication-like symptoms and mixed upper and lower motor neuron signs. MRI shows flow voids, but definitive diagnosis requires selective spinal angiography. (B: Brain MRI and evoked potentials evaluate MS, which this can mimic, but they do not diagnose a fistula.) (C: Oligoclonal bands point to inflammatory myelopathy.) (D: EMG would not define the feeding vessels or malformation.) (E: AQP-4 antibodies diagnose NMO.) Source: Ch 0453, Vascular Malformations of the Cord and Dura"
+  },
+  {
+   "q": "A 34-year-old woman has bilateral optic neuritis followed 2 months later by paraparesis and a sensory level. Spine MRI shows a T2 lesion spanning five vertebral segments. CSF shows 180 white cells/μL and no oligoclonal bands. Which serum test is most likely to be positive?",
+   "options": [
+    "Anti-Hu antibody",
+    "Antinuclear antibody alone",
+    "Aquaporin-4 antibody",
+    "HTLV-1 antibody",
+    "Angiotensin-converting enzyme"
+   ],
+   "answer": 2,
+   "explain": "NMO: longitudinally extensive myelitis (≥3 vertebral segments) with optic neuritis, CSF pleocytosis higher than in MS and oligoclonal bands in <20%. AQP-4 antibodies are present in 90%. (A: Anti-Hu is a paraneoplastic antibody, usually with lung cancer.) (B: ANA alone does not establish NMO; SLE-associated myelitis often carries AQP-4 antibodies.) (D: HTLV-1 causes a slowly progressive spastic paraparesis.) (E: ACE is a nonspecific sarcoid test, elevated in only a minority.) Source: Ch 0453, Neuromyelitis Optica"
+  },
+  {
+   "q": "A 68-year-old man has neck pain, radicular arm pain and slowly progressive spastic gait. Exam shows a diminished biceps reflex, atrophy of the intrinsic hand muscles, brisk knee reflexes and extensor plantar responses. MRI shows cervical canal stenosis with T2 signal change in the cord. What is the definitive treatment?",
+   "options": [
+    "Lifelong cervical collar",
+    "Surgical decompression",
+    "IV methylprednisolone",
+    "Intramuscular vitamin B12",
+    "Intrathecal baclofen"
+   ],
+   "answer": 1,
+   "explain": "Cervical spondylotic myelopathy (diminished biceps reflex at C5–C6, hand atrophy, spastic legs). Definitive therapy is surgical decompression (posterior laminectomy or anterior approach). (A: A collar may help mild cases, but medically treated myelopathy carries a high likelihood of progression.) (C: IV methylprednisolone treats MS-associated myelitis.) (D: B12 treats subacute combined degeneration.) (E: Intrathecal baclofen is for refractory spasticity, not compression.) Source: Ch 0453, Spondylotic Myelopathy"
+  },
+  {
+   "q": "A 28-year-old man with a complete T4 spinal cord injury from 6 months ago suddenly develops a pounding headache, flushing and sweating of the face, and blood pressure of 210/110 mmHg. What is the most appropriate first step?",
+   "options": [
+    "Start oral baclofen",
+    "Look for and relieve bladder distention",
+    "Give IV methylprednisolone",
+    "Obtain an urgent spine MRI",
+    "Begin oxybutynin"
+   ],
+   "answer": 1,
+   "explain": "Paroxysmal autonomic hyperreflexia follows lesions above T6: headache, flushing and sweating above the lesion with hypertension. The trigger is usually a noxious stimulus below the lesion, such as bladder distention. Treatment is removing the stimulus. (A: Baclofen treats spasticity, not this autonomic crisis.) (C: Glucocorticoids have no role here.) (D: Imaging does not address the triggering stimulus.) (E: Oxybutynin treats detrusor spasticity, not acute hyperreflexia.) Source: Ch 0453, Rehabilitation of Spinal Cord Disorders"
+  },
+  {
+   "q": "A 26-year-old woman has a third episode of sacral numbness, urinary retention and buttock pain. Each episode has coincided with a genital vesicular eruption. Which agent is the likely cause?",
+   "options": [
+    "Enterovirus D-68",
+    "Epstein-Barr virus",
+    "HTLV-1",
+    "Varicella-zoster virus",
+    "Herpes simplex virus type 2"
+   ],
+   "answer": 4,
+   "explain": "Elsberg's syndrome: HSV-2 (less commonly HSV-1) causes recurrent sacral and cauda equina neuritis with genital herpes outbreaks. HSV-2 is a recognized cause of recurrent myelitis. (A: Enterovirus D-68 is linked to acute flaccid paralysis in children.) (B: EBV is a common trigger of postinfectious myelitis, not recurrent sacral neuritis with genital lesions.) (C: HTLV-1 causes a chronic progressive spastic paraparesis.) (D: Herpes zoster causes myelitis by spread from dorsal root ganglia, not recurrent genital-associated sacral episodes.) Source: Ch 0453, Acute Infectious Myelitis"
+  },
+  {
+   "q": "A 66-year-old woman has 1 day of saddle anesthesia, urinary retention with incontinence and lax anal tone. Leg strength is largely normal, and the bulbocavernosus and anal reflexes are absent. Where is the lesion?",
+   "options": [
+    "Conus medullaris",
+    "Cauda equina",
+    "Cervical central cord",
+    "Foramen magnum",
+    "Upper thoracic cord at T3–T4"
+   ],
+   "answer": 0,
+   "explain": "Conus medullaris syndrome: bilateral saddle anesthesia (S3–S5), prominent bladder and bowel dysfunction with lax anal tone, absent bulbocavernosus and anal reflexes, and largely preserved strength. (B: Cauda equina lesions cause radicular pain, asymmetric leg weakness and relative sparing of bowel and bladder.) (C: Central cord syndrome causes arm weakness and cape sensory loss.) (D: Foramen magnum lesions cause crural paresis with suboccipital pain.) (E: An upper thoracic lesion would cause leg weakness and a truncal sensory level.) Source: Ch 0453, Sacral Cord/Conus Medullaris"
+  },
+  {
+   "q": "A 52-year-old man with known prostate cancer develops epidural cord compression at a single thoracic level. He has had leg weakness for 6 hours, the spine is stable and he has no other metastases. Which approach was more effective than radiotherapy alone in a trial of such patients?",
+   "options": [
+    "Glucocorticoids alone",
+    "Stereotactic radiotherapy without glucocorticoids",
+    "Chemotherapy for the primary tumor alone",
+    "Surgical decompression followed by radiotherapy",
+    "Biopsy of the epidural mass before any treatment"
+   ],
+   "answer": 3,
+   "explain": "In one trial, initial surgery followed by radiotherapy was more effective than radiotherapy alone for a single area of extradural tumor compression. The trial excluded patients with radiosensitive tumors, brain metastases, recurrent compression or motor symptoms >48 h. (A: Glucocorticoids reduce edema but are a bridge to definitive radiotherapy and/or surgery.) (B: Stereotactic radiotherapy is preferred for radioresistant tumors and re-irradiation; glucocorticoids are still used.) (C: Tumor-specific therapy accompanies, not replaces, local treatment.) (E: Biopsy is unnecessary in patients with a known primary cancer.) Source: Ch 0453, Treatment: Neoplastic Spinal Cord Compression"
+  },
+  {
+   "q": "A 40-year-old woman has 2 years of numbness in both legs and a slowly worsening gait. She had Roux-en-Y gastric bypass 5 years ago. Exam shows loss of vibration and position sense in the legs, a Romberg sign and extensor plantar responses. She is anemic. Serum B12, homocysteine and methylmalonic acid are normal. What is the most likely cause?",
+   "options": [
+    "Folate deficiency",
+    "Nitrous oxide exposure",
+    "Copper deficiency",
+    "HIV vacuolar myelopathy",
+    "Tabes dorsalis"
+   ],
+   "answer": 2,
+   "explain": "Hypocupric myelopathy resembles subacute combined degeneration but with normal B12, often with anemia. It follows GI procedures, particularly bariatric surgery. Treatment is oral copper 2 mg/d. (A: Folate-deficiency myelopathy is now only rarely seen since dietary folate fortification; the bariatric history points to copper.) (B: Nitrous oxide inhibits B12, and there is no exposure history here.) (D: HIV vacuolar myelopathy requires HIV infection, which is not suggested here.) (E: Tabes dorsalis causes lancinating pains, leg areflexia and Argyll Robertson pupils, none of which is described.) Source: Ch 0453, Hypocupric Myelopathy"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0454-concussion-and-other-traumatic-brain-injuries",
+ "name": "Concussion and Other Traumatic Brain Injuries (Harrison Ch 454)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 454: Concussion and Other Traumatic Brain Injuries.",
+ "chapter": "Neurology",
+ "flashcards": [
+  {
+   "front": "GCS severity bands for TBI?",
+   "back": "Mild (concussion) 13–15; moderate 9–12; severe 3–8"
+  },
+  {
+   "front": "GCS components and maximum scores?",
+   "back": "Eye opening 4, verbal 5, motor 6 (total 3–15)"
+  },
+  {
+   "front": "How should the GCS be reported for an individual patient, and when scored?",
+   "back": "By its three components (e.g., E3V4M6), best response, ideally before sedation, paralysis or intubation; the total is for groups"
+  },
+  {
+   "front": "Definition of TBI?",
+   "back": "Altered brain function or other brain pathology from an external force, with any LOC, any peri-injury amnesia, any neurologic deficit, or altered mental state at injury"
+  },
+  {
+   "front": "Do LOC and posttraumatic amnesia predict recovery after mild TBI?",
+   "back": "Less so — they mark acute injury but predict recovery time poorly (esp. sport concussion); they predict well in moderate/severe TBI"
+  },
+  {
+   "front": "Complicated mild TBI?",
+   "back": "mTBI with CT and/or MRI abnormalities; more likely to have an unfavorable outcome"
+  },
+  {
+   "front": "Signs of a basilar skull fracture?",
+   "back": "Hemotympanum, Battle sign (mastoid ecchymosis), raccoon sign (periorbital ecchymosis)"
+  },
+  {
+   "front": "Complications of basilar skull fracture?",
+   "back": "CSF leak (severe orthostatic headache), meningitis, pneumocephalus, delayed cavernous-carotid fistula"
+  },
+  {
+   "front": "Main significance of a skull fracture?",
+   "back": "Marker of injury site and severity: intracranial lesions in ~two-thirds; many-fold higher risk of epidural/subdural hematoma"
+  },
+  {
+   "front": "Epidural hematoma: vessel, course and CT shape?",
+   "back": "Middle meningeal artery torn by a (temporal) fracture; lucid interval then rapid deterioration; lenticular hematoma"
+  },
+  {
+   "front": "Treatment and prognosis of epidural hematoma?",
+   "back": "Rapid surgical evacuation and ligation/cautery of the vessel; often favorable outcome if treated quickly"
+  },
+  {
+   "front": "Acute subdural hematoma: source, CT and typical presentation?",
+   "back": "Mainly venous; hyperdense with irregular brain border and disproportionate mass effect; most drowsy/comatose from injury (lucid interval in up to one-third)"
+  },
+  {
+   "front": "Who gets subdural hematoma with trivial or no direct trauma?",
+   "back": "Elderly (atrophy) and patients on anticoagulants or with clotting disorders"
+  },
+  {
+   "front": "Prognosis of surgical acute subdural vs epidural hematoma?",
+   "back": "Acute subdural needing surgery: significant morbidity and mortality; epidural: often favorable if treated rapidly"
+  },
+  {
+   "front": "Chronic subdural hematoma presentation?",
+   "back": "Elderly, days–weeks after minor/forgotten trauma: fluctuating headache, drowsiness, inattention, confusion > focal signs; may mimic TIAs"
+  },
+  {
+   "front": "Why can a chronic subdural be missed on CT?",
+   "back": "Between 2 and 6 weeks the clot becomes isodense with brain; MRI reliably identifies subacute and chronic hematomas"
+  },
+  {
+   "front": "Management of chronic subdural hematoma?",
+   "back": "Small, few symptoms, no mass effect: observe with serial imaging; otherwise burr-hole evacuation with postoperative drain (craniotomy for membranes/recurrence)"
+  },
+  {
+   "front": "Commonest (often only) CT finding after mild TBI?",
+   "back": "Traumatic subarachnoid hemorrhage in the sulci"
+  },
+  {
+   "front": "Where do deceleration contusions occur?",
+   "back": "Orbital frontal lobes and anterior/basal temporal lobes (coup and contrecoup)"
+  },
+  {
+   "front": "Temporal lobe contusion behavior?",
+   "back": "Delirium or an aggressive, combative syndrome (frontal contusions: taciturn state/abulia)"
+  },
+  {
+   "front": "Large contusion after minor trauma suggests?",
+   "back": "Coagulopathy — most commonly anticoagulant therapy"
+  },
+  {
+   "front": "Diffuse axonal injury: definition and best imaging?",
+   "back": "≥4 areas of traumatic axonal injury; CT often negative — MRI gradient-echo/susceptibility-weighted (microhemorrhages) and diffusion sequences"
+  },
+  {
+   "front": "Clinical significance of widespread DAI?",
+   "back": "Proposed explanation for persistent coma and the vegetative state"
+  },
+  {
+   "front": "Post-traumatic anosmia: frequency, mechanism, prognosis?",
+   "back": "~10% of serious head injuries (falls on back of head); shearing of olfactory filaments at cribriform plate; bilateral anosmia persisting months = poor prognosis"
+  },
+  {
+   "front": "Diplopia only on downward gaze, better tilting head away from affected eye, after minor head injury?",
+   "back": "Trochlear (CN IV) nerve injury"
+  },
+  {
+   "front": "Prognosis of delayed facial palsy after head injury?",
+   "back": "Good (delayed up to a week; transverse petrous fractures cause facial palsy)"
+  },
+  {
+   "front": "Seizure risk after TBI?",
+   "back": "~17% after contusion, subdural or prolonged LOC (indefinitely); ≤2% after mild injury; much higher with penetrating injury"
+  },
+  {
+   "front": "Antiepileptic prophylaxis in severe TBI?",
+   "back": "Prophylactic antiepileptics for 7 days, then stop unless multiple seizures"
+  },
+  {
+   "front": "Discharge of minor head injury?",
+   "back": "After several hours of observation, home with a companion to observe for a day and written return instructions"
+  },
+  {
+   "front": "Indicators of intracranial hemorrhage justifying CT after mild head injury?",
+   "back": "Age >65, ≥2 vomiting episodes, >30 min retrograde or persistent anterograde amnesia, seizure, drug/alcohol intoxication (also coagulopathy, palpable fracture)"
+  },
+  {
+   "front": "Blood biomarkers for TBI?",
+   "back": "GFAP (astrocyte) and UCHL1 (neuronal); GFAP discriminates intracranial abnormalities; point-of-care assays"
+  },
+  {
+   "front": "Typical recovery after sport concussion?",
+   "back": "Median symptom resolution ~6 days, return to sport ~13 days; most recover fully in 1–4 weeks"
+  },
+  {
+   "front": "Strongest predictor of prolonged concussion recovery?",
+   "back": "Postinjury symptom burden (also continued play after injury, preinjury mental health disorder, migraine, prior concussion)"
+  },
+  {
+   "front": "Rest vs activity after concussion?",
+   "back": "Brief initial rest; inactivity beyond 5 days is detrimental; supervised subthreshold exercise shortens symptoms"
+  },
+  {
+   "front": "When is cervicovestibular rehabilitation recommended?",
+   "back": "Neck pain, dizziness or headache persisting >10 days after concussion"
+  },
+  {
+   "front": "Return-to-play rule after sport concussion?",
+   "back": "Remove from play immediately; no return until all symptoms resolve and an experienced clinician clears the athlete; then graduated activity"
+  },
+  {
+   "front": "Second-impact syndrome?",
+   "back": "Rare diffuse, fatal cerebral swelling after a second minor head injury"
+  },
+  {
+   "front": "PPCS management principles?",
+   "back": "Education/explanation, avoid dependence-producing drugs, symptom-targeted therapy, subthreshold exercise, multidisciplinary collaborative care"
+  },
+  {
+   "front": "Symptom-specific treatments for persistent postconcussion symptoms?",
+   "back": "Headache: acetaminophen, low-dose amitriptyline; dizziness: vestibular exercises, low-dose promethazine; sleep: melatonin; mood: CBT/psychiatry"
+  },
+  {
+   "front": "Diabetes insipidus after head injury indicates?",
+   "back": "Damage to the median eminence or pituitary stalk"
+  },
+  {
+   "front": "Repetitive vomiting, nystagmus, drowsiness, unsteadiness after head injury?",
+   "back": "Labyrinthine concussion; occasionally posterior fossa subdural or vertebral artery dissection"
+  },
+  {
+   "front": "Initial management of comatose severe TBI?",
+   "back": "Intubate with cervical spine immobilization, reverse hypoxia, normal saline (not albumin), CT, ICU; prompt surgery for epidural/subdural/large hemorrhage"
+  },
+  {
+   "front": "ICP monitoring and induced hypothermia in severe TBI?",
+   "back": "ICP monitoring widely used but has not improved outcome; hypothermia shows no benefit; hyperosmolar solutions limit ICP"
+  },
+  {
+   "front": "Minimum period of aggressive therapy in severe TBI?",
+   "back": "At least 72 h (absent brain death); recovery can take years"
+  },
+  {
+   "front": "TBI and dementia risk?",
+   "back": "63–96% increased risk of all-cause dementia, greatest after severe injury"
+  },
+  {
+   "front": "CTE: cause, pathology, diagnosis?",
+   "back": "Repetitive head impacts; tau in superficial cortex/perivascular, especially depths of sulci; postmortem diagnosis only"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 24-year-old man is struck on the left temple by a baseball. He is briefly unconscious, then talks normally for about an hour before becoming rapidly drowsy with a dilating left pupil. Noncontrast CT shows a lenticular-shaped hyperdense collection under a left temporal fracture. Which is the next step?",
+   "options": [
+    "Rapid surgical evacuation with ligation or cautery of the bleeding vessel",
+    "Observation with serial CT, since small collections do not require surgery",
+    "Burr-hole drainage with a postoperative cranial drain",
+    "Induced hypothermia to lower intracranial pressure",
+    "MRI with susceptibility-weighted imaging to assess for axonal injury"
+   ],
+   "answer": 0,
+   "explain": "This is an epidural hematoma: middle meningeal artery torn by a temporal fracture, a lucid interval, then rapid deterioration and a lenticular collection. Rapid surgical evacuation with ligation or cautery of the vessel is indicated. (B: Observation applies to small, asymptomatic subdural collections, not a deteriorating patient.) (C: Burr-hole drainage with a drain is the treatment for chronic subdural hematoma.) (D: Induced hypothermia has shown no benefit in TBI.) (E: MRI for axonal injury would delay treatment of a surgical lesion.) Source: Ch 0454, Epidural Hematoma"
+  },
+  {
+   "q": "An 82-year-old woman taking an anticoagulant has 3 weeks of fluctuating headache, drowsiness and inattentiveness, with only a subtle right pronator drift. Her family recalls no head injury. A noncontrast CT read as unremarkable shows no clear collection. Which is the best next step?",
+   "options": [
+    "Small doses of antipsychotic medication for confusion",
+    "Repeat noncontrast CT in 6 months",
+    "MRI of the brain",
+    "Management as a transient ischemic attack",
+    "Reassurance and discharge"
+   ],
+   "answer": 2,
+   "explain": "This is a likely chronic subdural hematoma (elderly, anticoagulated, fluctuating headache, drowsiness and inattention more prominent than focal signs). Between 2 and 6 weeks the clot becomes isodense with brain and may be inapparent on CT; MRI reliably identifies subacute and chronic hematomas. (A: Small antipsychotic doses treat behavioral change after injury but do not identify the cause.) (B: Waiting 6 months risks missing a treatable hematoma.) (D: Chronic subdural hematomas can cause episodes indistinguishable from TIAs; the collection must be imaged.) (E: A normal-appearing CT does not exclude an isodense collection.) Source: Ch 0454, Chronic Subdural Hematoma"
+  },
+  {
+   "q": "A 30-year-old man falls backward on ice, striking the back of his head. Weeks later he reports that food tastes bland, although he can distinguish sweet, salty and sour. Which is the most likely explanation?",
+   "options": [
+    "Facial nerve injury from a transverse petrous fracture",
+    "Shearing of the olfactory nerve filaments at the cribriform plate",
+    "Injury to the eighth cranial nerve",
+    "Orbital frontal contusion causing a taciturn state",
+    "Basilar fracture with a cavernous-carotid fistula"
+   ],
+   "answer": 1,
+   "explain": "Anosmia with apparent loss of taste (loss of aromatic flavors, elementary taste retained) occurs in ~10% of serious head injuries, especially falls on the back of the head, from shearing of olfactory filaments at the cribriform plate. (A: Facial nerve injury causes facial palsy.) (C: Eighth-nerve injury causes hearing loss, vertigo and nystagmus.) (D: Frontal contusions cause a taciturn state, not selective flavor loss.) (E: Cavernous-carotid fistula is a basilar fracture complication unrelated to smell.) Source: Ch 0454, Cranial Nerve Injuries"
+  },
+  {
+   "q": "A 19-year-old man has double vision after a minor head injury. The diplopia occurs only when looking down, as when reading or walking downstairs, and improves when he tilts his head away from the side of the affected eye. Which nerve is injured?",
+   "options": [
+    "Oculomotor nerve",
+    "Facial nerve",
+    "Optic nerve",
+    "Trochlear nerve",
+    "Ophthalmic branch of the trigeminal nerve"
+   ],
+   "answer": 3,
+   "explain": "Diplopia limited to downward gaze and corrected by tilting the head away from the affected eye indicates trochlear nerve damage, frequent as an isolated problem after minor head injury. (A: The chapter assigns diplopia limited to downward gaze, corrected by head tilt away, to the fourth nerve.) (B: Facial nerve injury causes facial palsy, not diplopia.) (C: Optic nerve injury causes blurred vision and scotomas, not diplopia.) (E: Trigeminal branch injury does not cause diplopia.) Source: Ch 0454, Cranial Nerve Injuries"
+  },
+  {
+   "q": "A 45-year-old woman is seen in the ED after a fall. She is alert, with no focal signs and a normal neurologic examination. Which feature is a guideline indicator of intracranial hemorrhage that justifies a CT scan?",
+   "options": [
+    "Age 45 years",
+    "A single episode of vomiting",
+    "Retrograde amnesia lasting 10 minutes",
+    "A frontal headache the next day",
+    "Concurrent alcohol intoxication"
+   ],
+   "answer": 4,
+   "explain": "Guideline indicators justifying CT include age >65, ≥2 episodes of vomiting, >30 min of retrograde or persistent anterograde amnesia, seizure, and drug or alcohol intoxication. (A: The age threshold is >65 years.) (B: Two or more episodes of vomiting are required; a single emesis is typical of concussion.) (C: Retrograde amnesia must exceed 30 minutes.) (D: Generalized or frontal headache in the following days is common after concussion.) Source: Ch 0454, Concussion/Mild TBI"
+  },
+  {
+   "q": "A 17-year-old football player takes a hit and is dazed, with headache and dizziness. On the sideline his symptoms persist. Which is the appropriate management?",
+   "options": [
+    "Remove him from play; no return until all symptoms resolve and an experienced clinician clears him, then a graduated program",
+    "Allow return in the same game if the headache resolves within 15 minutes",
+    "Strict physical and cognitive rest for at least 4 weeks before any activity",
+    "Return to play once a CT scan of the head is normal",
+    "Return to play after 24 hours regardless of symptoms"
+   ],
+   "answer": 0,
+   "explain": "Remove the athlete from play immediately. No return until all symptoms have resolved and a health care professional experienced in concussion has assessed him; then a graduated program, partly to prevent second-impact syndrome. (B: Same-day return with symptoms contradicts the requirement that all symptoms resolve.) (C: Inactivity beyond 5 days can be detrimental.) (D: CT is often normal in concussion and does not clear an athlete.) (E: Return depends on symptom resolution and clearance, not a fixed time.) Source: Ch 0454, Sport-Related Concussion"
+  },
+  {
+   "q": "A 20-year-old college soccer player sustained a concussion 9 days ago. He has stayed at home in a dark room since the injury on the advice of a friend, and his headache persists. Which intervention has been shown to shorten symptoms and reduce the risk of protracted recovery?",
+   "options": [
+    "Continued strict rest until fully asymptomatic",
+    "A course of prophylactic antiepileptic medication",
+    "Supervised subthreshold exercise",
+    "Daily serum GFAP measurement to guide activity",
+    "Induced mild hypothermia"
+   ],
+   "answer": 2,
+   "explain": "Active rehabilitation with supervised subthreshold exercise decreases symptom duration and the risk of protracted recovery. Inactivity beyond 5 days can be detrimental. (A: Extended inactivity increases the risk of protracted recovery.) (B: Prophylactic antiepileptics are used for 7 days in severe TBI, not for concussion symptoms.) (D: GFAP detects intracranial abnormalities; the chapter does not describe it guiding activity.) (E: Induced hypothermia has shown no benefit in severe TBI.) Source: Ch 0454, Sport-Related Concussion"
+  },
+  {
+   "q": "A 23-year-old woman sustained a concussion 4 months ago in a car accident. She has persistent headaches, dizziness, poor sleep and trouble concentrating at work; a medical workup is unremarkable. Which approach is most appropriate?",
+   "options": [
+    "Long-term benzodiazepines for dizziness and sleep",
+    "Education about the symptoms with targeted therapy, such as acetaminophen and small doses of amitriptyline for headache",
+    "Repeat MRI every month until the symptoms resolve",
+    "Opioid analgesics for daily headache",
+    "Advise complete rest from work until all symptoms resolve"
+   ],
+   "answer": 1,
+   "explain": "Persistent postconcussion symptoms are managed by identifying the most troubling problems, education (shown to reduce complaints), and targeted treatment: acetaminophen and small doses of amitriptyline for headache, vestibular exercises for dizziness, melatonin for sleep. (A: Prolonged use of dependence-producing drugs should be avoided.) (C: Outpatient workup is typically unremarkable; repeated imaging is not the management.) (D: Dependence-producing drugs should be avoided.) (E: A reduced workload or accommodations are prescribed, not complete rest.) Source: Ch 0454, Postconcussive States"
+  },
+  {
+   "q": "A 35-year-old man is brought in comatose after a motorcycle crash. CT shows only a few small hemorrhages in the corpus callosum. MRI with gradient-echo sequences shows numerous scattered microhemorrhages in the white matter. Which lesion best explains his persistent coma?",
+   "options": [
+    "Epidural hematoma",
+    "Chronic subdural hematoma",
+    "Traumatic subarachnoid hemorrhage",
+    "Diffuse axonal injury",
+    "Labyrinthine concussion"
+   ],
+   "answer": 3,
+   "explain": "Four or more areas of traumatic axonal injury constitute diffuse axonal injury; widespread DAI has been proposed to explain persistent coma. CT shows only severe bloody lesions (corpus callosum), while gradient-echo MRI shows microhemorrhages. (A: Epidural hematoma is a lenticular collection.) (B: Chronic subdural hematoma evolves days to weeks after injury.) (C: Traumatic SAH appears in the sulci, not as white matter microhemorrhages.) (E: Labyrinthine concussion causes vomiting, nystagmus and unsteadiness.) Source: Ch 0454, Axonal Injury"
+  },
+  {
+   "q": "A 28-year-old man with a severe TBI is intubated in the ICU after evacuation of an acute subdural hematoma. Which management is supported by the chapter?",
+   "options": [
+    "Prophylactic antiepileptic medication for 7 days, discontinued unless multiple seizures occur",
+    "Albumin in preference to normal saline for resuscitation",
+    "Induced hypothermia to improve outcome",
+    "Lifelong antiepileptic prophylaxis",
+    "Withdrawal of care at 24 hours if there is no improvement"
+   ],
+   "answer": 0,
+   "explain": "Prophylactic antiepileptic medications are recommended for 7 days and discontinued unless there are multiple seizures after injury. (B: Normal saline is used in preference to albumin.) (C: Induced hypothermia has shown no benefit.) (D: Prophylaxis is limited to 7 days.) (E: Guidelines recommend aggressive therapy for at least 72 h absent brain death.) Source: Ch 0454, Severe Injury"
+  },
+  {
+   "q": "A 40-year-old man has a moderate head injury. Over the next day he is delirious, curses at staff, and resists being examined or moved. Which lesion is most likely?",
+   "options": [
+    "Inferior frontal contusion",
+    "Damage to the pituitary stalk",
+    "Anterior temporal lobe contusion",
+    "Labyrinthine concussion",
+    "Trochlear nerve injury"
+   ],
+   "answer": 2,
+   "explain": "Delirium with a disinclination to be examined or moved, expletive speech and resistance if disturbed is the syndrome of anterior temporal lobe contusions. (A: Inferior frontal contusions cause abulia alternating with irascibility.) (B: Pituitary stalk damage causes diabetes insipidus.) (D: Labyrinthine concussion causes vomiting, nystagmus and unsteadiness.) (E: Trochlear injury causes vertical diplopia.) Source: Ch 0454, Injury of Intermediate Severity"
+  },
+  {
+   "q": "A 76-year-old man on an anticoagulant trips and bumps his head lightly. Hours later he has a large cerebral contusion on CT. Which consideration does this finding raise?",
+   "options": [
+    "Second-impact syndrome",
+    "An underlying coagulopathy",
+    "Diffuse axonal injury",
+    "Chronic traumatic encephalopathy",
+    "Delayed cavernous-carotid fistula"
+   ],
+   "answer": 1,
+   "explain": "Large contusions and hemorrhages after minor trauma should raise concern for coagulopathy, more commonly from anticoagulant therapy. (A: Second-impact syndrome follows a second minor head injury.) (C: DAI follows high-speed deceleration injuries.) (D: CTE relates to repetitive head impacts.) (E: Cavernous-carotid fistula is a delayed complication of basilar fracture.) Source: Ch 0454, Contusion"
+  },
+  {
+   "q": "A 55-year-old man is seen 2 days after a fall. He has blood behind the left tympanic membrane, bruising over the left mastoid, and clear fluid dripping from his nose, with a severe headache that worsens on standing. Which complication is he at risk of?",
+   "options": [
+    "Diabetes insipidus",
+    "Chronic traumatic encephalopathy",
+    "Diffuse axonal injury",
+    "Meningitis",
+    "Trochlear nerve palsy"
+   ],
+   "answer": 3,
+   "explain": "Hemotympanum, Battle sign and CSF leak indicate a basilar skull fracture with a torn arachnoid, which provides a pathway for bacteria into the CSF and a risk of meningitis. CSF leakage also causes severe orthostatic headache. (A: Diabetes insipidus follows median eminence or pituitary stalk damage.) (B: CTE follows repetitive head impacts.) (C: DAI follows high-speed deceleration and is not signaled by these findings.) (E: Trochlear palsy causes downward-gaze diplopia.) Source: Ch 0454, Skull Fracture"
+  },
+  {
+   "q": "A 58-year-old retired professional football player has a progressive decline in memory and executive function and episodes of irritability. His family asks whether he has chronic traumatic encephalopathy. Which statement is correct?",
+   "options": [
+    "Tau PET reliably confirms the diagnosis in life",
+    "A history of at least one diagnosed concussion is required for the diagnosis",
+    "Serum GFAP confirms the diagnosis",
+    "The proposed clinical criteria are highly specific",
+    "The diagnosis can currently be made only at postmortem examination"
+   ],
+   "answer": 4,
+   "explain": "Proposed clinical criteria lack specificity, so CTE remains a postmortem diagnosis. (A: PET tracers may be limited in specificity for CTE p-tau.) (B: CTE is linked to repetitive head impacts that need not produce signs of concussion.) (C: Blood biomarkers may be limited in specificity for CTE p-tau.) (D: Multiple studies suggest the criteria lack specificity.) Source: Ch 0454, Long-Term Outcomes in TBI"
+  }
+ ]
+},
+{
  "id": "harrison-ch0455-multiple-sclerosis",
  "name": "Multiple Sclerosis (Harrison Ch 455)",
  "blurb": "Step 2 CK review of Harrison's 22e Chapter 455: Multiple Sclerosis.",
@@ -105719,6 +106837,384 @@ const HARRISON_TOPICS = [
    ],
    "answer": 3,
    "explain": "Teriflunomide has long-lasting teratogenicity and requires an elimination protocol with cholestyramine or activated charcoal. (A: Teratogenic.) (B: Persists for a long time without elimination.) (C: Inappropriate.) (E: Also teratogenic.) Source: Ch 0455, Table 455-6"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0457-peripheral-neuropathy",
+ "name": "Peripheral Neuropathy (Harrison Ch 457)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 457: Peripheral Neuropathy.",
+ "chapter": "Neurology",
+ "flashcards": [
+  {
+   "front": "Hallmark pattern of acquired immune demyelinating polyneuropathy (GBS, CIDP)?",
+   "back": "Symmetric proximal AND distal weakness with sensory loss — identifies a treatable subset"
+  },
+  {
+   "front": "Autonomic dysfunction in a neuropathy patient without diabetes suggests?",
+   "back": "Amyloid polyneuropathy"
+  },
+  {
+   "front": "Small-fiber neuropathy: exam and NCS findings?",
+   "back": "Pain and temperature loss with preserved vibration, position sense, strength, reflexes; NCS normal"
+  },
+  {
+   "front": "Most common identified cause of small-fiber neuropathy?",
+   "back": "Diabetes or glucose intolerance (also consider amyloid; most remain idiopathic)"
+  },
+  {
+   "front": "Severe proprioceptive loss with normal strength, asymmetric or arms > legs?",
+   "back": "Sensory neuronopathy/ganglionopathy (non-length-dependent)"
+  },
+  {
+   "front": "Two most common causes of sensory ganglionopathy, and the tests?",
+   "back": "Sjögren's (SS-A/Ro, SS-B/La, ANA; ask about sicca) and paraneoplastic (anti-Hu → search for cancer, esp. small-cell lung)"
+  },
+  {
+   "front": "Distal sensory neuropathy plus symmetric upper motor neuron signs — most common cause?",
+   "back": "Vitamin B12 deficiency (also copper deficiency, HIV, severe liver disease, adrenomyeloneuropathy)"
+  },
+  {
+   "front": "Unilateral progressive weakness without sensory signs: treatable mimic of ALS to exclude?",
+   "back": "Multifocal motor neuropathy"
+  },
+  {
+   "front": "Clue to a hereditary neuropathy on history and exam?",
+   "back": "Slow distal weakness over years with few sensory symptoms despite clear sensory deficits; high or flat arches, hammer toes, scoliosis"
+  },
+  {
+   "front": "NCS: axonal vs demyelinating neuropathy?",
+   "back": "Axonal: low amplitudes, normal latencies/velocities, fibrillations. Demyelinating: slow velocities, prolonged distal and F-wave latencies, preserved amplitudes, no fibrillations"
+  },
+  {
+   "front": "NCS features favoring ACQUIRED (GBS/CIDP) over hereditary (CMT1) demyelination?",
+   "back": "Nonuniform slowing, conduction block, temporal dispersion"
+  },
+  {
+   "front": "Painful sensory neuropathy with normal fasting glucose and HbA1c — next test?",
+   "back": "Oral glucose tolerance test (abnormal in about one-third)"
+  },
+  {
+   "front": "Most sensitive test for a monoclonal gammopathy when amyloid is suspected?",
+   "back": "Serum free light chains with kappa/lambda ratio (more sensitive than SPEP/immunofixation)"
+  },
+  {
+   "front": "Mononeuropathy multiplex: workup?",
+   "back": "Vasculitis workup — ANCA, cryoglobulins, hepatitis serology, Lyme Western blot, HIV (± CMV)"
+  },
+  {
+   "front": "CSF pleocytosis in suspected GBS/CIDP should prompt consideration of?",
+   "back": "HIV, Lyme disease, sarcoidosis, or lymphomatous/leukemic root infiltration"
+  },
+  {
+   "front": "Main indications for nerve biopsy, and which nerve?",
+   "back": "Suspected amyloid or vasculitis (only if NCS abnormal); sural nerve, or superficial peroneal + peroneus brevis for vasculitis"
+  },
+  {
+   "front": "CMT1: NCV and typical presentation?",
+   "back": "Arm motor NCV <38 m/s (usually 20–25); childhood–early adult foot drop, no numbness complaints despite sensory loss, areflexia, 'inverted champagne bottle' legs, onion bulbs"
+  },
+  {
+   "front": "Genetics of CMT1A vs HNPP?",
+   "back": "CMT1A: 17p11.2 duplication → 3 copies of PMP22 (70% of CMT1). HNPP: the same 1.5-Mb deletion → 1 copy"
+  },
+  {
+   "front": "HNPP presentation?",
+   "back": "Painless numbness/weakness in single nerves after trivial compression (backpack, leaning on elbows, crossing legs); weeks–months to recover"
+  },
+  {
+   "front": "Fabry's disease: neuropathic and skin features, and treatment?",
+   "back": "X-linked α-galactosidase deficiency: burning hand/foot pain, angiokeratomas (umbilicus, scrotum, groin); IV enzyme replacement every 2 weeks, migalastat for amenable mutations"
+  },
+  {
+   "front": "Adrenomyeloneuropathy: presentation and lab finding?",
+   "back": "3rd–5th decade neuropathy + progressive spastic paraplegia; elevated very-long-chain fatty acids; adrenal insufficiency in ~2/3"
+  },
+  {
+   "front": "Refsum's disease: tetrad, lab and treatment?",
+   "back": "Neuropathy, retinitis pigmentosa, cerebellar ataxia, high CSF protein (+ ichthyosis, hearing loss); high phytanic acid; restrict dietary phytols"
+  },
+  {
+   "front": "Acute porphyria attack: neurologic sequence and associated findings?",
+   "back": "Abdominal pain → psychiatric symptoms/seizures → GBS-like weakness; tachycardia, hypertension, mydriasis, hyponatremia (SIADH), dark urine"
+  },
+  {
+   "front": "Acute porphyria attack: treatment?",
+   "back": "IV glucose 10–20 g/h; if no improvement in 24 h, IV hematin 2–5 mg/kg/day for 3–14 days; givosiran for recurrent AIP"
+  },
+  {
+   "front": "TTR familial amyloid polyneuropathy: features and treatments?",
+   "back": "Painful distal neuropathy, carpal tunnel, severe autonomic failure, cardiac deposits; tafamidis or diflunisal, TTR gene silencers, liver transplant"
+  },
+  {
+   "front": "AL amyloid neuropathy features?",
+   "back": "Painful burning feet, carpal tunnel (25%), autonomic dysfunction; lambda > kappa; high CSF protein can mimic CIDP; median survival <2 years"
+  },
+  {
+   "front": "Diabetic radiculoplexus neuropathy (diabetic amyotrophy)?",
+   "back": "Severe unilateral back/hip/thigh pain, then proximal + distal leg weakness and atrophy, often with severe weight loss; presenting feature of DM in ~1/3"
+  },
+  {
+   "front": "Most common diabetic cranial mononeuropathy and its pupil?",
+   "back": "CN III palsy, pupil-sparing (then CN VI, then IV)"
+  },
+  {
+   "front": "First-line drugs for painful sensory neuropathy?",
+   "back": "Lidocaine 5% patch, tricyclics (amitriptyline/nortriptyline), gabapentin, pregabalin, duloxetine"
+  },
+  {
+   "front": "Critical illness polyneuropathy vs myopathy?",
+   "back": "Both after sepsis/multiorgan failure with failure to wean; elevated CK favors myopathy; sensory NCS preserved in myopathy, absent/low in neuropathy"
+  },
+  {
+   "front": "Leprosy neuropathy: treatment and reversal reaction?",
+   "back": "Dapsone, rifampin, clofazimine ~2 years; reversal reaction (↑ cellular immunity, worse rash/neuropathy) treated or prevented with high-dose glucocorticoids"
+  },
+  {
+   "front": "Lyme facial palsy clue vs Bell's palsy?",
+   "back": "Bilateral in about half of Lyme cases — rare in idiopathic Bell's palsy"
+  },
+  {
+   "front": "CSF that distinguishes HIV-associated AIDP/CIDP from idiopathic?",
+   "back": "Lymphocytic pleocytosis"
+  },
+  {
+   "front": "HIV/CMV progressive lumbosacral polyradiculopathy: CSF?",
+   "back": "High protein, low glucose, neutrophilic pleocytosis"
+  },
+  {
+   "front": "Paraneoplastic sensory neuronopathy: tumor, antibody, response to treatment?",
+   "back": "Small-cell lung cancer; anti-Hu; immunotherapy (PLEX, IVIg) not shown to help"
+  },
+  {
+   "front": "Chemotherapy causing a large-fiber sensory neuronopathy with sensory ataxia?",
+   "back": "Cisplatin (dorsal root ganglia; low SNAPs, normal CMAPs)"
+  },
+  {
+   "front": "Isoniazid neuropathy: mechanism, risk groups, prevention?",
+   "back": "Pyridoxine deficiency (inhibits pyridoxal phosphokinase); elderly, malnourished, slow acetylators; pyridoxine 100 mg/d prophylaxis"
+  },
+  {
+   "front": "Chloroquine/hydroxychloroquine neuromyopathy?",
+   "back": "Proximal myopathy + distal neuropathy, elevated CK, autophagic vacuoles; reversible on stopping"
+  },
+  {
+   "front": "Lead neuropathy features?",
+   "back": "Motor neuropathy with wrist/finger extensor weakness (radial-like), sensation spared; microcytic anemia with basophilic stippling; encephalopathy is commoner"
+  },
+  {
+   "front": "Arsenic neuropathy: presentation and best diagnostic samples?",
+   "back": "GI illness then burning hands/feet, GBS-like progression; Mees' lines at 1–2 months; urine, hair, nails (serum cleared quickly)"
+  },
+  {
+   "front": "Thallium poisoning clues?",
+   "back": "Painful sensory/autonomic neuropathy with GI symptoms; alopecia by weeks 3–4; Prussian blue (potassium ferric ferrocyanide) acutely, diuresis"
+  },
+  {
+   "front": "B12 deficiency neuropathy clues?",
+   "back": "Numb hands first, large-fiber loss with sensory ataxia, diffuse hyperreflexia with absent ankle jerks; anemia absent in up to 40%; nitrous oxide can precipitate"
+  },
+  {
+   "front": "B12 deficiency treatment regimen?",
+   "back": "Cyanocobalamin 1000 μg IM weekly × 1 month then monthly; oral 1000 μg/d for food-cobalamin malabsorption; ≥50% left with permanent deficit"
+  },
+  {
+   "front": "Copper deficiency myeloneuropathy: causes?",
+   "back": "Prior gastric surgery, excess zinc (supplements, denture cream), malnutrition, TPN; anemia/neutropenia; blood counts recover better than nerves"
+  },
+  {
+   "front": "Cryptogenic sensory polyneuropathy (CSPN): typical patient, prognosis and treatment?",
+   "back": "6th–7th decade 'burning feet', little weakness or proprioceptive loss; good prognosis without motor disability; treat pain only (nortriptyline, duloxetine outperformed pregabalin, mexiletine)"
+  },
+  {
+   "front": "Carpal tunnel syndrome: indications for surgery?",
+   "back": "Poor response to conservative care (night neutral splint, NSAIDs, steroid injection), thenar atrophy/weakness, or significant denervation on EMG"
+  },
+  {
+   "front": "Meralgia paresthetica?",
+   "back": "Lateral femoral cutaneous nerve: lateral thigh numbness/pain worse standing, normal strength and reflexes; weight loss, avoid tight belts; no role for surgery"
+  },
+  {
+   "front": "Common peroneal palsy vs L5 radiculopathy?",
+   "back": "Both cause foot drop; ankle INVERSION is weak only in L5 radiculopathy (peroneal: dorsiflexion and eversion)"
+  },
+  {
+   "front": "Radiation vs tumor brachial plexopathy?",
+   "back": "Tumor: painful, lower trunk. Radiation: often painless, upper trunk, myokymic discharges on EMG"
+  },
+  {
+   "front": "Lower trunk brachial plexopathy causes and findings?",
+   "back": "Pancoast tumor (+ Horner's) or median sternotomy stretch: medial forearm/hand sensory loss, intrinsic hand weakness"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 34-year-old man who uses nitrous oxide recreationally develops numbness of both hands, followed weeks later by numbness of the feet and an unsteady gait that is worse in the dark. Examination shows severe loss of vibration and joint position sense, diffuse hyperreflexia and absent Achilles reflexes. His hemoglobin and MCV are normal. What is the most likely cause?",
+   "options": [
+    "Copper deficiency",
+    "Vitamin E deficiency",
+    "Vitamin B12 (cobalamin) deficiency",
+    "Thiamine deficiency",
+    "Pyridoxine toxicity"
+   ],
+   "answer": 2,
+   "explain": "Nitrous oxide can cause acute cobalamin deficiency neuropathy and subacute combined degeneration. Numb hands before feet, large-fiber loss with sensory ataxia, and diffuse hyperreflexia with absent Achilles reflexes should always prompt consideration of B12 deficiency. Anemia and macrocytosis are absent in up to 40%. (A: Copper deficiency causes a similar myeloneuropathy, but the chapter links it to gastric surgery, excess zinc, malnutrition, TPN and chelators, not nitrous oxide.) (B: Vitamin E deficiency arises from fat malabsorption or transport disorders and presents with spinocerebellar ataxia and hyporeflexia.) (D: Thiamine deficiency gives a burning, painful axonal polyneuropathy without upper motor neuron signs.) (E: B6 toxicity causes a sensory neuronopathy but no hyperreflexia, and there is no supplement history.) Source: Ch 0457, Nutritional Neuropathies — Cobalamin"
+  },
+  {
+   "q": "A 58-year-old man presents with 3 weeks of severe pain in the right low back, hip and thigh, followed by weakness and wasting of the right quadriceps and ankle dorsiflexors. He has lost 9 kg. His fasting glucose is newly found to be 210 mg/dL. CSF shows an elevated protein with a normal cell count, the ESR is elevated, and EMG shows active denervation in proximal and distal leg muscles and the paraspinals. What is the most likely diagnosis?",
+   "options": [
+    "Diabetic radiculoplexus neuropathy (diabetic amyotrophy)",
+    "Diabetic distal symmetric sensorimotor polyneuropathy",
+    "Femoral mononeuropathy",
+    "Chronic inflammatory demyelinating polyneuropathy",
+    "Meralgia paresthetica"
+   ],
+   "answer": 0,
+   "explain": "Diabetic radiculoplexus neuropathy is the presenting manifestation of DM in about one-third. It begins with severe unilateral back, hip and thigh pain, then proximal and distal weakness and atrophy, often with severe weight loss. CSF protein and ESR are elevated, and EMG shows denervation including the paraspinals. (B: DSPN is symmetric, length-dependent sensory loss starting in the toes.) (C: Femoral neuropathy weakens knee extension and hip flexion but not ankle dorsiflexion, and does not cause paraspinal denervation.) (D: CIDP gives symmetric proximal and distal weakness.) (E: Meralgia paresthetica is purely sensory (lateral thigh) with normal strength and reflexes.) Source: Ch 0457, Diabetic Neuropathy"
+  },
+  {
+   "q": "A 19-year-old woman has had slowly progressive bilateral foot drop since early adolescence. She has no numbness or tingling, but examination shows reduced sensation in all modalities distally, absent reflexes, high arches and atrophy below the knees. Her father has the same problem. Arm motor conduction velocities are uniformly slowed to 22 m/s. Which genetic abnormality is most likely?",
+   "options": [
+    "Deletion of the PMP22 gene on chromosome 17p11.2",
+    "Mutation in GJB1 (connexin-32)",
+    "Mutation in MFN2 (mitofusin 2)",
+    "Duplication of the PMP22 gene on chromosome 17p11.2",
+    "Mutation in SPTLC1"
+   ],
+   "answer": 3,
+   "explain": "This is CMT1: childhood foot drop, no sensory complaints despite sensory loss on examination, areflexia, distal atrophy, dominant inheritance, and uniform slowing of NCV around 20–25 m/s. CMT1A (70% of CMT1) is a 1.5-Mb duplication of 17p11.2 giving three copies of PMP22. (A: The corresponding deletion causes HNPP, with painless pressure palsies of single nerves.) (B: CMTX1 (GJB1) produces intermediate slowing in males, in the low to mid 30s m/s.) (C: MFN2 causes CMT2, in which conduction velocities are normal or only slightly slowed.) (E: SPTLC1 causes HSAN1, with severe pain and temperature loss, ulcers and mutilation.) Source: Ch 0457, Hereditary Neuropathies — CMT1"
+  },
+  {
+   "q": "A 41-year-old man had abrupt abdominal pain, vomiting and diarrhea, and a week later developed burning pain in his feet and hands. Over the following weeks he has had progressive generalized weakness. CSF shows an elevated protein without pleocytosis. Patchy areas of increased and decreased skin pigmentation are present, and 6 weeks after the illness transverse white lines appear at the bases of his fingernails. Which test is most appropriate to confirm the suspected cause?",
+   "options": [
+    "Serum arsenic level",
+    "Arsenic level in urine, hair or fingernails",
+    "Antiganglioside antibody panel",
+    "Blood lead level",
+    "Sural nerve biopsy"
+   ],
+   "answer": 1,
+   "explain": "Arsenic: a GI illness followed within days by burning pain, a GBS-like course with high CSF protein and no cells, pigment changes, and Mees' lines 1–2 months after exposure. Arsenic levels are increased in urine, hair and fingernails. (A: Arsenic is cleared from the blood rapidly, so the serum level is not diagnostically helpful.) (C: Antiganglioside panels have no proven clinical utility in routine neuropathy evaluation.) (D: Lead causes a motor neuropathy with wrist and finger drop and spared sensation, not this picture.) (E: Nerve biopsy is mainly indicated for suspected amyloid or vasculitis.) Source: Ch 0457, Arsenic"
+  },
+  {
+   "q": "A 74-year-old malnourished man is starting isoniazid for latent tuberculosis. Which measure is recommended to prevent the most common neurologic adverse effect of this drug?",
+   "options": [
+    "Cyanocobalamin 1000 μg IM monthly",
+    "Thiamine 100 mg IV daily",
+    "Oral vitamin E supplementation",
+    "Oral copper sulfate 2 mg daily",
+    "Pyridoxine 100 mg daily"
+   ],
+   "answer": 4,
+   "explain": "Isoniazid inhibits pyridoxal phosphokinase, causing pyridoxine deficiency and neuropathy. The elderly, malnourished and slow acetylators are at higher risk. Prophylactic pyridoxine 100 mg/d prevents it. (A: Cyanocobalamin treats B12 deficiency, which is not caused by isoniazid.) (B: Parenteral thiamine treats thiamine deficiency, which is unrelated to isoniazid.) (C: Vitamin E replacement is for deficiency from fat malabsorption or transport disorders.) (D: Copper replacement is for copper deficiency (gastric surgery, excess zinc).) Source: Ch 0457, Isoniazid"
+  },
+  {
+   "q": "A 66-year-old woman has been in the ICU for 3 weeks with septic shock and multiorgan failure and cannot be weaned from the ventilator. She has flaccid limbs with reduced reflexes. Serum CK is normal. Nerve conduction studies show absent motor and sensory responses, and needle EMG shows profuse fibrillation potentials and positive sharp waves. What is the most likely diagnosis?",
+   "options": [
+    "Critical illness polyneuropathy",
+    "Critical illness myopathy",
+    "Guillain-Barré syndrome",
+    "Myasthenia gravis",
+    "Uremic polyneuropathy"
+   ],
+   "answer": 0,
+   "explain": "Critical illness polyneuropathy complicates sepsis and multiorgan failure and presents as failure to wean. CK is usually normal, and motor and sensory amplitudes are absent or markedly reduced. (B: Critical illness myopathy relatively preserves sensory studies, and an elevated CK points to it.) (C: GBS is among the commonest causes of acute weakness leading to ICU admission. This weakness developed in the ICU during sepsis.) (D: Myasthenia gravis likewise causes weakness leading to admission and does not abolish sensory responses.) (E: Uremic neuropathy is a length-dependent polyneuropathy of chronic renal failure, not an ICU-acquired generalized weakness after sepsis.) Source: Ch 0457, Critical Illness Polyneuropathy"
+  },
+  {
+   "q": "A 24-year-old woman on a strict diet develops severe abdominal pain, then agitation and hallucinations. Several days later she has back and limb pain followed by asymmetric proximal weakness. She has tachycardia, hypertension, dilated pupils, a sodium of 127 mEq/L and brownish urine. Urine porphobilinogen is markedly elevated. What is the most appropriate initial treatment?",
+   "options": [
+    "Intravenous immunoglobulin",
+    "Plasmapheresis",
+    "Intravenous glucose at 10–20 g/h",
+    "Intravenous hematin 2–5 mg/kg per day",
+    "Givosiran 2.5 mg/kg subcutaneously monthly"
+   ],
+   "answer": 2,
+   "explain": "An acute porphyria attack (abdominal pain, psychiatric symptoms, then GBS-like weakness, sympathetic overactivity, hyponatremia, dark urine) is treated first with IV glucose at 10–20 g/h. (A: IVIg is a treatment for GBS or CIDP, which porphyria mimics.) (B: Plasmapheresis is likewise a GBS/CIDP treatment.) (D: Hematin is given if there is no improvement within 24 h of glucose.) (E: Givosiran is used for patients with recurrent AIP attacks, not as the initial treatment of an acute attack.) Source: Ch 0457, Porphyria"
+  },
+  {
+   "q": "A 47-year-old battery-factory worker develops slowly progressive bilateral weakness of wrist and finger extension. Sensation is normal. Blood count shows a microcytic hypochromic anemia with basophilic stippling of red cells. Nerve conduction studies show reduced CMAP amplitudes with normal sensory responses. What is the most likely diagnosis?",
+   "options": [
+    "Bilateral radial neuropathy at the spiral groove",
+    "Multifocal motor neuropathy",
+    "Amyotrophic lateral sclerosis",
+    "Lead neuropathy",
+    "Thallium poisoning"
+   ],
+   "answer": 3,
+   "explain": "Lead neuropathy is a primarily motor neuropathy, usually of the arms, involving the wrist and finger extensors (resembling radial neuropathy) with sensation preserved. It comes with microcytic hypochromic anemia and basophilic stippling. NCS show reduced CMAPs with normal SNAPs. (A: Radial neuropathy at the spiral groove causes sensory loss in the dorsal first web space and would not explain the anemia.) (B: Multifocal motor neuropathy causes asymmetric weakness without sensory loss but no anemia or stippling.) (C: ALS would show upper motor neuron findings, and the anemia points to a toxin.) (E: Thallium causes painful sensory symptoms, autonomic neuropathy and alopecia.) Source: Ch 0457, Lead"
+  },
+  {
+   "q": "A 62-year-old woman with a 40-pack-year smoking history develops asymmetric numbness and paresthesias of the hands and feet over 2 months and now cannot walk without looking at her feet. Strength is normal, but she has severe loss of proprioception and vibration. Sensory nerve action potentials are absent, and motor studies are normal. ANA, SS-A/Ro and SS-B/La are negative, and she denies dry eyes or mouth. What is the most appropriate next test?",
+   "options": [
+    "Sural nerve biopsy",
+    "Serum anti-Hu antibodies",
+    "Skin punch biopsy for intraepidermal nerve fiber density",
+    "Antiganglioside antibody panel",
+    "Serum α-tocopherol level"
+   ],
+   "answer": 1,
+   "explain": "A severe sensory ataxia with absent SNAPs and normal strength suggests a sensory neuronopathy. Its commonest causes are Sjögren's and paraneoplastic disease. With Sjögren's antibodies negative in a heavy smoker, anti-Hu antibodies should be obtained (most often small-cell lung carcinoma). (A: Nerve biopsy is mainly indicated for suspected amyloid or vasculitis.) (C: Skin biopsy measures small unmyelinated fiber density for small-fiber neuropathy, not a large-fiber ganglionopathy.) (D: Antiganglioside panels have no proven utility.) (E: The yield of vitamin E levels is extremely low, and vitamin E deficiency presents as a slowly progressive spinocerebellar syndrome.) Source: Ch 0457, Other Important Laboratory Information"
+  },
+  {
+   "q": "A 52-year-old woman has had numbness of the thumb, index and middle fingers for 2 years. Symptoms persist despite nightly neutral wrist splints, NSAIDs and a glucocorticoid injection into the carpal tunnel. She now has thenar atrophy and weak thumb abduction, and EMG shows significant denervation potentials in the abductor pollicis brevis. What is the most appropriate next step?",
+   "options": [
+    "Surgical division of the transverse carpal ligament",
+    "Repeat glucocorticoid injection into the carpal tunnel",
+    "Surgery for thoracic outlet syndrome",
+    "Ulnar nerve decompression at the elbow",
+    "Continue splinting and reassess in 6 months"
+   ],
+   "answer": 0,
+   "explain": "Surgical decompression (dividing the transverse carpal ligament) is indicated when there is a poor response to nonsurgical treatment, thenar atrophy or weakness, or significant denervation on EMG. (B: Injection has already failed, and atrophy with denervation calls for surgery.) (C: CTS is often misdiagnosed as thoracic outlet syndrome, and the findings are median at the wrist.) (D: Ulnar neuropathy affects the medial hand and the 4th and 5th fingers.) (E: Thenar atrophy and denervation are indications for surgery, not observation.) Source: Ch 0457, Median Neuropathy"
+  },
+  {
+   "q": "A 45-year-old man who has recently lost a lot of weight wakes up with a left foot drop. There is no pain. He has weakness of ankle dorsiflexion, toe extension and ankle eversion. Ankle inversion, plantar flexion and knee flexion are normal, and the ankle jerk is preserved. Nerve conduction studies show slowing and an amplitude drop across the fibular head. What is the most likely diagnosis?",
+   "options": [
+    "L5 radiculopathy",
+    "Sciatic neuropathy",
+    "Common peroneal neuropathy at the fibular head",
+    "Femoral neuropathy",
+    "Lateral femoral cutaneous neuropathy"
+   ],
+   "answer": 2,
+   "explain": "Common peroneal neuropathy causes painless foot drop with dorsiflexion, toe extension and eversion weakness, often noticed on waking. NCS show slowing and an amplitude drop across the fibular head. (A: In L5 radiculopathy the ankle invertors are also weak.) (B: Sciatic neuropathy usually diminishes the ankle jerk, and the tibial-innervated plantar flexion and inversion would be affected.) (D: Femoral neuropathy weakens knee extension and hip flexion.) (E: The lateral femoral cutaneous nerve is purely sensory (lateral thigh).) Source: Ch 0457, Peroneal Neuropathy"
+  },
+  {
+   "q": "A 56-year-old woman treated with surgery and radiation for breast cancer 4 years ago develops slowly progressive, painless weakness of shoulder abduction and elbow flexion in the irradiated arm. MRI of the brachial plexus shows no mass. Needle EMG shows myokymic discharges. What is the most likely diagnosis?",
+   "options": [
+    "Recurrent tumor invading the lower trunk of the brachial plexus",
+    "Immune-mediated brachial plexus neuropathy (Parsonage-Turner syndrome)",
+    "Brachial plexopathy after median sternotomy",
+    "Radiation-induced brachial plexopathy",
+    "Carpal tunnel syndrome"
+   ],
+   "answer": 3,
+   "explain": "Radiation-induced plexopathy develops months to years after therapy. It is often painless and affects the upper trunk, and myokymic discharges on EMG strongly suggest radiation damage. (A: Tumor invasion is usually painful and more commonly affects the lower trunk.) (B: Immune-mediated brachial plexus neuropathy begins with acute, severe shoulder pain.) (C: Post-sternotomy plexopathy affects the lower trunk after open-heart surgery.) (E: CTS causes median-distribution hand symptoms, not proximal weakness.) Source: Ch 0457, Recurrent Neoplastic Disease or Radiation-Induced Plexopathy"
+  },
+  {
+   "q": "A 63-year-old man who uses large amounts of denture adhesive develops paresthesias of the legs, a spastic gait, brisk knee reflexes, extensor plantar responses and loss of vibration and position sense. Blood count shows anemia and neutropenia. Serum vitamin B12, methylmalonic acid and homocysteine are normal. What is the most likely cause?",
+   "options": [
+    "Vitamin E deficiency",
+    "Copper deficiency caused by excess zinc",
+    "Thiamine deficiency",
+    "Pyridoxine toxicity",
+    "Adrenomyeloneuropathy"
+   ],
+   "answer": 1,
+   "explain": "Copper deficiency produces a myeloneuropathy (paresthesias, spasticity, brisk reflexes, extensor plantars, large-fiber loss) with anemia and neutropenia. Excess zinc, including from denture cream, upregulates metallothionein and blocks copper absorption. (A: Vitamin E deficiency causes hyporeflexia from the neuropathy and is due to fat malabsorption or transport disorders. It does not cause neutropenia.) (C: Thiamine deficiency gives a painful axonal polyneuropathy without myelopathy.) (D: Pyridoxine toxicity causes a sensory neuronopathy without upper motor neuron signs or cytopenias.) (E: Adrenomyeloneuropathy is X-linked with elevated very-long-chain fatty acids and adrenal insufficiency. Cytopenias and zinc exposure are not features.) Source: Ch 0457, Copper Deficiency"
+  },
+  {
+   "q": "A 66-year-old woman has 3 years of numbness, tingling and burning pain in both feet. Examination shows distal loss of pinprick, touch and vibration in the toes, with normal strength. Extensive testing, including HbA1c, an oral glucose tolerance test, B12, thyroid function and serum immunofixation with free light chains, is normal. She asks about treatment for her pain. Which drug is most appropriate, based on comparative effectiveness data in this condition?",
+   "options": [
+    "Mexiletine",
+    "Pregabalin",
+    "Phenytoin",
+    "Tramadol",
+    "Nortriptyline"
+   ],
+   "answer": 4,
+   "explain": "This is cryptogenic sensory and sensorimotor polyneuropathy. Treatment targets the pain, and in a large comparative effectiveness study nortriptyline and duloxetine outperformed pregabalin and mexiletine. (A: Mexiletine is third-line and was outperformed.) (B: Pregabalin was outperformed by nortriptyline and duloxetine.) (C: Phenytoin is a second-line agent.) (D: Tramadol is a second-line agent.) Source: Ch 0457, Cryptogenic (Idiopathic) Sensory and Sensorimotor Polyneuropathy"
   }
  ]
 },
@@ -107847,6 +109343,344 @@ const HARRISON_TOPICS = [
  ]
 },
 {
+ "id": "harrison-ch0465-nicotine-addiction",
+ "name": "Nicotine Addiction (Harrison Ch 465)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 465: Nicotine Addiction.",
+ "chapter": "Psychiatry",
+ "flashcards": [
+  {
+   "front": "Clinical hallmark for diagnosing nicotine addiction?",
+   "back": "Loss of control over the next use: daily use plus many uses/day, use soon after waking, craving with abstinence, failed quit attempts"
+  },
+  {
+   "front": "Nicotine's receptor target and effect of chronic exposure?",
+   "back": "Nicotinic acetylcholine receptors; prolonged high exposure upregulates them"
+  },
+  {
+   "front": "How long can nicotine withdrawal symptoms persist?",
+   "back": "4–6 weeks"
+  },
+  {
+   "front": "Why are cigarettes and nicotine-salt vapes the most addictive delivery forms?",
+   "back": "Mildly acidic aerosol is easy to inhale; alveolar shift to pH ~7.4 frees nicotine → rapid rise in arterial (brain) nicotine"
+  },
+  {
+   "front": "What drives most disease in nicotine users: nicotine or other constituents?",
+   "back": "Carcinogens and toxicants carried with the nicotine (nicotine itself mainly harms pregnancy); addiction sustains the exposure"
+  },
+  {
+   "front": "Smoking risk of cigars and roll-your-own/pipe tobacco today?",
+   "back": "Similar to manufactured cigarettes — don't recommend them as lower risk"
+  },
+  {
+   "front": "Share of smokers who die prematurely from smoking unless they quit?",
+   "back": "About 40%"
+  },
+  {
+   "front": "How do relative risks for CVD vs cancer/COPD change with age in smokers?",
+   "back": "Cancer and COPD RR rise with age; CVD RR falls (other risk factors), though CVD excess death rate still rises"
+  },
+  {
+   "front": "Share of peripheral vascular disease (nondiabetic) and aortic aneurysm attributable to smoking?",
+   "back": "PVD ~90%; aortic aneurysm ~50% (vs CAD 24%, stroke ~11%)"
+  },
+  {
+   "front": "How does smoking interact with hypertension and hyperlipidemia?",
+   "back": "Multiplicative — the added risk from smoking is much greater when these are present"
+  },
+  {
+   "front": "Mechanism behind smoking's MI/sudden-death risk and bypass graft occlusion?",
+   "back": "Platelet aggregation and vascular occlusion (reversal explains rapid benefit of quitting after MI)"
+  },
+  {
+   "front": "Timeline of coronary benefit after quitting?",
+   "back": "Second coronary event ↓ within 6–12 months; first MI/CHD death ↓ in 2–4 years; ≈ never-smoker by 15 years (also stroke)"
+  },
+  {
+   "front": "Lung cancer risk 20 years after quitting?",
+   "back": "Still 3- to 4-fold higher than never-smokers (cancer risk starts falling after ~4 years)"
+  },
+  {
+   "front": "Gynecologic cancer NOT caused by smoking?",
+   "back": "Endometrial cancer (lower uterine cancer risk in postmenopausal smokers); cervical cancer IS smoking-related"
+  },
+  {
+   "front": "How does cancer risk scale with cigarettes/day vs duration?",
+   "back": "Linearly with cigarettes per day; logarithmically with duration"
+  },
+  {
+   "front": "Exposures synergistic with smoking for cancer?",
+   "back": "Alcohol (oral cavity, esophagus); asbestos and radon (lung)"
+  },
+  {
+   "front": "Share of COPD caused by smoking; share of smokers with clinical airflow limitation?",
+   "back": "80% of COPD; ~15–25% of smokers"
+  },
+  {
+   "front": "Main effect of quitting in established chronic airflow obstruction?",
+   "back": "Slows the rate of lung-function decline (not a return to normal); small airway changes in young smokers reverse in 1–2 years"
+  },
+  {
+   "front": "Maternal pregnancy complications of smoking?",
+   "back": "Premature rupture of membranes, abruptio placentae, placenta previa; small ↑ spontaneous abortion"
+  },
+  {
+   "front": "Infant risks from maternal smoking?",
+   "back": "Preterm delivery, small for gestational age, higher perinatal mortality, infant RDS, SIDS, developmental lag"
+  },
+  {
+   "front": "Vaping or oral nicotine in pregnancy?",
+   "back": "Remains a concern (nicotine may cause pregnancy risks) — acceptable only as a strategy to stop smoking"
+  },
+  {
+   "front": "Effects of environmental tobacco smoke on children?",
+   "back": "More respiratory infections, chronic otitis media, asthma and asthma exacerbations"
+  },
+  {
+   "front": "Do low-tar/low-nicotine cigarettes reduce risk?",
+   "back": "No — smokers compensate; deeper inhalation has increased lung adenocarcinoma"
+  },
+  {
+   "front": "Smoking and warfarin dosing when a smoker is hospitalized?",
+   "back": "Smoking induces CYP450; levels may rise when smokers can't smoke in hospital (and be low after discharge if dosed inpatient)"
+  },
+  {
+   "front": "Other drug interactions of smoking/nicotine?",
+   "back": "Higher first-pass clearance of lidocaine; nicotine may blunt benzodiazepines and beta blockers"
+  },
+  {
+   "front": "Cancers linked to oral (smokeless) tobacco?",
+   "back": "Oral and pancreatic cancer (plus gum disease)"
+  },
+  {
+   "front": "Dual use of e-cigarettes and cigarettes?",
+   "back": "About half of adult e-cig users also smoke; negates toxicant reduction and is unlikely to lead to cessation"
+  },
+  {
+   "front": "Helpful measures of nicotine addiction intensity?",
+   "back": "Episodes per day, their spacing, and use within 30 min of waking — counted across all nicotine products"
+  },
+  {
+   "front": "Most powerful moment for clinician quit advice?",
+   "back": "At the time of an acute illness — up to half of advised patients attempt to quit"
+  },
+  {
+   "front": "Physician actions in tobacco cessation guidelines?",
+   "back": "Ask (every visit), Advise (strongly urge quitting), Identify those willing, Assist, Arrange follow-up"
+  },
+  {
+   "front": "Most effective single cessation drug in Table 465-2?",
+   "back": "Varenicline (3.1× success vs no intervention)"
+  },
+  {
+   "front": "Varenicline mechanism and dosing?",
+   "back": "Nicotinic ACh receptor partial agonist; 0.5 mg daily → 1 mg twice daily by day 8; up to 6 months"
+  },
+  {
+   "front": "Bupropion dosing for cessation; who benefits most?",
+   "back": "300 mg/d in divided doses up to 6 months; more effective with a history of depressive symptoms"
+  },
+  {
+   "front": "When should the quit date be set?",
+   "back": "Negotiated — usually not the visit day but within the next few weeks; follow-up contact around the date"
+  },
+  {
+   "front": "Pretreatment before the quit date?",
+   "back": "Antidepressant or varenicline 1–2 weeks before; nicotine patch 2 weeks before"
+  },
+  {
+   "front": "Useful cessation drug combinations?",
+   "back": "NRT + antidepressant; patch plus gum or lozenge for acute cravings"
+  },
+  {
+   "front": "Recommended first-line cessation approach?",
+   "back": "Offer pharmacotherapy (usually patch or varenicline) to all + counseling; full package ≈ threefold success"
+  },
+  {
+   "front": "Where do e-cigarettes fit in cessation?",
+   "back": "After FDA-approved methods fail (or patient quitting alone/reluctant to use them); nicotine-salt devices, with strong caution against dual use"
+  },
+  {
+   "front": "Approach to a smoker not interested in quitting?",
+   "back": "Clear, strong, personalized message; tell them help is available; many still try within a year"
+  },
+  {
+   "front": "When should smoking prevention begin?",
+   "back": "Early — preferably elementary school; ask all adolescents (even preteens) about nicotine use"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 58-year-old man on warfarin was stabilized on his dose during a 10-day hospitalization for pneumonia, during which he could not smoke. He resumes smoking a pack a day after discharge. What change in his anticoagulation is most likely?",
+   "options": [
+    "Subtherapeutic warfarin levels from cytochrome P450 induction",
+    "Supratherapeutic warfarin levels from reduced first-pass clearance",
+    "No change, because nicotine does not affect hepatic drug metabolism",
+    "Supratherapeutic levels from nicotine-induced platelet inhibition",
+    "Subtherapeutic levels from reduced warfarin absorption in the gut"
+   ],
+   "answer": 0,
+   "explain": "Smoking induces cytochrome P450, altering warfarin clearance. A dose set in hospital without smoking may give inadequate levels when the patient smokes again as an outpatient. (B: Higher first-pass clearance is described for lidocaine, and it would lower, not raise, levels.) (C: Smoking does induce cytochrome P450.) (D: Smoking promotes platelet aggregation, not inhibition.) (E: The chapter attributes the interaction to P450 induction, not absorption.) Source: Ch 0465, Pharmacologic Interactions"
+  },
+  {
+   "q": "A 47-year-old woman smokes 20 cigarettes daily and wants to quit. She has no history of depression. You plan to start varenicline. Which statement about its use is correct?",
+   "options": [
+    "It is a full agonist at nicotinic receptors and should be started on the quit date",
+    "It should be started 1–2 weeks before the quit date, increasing to 1 mg twice daily at day 8",
+    "It should be limited to 4 weeks of therapy",
+    "It is less effective than the nicotine patch in Table 465-2",
+    "It must not be combined with counseling"
+   ],
+   "answer": 1,
+   "explain": "Varenicline, a nicotinic receptor partial agonist, is started 1–2 weeks before the quit date at 0.5 mg daily and increased to 1 mg twice daily at day 8, for up to 6 months. (A: It is a partial agonist, and pretreatment before the quit date is recommended.) (C: Treatment can last up to 6 months.) (D: Varenicline (3.1) has the highest multiple in Table 465-2; the patch is 1.9.) (E: Pharmacotherapy plus counseling is the recommended approach.) Source: Ch 0465, Clinician Interventions"
+  },
+  {
+   "q": "A 62-year-old man with a 40-pack-year history quit smoking 20 years ago. Compared with a never-smoker of the same age, what is his approximate risk of lung cancer?",
+   "options": [
+    "Equal, since risk normalizes after 15 years",
+    "Lower, because of the healthy-quitter effect",
+    "Three- to fourfold higher",
+    "Ten- to fourteenfold higher, as in current smokers",
+    "Twice as high only if he was exposed to asbestos"
+   ],
+   "answer": 2,
+   "explain": "Cancer risk falls after about 4 years of abstinence, but even 20 years after quitting, lung cancer risk is three- to fourfold that of never-smokers. (A: Normalization by 15 years applies to stroke, new MI and CHD death, not lung cancer.) (B: The chapter describes persistently increased, not lower, risk.) (D: These are current-smoker relative risks in Table 465-1.) (E: Asbestos is synergistic, but the persistent excess risk applies regardless.) Source: Ch 0465, Cancer"
+  },
+  {
+   "q": "A 66-year-old man presents with intermittent claudication. He has no diabetes. Which disease has the largest share of cases attributable to cigarette smoking in nondiabetics?",
+   "options": [
+    "Coronary artery disease",
+    "Ischemic stroke",
+    "Hemorrhagic stroke",
+    "Peripheral vascular disease",
+    "Aortic aneurysm"
+   ],
+   "answer": 3,
+   "explain": "About 90% of peripheral vascular disease in nondiabetics is attributable to smoking. (A: 24% of coronary artery disease.) (B: About 11% of ischemic and hemorrhagic strokes combined.) (C: About 11% of ischemic and hemorrhagic strokes combined.) (E: About 50% of aortic aneurysms.) Source: Ch 0465, Cardiovascular Diseases"
+  },
+  {
+   "q": "A 29-year-old woman who smokes is planning a pregnancy. Which complication is listed in the chapter as associated with cigarette smoking in pregnancy?",
+   "options": [
+    "Gestational diabetes",
+    "Preeclampsia",
+    "Polyhydramnios",
+    "Large-for-gestational-age infant",
+    "Placenta previa"
+   ],
+   "answer": 4,
+   "explain": "Maternal complications of smoking include premature rupture of membranes, abruptio placentae and placenta previa. (A: Not listed among smoking's pregnancy complications.) (B: Not listed among smoking's pregnancy complications.) (C: Not listed among smoking's pregnancy complications.) (D: Infants of smoking mothers are more likely to be small, not large, for gestational age.) Source: Ch 0465, Pregnancy"
+  },
+  {
+   "q": "A 52-year-old woman reports smoking her first cigarette within 10 minutes of waking, smoking about 25 times a day, and three failed quit attempts. She also vapes at work. How should the intensity of her nicotine addiction be assessed?",
+   "options": [
+    "Count the cumulative episodes of use across all nicotine products",
+    "Count cigarettes only, since vaping does not sustain addiction",
+    "Measure serum cotinine before any counseling",
+    "Use genetic testing for nicotine clearance variants",
+    "Count only the products containing tobacco leaf"
+   ],
+   "answer": 0,
+   "explain": "Assess the cumulative number of episodes across all regularly used nicotine products. It is the frequency of nicotine dosing, not the product, that creates and sustains addiction. (B: Vaping devices can create and sustain addiction.) (C: The chapter bases assessment on history, not cotinine levels.) (D: Genes are associated with addiction, but the chapter does not use genetic testing for assessment.) (E: Non-tobacco-leaf products, including vapes and pouches, can sustain addiction.) Source: Ch 0465, Clinician Interventions"
+  },
+  {
+   "q": "A 45-year-old man who smokes says he is not interested in quitting. What is the most appropriate clinician response?",
+   "options": [
+    "Defer the topic until he expresses interest, to preserve rapport",
+    "Give a clear, strong, personalized message to quit and tell him help is available when he is ready",
+    "Prescribe varenicline to start immediately",
+    "Recommend switching to cigars as a lower-risk alternative",
+    "Refer him for intensive group therapy before any discussion"
+   ],
+   "answer": 1,
+   "explain": "Uninterested smokers should get a clear, strong, personalized message and be told assistance is available; many will still try to quit in the next year. (A: Even uninterested smokers should be encouraged and motivated to quit.) (C: Pharmacotherapy is offered to those who will accept it as part of a quit attempt.) (D: Cigars now carry risks similar to cigarettes and should not be recommended as lower risk.) (E: Group programs are a cessation aid for those attempting to quit, not a prerequisite to discussion.) Source: Ch 0465, Clinician Interventions"
+  },
+  {
+   "q": "A 34-year-old smoker has tried twice to quit, once with the nicotine patch and once with varenicline, and relapsed both times. She asks about e-cigarettes. Which advice is most consistent with current recommendations?",
+   "options": [
+    "E-cigarettes are contraindicated because they are less effective than FDA-approved medications",
+    "She should use e-cigarettes alongside her usual cigarettes to cut down gradually",
+    "Switching completely to a nicotine-salt aerosol is reasonable, with a strong caution against dual use",
+    "E-cigarettes should be tried only before FDA-approved medications",
+    "Low-tar cigarettes are a better next step than e-cigarettes"
+   ],
+   "answer": 2,
+   "explain": "FDA-approved methods are tried first; nicotine-salt aerosols are recommended for those who fail initial attempts, with a strong caution to avoid dual use. (A: Switching completely to e-cigarettes is as or more effective than FDA-approved medications.) (B: Dual use is unlikely to lead to cessation or long-term risk reduction.) (D: The recommendation is the reverse: FDA-approved methods first.) (E: Low-tar cigarettes do not reduce delivered tar and nicotine because smokers compensate.) Source: Ch 0465, Clinician Interventions"
+  },
+  {
+   "q": "A 55-year-old smoker asks whether switching to \"light\" filtered cigarettes with lower machine-measured tar and nicotine will reduce his risk. What is the best response?",
+   "options": [
+    "Yes, because nitrosamine content has fallen in modern cigarettes",
+    "Yes, but only for COPD risk",
+    "Yes, it lowers small-cell lung cancer risk specifically",
+    "No, smokers compensate by changing how they puff or how many they smoke",
+    "No, because they deliver more nicotine than standard cigarettes"
+   ],
+   "answer": 3,
+   "explain": "Smokers compensate for ventilated filters by changing puffing or cigarettes per day, so actual tar and nicotine delivery, and risk, are not reduced. (A: Tobacco-specific nitrosamines have increased over time.) (B: An increased COPD risk may be present with these design changes.) (C: Deeper inhalation has increased lung adenocarcinoma, and no decline in other cell types has occurred.) (E: The machine-measured nicotine is lower; the problem is compensation, not higher delivery.) Source: Ch 0465, Lower Tar and Nicotine Cigarettes"
+  },
+  {
+   "q": "A 50-year-old smoker survives a first myocardial infarction. Within what time frame does quitting reduce his risk of a second coronary event?",
+   "options": [
+    "6–12 months",
+    "2–4 years",
+    "5–10 years",
+    "15 years",
+    "No reduction occurs after a first event"
+   ],
+   "answer": 0,
+   "explain": "Cessation reduces the risk of a second coronary event within 6–12 months. (B: 2–4 years is the decline in first MI and CHD death in those without prior cardiovascular disease.) (C: Not a time frame the chapter gives for coronary benefit.) (D: At 15 years, risk approaches that of never-smokers.) (E: Rapid benefit after a first MI is specifically described.) Source: Ch 0465, Cardiovascular Diseases"
+  },
+  {
+   "q": "A 63-year-old smoker of 45 years has a chronic productive cough and moderate fixed airflow obstruction on spirometry. What is the main expected effect of smoking cessation on his lung function?",
+   "options": [
+    "Return of FEV1 toward normal within 1–2 years",
+    "Slowing of the rate of decline in lung function",
+    "No change in the rate of decline",
+    "Complete reversal of emphysema",
+    "Accelerated decline due to withdrawal"
+   ],
+   "answer": 1,
+   "explain": "In established chronic airflow obstruction, the major change after quitting is a slower rate of decline, not a return toward normal (a small airflow increase occurs in many). (A: Reversal within 1–2 years applies to small-airway changes in young smokers.) (C: The rate of decline does slow.) (D: Lung function does not return toward normal.) (E: The chapter describes no accelerated decline after cessation.) Source: Ch 0465, Respiratory Disease"
+  },
+  {
+   "q": "A 49-year-old woman who smokes asks which cancer her smoking does not increase. According to the chapter, which cancer has no apparent causal link with cigarette smoking?",
+   "options": [
+    "Cervical cancer",
+    "Acute myeloid leukemia",
+    "Endometrial cancer",
+    "Pancreatic cancer",
+    "Kidney cancer"
+   ],
+   "answer": 2,
+   "explain": "There does not appear to be a causal link between smoking and endometrial cancer; postmenopausal smokers have a lower risk of uterine cancer. (A: Uterine cervix cancer is caused by smoking (RR 1.6 in women).) (B: Acute myeloid leukemia is caused by smoking (RR 1.4).) (D: Pancreatic cancer is caused by smoking (RR 2.3).) (E: Kidney cancer is caused by smoking.) Source: Ch 0465, Cancer"
+  },
+  {
+   "q": "A 40-year-old man asks why cigarettes are harder to give up than some other nicotine products. Which property best explains the high addictiveness of cigarettes and nicotine-salt aerosols?",
+   "options": [
+    "They deliver only unprotonated nicotine to the mouth",
+    "They contain no airway irritants",
+    "They act on muscarinic receptors in the brain",
+    "They produce a rapid rise in arterial nicotine reaching the brain",
+    "They are absorbed mainly across the oral mucosa"
+   ],
+   "answer": 3,
+   "explain": "Mildly acidic aerosols are easy to inhale; in the alveoli the pH shift frees nicotine for rapid absorption, producing a rapid rise in arterial nicotine reaching the brain. (A: The aerosols are mildly acidic in the mouth; unprotonated nicotine is irritating and limits inhalation.) (B: The point is reduced irritation from acidity, not the absence of irritants.) (C: Nicotine acts on nicotinic acetylcholine receptors.) (E: The rapid rise comes from alveolar absorption, not oral mucosal absorption.) Source: Ch 0465, The Process of Nicotine Addiction"
+  },
+  {
+   "q": "A 38-year-old woman who smokes 15 cigarettes a day wants to quit. She has a long history of depressive symptoms. Which pharmacologic option is described as more effective in smokers like her?",
+   "options": [
+    "Nicotine gum alone",
+    "Nicotine nasal inhaler",
+    "Intensive group program alone",
+    "Low-nicotine cigarettes",
+    "Bupropion"
+   ],
+   "answer": 4,
+   "explain": "Antidepressants such as bupropion are more effective among smokers with a history of depression symptoms. (A: Nicotine gum is first-line but is not singled out for smokers with depression.) (B: The nasal inhaler is first-line but is not singled out for smokers with depression.) (C: Group programs have the lowest multiple (1.3) and are not singled out for depression.) (D: Low-nicotine cigarettes do not reduce delivery or risk because of compensation.) Source: Ch 0465, Clinician Interventions"
+  }
+ ]
+},
+{
  "id": "harrison-ch0467-opioid-related-disorders",
  "name": "Opioid-Related Disorders (Harrison Ch 467)",
  "blurb": "Step 2 CK review of Harrison's 22e Chapter 467: Opioid-Related Disorders.",
@@ -108237,6 +110071,734 @@ const HARRISON_TOPICS = [
    ],
    "answer": 1,
    "explain": "Buprenorphine is a partial agonist whose opioid antagonist activity increases with dose. (A: Naltrexone.) (C: It has the longest half-life.) (D: It is given sublingually.) (E: Mu (and nociceptin).) Source: Ch 0467, Treatment: Opioid Overdose"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0468-cocaine-other-psychostimulants-and-hallucinogens",
+ "name": "Cocaine, Other Psychostimulants, and Hallucinogens (Harrison Ch 468)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 468: Cocaine, Other Psychostimulants, and Hallucinogens.",
+ "chapter": "Psychiatry",
+ "flashcards": [
+  {
+   "front": "Mechanism of cocaine?",
+   "back": "Binds the dopamine transporter and blocks DA reuptake, raising synaptic DA, NE and 5HT (CNS and PNS)"
+  },
+  {
+   "front": "Why is smoked crack/freebase cocaine especially addictive?",
+   "back": "Pulmonary absorption reaches the brain as fast as IV injection: rapid, intense, transient high"
+  },
+  {
+   "front": "Legitimate medical use of cocaine (DEA Schedule II)?",
+   "back": "Local anesthesia (vasoconstrictor) for some eye, ear and throat surgeries"
+  },
+  {
+   "front": "Mechanism of methamphetamine?",
+   "back": "Reverses DA/NE/5HT and vesicular monoamine transporters (releases monoamines), partially blocks reuptake, inhibits MAO"
+  },
+  {
+   "front": "Dangerous adulterant now driving cocaine/stimulant overdose deaths?",
+   "back": "Fentanyl-related opioids (cocaine + opioid deaths rose 7.4× 2011–2021)"
+  },
+  {
+   "front": "What is a 'speedball' and why does it matter?",
+   "back": "IV cocaine + heroin/opiates: especially dangerous, many ED visits, linked to needle sharing and HIV"
+  },
+  {
+   "front": "Acute CNS effects common to all psychostimulants?",
+   "back": "Euphoria, energy, reduced need for sleep, decreased appetite, alertness, self-confidence, increased libido"
+  },
+  {
+   "front": "Signs of psychostimulant overdose?",
+   "back": "Sympathetic overactivity: agitation, hypertension, tachycardia, headache, mydriasis; may progress to seizures, ICH/infarct, arrhythmia, ischemia, respiratory failure, rhabdomyolysis"
+  },
+  {
+   "front": "Setting for psychostimulant overdose care?",
+   "back": "Medical emergency; largely symptomatic treatment in an ICU or telemetry unit"
+  },
+  {
+   "front": "High-dose psychostimulant behaviors?",
+   "back": "Suspiciousness, repetitive stereotyped behaviors, bruxism"
+  },
+  {
+   "front": "Endocrine effects of chronic psychostimulant use?",
+   "back": "Impotence, gynecomastia, menstrual disruption, persistent hyperprolactinemia"
+  },
+  {
+   "front": "Acute cardiovascular complications of psychostimulants?",
+   "back": "Coronary vasoconstriction, thrombosis, ischemia/MI, tachycardia, hypertension, arrhythmias, HF, aortic dissection/rupture"
+  },
+  {
+   "front": "Chronic cardiovascular complications of psychostimulants?",
+   "back": "Accelerated atherogenesis, LVH, dilated cardiomyopathy"
+  },
+  {
+   "front": "Pulmonary complications of inhaled cocaine?",
+   "back": "Airway/pharyngeal burns, angioedema, bronchospasm, pneumothorax, pneumomediastinum, 'crack lung' dyspnea, pulmonary infarction"
+  },
+  {
+   "front": "GI complications of psychostimulants?",
+   "back": "Perforated ulcers, ischemic colitis, bowel infarction, impaction from body packing, elevated liver enzymes"
+  },
+  {
+   "front": "Eye and obstetric complications of psychostimulants?",
+   "back": "Mydriasis, acute angle-closure glaucoma, retinal vasospasm with vision loss; abruptio placentae"
+  },
+  {
+   "front": "Cocaine + alcohol produces which metabolite?",
+   "back": "Cocaethylene: cardiovascular effects additive to cocaine's"
+  },
+  {
+   "front": "Cocaine adulterant causing agranulocytosis and necrotic cutaneous vasculitis?",
+   "back": "Levamisole (veterinary anthelminthic); also leukoencephalopathy"
+  },
+  {
+   "front": "Cocaine adulterant causing tachycardia, hyperglycemia and hypokalemia?",
+   "back": "Clenbuterol (sympathomimetic bronchodilator)"
+  },
+  {
+   "front": "Xylazine adulteration: key features?",
+   "back": "Veterinary sedative: drowsiness, hypotension/bradycardia after initial HTN/tachycardia, hypothermia, respiratory depression; necrotic soft-tissue lesions at and away from injection sites"
+  },
+  {
+   "front": "Features of psychostimulant withdrawal?",
+   "back": "Hypersomnia, increased appetite, depressed mood; acute phase 7–10 days, residual symptoms for months"
+  },
+  {
+   "front": "Main driver of continued psychostimulant use?",
+   "back": "Conditioned craving to drug cues (people, paraphernalia, places), not withdrawal"
+  },
+  {
+   "front": "Infectious risks of injecting psychostimulants?",
+   "back": "HIV, hepatitis B and C, skin abscesses, endocarditis; plus risky sex from impaired judgment"
+  },
+  {
+   "front": "DSM-5 threshold for stimulant use disorder?",
+   "back": "≥2 of 11 criteria within 12 months"
+  },
+  {
+   "front": "Intubation of a patient on cocaine: paralytic choice?",
+   "back": "Succinylcholine relatively contraindicated; use rocuronium (1 mg/kg IV) or another nondepolarizing agent"
+  },
+  {
+   "front": "First step for psychomotor agitation in stimulant intoxication?",
+   "back": "Rule out hypoglycemia and hypoxemia, then give benzodiazepines (diazepam 10 mg IV, then 5–10 mg IV q3–5h)"
+  },
+  {
+   "front": "First-line treatment for stimulant-induced cardiovascular effects?",
+   "back": "Benzodiazepines (usually sufficient)"
+  },
+  {
+   "front": "Severe hypertension from cocaine: drugs?",
+   "back": "Phentolamine, nitroglycerin or nitroprusside"
+  },
+  {
+   "front": "Hyperthermia in stimulant intoxication: cooling target?",
+   "back": "Cool within ≤30 min to core temperature <39°C (102°F)"
+  },
+  {
+   "front": "Workup of cocaine-associated chest pain?",
+   "back": "ECG, chest radiograph and biomarkers to exclude MI"
+  },
+  {
+   "front": "Beta blockers in cocaine users?",
+   "back": "Avoid when possible (unopposed alpha stimulation → coronary vasoconstriction, ischemia); if needed, mixed alpha/beta (labetalol, carvedilol), not nonselective"
+  },
+  {
+   "front": "Most effective treatment for psychostimulant use disorder?",
+   "back": "Contingency management (incentives for drug-free status); benefit lasts up to 2 years after treatment"
+  },
+  {
+   "front": "Mainstay behavioral therapies for stimulant use disorder?",
+   "back": "CBT, community reinforcement approach, contingency management, motivational enhancement therapy"
+  },
+  {
+   "front": "FDA-approved medication for psychostimulant use disorder?",
+   "back": "None"
+  },
+  {
+   "front": "Symptoms of early abstinence from psychostimulants?",
+   "back": "Depression and guilt, insomnia, anorexia; may be as severe as major affective disorder and last months to years"
+  },
+  {
+   "front": "MDMA mechanism and effects?",
+   "back": "Binds serotonin transporters, releases 5HT/NE/DA: energy, empathy, emotional warmth, enhanced touch, perceptual distortion"
+  },
+  {
+   "front": "Why might a patient who took 'Molly' have unexpected toxicity?",
+   "back": "Often not MDMA: commonly methylone/ethylone or other synthetic cathinones (bath salts)"
+  },
+  {
+   "front": "Serious toxicity of MDMA?",
+   "back": "Raised body temperature; occasionally liver, kidney or heart failure, or death"
+  },
+  {
+   "front": "Khât: active agent and long-term risks?",
+   "back": "Cathinone (amphetamine-like): GI disorders (constipation, ulcers, gastritis), MI and stroke"
+  },
+  {
+   "front": "Synthetic cathinones ('bath salts'): toxicity?",
+   "back": "Psychosis, violent behavior, tachycardia, hyperthermia, death; MDPV most common (≥10× cocaine potency)"
+  },
+  {
+   "front": "Why can emerging drugs be missed in the ED?",
+   "back": "Often not included in ED drug screens or routine postmortem testing"
+  },
+  {
+   "front": "Prescribed psychostimulant withdrawn for hemorrhagic stroke in women?",
+   "back": "Phenylpropanolamine (weight control; removed 2005)"
+  },
+  {
+   "front": "Classic vs dissociative hallucinogens?",
+   "back": "Classic: LSD, psilocybin, mescaline (peyote), DMT/ayahuasca. Dissociative: PCP, ketamine, high-dose DXM, Salvia divinorum"
+  },
+  {
+   "front": "Neurotransmitters disrupted by hallucinogens?",
+   "back": "Serotonin and glutamate"
+  },
+  {
+   "front": "Hallucinogen with the shortest duration?",
+   "back": "Salvia divinorum (~30 min; most last up to 6–12 h)"
+  },
+  {
+   "front": "Management of a 'bad trip'?",
+   "back": "Supportive reassurance; benzodiazepine if agitation is severe (diazepam 10 mg, or lorazepam if liver damage)"
+  },
+  {
+   "front": "Chronic effects of hallucinogen use?",
+   "back": "Persistent psychosis, memory loss, anxiety, depression, flashbacks"
+  },
+  {
+   "front": "Long-term effects of PCP/dissociative use?",
+   "back": "Speech difficulty, memory loss, depression, suicidal thoughts, anxiety, social withdrawal for ≥1 year"
+  },
+  {
+   "front": "DSM-5 hallucinogen use disorder: which criterion does not apply?",
+   "back": "Withdrawal (≥2 of the first 10 criteria in 12 months)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 34-year-old man arrives in the ED after smoking crack cocaine. He has chest pain, BP 210/120 mmHg and HR 128/min. He is calm after IV diazepam, but his BP remains severely elevated. Which agent is most appropriate for his hypertension?",
+   "options": [
+    "Phentolamine",
+    "Propranolol",
+    "Succinylcholine",
+    "Topiramate",
+    "Clenbuterol"
+   ],
+   "answer": 0,
+   "explain": "Severe or symptomatic hypertension from psychostimulants can be treated with phentolamine, nitroglycerin or nitroprusside. (B: Beta blockers should be avoided in cocaine users when possible. Unopposed alpha stimulation may cause coronary vasoconstriction and ischemia.) (C: Succinylcholine is a paralytic, and it is relatively contraindicated with cocaine.) (D: Topiramate is an anticonvulsant studied, with equivocal results, for psychostimulant use disorder. It is not an acute antihypertensive.) (E: Clenbuterol is a sympathomimetic cocaine adulterant that causes tachycardia.) Source: Ch 0468, Treatment: Acute Intoxication"
+  },
+  {
+   "q": "A 28-year-old woman with cocaine intoxication becomes obtunded and needs rapid-sequence intubation. Which paralytic agent is preferred?",
+   "options": [
+    "Succinylcholine",
+    "Rocuronium",
+    "Xylazine",
+    "Ketamine",
+    "Dextromethorphan"
+   ],
+   "answer": 1,
+   "explain": "With cocaine use, succinylcholine is relatively contraindicated in rapid-sequence intubation. Rocuronium (1 mg/kg IV) or another nondepolarizing agent is the alternative. (A: Succinylcholine is relatively contraindicated with cocaine.) (C: Xylazine is a veterinary sedative found as an adulterant, not an intubation agent.) (D: Ketamine is described as a dissociative anesthetic, not a paralytic.) (E: DXM is a cough suppressant that is dissociative at high doses.) Source: Ch 0468, Treatment: Acute Intoxication"
+  },
+  {
+   "q": "A 25-year-old man is brought in severely agitated after methamphetamine use. Temperature is 40.5°C and HR 140/min. Before giving benzodiazepines, what should be ruled out first?",
+   "options": [
+    "Hypokalemia and hyperprolactinemia",
+    "Aortic dissection and pneumothorax",
+    "Hypoglycemia and hypoxemia",
+    "Acute angle-closure glaucoma",
+    "Cocaethylene formation"
+   ],
+   "answer": 2,
+   "explain": "With psychomotor agitation, rule out hypoglycemia and hypoxemia first, then give benzodiazepines. (A: Hypokalemia (clenbuterol) and hyperprolactinemia (chronic use) are not the specified first checks.) (B: These are complications in Table 468-1, not the prerequisite checks before sedation.) (D: Angle-closure glaucoma is a listed complication, not part of agitation management.) (E: Cocaethylene forms with cocaine plus alcohol. This patient used methamphetamine.) Source: Ch 0468, Treatment: Acute Intoxication"
+  },
+  {
+   "q": "In the same patient (temperature 40.5°C), what is the cooling goal?",
+   "options": [
+    "Core temperature <37°C within 2 hours",
+    "Core temperature <38°C within 6 hours",
+    "No active cooling; antipyretics only",
+    "Core temperature <39°C within ≤30 minutes",
+    "Core temperature <40°C within 24 hours"
+   ],
+   "answer": 3,
+   "explain": "Hyperthermic patients should be cooled within ≤30 min to a core temperature <39°C (102°F). (A: The chapter's target is <39°C within ≤30 min, not <37°C over 2 h.) (B: Too slow, and the target differs from the chapter's.) (C: Active cooling is required.) (E: Too slow and too high a target.) Source: Ch 0468, Treatment: Acute Intoxication"
+  },
+  {
+   "q": "A 42-year-old woman who uses cocaine has painful purpuric skin lesions with necrosis, and her CBC shows agranulocytosis. Which cocaine adulterant is most likely responsible?",
+   "options": [
+    "Clenbuterol",
+    "Phenacetin",
+    "Fentanyl",
+    "Procaine",
+    "Levamisole"
+   ],
+   "answer": 4,
+   "explain": "Levamisole, a veterinary anthelminthic found in cocaine, causes agranulocytosis, leukoencephalopathy and cutaneous vasculitis with skin necrosis. (A: Clenbuterol causes tachycardia, hyperglycemia, palpitations and hypokalemia.) (B: Phenacetin is listed only as a common European adulterant, with no such effects described.) (C: Fentanyl contamination causes fatal opioid overdose.) (D: Procaine is listed as a look-alike adulterant, with no such effects described.) Source: Ch 0468, Psychostimulant Clinical Manifestations"
+  },
+  {
+   "q": "A 30-year-old man stopped heavy methamphetamine use 4 days ago. He sleeps most of the day, eats voraciously and feels depressed. Which statement about his condition is correct?",
+   "options": [
+    "Acute withdrawal typically lasts 7–10 days, though residual symptoms may persist for months",
+    "Withdrawal symptoms are the main driver of relapse in psychostimulant addiction",
+    "He needs an FDA-approved stimulant-withdrawal medication",
+    "His symptoms indicate a new primary psychotic disorder",
+    "Withdrawal from psychostimulants characteristically causes insomnia and anorexia"
+   ],
+   "answer": 0,
+   "explain": "Psychostimulant withdrawal (hypersomnia, increased appetite, depressed mood) typically lasts 7–10 days, with residual symptoms possibly for months. (B: Withdrawal is not thought to be a major driver of ongoing use. Conditioned craving is primary.) (C: There are no FDA-approved medications for psychostimulant addiction.) (D: His features match the typical withdrawal triad.) (E: Withdrawal causes hypersomnia and increased appetite, not insomnia and anorexia.) Source: Ch 0468, Psychostimulant Clinical Manifestations"
+  },
+  {
+   "q": "A 29-year-old woman with cocaine use disorder wants treatment. Which intervention has the strongest evidence of effectiveness, with benefit lasting up to 2 years after treatment ends?",
+   "options": [
+    "Methylphenidate agonist therapy",
+    "Contingency management",
+    "Topiramate",
+    "Aripiprazole",
+    "Cocaine vaccine"
+   ],
+   "answer": 1,
+   "explain": "Contingency management, done with fidelity to operant conditioning, is highly effective for psychostimulant use disorder. Benefit continues for up to 2 years after treatment. (A: Agonist trials with methylphenidate and dexamphetamine have been inconclusive.) (C: Topiramate studies have been equivocal.) (D: Aripiprazole studies have been equivocal.) (E: Vaccines are still being developed.) Source: Ch 0468, Treatment of psychostimulant use disorders"
+  },
+  {
+   "q": "A 51-year-old man who uses cocaine has chest pain. ECG, chest x-ray and biomarkers are being obtained to exclude MI. If a beta-adrenergic blocker is considered necessary, which choice is suggested?",
+   "options": [
+    "Propranolol, a nonselective beta blocker",
+    "Any beta blocker given immediately as first-line therapy",
+    "Labetalol, a mixed alpha/beta blocker",
+    "Beta blockers are absolutely contraindicated and never used",
+    "Esmolol infusion as the preferred agent"
+   ],
+   "answer": 2,
+   "explain": "If beta blockers are given to cocaine users, mixed alpha/beta blockers such as labetalol or carvedilol are suggested over nonselective beta blockers, and only when benefit outweighs risk. (A: Nonselective beta blockers are specifically not preferred.) (B: Beta blockers should be avoided whenever possible, not given as first-line.) (D: The chapter allows mixed alpha/beta blockers in selected situations.) (E: The chapter names only labetalol and carvedilol as the suggested agents.) Source: Ch 0468, Treatment: Acute Intoxication"
+  },
+  {
+   "q": "A 22-year-old woman took what she believed was \"Molly\" at a party. She has severe agitation, tachycardia and hyperthermia beyond what her friends had. What is the most likely explanation?",
+   "options": [
+    "MDMA characteristically causes bradycardia and hypothermia",
+    "She took an FDA-approved formulation of MDMA",
+    "MDMA blocks only dopamine reuptake, unlike other stimulants",
+    "The product sold as Molly often contains synthetic cathinones such as methylone instead of MDMA",
+    "MDMA effects last only about 30 minutes, so this is withdrawal"
+   ],
+   "answer": 3,
+   "explain": "Molly often is not MDMA. It may contain methylone or ethylone (bath-salt cathinones), and products sold as Molly may actually be other drugs such as synthetic cathinones. (A: MDMA raises body temperature, and stimulants cause tachycardia.) (B: MDMA remains Schedule I. It has only breakthrough designation for PTSD research.) (C: MDMA binds serotonin transporters and releases 5HT, NE and DA.) (E: MDMA lasts about 3–6 h. The 30-min duration describes salvia.) Source: Ch 0468, MDMA; Emerging Drugs"
+  },
+  {
+   "q": "A 19-year-old man has visual hallucinations, intensified colors and time distortion that began an hour after a single oral ingestion. He is panicked and paranoid but cooperative, with mild tachycardia. He has no liver disease. What is the best initial management?",
+   "options": [
+    "Supportive reassurance, with a benzodiazepine only if agitation becomes severe",
+    "Intubation for airway protection",
+    "Immediate IV beta blocker",
+    "Start long-term antipsychotic treatment for a primary psychotic disorder",
+    "Naltrexone"
+   ],
+   "answer": 0,
+   "explain": "A bad trip (panic, paranoia, psychosis up to 24 h) is best treated with supportive reassurance. Benzodiazepines (e.g., diazepam 10 mg) are for severe agitation. (B: He is cooperative. The chapter calls for reassurance, not airway intervention.) (C: Beta blockers have no role here, and the chapter cautions against them in cocaine users.) (D: The acute reaction lasts up to 24 h after a single ingestion. It does not establish a primary psychotic disorder.) (E: Naltrexone is only under study for psychostimulant use disorder.) Source: Ch 0468, Hallucinogens"
+  },
+  {
+   "q": "A 24-year-old man smoked a plant product and had intense dissociation that resolved completely within about 30 minutes. Which substance did he most likely use?",
+   "options": [
+    "LSD",
+    "Salvia divinorum",
+    "Psilocybin",
+    "Peyote (mescaline)",
+    "MDMA"
+   ],
+   "answer": 1,
+   "explain": "Hallucinogens typically last up to 6–12 h, except Salvia divinorum, whose effects last about 30 min. Salvia is a plant-derived dissociative. (A: LSD lasts in the typical range of up to 6–12 h.) (C: Psilocybin lasts in the typical range.) (D: Mescaline lasts in the typical range.) (E: MDMA lasts about 3–6 h.) Source: Ch 0468, Hallucinogens"
+  },
+  {
+   "q": "A 33-year-old woman meets DSM-5 criteria for hallucinogen use disorder. Which criterion does not apply to hallucinogen use disorder?",
+   "options": [
+    "Craving",
+    "Use in physically hazardous situations",
+    "Withdrawal",
+    "Giving up social or occupational activities",
+    "Tolerance"
+   ],
+   "answer": 2,
+   "explain": "Hallucinogen use disorder requires at least 2 of the first 10 criteria. The withdrawal criterion does not apply, because use is generally not chronic. (A: Craving is among the first 10 criteria and applies.) (B: Hazardous use applies.) (D: Giving up activities applies.) (E: Tolerance is the 10th criterion and applies.) Source: Ch 0468, Hallucinogens"
+  },
+  {
+   "q": "A 38-year-old man who drinks alcohol while using cocaine presents with chest pain. Why does this combination raise cardiovascular risk?",
+   "options": [
+    "Alcohol blocks cocaine's effect on the dopamine transporter",
+    "Alcohol converts cocaine into an inactive metabolite",
+    "The combination produces levamisole",
+    "The combination forms cocaethylene, whose cardiovascular effects add to cocaine's",
+    "Alcohol prevents cocaine from causing coronary vasoconstriction"
+   ],
+   "answer": 3,
+   "explain": "Cocaine plus alcohol forms cocaethylene, whose cardiovascular effects are additive to cocaine's. (A: The chapter describes no such blocking effect. Alcohol's CNS-depressant effects attenuate stimulation, but the harms add up.) (B: The metabolite, cocaethylene, is active and cardiotoxic.) (C: Levamisole is an adulterant, not a metabolite.) (E: The combination intensifies cardiovascular effects.) Source: Ch 0468, Psychostimulant Clinical Manifestations"
+  },
+  {
+   "q": "A 27-year-old man is found agitated, violent and hyperthermic after ingesting a powder labeled \"plant food – not for human consumption.\" His standard ED urine drug screen is negative. Which substance is most likely?",
+   "options": [
+    "Cocaine hydrochloride",
+    "Prescription methylphenidate",
+    "Heroin",
+    "LSD",
+    "MDPV, a synthetic cathinone"
+   ],
+   "answer": 4,
+   "explain": "Synthetic cathinones (\"bath salts\") come labeled \"not for human consumption\" or \"plant food\". They cause psychosis, violence, tachycardia and hyperthermia, and emerging drugs are often missing from ED drug tests. MDPV is the most common cathinone found in ED patients. (A: Cocaine hydrochloride is a powder that is snorted or injected. The packaging and negative screen point to an emerging drug.) (B: Methylphenidate is a prescription stimulant that doesn't fit the packaging.) (C: Heroin is an opioid. Violence and hyperthermia fit a stimulant.) (D: LSD is a classic hallucinogen. Violent stimulant toxicity with \"plant food\" packaging fits cathinones.) Source: Ch 0468, Emerging Drugs"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0469-heavy-metal-poisoning",
+ "name": "Heavy Metal Poisoning (Harrison Ch 469)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 469: Heavy Metal Poisoning.",
+ "chapter": "Emergency Medicine",
+ "flashcards": [
+  {
+   "front": "Most important step in treating any heavy metal toxicity?",
+   "back": "Recognize and terminate the exposure; chelation is mostly reserved for acute, symptomatic toxicity"
+  },
+  {
+   "front": "Does activated charcoal help in acute metal ingestion?",
+   "back": "No — it does not bind metals (exception: thallium, where it interrupts enterohepatic circulation)"
+  },
+  {
+   "front": "Acute arsenic poisoning: key features?",
+   "back": "Hemorrhagic gastroenteritis with fluid loss and hypotension, delayed cardiomyopathy, ATN, hemolysis; garlicky breath; delirium, seizures"
+  },
+  {
+   "front": "Arsenic: skin and nail findings?",
+   "back": "Hyperkeratosis, hyperpigmentation, exfoliative dermatitis, Mees' lines (transverse white striae of the fingernails)"
+  },
+  {
+   "front": "Arsenic: ECG and x-ray findings?",
+   "back": "QRS broadening, QT prolongation, ST depression, T-wave flattening; radiopaque on abdominal x-ray"
+  },
+  {
+   "front": "Chronic arsenic exposure: effects?",
+   "back": "Diabetes, vasospasm, IHD, peripheral vascular insufficiency/gangrene, peripheral neuropathy; cancer of skin, lung, liver (angiosarcoma), bladder, kidney"
+  },
+  {
+   "front": "Confirming arsenic exposure?",
+   "back": "24-h urinary arsenic >50 μg/d after no seafood for 24 h; serum arsenic if recent; arsenic in hair or nails"
+  },
+  {
+   "front": "Why avoid seafood before urine arsenic testing?",
+   "back": "Seafood contains organic arsenic (arsenobetaine, arsenocholine), which is nontoxic but raises measured arsenic"
+  },
+  {
+   "front": "Treatment of acute arsenic poisoning?",
+   "back": "ICU supportive care; dimercaprol 3–5 mg/kg IM (q4h × 2 d, q6h × 1 d, then q12h × 10 d); alternative oral succimer"
+  },
+  {
+   "front": "Cadmium: why so poorly excreted?",
+   "back": "Bound to metallothionein, filtered, then reabsorbed by proximal tubules; half-life 10–30 years"
+  },
+  {
+   "front": "Acute cadmium fume inhalation?",
+   "back": "Pneumonitis 4–24 h later: pleuritic pain, dyspnea, cyanosis, fever, noncardiogenic pulmonary edema"
+  },
+  {
+   "front": "Chronic cadmium exposure: effects?",
+   "back": "Proteinuria, ↑ urinary β2-microglobulin, calciuria → CKD, osteomalacia and fractures; emphysema, anosmia, iron-refractory microcytic anemia"
+  },
+  {
+   "front": "Itai-itai disease?",
+   "back": "Cadmium poisoning (Japan, mining effluent) causing bone toxicity with painful fractures"
+  },
+  {
+   "front": "Treatment of cadmium poisoning?",
+   "back": "No effective treatment; chelation not useful and dimercaprol can worsen nephrotoxicity; stop exposure, supportive care, vitamin D for osteomalacia"
+  },
+  {
+   "front": "Why measure lead in whole blood, not serum?",
+   "back": "95–99% of blood lead is in red cells"
+  },
+  {
+   "front": "Blood lead vs bone lead (KXRF)?",
+   "back": "Blood lead reflects recent exposure; bone lead reflects cumulative exposure over years (bone half-life >20 years)"
+  },
+  {
+   "front": "Common sources of lead exposure?",
+   "back": "Paint chips/dust in pre-1975 homes, sanding/demolition, firing ranges, battery manufacture/recycling, glazed ceramics, lead pipes, contaminated spices, herbal remedies, candies"
+  },
+  {
+   "front": "Lead: hematologic findings?",
+   "back": "Normocytic normochromic anemia, basophilic stippling, elevated free erythrocyte or zinc protoporphyrin"
+  },
+  {
+   "front": "Lead: neuropathy in adults?",
+   "back": "Demyelinating, mainly motor peripheral neuropathy — wrist drop"
+  },
+  {
+   "front": "Lead: physical and x-ray signs?",
+   "back": "Gingival lead line; epiphyseal lead lines on long-bone x-rays in children"
+  },
+  {
+   "front": "Childhood lead at BPb >80 and >120 μg/dL?",
+   "back": ">80: abdominal pain, irritability, lethargy, anorexia, anemia, Fanconi syndrome; >120: convulsions, coma"
+  },
+  {
+   "front": "Lowest blood lead linked to IQ loss?",
+   "back": "No measurable threshold — subclinical IQ declines down to 1 μg/dL"
+  },
+  {
+   "front": "CDC childhood lead screening?",
+   "back": "Screen all U.S. children when they begin to crawl (~6 months); source identification and intervention if BPb >3.5 μg/dL"
+  },
+  {
+   "front": "OSHA rule for lead-exposed workers?",
+   "back": "Regular testing; remove from exposure if BPb >40 μg/dL"
+  },
+  {
+   "front": "Chronic adult lead exposure (BPb >40): effects?",
+   "back": "Anemia, motor neuropathy, cognitive decline, hypertension, CVD death, interstitial nephritis/CKD, low sperm counts, spontaneous abortion"
+  },
+  {
+   "front": "Chelation for symptomatic lead poisoning?",
+   "back": "Oral succimer (DMSA)"
+  },
+  {
+   "front": "Acute lead encephalopathy: chelation?",
+   "back": "Hospitalize; IV/IM CaEDTA plus dimercaprol (prevents worsening of encephalopathy)"
+  },
+  {
+   "front": "Chelation for asymptomatic children with BPb 20–40 μg/dL?",
+   "back": "No IQ benefit in a large randomized trial — focus on removing the source"
+  },
+  {
+   "front": "Lead in pregnancy: supplement shown to lower blood lead?",
+   "back": "Calcium 1200 mg/day (reduces mobilization from maternal bone)"
+  },
+  {
+   "front": "Mercury forms that cross the blood–brain barrier and placenta?",
+   "back": "Elemental (as vapor) and organic mercury"
+  },
+  {
+   "front": "Acute elemental mercury vapor inhalation?",
+   "back": "Pneumonitis and noncardiogenic pulmonary edema (can be fatal), CNS symptoms, polyneuropathy"
+  },
+  {
+   "front": "Chronic mercury vapor exposure: classic picture?",
+   "back": "Intention tremor + erethism (excitability, memory loss, insomnia, timidity, delirium — 'mad as a hatter')"
+  },
+  {
+   "front": "Acrodynia ('pink disease')?",
+   "back": "Mercury toxicity in children: flushing, itching, swelling, tachycardia, hypertension, sweating/salivation, irritability, rash, desquamation of palms and soles"
+  },
+  {
+   "front": "Acute inorganic mercury salt ingestion?",
+   "back": "Gastroenteritis, renal injury/acute renal failure, cardiovascular collapse; treat with emesis/lavage, polythiol resins, then chelation"
+  },
+  {
+   "front": "Organic (methyl) mercury: source and toxicity?",
+   "back": "Bioconcentrated in tuna, swordfish and other pelagic fish; basal ganglia/cerebellar lesions; in pregnancy disrupts fetal neuronal migration"
+  },
+  {
+   "front": "Best test for organic mercury exposure?",
+   "back": "Blood if recent; hair if chronic"
+  },
+  {
+   "front": "Chelators for mercury?",
+   "back": "Dimercaprol, succimer or penicillamine in 5-day courses; chronic inorganic mercury: N-acetyl penicillamine"
+  },
+  {
+   "front": "Fish advice in pregnancy?",
+   "back": "Limit to low-mercury, high-omega-3 species (sardines, mackerel) or avoid fish and use other omega-3 sources"
+  },
+  {
+   "front": "Thimerosal (ethyl mercury) in vaccines and autism?",
+   "back": "No causal role — convincingly debunked"
+  },
+  {
+   "front": "Manganese toxicity?",
+   "back": "Welders, miners, dry-battery makers: parkinsonism within 1–2 years that does not respond to L-dopa"
+  },
+  {
+   "front": "Cobalt toxicity?",
+   "back": "Cardiomyopathy (cobalt-fortified beer; metal hip arthroplasty implants)"
+  },
+  {
+   "front": "Aluminum toxicity?",
+   "back": "Encephalopathy in dialysis patients with severe renal disease"
+  },
+  {
+   "front": "Thallium poisoning: treatment?",
+   "back": "Prussian blue orally (prevents absorption), activated charcoal, potassium chloride (renal excretion), forced diuresis, peritoneal dialysis"
+  },
+  {
+   "front": "Chelation (EDTA) to prevent CV events after MI?",
+   "back": "TACT-1 showed modest benefit; TACT-2 showed none — role in chronic exposure unclear"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 3-year-old boy living in a house built in 1950 that is being renovated has abdominal pain, irritability, lethargy and anorexia. His blood lead level is 95 μg/dL. A blood smear shows basophilic stippling. Which additional finding is most consistent with this diagnosis?",
+   "options": [
+    "Epiphyseal \"lead lines\" on long-bone x-rays",
+    "Transverse white striae across the fingernails",
+    "Desquamation of the palms and soles",
+    "Microcytic anemia that persisted despite iron therapy",
+    "Garlicky odor on the breath"
+   ],
+   "answer": 0,
+   "explain": "In children with blood lead >80 μg/dL the chapter describes abdominal pain, irritability, lethargy, anorexia, anemia and Fanconi syndrome, and notes epiphyseal \"lead lines\" may be seen on long-bone x-rays. (B: Mees' lines (transverse white striae of the nails) are an arsenic finding.) (C: Desquamation of palms and soles is part of acrodynia from mercury.) (D: Iron-unresponsive microcytic hypochromic anemia is listed for chronic cadmium; lead causes a normocytic normochromic anemia.) (E: Garlicky breath is an arsenic sign.) Source: Ch 0469, Table 469-1 (Lead)"
+  },
+  {
+   "q": "A 45-year-old man who has sanded and repainted old bridges for years reports headaches, arthralgias, depression and poor short-term memory. Examination shows a dark line at the gingiva–tooth border and weakness of wrist extension. Which laboratory finding is expected?",
+   "options": [
+    "Microcytic hypochromic anemia unresponsive to iron",
+    "Normocytic normochromic anemia with elevated zinc protoporphyrin",
+    "Elevated urinary β2-microglobulin with calciuria",
+    "Hemolysis with acute tubular necrosis",
+    "Macrocytic anemia with hypersegmented neutrophils"
+   ],
+   "answer": 1,
+   "explain": "Adult lead toxicity causes a normocytic, normochromic anemia with basophilic stippling and elevated blood protoporphyrin (free erythrocyte or zinc). The gingival lead line and wrist drop fit lead. (A: Iron-refractory microcytic hypochromic anemia is described for chronic cadmium exposure.) (C: β2-microglobulinuria with calciuria is the cadmium renal pattern.) (D: Hemolysis with ATN is described for acute arsenic poisoning.) (E: Not a finding the chapter links to any metal; the lead anemia is normocytic.) Source: Ch 0469, Table 469-1 (Lead — Diagnosis)"
+  },
+  {
+   "q": "A lead-exposed worker's blood lead is checked. Why must the sample be whole blood rather than serum?",
+   "options": [
+    "Lead is bound to albumin and lost during clotting",
+    "Serum lead reflects only cumulative bone stores",
+    "95–99% of circulating lead is sequestered in red blood cells",
+    "Serum contains metallothionein, which masks lead",
+    "Whole blood is needed to detect organic lead absorbed through the skin"
+   ],
+   "answer": 2,
+   "explain": "In blood, 95–99% of lead is sequestered in red cells, so lead must be measured in whole blood, not serum. (A: The chapter attributes the need for whole blood to RBC sequestration, not albumin binding.) (B: Bone lead (by KXRF) reflects cumulative exposure; blood lead mostly reflects recent exposure.) (D: Metallothionein is described for cadmium and mercury binding, not as a lead assay problem.) (E: Organic lead is absorbed through skin, but that is not why whole blood is required.) Source: Ch 0469, Table 469-1 (Lead — Metabolism)"
+  },
+  {
+   "q": "A 9-month-old girl has a routine blood lead level of 6 μg/dL. She is asymptomatic. According to the CDC recommendation described in the chapter, what is the next step?",
+   "options": [
+    "Oral succimer chelation",
+    "Hospitalization for IV CaEDTA",
+    "No action, because neurodevelopmental effects begin only above 40 μg/dL",
+    "Identify the lead source and intervene",
+    "Repeat testing at school entry"
+   ],
+   "answer": 3,
+   "explain": "The CDC recommends screening all U.S. children when they begin to crawl (~6 months), with source identification and intervention if BPb >3.5 μg/dL. (A: Oral succimer is recommended for highly exposed individuals with symptoms.) (B: Hospitalization with IV/IM CaEDTA is for acute toxicity.) (C: Subclinical IQ declines occur with no measurable threshold down to 1 μg/dL.) (E: Delay is inappropriate once BPb exceeds the 3.5 μg/dL action level.) Source: Ch 0469, Table 469-1 (Lead — Diagnosis)"
+  },
+  {
+   "q": "A 4-year-old with a blood lead level of 30 μg/dL has no symptoms. His parents ask whether chelation will protect his intelligence. What did a large multicenter randomized trial show?",
+   "options": [
+    "Oral succimer raised IQ scores by about 5 points",
+    "CaEDTA plus dimercaprol prevented encephalopathy and improved IQ",
+    "Chelation was beneficial only when started before age 2",
+    "Chelation improved IQ only when combined with iron supplementation",
+    "Chelation produced no improvement in measures of intelligence"
+   ],
+   "answer": 4,
+   "explain": "A large multicenter randomized trial of chelation showed no improvement in intelligence among children with asymptomatic lead exposure (BPb 20–40 μg/dL). (A: No IQ gain was shown.) (B: CaEDTA plus dimercaprol is for acute toxicity with encephalopathy, not asymptomatic children.) (C: The chapter reports no age subgroup benefit.) (D: Correcting iron deficiency lowers lead absorption but was not shown to make chelation improve IQ.) Source: Ch 0469, Table 469-1 (Lead — Treatment)"
+  },
+  {
+   "q": "A 4-year-old girl is brought in with confusion and a seizure. Her blood lead level is 130 μg/dL. In addition to hospitalization, which chelation regimen is indicated?",
+   "options": [
+    "IV or IM CaEDTA plus dimercaprol",
+    "Oral succimer alone as an outpatient",
+    "Activated charcoal with a cathartic",
+    "Penicillamine in 5-day courses",
+    "Prussian blue in divided oral doses"
+   ],
+   "answer": 0,
+   "explain": "Acute lead toxicity may require hospitalization and IV or IM CaEDTA, with dimercaprol added to prevent worsening of encephalopathy. Convulsions and coma occur at BPb >120 μg/dL. (B: Oral succimer is for symptomatic but not acutely toxic patients.) (C: Activated charcoal does not bind metals.) (D: Penicillamine in 5-day courses is described for mercury.) (E: Prussian blue is the thallium treatment.) Source: Ch 0469, Table 469-1 (Lead — Treatment)"
+  },
+  {
+   "q": "A 38-year-old man is brought in after ingesting a rodent poison. He has severe vomiting, bloody diarrhea, hypotension and a garlicky odor on his breath. The abdominal x-ray shows radiopaque material, and his ECG shows QRS widening and QT prolongation. Which chelator is the first-line choice per the chapter?",
+   "options": [
+    "CaEDTA",
+    "Dimercaprol",
+    "Prussian blue",
+    "N-acetyl penicillamine",
+    "Polythiol resin"
+   ],
+   "answer": 1,
+   "explain": "Acute arsenic poisoning (hemorrhagic gastroenteritis, garlicky breath, radiopaque x-ray, QRS broadening and QT prolongation) is treated with dimercaprol 3–5 mg/kg IM on a tapering schedule, with oral succimer as the alternative. (A: CaEDTA is the IV chelator for acute lead toxicity.) (C: Prussian blue is for thallium.) (D: N-acetyl penicillamine is for chronic inorganic mercury poisoning.) (E: Polythiol resins bind mercury in the GI tract after mercuric salt ingestion.) Source: Ch 0469, Table 469-1 (Arsenic)"
+  },
+  {
+   "q": "A 52-year-old man who has drunk water from a private well in New Hampshire for decades has hyperpigmentation, hyperkeratosis of the palms and a distal sensory-motor polyneuropathy. Before collecting a 24-hour urine to confirm the suspected exposure, what instruction should he be given?",
+   "options": [
+    "Stop all calcium supplements for 1 week",
+    "Take a 2-g oral dose of succimer first",
+    "Avoid seafood for 24 hours",
+    "Collect the urine only after a 1-g EDTA infusion",
+    "Fast completely for 24 hours"
+   ],
+   "answer": 2,
+   "explain": "The 24-h urinary arsenic test (>50 μg/d) requires no seafood for 24 h, because seafood contains nontoxic organic arsenic (arsenobetaine, arsenocholine). (A: Calcium supplements are discussed for lowering blood lead in pregnancy, not arsenic testing.) (B: A 2-g succimer challenge is used to detect remote mercury exposure.) (D: The 1-g EDTA mobilization test measures lead burden.) (E: Fasting is not required; only seafood avoidance is specified.) Source: Ch 0469, Table 469-1 (Arsenic — Diagnosis)"
+  },
+  {
+   "q": "A 50-year-old woman who worked for decades in a battery plant and smokes has proteinuria, calciuria, bone pain with osteomalacia and a microcytic anemia that did not respond to iron. Urinary β2-microglobulin is markedly elevated. Which treatment is appropriate?",
+   "options": [
+    "Dimercaprol IM",
+    "Oral succimer",
+    "CaEDTA infusions",
+    "Removal from exposure, supportive care and vitamin D",
+    "Penicillamine in 5-day courses"
+   ],
+   "answer": 3,
+   "explain": "There is no effective treatment for cadmium poisoning: chelation is not useful. Management is avoiding further exposure, supportive therapy and vitamin D for osteomalacia. (A: Dimercaprol can exacerbate cadmium nephrotoxicity.) (B: Chelation, including succimer, is not useful for cadmium.) (C: CaEDTA is a lead chelator; chelation is not useful for cadmium.) (E: Penicillamine courses are described for mercury.) Source: Ch 0469, Table 469-1 (Cadmium — Treatment)"
+  },
+  {
+   "q": "A 34-year-old welder develops a stiff, slow gait, postural instability, a masked expressionless face, tremor and irritability over 18 months. A trial of L-dopa produces no improvement. Which metal is the most likely cause?",
+   "options": [
+    "Lead",
+    "Cadmium",
+    "Thallium",
+    "Aluminum",
+    "Manganese"
+   ],
+   "answer": 4,
+   "explain": "Occupational manganese exposure (miners, dry-battery makers, arc welders) can cause parkinsonism within 1–2 years with gait disorder, postural instability, masked face, tremor and psychiatric symptoms, and it does not respond to L-dopa. (A: Lead causes a motor neuropathy (wrist drop) and cognitive effects, not L-dopa-resistant parkinsonism.) (B: Cadmium mainly affects lungs, kidneys and bone.) (C: Thallium causes GI symptoms followed by confusion, psychosis and coma.) (D: Aluminum contributes to encephalopathy in dialysis patients.) Source: Ch 0469, Other metals (Manganese)"
+  },
+  {
+   "q": "A 41-year-old man who has repaired thermometers in a poorly ventilated room for years has an intention tremor, insomnia, memory loss, marked timidity and irritability. What is the most likely exposure?",
+   "options": [
+    "Elemental mercury vapor",
+    "Organic (methyl) mercury from fish",
+    "Arsenic in well water",
+    "Cadmium fumes",
+    "Organic tin compounds"
+   ],
+   "answer": 0,
+   "explain": "Chronic exposure to metallic mercury vapor (thermometers are a listed source) causes intention tremor and mercurial erethism: excitability, memory loss, insomnia, timidity and delirium. (B: Organic mercury from fish is linked to basal ganglia and cerebellar lesions and fetal effects; erethism is described with metallic vapor.) (C: Arsenic causes skin changes and peripheral neuropathy.) (D: Cadmium fumes cause pneumonitis.) (E: Organic tin causes tremor, convulsions, hallucinations and psychosis in exposed workers, but thermometers are a mercury source.) Source: Ch 0469, Table 469-1 (Mercury — Diagnosis)"
+  },
+  {
+   "q": "An 18-month-old girl has flushing, itching, swollen pink hands and feet with peeling of the palms and soles, excessive sweating, tachycardia, hypertension and irritability. Her family recently broke several old mercury devices at home. What is this syndrome?",
+   "options": [
+    "Mercurial erethism",
+    "Acrodynia",
+    "Itai-itai disease",
+    "Fanconi syndrome",
+    "Exfoliative dermatitis of arsenic poisoning"
+   ],
+   "answer": 1,
+   "explain": "Acrodynia (\"pink disease\") occurs in children exposed to mercury in any form: flushing, itching, swelling, tachycardia, hypertension, excessive salivation or sweating, irritability, weakness, morbilliform rash and desquamation of the palms and soles. (A: Erethism (excitability, memory loss, insomnia, timidity) follows chronic mercury vapor exposure.) (C: Itai-itai disease is cadmium bone toxicity with painful fractures.) (D: Fanconi syndrome is a renal finding in children with high blood lead.) (E: Exfoliative dermatitis with hyperkeratosis and hyperpigmentation is an arsenic picture.) Source: Ch 0469, Table 469-1 (Mercury — Diagnosis)"
+  },
+  {
+   "q": "A pregnant woman asks how to eat fish safely. According to the chapter, which recommendation is best?",
+   "options": [
+    "Eat tuna and swordfish because their omega-3 content outweighs mercury",
+    "Avoid all omega-3 fatty acids during pregnancy",
+    "Limit fish to low-mercury, high-omega-3 species such as sardines or mackerel",
+    "Take oral succimer during the third trimester",
+    "Measure her serum mercury monthly"
+   ],
+   "answer": 2,
+   "explain": "The chapter advises pregnant women to limit fish to species low in mercury but high in omega-3 fatty acids (sardines, mackerel), or avoid fish and get omega-3s from other sources. (A: Tuna, swordfish and other pelagic fish bioconcentrate mercury.) (B: Omega-3s are beneficial; the advice is to get them from low-mercury fish or supplements.) (D: Chelation is not recommended for dietary exposure in pregnancy.) (E: Organic mercury is assessed by blood (recent) or hair (chronic); routine monthly testing is not advised.) Source: Ch 0469, Mercury (fish consumption in pregnancy)"
+  },
+  {
+   "q": "A welder is seen 12 hours after cutting cadmium-plated metal in an enclosed space. He has pleuritic chest pain, dyspnea, fever, cyanosis and tachycardia, and his chest x-ray shows noncardiogenic pulmonary edema. Which statement about his management is correct?",
+   "options": [
+    "Dimercaprol is the chelator of choice",
+    "CaEDTA prevents later renal failure",
+    "Activated charcoal should be given to bind cadmium",
+    "Chelation is not useful, and dimercaprol can worsen nephrotoxicity",
+    "Prussian blue should be given orally"
+   ],
+   "answer": 3,
+   "explain": "Acute cadmium inhalation causes pneumonitis 4–24 h later with noncardiogenic pulmonary edema. There is no effective treatment: chelation is not useful, and dimercaprol can exacerbate nephrotoxicity. (A: Dimercaprol can worsen cadmium nephrotoxicity.) (B: Chelation, including CaEDTA, is not useful for cadmium.) (C: Activated charcoal does not bind metals, and this was an inhalation.) (E: Prussian blue is the thallium treatment.) Source: Ch 0469, Table 469-1 (Cadmium)"
   }
  ]
 },
@@ -108743,6 +111305,1096 @@ const HARRISON_TOPICS = [
    ],
    "answer": 1,
    "explain": "Multiple-dose activated charcoal (0.5–1 g/kg every 2–4 h) enhances elimination of phenobarbital, theophylline, carbamazepine, dapsone and quinine. Cathartics are contraindicated with it. (A: Never indicated.) (C: No role.) (D: For packets, metals and poorly adsorbed agents.) (E: For hemolysis and methemoglobinemia.) Source: Ch 0470, Multiple-Dose Activated Charcoal"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0472-ectoparasite-infestations-and-arthropod-injuries",
+ "name": "Ectoparasite Infestations and Arthropod Injuries (Harrison Ch 472)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 472: Ectoparasite Infestations and Arthropod Injuries.",
+ "chapter": "Infectious Diseases",
+ "flashcards": [
+  {
+   "front": "Main mode of scabies transmission?",
+   "back": "Direct skin-to-skin contact (crowding, close contact); bedding/clothing spread is less common — mites die within ~1 day off host"
+  },
+  {
+   "front": "Why is a first scabies infestation asymptomatic for weeks?",
+   "back": "Itch/rash are a sensitization reaction — up to 6 weeks before pruritus; reinfestation reacts promptly"
+  },
+  {
+   "front": "Timing pattern of scabies pruritus?",
+   "back": "Worse at night and after hot showers; often generalized"
+  },
+  {
+   "front": "Pathognomonic lesion of scabies and its appearance?",
+   "back": "Burrow — dark wavy line 3–15 mm in upper epidermis (often obscured by excoriation/infection)"
+  },
+  {
+   "front": "Typical scabies sites?",
+   "back": "Volar wrists, finger web spaces, male genitalia (nearly always), axillae, navel/belt line, buttocks/upper thighs"
+  },
+  {
+   "front": "Sites spared in scabies (except in infants)?",
+   "back": "Face, scalp, neck, palms and soles"
+  },
+  {
+   "front": "Crusted (Norwegian) scabies: risk factors?",
+   "back": "Glucocorticoids, immunodeficiency incl. HIV/AIDS, neurologic/psychiatric disorders blunting itch or scratch"
+  },
+  {
+   "front": "Crusted scabies: appearance and key features?",
+   "back": "Psoriasis-like thick yellow-white keratotic crusts, dystrophic nails; no burrows, often not itchy, highly contagious (hospital outbreaks)"
+  },
+  {
+   "front": "How is scabies confirmed?",
+   "back": "Unroof a burrow with sterile needle/scalpel; microscopy for mites, eggs, fecal pellets"
+  },
+  {
+   "front": "Clinical diagnosis of scabies when no mites/eggs found?",
+   "back": "Triad: pruritus + physical findings + epidemiologic link"
+  },
+  {
+   "front": "Preferred topical scabicide and how to apply?",
+   "back": "Permethrin 5% cream, jawline to toes (web spaces, navel, under nails), wash off after 6–14 h; repeat in 1 week (poor egg kill)"
+  },
+  {
+   "front": "Oral therapy for common scabies in a healthy patient?",
+   "back": "Single oral dose of ivermectin 200 μg/kg (not FDA-approved for scabies)"
+  },
+  {
+   "front": "Treatment of crusted scabies?",
+   "back": "Repeated whole-body permethrin (incl. scalp, face, ears) + oral ivermectin 3–7 doses over 8–30 days + keratolytic (e.g., 6% salicylic acid)"
+  },
+  {
+   "front": "Itching persists 2 weeks after proper scabies treatment — next step?",
+   "back": "Reassure and treat symptoms (antihistamines, topical steroids); dead mites cause weeks of itch — avoid retreatment (permethrin irritant dermatitis)"
+  },
+  {
+   "front": "When may a treated scabies patient return to work/school?",
+   "back": "Within 1 day of properly administered treatment (noncommunicable)"
+  },
+  {
+   "front": "Who else must be treated for scabies?",
+   "back": "Household and close contacts simultaneously, even if asymptomatic; hot-wash/dry bedding and clothing"
+  },
+  {
+   "front": "Serious sequelae of scabies superinfection?",
+   "back": "S. aureus/S. pyogenes: impetigo, cellulitis, poststreptococcal glomerulonephritis, possibly rheumatic fever"
+  },
+  {
+   "front": "Mite vectors of scrub typhus and rickettsialpox?",
+   "back": "Scrub typhus: Leptotrombidium chiggers (Orientia tsutsugamushi); rickettsialpox: house mouse mites (Rickettsia akari) — eschar + papulovesicular rash"
+  },
+  {
+   "front": "Treat a patient for bird/rodent/straw mite dermatitis with permethrin?",
+   "back": "No — environmental mites don't live on humans; antihistamines/topical steroids; remove the source (hosts, nests)"
+  },
+  {
+   "front": "Alpha-gal syndrome: mechanism and US vector?",
+   "back": "Tick saliva induces IgE to galactose-α-1,3-galactose (red meat allergy); lone star tick (Amblyomma americanum)"
+  },
+  {
+   "front": "Child with ascending symmetric flaccid paralysis, absent DTRs, normal sensation and LP?",
+   "back": "Tick paralysis — search for the tick (often in scalp hair) and remove it"
+  },
+  {
+   "front": "Course after removal of a paralysis tick?",
+   "back": "Improvement within hours, full recovery in days (may worsen for up to a day); untreated → respiratory paralysis/aspiration death"
+  },
+  {
+   "front": "Correct tick removal technique?",
+   "back": "Fine-tipped forceps on the mouthparts at skin, steady traction; gloves, avoid rupture; no heat/occlusives; disinfect; retained mouthparts shed"
+  },
+  {
+   "front": "Why remove hard ticks within 24 h?",
+   "back": "Generally prevents transmission of Lyme, babesiosis, anaplasmosis, ehrlichiosis (viruses may transmit faster)"
+  },
+  {
+   "front": "Lyme prophylaxis after an Ixodes scapularis bite in an endemic area (adult)?",
+   "back": "Single oral doxycycline 200 mg within 72 h of tick removal; not for other tick-borne infections"
+  },
+  {
+   "front": "Where to look for body lice and nits?",
+   "back": "Clothing seams (body lice live on clothing, visit skin only to feed)"
+  },
+  {
+   "front": "Diseases transmitted by body lice?",
+   "back": "Epidemic (louse-borne) typhus, louse-borne relapsing fever, trench fever"
+  },
+  {
+   "front": "Treatment of body lice?",
+   "back": "Bathe and change to clean clothes; launder/dry ≥55°C (131°F) for 30 min or heat-press"
+  },
+  {
+   "front": "What confirms active head lice infestation?",
+   "back": "A live louse — nits (even empty) persist for months; pseudo-nits mislead"
+  },
+  {
+   "front": "First-line head lice treatment and follow-up?",
+   "back": "OTC 1% permethrin lotion or pyrethrin shampoo (10 min); repeat ~10 days later (nits not killed)"
+  },
+  {
+   "front": "Should children with head lice/nits be excluded from school?",
+   "back": "No — 'no nit'/exclusion policies are unjustified, ineffective, counterproductive"
+  },
+  {
+   "front": "Pubic lice: transmission and signs?",
+   "back": "Mainly sexual contact; maculae ceruleae (bluish macules <5 mm); eyelash involvement → blepharitis"
+  },
+  {
+   "front": "Treatment of eyelash louse infestation?",
+   "back": "Petrolatum coating for 3–4 days"
+  },
+  {
+   "front": "Boil-like lesion with a central pore that bubbles underwater after Latin America/Africa travel?",
+   "back": "Furuncular myiasis (human botfly / tumbu fly) — occlude pore with petrolatum, inject anesthetic beneath, or excise"
+  },
+  {
+   "front": "Most 'spider bites' with a tender necrotic nodule are actually?",
+   "back": "Minor injury or bacterial infection, especially MRSA (unless a spider was seen)"
+  },
+  {
+   "front": "Brown recluse bite: classic lesion evolution?",
+   "back": "Central induration, pale ischemic zone, erythematous rim → hemorrhagic/necrotic center, eschar, ulcer; heals ≤3 months; rarely hemolysis"
+  },
+  {
+   "front": "Brown recluse bite management?",
+   "back": "RICE, analgesics, tetanus; avoid early debridement/excision (delays healing); routine antibiotics/dapsone not useful; monitor for hemolysis/renal failure"
+  },
+  {
+   "front": "Black widow envenomation: mechanism and hallmark?",
+   "back": "α-Latrotoxin → neurotransmitter release/depletion; spreading painful cramps, rigid but NONTENDER abdomen (no surgery)"
+  },
+  {
+   "front": "Treatment of black widow bite?",
+   "back": "RICE, tetanus, analgesics, benzodiazepines/methocarbamol; antihypertensive if needed; equine antivenin controversial"
+  },
+  {
+   "front": "US bark scorpion sting: findings?",
+   "back": "Pain/paresthesia worse with tapping (tap test), cranial nerve dysfunction, muscle hyperexcitability mimicking seizure, salivation"
+  },
+  {
+   "front": "Treatment of severe bark scorpion envenomation?",
+   "back": "Supportive care, IV midazolam infusion for agitation/movements, FDA-approved equine C. sculpturatus F(ab')2 antivenin IV"
+  },
+  {
+   "front": "Cause of nearly all hymenoptera sting deaths?",
+   "back": "Type 1 immediate-type allergic reactions (anaphylaxis)"
+  },
+  {
+   "front": "Large local sting reaction (≥10 cm, 1–2 days) — cellulitis? immunotherapy?",
+   "back": "Hypersensitivity, not infection; seldom leads to anaphylaxis; not prevented by venom immunotherapy"
+  },
+  {
+   "front": "Honeybee sting first aid?",
+   "back": "Remove barbed stinger/venom sac ASAP (scrape or forceps), cleanse, ice, elevate, analgesics/antihistamines"
+  },
+  {
+   "front": "Sting anaphylaxis — epinephrine and observation?",
+   "back": "Epinephrine 0.3 mL of 1:1000 SC, repeat q20–30 min; ED care; observe 24 h"
+  },
+  {
+   "front": "Long-term prevention after sting anaphylaxis?",
+   "back": "Carry self-injectable epinephrine; venom immunotherapy (blocking IgG) guided by skin tests/RAST"
+  },
+  {
+   "front": "Tungiasis: lesion and treatment?",
+   "back": "White pustule with central black dot between toes/under nails; remove intact flea sterilely, tetanus vaccination, topical antibiotics"
+  },
+  {
+   "front": "Bed bug bites: appearance and disease transmission?",
+   "back": "Wheals around central hemorrhagic punctum in sensitized people; not known to transmit pathogens"
+  },
+  {
+   "front": "Which bug transmits Chagas disease?",
+   "back": "Reduviid (kissing) bugs — Trypanosoma cruzi"
+  },
+  {
+   "front": "Delusional infestation: workup and treatment?",
+   "back": "Rule out true infestation, endocrinopathy, neuropathy, drug use, irritants; long-term pimozide/psychotropics more helpful than psychotherapy"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "An 84-year-old nursing home resident on long-term prednisone has widespread thick yellowish-white keratotic crusts and dystrophic nails, initially thought to be psoriasis. She is not itchy. Several staff members now have intensely pruritic papules on their wrists and finger webs. Scrapings from her crusts show numerous mites. What is the most appropriate treatment for her?",
+   "options": [
+    "A single oral dose of ivermectin 200 μg/kg",
+    "Topical glucocorticoids until the crusts resolve",
+    "Repeated whole-body topical permethrin plus multiple doses of oral ivermectin and a keratolytic agent",
+    "A single application of 1% lindane from the jawline to the toes",
+    "Petrolatum applied to the crusts for 3–4 days"
+   ],
+   "answer": 2,
+   "explain": "Crusted scabies (glucocorticoid use; psoriasis-like crusts; no itch; highly contagious, causing outbreaks) needs repeated courses of topical permethrin over the entire skin surface plus oral ivermectin (three to seven doses over 8–30 days), with a keratolytic such as 6% salicylic acid to debulk the crusts. (A: A single ivermectin dose is effective only for common (noncrusted) scabies in healthy patients.) (B: Topical glucocorticoids treat itch lingering after effective scabicide treatment. They don't kill mites.) (D: Lindane is more toxic than permethrin, and a single application doesn't meet the repeated-course requirement for crusted scabies.) (E: Petrolatum for 3–4 days treats eyelash louse infestation (pthiriasis palpebrum).) Source: Ch 0472, Treatment: Scabies"
+  },
+  {
+   "q": "A 5-year-old girl from Montana develops weakness of both legs that ascends symmetrically over 2 days to involve her arms. Deep tendon reflexes are absent, sensation is normal, and lumbar puncture findings are normal. She played in wooded areas last week. What is the most appropriate next step?",
+   "options": [
+    "Carefully search her body, including beneath the scalp hair, for an attached tick and remove it",
+    "A single oral dose of doxycycline",
+    "Equine-derived antivenin",
+    "A continuous IV midazolam infusion",
+    "Whole-body application of 5% permethrin cream"
+   ],
+   "answer": 0,
+   "explain": "Tick paralysis is an ascending, Guillain-Barré-like flaccid paralysis with reduced or absent reflexes and normal sensation and LP, most often in the Rocky Mountain/northwest region. Diagnosis and treatment depend on finding the tick, which is often hidden beneath scalp hair. Removal leads to improvement within hours. (B: Single-dose doxycycline is Lyme prophylaxis after an *Ixodes scapularis* bite. It doesn't treat tick paralysis, which is toxin-mediated.) (C: Equine antivenins are discussed for widow spider and scorpion envenomation, not tick paralysis.) (D: IV midazolam infusion is used for scorpion-sting agitation and involuntary movements.) (E: Permethrin is a scabicide and doesn't remove an attached tick.) Source: Ch 0472, Tick Bites and Tick Paralysis"
+  },
+  {
+   "q": "A hiker finds an engorged hard tick attached to his thigh. Which method of removal is recommended?",
+   "options": [
+    "Hold a heated match to the tick until it detaches",
+    "Cover the tick with petroleum jelly to suffocate it",
+    "Crush the tick between the bare fingers and pull it off",
+    "Grasp the tick at its mouthparts, where they enter the skin, with fine-tipped forceps and apply steady traction",
+    "Leave the tick alone; it will detach on its own after feeding"
+   ],
+   "answer": 3,
+   "explain": "Ticks should be removed by traction with fine-tipped forceps placed firmly around the mouthparts where they enter the skin. (A: Applying heat merely delays tick removal.) (B: Occlusive compounds merely delay tick removal.) (C: Careful handling to avoid rupturing the tick, and gloves, may prevent contamination with pathogens in tick body fluids.) (E: Hard ticks feed for days. Removal within the first 24 h generally prevents transmission of Lyme disease, babesiosis, anaplasmosis and ehrlichiosis.) Source: Ch 0472, Tick Bites and Tick Paralysis"
+  },
+  {
+   "q": "A 40-year-old woman in a Lyme disease–endemic area removed a black-legged (deer) tick, *Ixodes scapularis*, from her leg 30 hours ago. She has no rash or symptoms. Per CDC guidance cited in the chapter, what is the most appropriate management?",
+   "options": [
+    "Wait for erythema migrans to appear before treating",
+    "A single oral dose of doxycycline 200 mg now",
+    "Send the tick for pathogen testing and treat only if positive",
+    "Draw Lyme serology now and in 4 weeks, treating only on seroconversion",
+    "No prophylaxis, since it is effective only within 24 h of removal"
+   ],
+   "answer": 1,
+   "explain": "CDC guidance supports a one-time oral dose of doxycycline 200 mg within 72 h of tick removal for adults bitten by presumed *I. scapularis* in Lyme-endemic areas. (A: Physicians need not await erythema migrans.) (C: Physicians need not await tick-testing results.) (D: Physicians need not await seroconversion.) (E: The prophylaxis window is 72 h after removal. The 24-h figure is how soon removal must occur to generally prevent transmission.) Source: Ch 0472, Tick Bites and Tick Paralysis"
+  },
+  {
+   "q": "A 30-year-old man with confirmed scabies applied 5% permethrin correctly and repeated it 1 week later. His household contacts were treated at the same time, and bedding was hot-washed. Two weeks after the second treatment he still has itching, but no new burrows or lesions. What is the most appropriate management?",
+   "options": [
+    "A third and fourth course of permethrin cream",
+    "Switch to 1% lindane",
+    "Oral ivermectin, three to seven doses over 8–30 days",
+    "Exclude him from work until the itching resolves",
+    "Reassurance plus oral antihistamines and topical glucocorticoids"
+   ],
+   "answer": 4,
+   "explain": "Dead mites and their detritus can keep producing pruritic hypersensitivity dermatitis for several weeks. Antihistamines and other antipruritics relieve itching, and topical glucocorticoids may calm pruritus that lingers after effective treatment. (A: Unnecessary retreatment, especially with permethrin, may cause an irritant contact dermatitis.) (B: Lindane is more toxic than permethrin and isn't indicated without evidence of treatment failure.) (C: Three to seven doses of ivermectin are for crusted scabies.) (D: A properly treated infestation is noncommunicable within 1 day, so he may return to work.) Source: Ch 0472, Treatment: Scabies"
+  },
+  {
+   "q": "A 35-year-old man is bitten while reaching into a woodpile in his garage in the southeastern United States. Within an hour, painful cramps spread to his thighs and trunk. His abdomen is rigid but not tender, and he is hypertensive and diaphoretic. A shiny black spider with a red hourglass marking was seen. What is the most appropriate management?",
+   "options": [
+    "Analgesics and a benzodiazepine for the muscle spasm, with tetanus prophylaxis",
+    "Exploratory laparotomy for suspected peritonitis",
+    "Early surgical debridement of the bite site",
+    "Oral dapsone",
+    "Routine equine antivenin for every widow bite"
+   ],
+   "answer": 0,
+   "explain": "Widow spider (α-latrotoxin) envenomation causes spreading painful cramps, a rigid but nontender abdomen, hypertension and diaphoresis. Treatment is RICE, tetanus prophylaxis, and analgesics and antispasmodics such as benzodiazepines or methocarbamol. (B: The abdominal rigidity mimics peritonitis, but the abdomen isn't tender and surgery isn't warranted.) (C: Widow envenomation doesn't cause local tissue damage. Early debridement is discussed (as harmful) for recluse bites.) (D: Dapsone is discussed for recluse bites, where its routine use lacks utility.) (E: The efficacy and safety of equine antivenin for black widow bites are controversial (anaphylaxis, serum sickness).) Source: Ch 0472, Widow Spider Bites"
+  },
+  {
+   "q": "A 45-year-old woman in Missouri felt a sting while putting on a jacket stored in her attic. The next day her forearm has central induration surrounded by a pale ischemic zone and a ring of erythema. She is afebrile. What is the most appropriate initial management?",
+   "options": [
+    "Early surgical excision of the lesion",
+    "Oral dapsone",
+    "Rest, ice, compression and elevation, with analgesics and tetanus prophylaxis, and monitoring for hemolysis",
+    "Equine-derived antivenin",
+    "A continuous IV midazolam infusion"
+   ],
+   "answer": 2,
+   "explain": "A brown recluse bite (sustained while putting on clothing in which the spider hid) produces central induration, a pale ischemic zone and an erythematous ring. Initial management is RICE, analgesics, antihistamines, antibiotics if indicated, and tetanus prophylaxis, with close monitoring for hemolysis and renal failure. (A: Early debridement or surgical excision delays healing.) (B: Routine use of dapsone lacks utility.) (D: The chapter describes antivenins for widow, funnel-web and banana spiders and for scorpions, not for recluse bites.) (E: IV midazolam infusion is for agitation and involuntary movements after scorpion stings.) Source: Ch 0472, Treatment: Recluse Spider Bites"
+  },
+  {
+   "q": "A 3-year-old boy in Arizona cries after stepping on something in his shoe. He has minimal swelling but marked pain made worse by tapping the foot, roving eye movements, drooling, slurred speech and jerking limb movements. What is the most appropriate specific treatment?",
+   "options": [
+    "Ice packs and discharge home with return precautions",
+    "Treat the jerking movements as a seizure with a loading dose of an anticonvulsant",
+    "Subcutaneous epinephrine, 0.3 mL of 1:1000",
+    "IV equine *Centruroides sculpturatus* F(ab')2 antivenin",
+    "Scrape the stinger out of the skin with a credit card"
+   ],
+   "answer": 3,
+   "explain": "This is bark scorpion (*Centruroides*) envenomation: pain worsened by tapping (tap test), cranial nerve dysfunction (abnormal eye movements, slurred speech, trouble handling secretions) and muscle hyperexcitability. IV FDA-approved equine *C. sculpturatus* F(ab')2 antivenin rapidly reverses cranial nerve and muscular symptoms. (A: Home care is for stings causing only local discomfort. Patients return if cranial nerve or neuromuscular signs develop, as here.) (B: Muscle twitching, jerking and shaking from scorpion venom may be mistaken for a seizure.) (C: Subcutaneous epinephrine (0.3 mL of 1:1000) is for hymenoptera anaphylaxis.) (E: Scraping out the stinger applies to barbed honeybee stingers, not scorpions.) Source: Ch 0472, Treatment: Scorpion Stings"
+  },
+  {
+   "q": "Two days after a wasp sting on the forearm, a 28-year-old woman has warm, tender erythema and edema extending 12 cm from the sting site. She is afebrile with no systemic symptoms. Which statement about this reaction is correct?",
+   "options": [
+    "It is a bacterial cellulitis requiring IV antibiotics",
+    "It is a hypersensitivity reaction rather than an infection, and venom immunotherapy will not prevent recurrences",
+    "Venom immunotherapy should be started to prevent recurrent large local reactions",
+    "It predicts a high risk of anaphylaxis with her next sting",
+    "She requires 24 h of observation for recurrent anaphylaxis"
+   ],
+   "answer": 1,
+   "explain": "Large local reactions (erythema, edema, warmth and tenderness spreading ≥10 cm over 1–2 days) resemble cellulitis but are caused by hypersensitivity. They tend to recur, are seldom accompanied by anaphylaxis, and aren't prevented by venom immunotherapy. (A: The reaction is hypersensitivity rather than secondary infection.) (C: Venom immunotherapy doesn't prevent large local reactions.) (D: Large local reactions are seldom accompanied by anaphylaxis.) (E: 24-h observation is for patients treated for anaphylaxis.) Source: Ch 0472, Hymenoptera Stings"
+  },
+  {
+   "q": "A 22-year-old college student has intense itching, worse at night and after hot showers, for 6 weeks. He has symmetric excoriated papules on his volar wrists, finger web spaces and penile shaft, with a few short, wavy dark lines between the fingers. His roommate is also itchy. What is the best way to confirm the diagnosis?",
+   "options": [
+    "Unroof one of the linear lesions with a sterile needle and examine the scrapings microscopically",
+    "Examine the seams of his clothing for nits",
+    "Apply adhesive tape repeatedly to remove hairs for microscopy",
+    "Search his scalp for an attached tick",
+    "Coat a lesion with petrolatum to see whether a larva emerges"
+   ],
+   "answer": 0,
+   "explain": "Scabies (nocturnal itch, worse after hot showers, at typical sites including the genitalia, with an affected close contact) is confirmed by unroofing burrows with a sterile needle or scalpel and examining the scrapings microscopically for mites, eggs and fecal pellets. (B: Examining clothing seams is how body louse infestation is detected.) (C: Adhesive tape stripping removes caterpillar hairs for identification.) (D: Searching the scalp for a tick is for suspected tick paralysis.) (E: Petrolatum occlusion of a breathing pore is used for furuncular myiasis.) Source: Ch 0472, Scabies"
+  },
+  {
+   "q": "A 7-year-old boy is sent home from school because the nurse found nits in his hair. His parents find a live louse on his scalp. What is the most appropriate management?",
+   "options": [
+    "Keep him out of school until no nits remain",
+    "Apply petrolatum to his scalp for 3–4 days",
+    "A 10-minute application of 1% permethrin lotion, repeated about 10 days later",
+    "Launder his clothing at ≥55°C (≥131°F) for 30 min; no scalp treatment is needed",
+    "A single application of 1% permethrin lotion, with no repeat needed"
+   ],
+   "answer": 2,
+   "explain": "Active head lice are traditionally treated with a 10-min topical application of FDA-approved 1% permethrin lotion or a pyrethrin shampoo (over the counter). These don't kill viable nits, so a second application roughly 10 days later is required. (A: Excluding children with lice or remnant nits from school is considered unjustified, ineffective and counterproductive.) (B: Petrolatum for 3–4 days is for eyelid (pubic louse) infestation.) (D: Laundering at ≥55°C treats body lice, which live on clothing. Head lice infest the scalp.) (E: Because nits survive, a single application is insufficient.) Source: Ch 0472, Treatment: Louse Infestation"
+  },
+  {
+   "q": "A 50-year-old homeless man has generalized pruritus and hyperpigmented, thickened skin over his trunk. No organisms are seen on his skin or in his scalp hair. What is the best next step to confirm the suspected diagnosis?",
+   "options": [
+    "Examine his scalp hair for nits",
+    "Scrape burrows for microscopic examination",
+    "Inspect the pubic area for maculae ceruleae",
+    "Examine the seams of his clothing for nits and live lice",
+    "Prescribe a single dose of oral ivermectin 200 μg/kg"
+   ],
+   "answer": 3,
+   "explain": "Body lice live on clothing and visit the skin only briefly to feed. Chronic infestation causes vagabond's disease (postinflammatory hyperpigmentation and thickening). The clothing seams must be examined for nits and live lice. (A: Body lice cement their eggs to clothing, not scalp hair.) (B: Burrow scraping confirms scabies.) (C: Maculae ceruleae are bite-site lesions of pubic lice.) (E: Ivermectin 200 μg/kg is a scabies treatment and confirms nothing. Body lice are eliminated by bathing and clean, heat-laundered clothing.) Source: Ch 0472, Louse Infestation"
+  },
+  {
+   "q": "A 25-year-old woman returned from Belize 5 weeks ago. She has a painful boil-like nodule on her scalp with a central pore. Bubbles emerge from the pore when she submerges it in water, and she feels something moving in it. What is the most appropriate initial treatment?",
+   "options": [
+    "Incision and drainage with empirical antibiotics for MRSA",
+    "Occlude the pore with petrolatum to induce the larva to emerge",
+    "Oral ivermectin 200 μg/kg",
+    "Pimozide for presumed delusional infestation",
+    "Repeated adhesive tape stripping of the lesion"
+   ],
+   "answer": 1,
+   "explain": "Furuncular myiasis (human botfly in Central and South America) produces boil-like lesions with a central breathing pore that emits bubbles under water, and a sensation of movement. Coating the pore with petrolatum or another occlusive substance can induce the larva to emerge. Local injection beneath it or excision are alternatives. (A: MRSA explains many tender lesions mislabeled as spider bites, but a bubbling breathing pore with movement indicates a fly larva.) (C: Oral ivermectin is used for scabies.) (D: This is a true infestation with a visible pore. Delusional infestation is diagnosed only after true infestation is excluded.) (E: Tape stripping removes caterpillar hairs.) Source: Ch 0472, Myiasis (Fly Infestation)"
+  },
+  {
+   "q": "A 45-year-old man from the southeastern United States who has had many tick bites now has recurrent urticaria and angioedema after eating beef or pork. Which mechanism best explains his condition?",
+   "options": [
+    "A salivary toxin that blocks neuromuscular transmission",
+    "Infection with *Orientia* species transmitted by chiggers",
+    "A persistent tick-bite granuloma",
+    "Cross-sensitization between honeybee and wasp venoms",
+    "IgE against galactose-α-1,3-galactose induced by lone star tick saliva"
+   ],
+   "answer": 4,
+   "explain": "In alpha-gal syndrome, tick saliva induces IgE antibodies that cross-react with galactose-α-1,3-galactose, found in the meat of mammals other than humans, apes and Old World monkeys. In the United States it is attributed to the lone star tick (*Amblyomma americanum*). (A: A salivary neuromuscular-blocking toxin causes tick paralysis.) (B: *Orientia* transmitted by chiggers causes scrub typhus.) (C: Persistent tick-bite granulomas are local dermal nodules, not a food allergy.) (D: There appears to be little cross-sensitization between honeybee and wasp venoms, and this has no bearing on meat allergy.) Source: Ch 0472, Tick Bites and Tick Paralysis"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0477-hypothermia-and-peripheral-cold-injuries",
+ "name": "Hypothermia and Peripheral Cold Injuries (Harrison Ch 477)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 477: Hypothermia and Peripheral Cold Injuries.",
+ "chapter": "Emergency Medicine",
+ "flashcards": [
+  {
+   "front": "Definition of accidental hypothermia?",
+   "back": "Unintentional drop in core temperature below 35°C (95°F)"
+  },
+  {
+   "front": "Primary vs secondary accidental hypothermia — which has higher mortality?",
+   "back": "Secondary (complication of serious systemic disorder or injury) — much higher mortality than primary (cold exposure of a healthy person)"
+  },
+  {
+   "front": "Why are neonates prone to hypothermia?",
+   "back": "Increased surface-to-mass ratio; no effective shivering or adaptive behavioral responses"
+  },
+  {
+   "front": "How does ethanol promote hypothermia?",
+   "back": "Vasodilation (↑heat loss), ↓thermogenesis and gluconeogenesis, impaired judgment/obtundation"
+  },
+  {
+   "front": "Endocrine causes of hypothermia?",
+   "back": "Hypothyroidism (esp. myxedema coma), adrenal insufficiency, hypopituitarism, hypoglycemia (usually insulin/oral agents)"
+  },
+  {
+   "front": "Prognostic meaning of hypothermia with sepsis?",
+   "back": "Poor prognostic sign"
+  },
+  {
+   "front": "Hypothermia severity bands by core temperature?",
+   "back": "Mild 35–32.2°C; moderate <32.2–28°C; severe <28°C"
+  },
+  {
+   "front": "Heart rate pattern in mild hypothermia?",
+   "back": "Tachycardia, then progressive bradycardia (with vasoconstriction, ↑cardiac output and BP; cold diuresis)"
+  },
+  {
+   "front": "Moderate hypothermia hallmarks?",
+   "back": "Falling consciousness, dilated pupils, paradoxical undressing, J waves, arrhythmias, loss of protective airway reflexes, hyporeflexia, rigidity"
+  },
+  {
+   "front": "Severe hypothermia (<28°C) hallmarks?",
+   "back": "Coma, loss of ocular/corneal reflexes, maximal VF risk, asystole, apnea, pulmonary edema, extreme oliguria, poikilothermia, areflexia"
+  },
+  {
+   "front": "Tachycardia out of proportion to core temperature suggests?",
+   "back": "Secondary hypothermia from hypoglycemia, hypovolemia or toxin overdose"
+  },
+  {
+   "front": "Persistent hyperventilation in hypothermia suggests?",
+   "back": "CNS lesion or organic acidosis (CO2 production falls, so rate should be low)"
+  },
+  {
+   "front": "Markedly depressed consciousness in MILD hypothermia suggests?",
+   "back": "Overdose or CNS dysfunction from infection or trauma"
+  },
+  {
+   "front": "Paradoxical undressing?",
+   "back": "Classic maladaptive behavior: inappropriate removal of clothing under cold stress (moderate hypothermia)"
+  },
+  {
+   "front": "Hypothermic patient confused/combative — best management?",
+   "back": "Rewarming (symptoms abate faster than with chemical or physical restraint)"
+  },
+  {
+   "front": "Three exceptions to starting CPR in hypothermic arrest?",
+   "back": "Verified DNR, obviously lethal injuries, frozen chest wall that cannot be compressed"
+  },
+  {
+   "front": "CPR style in hypothermic arrest?",
+   "back": "Continuous CPR, avoid interruptions; intermittent CPR may also work in the field if core <28°C"
+  },
+  {
+   "front": "Findings that make hypothermic resuscitation futile/grave?",
+   "back": "K+ >12 mmol/L (cell lysis); core <10–12°C; pH <6.5; fibrinogen <0.5 g/L (intravascular thrombosis)"
+  },
+  {
+   "front": "Most important negative predictor of survival in hypothermic arrest?",
+   "back": "Asphyxia with secondary cooling (e.g., avalanche burial)"
+  },
+  {
+   "front": "Preferred core temperature measurement site?",
+   "back": "Esophageal probe in the lower third, continuous monitoring (rectal/bladder lag behind)"
+  },
+  {
+   "front": "Risk of chest compressions in a pulseless-appearing hypothermic patient?",
+   "back": "May convert a perfusing rhythm to a nonperfusing one — confirm perfusion with bedside echo/ETCO2"
+  },
+  {
+   "front": "Defibrillation in hypothermic arrest with core <30°C?",
+   "back": "Up to three attempts at maximal power; if unsuccessful, rewarm to ≥30°C before further attempts"
+  },
+  {
+   "front": "ECG wave suggesting hypothermia?",
+   "back": "J (Osborn) wave at the QRS–ST junction; often misread by automated readers as injury current"
+  },
+  {
+   "front": "Which IV fluid in hypothermia, and why?",
+   "back": "Normal saline over lactated Ringer's — cold liver metabolizes lactate poorly"
+  },
+  {
+   "front": "Line placements to avoid in hypothermia?",
+   "back": "Pulmonary artery catheter (perforation); deep central line in cold right atrium (refractory arrhythmias, like transvenous pacing)"
+  },
+  {
+   "front": "Should ABGs be temperature-corrected in hypothermia?",
+   "back": "No — uncorrected pH 7.42/PCO2 40 = appropriate status at any temperature; avoid overzealous hyperventilation"
+  },
+  {
+   "front": "Hematocrit in hypothermia?",
+   "back": "Rises 2% per 1°C drop — anemia is underestimated"
+  },
+  {
+   "front": "Coagulopathy in hypothermia: labs and treatment?",
+   "back": "Lab coags may look normal (run at 37°C); platelets and FFP are not effective — rewarm"
+  },
+  {
+   "front": "Passive external rewarming: rate and ideal patient?",
+   "back": "0.5–2°C/h; previously healthy patient with acute, mild primary hypothermia (needs glycogen for thermogenesis)"
+  },
+  {
+   "front": "Core temperature afterdrop — cause and prevention?",
+   "back": "Heat applied to extremities in chronic severe hypothermia → peripheral vasodilation; apply heat to the trunk"
+  },
+  {
+   "front": "Indications for active rewarming?",
+   "back": "Core <32°C, cardiovascular instability, age extremes, CNS dysfunction, hormone insufficiency, suspected secondary hypothermia"
+  },
+  {
+   "front": "Best active external rewarming method? Device to avoid?",
+   "back": "Forced-air heating blankets; avoid electric blankets (burns on vasoconstricted skin)"
+  },
+  {
+   "front": "Most efficient core rewarming if ECLS unavailable in hypothermic arrest?",
+   "back": "Closed thoracic lavage via two large-bore chest tubes (no left chest tubes in a perfusing patient)"
+  },
+  {
+   "front": "Who should get ECLS for hypothermia? Which mode improves neuro outcome?",
+   "back": "Severe (esp. primary) hypothermia and nonperfusing patients; VA-ECMO (less post-rewarming cardiorespiratory failure)"
+  },
+  {
+   "front": "Medications in hypothermia below 30°C?",
+   "back": "Generally withheld; low-dose vasopressors may help ROSC; repeated digoxin/insulin become toxic on rewarming"
+  },
+  {
+   "front": "Hypotension unresponsive to fluids and rewarming in hypothermia?",
+   "back": "Goal MAP ≥60; consider low-dose dopamine 2–5 μg/kg/min (low-dose IV nitroglycerin may aid perfusion)"
+  },
+  {
+   "front": "Atrial arrhythmias in hypothermia — management?",
+   "back": "Observe; slow ventricular response and most convert spontaneously with rewarming"
+  },
+  {
+   "front": "Empiric levothyroxine or steroids in hypothermia?",
+   "back": "Levothyroxine hazardous if euthyroid — look for myxedema clues (prolonged Achilles relaxation); steroids only if steroid-dependent/hypoadrenal or rewarming fails"
+  },
+  {
+   "front": "Who gets empirical antibiotics in hypothermia without a source?",
+   "back": "Elderly, neonates and immunocompromised patients"
+  },
+  {
+   "front": "Frostbite: hallmark symptom and favorable signs?",
+   "back": "Sensory deficit ('chunk of wood'); favorable: warmth/sensation, normal color, pliable tissue"
+  },
+  {
+   "front": "Frostbite bleb prognosis?",
+   "back": "Large clear distal blebs favorable; small proximal dark hemorrhagic blebs indicate severe injury"
+  },
+  {
+   "front": "Frostbite: before thawing?",
+   "back": "Prevent partial thaw/refreeze; no friction or massage; treat hypothermia"
+  },
+  {
+   "front": "Frostbite thawing technique?",
+   "back": "Rapid, complete immersion in circulating water (Table: 37–39°C until distal flush); not hot air; don't stop early despite pain"
+  },
+  {
+   "front": "Frostbite vesicle care after thawing?",
+   "back": "Aspirate intact clear vesicles sterilely; leave hemorrhagic vesicles intact"
+  },
+  {
+   "front": "Deep frostbite with major morbidity risk — advanced therapy?",
+   "back": "IV or intra-arterial thrombolysis (within 24 h of severe injury) with adjunctive heparin; iloprost within 48 h is an option"
+  },
+  {
+   "front": "Timing of debridement/amputation in frostbite?",
+   "back": "Defer unless infection develops; MRA shows demarcation earlier; mummification can take weeks to months"
+  },
+  {
+   "front": "Chilblain (pernio): who, what, where?",
+   "back": "Young women (esp. Raynaud's); repetitive damp cold above freezing; pruritic erythema, blue nodules, ulcers on dorsa of hands/feet; supportive care"
+  },
+  {
+   "front": "Trench (immersion) foot?",
+   "back": "Repetitive wet cold above freezing; cyanotic cold edematous feet → bullae → ulceration, liquefaction gangrene; consider early amitriptyline"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 79-year-old man is found in his unheated apartment after several days and has a core temperature of 27°C on an esophageal probe. A nurse places heating pads on his arms and legs. Over the next 30 minutes his esophageal temperature keeps falling. What best explains this?",
+   "options": [
+    "Peripheral vasodilation from heat applied to the extremities (afterdrop)",
+    "Ongoing heat loss mainly by conduction to the air in the room",
+    "Hypoglycemia acting on the hypothalamus",
+    "Cold diuresis causing hypovolemia",
+    "Esophageal probe readings that lag behind the true core temperature"
+   ],
+   "answer": 0,
+   "explain": "Applying heat directly to the extremities in chronic severe hypothermia causes peripheral vasodilation and a continuing fall in core temperature (afterdrop). Truncal heat reduces the risk. (B: Radiation, not conduction, accounts for most heat loss (55–65%). Conduction rises in cold water.) (C: Hypoglycemia can cause hypothermia, but it doesn't explain a fall that started with heat applied to the limbs.) (D: Cold diuresis causes dehydration, not a falling core temperature after heat is applied.) (E: The lower-esophageal probe is the preferred core site. Rectal and bladder readings are the ones that lag.) Source: Ch 0477, Rewarming Strategies"
+  },
+  {
+   "q": "A 45-year-old man with accidental hypothermia (core 28°C) is intubated. An arterial blood gas measured at 37°C and not corrected for temperature shows pH 7.42 and PCO2 40 mmHg. What is the most appropriate next step?",
+   "options": [
+    "Increase the ventilator rate to lower the PCO2",
+    "Give IV sodium bicarbonate",
+    "Make no change: these values reflect appropriate ventilation and acid-base balance",
+    "Correct the values to the patient's temperature before interpreting them",
+    "Reduce the ventilator rate to allow the PCO2 to rise"
+   ],
+   "answer": 2,
+   "explain": "Blood gases should not be temperature-corrected. An uncorrected pH of 7.42 with a PCO2 of 40 mmHg reflects appropriate ventilation and acid-base balance at any core temperature. (A: Overzealous hyperventilation when CO2 production is low is a common error.) (B: Nothing needs correcting, and acid-base imbalances should in any case be corrected gradually.) (D: Arterial blood gases should not be corrected for temperature.) (E: The values are appropriate; no change to ventilation is needed.) Source: Ch 0477, Diagnosis and Stabilization"
+  },
+  {
+   "q": "An 81-year-old woman with chronic hypothermia (core 30°C) is dry and hypotensive. Which fluid is preferred for her initial bolus?",
+   "options": [
+    "Lactated Ringer's solution",
+    "Normal saline, given IV or intraosseously",
+    "No fluids until she is rewarmed above 30°C",
+    "Platelets and fresh-frozen plasma",
+    "Low-dose dopamine before any fluid is given"
+   ],
+   "answer": 1,
+   "explain": "Dehydration is common in chronic hypothermia, and most patients benefit from an IV or IO crystalloid bolus. Normal saline is preferred. (A: The hypothermic liver metabolizes lactate inefficiently, so lactated Ringer's is less suitable.) (C: The 30°C threshold applies to medications, not to fluid resuscitation.) (D: Platelets and FFP are not effective for hypothermic coagulopathy, and they don't treat dehydration.) (E: Dopamine is considered only when hypotension fails to respond to crystalloid or colloid and rewarming.) Source: Ch 0477, Diagnosis and Stabilization"
+  },
+  {
+   "q": "A 60-year-old man with a core temperature of 27°C is oozing from his IV sites. His PT, PTT and platelet count are reported as normal. What best explains this mismatch?",
+   "options": [
+    "Hyperkalemia from widespread cell lysis",
+    "A leftward shift of the oxyhemoglobin dissociation curve",
+    "A rise in hematocrit of 2% for each 1°C drop in temperature",
+    "Coagulation tests are run at 37°C, which rewarms the clotting enzymes",
+    "White blood cell sequestration and marrow suppression"
+   ],
+   "answer": 3,
+   "explain": "Clotting tests are run at 37°C, which rewarms the enzymes. Results can therefore look deceptively normal despite a real coagulopathy in the patient. (A: Potassium >12 mmol/L marks widespread cell lysis and a grave prognosis; it doesn't explain the clotting mismatch.) (B: The leftward shift impairs tissue oxygenation, not coagulation testing.) (C: The rising hematocrit causes anemia to be underestimated.) (E: White cell sequestration and marrow suppression can mask infection.) Source: Ch 0477, Diagnosis and Stabilization"
+  },
+  {
+   "q": "A 38-year-old climber in ventricular fibrillation has an esophageal temperature of 26°C. CPR is under way, and three shocks at maximal power have failed. What is the most appropriate next step?",
+   "options": [
+    "Continue shocks every 2 minutes during CPR",
+    "Give an IV antiarrhythmic and shock again",
+    "Place a transvenous pacemaker",
+    "Stop resuscitation, as the arrhythmia is refractory",
+    "Continue CPR and rewarm to at least 30°C before further shocks"
+   ],
+   "answer": 4,
+   "explain": "With a core temperature below 30°C and no perfusion, consider up to three shocks at maximal power. If they fail, rewarm to at least 30°C before trying again. (A: Further shocks aren't recommended until the core temperature reaches 30°C.) (B: Medications are generally withheld below 30°C, and there is limited evidence for any specific antiarrhythmic.) (C: Transvenous pacing can precipitate refractory arrhythmias.) (D: Refractory VF while cold isn't a stopping criterion; survival has occurred after arrests of more than 7 h.) Source: Ch 0477, Diagnosis and Stabilization; Clinical Presentation"
+  },
+  {
+   "q": "Several patients in hypothermic cardiac arrest arrive at a trauma center. Which feature of the history is the most important negative predictor of survival?",
+   "options": [
+    "Burial by an avalanche with asphyxia followed by cooling",
+    "Cardiac arrest that has lasted 2 hours",
+    "A core temperature of 24°C",
+    "A serum potassium of 6 mmol/L",
+    "Fixed, dilated pupils and absent corneal reflexes"
+   ],
+   "answer": 0,
+   "explain": "A history of asphyxia with secondary cooling, as in an avalanche, is the most important negative predictor of survival. (B: Survival has occurred after cardiac arrests lasting more than 7 h.) (C: Only a core temperature below 10–12°C may preclude continuing resuscitation.) (D: A grave prognosis is marked by potassium above 12 mmol/L.) (E: Loss of corneal and ocular reflexes is an expected feature of severe hypothermia below 28°C.) Source: Ch 0477, Clinical Presentation"
+  },
+  {
+   "q": "A 30-year-old skier with primary accidental hypothermia is in cardiac arrest with a core temperature of 22°C. Extracorporeal life support is available. Which technique is associated with less cardiorespiratory failure after rewarming and better neurologic outcome?",
+   "options": [
+    "Continuous venovenous rewarming",
+    "Hemodialysis",
+    "Venoarterial extracorporeal membrane oxygenation",
+    "Continuous arteriovenous rewarming",
+    "Closed thoracic lavage"
+   ],
+   "answer": 2,
+   "explain": "VA-ECMO carries a lower risk of cardiorespiratory failure after rewarming and improved neurologic outcome (Table 477-3). (A: Continuous venovenous rewarming has no oxygenator or circulatory support.) (B: Hemodialysis mainly stabilizes electrolyte or toxicologic problems and rhabdomyolysis.) (D: Continuous arteriovenous rewarming requires a systolic BP of 60 mmHg, so it can't be used in arrest.) (E: Closed thoracic lavage is the efficient option when ECLS is unavailable.) Source: Ch 0477, Rewarming Strategies"
+  },
+  {
+   "q": "A healthy 25-year-old hiker is brought in after getting lost overnight. He is alert and shivering, his vital signs are stable, and his core temperature is 34°C. What is the most appropriate rewarming method?",
+   "options": [
+    "Cardiopulmonary bypass",
+    "Passive external rewarming: cover and insulate him, including his head, in a warm room",
+    "Warm peritoneal lavage",
+    "Heated bladder irrigation",
+    "An electric blanket"
+   ],
+   "answer": 1,
+   "explain": "Passive external rewarming (covering and insulating the patient, head included, in a warm environment) is ideal for previously healthy patients with acute, mild primary hypothermia. It warms at 0.5–2°C per hour. (A: Bypass is reserved for severe hypothermia and nonperfusing patients.) (C: Peritoneal lavage is an active core method, and he has no indication for active rewarming.) (D: Heated bladder irrigation transfers little heat and is reserved for cardiac arrest.) (E: Electric blankets should be avoided because vasoconstricted skin burns easily.) Source: Ch 0477, Rewarming Strategies"
+  },
+  {
+   "q": "An 84-year-old woman is found on her floor. She is alert, her blood pressure is stable, and her core temperature is 33.5°C. What is the most appropriate rewarming approach?",
+   "options": [
+    "Passive external rewarming only",
+    "Immersion in a heated tub",
+    "An electric blanket",
+    "A forced-air heating blanket",
+    "Venoarterial ECMO"
+   ],
+   "answer": 3,
+   "explain": "Age extremes are an indication for active rewarming, and active external rewarming is best done with forced-air heating blankets. (A: Passive rewarming alone suits previously healthy patients. Her age calls for active rewarming.) (B: Monitoring a hypothermic patient in a heated tub is extremely difficult.) (C: Electric blankets can burn vasoconstricted skin.) (E: ECLS is for severe hypothermia and nonperfusing patients.) Source: Ch 0477, Rewarming Strategies"
+  },
+  {
+   "q": "A 72-year-old woman with hypothermia is failing to rewarm with standard measures. Which bedside finding most supports myxedema as the cause?",
+   "options": [
+    "The relaxation phase of the Achilles reflex is prolonged more than the contraction phase",
+    "A heart rate disproportionately fast for her core temperature",
+    "Paradoxical undressing before she was found",
+    "Absent deep tendon reflexes",
+    "A large urine output"
+   ],
+   "answer": 0,
+   "explain": "In hypothermia caused by myxedema, the relaxation phase of the Achilles reflex is prolonged more than the contraction phase. Historical and physical clues should be sought because laboratory results are delayed and confounded by sick euthyroid syndrome. (B: Tachycardia disproportionate to the core temperature suggests hypoglycemia, hypovolemia or a toxin overdose.) (C: Paradoxical undressing is a maladaptive behavior of hypothermia itself.) (D: Areflexia occurs in severe hypothermia and can hide a spinal cord lesion.) (E: Diuresis is a feature of mild hypothermia.) Source: Ch 0477, Treatment: Hypothermia"
+  },
+  {
+   "q": "A 28-year-old mountaineer arrives in the ED with frozen, insensate fingers on both hands that feel like \"a chunk of wood\". His core temperature has been stabilized. How should the hands be thawed?",
+   "options": [
+    "Rub them vigorously with snow",
+    "Warm them with a hot-air dryer",
+    "Immerse them in thermometer-monitored circulating water at 37–39°C with antiseptic soap until distal flush",
+    "Let them thaw slowly at room temperature",
+    "They should have been thawed in the field, even though refreezing during transport was likely"
+   ],
+   "answer": 2,
+   "explain": "Immerse the part in thermometer-monitored circulating water at 37–39°C containing an antiseptic soap until distal flush (Table 477-4). Thawing should be rapid and complete. (A: The frozen part must be protected, with no friction or massage.) (B: Frozen tissue should not be thawed with hot air.) (D: Thawing should be rapid and complete, not slow.) (E: Partial thawing followed by refreezing must be prevented.) Source: Ch 0477, Treatment: Peripheral Cold Injuries"
+  },
+  {
+   "q": "After rapid rewarming, a patient's frostbitten hand has large, clear, intact vesicles on several fingers and a small, dark hemorrhagic vesicle on one finger. How should the vesicles be managed?",
+   "options": [
+    "Debride all vesicles",
+    "Aspirate the clear vesicles sterilely and leave the hemorrhagic vesicle intact",
+    "Aspirate the hemorrhagic vesicle and leave the clear vesicles intact",
+    "Amputate the finger with the hemorrhagic vesicle right away",
+    "Unroof the hemorrhagic vesicle and leave the clear vesicles intact"
+   ],
+   "answer": 1,
+   "explain": "Intact clear vesicles are aspirated sterilely. Hemorrhagic vesicles are left intact to prevent desiccation and infection. (A: Debridement is for broken vesicles, not intact ones.) (C: Hemorrhagic vesicles should be left intact.) (D: Debridement or amputation is generally deferred unless infection develops; demarcation can take weeks to months.) (E: This reverses the correct management of the two vesicle types.) Source: Ch 0477, Treatment: Peripheral Cold Injuries"
+  },
+  {
+   "q": "A 40-year-old man has severe, deep frostbite of both hands, with cyanosis proximal to the MP joints, 8 hours after the injury. Angiography shows absent digital perfusion. Which intervention may reduce the need for digital and more proximal amputation?",
+   "options": [
+    "Sympathectomy",
+    "Hyperbaric oxygen",
+    "Systemic corticosteroids",
+    "Intra-arterial thrombolysis with adjunctive heparin",
+    "Early surgical amputation at the presumed line of demarcation"
+   ],
+   "answer": 3,
+   "explain": "Deep frostbite with potential for significant morbidity should be considered for thrombolysis. Intra-arterial thrombolysis given within 24 h of a severe injury may reduce digital and more proximal amputations, and heparin is recommended as an adjunct. (A: There is no conclusive evidence that sympathectomy salvages tissue.) (B: There is no conclusive evidence for hyperbaric oxygen.) (C: There is no conclusive evidence that steroids salvage tissue.) (E: Amputation is generally deferred unless infection develops.) Source: Ch 0477, Treatment: Peripheral Cold Injuries"
+  },
+  {
+   "q": "A 22-year-old woman with Raynaud's phenomenon has had itchy, red, mildly swollen patches and blue nodules on the backs of her fingers and toes every damp winter. She has never been exposed to temperatures below freezing. What is the most likely diagnosis?",
+   "options": [
+    "Superficial frostbite",
+    "Immersion (trench) foot",
+    "Deep frostbite",
+    "Grade 2 frostbite",
+    "Chilblain (pernio)"
+   ],
+   "answer": 4,
+   "explain": "Chilblain (pernio) follows repetitive exposure to damp cold above freezing. Young women with Raynaud's are at greatest risk. It causes erythema, mild edema and pruritus, then plaques, blue nodules and ulcers, typically on the backs of the hands and feet. (A: Frostbite requires tissue temperature below 0°C.) (B: Trench foot affects the feet after wet cold, with cyanotic, cold, edematous feet and later bullae.) (C: Frostbite requires freezing.) (D: Frostbite grades describe freezing injury.) Source: Ch 0477, Frostbite — Clinical Presentation"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0478-heat-related-illnesses",
+ "name": "Heat-Related Illnesses (Harrison Ch 478)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 478: Heat-Related Illnesses.",
+ "chapter": "Emergency Medicine",
+ "flashcards": [
+  {
+   "front": "Core temperature above which multiorgan dysfunction occurs rapidly in heat illness?",
+   "back": ">40.5°C"
+  },
+  {
+   "front": "Fever vs heatstroke: thermoregulation?",
+   "back": "Fever reflects intact thermoregulation; heatstroke reflects total loss of thermoregulatory function"
+  },
+  {
+   "front": "Most efficient mechanism of heat loss and when it fails?",
+   "back": "Evaporation of sweat; progressively ineffective as relative humidity rises >70%"
+  },
+  {
+   "front": "When do conduction and convection stop working?",
+   "back": "When environmental temperature exceeds skin temperature"
+  },
+  {
+   "front": "Why is WBGT superior to the heat index?",
+   "back": "Heat index uses only air temperature and humidity; WBGT also includes radiant heat and wind speed"
+  },
+  {
+   "front": "Physiologic changes of heat acclimatization?",
+   "back": "Lower sweat threshold, more sweat with lower salt, plasma volume expansion, lower HR with higher stroke volume; takes 1 to several weeks, lost within weeks"
+  },
+  {
+   "front": "Drug classes that impair heat tolerance?",
+   "back": "Anticholinergics (also phenothiazines, heterocyclic antidepressants), calcium channel blockers, beta blockers, stimulants"
+  },
+  {
+   "front": "Heat-illness mimic to suspect after general anesthesia?",
+   "back": "Malignant hyperthermia"
+  },
+  {
+   "front": "Heat edema: presentation and treatment?",
+   "back": "Mild hand/foot/ankle swelling in first days of heat exposure; leg elevation or compression stockings; resolves in days"
+  },
+  {
+   "front": "Why avoid diuretics in heat edema?",
+   "back": "Not effective and predispose to volume depletion and more serious heat illness"
+  },
+  {
+   "front": "Prickly heat (miliaria rubra): cause and treatment?",
+   "back": "Sweat pores blocked by macerated stratum corneum → pruritic rash in clothed areas; antihistamines, chlorhexidine cream; loose breathable clothing"
+  },
+  {
+   "front": "Heat syncope mechanism?",
+   "back": "Relative volume depletion + decreased vasomotor tone + vasodilation → decreased venous return → postural hypotension"
+  },
+  {
+   "front": "Heat tetany vs heat cramps?",
+   "back": "Hyperventilation tetany: respiratory alkalosis, paresthesia, carpopedal spasm, little muscle pain; treat with reassurance, removal from heat"
+  },
+  {
+   "front": "Typical heat cramps patient?",
+   "back": "Unacclimated, at rest after vigorous exertion in hot humid heat, sweating profusely and drinking copious water/hypotonic fluids"
+  },
+  {
+   "front": "Electrolyte disturbance underlying heat cramps?",
+   "back": "Salt loss in sweat + hypotonic fluid intake → hyponatremia and hypochloremia"
+  },
+  {
+   "front": "Treatment of heat cramps without significant dehydration?",
+   "back": "Electrolyte solution, or two 650-mg salt tablets dissolved in 1 quart of water (0.1% saline); never undissolved salt tablets"
+  },
+  {
+   "front": "Hallmark distinguishing heat exhaustion from heatstroke?",
+   "back": "Thermoregulatory control and CNS function are maintained; core temp usually <40.5°C"
+  },
+  {
+   "front": "Two types of heat exhaustion?",
+   "back": "Water depletion (inadequate intake during exertion) and salt depletion (slower; unacclimated drinking hypotonic fluids → hyponatremia)"
+  },
+  {
+   "front": "Heat exhaustion patient with more significant CNS impairment?",
+   "back": "Suggests heatstroke (or infectious, neurologic, toxicologic cause) — start rapid cooling"
+  },
+  {
+   "front": "Rate of free water deficit replacement in heat exhaustion?",
+   "back": "Slowly over 24–48 h (except mild cases), so osmolality falls no more than 2 mOsm/h"
+  },
+  {
+   "front": "Diagnostic triad of heatstroke?",
+   "back": "Heat stress exposure + CNS dysfunction + core temperature >40.5°C"
+  },
+  {
+   "front": "Classic heatstroke: typical patient and skin?",
+   "back": "Elderly, chronically ill, on medications, sedentary, during heat waves; often anhidrotic — hot, dry skin"
+  },
+  {
+   "front": "Exertional heatstroke: typical patient and skin?",
+   "back": "Young, healthy athlete/laborer/recruit; often profusely diaphoretic despite dehydration"
+  },
+  {
+   "front": "Lab profile more typical of exertional than classic heatstroke?",
+   "back": "Rhabdomyolysis, acute renal failure, DIC, marked lactic acidosis, hypoglycemia, hypocalcemia, hyperkalemia, hyponatremia"
+  },
+  {
+   "front": "Liver enzymes in heatstroke?",
+   "back": "AST routinely elevated on presentation; AST and ALT often rise >100× normal"
+  },
+  {
+   "front": "Sodium disturbance in classic heatstroke?",
+   "back": "Hypernatremia from dehydration"
+  },
+  {
+   "front": "Heatstroke with high CVP and basilar rales despite dehydration?",
+   "back": "Thermal cardiomyopathy with noncardiogenic pulmonary edema — still hypovolemic"
+  },
+  {
+   "front": "First-line treatment of tachyarrhythmias in heatstroke?",
+   "back": "Rapid cooling — not antiarrhythmics; defer cardioversion (if perfusing) until myocardium is cooled"
+  },
+  {
+   "front": "How should core temperature be measured during cooling?",
+   "back": "Continuous core temperature monitoring; peripheral methods are unreliable"
+  },
+  {
+   "front": "Preferred treatment of hypotension during heatstroke cooling?",
+   "back": "Repeated isotonic crystalloid boluses; α-agonists (e.g., norepinephrine) cause vasoconstriction that impedes cooling"
+  },
+  {
+   "front": "Standard evaporative cooling method?",
+   "back": "Spray cool water (15°C) on exposed skin with fans blowing continuous air; cold packs to neck, axillae and groin"
+  },
+  {
+   "front": "Who is ice-water immersion best established for?",
+   "back": "Young, previously healthy patients with exertional heatstroke — not classic heatstroke"
+  },
+  {
+   "front": "When to stop active cooling in heatstroke?",
+   "back": "At ~38–39°C, to avoid hypothermic afterdrop"
+  },
+  {
+   "front": "Heatstroke fluid needs: classic vs exertional?",
+   "back": "Classic: deceptively modest, cautious; exertional: far more zealous isotonic crystalloid"
+  },
+  {
+   "front": "Intubation in heatstroke: what to avoid?",
+   "back": "Depolarizing agents (aspiration is common; intubation usually needed)"
+  },
+  {
+   "front": "Treatment of shivering/agitation during cooling — and what to avoid?",
+   "back": "Short-acting benzodiazepines or propofol; avoid chlorpromazine (seizures, anticholinergic, hypotension, NMS)"
+  },
+  {
+   "front": "Role of antipyretics in heatstroke?",
+   "back": "None — they act on pyrogen receptors; salicylates worsen uncoupling and coagulopathy, acetaminophen stresses the liver"
+  },
+  {
+   "front": "Dantrolene in heatstroke?",
+   "back": "Ineffective unless the hyperthermia is due to malignant hyperthermia"
+  },
+  {
+   "front": "When does coagulopathy typically appear in heatstroke?",
+   "back": "After the first day; monitor for DIC after cooling, consider FFP and platelets"
+  },
+  {
+   "front": "Disposition of heatstroke?",
+   "back": "Essentially all admitted to a monitored setting; most need ICU"
+  },
+  {
+   "front": "Poor prognostic features in heatstroke?",
+   "back": "Core temp >42°C (or prolonged), acute renal failure, massive liver enzyme rise, significant hyperkalemia, number of failing organs"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 34-year-old roofer who is new to the job develops painful, intermittent spasms of his calves and thighs while resting after a morning of vigorous work on a hot, humid day. He has been sweating heavily and drinking large amounts of plain water. He is alert, his core temperature is 37.8°C, and he is not significantly dehydrated. Which treatment is most appropriate?",
+   "options": [
+    "Two 650-mg salt tablets dissolved in 1 quart of water",
+    "Two 650-mg salt tablets swallowed whole with water",
+    "Continued free intake of plain water",
+    "Intravenous dantrolene",
+    "A loop diuretic"
+   ],
+   "answer": 0,
+   "explain": "Heat cramps without significant dehydration are treated with electrolyte solutions. Two 650-mg salt tablets dissolved in 1 quart of water make a 0.1% saline solution. (B: Undissolved salt tablets are a gastric irritant and may induce vomiting.) (C: Copious hypotonic fluid intake is what causes the hyponatremia and hypochloremia behind the cramps.) (D: Dantrolene is ineffective unless the cause is malignant hyperthermia.) (E: Diuretics predispose to volume depletion and more serious heat illness.) Source: Ch 0478, Heat Cramps"
+  },
+  {
+   "q": "During a summer heat wave, a 79-year-old woman with heart failure who lives alone without air conditioning is found confused at home. Her skin is hot and dry, her rectal temperature is 41.4°C, and she takes all her prescribed medications. She has had no recent surgery and takes no antipsychotics. What is the most likely diagnosis?",
+   "options": [
+    "Heat exhaustion",
+    "Exertional heatstroke",
+    "Classic heatstroke",
+    "Neuroleptic malignant syndrome",
+    "Malignant hyperthermia"
+   ],
+   "answer": 2,
+   "explain": "Classic heatstroke: an older patient with chronic disease and medications, during a heat wave. Sweating has ceased (hot, dry skin), with CNS dysfunction and a core temperature >40.5°C. (A: Heat exhaustion preserves CNS function, and the core temperature is generally <40.5°C.) (B: Exertional heatstroke affects young, healthy, exercising patients, who are often diaphoretic.) (D: NMS is triggered by antipsychotic medications, which she does not take.) (E: Malignant hyperthermia follows general anesthesia.) Source: Ch 0478, Heatstroke"
+  },
+  {
+   "q": "A 68-year-old man with heatstroke has a blood pressure of 78/40 mmHg while evaporative cooling is under way. What is the preferred initial treatment for his hypotension?",
+   "options": [
+    "Norepinephrine infusion",
+    "Repeated boluses of isotonic crystalloid",
+    "Atropine",
+    "Intravenous dantrolene",
+    "Rectal acetaminophen"
+   ],
+   "answer": 1,
+   "explain": "Peripheral vasoconstriction delays heat dissipation, so repeated boluses of isotonic crystalloid are preferable to α-adrenergic agonists. (A: α-adrenergic stimulation by norepinephrine causes vasoconstriction that can impede cooling.) (C: Anticholinergics, including atropine, inhibit sweating and should be avoided.) (D: Dantrolene is ineffective unless the cause is malignant hyperthermia.) (E: Antipyretics have no role, and acetaminophen may further stress hepatic function.) Source: Ch 0478, Cooling Strategies; Resuscitation"
+  },
+  {
+   "q": "A 19-year-old military recruit collapses during a training run on a hot day. He is disoriented and sweating profusely, and his core temperature is 41.6°C. Compared with a typical patient with classic heatstroke, which laboratory finding is he more likely to have?",
+   "options": [
+    "Hypernatremia",
+    "Hypercalcemia",
+    "Hyperglycemia",
+    "Hyperkalemia",
+    "Only a mild creatine kinase elevation"
+   ],
+   "answer": 3,
+   "explain": "Table 478-2 lists hyperkalemia in exertional heatstroke versus normokalemia in classic heatstroke. Rhabdomyolysis is more common in exertional heatstroke. (A: Hypernatremia from dehydration is described in classic heatstroke; exertional heatstroke shows hyponatremia.) (B: Exertional heatstroke is associated with hypocalcemia.) (C: Hypoglycemia is the frequent finding in exertional heatstroke.) (E: A mild CK elevation is the classic pattern; exertional heatstroke causes rhabdomyolysis.) Source: Ch 0478, Heatstroke (Table 478-2)"
+  },
+  {
+   "q": "A patient with heatstroke is being cooled with cool-water spray and fans while his core temperature is monitored continuously. At what core temperature should active cooling be stopped?",
+   "options": [
+    "35°C",
+    "36°C",
+    "37°C",
+    "40.5°C",
+    "About 38–39°C"
+   ],
+   "answer": 4,
+   "explain": "Active cooling should stop at ~38–39°C to avoid hypothermic afterdrop. (A: Continuing this far risks hypothermic afterdrop.) (B: Continuing this far risks hypothermic afterdrop.) (C: Cooling is terminated above this level to avoid afterdrop.) (D: 40.5°C is the threshold for heatstroke, not a safe endpoint.) Source: Ch 0478, Cooling Strategies"
+  },
+  {
+   "q": "A 66-year-old woman who arrived from a cool climate 3 days ago for a summer vacation notices mild swelling of her hands, feet and ankles. History and examination show no evidence of cirrhosis, nephrotic syndrome or heart failure. What is the most appropriate management?",
+   "options": [
+    "Leg elevation or compression stockings",
+    "Oral furosemide",
+    "Undissolved salt tablets",
+    "Hospital admission to evaluate for nephrotic syndrome",
+    "Oral antihistamines"
+   ],
+   "answer": 0,
+   "explain": "Heat edema occurs in the first few days of heat exposure and resolves in several days. Leg elevation or compression stockings usually suffice. (B: Diuretics are not effective and predispose to volume depletion and more serious heat illness.) (C: Salt tablets treat heat cramps, and undissolved tablets are a gastric irritant.) (D: Systemic causes of edema can usually be excluded by history and examination, as they were here.) (E: Antihistamines are used for prickly heat.) Source: Ch 0478, Minor Heat-Emergency Syndromes"
+  },
+  {
+   "q": "A 25-year-old man with exertional heatstroke is being cooled with ice water. He becomes extremely agitated and begins shivering vigorously. Which medication is preferred to control this?",
+   "options": [
+    "Chlorpromazine",
+    "Atropine",
+    "A short-acting benzodiazepine",
+    "Dantrolene",
+    "Aspirin"
+   ],
+   "answer": 2,
+   "explain": "Significant shivering, discomfort or extreme agitation is preferably treated with short-acting benzodiazepines or propofol. (A: Chlorpromazine may lower the seizure threshold, is anticholinergic, can worsen hypotension and can cause NMS.) (B: Anticholinergics, including atropine, inhibit sweating and should be avoided.) (D: Dantrolene is ineffective unless the cause is malignant hyperthermia.) (E: Salicylates further uncouple oxidative phosphorylation and worsen coagulopathy.) Source: Ch 0478, Resuscitation"
+  },
+  {
+   "q": "A 72-year-old man with classic heatstroke has a narrow-complex tachycardia at 150/min on arrival. He is perfusing adequately, and his core temperature is 41.8°C. What is the most appropriate management of the arrhythmia?",
+   "options": [
+    "Immediate synchronized electrical cardioversion",
+    "Continue rapid cooling",
+    "An atrial antiarrhythmic medication",
+    "Atropine",
+    "A norepinephrine infusion"
+   ],
+   "answer": 1,
+   "explain": "Tachyarrhythmias usually resolve with cooling, so rapid cooling, not antiarrhythmics, is essential. (A: With a perfusing rhythm, cardioversion should be deferred until the myocardium is cooled.) (C: Atrial or ventricular antiarrhythmics are rarely indicated during cooling.) (D: Atropine inhibits sweating and should be avoided.) (E: α-adrenergic vasoconstriction impedes cooling.) Source: Ch 0478, Heatstroke; Resuscitation"
+  },
+  {
+   "q": "A 45-year-old construction worker presents after working in the heat with an oral fluid intake well below his losses. Which finding most strongly suggests heatstroke rather than heat exhaustion?",
+   "options": [
+    "Headache and nausea",
+    "Orthostatic hypotension",
+    "Mildly elevated hepatic aminotransferases",
+    "Disorientation and combativeness with a core temperature of 41.5°C",
+    "Sinus tachycardia"
+   ],
+   "answer": 3,
+   "explain": "Heatstroke is suggested by the triad of heat stress, CNS dysfunction and core temperature >40.5°C. Significant CNS impairment points away from heat exhaustion. (A: Headache and nausea are common in heat exhaustion.) (B: Orthostatic hypotension develops frequently in heat exhaustion.) (C: Aminotransferases are mildly elevated in both types of heat exhaustion.) (E: Sinus tachycardia develops frequently in heat exhaustion.) Source: Ch 0478, Heat Exhaustion; Heatstroke"
+  },
+  {
+   "q": "A 20-year-old football player collapses at a preseason practice on a hot, humid afternoon. He is confused and has a core temperature of 41.8°C. Athletic trainers, medical staff and equipment for aggressive cooling are on scene while emergency medical services are en route. Which cooling method is most appropriate?",
+   "options": [
+    "Ice-cold water immersion",
+    "A commercial cooling blanket",
+    "Acetaminophen",
+    "Cold peritoneal lavage",
+    "Cold IV fluids as the sole cooling method"
+   ],
+   "answer": 0,
+   "explain": "Ice-cold water immersion may be preferable in exertional heatstroke when staff and materials are on scene. Its safety is best established in young, healthy patients. (B: The rate of cooling with commercial cooling blankets is very slow.) (C: Antipyretics have no role in environmental hyperthermia.) (D: Cold peritoneal lavage is invasive and rarely necessary.) (E: Cold IV fluids are less efficacious and rarely indicated.) Source: Ch 0478, Cooling Strategies"
+  },
+  {
+   "q": "A 30-year-old woman exercising in the heat develops perioral and hand paresthesias with carpopedal spasm. She is breathing rapidly, has very little muscle pain, and is alert with a core temperature of 38.0°C. What is the most likely diagnosis?",
+   "options": [
+    "Heat cramps",
+    "Heat syncope",
+    "Hyperventilation tetany",
+    "Exertional heatstroke",
+    "Prickly heat"
+   ],
+   "answer": 2,
+   "explain": "Heat-induced hyperventilation causes respiratory alkalosis, paresthesia and carpopedal spasm. Unlike heat cramps, there is very little muscle-compartment pain. (A: Heat cramps are painful spasmodic contractions.) (B: Heat syncope is postural hypotension with collapse.) (D: Heatstroke requires CNS dysfunction and a core temperature >40.5°C.) (E: Prickly heat is a pruritic rash in clothed areas.) Source: Ch 0478, Minor Heat-Emergency Syndromes"
+  },
+  {
+   "q": "Which finding in a patient with heatstroke indicates the worst prognosis?",
+   "options": [
+    "Elevated AST on presentation",
+    "Stress leukocytosis without infection",
+    "Sinus tachycardia that resolves with cooling",
+    "An initial core temperature of 43°C with acute renal failure",
+    "A CVP of 12 mmHg after cooling and modest volume repletion"
+   ],
+   "answer": 3,
+   "explain": "Prognosis worsens with an initial core temperature >42°C and with acute renal failure. (A: AST is routinely elevated on presentation; only massively elevated enzymes predict a poor prognosis.) (B: Stress leukocytosis is common even without infection.) (C: Tachyarrhythmias routinely resolve during cooling.) (E: A CVP of 12–14 mmHg is the usual result of aggressive cooling and modest volume repletion.) Source: Ch 0478, Disposition"
+  },
+  {
+   "q": "A 74-year-old man with heat exhaustion has a significant free water deficit. Over what period should the deficit be replaced?",
+   "options": [
+    "Over 2–4 hours",
+    "Over 24–48 hours",
+    "Over 6 hours",
+    "As a single rapid bolus of hypotonic fluid",
+    "It should not be replaced"
+   ],
+   "answer": 1,
+   "explain": "Except in mild cases, free water deficits should be replaced slowly over 24–48 h to avoid a fall in serum osmolality >2 mOsm/h. (A: This would lower osmolality faster than 2 mOsm/h.) (C: This would lower osmolality faster than 2 mOsm/h.) (D: Rapid replacement risks a fall in osmolality >2 mOsm/h.) (E: The deficit needs replacing, but slowly.) Source: Ch 0478, Heat Exhaustion"
+  },
+  {
+   "q": "A 55-year-old man is brought in hyperthermic and obtunded. Cooling is started, but whether his hyperthermia is due to heatstroke remains unclear. Which adjunct is appropriate during cooling?",
+   "options": [
+    "Acetaminophen",
+    "Aspirin",
+    "Dantrolene",
+    "Aminocaproic acid",
+    "A dose of empiric antibiotics after cultures are obtained"
+   ],
+   "answer": 4,
+   "explain": "If the cause of hyperthermia remains unclear, a dose of empiric antibiotics after cultures should be considered during cooling. (A: Antipyretics have no role, and acetaminophen may further stress hepatic function.) (B: Salicylates further uncouple oxidative phosphorylation and worsen coagulopathy.) (C: Dantrolene is ineffective unless the cause is malignant hyperthermia.) (D: Aminocaproic acid may cause rhabdomyolysis and is not recommended.) Source: Ch 0478, Resuscitation"
   }
  ]
 },
@@ -109325,6 +112977,742 @@ const HARRISON_TOPICS = [
    ],
    "answer": 2,
    "explain": "New behavioral symptoms in dementia need a medical evaluation for treatable precipitants. Pain is hard to detect, so consider a therapeutic trial of acetaminophen. (A: Antipsychotics aren't first choice.) (B: Avoid benzodiazepines.) (D: Improper restraint use is listed as physical abuse.) (E: Doesn't address the precipitant.) Source: Ch 0489, Cognitive Impairment: Management"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0491-medical-disorders-during-pregnancy",
+ "name": "Medical Disorders During Pregnancy (Harrison Ch 491)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 491: Medical Disorders During Pregnancy.",
+ "chapter": "General Medicine",
+ "flashcards": [
+  {
+   "front": "Definition of preeclampsia?",
+   "back": "New BP ≥140/90 plus proteinuria (>300 mg/24 h or protein-creatinine ratio ≥0.3) after 20 weeks; can be diagnosed without proteinuria if end-organ damage"
+  },
+  {
+   "front": "Severe features of preeclampsia?",
+   "back": "BP ≥160/110; refractory headache, visual changes or severe epigastric pain; pulmonary edema; platelets <100 × 10⁹/L; creatinine >1.1 mg/dL; transaminases twice normal"
+  },
+  {
+   "front": "HELLP syndrome?",
+   "back": "Hemolysis, elevated liver enzymes, low platelets: a subtype of preeclampsia with severe features"
+  },
+  {
+   "front": "Eclampsia?",
+   "back": "Generalized seizures in a patient with preeclampsia (~1 in 100 untreated cases)"
+  },
+  {
+   "front": "Angiogenic markers in preeclampsia?",
+   "back": "High sFlt-1 (antiangiogenic), low PlGF; sFlt-1/PlGF ≥40 predicts severe features within 2 weeks"
+  },
+  {
+   "front": "Preeclampsia prevention in high-risk women?",
+   "back": "Low-dose aspirin started at 12–14 weeks"
+  },
+  {
+   "front": "Gestational hypertension?",
+   "back": "New BP elevation after 20 weeks without chronic HTN or proteinuria; with severe features it is classified as preeclampsia"
+  },
+  {
+   "front": "Delivery timing: preeclampsia without severe features?",
+   "back": "37 weeks (expectant management with close monitoring until then)"
+  },
+  {
+   "front": "Delivery: preeclampsia with severe features?",
+   "back": "Deliver, unless <34 weeks and eligible for expectant management at a tertiary hospital"
+  },
+  {
+   "front": "First-line drugs for severe hypertension in preeclampsia?",
+   "back": "IV labetalol or hydralazine; switch to oral agents once controlled"
+  },
+  {
+   "front": "Antihypertensives contraindicated in pregnancy?",
+   "back": "ACE inhibitors and ARBs (stillbirth, congenital anomalies)"
+  },
+  {
+   "front": "Drugs of choice for chronic hypertension in pregnancy, and BP target?",
+   "back": "Labetalol or extended-release nifedipine; target <140/90"
+  },
+  {
+   "front": "Long-term risk after preeclampsia or gestational HTN?",
+   "back": "Chronic hypertension, cardiovascular disease, CKD, diabetes"
+  },
+  {
+   "front": "Prepregnancy renal markers predicting adverse outcome?",
+   "back": "Creatinine ≥1.5 mg/dL and low C4"
+  },
+  {
+   "front": "Leading cause of maternal mortality in the U.S.?",
+   "back": "Cardiac disease"
+  },
+  {
+   "front": "Cardiac conditions in which pregnancy is contraindicated?",
+   "back": "Pulmonary hypertension (incl. Eisenmenger), EF <30% or NYHA III–IV, severe MS or AS, severe aortic dilation, complicated Fontan"
+  },
+  {
+   "front": "Mitral stenosis planning pregnancy (area ≤1.5 cm², symptoms or PH)?",
+   "back": "Valvuloplasty before conception, preferably percutaneous balloon valvotomy"
+  },
+  {
+   "front": "Why are regurgitant lesions well tolerated in pregnancy?",
+   "back": "Fall in systemic vascular resistance (exception: acute MR/AR)"
+  },
+  {
+   "front": "Warfarin and mechanical valves in pregnancy?",
+   "back": "Avoid in 1st trimester (chondromalacia punctata); use in 2nd–3rd; bridge to heparin infusion at 36 weeks"
+  },
+  {
+   "front": "Marfan syndrome aortic root thresholds in pregnancy?",
+   "back": ">40 mm raises dissection risk; >45 mm needs surgery; 40–45 mm consider operative vaginal delivery"
+  },
+  {
+   "front": "Peripartum cardiomyopathy: presentation?",
+   "back": "Unexplained cardiogenic pulmonary edema in the 3rd trimester or postpartum"
+  },
+  {
+   "front": "Advise against future pregnancy after peripartum cardiomyopathy when?",
+   "back": "LVEF <50% at 12 months postpartum"
+  },
+  {
+   "front": "Neonatal complications of maternal diabetes?",
+   "back": "Hypoglycemia, hyperbilirubinemia, polycythemia, respiratory distress; macrosomia → shoulder dystocia"
+  },
+  {
+   "front": "Preconception A1c target in pregestational diabetes?",
+   "back": "<6%, with insulin started before pregnancy"
+  },
+  {
+   "front": "Two-step GDM screening?",
+   "back": "24–28 weeks: 50-g 1-h challenge; >130 mg/dL → 100-g 3-h GTT; two elevated values = GDM"
+  },
+  {
+   "front": "100-g GTT upper normal values?",
+   "back": "Fasting <95; 1 h <180; 2 h <155; 3 h <140 mg/dL"
+  },
+  {
+   "front": "Glucose targets in pregnancy?",
+   "back": "Fasting <95; 1-h postprandial <140; 2-h postprandial <120 mg/dL"
+  },
+  {
+   "front": "Why is A1c of little use during pregnancy?",
+   "back": "Faster red cell turnover gives falsely low values"
+  },
+  {
+   "front": "Ultrasound clues to poor glycemic control?",
+   "back": "Large-for-gestational-age fetus or polyhydramnios"
+  },
+  {
+   "front": "When is cesarean recommended in diabetic pregnancy?",
+   "back": "Estimated fetal weight ≥4500 g (suspected macrosomia)"
+  },
+  {
+   "front": "GDM treatment sequence?",
+   "back": "Nutritional therapy → insulin (preferred); metformin or glyburide if insulin declined or not feasible"
+  },
+  {
+   "front": "Postpartum follow-up after GDM?",
+   "back": "2-h 75-g GTT at 4–12 weeks; lifelong T2DM risk 7–10× (10% within 5 years)"
+  },
+  {
+   "front": "Waiting time for conception after bariatric surgery?",
+   "back": "12–18 months"
+  },
+  {
+   "front": "Antithyroid drugs in pregnancy?",
+   "back": "Beta blockers, PTU, methimazole; some experts use PTU in 1st trimester (methimazole: aplasia cutis; PTU: maternal liver failure); no radioiodine"
+  },
+  {
+   "front": "Hypothyroid patient becomes pregnant: thyroxine?",
+   "back": "Increase dose ~30% (two extra pills weekly) at diagnosis, then adjust to TSH"
+  },
+  {
+   "front": "Fetal risk with maternal Graves' history?",
+   "back": "Fetal goiter and neonatal Graves' from transplacental thyroid-stimulating antibodies, regardless of treatment status"
+  },
+  {
+   "front": "Platelet count making gestational thrombocytopenia unlikely?",
+   "back": "<100,000/μL"
+  },
+  {
+   "front": "Highest-risk period for VTE in pregnancy?",
+   "back": "Postpartum"
+  },
+  {
+   "front": "Anticoagulants for VTE in pregnancy and stop times before epidural?",
+   "back": "LMWH or UFH; stop prophylactic LMWH 12 h and therapeutic LMWH 24 h before neuraxial placement"
+  },
+  {
+   "front": "Chemotherapy timing in pregnancy?",
+   "back": "Virtually never cytotoxic chemo in the 1st trimester; 2nd–3rd trimester regimens are used"
+  },
+  {
+   "front": "Antiepileptics in pregnancy?",
+   "back": "Lamotrigine or levetiracetam first-line; stop valproate; folic acid 4 mg daily; monthly levels"
+  },
+  {
+   "front": "MS course in pregnancy?",
+   "back": "Relapses decrease during pregnancy and increase postpartum"
+  },
+  {
+   "front": "Intrahepatic cholestasis of pregnancy?",
+   "back": "3rd-trimester pruritus with elevated bile acids; stillbirth risk → surveillance, delivery before term; ursodiol"
+  },
+  {
+   "front": "Acute fatty liver of pregnancy: distinguishing labs and treatment?",
+   "back": "Markedly high bilirubin and ammonia plus hypoglycemia; delivery and supportive care; test newborn for LCHAD deficiency"
+  },
+  {
+   "front": "Newborn of an HBsAg-positive mother?",
+   "back": "Hepatitis B vaccine plus HBIG as soon after birth as possible"
+  },
+  {
+   "front": "Asymptomatic bacteriuria and pyelonephritis in pregnancy?",
+   "back": "Screen by culture and treat bacteriuria; pyelonephritis → inpatient IV antibiotics, then daily suppression (nitrofurantoin or cephalexin)"
+  },
+  {
+   "front": "Genital herpes in pregnancy?",
+   "back": "Acyclovir 400 mg TID for last 4 weeks if an episode occurred in pregnancy; active lesions in labor → cesarean"
+  },
+  {
+   "front": "Parvovirus B19 in pregnancy?",
+   "back": "Fetal erythroid aplasia → anemia, hydrops; screen with MCA Doppler; intrauterine transfusion"
+  },
+  {
+   "front": "HIV delivery plan by viral load?",
+   "back": "Undetectable: nothing extra; 50–1000: cesarean for obstetric reasons only; >1000 or no ART: IV zidovudine + prelabor cesarean at 38 weeks"
+  },
+  {
+   "front": "Vaccines around pregnancy?",
+   "back": "Tdap at 27–36 weeks; influenza and COVID-19 for all; MMR ≥3 months before conception or else immediately postpartum"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 29-year-old woman at 34 weeks' gestation has a BP of 150/95 mmHg on two readings 4 h apart and 24-h urine protein of 420 mg. Platelets are 85,000/μL, creatinine is 0.9 mg/dL, and transaminases are 1.5 times normal. She has no headache or visual symptoms. Which finding establishes preeclampsia with severe features?",
+   "options": [
+    "Platelet count of 85,000/μL",
+    "Blood pressure of 150/95 mmHg",
+    "Urine protein of 420 mg/24 h",
+    "Creatinine of 0.9 mg/dL",
+    "Transaminases 1.5 times normal"
+   ],
+   "answer": 0,
+   "explain": "A platelet count <100 × 10⁹/L is a severe feature of preeclampsia. (B: Severe-range BP is ≥160/110 mmHg. 150/95 meets the basic hypertension criterion only.) (C: Proteinuria >300 mg/24 h defines preeclampsia but is not listed as a severe feature.) (D: Renal insufficiency as a severe feature is creatinine >1.1 mg/dL.) (E: The liver criterion is transaminases at twice normal.) Source: Ch 0491, Preeclampsia"
+  },
+  {
+   "q": "A 34-year-old woman with chronic hypertension controlled on lisinopril wants to conceive in the next few months. Her BP is 138/86 mmHg. What is the most appropriate change to her antihypertensive regimen?",
+   "options": [
+    "Continue lisinopril through pregnancy",
+    "Switch to labetalol",
+    "Switch to losartan",
+    "Stop antihypertensive therapy until BP exceeds 160/110 mmHg",
+    "Switch to IV hydralazine"
+   ],
+   "answer": 1,
+   "explain": "ACE inhibitors are contraindicated in pregnancy (stillbirth, congenital anomalies). Labetalol and extended-release nifedipine are the most commonly used agents for chronic hypertension in pregnancy. (A: ACE inhibitors are contraindicated in pregnancy.) (C: ARBs are contraindicated, like ACE inhibitors.) (D: The target in chronic hypertension is <140/90 mmHg, which reduces preeclampsia and preterm birth. ≥160/110 is the severe range.) (E: IV hydralazine is a first-line agent for severe hypertension in preeclampsia, not long-term chronic treatment.) Source: Ch 0491, Chronic Hypertension"
+  },
+  {
+   "q": "A 27-year-old woman at 26 weeks' gestation has a 50-g oral glucose challenge with a 1-h plasma glucose of 142 mg/dL. What is the next step?",
+   "options": [
+    "Diagnose gestational diabetes and begin insulin",
+    "Measure hemoglobin A1c",
+    "Perform a 100-g 3-h oral glucose tolerance test",
+    "Perform a 2-h 75-g oral glucose tolerance test",
+    "No further testing; the result is normal"
+   ],
+   "answer": 2,
+   "explain": "In the two-step strategy, a 1-h glucose >130 mg/dL after the 50-g challenge warrants a 100-g 3-h GTT. (A: The 50-g challenge is a screen. GDM is diagnosed by two elevated values on the 100-g GTT.) (B: A1c is of minimal utility in pregnancy (falsely low from red cell turnover).) (D: The 2-h 75-g GTT is used 4–12 weeks after birth in women who had GDM.) (E: 142 mg/dL exceeds the >130 mg/dL threshold.) Source: Ch 0491, Gestational Diabetes"
+  },
+  {
+   "q": "A 31-year-old woman at 27 weeks' gestation has a 100-g oral glucose tolerance test with values of 92 mg/dL fasting, 185 mg/dL at 1 h, 160 mg/dL at 2 h and 135 mg/dL at 3 h. What is the most appropriate interpretation and initial management?",
+   "options": [
+    "Normal test; routine prenatal care",
+    "Gestational diabetes; begin insulin immediately",
+    "Gestational diabetes; begin glyburide",
+    "Gestational diabetes; begin nutritional therapy",
+    "Not diagnostic, because only one value is abnormal"
+   ],
+   "answer": 3,
+   "explain": "The 1-h (≥180) and 2-h (≥155) values are elevated. Two elevated values diagnose GDM, and treatment begins with nutritional therapy, which is effective in most women. (A: Two values exceed the upper norms (<180 at 1 h, <155 at 2 h).) (B: Insulin is preferred for patients who exceed targets despite nutritional therapy.) (C: Glyburide is an alternative only for patients who decline or cannot reliably take insulin.) (E: Two values (1 h and 2 h) are abnormal, not one.) Source: Ch 0491, Treatment: Gestational Diabetes"
+  },
+  {
+   "q": "A 30-year-old woman with a mechanical mitral valve has been taking warfarin and is now 7 weeks pregnant. Which fetal complication is specifically associated with warfarin exposure in the first trimester?",
+   "options": [
+    "Aplasia cutis",
+    "Fetal goiter",
+    "Intracranial calcifications",
+    "Fetal hydrops",
+    "Chondromalacia punctata"
+   ],
+   "answer": 4,
+   "explain": "Warfarin is avoided in the first trimester because of its association with fetal chondromalacia punctata. (A: Aplasia cutis is associated with methimazole.) (B: Fetal goiter follows transplacental thyroid-stimulating antibodies in maternal Graves' disease.) (C: Intracranial calcifications are a feature of congenital CMV.) (D: Fetal hydrops is a consequence of parvovirus B19 erythroid aplasia.) Source: Ch 0491, Mechanical Heart Valves"
+  },
+  {
+   "q": "A 28-year-old woman with hypothyroidism on a stable dose of thyroxine has a positive home pregnancy test at 5 weeks' gestation. Her last TSH was normal. What is the most appropriate step?",
+   "options": [
+    "Increase the thyroxine dose by about 30% (two additional pills weekly) now",
+    "Continue the same dose and recheck TSH in the third trimester",
+    "Decrease the thyroxine dose, because hCG stimulates the thyroid",
+    "Switch to propylthiouracil",
+    "Stop thyroxine until TSH rises above normal"
+   ],
+   "answer": 0,
+   "explain": "Thyroxine requirements rise as early as week 5, so one approach is to increase the dose by 30% (two additional pills weekly) when pregnancy is diagnosed and then adjust to TSH. (B: Waiting misses the early rise in requirement.) (C: The dose required rises in pregnancy. It does not fall.) (D: Propylthiouracil treats hyperthyroidism.) (E: The goal is to keep TSH in the normal range with thyroxine, the drug of choice.) Source: Ch 0491, Treatment: Hypothyroidism"
+  },
+  {
+   "q": "A 32-year-old woman at 35 weeks' gestation reports intense generalized itching without a rash. BP is 118/72 mmHg. Serum bile acids are elevated, transaminases are mildly elevated, and glucose, platelets and bilirubin are normal. What is the most likely diagnosis?",
+   "options": [
+    "Acute fatty liver of pregnancy",
+    "Intrahepatic cholestasis of pregnancy",
+    "HELLP syndrome",
+    "Hyperemesis gravidarum",
+    "Cholelithiasis"
+   ],
+   "answer": 1,
+   "explain": "Intrahepatic cholestasis of pregnancy is a third-trimester event with profound pruritus, confirmed by elevated bile acids with or without transaminitis. (A: Acute fatty liver is distinguished by markedly increased bilirubin and ammonia and by hypoglycemia.) (C: HELLP is a subtype of preeclampsia with hemolysis and low platelets. Her BP and platelets are normal.) (D: Hyperemesis gravidarum is severe first-trimester nausea and vomiting.) (E: Pregnancy predisposes to cholelithiasis, but elevated bile acids with pruritus in the third trimester define cholestasis of pregnancy.) Source: Ch 0491, Gastrointestinal and Liver Disease"
+  },
+  {
+   "q": "A 26-year-old woman at 35 weeks' gestation has nausea, malaise and jaundice. Plasma glucose is 48 mg/dL, bilirubin is markedly elevated, and ammonia is high. What is the most appropriate management?",
+   "options": [
+    "Ursodiol and delivery at term",
+    "IV labetalol and expectant management",
+    "Prompt delivery with supportive care",
+    "Expectant management until 37 weeks",
+    "Immediate listing for liver transplantation before delivery"
+   ],
+   "answer": 2,
+   "explain": "Markedly raised bilirubin and ammonia with hypoglycemia indicate acute fatty liver of pregnancy. Management is delivery with supportive care. (A: Ursodiol is for intrahepatic cholestasis of pregnancy.) (B: She has no hypertension, and acute fatty liver is managed by delivery.) (D: Delay risks progression. Prompt diagnosis and management are emphasized because fulminant liver failure occurs.) (E: Transplant has been reported for fulminant failure. Initial management is delivery, and most people recover within 7–10 days.) Source: Ch 0491, Gastrointestinal and Liver Disease"
+  },
+  {
+   "q": "A 25-year-old woman with HIV on antiretroviral therapy has a viral load of 2500 copies/mL at 36 weeks' gestation. What is the recommended delivery plan?",
+   "options": [
+    "Vaginal delivery with no additional therapy",
+    "Vaginal delivery, considering intrapartum zidovudine",
+    "Cesarean delivery only for obstetric indications",
+    "IV zidovudine and prelabor cesarean delivery at about 38 weeks",
+    "Cesarean delivery once spontaneous labor begins"
+   ],
+   "answer": 3,
+   "explain": "Viral load >1000 copies/mL at delivery requires IV zidovudine and a prelabor cesarean, typically scheduled at 38 weeks. (A: No additional therapy applies only to an undetectable viral load.) (B: Considering intrapartum zidovudine applies to 50–1000 copies/mL.) (C: Cesarean only for obstetric indications applies to 50–1000 copies/mL.) (E: The recommended cesarean is prelabor. Prolonged labor and membrane rupture raise transmission.) Source: Ch 0491, HIV Infection"
+  },
+  {
+   "q": "A 27-year-old woman with epilepsy well controlled on valproate plans to conceive. What is the most appropriate recommendation?",
+   "options": [
+    "Switch to lamotrigine or levetiracetam monotherapy and take folic acid 4 mg daily",
+    "Continue valproate and take folic acid 4 mg daily",
+    "Continue valproate and add levetiracetam",
+    "Stop all antiepileptic drugs before conception",
+    "Switch to lamotrigine and avoid folic acid supplementation"
+   ],
+   "answer": 0,
+   "explain": "Valproate is associated with congenital malformations and should be replaced before conception. Lamotrigine and levetiracetam are first-line monotherapies, with folic acid 4 mg daily for those on antiepileptic drugs. (B: Valproate should be discontinued in favor of another drug.) (C: Valproate should be discontinued, and the first-line options are monotherapies.) (D: The chapter advises switching drugs, not stopping treatment. Pregnancy is safe for most people with neurologic disorders.) (E: Folic acid 4 mg daily is recommended for those taking antiepileptic drugs.) Source: Ch 0491, Neurologic Disorders"
+  },
+  {
+   "q": "A 24-year-old woman at 22 weeks' gestation is admitted with pyelonephritis and treated with IV antibiotics. She improves. What is recommended for the remainder of her pregnancy?",
+   "options": [
+    "No further antibiotics unless symptoms recur",
+    "Daily suppressive antibiotic at bedtime (nitrofurantoin or cephalexin)",
+    "Suppressive antibiotics only after a second episode of pyelonephritis",
+    "Continued IV antibiotics until delivery",
+    "Planned delivery at 37 weeks to relieve urinary stasis"
+   ],
+   "answer": 1,
+   "explain": "Pregnant people with recurrent UTIs or one episode of pyelonephritis should receive daily suppressive antibiotics for the rest of pregnancy: nitrofurantoin (50 or 100 mg) or cephalexin (250 or 500 mg) at bedtime. (A: Suppression is indicated after a single episode of pyelonephritis.) (C: One episode of pyelonephritis is enough to warrant suppression.) (D: IV therapy is for the acute episode. The chapter recommends daily suppressive treatment at bedtime thereafter.) (E: The chapter does not list pyelonephritis as a delivery indication. Suppression is the preventive measure.) Source: Ch 0491, Bacterial Infections"
+  },
+  {
+   "q": "A 29-year-old woman at 20 weeks' gestation, previously nonimmune, has serologic evidence of acute parvovirus B19 infection. What is the most appropriate fetal monitoring?",
+   "options": [
+    "Fetal echocardiography",
+    "Percutaneous umbilical-blood sampling for fetal IgM",
+    "Doppler assessment of the fetal middle cerebral artery",
+    "Serum and urine nucleic acid amplification testing for Zika and dengue",
+    "No monitoring; advise delaying the next conception for 6 months"
+   ],
+   "answer": 2,
+   "explain": "Parvovirus B19 can cause fetal erythroid aplasia, anemia and hydrops. Screen for fetal anemia with middle cerebral artery Doppler and consider intrauterine red cell transfusion. (A: Fetal echocardiography screens for congenital heart disease when the mother has a congenital cardiac lesion.) (B: Fetal blood IgM by umbilical sampling is how congenital rubella is diagnosed.) (D: NAAT for Zika and dengue is for symptomatic patients with Zika exposure.) (E: Delaying conception for 6 months is advice after primary CMV, and parvovirus needs active fetal surveillance.) Source: Ch 0491, Parvovirus Infection"
+  },
+  {
+   "q": "A 30-year-old woman at 20 weeks' gestation asks when she should receive the Tdap vaccine to protect her newborn from pertussis. What is the recommended timing?",
+   "options": [
+    "At the first prenatal visit",
+    "In the first trimester",
+    "Immediately postpartum only",
+    "Between 27 and 36 weeks' gestation",
+    "At least 3 months before conception"
+   ],
+   "answer": 3,
+   "explain": "One dose of Tdap between 27 and 36 weeks promotes maternal IgG that crosses the placenta and protects against neonatal pertussis. (A: The recommended window is 27–36 weeks.) (B: The recommended window is 27–36 weeks, not the first trimester.) (C: The benefit comes from transplacental IgG, so it is given during pregnancy.) (E: Vaccination ≥3 months before conception is the recommendation for MMR in rubella-nonimmune women.) Source: Ch 0491, Vaccinations"
+  },
+  {
+   "q": "A 33-year-old woman had peripartum cardiomyopathy after her first delivery. At 12 months postpartum her LVEF is 40% and she feels well on medical therapy. She asks about another pregnancy. What is the most appropriate advice?",
+   "options": [
+    "Pregnancy is reasonable because she is asymptomatic",
+    "Pregnancy is reasonable because her LVEF is above 30%",
+    "Pregnancy is reasonable if testing shows no titin mutation",
+    "Pregnancy is reasonable once her LVEF has been stable for 6 more months",
+    "Advise against another pregnancy"
+   ],
+   "answer": 4,
+   "explain": "Recurrence is a risk after peripartum cardiomyopathy. An LVEF <50% at 12 months postpartum is the threshold to advise against another pregnancy. (A: Symptoms do not set the threshold. LVEF at 12 months does.) (B: LVEF <30% marks high risk of progressive dilated cardiomyopathy. The threshold for future pregnancy advice is <50%.) (C: Titin mutations (~10%) are associated with more ongoing cardiomyopathy, but the advice threshold is LVEF <50% at 12 months.) (D: The chapter's threshold is LVEF <50% at 12 months postpartum, which she already meets.) Source: Ch 0491, Peripartum Cardiomyopathy"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0492-medical-evaluation-of-the-patient-undergoing-noncardiac-surgery",
+ "name": "Medical Evaluation of the Patient Undergoing Noncardiac Surgery (Harrison Ch 492)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 492: Medical Evaluation of the Patient Undergoing Noncardiac Surgery.",
+ "chapter": "General Medicine",
+ "flashcards": [
+  {
+   "front": "Preoperative testing in a healthy patient of any age having elective surgery with no coexisting conditions?",
+   "back": "None, unless the surgical stress may cause unusual changes from baseline; labs only for specific clinical conditions"
+  },
+  {
+   "front": "Baseline preoperative evaluation of intermediate/high-risk patients (ACC/AHA)?",
+   "back": "History and physical exam focused on occult cardiac/pulmonary disease plus a 12-lead resting ECG"
+  },
+  {
+   "front": "Patient needs emergency noncardiac surgery — further cardiac risk stratification?",
+   "back": "No — proceed to surgery without further stratification"
+  },
+  {
+   "front": "Patient with an acute coronary syndrome before nonemergent surgery?",
+   "back": "Evaluate and treat the ACS according to goal-directed medical therapy first"
+  },
+  {
+   "front": "Combined clinical/surgical MACE risk <1% (e.g., cataract surgery, select endoscopy, superficial procedures)?",
+   "back": "Proceed to surgery without further testing"
+  },
+  {
+   "front": "Elevated MACE risk (>1%) and functional capacity ≥4 METs?",
+   "back": "No further noninvasive testing — proceed to surgery"
+  },
+  {
+   "front": "Elevated MACE risk with poor (<4 METs) or unknown functional capacity?",
+   "back": "Pharmacologic stress testing — only if results would change decision-making or perioperative care"
+  },
+  {
+   "front": "Definition of poor exercise tolerance before surgery?",
+   "back": "Cannot walk four blocks or climb two flights of stairs at a normal pace, or reach 4 METs (e.g., carry 15–20 lb, golf, doubles tennis) due to dyspnea, angina or fatigue"
+  },
+  {
+   "front": "Six RCRI predictors (1 point each)?",
+   "back": "High-risk surgery, ischemic heart disease, congestive heart failure, cerebrovascular disease, insulin-treated diabetes, creatinine >2 mg/dL"
+  },
+  {
+   "front": "Which vascular procedure is excluded from RCRI 'high-risk surgery'?",
+   "back": "Carotid endarterectomy (high-risk = other vascular surgery and major intraperitoneal/intrathoracic procedures)"
+  },
+  {
+   "front": "RCRI major cardiac event rates for 0, 1, 2 and ≥3 predictors?",
+   "back": "0.4%, 0.9%, 7% and 11%"
+  },
+  {
+   "front": "Clinical use of the RCRI?",
+   "back": "Identify patients with ≥3 predictors (≥11% risk) who may benefit from noninvasive testing, preventive medical therapy or avoiding surgery"
+  },
+  {
+   "front": "Five NSQIP predictors of perioperative MI/cardiac arrest?",
+   "back": "Increasing age, ASA class, type of surgery, dependent functional status, abnormal serum creatinine"
+  },
+  {
+   "front": "Higher-risk noncardiac surgery (Table 492-4)?",
+   "back": "Emergent major operations (esp. elderly), aortic/noncarotid major vascular surgery, prolonged surgery with large fluid shifts/blood loss"
+  },
+  {
+   "front": "Pharmacologic stress test options before noncardiac surgery?",
+   "back": "Dobutamine stress echo, or myocardial perfusion imaging with dipyridamole, adenosine or regadenoson"
+  },
+  {
+   "front": "Prophylactic coronary revascularization before noncardiac surgery?",
+   "back": "Not recommended solely to reduce perioperative events (CARP: no benefit); revascularize only if indicated regardless of the surgery"
+  },
+  {
+   "front": "Delay elective noncardiac surgery after PCI or ACS how long?",
+   "back": "6 months after elective PCI; 12 months after ACS (time-sensitive surgery possibly after 1 month of DAPT)"
+  },
+  {
+   "front": "Surgery needed soon after a coronary intervention is required — revascularization option avoiding DAPT?",
+   "back": "Balloon angioplasty without stent placement"
+  },
+  {
+   "front": "Period of greatest stent thrombosis risk after BMS or DES?",
+   "back": "First 4–6 weeks — avoid noncardiac surgery then if possible"
+  },
+  {
+   "front": "Minimum DAPT duration after DES: stable ischemic heart disease vs ACS?",
+   "back": "At least 6 months vs at least 12 months"
+  },
+  {
+   "front": "Stop P2Y12 inhibitors how long before elective surgery?",
+   "back": "Clopidogrel 5 days; prasugrel 7 days; ticagrelor 3–5 days"
+  },
+  {
+   "front": "Aspirin when a P2Y12 inhibitor is interrupted in a stented patient?",
+   "back": "Continue perioperatively (except where bleeding could be catastrophic, e.g., neurosurgical/spinal); restart P2Y12 inhibitor ASAP"
+  },
+  {
+   "front": "POISE trial result?",
+   "back": "Perioperative beta blockade reduced MI but increased death and stroke"
+  },
+  {
+   "front": "Perioperative beta-blocker rules?",
+   "back": "Continue if chronic; never withdraw or start on day of surgery; consider starting (well ahead) only in very select high-risk patients (≥3 RCRI factors or intermediate/high-risk ischemia)"
+  },
+  {
+   "front": "Perioperative statin rules?",
+   "back": "Continue if already taking; initiation reasonable for vascular surgery regardless of clinical risk; equipoise for other elevated-risk surgery"
+  },
+  {
+   "front": "ACE inhibitors/RAAS inhibitors for HF or hypertension around surgery?",
+   "back": "Maintain continuity of therapy"
+  },
+  {
+   "front": "α2 agonist (clonidine) for perioperative cardiac protection?",
+   "back": "Not recommended (POISE-2) — increased nonfatal cardiac arrest and clinically important hypotension"
+  },
+  {
+   "front": "SGLT-2 inhibitor before scheduled surgery and why?",
+   "back": "Hold for at least 3–4 days — risk of euglycemic DKA precipitated by fasting/perioperative changes"
+  },
+  {
+   "front": "Neuraxial vs general anesthesia outcomes?",
+   "back": "Neuraxial: less pneumonia and respiratory failure; no difference in cardiac events"
+  },
+  {
+   "front": "Risk to weigh with postoperative epidural analgesia?",
+   "back": "Epidural hematoma with systemic anticoagulation for VTE prophylaxis"
+  },
+  {
+   "front": "Major predisposing factors for postoperative pulmonary complications?",
+   "back": "URI, age >60, COPD, smoking, ASA ≥2, functional dependence, CHF, albumin <3.5 g/dL, OSA, impaired sensorium, abnormal chest exam, alcohol, weight loss"
+  },
+  {
+   "front": "Routine preoperative spirometry and chest x-ray?",
+   "back": "Not for predicting pulmonary complications; may be appropriate in COPD or asthma"
+  },
+  {
+   "front": "Smoking advice before surgery?",
+   "back": "Advise all patients to stop smoking presurgically"
+  },
+  {
+   "front": "ARISCAT pulmonary risk factors?",
+   "back": "Age, low preop O2 saturation, respiratory infection in past month, upper abdominal/thoracic surgery, surgery >2 h, Hb <10 g/dL, emergency surgery"
+  },
+  {
+   "front": "Postoperative measures for patients at high pulmonary risk?",
+   "back": "Incentive spirometry, deep breathing, coughing, early ambulation, secretion clearance, CPAP, selective NG tube, pain control without excessive narcotics"
+  },
+  {
+   "front": "Perioperative glucose target in diabetes?",
+   "back": "100–180 mg/dL; intensive control not better and risks hypoglycemia"
+  },
+  {
+   "front": "Oral hypoglycemics and perioperative hyperglycemia?",
+   "back": "Hold oral agents on the morning of surgery; treat hyperglycemia with IV short-acting insulin or SC sliding scale"
+  },
+  {
+   "front": "Who needs endocarditis prophylaxis before dental procedures?",
+   "back": "Prosthetic valve (incl. transcatheter) or repair material, prior IE, transplant with regurgitation from abnormal valve, unrepaired cyanotic CHD, repaired CHD with residual shunt/regurgitation near prosthetic material"
+  },
+  {
+   "front": "Severe symptomatic aortic stenosis before deferrable noncardiac surgery?",
+   "back": "Aortic valve intervention first (SAVR or TAVI)"
+  },
+  {
+   "front": "Asymptomatic severe AS with preserved EF?",
+   "back": "Can generally undergo low- or intermediate-risk noncardiac surgery safely"
+  },
+  {
+   "front": "Role of balloon aortic valvotomy before surgery?",
+   "back": "Usually not recommended; may bridge a minority to a necessary procedure"
+  },
+  {
+   "front": "Aspirin as sole VTE prophylaxis?",
+   "back": "Not supported"
+  },
+  {
+   "front": "VTE prophylaxis for moderate-risk surgical patients?",
+   "back": "Low-dose UFH ≤5000 U SC bid, enoxaparin 30 mg bid or 40 mg daily, or fondaparinux 2.5 mg daily"
+  },
+  {
+   "front": "VTE prophylaxis for high-risk surgical patients?",
+   "back": "Unfractionated heparin 5000 U SC tid"
+  },
+  {
+   "front": "Mechanical VTE prophylaxis role?",
+   "back": "Compression stockings/pneumatic devices supplement anticoagulants, or replace them when bleeding risk is excessive"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 67-year-old man with hypertension and a remote MI is scheduled for elective open colectomy. He has no chest pain, and he climbs two flights of stairs and walks up hills daily without symptoms. His estimated perioperative MACE risk is above 1%. What is the next step?",
+   "options": [
+    "Proceed to surgery without further cardiac testing",
+    "Dobutamine stress echocardiography",
+    "Coronary CT angiography",
+    "Coronary angiography with prophylactic revascularization",
+    "Postpone surgery 6 months"
+   ],
+   "answer": 0,
+   "explain": "With elevated risk but moderate or greater functional capacity (≥4 METs, e.g., climbing stairs or walking up hills), patients should not undergo further noninvasive testing and should proceed to surgery. (B: Pharmacologic stress testing is for poor (<4 METs) or unknown functional capacity, and only if results would change management.) (C: CCTA has a limited role, with few data that it improves outcomes.) (D: Prophylactic revascularization is not recommended solely to reduce perioperative cardiac events.) (E: A 6-month delay applies after elective PCI, which he has not had.) Source: Ch 0492, Preoperative Cardiac Risk Assessment"
+  },
+  {
+   "q": "A 70-year-old woman is being evaluated before elective surgery. Which of the following counts as a predictor in the Revised Cardiac Risk Index?",
+   "options": [
+    "Type 2 diabetes treated with metformin",
+    "Diabetes mellitus treated with insulin",
+    "Serum creatinine of 1.6 mg/dL",
+    "Planned carotid endarterectomy",
+    "Age older than 70 years"
+   ],
+   "answer": 1,
+   "explain": "The RCRI counts diabetes mellitus treated with insulin as one of its six predictors. (A: Only insulin-treated diabetes counts.) (C: The renal predictor is creatinine >2.0 mg/dL.) (D: Carotid endarterectomy is excluded from the RCRI's high-risk vascular surgery.) (E: Age is not an RCRI predictor; increasing age is an NSQIP predictor.) Source: Ch 0492, Preoperative Cardiac Risk Assessment (Table 492-2)"
+  },
+  {
+   "q": "A 72-year-old woman with insulin-treated diabetes, a prior stroke and chronic kidney disease (creatinine 2.4 mg/dL) is scheduled for elective major intraperitoneal surgery. Severe knee arthritis prevents her from walking a block, so her functional capacity cannot be assessed. The team agrees that an abnormal result would change her perioperative care. What is the most appropriate next step?",
+   "options": [
+    "Routine coronary CT angiography",
+    "Prophylactic PCI of any significant stenosis",
+    "Pharmacologic stress testing",
+    "Preoperative spirometry and chest radiograph",
+    "Start clonidine and proceed to surgery"
+   ],
+   "answer": 2,
+   "explain": "She has at least four RCRI predictors and unknown functional capacity. Pharmacologic stress testing (dobutamine echo or vasodilator perfusion imaging) is indicated when results would change perioperative care. (A: CCTA has a limited perioperative role, with few data that better prediction improves outcomes.) (B: Revascularization is not recommended for the express purpose of reducing perioperative cardiac events.) (D: Spirometry and chest radiography are not routine and do not assess cardiac risk.) (E: α2 agonists are not recommended for preventing perioperative cardiac events (POISE-2).) Source: Ch 0492, Preoperative Noninvasive Cardiac Testing"
+  },
+  {
+   "q": "A 61-year-old man had a drug-eluting stent placed electively for stable angina 2 months ago. He wants an elective hernia repair. When should the elective surgery ideally be scheduled?",
+   "options": [
+    "After 14 days",
+    "After 30 days",
+    "After 3 months",
+    "6 months after the PCI",
+    "12 months after the PCI"
+   ],
+   "answer": 3,
+   "explain": "If possible, elective noncardiac surgery should be delayed 6 months after elective PCI. (A: The \">14 days\" window is mentioned only for balloon angioplasty without a stent, when surgery must happen early.) (B: 30 days is when DAPT may be interrupted after a bare-metal stent; he has a drug-eluting stent.) (C: Three months is not an interval the chapter recommends.) (E: The 12-month delay applies after acute coronary syndrome, not elective PCI for stable angina.) Source: Ch 0492, Perioperative Coronary Revascularization"
+  },
+  {
+   "q": "A 66-year-old woman taking aspirin and prasugrel for a coronary stent placed 14 months ago after ACS is cleared to stop the P2Y12 inhibitor before elective joint replacement. How long before surgery should the last dose of prasugrel be taken?",
+   "options": [
+    "24 hours",
+    "2 days",
+    "3–5 days",
+    "5 days",
+    "7 days"
+   ],
+   "answer": 4,
+   "explain": "Elective surgery should be delayed 7 days after the last dose of prasugrel. (A: Shorter than any P2Y12 interval the chapter gives.) (B: Shorter than any P2Y12 interval the chapter gives.) (C: 3–5 days applies to ticagrelor.) (D: 5 days applies to clopidogrel.) Source: Ch 0492, Oral Antiplatelet Agents"
+  },
+  {
+   "q": "A 58-year-old man with type 2 diabetes and heart failure with reduced ejection fraction takes an SGLT-2 inhibitor. He is scheduled for an elective cholecystectomy. What is the correct perioperative management of this drug?",
+   "options": [
+    "Interrupt it at least 3–4 days before surgery",
+    "Continue it through the morning of surgery",
+    "Omit only the dose on the day of surgery",
+    "Stop it 7 days before surgery",
+    "Continue it without interruption because its heart failure benefit outweighs the risk"
+   ],
+   "answer": 0,
+   "explain": "SGLT-2 inhibitors can precipitate euglycemic DKA with fasting and perioperative changes, so they should be interrupted at least 3–4 days before scheduled surgery. (B: Continuing to the morning of surgery ignores the 3–4 day interruption.) (C: Omitting one dose is too short an interruption.) (D: Seven days is the prasugrel interval, not the SGLT-2 recommendation.) (E: Despite the heart failure benefit, the euglycemic DKA risk warrants interruption.) Source: Ch 0492, Sodium-Glucose Cotransporter 2 Inhibitors"
+  },
+  {
+   "q": "A 64-year-old woman with coronary artery disease has taken metoprolol for several years. She is scheduled for an elective hip replacement. What should be done with her beta blocker?",
+   "options": [
+    "Stop it the day before surgery",
+    "Continue it perioperatively",
+    "Replace it with clonidine",
+    "Hold it until the first postoperative day",
+    "Double the dose on the morning of surgery"
+   ],
+   "answer": 1,
+   "explain": "Guidelines call for continuing beta blockade in patients receiving it chronically. (A: Beta-blocker withdrawal should be avoided.) (C: α2 agonists are not recommended for perioperative cardiac prevention.) (D: Holding it is a withdrawal, which should be avoided.) (E: The guideline is to continue chronic therapy, not escalate it. POISE's harms were attributed partly to an excessive dose not titrated in advance.) Source: Ch 0492, β-Adrenergic Antagonists"
+  },
+  {
+   "q": "A resident asks why the approach to perioperative beta blockade changed after the POISE trial. What did POISE show?",
+   "options": [
+    "Beta blockade reduced both MI and mortality",
+    "Beta blockade had no effect on MI",
+    "Beta blockade reduced MI but increased death and stroke",
+    "Beta blockade increased MI but reduced stroke",
+    "Beta blockade reduced mortality only in vascular surgery"
+   ],
+   "answer": 2,
+   "explain": "POISE showed that perioperative beta blockade reduced perioperative MI at the expense of increased death and stroke. (A: Mortality increased.) (B: MI was reduced.) (D: The reverse of the findings: MI fell and stroke rose.) (E: POISE showed increased death, not a vascular-surgery mortality benefit.) Source: Ch 0492, β-Adrenergic Antagonists"
+  },
+  {
+   "q": "A 69-year-old statin-naïve man is scheduled for elective open repair of an abdominal aortic aneurysm. Which perioperative preventive therapy is reasonable to start, independent of his clinical risk?",
+   "options": [
+    "Clonidine",
+    "A beta blocker started on the morning of surgery",
+    "Prophylactic coronary artery bypass grafting",
+    "A statin",
+    "A calcium channel blocker"
+   ],
+   "answer": 3,
+   "explain": "Starting a statin is reasonable for patients having vascular surgery, independent of clinical risk. (A: α2 agonists such as clonidine are not recommended (POISE-2).) (B: Beta blockers should not be started on the day of surgery.) (C: Prophylactic revascularization is not recommended for stable CAD before noncardiac surgery.) (E: There is no evidence for calcium channel blockers as perioperative prophylaxis.) Source: Ch 0492, HMG-CoA Reductase Inhibitors (Statins)"
+  },
+  {
+   "q": "A 62-year-old man with type 2 diabetes is admitted for elective abdominal surgery. What perioperative blood glucose target do practice guidelines advocate?",
+   "options": [
+    "100–180 mg/dL",
+    "80–110 mg/dL",
+    "70–100 mg/dL",
+    "180–250 mg/dL",
+    "Below 70 mg/dL"
+   ],
+   "answer": 0,
+   "explain": "Practice guidelines advocate a perioperative glucose target of 100–180 mg/dL. (B: Intensive control is generally not associated with better outcomes and raises hypoglycemia risk.) (C: Too tight a target, with the same hypoglycemia concern.) (D: Above the advocated range; perioperative hyperglycemia should be treated with insulin.) (E: Hypoglycemia is a harm to avoid, not a target.) Source: Ch 0492, Diabetes Mellitus"
+  },
+  {
+   "q": "Which patient should receive antibiotic prophylaxis before a dental extraction that manipulates the gingival tissue?",
+   "options": [
+    "A man with a coronary stent placed 2 years ago",
+    "A woman with a previous episode of infective endocarditis",
+    "A heart transplant recipient with structurally normal valves and no regurgitation",
+    "A woman whose congenital heart defect was fully repaired with no residual shunt or regurgitation",
+    "A man with prior coronary artery bypass grafting"
+   ],
+   "answer": 1,
+   "explain": "Previous infective endocarditis is on the list of conditions requiring dental prophylaxis. (A: Coronary stents are not on the list.) (C: Transplant recipients qualify only with valvular regurgitation from a structurally abnormal valve.) (D: Repaired congenital disease qualifies only with a residual shunt or regurgitation next to prosthetic material.) (E: Prior CABG is not on the list.) Source: Ch 0492, Infective Endocarditis"
+  },
+  {
+   "q": "A 74-year-old man needs an elective hip replacement (an intermediate-risk orthopedic procedure). Echocardiography shows severe aortic stenosis with preserved ejection fraction. He has no symptoms of the aortic stenosis. What is the most appropriate plan?",
+   "options": [
+    "Balloon aortic valvotomy before surgery",
+    "Transcatheter aortic valve implantation before surgery",
+    "Proceed with the hip replacement",
+    "Cancel the surgery because of a 10% mortality risk",
+    "Prophylactic coronary revascularization before surgery"
+   ],
+   "answer": 2,
+   "explain": "Asymptomatic patients with severe aortic stenosis and preserved ejection fraction can generally undergo low- or intermediate-risk noncardiac surgery safely. (A: Balloon valvotomy is usually not recommended; it is reserved for \"bridging\" a minority of patients.) (B: Valve intervention before deferrable surgery is advised for severe symptomatic AS.) (D: The 10% mortality figure is from older guidance; contemporary data show lower risk.) (E: Prophylactic revascularization is not recommended to reduce perioperative events.) Source: Ch 0492, Aortic Stenosis"
+  },
+  {
+   "q": "A 65-year-old woman is assessed for risk of postoperative pulmonary complications before elective abdominal surgery. Which finding is a listed predisposing risk factor?",
+   "options": [
+    "Age over 40 years",
+    "Recent weight gain",
+    "ASA class 1",
+    "Serum albumin below 3.5 g/dL",
+    "Serum albumin above 4.5 g/dL"
+   ],
+   "answer": 3,
+   "explain": "Serum albumin <3.5 g/dL is a listed predisposing factor for pulmonary complications. (A: The listed age threshold is >60 years.) (B: Weight loss, not weight gain, is listed.) (C: The listed threshold is ASA class ≥2.) (E: Only low albumin (<3.5 g/dL) is listed as a risk factor.) Source: Ch 0492, Preoperative Pulmonary Risk Assessment (Table 492-5)"
+  },
+  {
+   "q": "A 71-year-old man is judged to be at high risk for venous thromboembolism after major surgery. He has no excessive bleeding risk. Which pharmacologic prophylaxis regimen does the chapter list for high-risk patients?",
+   "options": [
+    "Aspirin alone",
+    "Graduated compression stockings alone",
+    "Unfractionated heparin 5000 units SC twice daily",
+    "Early ambulation without pharmacologic prophylaxis",
+    "Unfractionated heparin 5000 units SC three times daily"
+   ],
+   "answer": 4,
+   "explain": "Unfractionated heparin 5000 units SC three times daily is appropriate for high-risk patients. (A: Aspirin is not supported as a single agent for thromboprophylaxis.) (B: Mechanical devices supplement anticoagulation, or replace it only when bleeding risk is excessive.) (C: Low-dose UFH twice daily is listed for moderate risk.) (D: Pharmacologic prophylaxis is indicated, and he has no excessive bleeding risk.) Source: Ch 0492, Venous Thromboembolism"
   }
  ]
 },
