@@ -95317,6 +95317,1140 @@ const HARRISON_TOPICS = [
  ]
 },
 {
+ "id": "harrison-ch0407-menopause-and-postmenopausal-hormone-therapy",
+ "name": "Menopause and Postmenopausal Hormone Therapy (Harrison Ch 407)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 407: Menopause and Postmenopausal Hormone Therapy.",
+ "chapter": "Endocrinology",
+ "flashcards": [
+  {
+   "front": "How is menopause diagnosed?",
+   "back": "Retrospectively, after 12 months of amenorrhea (average age 51 in the U.S.)"
+  },
+  {
+   "front": "Perimenopause: onset before final menses and mean duration?",
+   "back": "Begins 2–8 years before the final menses; mean duration 4 years"
+  },
+  {
+   "front": "Effect of smoking on timing of menopause?",
+   "back": "Accelerates the menopausal transition by 2 years"
+  },
+  {
+   "front": "Why do perimenopausal cycles shorten?",
+   "back": "Accelerated follicular phase (intervals shorten ~3 days); FSH rises from reduced inhibin"
+  },
+  {
+   "front": "Perimenopausal hormone pattern vs menopause?",
+   "back": "Perimenopause: 'irregularly irregular' levels; menopause: consistently high FSH, low estradiol"
+  },
+  {
+   "front": "Why is perimenopause linked to endometrial hyperplasia, polyps and leiomyoma?",
+   "back": "Anovulatory cycles create a hyperestrogenic, hypoprogestagenic environment"
+  },
+  {
+   "front": "Which estrogen is relatively preserved after menopause, and why?",
+   "back": "Estrone — peripheral aromatization of adrenal and ovarian androgens (estradiol falls markedly)"
+  },
+  {
+   "front": "Principal criteria in STRAW+10 staging of reproductive aging?",
+   "back": "Menstrual cycle characteristics; biomarkers (FSH, AMH) are only supportive"
+  },
+  {
+   "front": "Why are FSH and estradiol imperfect tests for perimenopause?",
+   "back": "Extreme intraindividual variability in menstruating women"
+  },
+  {
+   "front": "Random FSH level characteristic of the late menopause transition?",
+   "back": ">25 IU/L"
+  },
+  {
+   "front": "Day-3 FSH and fertility prognosis?",
+   "back": "<20 IU/L good; 20 to <30 IU/L fair; ≥30 IU/L poor likelihood of pregnancy"
+  },
+  {
+   "front": "Symptoms with strong evidence of being caused by the menopausal transition?",
+   "back": "Hot flashes, night sweats, irregular bleeding, vaginal dryness (sleep disturbance: moderate evidence)"
+  },
+  {
+   "front": "Symptoms NOT clearly attributable to ovarian aging?",
+   "back": "Mood swings, depression, memory/concentration problems, somatic symptoms, urinary incontinence, sexual dysfunction"
+  },
+  {
+   "front": "Mainstay therapy for symptomatic perimenopause with irregular or heavy menses?",
+   "back": "Low-dose combined oral contraceptive (e.g., EE 20 μg + norethindrone acetate 1 mg, 21 days/month)"
+  },
+  {
+   "front": "Benefits of OCs in perimenopause beyond symptom control?",
+   "back": "Protect against ovarian and endometrial cancer, increase bone density, contraception"
+  },
+  {
+   "front": "Contraindications to OCs in perimenopause?",
+   "back": "Smoking, liver disease, thromboembolism or CVD history, breast cancer, unexplained vaginal bleeding"
+  },
+  {
+   "front": "Perimenopausal menorrhagia in a smoker or woman with CV risk factors — hormonal option?",
+   "back": "Progestin-only (norethindrone 0.35 mg daily or depo-MPA 150 mg IM q3 months) — reduces flow volume but doesn't regularize cycles"
+  },
+  {
+   "front": "Required step before treating perimenopausal menorrhagia?",
+   "back": "Evaluate for uterine disorders: saline-enhanced transvaginal US (fibroids, polyps) and endometrial aspiration (hyperplasia)"
+  },
+  {
+   "front": "How to tell if a woman on OCs has reached menopause?",
+   "back": "Switch to a barrier method; if spontaneous menses occur, resume OC; repeat yearly (guide timing by relatives' age at final menses)"
+  },
+  {
+   "front": "Does postmenopausal HT provide contraception?",
+   "back": "No — HT doses are lower than OCs and are not documented to prevent pregnancy"
+  },
+  {
+   "front": "Why did observational studies overstate HT benefits?",
+   "back": "Healthy-user bias — HT users are healthier, more compliant, with better access to care"
+  },
+  {
+   "front": "Why were the WHI arms stopped?",
+   "back": "E+P: unfavorable benefit-risk; estrogen alone: excess stroke not offset by reduced CHD"
+  },
+  {
+   "front": "Is cardiovascular prevention an indication for HT?",
+   "back": "No — randomized trials show no primary or secondary CV prevention benefit"
+  },
+  {
+   "front": "Most effective treatment for vasomotor symptoms?",
+   "back": "Estrogen therapy (reduces symptoms 65–90%)"
+  },
+  {
+   "front": "Nonhormonal drugs FDA-approved for vasomotor symptoms?",
+   "back": "Paroxetine mesylate (7.5 mg/d) and fezolinetant (neurokinin-3 receptor antagonist, 45 mg/d)"
+  },
+  {
+   "front": "Other nonhormonal options for hot flashes (less effective than HT)?",
+   "back": "SNRIs/SSRIs (e.g., venlafaxine), gabapentin, oxybutynin; CBT and clinical hypnosis"
+  },
+  {
+   "front": "Treatment for isolated genitourinary syndrome of menopause?",
+   "back": "Low-dose vaginal estrogen (as effective as systemic); alternatives ospemifene (oral) or prasterone (vaginal DHEA)"
+  },
+  {
+   "front": "HT effect on fracture risk in WHI?",
+   "back": "33% fewer hip fractures and 25–30% fewer total fractures"
+  },
+  {
+   "front": "Risk of unopposed estrogen in a woman with a uterus?",
+   "back": "Endometrial cancer — ~3× with 1–5 years, ~10× with ≥10 years; atypical hyperplasia 24% at 3 years (PEPI)"
+  },
+  {
+   "front": "How is estrogen-induced endometrial cancer risk prevented?",
+   "back": "Add a progestogen whenever the uterus is intact"
+  },
+  {
+   "front": "Route of estrogen with lower thrombotic risk?",
+   "back": "Transdermal estrogen (alone or with micronized progesterone)"
+  },
+  {
+   "front": "Which HT regimen raises breast cancer risk more?",
+   "back": "Estrogen-progestin (WHI ↑24%); risk rises with duration; estrogen alone did not raise risk in WHI"
+  },
+  {
+   "front": "Breast cancer risk after stopping estrogen-progestin?",
+   "back": "Persists — RR ~1.28 at 13 and 20 years of follow-up"
+  },
+  {
+   "front": "Gallbladder effect of oral HT?",
+   "back": "Increased gallstones/cholecystectomy (~55% in WHI); transdermal may be safer"
+  },
+  {
+   "front": "HT effect on stroke risk?",
+   "back": "~35% increase with either regimen, in all age groups"
+  },
+  {
+   "front": "Timing hypothesis of HT and CHD?",
+   "back": "Starting near menopause (age 50–59, <10 years) may lower CHD; starting late (advanced atherosclerosis) increases risk"
+  },
+  {
+   "front": "Early-year coronary risk with HT in HERS and WHI?",
+   "back": "Increased in the first year (HERS ↑50%; WHI E+P ↑80%)"
+  },
+  {
+   "front": "HT and dementia?",
+   "back": "No benefit; increased dementia risk in women ≥65 (WHI E+P ↑101%)"
+  },
+  {
+   "front": "Primary indication for systemic HT?",
+   "back": "Moderate-to-severe hot flashes/night sweats affecting sleep, function or quality of life despite lifestyle measures"
+  },
+  {
+   "front": "Absolute contraindications to systemic HT (Table 407-2)?",
+   "back": "Breast, endometrial or other estrogen-dependent cancer; CVD (heart disease, stroke, TIA); active liver disease; undiagnosed vaginal bleeding"
+  },
+  {
+   "front": "Other contraindications to HT listed in the text?",
+   "back": "VTE, thrombophilia (transdermal may be an option), untreated hypertension"
+  },
+  {
+   "front": "Relative contraindications where transdermal estrogen may be an option?",
+   "back": "Hypertriglyceridemia >400 mg/dL, elevated CVD risk, active gallbladder disease"
+  },
+  {
+   "front": "When is HT recommended (Table 407-2)?",
+   "back": "Age <60 AND within 10 years of menopause onset AND low breast cancer and CVD risk"
+  },
+  {
+   "front": "When should HT be avoided (Table 407-2)?",
+   "back": "High breast cancer or CVD risk, or age ≥60/>10 years past menopause with moderate risk"
+  },
+  {
+   "front": "HT regimen after hysterectomy vs with a uterus?",
+   "back": "Hysterectomy: estrogen alone; intact uterus: estrogen + progestogen"
+  },
+  {
+   "front": "What to do with HT after an acute coronary event or stroke?",
+   "back": "Stop HT immediately"
+  },
+  {
+   "front": "How often to reassess HT?",
+   "back": "At least every 6–12 months, or with a change in health status"
+  },
+  {
+   "front": "Short-term vs long-term HT duration thresholds?",
+   "back": "Short-term <5 years E+P, <7 years estrogen alone; long-term beyond that raises breast cancer concern"
+  },
+  {
+   "front": "Preferred agents for osteoporosis prevention instead of long-term HT?",
+   "back": "Bisphosphonates or SERMs"
+  },
+  {
+   "front": "Strategies if HT must be extended long term?",
+   "back": "Lowest dose and duration; cyclic rather than continuous progestogen; progestogens other than MPA"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 47-year-old nonsmoking woman has 9 months of irregular, heavy menses and hot flashes that disrupt her sleep. She has no liver disease, thromboembolic or cardiovascular history, or breast cancer, and she is sexually active. Saline-enhanced transvaginal ultrasound and endometrial aspiration are normal. What is the most appropriate therapy?",
+   "options": [
+    "Conjugated equine estrogens plus medroxyprogesterone acetate at postmenopausal HT doses",
+    "Medroxyprogesterone acetate 150 mg IM every 3 months",
+    "Low-dose combined oral contraceptive",
+    "Endometrial ablation",
+    "Oral estradiol alone"
+   ],
+   "answer": 2,
+   "explain": "Low-dose combined OCs are a staple of perimenopausal therapy for irregular or heavy menses and hormone-related symptoms. They eliminate vasomotor symptoms, restore regular cycles and provide needed contraception. (A: HT doses are lower than OC doses and are not documented to prevent pregnancy. HT is used after menses cease.) (B: Progestin-only therapy is the alternative for smokers or women with CV risk factors. It reduces flow volume but does not regularize cycles.) (D: Endometrial ablation is for when medical approaches fail.) (E: Unopposed estrogen raises endometrial hyperplasia and cancer risk.) Source: Ch 0407, Perimenopausal therapy"
+  },
+  {
+   "q": "A 46-year-old woman who smokes a pack of cigarettes daily has perimenopausal menorrhagia. Saline-enhanced transvaginal ultrasound and endometrial aspiration are normal. What is the most appropriate hormonal therapy?",
+   "options": [
+    "Norethindrone 0.35 mg daily",
+    "Combined oral contraceptive with 20 μg ethinyl estradiol",
+    "Transdermal estradiol with micronized progesterone at postmenopausal HT doses",
+    "Oral conjugated equine estrogens alone",
+    "Ospemifene"
+   ],
+   "answer": 0,
+   "explain": "In women who smoke or have CV risk factors, progestin-only formulations such as norethindrone 0.35 mg daily (or depo-MPA) can treat perimenopausal menorrhagia. They reduce flow volume. (B: Cigarette smoking contraindicates oral contraceptives.) (C: HT is postmenopausal symptom therapy, and its doses are not documented to prevent pregnancy. The chapter's option for menorrhagia in smokers is progestin-only therapy.) (D: Unopposed estrogen with an intact uterus raises endometrial cancer risk.) (E: Ospemifene is for genitourinary syndrome of menopause.) Source: Ch 0407, Perimenopausal therapy"
+  },
+  {
+   "q": "A 50-year-old sexually active woman has taken a low-dose combined oral contraceptive for 3 years to control perimenopausal symptoms. She asks how to find out whether she has reached menopause. What is the most appropriate approach?",
+   "options": [
+    "Measure a random FSH on the pill; a level >25 IU/L confirms menopause",
+    "Switch directly to postmenopausal hormone therapy, which will also provide contraception",
+    "Stop the oral contraceptive and use no contraception for 12 months",
+    "Switch to a barrier method and observe for spontaneous menses",
+    "Continue the oral contraceptive until she has had 12 months without withdrawal bleeding"
+   ],
+   "answer": 3,
+   "explain": "The natural menstrual pattern can't be assessed on an OC. Women willing to should switch to a barrier method; if spontaneous menses occur, the OC can be resumed. Repeat yearly until menopause. (A: FSH is an imperfect marker because of intraindividual variability. >25 IU/L characterizes the late menopause transition and does not confirm menopause.) (B: HT is not documented to prevent pregnancy.) (C: The unintended pregnancy rate among women in their forties rivals that of adolescents.) (E: A 1-year absence of spontaneous menses can't be judged while on the pill.) Source: Ch 0407, Transition to menopause"
+  },
+  {
+   "q": "A 52-year-old woman whose last menstrual period was 18 months ago has severe hot flashes and night sweats that impair her sleep despite lowering the thermostat and dressing in layers. She has an intact uterus and a low risk of breast cancer and cardiovascular disease. What is the most appropriate treatment?",
+   "options": [
+    "Oral estradiol alone",
+    "Estrogen plus a progestogen",
+    "Fezolinetant",
+    "Low-dose vaginal estrogen alone",
+    "Raloxifene"
+   ],
+   "answer": 1,
+   "explain": "She is <60, within 10 years of menopause and low risk, so HT is recommended (Table 407-2). With an intact uterus, estrogen plus a progestogen is recommended. (A: Estrogen alone is for women with a hysterectomy. Unopposed estrogen raises endometrial cancer risk.) (C: Fezolinetant is less effective than HT. It suits women who have contraindications to HT or are opposed to it.) (D: Vaginal estrogen is for genitourinary syndrome without vasomotor symptoms.) (E: Raloxifene is listed as an osteoporosis option, not a vasomotor therapy.) Source: Ch 0407, Approach to the patient: postmenopausal HT"
+  },
+  {
+   "q": "A 55-year-old woman treated for breast cancer 4 years ago has frequent hot flashes that impair her daytime functioning. Lifestyle measures have not helped. What is the most appropriate pharmacologic therapy?",
+   "options": [
+    "Transdermal 17β-estradiol patch",
+    "Conjugated estrogens/bazedoxifene",
+    "Low-dose vaginal estrogen",
+    "Clonidine",
+    "Paroxetine mesylate"
+   ],
+   "answer": 4,
+   "explain": "Breast cancer is an absolute contraindication to HT. Paroxetine mesylate is one of only two nonhormonal drugs FDA-approved for vasomotor symptoms. (A: Breast cancer contraindicates systemic HT.) (B: Contraindications to CEE/bazedoxifene are similar to those for systemic HT.) (C: Breast cancer contraindicates low-dose vaginal estrogen, which in any case targets genitourinary symptoms.) (D: Evidence for clonidine is inconsistent.) Source: Ch 0407, Symptoms of menopause; Approach to the patient"
+  },
+  {
+   "q": "A 53-year-old woman with an intact uterus wants hormone therapy for severe vasomotor symptoms. She has hypertriglyceridemia, with a fasting triglyceride level of 450 mg/dL, and no other contraindications. What is the most appropriate regimen?",
+   "options": [
+    "Oral conjugated equine estrogens plus medroxyprogesterone acetate",
+    "Oral 17β-estradiol alone",
+    "Transdermal estradiol plus a progestogen",
+    "Low-dose vaginal estrogen",
+    "No hormone therapy: hypertriglyceridemia is an absolute contraindication"
+   ],
+   "answer": 2,
+   "explain": "Hypertriglyceridemia >400 mg/dL is a relative contraindication. Transdermal estrogen may be an option because it has less adverse effect on triglycerides. With a uterus, she needs a progestogen. (A: Oral estrogen raises triglycerides.) (B: Oral, and unopposed with an intact uterus.) (D: Vaginal estrogen is for genitourinary symptoms, not vasomotor symptoms.) (E: It is a relative contraindication, not an absolute one.) Source: Ch 0407, Approach to the patient: postmenopausal HT"
+  },
+  {
+   "q": "A 62-year-old woman asks about the Women's Health Initiative. Which outcome was reduced in BOTH the estrogen-progestin and the estrogen-alone arms?",
+   "options": [
+    "Hip fracture",
+    "Stroke",
+    "Coronary heart disease",
+    "Dementia in women aged 65 and older",
+    "Breast cancer"
+   ],
+   "answer": 0,
+   "explain": "Both WHI arms showed a 33% reduction in hip fracture. (B: Stroke rose about 35% in both arms.) (C: CHD rose 18% (n.s.) with E+P and was unchanged with estrogen alone.) (D: Dementia risk rose (↑101% with E+P).) (E: Breast cancer rose 24% with E+P.) Source: Ch 0407, Table 407-1"
+  },
+  {
+   "q": "A 51-year-old woman who had a hysterectomy is deciding between regimens and asks about breast cancer risk. Which statement best reflects the Women's Health Initiative findings?",
+   "options": [
+    "Both regimens raised breast cancer risk to a similar degree",
+    "Estrogen alone raised breast cancer risk more than estrogen-progestin",
+    "Neither regimen affected breast cancer risk",
+    "Estrogen-progestin raised breast cancer risk, whereas estrogen alone did not",
+    "Estrogen-progestin lowered breast cancer risk"
+   ],
+   "answer": 3,
+   "explain": "In the WHI, E+P for 5.6 years raised breast cancer risk 24%. Estrogen alone for 7.1 years did not increase it, with a trend toward reduction. (A: Combined regimens raise risk more than estrogen alone.) (B: The reverse is true.) (C: E+P clearly raised risk.) (E: E+P raised risk, and the excess persisted after stopping.) Source: Ch 0407, Breast cancer (with estrogen-progestin)"
+  },
+  {
+   "q": "A 58-year-old woman taking oral estrogen-progestin for vasomotor symptoms is admitted with an acute myocardial infarction. What should be done with her hormone therapy?",
+   "options": [
+    "Switch to transdermal estradiol",
+    "Discontinue it immediately",
+    "Continue it for cardioprotection",
+    "Switch to estrogen alone",
+    "Halve the dose and reassess in 6–12 months"
+   ],
+   "answer": 1,
+   "explain": "A woman who has an acute coronary event or stroke while on HT should discontinue it immediately. (A: Transdermal estrogen is an option for some relative contraindications, not after an acute coronary event.) (C: Randomized trials show no secondary-prevention benefit; HERS showed a 50% early increase in coronary events.) (D: Estrogen alone gave no cardiovascular protection and raised stroke risk.) (E: The guidance is immediate discontinuation.) Source: Ch 0407, Approach to the patient: postmenopausal HT"
+  },
+  {
+   "q": "In the estrogen-alone arm of the Women's Health Initiative, which group had about a 40% reduction in coronary heart disease risk?",
+   "options": [
+    "Women aged 70–79",
+    "Women aged 60–69",
+    "Women aged 50–59",
+    "Women with the metabolic syndrome",
+    "Women ≥20 years past menopause"
+   ],
+   "answer": 2,
+   "explain": "Estrogen alone was associated with a 40% CHD risk reduction at age 50–59, consistent with the timing hypothesis. (A: Women aged 70–79 had a 9% increase.) (B: Women aged 60–69 had only a 5% reduction.) (D: HT more than doubled CHD risk in women with the metabolic syndrome.) (E: In the E+P arm, CHD risk was significantly elevated in women ≥20 years past menopause.) Source: Ch 0407, Coronary heart disease/stroke"
+  },
+  {
+   "q": "A 54-year-old postmenopausal woman has vaginal dryness and pain with intercourse. She has no hot flashes or night sweats, and no history of cancer or unexplained bleeding. What is the most appropriate treatment?",
+   "options": [
+    "Low-dose vaginal estrogen",
+    "Systemic oral estrogen plus progestogen",
+    "Fezolinetant",
+    "Gabapentin",
+    "Oxybutynin"
+   ],
+   "answer": 0,
+   "explain": "For genitourinary syndrome of menopause, low-dose vaginal estrogen is as effective as oral or transdermal estrogen. Systemic HT is reserved for vasomotor symptoms. (B: Systemic HT's primary indication is moderate-to-severe vasomotor symptoms.) (C: Fezolinetant is a vasomotor-symptom therapy.) (D: Gabapentin is a vasomotor-symptom therapy.) (E: Oxybutynin is listed as a vasomotor-symptom therapy.) Source: Ch 0407, Approach to the patient (genitourinary symptoms)"
+  },
+  {
+   "q": "A 56-year-old woman with an intact uterus has taken oral estrogen without a progestogen for 4 years. Which complication does her regimen place her at risk of, that adding a progestogen would prevent?",
+   "options": [
+    "Ovarian cancer",
+    "Breast cancer",
+    "Colorectal cancer",
+    "Atypical endometrial hyperplasia and endometrial cancer",
+    "Lung cancer mortality"
+   ],
+   "answer": 3,
+   "explain": "Unopposed estrogen tripled endometrial cancer risk at 1–5 years. In PEPI, 24% developed atypical hyperplasia within 3 years. A progestogen eliminates this risk. (A: The probable ovarian cancer increase was in the E+P arm, and a progestogen doesn't prevent it.) (B: Estrogen alone did not raise breast cancer risk in the WHI; adding a progestin increases it.) (C: Colorectal cancer was not increased overall with estrogen alone.) (E: Increased lung cancer mortality was associated with E+P.) Source: Ch 0407, Endometrial cancer (with estrogen alone)"
+  },
+  {
+   "q": "A 52-year-old woman with disabling hot flashes is considering systemic hormone therapy. Which item in her history is a contraindication?",
+   "options": [
+    "Osteopenia on bone densitometry",
+    "A transient ischemic attack 2 years ago",
+    "A mother with a nontraumatic hip fracture",
+    "Prior hysterectomy",
+    "Body weight of 120 lb"
+   ],
+   "answer": 1,
+   "explain": "A history of stroke or TIA contraindicates HT. (A: Osteopenia is an osteoporosis risk factor that makes long-term HT more reasonable.) (C: A family history of nontraumatic fracture likewise favors HT.) (D: After hysterectomy, estrogen alone is used.) (E: Weight <125 lb is an osteoporosis risk factor, not a contraindication.) Source: Ch 0407, Table 407-2; Approach to the patient"
+  },
+  {
+   "q": "A 66-year-old woman whose menopause occurred at age 50 has severe hot flashes and a moderate risk of cardiovascular disease. Her uterus is intact. What is the most appropriate management?",
+   "options": [
+    "Start oral estrogen-progestin, since symptom relief outweighs risk at any age",
+    "Start hormone therapy for its cardioprotective benefit",
+    "Low-dose vaginal estrogen to control the hot flashes",
+    "Transdermal estrogen alone",
+    "Avoid systemic hormone therapy; offer a nonhormonal agent such as fezolinetant"
+   ],
+   "answer": 4,
+   "explain": "She is ≥60, >10 years past menopause and at moderate CV risk, so Table 407-2 says avoid HT. Nonhormonal agents such as fezolinetant may help women with contraindications to HT. (A: Absolute risks are greater in older women. The \"recommend\" category requires age <60 and menopause within 10 years.) (B: Primary prevention of heart disease is not an expected benefit of HT.) (C: Vaginal estrogen is for genitourinary symptoms, not hot flashes.) (D: Unopposed estrogen with an intact uterus raises endometrial cancer risk, and it is still systemic HT.) Source: Ch 0407, Table 407-2"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0408-infertility-and-contraception",
+ "name": "Infertility and Contraception (Harrison Ch 408)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 408: Infertility and Contraception.",
+ "chapter": "Endocrinology",
+ "flashcards": [
+  {
+   "front": "Definition of infertility?",
+   "back": "Inability to achieve pregnancy over 12 months of unprotected intercourse"
+  },
+  {
+   "front": "Cumulative pregnancy rates at 12 and 24 months of trying?",
+   "back": "~85% by 12 months; 95% by 24 months"
+  },
+  {
+   "front": "When to begin infertility evaluation by female partner's age?",
+   "back": "≤35: after 12 months; >35: after 6 months; >40: immediately (earlier for any risk factors)"
+  },
+  {
+   "front": "Share of infertile couples with female, male, and combined factors?",
+   "back": "Female 30–40%; male 40–50%; both 20–30%; unexplained up to 30% — so evaluate both partners fully"
+  },
+  {
+   "front": "Main reason female fertility falls after 35?",
+   "back": "Chromosomal abnormalities in the oocyte during meiosis (no similar decline in men <50)"
+  },
+  {
+   "front": "Main categories of female infertility?",
+   "back": "Tubal (PID, endometriosis, prior surgery), uterine (fibroids, malformations, scarring), ovulatory (PCOS, diminished reserve, POI), endocrine (hypothyroidism, hyperprolactinemia)"
+  },
+  {
+   "front": "Which cycle lengths are typically ovulatory?",
+   "back": "Regular cycles of 25–35 days"
+  },
+  {
+   "front": "How to confirm ovulation?",
+   "back": "Urinary LH strips or serum progesterone 7 days after ovulation (basal body temperature less reliable)"
+  },
+  {
+   "front": "Why can't basal body temperature be used to time intercourse?",
+   "back": "The temperature rise occurs AFTER ovulation"
+  },
+  {
+   "front": "Hysterosalpingogram: timing and predictive values?",
+   "back": "Follicular phase; high negative but low positive predictive value for tubal patency"
+  },
+  {
+   "front": "Best test for intrauterine polyps/scarring?",
+   "back": "Saline infusion sonogram (more accurate than HSG)"
+  },
+  {
+   "front": "Ovarian reserve tests?",
+   "back": "Day 2–3 FSH and estradiol, AMH, antral follicle count (with female age) — they do NOT predict pregnancy/live birth"
+  },
+  {
+   "front": "Labs in a woman with irregular menses being evaluated for infertility?",
+   "back": "TSH, prolactin, total and free testosterone"
+  },
+  {
+   "front": "Semen analysis: abstinence interval and WHO oligoasthenozoospermia thresholds?",
+   "back": "2–7 days abstinence; count <15 million/mL, motility <40%, normal morphology <4%"
+  },
+  {
+   "front": "Next step after abnormal semen parameters?",
+   "back": "Physical exam + endocrine evaluation: FSH, LH, prolactin, TSH"
+  },
+  {
+   "front": "Azoospermia or severe oligospermia (<5 million/mL): which added tests?",
+   "back": "Genetic evaluation: karyotype and Y-chromosome microdeletion"
+  },
+  {
+   "front": "Tests NOT part of initial infertility workup?",
+   "back": "Diagnostic laparoscopy, postcoital test, endometrial biopsy, thrombophilia/immunologic tests, karyotype (and routine sperm antibodies/scrotal US in men)"
+  },
+  {
+   "front": "Fertile window and advised intercourse frequency?",
+   "back": "~5–6 days before ovulation; intercourse every 1–2 days in that window (LH kit: day of surge and the next day)"
+  },
+  {
+   "front": "Preconception caffeine advice?",
+   "back": "Limit to ≤2 cups/day while trying and during pregnancy"
+  },
+  {
+   "front": "Effects of smoking on fertility?",
+   "back": "Damages oocyte DNA; ↑ miscarriage and ectopic; menopause 1–4 years earlier; abruption and IUGR in pregnancy — cessation can reverse the fecundity effect"
+  },
+  {
+   "front": "Best treatment for tubal factor infertility?",
+   "back": "IVF (bypasses the tubes; highest success)"
+  },
+  {
+   "front": "Hydrosalpinx before IVF?",
+   "back": "Salpingectomy — improves IVF pregnancy rates by preventing tubal fluid efflux into the uterus; tubal repair not advised"
+  },
+  {
+   "front": "First step before ovulation induction in anovulation?",
+   "back": "Treat hypothyroidism and hyperprolactinemia first; lifestyle/weight change"
+  },
+  {
+   "front": "First-line ovulation induction for PCOS?",
+   "back": "Letrozole, followed by clomiphene (60–80% respond); metformin is second-line add-on, esp. in obesity"
+  },
+  {
+   "front": "Treatment of hypothalamic amenorrhea for fertility?",
+   "back": "Weight gain and less exercise; if no response, low-dose injectable gonadotropins"
+  },
+  {
+   "front": "Option for premature ovarian insufficiency or diminished reserve?",
+   "back": "Donor oocytes (IVF with partner's sperm, embryo into patient's uterus)"
+  },
+  {
+   "front": "Mild–moderate male factor infertility: first line?",
+   "back": "IUI alone or with ovulation induction"
+  },
+  {
+   "front": "Severe male factor (count <5 million/mL or motility <20%)?",
+   "back": "IVF with ICSI"
+  },
+  {
+   "front": "Congenital bilateral absence of the vas deferens: what before IVF-ICSI?",
+   "back": "CFTR mutation testing and genetic counseling"
+  },
+  {
+   "front": "Male hypogonadotropic hypogonadism (e.g., Kallmann's) wanting fertility?",
+   "back": "Gonadotropins to initiate spermatogenesis, then IUI or IVF; avoid exogenous androgens"
+  },
+  {
+   "front": "When is varicocele repair recommended?",
+   "back": "Moderate–large varicocele with abnormal semen parameters, or symptomatic (improvement takes months)"
+  },
+  {
+   "front": "First-line approach to unexplained infertility?",
+   "back": "Oral ovarian stimulation + IUI for 3–6 months, then IVF"
+  },
+  {
+   "front": "Highest risk of IVF, and how to reduce OHSS?",
+   "back": "Multiple pregnancy; OHSS reduced by monitoring and using a GnRH trigger instead of hCG"
+  },
+  {
+   "front": "Fibroids that impair fertility and their management?",
+   "back": "Submucosal or cavity-distorting intramural; hysteroscopic removal (also polyps, adhesions) may improve pregnancy rates"
+  },
+  {
+   "front": "Endometriosis-related infertility: what helps?",
+   "back": "Surgery for stage 3–4 lesions/endometriomas may help; stage 1–2 surgery and prolonged suppression do not; first line is oral ovulation induction + IUI"
+  },
+  {
+   "front": "Main cause of unintended pregnancy?",
+   "back": "Nonuse or inconsistent use of contraception rather than method failure"
+  },
+  {
+   "front": "USMEC category 4 conditions for combined hormonal contraception (key)?",
+   "back": "Smoker ≥35 with ≥15 cigs/day, IHD, acute/prior high-risk DVT, stroke, thrombogenic mutation, BP ≥160/100, SLE with +/unknown aPL, cirrhosis/liver tumors, <21 days postpartum, breast cancer, diabetic end-organ disease, migraine with aura"
+  },
+  {
+   "front": "Drugs that are USMEC category 3 with combined contraceptives?",
+   "back": "Anticonvulsants (phenytoin, carbamazepine, barbiturates, primidone, topiramate, oxcarbazepine), rifampin/rifabutin, HIV antiretrovirals"
+  },
+  {
+   "front": "USMEC category for obesity alone?",
+   "back": "Category 2 — benefits outweigh theoretical risk"
+  },
+  {
+   "front": "Vasectomy: when is it effective?",
+   "back": "Not immediately — use backup contraception for at least 3 months"
+  },
+  {
+   "front": "Mechanism of combined hormonal contraceptives?",
+   "back": "Estrogen ↓FSH (no dominant follicle); progestin ↓LH (no ovulation), alters endometrium, thickens cervical mucus, impairs tubal motility"
+  },
+  {
+   "front": "Cancer-risk benefit of combined hormonal contraceptives?",
+   "back": "Endometrial cancer ↓50%, ovarian cancer ↓40%"
+  },
+  {
+   "front": "Contraceptive patch limitations?",
+   "back": "Lower efficacy in women >90 kg; skin reactions; estrogen exposure like a 40-μg ethinyl estradiol pill"
+  },
+  {
+   "front": "Contraindications to estrogen-containing contraception due to VTE risk?",
+   "back": "Immediate postpartum, smokers >35, hereditary thrombophilia or prior DVT (routine thrombophilia screening not recommended)"
+  },
+  {
+   "front": "Who should get progestin-only contraception?",
+   "back": "Women with estrogen contraindications: migraine with aura, DVT, stroke, breast-feeding"
+  },
+  {
+   "front": "Depot medroxyprogesterone: dosing interval and key drawbacks?",
+   "back": "Every 3 months; weight gain, irregular bleeding/amenorrhea, mood change, slow return of fertility (6–9 months)"
+  },
+  {
+   "front": "Most effective reversible contraception, good for adolescents/nulliparous?",
+   "back": "LARC — IUDs and the etonogestrel implant (failure 0.05/100; up to 5 years)"
+  },
+  {
+   "front": "Copper IUD: duration and main drawback?",
+   "back": "Up to 12 years; heavier bleeding and dysmenorrhea → more discontinuation than levonorgestrel IUD"
+  },
+  {
+   "front": "Lactational amenorrhea method requirements?",
+   "back": "First 6 months postpartum, exclusive breast-feeding, no return of menses"
+  },
+  {
+   "front": "Most effective emergency contraception?",
+   "back": "Copper IUD within 5 days (preferred in obese women); ulipristal (30 mg single dose ≤5 days) is the most effective oral option; don't delay for pregnancy test"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 38-year-old woman and her 39-year-old husband have had regular unprotected intercourse for 7 months without conceiving. Her cycles are regular every 28 days and neither partner has known medical problems. What is the most appropriate next step?",
+   "options": [
+    "Begin a complete infertility evaluation of both partners now",
+    "Reassure them and re-evaluate after 12 months of trying",
+    "Evaluate the female partner only, since the man has no risk factors",
+    "Start empiric clomiphene citrate before any testing",
+    "Schedule diagnostic laparoscopy"
+   ],
+   "answer": 0,
+   "explain": "If the female partner is older than 35, evaluation is recommended after 6 months of trying. Both partners should be fully evaluated, because male factors are present in 40–50% of couples. (B: Waiting 12 months applies to women aged 35 or younger.) (C: Male factors are common, so a complete workup of both partners is recommended in all couples.) (D: The complete diagnostic evaluation should be done before treatment, since multiple causes may coexist.) (E: Diagnostic laparoscopy is not part of the initial infertility workup.) Source: Ch 0408, Fertility Evaluation"
+  },
+  {
+   "q": "A 33-year-old man is evaluated for infertility. Two semen analyses, each collected after 3 days of abstinence, show no sperm. Both vasa deferentia are palpable. Which additional testing is recommended?",
+   "options": [
+    "Antisperm antibody testing",
+    "Karyotype and Y-chromosome microdeletion analysis",
+    "Routine scrotal ultrasound",
+    "DNA sperm fragmentation assay",
+    "Thrombophilia panel"
+   ],
+   "answer": 1,
+   "explain": "Men with azoospermia or severe oligospermia (<5 million/mL) should have a karyotype and Y-chromosome microdeletion testing. (A: Sperm antibody testing should not be routinely performed in infertile men.) (C: Scrotal ultrasound should not be routinely performed in infertile men.) (D: A DNA fragmentation assay is not part of the initial evaluation; it may be indicated with recurrent pregnancy loss.) (E: Thrombophilia testing is not indicated in the initial infertility workup.) Source: Ch 0408, Fertility Evaluation — Semen Analysis"
+  },
+  {
+   "q": "A 27-year-old woman with polycystic ovary syndrome has cycles every 2–4 months and wants to conceive. TSH and prolactin are normal, her partner's semen analysis is normal, and an HSG shows patent tubes. Which is the first-line treatment?",
+   "options": [
+    "In vitro fertilization",
+    "Metformin as monotherapy",
+    "Letrozole",
+    "Low-dose injectable gonadotropins",
+    "Donor oocytes"
+   ],
+   "answer": 2,
+   "explain": "First-line treatment for anovulatory infertility, most often due to PCOS, is letrozole followed by clomiphene citrate. Of women with PCOS, 60–80% respond. (A: IVF is not first-line for anovulation that responds to oral agents.) (B: Metformin is a second-line agent added to the oral ovulation-induction drugs, not used alone.) (D: Low-dose gonadotropins are used in hypothalamic amenorrhea that does not respond to behavioral change.) (E: Donor oocytes are offered for diminished ovarian reserve or premature ovarian insufficiency.) Source: Ch 0408, Ovulatory Dysfunction"
+  },
+  {
+   "q": "A 31-year-old woman with a history of pelvic inflammatory disease has tubal factor infertility. Imaging shows bilateral hydrosalpinges and the couple plans in vitro fertilization. What should be done before embryo transfer to improve the chance of pregnancy?",
+   "options": [
+    "Microsurgical tubal reconstruction",
+    "Radiographically guided tubal cannulation",
+    "A repeat hysterosalpingogram with oil-based contrast",
+    "Salpingectomy of the hydrosalpinges",
+    "Three cycles of ovulation induction with intrauterine insemination"
+   ],
+   "answer": 3,
+   "explain": "Removing hydrosalpinges by salpingectomy improves pregnancy rates in later IVF because it prevents tubal fluid flowing into the uterine cavity. (A: Tubal repair is not recommended with infection or hydrosalpinx, because success is low and ectopic risk is higher.) (B: Guided tubal cannulation is attempted for proximal tubal blockage seen on HSG.) (C: Oil-based HSG may raise pregnancy rates by flushing mucus plugs, but it does not address hydrosalpinx before IVF.) (E: IVF, not IUI, offers the highest success for tubal factor infertility.) Source: Ch 0408, Tubal Factor Infertility"
+  },
+  {
+   "q": "The male partner of an infertile couple has a sperm count of 3 million/mL on two semen analyses. His partner is 30 years old, has regular ovulatory cycles and patent tubes. Which treatment is recommended?",
+   "options": [
+    "Intrauterine insemination alone",
+    "Clomiphene for the female partner with timed intercourse",
+    "Testosterone therapy for the male partner",
+    "Expectant management for another 12 months",
+    "In vitro fertilization with intracytoplasmic sperm injection"
+   ],
+   "answer": 4,
+   "explain": "Severe male factor infertility (count <5 million/mL or motility <20%) is treated with IVF with ICSI. (A: IUI is first-line for mild to moderate male factor infertility.) (B: The female partner ovulates normally; ovulation induction does not address severe male factor.) (C: Avoiding exogenous androgens is a strategy for male factor infertility, not a treatment.) (D: Male factor infertility calls for timely evaluation and treatment.) Source: Ch 0408, Male Infertility"
+  },
+  {
+   "q": "A 37-year-old woman who smokes 20 cigarettes per day requests reliable contraception. She has no other medical problems. Which method is most appropriate?",
+   "options": [
+    "Levonorgestrel intrauterine device",
+    "Combined oral contraceptive pill",
+    "Combined contraceptive transdermal patch",
+    "Combined contraceptive vaginal ring",
+    "Combined oral contraceptive with <35 μg ethinyl estradiol"
+   ],
+   "answer": 0,
+   "explain": "Estrogen-containing contraceptives are contraindicated in smokers over 35, and smoking ≥15 cigarettes a day at age ≥35 is USMEC category 4. A progestin-only method such as the levonorgestrel IUD is appropriate; it has a failure rate of 0.1 per 100 women-years. (B: Combined pills contain estrogen and are contraindicated here.) (C: The patch delivers estrogen; the link between DVT risk and the transdermal route is weak, so it is no safer.) (D: The vaginal ring is a combined estrogen–progestin method.) (E: DVT risk is only weakly associated with estrogen dose (<35 μg); a lower dose does not remove the contraindication.) Source: Ch 0408, Hormonal Contraceptives; Table 408-2"
+  },
+  {
+   "q": "A 24-year-old woman with a BMI of 38 kg/m² presents 2 days after unprotected intercourse and requests the most effective emergency contraception. Which option is best?",
+   "options": [
+    "Single-dose levonorgestrel",
+    "Copper intrauterine device",
+    "Ulipristal acetate",
+    "Combined hormonal pills",
+    "A pregnancy test and pelvic examination before choosing any method"
+   ],
+   "answer": 1,
+   "explain": "The copper IUD is the most effective emergency contraceptive if inserted within 5 days. It can be offered to obese women, in whom hormonal methods may be less effective. (A: Levonorgestrel is less effective than ulipristal, and hormonal methods may be less effective in obesity.) (C: Ulipristal is the most effective hormonal option but less effective than the copper IUD.) (D: Combined pills have more side effects than levonorgestrel, and all hormonal EC has a 1–3% failure rate.) (E: Emergency contraception should not be delayed to obtain a pregnancy test or examination.) Source: Ch 0408, Emergency Contraception"
+  },
+  {
+   "q": "A 26-year-old woman with migraine with aura requests the contraceptive vaginal ring. What is the most appropriate response?",
+   "options": [
+    "Prescribe the ring and check blood pressure at follow-up",
+    "Prescribe the transdermal patch instead, because the route lowers the risk",
+    "Recommend a progestin-only or nonhormonal method instead",
+    "Screen for hereditary thrombophilia and prescribe the ring if negative",
+    "Prescribe a low-estrogen combined pill instead"
+   ],
+   "answer": 2,
+   "explain": "Migraine with aura is USMEC category 4 for combined hormonal methods. Progestin-only methods are an option for women who cannot take estrogen, for example because of migraine with aura. (A: The ring is a combined estrogen–progestin method; BP checks do not remove the contraindication.) (B: The patch also contains estrogen.) (D: Routine thrombophilia screening is not recommended, and a negative screen would not remove the contraindication.) (E: A lower estrogen dose is still an estrogen-containing method.) Source: Ch 0408, Progestin-Only Hormonal Contraception; Table 408-2"
+  },
+  {
+   "q": "A 41-year-old man underwent an uncomplicated vasectomy 3 weeks ago. He asks whether he and his partner can stop using condoms. What is the correct advice?",
+   "options": [
+    "Yes; vasectomy is effective immediately",
+    "Yes, after one more week",
+    "Only after his partner starts a combined oral contraceptive",
+    "No; use other contraception for at least 3 months after the procedure",
+    "No; vasectomy is ineffective until 12 months have passed"
+   ],
+   "answer": 3,
+   "explain": "Vasectomy is not immediately effective. Patients should use other contraception for at least 3 months after the procedure. (A: Vasectomy is not immediately effective.) (B: One more week is far short of the minimum 3 months.) (C: Any other reliable method is acceptable during the interval; a combined pill is not required.) (E: The source gives a minimum of 3 months, not 12.) Source: Ch 0408, Permanent Contraception"
+  },
+  {
+   "q": "A 22-year-old woman starting a combined oral contraceptive asks about its long-term effects. Which statement is accurate counseling?",
+   "options": [
+    "It reduces the risk of endometrial and ovarian cancer",
+    "It causes significant weight gain in most users",
+    "It requires screening for familial thrombophilia before the first prescription",
+    "Its contraceptive efficacy depends mainly on the estrogen dose chosen",
+    "Blood pressure does not need to be rechecked after starting it"
+   ],
+   "answer": 0,
+   "explain": "Hormonal contraceptives reduce the risk of endometrial cancer by 50% and ovarian cancer by 40%. (B: Large studies and meta-analyses show no significant weight gain.) (C: Routine screening for familial thrombotic disorders is not recommended before prescribing.) (D: Contraceptive efficacy is similar with varying doses of estrogen and progestin.) (E: BP may rise mildly, so it should be checked at follow-up visits.) Source: Ch 0408, Combined Estrogen- and Progestin-Containing Contraceptives"
+  },
+  {
+   "q": "A 29-year-old woman stopped depot medroxyprogesterone acetate injections 4 months ago to conceive. She has not yet had a period and a pregnancy test is negative. What is the most appropriate counseling?",
+   "options": [
+    "Begin an infertility evaluation now, because ovulation should return within 1 month",
+    "Return of ovulation and fertility is commonly slow, taking 6–9 months after discontinuation",
+    "Start letrozole to induce ovulation immediately",
+    "Measure AMH because premature ovarian insufficiency is likely",
+    "Refer for in vitro fertilization"
+   ],
+   "answer": 1,
+   "explain": "Depot medroxyprogesterone is followed by a slow return to ovulation and fertility, taking 6–9 months after discontinuation. (A: She has tried for only 4 months, and delayed return of ovulation is expected after depot injections.) (C: Ovulation induction is premature, since delayed return of ovulation is expected.) (D: Delayed return of fertility is a known effect of depot medroxyprogesterone; nothing suggests ovarian insufficiency.) (E: Nothing here indicates IVF.) Source: Ch 0408, Progestin-Only Hormonal Contraception"
+  },
+  {
+   "q": "A 30-year-old woman and her partner have tried to conceive for 14 months. Her cycles are regular with confirmed ovulation. HSG shows patent tubes, ovarian reserve testing is normal, and the semen analysis is normal. What is the most appropriate next step?",
+   "options": [
+    "Diagnostic laparoscopy",
+    "Endometrial biopsy",
+    "Oral ovarian stimulation with intrauterine insemination for 3–6 months",
+    "Thrombophilia and immunologic testing",
+    "Intracytoplasmic sperm injection"
+   ],
+   "answer": 2,
+   "explain": "In unexplained infertility, oral ovarian stimulation combined with IUI timed to ovulation is appropriate. It is limited to 3–6 months, because of modest success, before IVF is recommended. (A: Diagnostic laparoscopy is not part of the infertility workup.) (B: Endometrial biopsy is not indicated in the infertility workup.) (D: Thrombophilia and immunologic testing are not indicated.) (E: ICSI is for severe male factor infertility; her partner's semen is normal.) Source: Ch 0408, Unexplained Infertility"
+  },
+  {
+   "q": "A 32-year-old man has azoospermia. On examination the vasa deferentia cannot be palpated bilaterally, and his hormone levels are normal. Sperm aspiration followed by IVF with ICSI is planned. What should precede treatment?",
+   "options": [
+    "Testosterone therapy",
+    "Routine scrotal ultrasound",
+    "Varicocele repair",
+    "CFTR mutation testing and genetic counseling",
+    "Gonadotropin therapy to initiate spermatogenesis"
+   ],
+   "answer": 3,
+   "explain": "In men with congenital bilateral absence of the vas deferens, CFTR testing and genetic counseling are indicated before IVF with ICSI. (A: Exogenous androgens should be avoided in male infertility.) (B: Scrotal ultrasound should not be routinely performed in infertile men.) (C: Varicocele repair is for a moderate to large varicocele with abnormal semen parameters or symptoms; none is described.) (E: Gonadotropins are for hypogonadotropic hypogonadism; his hormone levels are normal.) Source: Ch 0408, Male Infertility"
+  },
+  {
+   "q": "A 29-year-old woman has menstrual cycles every 40–70 days and has not conceived after 12 months of trying. Her partner's semen analysis is normal. Which serum tests should be ordered to look for other causes of anovulation?",
+   "options": [
+    "Thrombophilia panel",
+    "Karyotype",
+    "Immunologic (antiphospholipid) testing",
+    "Postcoital test",
+    "TSH, prolactin, and total and free testosterone"
+   ],
+   "answer": 4,
+   "explain": "In women with irregular menses, serum TSH, prolactin and androgens (total and free testosterone) should be measured to identify other causes of anovulation. (A: Thrombophilia testing is not part of the initial infertility workup.) (B: Karyotype is not part of the initial workup.) (C: Immunologic testing is not part of the initial workup.) (D: The postcoital test is not part of the initial workup.) Source: Ch 0408, Fertility Evaluation — Endocrine Tests"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0414-evaluation-and-management-of-obesity",
+ "name": "Evaluation and Management of Obesity (Harrison Ch 414)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 414: Evaluation and Management of Obesity.",
+ "chapter": "Endocrinology",
+ "flashcards": [
+  {
+   "front": "BMI cutoffs for overweight and obesity classes I–III?",
+   "back": "Overweight 25.0–29.9; class I 30.0–34.9; class II 35.0–39.9; class III (extreme) ≥40 kg/m²"
+  },
+  {
+   "front": "Why lower BMI thresholds for Asia-Pacific populations?",
+   "back": "Glucose and lipid abnormalities appear at lower body weights"
+  },
+  {
+   "front": "Key limitation of BMI?",
+   "back": "Measures size only — not body composition, fat distribution, health or quality of life (still useful for screening)"
+  },
+  {
+   "front": "What does waist circumference estimate and where is it measured?",
+   "back": "Visceral adipose tissue; horizontal plane above the iliac crest, in patients with BMI ≤35"
+  },
+  {
+   "front": "Waist circumference cutpoints for Europeans?",
+   "back": "Men >94 cm (>37 in); women >80 cm (>31.5 in)"
+  },
+  {
+   "front": "Waist cutpoints for South Asian and Chinese men?",
+   "back": "Men >90 cm (>35 in); women >80 cm"
+  },
+  {
+   "front": "Labs for every patient with obesity?",
+   "back": "Fasting lipid profile, chemistry panel, glycated hemoglobin, plus blood pressure"
+  },
+  {
+   "front": "Secondary causes of obesity to consider?",
+   "back": "PCOS, hypothyroidism, Cushing's syndrome, hypothalamic disease, drug-induced weight gain"
+  },
+  {
+   "front": "Diabetes drugs that cause weight gain?",
+   "back": "Insulin, sulfonylureas, thiazolidinediones"
+  },
+  {
+   "front": "Psychiatric and neurologic drugs that cause weight gain?",
+   "back": "Antipsychotics (clozapine, olanzapine, risperidone), lithium, TCAs, MAOIs, paroxetine, mirtazapine, valproate, gabapentin, carbamazepine"
+  },
+  {
+   "front": "NSAIDs and calcium channel blockers in weight gain?",
+   "back": "May cause peripheral edema but do NOT increase body fat"
+  },
+  {
+   "front": "Neurologic complications of obesity?",
+   "back": "Stroke, idiopathic intracranial hypertension, meralgia paresthetica, dementia"
+  },
+  {
+   "front": "Skin findings associated with obesity?",
+   "back": "Acanthosis nigricans, acrochordons, hidradenitis suppurativa, intertrigo/carbuncles, striae, stasis pigmentation, lymphedema, cellulitis"
+  },
+  {
+   "front": "AACE obesity stages 0, 1, 2?",
+   "back": "0: BMI-defined, no complications; 1: ≥1 mild–moderate complication; 2: ≥1 severe complication"
+  },
+  {
+   "front": "Examples of AACE stage 2 (severe) complications?",
+   "back": "Prediabetes, metabolic syndrome, type 2 diabetes, NASH, hypertension, OSA with symptoms or AHI >30, severe osteoarthritis"
+  },
+  {
+   "front": "Edmonton Obesity Staging System — what is distinctive?",
+   "back": "Stages 0–4 by medical, functional and psychological domains, independent of BMI"
+  },
+  {
+   "front": "Preferred terms when discussing weight with patients?",
+   "back": "Neutral: weight, excess weight, BMI, unhealthy weight (avoid 'obesity', 'morbid obesity', 'fatness')"
+  },
+  {
+   "front": "How to assess readiness to change?",
+   "back": "Balance of motivation vs resistance; 'anchoring' — rate importance and confidence 0–10"
+  },
+  {
+   "front": "Realistic initial weight-loss goal?",
+   "back": "8–10% over 6 months"
+  },
+  {
+   "front": "First step in obesity treatment?",
+   "back": "Always lifestyle management (diet, physical activity, behavior modification)"
+  },
+  {
+   "front": "Weight loss from lifestyle management vs usual care?",
+   "back": "Modest — typically 3–5 kg"
+  },
+  {
+   "front": "Recommended calorie prescription for weight loss?",
+   "back": "Deficit of 500–750 kcal/d, or 1200–1500 kcal/d (women) / 1500–1800 kcal/d (men); ~1–2 lb/week"
+  },
+  {
+   "front": "What determines weight loss across diet types?",
+   "back": "Total calorie reduction and adherence — not the macronutrient composition"
+  },
+  {
+   "front": "Low-energy-dense foods and why they help?",
+   "back": "Soups, fruits, vegetables, oatmeal, lean meats; people eat a constant volume, so hunger is controlled with fewer calories"
+  },
+  {
+   "front": "Indications for a very-low-calorie diet (≤800 kcal)?",
+   "back": "Motivated, moderate–severe obesity, failed conservative therapy, plus a condition improved by rapid loss (uncontrolled T2DM, hypertriglyceridemia, OSA, symptomatic edema)"
+  },
+  {
+   "front": "DiRECT trial result?",
+   "back": "Low-energy formula diet (825–853 kcal/d) → almost half of T2DM patients in remission off all drugs at 12 months"
+  },
+  {
+   "front": "Most important role of exercise in obesity?",
+   "back": "Maintenance of weight loss (diet + exercise is the most effective behavioral approach)"
+  },
+  {
+   "front": "Activity needed to lose and sustain weight loss?",
+   "back": "Often >300 min/week moderate-intensity (baseline guideline 150 min moderate or 75 min vigorous)"
+  },
+  {
+   "front": "Examples of stimulus control in behavioral therapy?",
+   "back": "Smaller plates; not eating in front of the TV or in the car"
+  },
+  {
+   "front": "BMI indications for antiobesity drugs?",
+   "back": "BMI ≥30, or ≥27 with obesity-related disease, after diet/activity failure — combined with lifestyle program"
+  },
+  {
+   "front": "Which antiobesity drugs are approved only for short-term use?",
+   "back": "Phentermine and other sympathomimetics"
+  },
+  {
+   "front": "Phentermine contraindications?",
+   "back": "Uncontrolled hypertension, untreated hyperthyroidism, MAOI within 14 days"
+  },
+  {
+   "front": "Phentermine/topiramate: extra contraindications vs phentermine alone?",
+   "back": "Glaucoma and calcium oxalate nephrolithiasis"
+  },
+  {
+   "front": "Phentermine/topiramate in women of childbearing age?",
+   "back": "Topiramate → fetal oral clefts: negative pregnancy test before and monthly, plus effective contraception"
+  },
+  {
+   "front": "Hallmark side effect of phentermine/topiramate?",
+   "back": "Paresthesias (also dry mouth, constipation, dysgeusia, insomnia)"
+  },
+  {
+   "front": "Naltrexone/bupropion contraindications?",
+   "back": "Uncontrolled HTN, seizure history, bulimia/anorexia, MAOI within 14 days, long-term opioid use"
+  },
+  {
+   "front": "Naltrexone/bupropion mechanism?",
+   "back": "Bupropion stimulates α-MSH from POMC; naltrexone blocks β-endorphin opioid feedback inhibition of POMC"
+  },
+  {
+   "front": "Contraindication shared by liraglutide, semaglutide, tirzepatide?",
+   "back": "Personal or family history of medullary thyroid cancer or MEN2 (pancreatitis is a caution)"
+  },
+  {
+   "front": "Most effective antiobesity drug (placebo-subtracted)?",
+   "back": "Tirzepatide (dual GLP-1/GIP agonist, weekly) ~17.8%; semaglutide ~12.5%"
+  },
+  {
+   "front": "SELECT trial finding?",
+   "back": "Semaglutide 2.4 mg: 20% reduction in MACE in patients with CVD and overweight/obesity without diabetes"
+  },
+  {
+   "front": "Setmelanotide — mechanism and indication?",
+   "back": "MC4 receptor agonist; monogenic/syndromic obesity: Bardet-Biedl, POMC, PCSK1 or leptin receptor deficiency"
+  },
+  {
+   "front": "Setmelanotide side effects?",
+   "back": "Injection-site reactions, skin hyperpigmentation, nausea, spontaneous penile erections"
+  },
+  {
+   "front": "Orlistat mechanism and contraindication?",
+   "back": "GI lipase inhibitor blocking ~30% of dietary fat absorption; contraindicated in chronic malabsorption"
+  },
+  {
+   "front": "Orlistat side effects and supplementation?",
+   "back": "Steatorrhea, oily spotting, fecal urgency; no systemic effects; supplement vitamins (↓ vitamins D, E, β-carotene)"
+  },
+  {
+   "front": "BMI indications for bariatric surgery?",
+   "back": "BMI ≥40, or ≥35 with comorbid conditions"
+  },
+  {
+   "front": "Weight loss after bypass procedures (RYGB, BPD)?",
+   "back": "28–33% total body weight at 12–18 months, then variable regain"
+  },
+  {
+   "front": "Who has the best diabetes response to bariatric surgery?",
+   "back": "Earlier-stage T2DM: no insulin, shorter duration, lower HbA1c (one-third relapse within 5 years)"
+  },
+  {
+   "front": "Post-RYGB prolonged nausea/vomiting after eating or can't advance to solids?",
+   "back": "Stomal stenosis or marginal ulcer (5–15%) — balloon dilation / acid suppression"
+  },
+  {
+   "front": "Micronutrient deficiencies after restrictive-malabsorptive surgery?",
+   "back": "Vitamin B12, iron, folate, calcium, vitamin D — lifelong supplementation"
+  },
+  {
+   "front": "Intragastric balloon: duration and effect?",
+   "back": "Removed after 6 months; 6–12% weight loss; nausea, vomiting, abdominal pain"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 38-year-old woman has gained 9 kg over the past year. Her medications are mirtazapine, amlodipine and an NSAID taken as needed. Her weight gain is mostly body fat. Which medication is most likely contributing to the increase in body fat?",
+   "options": [
+    "Mirtazapine",
+    "Amlodipine",
+    "The NSAID",
+    "Orlistat, started last month",
+    "Naltrexone/bupropion, started last month"
+   ],
+   "answer": 0,
+   "explain": "Antidepressants including mirtazapine are listed causes of drug-induced weight gain. (B: Calcium channel blockers may cause peripheral edema but do not increase body fat.) (C: NSAIDs may cause edema but do not increase body fat.) (D: Orlistat is an antiobesity drug that blocks fat absorption.) (E: Naltrexone/bupropion is an antiobesity drug that reduces food intake.) Source: Ch 0414, The Obesity-Focused History"
+  },
+  {
+   "q": "A 50-year-old man has a BMI of 28 kg/m² and hypertension. Six months of diet, exercise and behavioral therapy have not produced meaningful weight loss. What is the most appropriate next step?",
+   "options": [
+    "Refer for bariatric surgery",
+    "Add antiobesity pharmacotherapy to his ongoing lifestyle program",
+    "Continue lifestyle therapy alone, because medication requires a BMI of at least 30 kg/m²",
+    "Start setmelanotide",
+    "Reassure him that a BMI of 28 kg/m² is a healthy weight"
+   ],
+   "answer": 1,
+   "explain": "Pharmacotherapy is indicated at a BMI ≥27 with obesity-related disease when lifestyle therapy has failed. It must be combined with a lifestyle program. (A: Surgery requires a BMI ≥40, or ≥35 with comorbidities.) (C: A BMI ≥27 with comorbidities qualifies for medication.) (D: Setmelanotide is only for monogenic or syndromic obesity, such as Bardet-Biedl, POMC, PCSK1 or LEPR deficiency.) (E: A BMI of 25.0–29.9 is classified as overweight, with increased disease risk.) Source: Ch 0414, Pharmacotherapy (Table 414-4)"
+  },
+  {
+   "q": "A 29-year-old woman with a BMI of 34 kg/m² is starting phentermine/topiramate. Which measure is required specifically because of this medication?",
+   "options": [
+    "Vitamin D, E and β-carotene supplementation",
+    "Screening for a family history of medullary thyroid cancer",
+    "A negative pregnancy test before treatment and monthly thereafter, with effective contraception",
+    "Confirming that she does not use opioids long term",
+    "Confirming that she has no history of bulimia nervosa"
+   ],
+   "answer": 2,
+   "explain": "Topiramate increases the risk of fetal oral clefts. Women of childbearing age need a negative pregnancy test before treatment and monthly thereafter, plus effective contraception. (A: Vitamin supplementation is recommended with orlistat.) (B: A history of medullary thyroid cancer contraindicates GLP-1 RAs and tirzepatide.) (D: Long-term opioid use contraindicates naltrexone/bupropion.) (E: Bulimia or anorexia contraindicates naltrexone/bupropion.) Source: Ch 0414, First-Generation Centrally Acting Medications"
+  },
+  {
+   "q": "A 42-year-old man with a BMI of 36 kg/m² and a history of a seizure disorder asks about weight-loss medication. Which medication is contraindicated in his case?",
+   "options": [
+    "Liraglutide",
+    "Orlistat",
+    "Tirzepatide",
+    "Naltrexone/bupropion",
+    "Semaglutide"
+   ],
+   "answer": 3,
+   "explain": "A history of seizures contraindicates naltrexone/bupropion (Table 414-5). (A: Liraglutide is contraindicated with medullary thyroid cancer or MEN2, not seizures.) (B: Orlistat is contraindicated only in chronic malabsorption.) (C: Tirzepatide is contraindicated with medullary thyroid cancer or MEN2.) (E: Semaglutide is contraindicated with medullary thyroid cancer or MEN2.) Source: Ch 0414, Table 414-5"
+  },
+  {
+   "q": "A 47-year-old man with a BMI of 33 kg/m² wants a weight-loss medication. His blood pressure is uncontrolled. He has had calcium oxalate kidney stones and takes long-term opioids for back pain. His father had medullary thyroid cancer. Which medication is most appropriate?",
+   "options": [
+    "Phentermine/topiramate",
+    "Naltrexone/bupropion",
+    "Semaglutide",
+    "Phentermine",
+    "Orlistat"
+   ],
+   "answer": 4,
+   "explain": "Orlistat's only listed contraindication is chronic malabsorption. It acts in the gut and has no systemic side effects. (A: Uncontrolled hypertension and calcium oxalate stones both contraindicate phentermine/topiramate.) (B: Uncontrolled hypertension and long-term opioid use both contraindicate naltrexone/bupropion.) (C: A family history of medullary thyroid cancer contraindicates semaglutide.) (D: Uncontrolled hypertension contraindicates phentermine.) Source: Ch 0414, Table 414-5"
+  },
+  {
+   "q": "A 10-year-old boy with Bardet-Biedl syndrome has severe hyperphagia and obesity. Which pharmacologic therapy targets the underlying mechanism of his obesity?",
+   "options": [
+    "Setmelanotide",
+    "Liraglutide",
+    "Orlistat",
+    "Phentermine",
+    "Naltrexone/bupropion"
+   ],
+   "answer": 0,
+   "explain": "Setmelanotide is an MC4 receptor agonist. It is approved from age 6 for Bardet-Biedl syndrome and POMC, PCSK1 or LEPR deficiency, and it addresses the underlying hyperphagia mechanism. (B: Liraglutide is a GLP-1 RA approved for adolescents aged ≥12 years. It does not target this genetic mechanism.) (C: Orlistat inhibits gut lipases and does not address hyperphagia.) (D: Phentermine is a sympathomimetic approved only for short-term use.) (E: Naltrexone/bupropion acts on POMC signaling but is not the targeted therapy for these genetic syndromes.) Source: Ch 0414, First-Generation Centrally Acting Medications"
+  },
+  {
+   "q": "A 44-year-old woman had a Roux-en-Y gastric bypass 4 months ago. She now has prolonged nausea and vomiting after eating and cannot advance her diet to solid foods. Endoscopy shows a narrowed stoma without ulceration. What is the most appropriate treatment?",
+   "options": [
+    "Acid suppression therapy",
+    "Endoscopic balloon dilation",
+    "Vitamin B12 supplementation",
+    "Removing saline from the band reservoir",
+    "Starting a GLP-1 receptor agonist"
+   ],
+   "answer": 1,
+   "explain": "Stomal stenosis after RYGB occurs in 5–15% of patients. It presents with postprandial vomiting and inability to advance to solids, and is treated by endoscopic balloon dilation. (A: Acid suppression is the treatment for marginal ulcers, which endoscopy excluded here.) (C: B12 deficiency is a long-term micronutrient issue and does not explain obstruction.) (D: Saline adjustment applies to adjustable gastric banding, not RYGB.) (E: GLP-1 RAs commonly cause nausea and vomiting and do not treat stenosis.) Source: Ch 0414, Surgery"
+  },
+  {
+   "q": "A 45-year-old woman with a BMI of 32 kg/m² and no complications is starting dietary therapy. Which prescription follows AHA/ACC/TOS guidance?",
+   "options": [
+    "A formula diet of ≤800 kcal/d",
+    "1500–1800 kcal/d",
+    "1200–1500 kcal/d",
+    "A low-carbohydrate diet, because it produces greater weight loss than other macronutrient compositions",
+    "Sodium restriction to <2300 mg/d as the main weight-loss strategy"
+   ],
+   "answer": 2,
+   "explain": "AHA/ACC/TOS recommend a 500–750 kcal/d deficit, or 1200–1500 kcal/d for women. (A: Very-low-calorie diets of ≤800 kcal are reserved for selected patients with conditions that rapid weight loss would improve, under medical supervision.) (B: 1500–1800 kcal/d is the range for men.) (D: Trials show weight loss depends on calorie reduction and adherence, not macronutrient composition.) (E: Sodium <2300 mg/d is a health-promotion guideline, not the weight-loss mechanism.) Source: Ch 0414, Diet Therapy"
+  },
+  {
+   "q": "A 52-year-old man with a BMI of 31 kg/m² and prediabetes is starting a weight-management program. What is a realistic initial weight-loss target?",
+   "options": [
+    "3–5 kg over 12 months",
+    "28–33% of body weight over 12–18 months",
+    "18% over 2 years",
+    "8–10% over 6 months",
+    "20–25% over 5 years"
+   ],
+   "answer": 3,
+   "explain": "An initial goal of 8–10% over 6 months is described as realistic and practical. (A: 3–5 kg is the typical result of lifestyle management, not the goal.) (B: 28–33% is the loss after bypass procedures.) (C: 18% at 2 years is the result of endoscopic sleeve gastroplasty.) (E: 20–25% at 5 years is the estimate for gastric banding.) Source: Ch 0414, The Goal of Therapy"
+  },
+  {
+   "q": "A 55-year-old man with obesity and type 2 diabetes asks which dietary approach has been shown to put about half of such patients into diabetes remission, off all antidiabetic drugs, at 12 months. What is the best answer?",
+   "options": [
+    "A low-energy formula diet (825–853 kcal/d) for 3 months, followed by a structured program",
+    "A Mediterranean diet",
+    "A diet with a 500 kcal/d calorie deficit",
+    "Meal replacements such as shakes and bars",
+    "A diet based on low-energy-dense foods"
+   ],
+   "answer": 0,
+   "explain": "In DiRECT, a low-energy formula diet (825–853 kcal/d) for 3 months, followed by a structured program, put almost half of participants into remission off all antidiabetic drugs at 12 months. (B: Weight loss across diet types depends on calorie reduction, not macronutrient composition. No remission data are given for a Mediterranean diet.) (C: A 500–750 kcal/d deficit is the standard starting prescription, not the DiRECT intervention.) (D: Meal replacements produce a 7–8% weight loss. Remission is not reported for them.) (E: Low-energy-dense diets help control hunger. No remission data are given for them.) Source: Ch 0414, Diet Therapy"
+  },
+  {
+   "q": "A 40-year-old Chinese man has a BMI of 24 kg/m² and a waist circumference of 92 cm, measured above the iliac crest. How should this be interpreted?",
+   "options": [
+    "Normal, because it is below the European male cutpoint of 94 cm",
+    "It exceeds the ethnic-specific cutpoint, suggesting excess abdominal (visceral) fat",
+    "Not interpretable, because waist circumference is measured only when BMI exceeds 35 kg/m²",
+    "Of no significance, because his BMI is in the healthy range",
+    "Normal, because the Chinese male cutpoint is >102 cm"
+   ],
+   "answer": 1,
+   "explain": "The cutpoint for South Asian and Chinese men is >90 cm. Waist circumference is a surrogate for visceral fat and is independently associated with metabolic and cardiovascular risk. (A: European cutpoints do not apply to Chinese men.) (C: Waist circumference is measured in patients with a BMI ≤35.) (D: Abdominal fat carries risk independently of BMI, and BMI does not measure fat distribution.) (E: The Chinese male cutpoint is >90 cm.) Source: Ch 0414, BMI and Waist Circumference (Table 414-2)"
+  },
+  {
+   "q": "A 48-year-old woman has lost 10% of her body weight with diet and exercise and asks how much physical activity she will need to keep it off. What is the best answer?",
+   "options": [
+    "60 minutes of moderate-intensity activity per week",
+    "75 minutes of moderate-intensity activity per week",
+    "Often more than 300 minutes of moderate-intensity activity per week",
+    "30 minutes of vigorous-intensity activity per week",
+    "None, because exercise has no role once the target weight is reached"
+   ],
+   "answer": 2,
+   "explain": "Exercise's most important role is maintaining weight loss. More than 300 min/week of moderate activity is often needed to lose weight and sustain the loss. (A: Below every recommendation.) (B: The guideline is 150 min of moderate or 75 min of vigorous activity. 75 min of moderate activity falls short.) (D: The guideline is 75 min of vigorous activity per week.) (E: Exercise is most important for maintenance.) Source: Ch 0414, Physical Activity Therapy"
+  },
+  {
+   "q": "Four patients with type 2 diabetes and a BMI of 42 kg/m² are referred for bariatric surgery. Which patient is most likely to have the greatest improvement in diabetes after surgery?",
+   "options": [
+    "A 60-year-old on high-dose insulin with diabetes for 20 years",
+    "A 55-year-old on insulin with an HbA1c of 10.5%",
+    "A 58-year-old on insulin and two oral agents with diabetes for 15 years",
+    "A 45-year-old with diabetes for 2 years, not on insulin, with an HbA1c of 7.0%",
+    "A 62-year-old on insulin for 10 years with an HbA1c of 9.8%"
+   ],
+   "answer": 3,
+   "explain": "Patients with earlier-stage diabetes respond best to bariatric surgery: no insulin, shorter duration and lower HbA1c. (A: Long duration and insulin use predict less improvement.) (B: Insulin use and a high HbA1c predict less improvement.) (C: Insulin use and long duration predict less improvement.) (E: Insulin use, longer duration and a high HbA1c predict less improvement.) Source: Ch 0414, Surgery"
+  },
+  {
+   "q": "A 50-year-old man has a BMI of 31 kg/m² and symptomatic obstructive sleep apnea with an apnea-hypopnea index of 40. Under the AACE obesity staging system, what is his stage and the suggested therapy?",
+   "options": [
+    "Stage 0; lifestyle therapy alone",
+    "Stage 1; lifestyle therapy alone",
+    "Stage 1; lifestyle therapy and consider medication",
+    "Unclassifiable, because AACE staging depends on BMI alone",
+    "Stage 2; lifestyle therapy plus medication, and consider surgery"
+   ],
+   "answer": 4,
+   "explain": "OSA with symptoms or an AHI >30 is a severe complication, which makes this stage 2. Stage 2 calls for lifestyle therapy plus medication, with surgery considered. (A: Stage 0 means no complications.) (B: Stage 1 covers mild-moderate complications, such as OSA with an AHI of 5–30 and mild symptoms.) (C: Stage 1 does not fit severe OSA.) (D: AACE staging combines ethnic-specific BMI cutoffs with complications.) Source: Ch 0414, Identifying the High-Risk Patient (Fig. 414-1)"
+  }
+ ]
+},
+{
  "id": "harrison-ch0415-diabetes-mellitus-diagnosis-classification-and-pathophysiology",
  "name": "Diabetes Mellitus: Diagnosis, Classification, and Pathophysiology (Harrison Ch 415)",
  "blurb": "Step 2 CK review of Harrison's 22e Chapter 415: Diabetes Mellitus: Diagnosis, Classification, and Pathophysiology.",
@@ -96691,6 +97825,384 @@ const HARRISON_TOPICS = [
  ]
 },
 {
+ "id": "harrison-ch0418-hypoglycemia",
+ "name": "Hypoglycemia (Harrison Ch 418)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 418: Hypoglycemia.",
+ "chapter": "Endocrinology",
+ "flashcards": [
+  {
+   "front": "Whipple's triad?",
+   "back": "Symptoms consistent with hypoglycemia + low plasma glucose by a precise method + relief of symptoms when glucose is raised"
+  },
+  {
+   "front": "Lower limit of normal fasting plasma glucose?",
+   "back": "~70 mg/dL (~3.9 mmol/L); lower values occur normally late after meals, in pregnancy and in prolonged fasting (>24 h)"
+  },
+  {
+   "front": "When should hypoglycemia be considered?",
+   "back": "Any patient with episodes of confusion, altered level of consciousness, or a seizure"
+  },
+  {
+   "front": "Most common causes of hypoglycemia?",
+   "back": "Insulin or insulin secretagogues used for diabetes, and other drugs including alcohol"
+  },
+  {
+   "front": "First defense against falling glucose (and threshold)?",
+   "back": "Decreased insulin secretion (~80–85 mg/dL)"
+  },
+  {
+   "front": "Second and third defenses against hypoglycemia?",
+   "back": "Second: glucagon; third: epinephrine (critical when glucagon is deficient); both at ~65–70 mg/dL"
+  },
+  {
+   "front": "Role of cortisol and GH in hypoglycemia defense?",
+   "back": "Only in prolonged hypoglycemia (>~4 h); no role in defense against acute hypoglycemia"
+  },
+  {
+   "front": "Glucose threshold for symptoms vs impaired cognition?",
+   "back": "Symptoms ~50–55 mg/dL; cognition impaired <50 mg/dL"
+  },
+  {
+   "front": "Shift of symptom thresholds in poorly controlled vs intensively treated diabetes/insulinoma?",
+   "back": "Poor control: shift higher (symptoms near normal glucose); recurrent hypoglycemia (intensive therapy, insulinoma): shift lower"
+  },
+  {
+   "front": "Neuroglycopenic manifestations?",
+   "back": "Behavioral change, confusion, fatigue, seizure, loss of consciousness, arrhythmias; death if severe"
+  },
+  {
+   "front": "Adrenergic vs cholinergic hypoglycemic symptoms?",
+   "back": "Adrenergic (norepinephrine): palpitations, tremor, anxiety; cholinergic (acetylcholine): sweating, hunger, paresthesias"
+  },
+  {
+   "front": "Common signs of hypoglycemia?",
+   "back": "Diaphoresis and pallor; raised HR and systolic BP (may be absent after recent repeated episodes)"
+  },
+  {
+   "front": "Sulfonylurea-induced hypoglycemia: specific therapy and duration?",
+   "back": "Octreotide suppresses insulin secretion; hypoglycemia can persist for hours or even days"
+  },
+  {
+   "front": "Diabetes drugs that cause hypoglycemia?",
+   "back": "Insulin, sulfonylureas, glinides"
+  },
+  {
+   "front": "Diabetes drugs that do not cause hypoglycemia alone?",
+   "back": "Metformin, TZDs, α-glucosidase inhibitors, GLP-1 RAs, SGLT2 inhibitors, DPP-IV inhibitors — but they raise risk combined with insulin, sulfonylurea or glinide"
+  },
+  {
+   "front": "Does a high HbA1c protect against severe hypoglycemia?",
+   "back": "No — it occurs at any HbA1c, including 8–10%"
+  },
+  {
+   "front": "Cardiovascular risk after severe hypoglycemia in T2DM?",
+   "back": "Increased CV and cerebrovascular morbidity and mortality for up to 1 year; improve control incrementally"
+  },
+  {
+   "front": "Conventional risk factors for hypoglycemia in diabetes?",
+   "back": "Excess/ill-timed insulin; missed meals/overnight fast; exercise; increased insulin sensitivity; alcohol; renal failure (reduced insulin clearance)"
+  },
+  {
+   "front": "Defective glucose counterregulation: components?",
+   "back": "Insulin cannot fall + glucagon does not rise + attenuated epinephrine response → ≥25-fold risk of severe hypoglycemia"
+  },
+  {
+   "front": "Why is the glucagon response lost in T1DM?",
+   "back": "A signaling defect — α-cell number is normal and glucagon still rises with exercise"
+  },
+  {
+   "front": "Hypoglycemia unawareness: cause and risk?",
+   "back": "Attenuated sympathoadrenal (mainly sympathetic neural) response → loss of warning symptoms; sixfold risk of severe hypoglycemia"
+  },
+  {
+   "front": "What causes HAAF?",
+   "back": "Recent antecedent hypoglycemia, sleep or prior exercise → defective counterregulation + unawareness; vicious cycle in T1DM or T2DM"
+  },
+  {
+   "front": "How is hypoglycemia unawareness reversed?",
+   "back": "2–3 weeks of scrupulous avoidance of hypoglycemia"
+  },
+  {
+   "front": "HAAF vs classic diabetic autonomic neuropathy?",
+   "back": "HAAF is functional and potentially reversible; autonomic neuropathy is structural and irreversible"
+  },
+  {
+   "front": "NICE-SUGAR finding?",
+   "back": "Tight in-hospital glucose control toward physiologic levels increased mortality"
+  },
+  {
+   "front": "Glucose target in critical care?",
+   "back": "140–180 mg/dL"
+  },
+  {
+   "front": "Reasonable HbA1c goal regarding hypoglycemia?",
+   "back": "The lowest HbA1c that does not cause severe hypoglycemia and preserves hypoglycemia awareness"
+  },
+  {
+   "front": "Mechanism of alcohol-induced hypoglycemia?",
+   "back": "Ethanol blocks gluconeogenesis (not glycogenolysis); occurs after a several-day binge with little food (glycogen depleted)"
+  },
+  {
+   "front": "Leading causes of hypoglycemia in hospitalized patients?",
+   "back": "Drugs first, then critical illness: renal, hepatic or cardiac failure, sepsis, inanition"
+  },
+  {
+   "front": "Why does renal failure cause hypoglycemia?",
+   "back": "Reduced insulin clearance and reduced mobilization of gluconeogenic precursors"
+  },
+  {
+   "front": "Hormone deficiencies that cause hypoglycemia?",
+   "back": "Addison's disease or hypopituitarism with prolonged fasting; GH deficiency in young children"
+  },
+  {
+   "front": "Non-islet cell tumor hypoglycemia: mechanism and labs?",
+   "back": "Big IGF-II from large mesenchymal/epithelial tumors; insulin suppressed; high IGF-II:IGF-I ratio"
+  },
+  {
+   "front": "Treatment of non-islet cell tumor hypoglycemia?",
+   "back": "Tumor debulking (surgery, radiotherapy, chemotherapy); glucocorticoid and/or GH"
+  },
+  {
+   "front": "Diagnostic criteria for endogenous hyperinsulinism?",
+   "back": "With glucose <55 mg/dL and symptoms: insulin ≥3 μU/mL, C-peptide ≥0.6 ng/mL, proinsulin ≥5.0 pmol/L"
+  },
+  {
+   "front": "Findings indicating excess insulin (or IGF) action?",
+   "back": "β-hydroxybutyrate ≤2.7 mmol/L and glucose rise >25 mg/dL after IV glucagon 1.0 mg"
+  },
+  {
+   "front": "Tests to draw during a spontaneous hypoglycemic episode of obscure cause?",
+   "back": "Glucose, insulin, C-peptide, proinsulin, β-hydroxybutyrate, and a screen for oral hypoglycemic agents — before treatment"
+  },
+  {
+   "front": "Symptoms with a normal plasma glucose during the episode?",
+   "back": "Excludes hypoglycemia as the cause of the symptoms"
+  },
+  {
+   "front": "Low C-peptide vs high C-peptide in factitious hypoglycemia?",
+   "back": "Exogenous insulin: low C-peptide; insulin secretagogue: high C-peptide (detect circulating drug)"
+  },
+  {
+   "front": "Who most often has factitious hypoglycemia?",
+   "back": "Health care workers, patients with diabetes or their relatives, people with other factitious illnesses"
+  },
+  {
+   "front": "Can glucose meters or CGMs diagnose hypoglycemia?",
+   "back": "No — not quantitative at low levels; not for definitive diagnosis"
+  },
+  {
+   "front": "Pseudohypoglycemia?",
+   "back": "Artifactual low glucose from ex vivo metabolism (leukocytosis, erythrocytosis, thrombocytosis, delayed separation); suspect with low glucose but no symptoms"
+  },
+  {
+   "front": "Post-gastric bypass hypoglycemia?",
+   "back": "Postprandial endogenous hyperinsulinism with diffuse islet involvement (Roux-en-Y); α-glucosidase inhibitor, diazoxide, octreotide; partial pancreatectomy if these fail"
+  },
+  {
+   "front": "Insulin autoimmune hypoglycemia timing?",
+   "back": "Late postprandial — antibody binds postmeal insulin then slowly dissociates"
+  },
+  {
+   "front": "Insulinoma: incidence, malignancy and size?",
+   "back": "~1 in 250,000/year; >90% benign; <2 cm in 90%; >99% intrapancreatic"
+  },
+  {
+   "front": "Insulinoma age at presentation?",
+   "back": "Median 50 years if sporadic; third decade in MEN1"
+  },
+  {
+   "front": "Best localization studies for insulinoma?",
+   "back": "CT/MRI ~70–80%; endoscopic US ~90%; intraoperative US almost always localizes nonpalpable tumors"
+  },
+  {
+   "front": "Treatment of insulinoma?",
+   "back": "Surgical resection of solitary tumor is curative; diazoxide or octreotide (± everolimus) if unresectable"
+  },
+  {
+   "front": "Initial treatment of hypoglycemia in a patient who can eat?",
+   "back": "Oral glucose 15–20 g (tablets, fluids, candy, food)"
+  },
+  {
+   "front": "Hypoglycemia with neuroglycopenia, no oral intake?",
+   "back": "IV glucose 25 g then infusion guided by serial glucose; glucagon 1.0 mg SC/IM if no IV"
+  },
+  {
+   "front": "When is glucagon ineffective or less useful?",
+   "back": "Ineffective with glycogen depletion (alcohol); less useful in T2DM (stimulates insulin)"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 34-year-old nurse has recurrent episodes of confusion. During one episode her plasma glucose is 38 mg/dL, insulin is markedly elevated, and C-peptide is undetectable. The symptoms resolve with IV glucose. What is the most likely cause?",
+   "options": [
+    "Insulinoma",
+    "Sulfonylurea ingestion",
+    "Surreptitious administration of exogenous insulin",
+    "Non-islet cell tumor hypoglycemia",
+    "Post-gastric bypass hypoglycemia"
+   ],
+   "answer": 2,
+   "explain": "Hypoglycemia with high insulin and low C-peptide indicates exogenous insulin, because exogenous insulin suppresses endogenous insulin secretion. Factitious hypoglycemia is most common among health care workers. (A: Insulinoma causes endogenous hyperinsulinism with C-peptide ≥0.6 ng/mL.) (B: A secretagogue raises C-peptide.) (D: Non-islet cell tumors cause hypoglycemia with appropriately suppressed insulin.) (E: Post-bypass hypoglycemia is endogenous hyperinsulinism (C-peptide not suppressed) and is postprandial.) Source: Ch 0418, Accidental, surreptitious, or malicious hypoglycemia"
+  },
+  {
+   "q": "A 52-year-old man is brought to the emergency department after a 4-day alcohol binge during which he ate almost nothing. He is confused, and his plasma glucose is 32 mg/dL. He cannot swallow safely and has IV access. What is the most appropriate treatment?",
+   "options": [
+    "IV glucose 25 g followed by a glucose infusion guided by serial glucose measurements",
+    "Glucagon 1.0 mg IM",
+    "Oral glucose 15–20 g",
+    "Octreotide",
+    "Diazoxide"
+   ],
+   "answer": 0,
+   "explain": "When a patient cannot take carbohydrate orally, IV glucose 25 g followed by an infusion guided by serial glucose measurements is indicated. (B: Glucagon acts through glycogenolysis and is ineffective in glycogen-depleted individuals, such as those with alcohol-induced hypoglycemia.) (C: Oral treatment requires a patient who is able and willing.) (D: Octreotide is used for sulfonylurea-induced hypoglycemia.) (E: Diazoxide is for insulinoma or β-cell disorders, not acute rescue.) Source: Ch 0418, Urgent treatment; Drugs"
+  },
+  {
+   "q": "A 29-year-old woman with type 1 diabetes for 15 years, on intensive insulin therapy, has had several severe hypoglycemic episodes in the past month. She no longer notices tremor or sweating before becoming confused. Which intervention is most likely to restore her warning symptoms?",
+   "options": [
+    "Adding a β-adrenergic receptor antagonist",
+    "Lowering her HbA1c target further",
+    "Starting a selective serotonin reuptake inhibitor",
+    "Scrupulous avoidance of hypoglycemia for 2–3 weeks",
+    "Switching to a first-generation prandial insulin"
+   ],
+   "answer": 3,
+   "explain": "Hypoglycemia unawareness is part of hypoglycemia-associated autonomic failure, caused by recent antecedent hypoglycemia. It can be reversed by as little as 2–3 weeks of scrupulous avoidance of hypoglycemia. (A: β-blockers to stimulate counterregulation remain experimental.) (B: Lower glycemic goals raise the probability of recent hypoglycemia and are a risk factor.) (C: SSRIs remain experimental and are untested in large trials.) (E: Second-generation analogues reduce hypoglycemia compared with first-generation insulins.) Source: Ch 0418, HAAF in diabetes; Hypoglycemia risk factor reduction"
+  },
+  {
+   "q": "A 63-year-old woman with type 2 diabetes is treated with metformin and a DPP-IV inhibitor. A sulfonylurea is added. Which statement about her hypoglycemia risk is correct?",
+   "options": [
+    "Her risk is unchanged, because metformin protects against hypoglycemia",
+    "The DPP-IV inhibitor increases the hypoglycemia risk once it is combined with the sulfonylurea",
+    "Hypoglycemia cannot occur while her HbA1c remains above 8%",
+    "The DPP-IV inhibitor alone frequently causes severe hypoglycemia",
+    "Sulfonylurea-induced hypoglycemia always resolves within 1 hour"
+   ],
+   "answer": 1,
+   "explain": "Metformin, thiazolidinediones, α-glucosidase inhibitors, GLP-1 receptor agonists, SGLT2 inhibitors and DPP-IV inhibitors do not cause hypoglycemia alone. They increase the risk when combined with a sulfonylurea, glinide or insulin. (A: Metformin does not protect; combination raises risk.) (C: Severe hypoglycemia can occur at HbA1c 8–10%.) (D: DPP-IV inhibitors alone do not cause hypoglycemia.) (E: Sulfonylurea hypoglycemia can persist for hours or even days.) Source: Ch 0418, Impact and frequency; Prevention of recurrent hypoglycemia"
+  },
+  {
+   "q": "A 66-year-old man with a large retroperitoneal mesenchymal tumor has fasting hypoglycemia. During an episode (glucose 40 mg/dL), insulin and C-peptide are appropriately suppressed. Which laboratory finding is expected?",
+   "options": [
+    "Elevated proinsulin ≥5.0 pmol/L",
+    "A circulating sulfonylurea",
+    "High insulin antibody titer",
+    "β-hydroxybutyrate markedly elevated with no response to glucagon",
+    "High plasma IGF-II:IGF-I ratio"
+   ],
+   "answer": 4,
+   "explain": "Non-islet cell tumor hypoglycemia is usually caused by incompletely processed \"big IGF-II\". Insulin is appropriately suppressed, and the IGF-II:IGF-I ratio is high. (A: A raised proinsulin indicates endogenous hyperinsulinism.) (B: A secretagogue raises insulin and C-peptide.) (C: Insulin autoimmune hypoglycemia causes late postprandial hypoglycemia through an insulin antibody.) (D: The glucose kinetic pattern resembles hyperinsulinism, because IGF acts like insulin. A low β-hydroxybutyrate and a glucagon response would be expected.) Source: Ch 0418, Non-β-cell tumors; Endogenous hyperinsulinism"
+  },
+  {
+   "q": "A 41-year-old woman has documented hypoglycemia (glucose 45 mg/dL with symptoms relieved by glucose). During the episode, insulin is 9 μU/mL, C-peptide is 1.8 ng/mL, proinsulin is 12 pmol/L, and β-hydroxybutyrate is 1.0 mmol/L. Before attributing this to an insulinoma, which test is essential?",
+   "options": [
+    "Screen for circulating oral hypoglycemic agents",
+    "Plasma IGF-II:IGF-I ratio",
+    "Morning serum cortisol",
+    "Serum ethanol level",
+    "Serum growth hormone level"
+   ],
+   "answer": 0,
+   "explain": "A sulfonylurea or glinide produces a clinical and biochemical pattern similar to insulinoma (insulin, C-peptide and proinsulin all inappropriately high). It is distinguished by detecting the circulating secretagogue, so the screen is part of the diagnostic strategy. (B: The IGF-II:IGF-I ratio is for non-islet cell tumors, where insulin is suppressed.) (C: Cortisol deficiency does not raise insulin and C-peptide.) (D: Ethanol blocks gluconeogenesis and would not explain inappropriate hyperinsulinemia.) (E: GH deficiency causes hypoglycemia in young children, not adults, and does not produce inappropriate hyperinsulinemia.) Source: Ch 0418, Endogenous hyperinsulinism"
+  },
+  {
+   "q": "A 45-year-old woman has biochemically confirmed endogenous hyperinsulinism with no circulating secretagogue. CT of the pancreas is negative. Which localization study has a sensitivity of about 90%?",
+   "options": [
+    "Somatostatin receptor scintigraphy",
+    "Repeat CT with thinner cuts",
+    "Endoscopic ultrasound",
+    "Selective arterial calcium injection as the first-line test",
+    "MRI of the pancreas"
+   ],
+   "answer": 2,
+   "explain": "Endoscopic ultrasound has a sensitivity of about 90% for insulinoma. CT or MRI detects about 70–80%. (A: Somatostatin receptor scintigraphy detects about half.) (B: CT or MRI detects only about 70–80%.) (D: Selective arterial calcium injection is invasive and seldom necessary, except to confirm diffuse islet disorders.) (E: MRI, like CT, detects about 70–80%.) Source: Ch 0418, Endogenous hyperinsulinism — insulinoma"
+  },
+  {
+   "q": "A 48-year-old woman had Roux-en-Y gastric bypass 3 years ago. She now has neuroglycopenic symptoms 1–3 hours after meals, with documented glucose of 42 mg/dL and inappropriately high insulin. What is the appropriate initial management?",
+   "options": [
+    "Immediate partial pancreatectomy",
+    "Glucocorticoid therapy",
+    "Growth hormone therapy",
+    "An α-glucosidase inhibitor, diazoxide or octreotide",
+    "Uncooked cornstarch alone, with no other options"
+   ],
+   "answer": 3,
+   "explain": "Post-gastric bypass postprandial hypoglycemia is endogenous hyperinsulinism with diffuse islet involvement. Treat medically with an α-glucosidase inhibitor, diazoxide or octreotide; partial pancreatectomy is reserved for failure of medical therapy. (A: Pancreatectomy is only for failed medical treatment.) (B: Glucocorticoids are used for autoimmune or non-islet cell tumor hypoglycemia.) (C: GH is used for non-islet cell tumors or GH deficiency.) (E: Frequent feedings and cornstarch are a last resort when other treatments fail.) Source: Ch 0418, Endogenous hyperinsulinism"
+  },
+  {
+   "q": "A 58-year-old man with type 2 diabetes on glyburide is found confused with glucose 35 mg/dL. He improves with IV glucose, but glucose falls again repeatedly over the next day. Which agent specifically suppresses insulin secretion in this setting?",
+   "options": [
+    "Glucagon",
+    "Octreotide",
+    "Hydrocortisone",
+    "Metformin",
+    "Everolimus"
+   ],
+   "answer": 1,
+   "explain": "Octreotide, a somatostatin analogue, suppresses insulin secretion in sulfonylurea-induced hypoglycemia, which can persist for hours or days. (A: Glucagon also stimulates insulin secretion and is less useful in T2DM.) (C: Cortisol is replaced when deficient; it is not a sulfonylurea antidote.) (D: Metformin is a diabetes drug that does not suppress insulin secretion.) (E: Everolimus is used for unresectable insulinoma.) Source: Ch 0418, Urgent treatment"
+  },
+  {
+   "q": "A 24-year-old man with a history of hyperparathyroidism and a pituitary adenoma presents with fasting hypoglycemia and confirmed endogenous hyperinsulinism. Which statement best fits his likely tumor?",
+   "options": [
+    "It typically presents in the third decade in this setting",
+    "Most such tumors are larger than 5 cm and present with mass effect",
+    "Most are malignant",
+    "About half are located outside the pancreas",
+    "Resection is rarely curative"
+   ],
+   "answer": 0,
+   "explain": "Hyperparathyroidism plus a pituitary adenoma suggests MEN1. In MEN1, insulinoma usually presents in the third decade, compared with a median age of 50 in sporadic cases. (B: 90% are <2 cm and present with hypoglycemia rather than mass effect.) (C: More than 90% are benign.) (D: More than 99% are within the pancreas.) (E: Resection of a solitary insulinoma is generally curative.) Source: Ch 0418, Endogenous hyperinsulinism — insulinoma"
+  },
+  {
+   "q": "An asymptomatic 70-year-old man with chronic myeloid leukemia (WBC 180,000/μL) has a laboratory glucose of 38 mg/dL from a sample left on the bench for several hours. He is alert and eating normally. What is the most likely explanation?",
+   "options": [
+    "Non-islet cell tumor hypoglycemia",
+    "Hypoglycemia unawareness",
+    "Pseudohypoglycemia",
+    "Adrenal insufficiency",
+    "Insulinoma"
+   ],
+   "answer": 2,
+   "explain": "A low glucose in an asymptomatic patient suggests artifact. Ex vivo metabolism by blood cells (leukocytosis) and delayed separation of the sample cause pseudohypoglycemia. (A: Non-islet cell tumor hypoglycemia occurs with large mesenchymal or epithelial tumors and causes symptomatic fasting hypoglycemia.) (B: Unawareness occurs with recurrent iatrogenic hypoglycemia in diabetes.) (D: Adrenal insufficiency causes hypoglycemia with prolonged fasting, not an isolated artifactual value.) (E: Whipple's triad is absent here, because there are no symptoms.) Source: Ch 0418, Accidental, surreptitious, or malicious hypoglycemia; Recognition and documentation"
+  },
+  {
+   "q": "A 30-year-old woman with type 1 diabetes is found unresponsive at home by her partner, who cannot start an IV. Her meter reads 31 mg/dL. What is the most appropriate treatment?",
+   "options": [
+    "Oral glucose gel",
+    "Octreotide SC",
+    "Diazoxide orally",
+    "Glucagon 1.0 mg SC or IM",
+    "Hydrocortisone IM"
+   ],
+   "answer": 3,
+   "explain": "If IV therapy is not practical, glucagon 1.0 mg SC or IM can be used in adults, particularly in T1DM. (A: Oral therapy requires a patient able and willing to swallow.) (B: Octreotide is for sulfonylurea-induced hypoglycemia.) (C: Diazoxide is for insulinoma or β-cell disorders.) (E: Cortisol plays no role in defense against acute hypoglycemia.) Source: Ch 0418, Urgent treatment"
+  },
+  {
+   "q": "A 61-year-old man in the ICU with septic shock is started on an insulin infusion. Based on trial evidence, including NICE-SUGAR, what glucose target is recommended?",
+   "options": [
+    "70–110 mg/dL",
+    "140–180 mg/dL",
+    "80–100 mg/dL",
+    "200–250 mg/dL",
+    "<70 mg/dL"
+   ],
+   "answer": 1,
+   "explain": "After NICE-SUGAR showed increased mortality with tight control, glycemic goals in critical care were modified to 140–180 mg/dL. (A: Tight control toward physiologic levels increased mortality in NICE-SUGAR.) (C: This range is also near-physiologic, tight control.) (D: The chapter does not recommend this range; the target is 140–180 mg/dL.) (E: This is hypoglycemia.) Source: Ch 0418, Hypoglycemia risk factor reduction"
+  },
+  {
+   "q": "Which hormonal response is the first defense against a falling plasma glucose concentration?",
+   "options": [
+    "Increased glucagon secretion",
+    "Increased epinephrine secretion",
+    "Increased cortisol secretion",
+    "Increased growth hormone secretion",
+    "Decreased insulin secretion"
+   ],
+   "answer": 4,
+   "explain": "Decreased insulin secretion, at about 80–85 mg/dL, is the first defense against hypoglycemia. (A: Glucagon is the second defense.) (B: Epinephrine is the third defense, critical when glucagon is deficient.) (C: Cortisol defends against prolonged hypoglycemia; it plays no role in acute hypoglycemia.) (D: GH, like cortisol, matters only in prolonged hypoglycemia.) Source: Ch 0418, Systemic glucose balance and glucose counterregulation"
+  }
+ ]
+},
+{
  "id": "harrison-ch0419-disorders-of-lipoprotein-metabolism",
  "name": "Disorders of Lipoprotein Metabolism (Harrison Ch 419)",
  "blurb": "Step 2 CK review of Harrison's 22e Chapter 419: Disorders of Lipoprotein Metabolism.",
@@ -98049,6 +99561,594 @@ const HARRISON_TOPICS = [
  ]
 },
 {
+ "id": "harrison-ch0426-hemochromatosis",
+ "name": "Hemochromatosis (Harrison Ch 426)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 426: Hemochromatosis.",
+ "chapter": "Endocrinology",
+ "flashcards": [
+  {
+   "front": "Major clinical consequences of hereditary hemochromatosis?",
+   "back": "Cirrhosis, diabetes mellitus, arthritis, cardiomyopathy, hypogonadotropic hypogonadism"
+  },
+  {
+   "front": "Gene most often responsible for hemochromatosis, and its chromosome location?",
+   "back": "HFE — tightly linked to the HLA-A locus on chromosome 6p"
+  },
+  {
+   "front": "Inheritance of HFE-associated hemochromatosis?",
+   "back": "Autosomal recessive; heterozygotes have no or minimal increase in iron stores"
+  },
+  {
+   "front": "Most common HFE mutation in hemochromatosis?",
+   "back": "C282Y homozygosity (85–90% of northern European cases; only 60% in Mediterranean populations)"
+  },
+  {
+   "front": "Clinical significance of H63D homozygosity?",
+   "back": "Not associated with clinically significant iron overload"
+  },
+  {
+   "front": "C282Y/H63D compound heterozygotes?",
+   "back": "Mild–moderate iron excess; clinical disease only with cofactors (heavy alcohol, hepatic steatosis)"
+  },
+  {
+   "front": "Common mechanism of HFE, TFR2, hemojuvelin and hepcidin mutations?",
+   "back": "Hepcidin deficiency → unrestrained ferroportin iron export → increased intestinal absorption"
+  },
+  {
+   "front": "Action of hepcidin?",
+   "back": "Liver peptide that binds ferroportin, repressing iron export from enterocytes and iron release from macrophages"
+  },
+  {
+   "front": "Which hemochromatosis is autosomal dominant?",
+   "back": "Ferroportin disease (SLC40A1; loss-of-function → macrophage iron retention)"
+  },
+  {
+   "front": "Non-HFE hemochromatosis affecting young people?",
+   "back": "Juvenile hemochromatosis (hemojuvelin type 2A, hepcidin type 2B); rare, all populations; cardiac failure prominent"
+  },
+  {
+   "front": "Penetrance in HFE homozygotes?",
+   "back": "~40% of men get iron-overload complications (~6% cirrhosis); ~10% of women"
+  },
+  {
+   "front": "Typical age at first symptoms of untreated hemochromatosis?",
+   "back": "40–60 years (~70%); rarely before age 20"
+  },
+  {
+   "front": "Distribution of iron in hemochromatosis vs transfusional overload?",
+   "back": "Hemochromatosis: parenchymal (periportal hepatocytes, Kupffer cells and spleen spared); transfusional: mainly reticuloendothelial (less damage)"
+  },
+  {
+   "front": "Cause of hypogonadism in hemochromatosis?",
+   "back": "Decreased gonadotropins from hypothalamic-pituitary iron deposition (hypogonadotropic); both sexes"
+  },
+  {
+   "front": "Classic diagnostic cluster suggesting hemochromatosis?",
+   "back": "Hepatomegaly, skin pigmentation, diabetes, heart disease, arthritis, hypogonadism"
+  },
+  {
+   "front": "Skin finding of advanced hemochromatosis?",
+   "back": "Diffuse metallic/slate-gray 'bronzing' from increased melanin and dermal iron"
+  },
+  {
+   "front": "Joints first involved in hemochromatosis arthropathy?",
+   "back": "2nd and 3rd MCP joints (distinguishes it from idiopathic chondrocalcinosis); CPPD pseudogout mainly in knees"
+  },
+  {
+   "front": "Does hemochromatosis arthropathy respond to phlebotomy?",
+   "back": "No — it tends to progress despite iron removal"
+  },
+  {
+   "front": "Most common cardiac manifestation of hemochromatosis?",
+   "back": "Congestive heart failure (diffuse enlargement; may mimic idiopathic cardiomyopathy); also arrhythmias and AV block"
+  },
+  {
+   "front": "HCC risk in hemochromatosis?",
+   "back": "~30% of cirrhotic patients; most common death in treated cirrhotics; almost exclusively with cirrhosis; rare if treated precirrhotic"
+  },
+  {
+   "front": "Screening tests for hemochromatosis?",
+   "back": "Fasting transferrin saturation + serum ferritin; if either abnormal → HFE genetic testing"
+  },
+  {
+   "front": "Transferrin saturation threshold suggesting HFE homozygosity?",
+   "back": "Fasting saturation >45%"
+  },
+  {
+   "front": "Ferritin level strongly predicting cirrhosis in C282Y homozygotes?",
+   "back": ">1000 μg/L"
+  },
+  {
+   "front": "Pitfall of serum ferritin in hemochromatosis workup?",
+   "back": "Falsely high in alcoholic liver disease, MASLD, acute hepatocellular necrosis, inflammation — repeat after acute injury subsides"
+  },
+  {
+   "front": "When is severe fibrosis virtually excluded in a C282Y homozygote (biopsy may be avoided)?",
+   "back": "Ferritin <1000 μg/L, normal ALT, no hepatomegaly, no excess alcohol"
+  },
+  {
+   "front": "Most reliable test to establish or exclude cirrhosis in hemochromatosis?",
+   "back": "Liver biopsy (also measures hepatic iron); elastography/serum fibrosis tests guide need"
+  },
+  {
+   "front": "Who should be screened once a proband is diagnosed?",
+   "back": "All adult first-degree relatives — C282Y and H63D genotype plus iron tests"
+  },
+  {
+   "front": "Screening children of a hemochromatosis proband?",
+   "back": "Test the other parent; if normal, child is an obligate heterozygote at no risk; otherwise test after age 18"
+  },
+  {
+   "front": "Treatment of hemochromatosis?",
+   "back": "Phlebotomy 500 mL weekly (twice weekly if gross overload) until ferritin ≤100 μg/L"
+  },
+  {
+   "front": "Maintenance after iron depletion?",
+   "back": "Keep ferritin ≤100 μg/L — usually one phlebotomy every 3 months; avoid making patient iron deficient"
+  },
+  {
+   "front": "Which marker falls during phlebotomy and which stays high until stores are depleted?",
+   "back": "Ferritin falls progressively; transferrin saturation stays elevated until stores are exhausted"
+  },
+  {
+   "front": "When is chelation (deferoxamine) used in hemochromatosis?",
+   "back": "When anemia or hypoproteinemia precludes phlebotomy (removes only 10–20 mg/d)"
+  },
+  {
+   "front": "Lifestyle advice in hemochromatosis?",
+   "back": "Curtail/stop alcohol (raises cirrhosis risk ~10×); avoid vitamin C and iron supplements; no other diet change"
+  },
+  {
+   "front": "Manifestations improved vs not improved by phlebotomy?",
+   "back": "Improve: liver, pigmentation, cardiac failure, diabetes (~40%), fibrosis; little effect: hypogonadism, arthropathy"
+  },
+  {
+   "front": "Effect of therapy on survival?",
+   "back": "5-year survival 33% → 89%; normal life expectancy if treated before cirrhosis"
+  },
+  {
+   "front": "Distinguishing hemochromatosis from alcoholic liver disease in a heavy drinker?",
+   "back": "Presence of the C282Y mutation (alcohol lowers hepcidin, raising iron, but HFE mutations are not increased)"
+  },
+  {
+   "front": "Phlebotomy in MASH with HFE mutations?",
+   "back": "Not supported unless hepatic iron is proven increased"
+  },
+  {
+   "front": "Iron overload and porphyria cutanea tarda?",
+   "back": "Iron accentuates the enzyme deficiency — avoid iron (and alcohol, estrogens); HFE mutations more prevalent"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 52-year-old man of Irish descent reports fatigue, reduced libido and pain in the second and third metacarpophalangeal joints of both hands. He was recently diagnosed with diabetes mellitus. Fasting transferrin saturation is 72% and serum ferritin is 900 μg/L. There is no history of anemia or transfusion. What is the most appropriate next step?",
+   "options": [
+    "Liver biopsy to measure hepatic iron concentration",
+    "Bone marrow examination for sideroblastic anemia",
+    "HFE genetic testing",
+    "Trial of parenteral deferoxamine",
+    "Repeat iron studies in 12 months"
+   ],
+   "answer": 2,
+   "explain": "Combined transferrin saturation and ferritin is the screening test. If either is abnormal, genetic testing for hemochromatosis should follow. (A: Liver biopsy's diagnostic role has been reassessed now that C282Y testing is widely available. It is used mainly to establish or exclude cirrhosis.) (B: Hematologic causes should be excluded, but there is no anemia or transfusion history here.) (D: Chelation is reserved for anemia or hypoproteinemia that precludes phlebotomy.) (E: Early diagnosis and treatment before organ damage restores normal life expectancy, so deferral is inappropriate.) Source: Ch 0426, Diagnosis"
+  },
+  {
+   "q": "A 45-year-old woman is found to be homozygous for C282Y. Her transferrin saturation is 85% and ferritin is 1400 μg/L. Hemoglobin and albumin are normal. Which is the most appropriate treatment?",
+   "options": [
+    "Weekly phlebotomy of 500 mL until serum ferritin is ≤100 μg/L",
+    "Oral deferasirox",
+    "Parenteral deferoxamine",
+    "A strict iron-restricted diet alone",
+    "Weekly phlebotomy until transferrin saturation normalizes"
+   ],
+   "answer": 0,
+   "explain": "Iron removal is best done by weekly 500-mL phlebotomy, continued until ferritin is ≤100 μg/L. (B: Oral chelators are effective in thalassemia and secondary overload but are expensive with significant side effects.) (C: Deferoxamine removes only 10–20 mg/d, much less than weekly phlebotomy.) (D: Dietary adjustments are unnecessary and do not remove stored iron.) (E: Transferrin saturation stays high until stores are depleted and should not dictate therapy. The target is ferritin.) Source: Ch 0426, Treatment"
+  },
+  {
+   "q": "A 38-year-old man is found to be C282Y homozygous during family screening after his sister's diagnosis. He is asymptomatic and drinks no alcohol. His liver is not enlarged, ALT is normal, transferrin saturation is 80% and ferritin is 800 μg/L. What is the most appropriate management?",
+   "options": [
+    "Liver biopsy to exclude cirrhosis before any therapy",
+    "Parenteral deferoxamine",
+    "Observation without treatment until symptoms develop",
+    "Begin phlebotomy without a liver biopsy",
+    "Testing for H63D to confirm the diagnosis"
+   ],
+   "answer": 3,
+   "explain": "Severe fibrosis is virtually excluded in a C282Y homozygote with ferritin <1000 μg/L, normal ALT, no hepatomegaly and no excess alcohol. Asymptomatic relatives with moderately to severely increased stores should have phlebotomy. (A: Biopsy is unnecessary when these four criteria predict no severe fibrosis.) (B: Chelation is for patients who cannot tolerate phlebotomy.) (C: Asymptomatic relatives with increased stores should be treated, because treatment before organ damage prevents most manifestations.) (E: H63D homozygosity is not associated with clinically significant iron overload, and the diagnosis rests on C282Y homozygosity.) Source: Ch 0426, Diagnosis; Prognosis"
+  },
+  {
+   "q": "A 58-year-old C282Y homozygous man has hepatomegaly, an elevated ALT and a serum ferritin of 3200 μg/L. Which investigation is most reliable for establishing whether he has the factor that chiefly determines his prognosis and hepatocellular carcinoma risk?",
+   "options": [
+    "Repeat fasting transferrin saturation",
+    "Liver biopsy",
+    "H63D genotyping",
+    "Serum iron concentration",
+    "Total iron-binding capacity"
+   ],
+   "answer": 1,
+   "explain": "Liver biopsy is the most reliable method to establish or exclude cirrhosis, which determines prognosis and HCC risk. (A: Transferrin saturation assesses iron status, not cirrhosis.) (C: H63D status does not establish cirrhosis.) (D: Serum iron has false positives and negatives and does not stage liver disease.) (E: TIBC reflects iron status, not fibrosis.) Source: Ch 0426, Diagnosis"
+  },
+  {
+   "q": "A 60-year-old man with hemochromatosis has completed 18 months of weekly phlebotomy, and his ferritin is now 80 μg/L. Which manifestation present at diagnosis is most likely to persist despite this therapy?",
+   "options": [
+    "Hepatomegaly",
+    "Slate-gray skin pigmentation",
+    "Congestive heart failure",
+    "Abnormal liver function tests",
+    "Arthropathy of the metacarpophalangeal joints"
+   ],
+   "answer": 4,
+   "explain": "Removing excess iron has little effect on arthropathy, which tends to progress despite phlebotomy. (A: The liver decreases in size with repeated phlebotomy.) (B: Skin pigmentation decreases.) (C: Cardiac failure may be reversed.) (D: Liver function improves.) Source: Ch 0426, Prognosis; Clinical Manifestations"
+  },
+  {
+   "q": "A 50-year-old man who drinks heavily has hepatomegaly. Serum iron is elevated, transferrin saturation is 55% and ferritin is 1100 μg/L. Which test most reliably distinguishes hereditary hemochromatosis from alcoholic liver disease in this patient?",
+   "options": [
+    "Serum iron concentration",
+    "Serum ferritin concentration",
+    "Testing for the C282Y mutation",
+    "Transferrin saturation",
+    "Total iron-binding capacity"
+   ],
+   "answer": 2,
+   "explain": "Hemochromatosis in a heavy drinker is distinguished from alcoholic liver disease by the presence of C282Y. HFE mutations are not increased in alcoholic liver disease. (A: Serum iron may be increased in alcoholic liver disease without iron overload.) (B: Ferritin can be elevated out of proportion to iron stores in alcoholic liver disease.) (D: Transferrin saturation can be 27–60% in alcoholic liver disease, overlapping with hemochromatosis.) (E: TIBC does not reliably separate the two conditions.) Source: Ch 0426, Role of HFE Mutations in Other Liver Diseases"
+  },
+  {
+   "q": "A 41-year-old woman has just been diagnosed with C282Y-homozygous hemochromatosis. She asks how to assess her 10-year-old son. What is the most appropriate approach?",
+   "options": [
+    "Test the child's other parent for HFE mutations",
+    "Perform HFE genotyping on the child now",
+    "Measure the child's ferritin and transferrin saturation every year",
+    "No evaluation of the child is ever needed",
+    "Perform liver MRI on the child to quantify iron"
+   ],
+   "answer": 0,
+   "explain": "Testing the other parent is helpful. If that parent is normal, the child is an obligate heterozygote and at no risk. (B: Otherwise, children need not be checked before 18 years of age.) (C: Routine annual testing of a young child is not recommended.) (D: The child may still need evaluation, as an adult, if the other parent carries a mutation.) (E: Imaging is not part of family screening.) Source: Ch 0426, Screening for Hemochromatosis"
+  },
+  {
+   "q": "A 55-year-old man has just been diagnosed with C282Y-homozygous hemochromatosis. His 48-year-old brother is asymptomatic. Which evaluation of the brother is recommended?",
+   "options": [
+    "No testing unless he develops symptoms",
+    "Liver biopsy",
+    "Serum ferritin alone",
+    "Testing for C282Y and H63D, with iron studies",
+    "Liver MRI alone"
+   ],
+   "answer": 3,
+   "explain": "All adult first-degree relatives should be tested for C282Y and H63D and counseled. Genotype and iron tests can be done together at one visit. (A: Relatives with the disease have abnormal iron tests even before stores are greatly increased, so early detection prevents organ damage.) (B: Biopsy is not a screening test.) (C: Genetic testing is recommended for all adult first-degree relatives.) (E: MRI quantifies hepatic iron but is not the recommended screening approach.) Source: Ch 0426, Screening for Hemochromatosis"
+  },
+  {
+   "q": "A 49-year-old man on weekly phlebotomy for hemochromatosis has a ferritin that has fallen from 2200 to 350 μg/L over several months. Transferrin saturation remains 88%. What is the most appropriate next step?",
+   "options": [
+    "Stop phlebotomy because iron stores are depleted",
+    "Continue weekly phlebotomy",
+    "Add deferoxamine because phlebotomy has failed",
+    "Switch to phlebotomy every 3 months",
+    "Stop phlebotomy and start oral deferiprone"
+   ],
+   "answer": 1,
+   "explain": "Ferritin falls progressively while transferrin saturation stays high until stores are depleted. Phlebotomy continues until ferritin is ≤100 μg/L. (A: Stores are not depleted until ferritin reaches ≤100 μg/L.) (C: A falling ferritin shows that phlebotomy is working.) (D: Every-3-month maintenance begins only after the ferritin target is reached.) (E: Oral chelators are used in thalassemia and secondary overload and carry significant risks.) Source: Ch 0426, Treatment"
+  },
+  {
+   "q": "A 63-year-old man with hemochromatosis and decompensated cirrhosis has severe hypoproteinemia and anemia that preclude phlebotomy. Which therapy is indicated for iron removal?",
+   "options": [
+    "Weekly phlebotomy of 500 mL",
+    "Twice-weekly phlebotomy",
+    "Parenteral deferoxamine",
+    "Ascorbic acid supplementation",
+    "A strict low-iron diet as sole therapy"
+   ],
+   "answer": 2,
+   "explain": "Chelating agents such as parenteral deferoxamine are indicated when anemia or hypoproteinemia is severe enough to preclude phlebotomy. (A: Phlebotomy is precluded here.) (B: More frequent phlebotomy is even less feasible.) (D: Vitamin C promotes iron absorption and should be avoided.) (E: Dietary changes do not remove iron.) Source: Ch 0426, Treatment"
+  },
+  {
+   "q": "A 24-year-old man presents with rapidly progressive congestive heart failure and loss of libido. Transferrin saturation is 95% and ferritin is markedly elevated. He has no history of anemia or transfusion, and HFE testing is negative. Which diagnosis is most likely?",
+   "options": [
+    "Loss-of-function ferroportin disease",
+    "H63D homozygosity",
+    "C282Y heterozygosity",
+    "Juvenile hemochromatosis",
+    "Dietary iron overload"
+   ],
+   "answer": 3,
+   "explain": "Juvenile hemochromatosis (hemojuvelin or hepcidin mutations) is a non-HFE form that affects young people. Congestive heart failure is especially associated with it. (A: Loss-of-function ferroportin disease retains iron mainly in macrophages. It is not linked to early cardiac failure in the chapter.) (B: H63D homozygosity is not associated with significant iron overload, and HFE testing was negative.) (C: Heterozygotes have no or minimal increase in iron stores.) (E: Excessive iron ingestion rarely causes hemochromatosis.) Source: Ch 0426, Clinical Manifestations; Definition"
+  },
+  {
+   "q": "A 47-year-old man newly diagnosed with hemochromatosis asks about lifestyle changes. Which advice is correct?",
+   "options": [
+    "Avoid vitamin C and iron supplements",
+    "Follow a strict iron-restricted diet",
+    "Moderate daily alcohol intake is safe",
+    "Take vitamin C to improve iron excretion",
+    "No lifestyle changes are needed"
+   ],
+   "answer": 0,
+   "explain": "Dietary adjustments are unnecessary, but vitamin C and iron supplements should be avoided. Alcohol should be severely curtailed or eliminated. (B: Dietary adjustments are unnecessary.) (C: Alcohol increases the risk of cirrhosis nearly tenfold.) (D: Ascorbic acid promotes iron absorption.) (E: Alcohol and supplement restrictions apply.) Source: Ch 0426, Treatment"
+  },
+  {
+   "q": "A 57-year-old man with hemochromatosis was cirrhotic at diagnosis and has since been fully de-ironed by phlebotomy. What is the most common cause of death in treated patients like him?",
+   "options": [
+    "Congestive heart failure",
+    "Hepatocellular carcinoma",
+    "Complications of diabetes mellitus",
+    "Iron deficiency from overtreatment",
+    "Arthropathy-related disability"
+   ],
+   "answer": 1,
+   "explain": "Hepatocellular carcinoma develops in about 30% of patients with cirrhosis and is the most common cause of death in treated cirrhotic patients. (A: Cardiac failure is a principal cause of death overall, but not the most common in treated cirrhotics.) (C: Diabetes is managed conventionally and is not named as a leading cause of death.) (D: Overtreatment should be avoided but is not a leading cause of death.) (E: Arthropathy causes disability, not death.) Source: Ch 0426, Clinical Manifestations; Prognosis"
+  },
+  {
+   "q": "A 44-year-old man is admitted with acute alcoholic hepatitis. Serum ferritin is 2500 μg/L and transferrin saturation is 40%. What is the most appropriate approach to the ferritin result?",
+   "options": [
+    "Begin weekly phlebotomy now",
+    "Perform liver biopsy for hepatic iron concentration now",
+    "Start parenteral deferoxamine",
+    "Diagnose hemochromatosis and screen first-degree relatives",
+    "Repeat the ferritin after the acute liver injury subsides"
+   ],
+   "answer": 4,
+   "explain": "In alcoholic liver disease and acute hepatocellular necrosis, ferritin may be elevated out of proportion to iron stores. It should be repeated after the acute damage subsides. (A: Phlebotomy is not indicated on a ferritin that may reflect tissue release.) (B: Biopsy is not the first step for a ferritin likely raised by acute injury.) (C: Chelation is not indicated.) (D: Transferrin saturation is normal (≤45%), and ferritin here is unreliable.) Source: Ch 0426, Diagnosis"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0427-wilson-s-disease",
+ "name": "Wilson's Disease (Harrison Ch 427)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 427: Wilson's Disease.",
+ "chapter": "Endocrinology",
+ "flashcards": [
+  {
+   "front": "Inheritance and gene of Wilson's disease?",
+   "back": "Autosomal recessive; loss-of-function variants in ATP7B (copper-transporting ATPase)"
+  },
+  {
+   "front": "Normal role of ATP7B?",
+   "back": "Removes hepatic copper via biliary excretion and prevents brain copper accumulation"
+  },
+  {
+   "front": "Organs primarily affected in Wilson's disease?",
+   "back": "Liver and brain (hepatolenticular degeneration)"
+  },
+  {
+   "front": "Age at presentation: hepatic vs neurologic/psychiatric Wilson's?",
+   "back": "Hepatic: nearly all <30 y; neurologic/psychiatric: first to fifth decade"
+  },
+  {
+   "front": "Is liver disease present in neurologic-onset Wilson's?",
+   "back": "Yes — some degree of liver disease is invariably present regardless of presentation"
+  },
+  {
+   "front": "Common misdiagnoses in hepatic Wilson's disease?",
+   "back": "Viral hepatitis and cirrhosis"
+  },
+  {
+   "front": "Neurologic signs of Wilson's disease?",
+   "back": "Dysarthria, dystonia, rigidity, wing-beating tremor, chorea, abnormal gait, poor handwriting, drooling, risus sardonicus"
+  },
+  {
+   "front": "Brain region involved in Wilson's disease?",
+   "back": "Basal ganglia (caudate, putamen) — a movement disorder, can mimic Parkinson disease"
+  },
+  {
+   "front": "Who should be screened for Wilson's with new psychiatric symptoms?",
+   "back": "All teenagers and young adults with new-onset psychiatric signs"
+  },
+  {
+   "front": "Kayser-Fleischer ring?",
+   "back": "Golden to greenish-brown peripheral corneal band; copper in Descemet membrane; pathognomonic"
+  },
+  {
+   "front": "How does a KF ring develop, and how is it detected early?",
+   "back": "Superior crescent first, then inferior, then circumferential; early rings need slit-lamp (or OCT)"
+  },
+  {
+   "front": "KF ring frequency: neurologic vs hepatic Wilson's?",
+   "back": "~95% of neurologic vs ~two-thirds of hepatic presentations"
+  },
+  {
+   "front": "KF ring with chelation therapy?",
+   "back": "Fades and eventually disappears"
+  },
+  {
+   "front": "Lens finding in Wilson's disease?",
+   "back": "Sunflower cataract (rare)"
+  },
+  {
+   "front": "Renal manifestation of Wilson's disease?",
+   "back": "Fanconi syndrome: losses of amino acids, electrolytes, calcium, phosphorus, glucose; often improves with chelation"
+  },
+  {
+   "front": "Mechanism of hemolytic anemia in Wilson's?",
+   "back": "Direct copper toxicity to RBC membranes, with sudden massive release of hepatic copper — can be catastrophic"
+  },
+  {
+   "front": "Serum copper and ceruloplasmin in Wilson's?",
+   "back": "Both low"
+  },
+  {
+   "front": "24-h urine copper suggesting Wilson's?",
+   "back": ">100 μg/24 h (collect in acid-washed, copper-free containers)"
+  },
+  {
+   "front": "Penicillamine challenge test?",
+   "back": "Baseline 24-h urine; then 500 mg penicillamine PO, repeated at 12 h during second collection; several-fold rise in copper suggests Wilson's"
+  },
+  {
+   "front": "Gold-standard biochemical test for Wilson's, and diagnostic value?",
+   "back": "Liver biopsy hepatic copper >200 μg/g dry weight (normal 20–50)"
+  },
+  {
+   "front": "Highly specific isotope test for Wilson's?",
+   "back": "Oral ⁶⁴Cu load — patients incorporate very little into ceruloplasmin"
+  },
+  {
+   "front": "How is Wilson's formally diagnosed?",
+   "back": "Combination of clinical, biochemical and molecular features; Leipzig scoring system (EASL-endorsed)"
+  },
+  {
+   "front": "Mechanism of d-penicillamine?",
+   "back": "Oral thiol chelator that greatly increases urinary copper excretion (does not fix biliary defect)"
+  },
+  {
+   "front": "Supplement given with penicillamine?",
+   "back": "Pyridoxine (vitamin B6)"
+  },
+  {
+   "front": "Adverse effects of penicillamine?",
+   "back": "Nephrotoxicity, hematologic abnormalities, elastosis perforans serpiginosa; paradoxical neurologic worsening"
+  },
+  {
+   "front": "Alternative chelator if penicillamine intolerant?",
+   "back": "Trientine (somewhat better side-effect profile)"
+  },
+  {
+   "front": "Advantage of tetrathiomolybdate?",
+   "back": "Fast-acting: restores copper balance within weeks (vs months for other chelators or zinc)"
+  },
+  {
+   "front": "Mechanism of zinc acetate in Wilson's?",
+   "back": "Induces intestinal metallothionein, which binds dietary copper and decreases absorption"
+  },
+  {
+   "front": "Indications for zinc therapy in Wilson's?",
+   "back": "Young presymptomatic patients, pregnancy, maintenance after initial de-coppering"
+  },
+  {
+   "front": "Drawback of zinc monotherapy for initial treatment?",
+   "back": "Slow — 4–6 months to restore copper balance"
+  },
+  {
+   "front": "Wilson's treatment during pregnancy?",
+   "back": "Continue therapy (prevents relapse and pregnancy loss); zinc may continue at usual dose; avoid breastfeeding"
+  },
+  {
+   "front": "Indication for liver transplant in Wilson's?",
+   "back": "Advanced disease or unresponsive to medical therapy (delayed diagnosis/poor adherence); corrects hepatic and neurologic disease"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 23-year-old man presents with dysarthria, drooling and a wing-beating tremor, and is found to have Wilson's disease. About what proportion of patients with a neurologic presentation have a Kayser-Fleischer ring?",
+   "options": [
+    "About one-third",
+    "About two-thirds",
+    "About 95%",
+    "About 50%",
+    "About 20%"
+   ],
+   "answer": 2,
+   "explain": "About 95% of patients with neurologic signs have a Kayser-Fleischer ring. (A: Understates the frequency.) (B: About two-thirds is the frequency in hepatic presentations.) (D: Understates the frequency in neurologic presentations.) (E: Understates the frequency. 20% is the fraction of hepatocytes whose transduction normalized copper in the mouse gene-therapy model.) Source: Ch 0427, Phenotypes — Ocular manifestations"
+  },
+  {
+   "q": "A 17-year-old boy has had 4 months of irritability, angry outbursts, poor self-control and falling school grades. His urine drug screen is negative and his aminotransferases are mildly elevated. What is the most appropriate next step?",
+   "options": [
+    "Evaluate for Wilson's disease (serum ceruloplasmin, 24-h urine copper, slit-lamp examination)",
+    "Attribute the symptoms to adolescent substance use and refer to counseling",
+    "Start an antidepressant and reassess in 3 months",
+    "Perform histochemical copper staining on a liver biopsy as the first test",
+    "Exclude Wilson's disease because he has no neurologic signs"
+   ],
+   "answer": 0,
+   "explain": "Psychiatric presentations (personality change, falling school performance) typically occur in the late teens or early twenties. Wilson's disease should be formally excluded in all teenagers and young adults with new-onset psychiatric signs. Low ceruloplasmin, raised urinary copper and a KF ring are diagnostic features (Table 427-1). (B: Substance abuse is a consideration at this age, but Wilson's disease must still be formally excluded.) (C: Treating empirically skips the exclusion of Wilson's disease.) (D: Liver biopsy is invasive, and histochemical staining is considered less reliable than quantitative copper measurement.) (E: Psychiatric presentations occur without neurologic signs, and some liver disease is invariably present.) Source: Ch 0427, Phenotypes — Psychiatric presentation"
+  },
+  {
+   "q": "A 15-year-old girl has unexplained hepatomegaly and a low serum ceruloplasmin. Which result would most support a diagnosis of Wilson's disease?",
+   "options": [
+    "Hepatic copper of 40 μg/g dry weight",
+    "24-h urinary copper of 60 μg",
+    "High incorporation of oral ⁶⁴Cu into serum ceruloplasmin",
+    "Normal serum copper with elevated ceruloplasmin on repeat testing",
+    "A several-fold rise in urinary copper after two oral 500-mg doses of penicillamine 12 h apart"
+   ],
+   "answer": 4,
+   "explain": "In the penicillamine challenge, 500 mg is given orally after a baseline 24-h urine and repeated 12 h later. A several-fold rise in copper excretion in the second collection suggests Wilson's disease. (A: 20–50 μg/g is normal hepatic copper. Wilson's disease characteristically exceeds 200.) (B: Urinary copper >100 μg/24 h supports the diagnosis. 60 μg does not.) (C: Patients with Wilson's disease incorporate very little ⁶⁴Cu into ceruloplasmin.) (D: Wilson's disease shows low serum copper and low ceruloplasmin.) Source: Ch 0427, Phenotypes — Biochemical"
+  },
+  {
+   "q": "A 20-year-old woman taking d-penicillamine and pyridoxine for Wilson's disease develops a distinctive serpiginous rash on her neck and axillae. What is the most appropriate change in therapy?",
+   "options": [
+    "Increase the penicillamine dose",
+    "Switch to trientine",
+    "Stop all anticopper therapy",
+    "Double the pyridoxine dose",
+    "Refer for liver transplantation"
+   ],
+   "answer": 1,
+   "explain": "Elastosis perforans serpiginosa (usually on the neck and axillae) is a penicillamine side effect. Trientine is a suitable alternative chelator with a somewhat better side-effect profile. (A: Raising the dose of the drug causing the reaction is inappropriate.) (C: Treatment must be lifelong. Stopping it risks copper reaccumulation.) (D: Pyridoxine prevents vitamin B6 deficiency during penicillamine use. It does not treat the rash.) (E: Transplantation is for advanced disease or disease unresponsive to medical therapy.) Source: Ch 0427, Treatment — Copper chelation"
+  },
+  {
+   "q": "A 27-year-old woman with Wilson's disease, stable on zinc acetate monotherapy, is 8 weeks pregnant. What is the most appropriate management?",
+   "options": [
+    "Stop anticopper therapy for the duration of pregnancy",
+    "Switch to d-penicillamine for more potent chelation",
+    "Stop zinc and restart it after delivery",
+    "Continue zinc acetate at the usual daily dose",
+    "Switch to tetrathiomolybdate for faster copper control"
+   ],
+   "answer": 3,
+   "explain": "If zinc monotherapy is in place at conception, evidence suggests it is safe to keep the usual daily dose. Treatment should be maintained in pregnancy to prevent relapse and pregnancy loss. (A: Treatment must continue. Untreated disease raises the miscarriage rate and risks hepatic or neurologic relapse.) (B: Zinc is favored in pregnancy because of possible teratogenic effects of the other compounds.) (C: Stopping treatment risks relapse and pregnancy loss.) (E: Zinc is preferred in pregnancy over other compounds with possible teratogenic effects.) Source: Ch 0427, Treatment — Pregnancy; Reduction of copper absorption"
+  },
+  {
+   "q": "By what mechanism does zinc acetate treat Wilson's disease?",
+   "options": [
+    "It induces intestinal metallothionein, which binds dietary copper and decreases its absorption",
+    "It chelates copper and increases urinary copper excretion",
+    "It forms a tripartite complex with albumin and copper",
+    "It restores biliary copper excretion through ATP7B",
+    "It binds mitochondrial copper and restores mitochondrial morphology"
+   ],
+   "answer": 0,
+   "explain": "Zinc induces metallothionein in intestinal epithelial cells. This binds dietary copper and decreases its absorption. (B: This describes d-penicillamine.) (C: This describes tetrathiomolybdate.) (D: Restoring ATP7B function is the goal of gene therapy, not zinc.) (E: This describes methanobactin (preclinical).) Source: Ch 0427, Treatment — Reduction of copper absorption"
+  },
+  {
+   "q": "A 24-year-old man with a wing-beating tremor and dysarthria is diagnosed with Wilson's disease and started on d-penicillamine. Over the next weeks his neurologic signs get worse. Which recognized phenomenon best explains this?",
+   "options": [
+    "The original diagnosis was Parkinson disease, not Wilson's disease",
+    "Hemolytic crisis from copper release",
+    "Paradoxical neurologic worsening induced by penicillamine",
+    "Penicillamine nephrotoxicity",
+    "Renal Fanconi syndrome"
+   ],
+   "answer": 2,
+   "explain": "In some patients with neurologic presentations, penicillamine induces paradoxical worsening of neurologic status. (A: Wilson's disease can be mistaken for Parkinson disease, but here it was diagnosed. Worsening on penicillamine is a recognized drug effect.) (B: Hemolysis comes from massive hepatic copper release. It presents as anemia, not progressive neurologic signs.) (D: Nephrotoxicity is a penicillamine side effect, but it is renal, not neurologic.) (E: Fanconi syndrome causes renal losses and often improves with chelation.) Source: Ch 0427, Treatment — Copper chelation"
+  },
+  {
+   "q": "A liver biopsy is done to confirm suspected Wilson's disease. Which result is characteristic of the disease?",
+   "options": [
+    "Hepatic copper 20–50 μg/g dry weight",
+    "Hepatic copper 100–150 μg/g dry weight",
+    "Positive histochemical copper stain, which is preferred over quantitative measurement",
+    "Hepatic copper 50–100 μg/g dry weight",
+    "Hepatic copper >200 μg/g dry weight"
+   ],
+   "answer": 4,
+   "explain": "Hepatic copper >200 μg/g dry weight is characteristic, measured quantitatively (ICP mass spectrometry or atomic absorption spectrometry). (A: 20–50 μg/g is the normal range.) (B: 100–150 μg/g falls below the characteristic >200 (100 is the urinary copper threshold in μg/24 h, not the hepatic one).) (C: Histochemical staining is considered less reliable than quantitative methods.) (D: Values only modestly above normal (20–50) fall well short of the characteristic >200.) Source: Ch 0427, Phenotypes — Biochemical"
+  },
+  {
+   "q": "A previously undiagnosed 16-year-old boy presents with jaundice and a sudden, severe hemolytic anemia, and is found to have Wilson's disease. What is the mechanism of his hemolysis?",
+   "options": [
+    "Autoantibodies against red cell membrane antigens",
+    "Direct copper toxicity to red cell membranes after massive release of hepatic copper",
+    "Hypersplenism from cirrhosis",
+    "Hematologic toxicity of penicillamine",
+    "Renal phosphate wasting from Fanconi syndrome"
+   ],
+   "answer": 1,
+   "explain": "Hemolytic anemia results from copper's direct toxicity to red cell membranes. It is usually linked to release of massive amounts of hepatic copper into the circulation, which can be sudden and catastrophic. (A: The chapter attributes hemolysis to direct copper toxicity, not antibodies.) (C: Splenomegaly is listed, but the chapter attributes hemolysis to copper toxicity.) (D: He was previously undiagnosed, so untreated.) (E: Fanconi syndrome causes renal losses of electrolytes and phosphorus, not hemolysis.) Source: Ch 0427, Phenotypes — Other clinical manifestations"
+  },
+  {
+   "q": "Which anticopper agent can restore normal copper balance within several weeks, rather than the months needed with other therapies?",
+   "options": [
+    "Zinc acetate",
+    "d-Penicillamine",
+    "Trientine",
+    "Tetrathiomolybdate",
+    "British anti-lewisite"
+   ],
+   "answer": 3,
+   "explain": "Tetrathiomolybdate is fast-acting. It restores normal copper balance within several weeks, compared with the several months needed with other chelators or zinc. (A: Zinc monotherapy takes 4–6 months to restore copper balance.) (B: Penicillamine needs several months.) (C: Trientine needs several months.) (E: BAL was the first effective therapy, given intramuscularly. The chapter does not describe it as fast-acting.) Source: Ch 0427, Treatment — Copper chelation"
+  }
+ ]
+},
+{
  "id": "harrison-ch0436-seizures-and-epilepsy",
  "name": "Seizures and Epilepsy (Harrison Ch 436)",
  "blurb": "Step 2 CK review of Harrison's 22e Chapter 436: Seizures and Epilepsy.",
@@ -98635,6 +100735,384 @@ const HARRISON_TOPICS = [
  ]
 },
 {
+ "id": "harrison-ch0437-introduction-to-cerebrovascular-diseases",
+ "name": "Introduction to Cerebrovascular Diseases (Harrison Ch 437)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 437: Introduction to Cerebrovascular Diseases.",
+ "chapter": "Neurology",
+ "flashcards": [
+  {
+   "front": "Definition of stroke vs TIA?",
+   "back": "Stroke: abrupt neurologic deficit of vascular cause lasting >24 h OR with infarction on imaging; TIA: all signs resolve within 24 h with no infarction on imaging"
+  },
+  {
+   "front": "Why do ischemic symptoms appear within seconds?",
+   "back": "Neurons lack glycogen, so energy failure is rapid; flow cessation > a few minutes causes infarction"
+  },
+  {
+   "front": "Prolonged global hypoperfusion (e.g., hypotension) produces infarcts where?",
+   "back": "Border zones (watershed) between major cerebral artery territories"
+  },
+  {
+   "front": "FAST acronym for stroke recognition?",
+   "back": "Facial weakness, Arm weakness, Speech abnormality, Time"
+  },
+  {
+   "front": "How does acephalgic migraine differ from stroke?",
+   "back": "Deficits migrate slowly across a limb over minutes (not seconds), cross vascular boundaries, may have scintillating scotomata; can begin even after 65"
+  },
+  {
+   "front": "Stroke recrudescence?",
+   "back": "Fever/sepsis or other metabolic stress unmasks a prior deficit (e.g., recurrent hemiparesis) that clears rapidly when the infection is treated"
+  },
+  {
+   "front": "First imaging test in acute stroke and why?",
+   "back": "Noncontrast head CT — fast, widely available; distinguishes ischemia from hemorrhage"
+  },
+  {
+   "front": "Imaging requirement before IV plasminogen activator?",
+   "back": "Clinical diagnosis of stroke plus a CT showing no hemorrhage"
+  },
+  {
+   "front": "Ischemic vs hemorrhagic share of strokes?",
+   "back": "Ischemic stroke/TIA ~85%; hemorrhage ~15%"
+  },
+  {
+   "front": "Most common mechanism of proximal MCA/major branch occlusion?",
+   "back": "Embolus (artery-to-artery, cardiac, or unknown) rather than intracranial atherothrombosis"
+  },
+  {
+   "front": "Complete MCA stem occlusion findings?",
+   "back": "Contralateral hemiplegia, hemianesthesia, homonymous hemianopia, gaze preference toward the lesion for 1–2 days, dysarthria; global aphasia (dominant) or neglect/anosognosia/constructional apraxia (nondominant)"
+  },
+  {
+   "front": "Fluent (Wernicke) aphasia WITHOUT weakness — which vessel?",
+   "back": "Inferior division of the dominant MCA (often with contralateral superior quadrantanopia)"
+  },
+  {
+   "front": "Hemineglect or spatial agnosia without weakness — which vessel?",
+   "back": "Inferior division of the nondominant MCA"
+  },
+  {
+   "front": "Facial weakness + nonfluent (Broca) aphasia ± arm weakness?",
+   "back": "Frontal opercular syndrome — embolic occlusion of a superior-division MCA branch"
+  },
+  {
+   "front": "Gerstmann syndrome and its localization?",
+   "back": "Agraphia, acalculia, finger agnosia, right-left confusion — dominant parietal (parietooccipital) cortex"
+  },
+  {
+   "front": "Lacunar syndromes from lenticulostriate occlusion?",
+   "back": "Contralateral pure motor or sensory-motor stroke (internal capsule); clumsy hand–dysarthria syndrome"
+  },
+  {
+   "front": "Single A2 (ACA) occlusion — key findings?",
+   "back": "Contralateral leg/foot paralysis > arm, cortical leg sensory loss, urinary incontinence, abulia, grasp/suck reflexes, gait apraxia, left-limb dyspraxia (callosal)"
+  },
+  {
+   "front": "Both A2s from one stem occluded (A1 atresia)?",
+   "back": "Profound abulia, bilateral pyramidal signs (paraparesis/quadriparesis), urinary incontinence"
+  },
+  {
+   "front": "Why is proximal ACA occlusion usually well tolerated?",
+   "back": "Collateral flow through the anterior communicating artery and from MCA/PCA"
+  },
+  {
+   "front": "Anterior choroidal artery syndrome?",
+   "back": "Contralateral hemiplegia, hemianesthesia, homonymous hemianopia (posterior limb of internal capsule); often minimal deficits; vulnerable during clipping of ICA aneurysms"
+  },
+  {
+   "front": "Amaurosis fugax: description and significance?",
+   "back": "Transient monocular blindness like a horizontal shade moving down/up, lasting minutes; warns of ICA disease in ~25% of symptomatic cases"
+  },
+  {
+   "front": "Carotid bruit that fades or disappears over time?",
+   "back": "Stenosis tightening with falling distal flow — occlusion may be imminent"
+  },
+  {
+   "front": "Common carotid occlusion: extra symptom and bilateral cause?",
+   "back": "Jaw claudication (low external carotid flow); bilateral origin occlusions in Takayasu's arteritis"
+  },
+  {
+   "front": "Third nerve palsy + contralateral hemiplegia?",
+   "back": "Weber's syndrome (cerebral peduncle; P1/midbrain)"
+  },
+  {
+   "front": "Third nerve palsy + contralateral ataxia?",
+   "back": "Claude's syndrome (red nucleus/dentatorubrothalamic tract)"
+  },
+  {
+   "front": "Artery of Percheron occlusion?",
+   "back": "Paresis of upward gaze, drowsiness, often abulia (bilateral paramedian thalamus/midbrain)"
+  },
+  {
+   "front": "Déjérine-Roussy syndrome and treatment?",
+   "back": "Thalamic infarct: contralateral hemisensory loss then searing burning pain, poorly analgesic-responsive; anticonvulsants (carbamazepine, gabapentin) or TCAs may help"
+  },
+  {
+   "front": "Hemianopia: PCA (P2) vs MCA stroke?",
+   "back": "P2: contralateral homonymous hemianopia usually WITHOUT macular sparing; MCA hemianopia typically spares the macula (calcarine cortex perfused by P2)"
+  },
+  {
+   "front": "Alexia without agraphia — lesion?",
+   "back": "Dominant PCA infarct extending into the splenium of the corpus callosum"
+  },
+  {
+   "front": "Cortical blindness with denial of blindness?",
+   "back": "Anton's syndrome — bilateral distal PCA infarction; pupillary light reflexes preserved"
+  },
+  {
+   "front": "Balint's syndrome: cause?",
+   "back": "Bilateral visual-association lesions, usually watershed PCA–MCA infarcts from low flow (e.g., after cardiac arrest)"
+  },
+  {
+   "front": "Top-of-basilar embolism: hallmark and imaging clue?",
+   "back": "Sudden bilateral signs — ptosis, pupillary asymmetry/unreactive pupils, somnolence, myoclonic posturing mimicking seizure; hyperdense basilar sign on CT or CTA"
+  },
+  {
+   "front": "Lateral medullary (Wallenberg) syndrome features?",
+   "back": "Vertigo, ipsilateral face + contralateral body pain/temperature loss, diplopia, hoarseness, dysarthria, dysphagia, ipsilateral Horner's, ipsilateral ataxia"
+  },
+  {
+   "front": "Usual occluded vessel in Wallenberg syndrome?",
+   "back": "Ipsilateral vertebral artery (V4) in most; PICA in the remainder"
+  },
+  {
+   "front": "Is hemiparesis typical of vertebral artery occlusion?",
+   "back": "No; quadriparesis may occur with anterior spinal artery occlusion"
+  },
+  {
+   "front": "Medial medullary syndrome?",
+   "back": "Contralateral arm/leg hemiparesis sparing the face, contralateral loss of position sense, ipsilateral tongue weakness"
+  },
+  {
+   "front": "Subclavian steal?",
+   "back": "Subclavian occlusion proximal to the vertebral origin reverses vertebral flow; exercising that arm provokes posterior circulation TIAs"
+  },
+  {
+   "front": "Low-flow TIAs from vertebral disease (one atretic vertebral)?",
+   "back": "Syncope, vertigo, alternating hemiplegia"
+  },
+  {
+   "front": "Danger of cerebellar infarction and early clues?",
+   "back": "Swelling → brainstem compression/hydrocephalus → respiratory arrest; early only gait unsteadiness, headache, dizziness, nausea, vomiting; decompression often gives excellent outcome"
+  },
+  {
+   "front": "Cerebellar stroke vs viral labyrinthitis — features favoring stroke?",
+   "back": "Headache, neck stiffness, unilateral dysmetria"
+  },
+  {
+   "front": "Complete basilar occlusion picture and management?",
+   "back": "Bilateral long-tract signs + cranial nerve and cerebellar signs, myoclonic posturing mimicking status; detect by CTA/MRA — thrombectomy can be lifesaving"
+  },
+  {
+   "front": "Locked-in state?",
+   "back": "Preserved consciousness with quadriplegia and cranial nerve signs — complete pontine and lower midbrain infarction"
+  },
+  {
+   "front": "What heralds basilar artery thrombosis?",
+   "back": "Repeated short (5–30 min) TIAs several times a day or a slowly progressive fluctuating stroke; vertigo, diplopia, dysarthria, circumoral numbness"
+  },
+  {
+   "front": "Unilateral vs bilateral brainstem TIA symptoms?",
+   "back": "Bilateral → basilar trunk; unilateral → basilar branch (less concern for pending basilar occlusion)"
+  },
+  {
+   "front": "Superior cerebellar artery occlusion?",
+   "back": "Ipsilateral severe cerebellar ataxia, nausea/vomiting, dysarthria; contralateral pain/temperature loss of body and face"
+  },
+  {
+   "front": "AICA occlusion — distinguishing ipsilateral finding?",
+   "back": "Ipsilateral deafness and facial weakness (with vertigo, nystagmus, tinnitus, ataxia, Horner's, gaze paresis); contralateral pain/temperature loss"
+  },
+  {
+   "front": "CT sensitivity for early ischemic infarct?",
+   "back": "Often normal in first hours; infarct may not show reliably for 24–48 h; small posterior fossa and cortical infarcts missed"
+  },
+  {
+   "front": "MRI pattern of acute ischemic infarct?",
+   "back": "Bright on DWI with dark ADC within minutes; normalizes after 10–14 days; FLAIR shows infarction days to years later"
+  },
+  {
+   "front": "Imaging for suspected cervical artery dissection?",
+   "back": "MRI with fat saturation (shows clot within the vessel wall)"
+  },
+  {
+   "front": "Why consider MRI in a patient with TIA?",
+   "back": "Detects new infarction, a strong predictor of subsequent stroke"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 66-year-old man has sudden weakness of the right arm and difficulty speaking. In the emergency department 3 hours later his deficits are improving. Before any decision about IV plasminogen activator, which imaging study is the modality of choice?",
+   "options": [
+    "Noncontrast head CT",
+    "MRI with diffusion-weighted imaging",
+    "Conventional x-ray cerebral angiography",
+    "Carotid duplex ultrasound",
+    "Xenon-CT perfusion"
+   ],
+   "answer": 0,
+   "explain": "Because of its speed and wide availability, noncontrast head CT is the imaging modality of choice in acute stroke. The decision to give IV plasminogen activators rests on the clinical diagnosis plus a CT showing no hemorrhage. (B: MRI is more expensive, time-consuming and less available, so most acute stroke protocols use CT.) (C: Conventional angiography carries risks (arterial damage, embolic stroke, contrast nephropathy) and is reserved for when less invasive tests are inadequate.) (D: Duplex quantifies ICA origin stenosis; it does not exclude hemorrhage.) (E: Xenon-CT is generally a research tool.) Source: Ch 0437, Imaging Studies — CT Scans"
+  },
+  {
+   "q": "A 71-year-old right-handed woman suddenly cannot understand spoken or written language and speaks fluently in jargon. Strength and sensation are normal. Visual fields show a right superior quadrantanopia. Which vessel is most likely occluded?",
+   "options": [
+    "Superior division of the left middle cerebral artery",
+    "Inferior division of the left middle cerebral artery",
+    "Left anterior cerebral artery (A2 segment)",
+    "Left anterior choroidal artery",
+    "Left lenticulostriate artery"
+   ],
+   "answer": 1,
+   "explain": "A fluent (Wernicke) aphasia without weakness implicates the inferior division of the dominant MCA. Jargon speech, impaired comprehension and a contralateral superior quadrantanopia are typical. (A: Superior-division occlusion causes sensory loss, motor weakness and nonfluent aphasia.) (C: A2 occlusion causes leg-predominant weakness, abulia and incontinence.) (D: Anterior choroidal occlusion causes hemiplegia, hemianesthesia and hemianopia.) (E: Lenticulostriate occlusion causes lacunar pure motor or sensory-motor stroke.) Source: Ch 0437, Stroke Syndromes — Middle Cerebral Artery"
+  },
+  {
+   "q": "A 74-year-old man has sudden weakness of the left foot and leg, mild left arm weakness, urinary incontinence and a striking delay in verbal and motor responses. Which artery is most likely affected?",
+   "options": [
+    "Right middle cerebral artery, superior division",
+    "Right posterior cerebral artery, P2 segment",
+    "Right anterior cerebral artery, A2 segment",
+    "Right vertebral artery",
+    "Basilar artery"
+   ],
+   "answer": 2,
+   "explain": "Single A2 occlusion causes contralateral foot and leg paralysis, lesser arm paresis, urinary incontinence and abulia (delayed verbal and motor responses). (A: Superior-division MCA affects the face and arm with nonfluent aphasia, not leg-predominant weakness.) (B: P2 occlusion causes hemianopia and memory or visual-cognitive deficits.) (D: Hemiparesis is not a typical feature of vertebral occlusion.) (E: Basilar occlusion causes bilateral long-tract, cranial nerve and cerebellar signs.) Source: Ch 0437, Stroke Syndromes — Anterior Cerebral Artery"
+  },
+  {
+   "q": "A 63-year-old woman reports three episodes in a month of painless loss of vision in her left eye, described as \"a shade coming down\", each lasting a few minutes. In about what proportion of symptomatic cases of the underlying arterial disease does this symptom serve as a warning?",
+   "options": [
+    "~5%",
+    "~50%",
+    "~75%",
+    "~25%",
+    "~85%"
+   ],
+   "answer": 3,
+   "explain": "In ~25% of symptomatic internal carotid disease, recurrent transient monocular blindness (amaurosis fugax) warns of the lesion. (A: Understates the frequency given in the chapter.) (B: Overstates it.) (C: 75% is the share of people whose PCAs both arise from the basilar bifurcation.) (E: ~85% is the proportion of ischemic stroke patients with hemiparesis.) Source: Ch 0437, Stroke Syndromes — Internal Carotid Artery"
+  },
+  {
+   "q": "A 58-year-old man has a left third nerve palsy with a dilated, unreactive pupil and the eye deviated \"down and out\", plus weakness of the right face, arm and leg. What is this syndrome?",
+   "options": [
+    "Claude's syndrome",
+    "Lateral medullary syndrome",
+    "Déjérine-Roussy syndrome",
+    "Medial medullary syndrome",
+    "Weber's syndrome"
+   ],
+   "answer": 4,
+   "explain": "Weber's syndrome is a third nerve palsy with contralateral hemiplegia, localized to the cerebral peduncle (P1 territory). (A: Claude's syndrome is a third nerve palsy with contralateral ataxia (red nucleus or dentatorubrothalamic tract).) (B: Lateral medullary syndrome has no third nerve palsy and no hemiparesis.) (C: Déjérine-Roussy is thalamic hemisensory loss followed by burning pain.) (D: Medial medullary syndrome causes ipsilateral tongue weakness with contralateral face-sparing hemiparesis.) Source: Ch 0437, P1 Syndromes"
+  },
+  {
+   "q": "A 69-year-old man has sudden vertigo, diplopia, hoarseness and difficulty swallowing. Exam shows a left Horner's syndrome, loss of pain sensation on the left face and the right limbs and trunk. There is no limb weakness. Which vessel is most often responsible for this syndrome?",
+   "options": [
+    "Left vertebral artery",
+    "Left anterior inferior cerebellar artery",
+    "Basilar artery",
+    "Left superior cerebellar artery",
+    "Anterior spinal artery"
+   ],
+   "answer": 0,
+   "explain": "This is the lateral medullary (Wallenberg) syndrome. Most cases result from ipsilateral vertebral artery occlusion; in the remainder, PICA occlusion is responsible. (B: AICA occlusion characteristically adds ipsilateral deafness and facial weakness.) (C: Basilar occlusion causes bilateral long-tract signs.) (D: SCA occlusion causes ipsilateral ataxia with contralateral pain and temperature loss, but not hoarseness or dysphagia.) (E: Anterior spinal artery occlusion can cause quadriparesis.) Source: Ch 0437, Vertebral and Posterior Inferior Cerebellar Arteries"
+  },
+  {
+   "q": "A 78-year-old woman recovering from cardiac arrest says she cannot see. Pupillary light reflexes are brisk. She later insists her vision is fine and walks into furniture. What explains her presentation?",
+   "options": [
+    "Bilateral optic nerve infarction",
+    "Bilateral distal posterior cerebral artery infarction (Anton's syndrome)",
+    "Left PCA infarction extending into the splenium",
+    "Bilateral anterior cerebral artery infarction",
+    "Central retinal artery occlusion"
+   ],
+   "answer": 1,
+   "explain": "Bilateral distal PCA infarction causes cortical blindness with preserved pupillary light reactions. Unawareness or denial of the blindness is Anton's syndrome. (A: Optic nerve lesions would impair the pupillary light reflex.) (C: Dominant PCA infarction with splenial extension causes alexia without agraphia.) (D: Bilateral ACA infarction causes abulia, paraparesis and incontinence.) (E: Retinal ischemia is monocular and would not explain denial of blindness.) Source: Ch 0437, P2 Syndromes"
+  },
+  {
+   "q": "A 72-year-old man with atrial fibrillation is found somnolent with myoclonic jerking interpreted as a new seizure. Exam shows bilateral ptosis and pupils that are asymmetric and react poorly to light. What finding on noncontrast CT would best support the most likely diagnosis?",
+   "options": [
+    "Hyperdense middle cerebral artery sign",
+    "Diffuse cerebral edema",
+    "Hyperdense basilar artery sign",
+    "Subarachnoid blood in the basal cisterns",
+    "Normal scan, confirming a primary seizure disorder"
+   ],
+   "answer": 2,
+   "explain": "Embolic occlusion of the top of the basilar causes sudden bilateral signs (ptosis, pupillary asymmetry or no light reaction, somnolence) and myoclonic jerking that simulates seizure. A hyperdense basilar artery sign or CTA establishes the diagnosis. (A: A hyperdense MCA suggests MCA clot, which would not explain bilateral brainstem signs.) (B: Not the described diagnostic sign.) (D: SAH is not the described syndrome.) (E: The chapter warns to suspect this treatable syndrome in a presumed new-onset seizure with cranial nerve deficits.) Source: Ch 0437, P2 Syndromes (top of the basilar)"
+  },
+  {
+   "q": "A 64-year-old man has unsteady gait, headache, dizziness and vomiting for 6 hours. Exam shows left limb dysmetria and neck stiffness; he is alert. CT shows a subtle left cerebellar hypodensity. What is the main early danger that needs close monitoring?",
+   "options": [
+    "Hemorrhagic transformation causing subarachnoid hemorrhage",
+    "Development of a lateral medullary syndrome",
+    "Seizures from cortical irritation",
+    "Swelling with brainstem compression or hydrocephalus causing respiratory arrest",
+    "Progression to cortical blindness"
+   ],
+   "answer": 3,
+   "explain": "Cerebellar infarction can swell and cause brainstem herniation or hydrocephalus, leading to respiratory arrest. Early signs may be limited to gait unsteadiness, headache, dizziness, nausea and vomiting. Neurosurgical decompression often gives an excellent outcome. (A: Not the complication the chapter emphasizes.) (B: Lateral medullary syndrome reflects vertebral or PICA occlusion of the medulla, not a consequence of cerebellar swelling.) (C: The cerebellum is not cortex.) (E: Cortical blindness comes from bilateral occipital (PCA) infarction.) Source: Ch 0437, Vertebral and Posterior Inferior Cerebellar Arteries"
+  },
+  {
+   "q": "A 67-year-old man has had several 10- to 20-minute episodes a day of vertigo, double vision, slurred speech and numbness around the mouth. Symptoms sometimes affect both sides of the body. Between episodes his exam is normal. What do these events most likely herald?",
+   "options": [
+    "Lacunar infarction of the internal capsule",
+    "Acephalgic migraine",
+    "Subclavian steal",
+    "Superior division MCA embolism",
+    "Atherothrombotic occlusion of the distal vertebral or proximal basilar artery"
+   ],
+   "answer": 4,
+   "explain": "Repetitive short (5–30 min) TIAs several times a day with vertigo, diplopia, dysarthria and circumoral numbness, especially bilateral, warn of impending distal vertebral or proximal basilar atherothrombotic occlusion. (A: Lacunar syndromes are pure motor or sensory-motor and unilateral.) (B: Acephalgic migraine deficits migrate slowly across a limb.) (C: Subclavian steal is provoked by arm exercise.) (D: MCA embolism affects the anterior circulation (aphasia, hemiparesis), not vertigo and bilateral brainstem symptoms.) Source: Ch 0437, Basilar Artery"
+  },
+  {
+   "q": "A 70-year-old woman has a left PCA infarction. Her visual field defect is a contralateral homonymous hemianopia. Which feature usually distinguishes this from the hemianopia caused by an MCA stroke?",
+   "options": [
+    "The PCA hemianopia usually does not spare the macula",
+    "The PCA hemianopia is usually monocular",
+    "The MCA hemianopia usually involves only the lower quadrant",
+    "The PCA hemianopia is always accompanied by alexia",
+    "The MCA hemianopia usually does not spare the macula"
+   ],
+   "answer": 0,
+   "explain": "P2 occlusion usually causes contralateral homonymous hemianopia without macular sparing. MCA strokes typically spare the macula because the calcarine cortex is perfused by P2. (B: Homonymous hemianopia affects both eyes.) (C: MCA lesions produce hemianopia, or quadrantanopia with isolated temporal or parietal infarcts.) (D: Alexia requires dominant-side involvement extending to the splenium; it is not always present.) (E: Reverses the relationship.) Source: Ch 0437, P2 Syndromes"
+  },
+  {
+   "q": "A 55-year-old man has recurrent episodes of dizziness and vertigo brought on by vigorous use of his left arm. What is the mechanism?",
+   "options": [
+    "Embolism from a left carotid plaque",
+    "Reversal of flow in the left vertebral artery due to proximal subclavian occlusion",
+    "Dissection of the V2 segment of the left vertebral artery",
+    "Occlusion of the left posterior inferior cerebellar artery",
+    "Compression of the vertebral artery by osteophytes during neck rotation"
+   ],
+   "answer": 1,
+   "explain": "Subclavian occlusion proximal to the vertebral origin reverses flow in the ipsilateral vertebral artery. Exercising that arm increases demand and produces posterior circulation TIAs (subclavian steal). (A: Carotid emboli cause anterior-circulation symptoms and are not arm-provoked.) (C: V2 dissection is not triggered by arm use.) (D: PICA occlusion causes a fixed lateral medullary or cerebellar infarct.) (E: Osteophytic encroachment is rare and is not linked to arm exercise in the chapter.) Source: Ch 0437, Vertebral and Posterior Inferior Cerebellar Arteries"
+  },
+  {
+   "q": "A 49-year-old woman has a neck injury followed by headache and a posterior circulation TIA. An extracranial vertebral artery dissection is suspected. Which MRI sequence is used to visualize the dissection?",
+   "options": [
+    "Diffusion-weighted imaging",
+    "FLAIR",
+    "MRI with fat saturation",
+    "Iron-sensitive imaging",
+    "Gadolinium perfusion imaging"
+   ],
+   "answer": 2,
+   "explain": "MRI with fat saturation visualizes extra- or intracranial arterial dissection by imaging clotted blood within the vessel wall. (A: DWI identifies acute infarction.) (B: FLAIR shows established infarction from days to years.) (D: Iron-sensitive imaging detects microbleeds, as in amyloid angiopathy.) (E: Perfusion imaging measures the penumbra.) Source: Ch 0437, MRI"
+  },
+  {
+   "q": "A 61-year-old man had a 40-minute episode of right hand weakness that fully resolved. Noncontrast CT is normal. Why might MRI be valuable in this patient?",
+   "options": [
+    "MRI is faster and more widely available than CT",
+    "MRI underestimates stenosis less than conventional angiography",
+    "FLAIR detects infarction within minutes of onset",
+    "Identifying new infarction on MRI is a strong predictor of subsequent stroke",
+    "MRI is required before antiplatelet therapy"
+   ],
+   "answer": 3,
+   "explain": "MRI may be useful in TIA because it is more likely to identify new infarction, which is a strong predictor of subsequent stroke. (A: MRI is more expensive, slower and less available than CT.) (B: MRA tends to overestimate high-grade stenosis compared with conventional angiography.) (C: DWI, not FLAIR, detects infarction within minutes; FLAIR shows older infarcts.) (E: The chapter states no such requirement.) Source: Ch 0437, MRI"
+  }
+ ]
+},
+{
  "id": "harrison-ch0438-ischemic-stroke",
  "name": "Ischemic Stroke (Harrison Ch 438)",
  "blurb": "Step 2 CK review of Harrison's 22e Chapter 438: Ischemic Stroke.",
@@ -99197,6 +101675,384 @@ const HARRISON_TOPICS = [
    ],
    "answer": 1,
    "explain": "In cryptogenic stroke with a larger PFO, device closure reduced recurrent stroke (HR 0.41, ~1%/year absolute). (A: For PFO with DVT or hypercoagulability.) (C: Xa inhibitors failed in embolic stroke of undetermined source.) (D: No carotid lesion.) (E: Harmful and irrelevant.) Source: Ch 0438, Cardioembolic Stroke; Patent Foramen Ovale"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0439-intracerebral-hemorrhage",
+ "name": "Intracerebral Hemorrhage (Harrison Ch 439)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 439: Intracerebral Hemorrhage.",
+ "chapter": "Neurology",
+ "flashcards": [
+  {
+   "front": "Imaging study of choice for suspected acute ICH?",
+   "back": "Noncontrast head CT: highly sensitive and specific; imaging is required to distinguish ICH from ischemic stroke"
+  },
+  {
+   "front": "Short-term mortality of ICH?",
+   "back": "~35–45% die within the first month (ICH is ~10% of strokes)"
+  },
+  {
+   "front": "Main causes of ICH?",
+   "back": "Hypertension, coagulopathy, sympathomimetic drugs (cocaine, methamphetamine), cerebral amyloid angiopathy"
+  },
+  {
+   "front": "One of the most important causes of ICH in the young?",
+   "back": "Cocaine or methamphetamine use (frequent cause of stroke at age <45)"
+  },
+  {
+   "front": "Typical sites of hypertensive ICH?",
+   "back": "Putamen (most common), globus pallidus, thalamus, cerebellar hemisphere, pons: rupture of small deep penetrating arteries"
+  },
+  {
+   "front": "ICH outside typical hypertensive sites or in a nonhypertensive or young patient: next step?",
+   "back": "Look for other causes (vascular malformation, tumor, coagulopathy, vasculitis, CAA): MRA, CTA or conventional angiography"
+  },
+  {
+   "front": "Time course of hypertensive vs anticoagulant-related ICH?",
+   "back": "Hypertensive: develops over 30–90 min; anticoagulant-associated: may evolve over 24–48 h"
+  },
+  {
+   "front": "How often does hematoma expansion occur without coagulopathy?",
+   "back": "About one-third have significant expansion within the first day"
+  },
+  {
+   "front": "AHA/ASA SBP target in acute spontaneous ICH?",
+   "back": "130–150 mmHg (rapid lowering to <140 is safe if initial SBP 150–220)"
+  },
+  {
+   "front": "Preferred IV antihypertensives in ICH?",
+   "back": "Agents with less cerebral vasodilation: nicardipine, clevidipine, labetalol, esmolol"
+  },
+  {
+   "front": "Adverse effect of aggressive BP lowering in ATACH2?",
+   "back": "Increased renal adverse events (no outcome difference)"
+  },
+  {
+   "front": "Target cerebral perfusion pressure with an ICP monitor?",
+   "back": "CPP (MAP − ICP) 60 to ≥70 mmHg"
+  },
+  {
+   "front": "Presumptive treatment of herniation in ICH?",
+   "back": "Intubation and sedation, osmotic diuretics (mannitol or hypertonic saline), head-of-bed elevation, while obtaining surgical consult"
+  },
+  {
+   "front": "Timing goal for coagulopathy reversal in ICH?",
+   "back": "Rapid reversal, ideally within 1 h of presentation"
+  },
+  {
+   "front": "Reversal of warfarin (VKA)-associated ICH?",
+   "back": "Prothrombin complex concentrate plus vitamin K; FFP only if PCC unavailable (more volume, slower)"
+  },
+  {
+   "front": "Reversal of dabigatran?",
+   "back": "Idarucizumab (monoclonal antibody)"
+  },
+  {
+   "front": "Reversal of apixaban or rivaroxaban?",
+   "back": "Andexanet alfa; PCC reasonable if andexanet unavailable (partial reversal)"
+  },
+  {
+   "front": "Platelet transfusion in ICH: when indicated and when not?",
+   "back": "Indicated if platelets <50,000/μL; no benefit and possible harm for antiplatelet users without thrombocytopenia"
+  },
+  {
+   "front": "Recombinant factor VIIa and tranexamic acid in ICH?",
+   "back": "Neither improves outcome; factor VIIa not recommended (reduced expansion only)"
+  },
+  {
+   "front": "Glucocorticoids for ICH?",
+   "back": "Not recommended (exception: CAA-related vasculitis may benefit from oral glucocorticoids)"
+  },
+  {
+   "front": "Lumbar puncture in ICH?",
+   "back": "Avoid: may induce cerebral herniation"
+  },
+  {
+   "front": "CT/CTA 'spot sign'?",
+   "back": "Enhancement within hematoma = ongoing bleeding; predicts expansion, higher mortality, worse function"
+  },
+  {
+   "front": "Putaminal hemorrhage: sentinel sign and eye deviation?",
+   "back": "Contralateral hemiparesis (internal capsule); eyes deviate away from the hemiparesis"
+  },
+  {
+   "front": "Signs of a large putaminal hemorrhage causing brainstem compression?",
+   "back": "Stupor to coma, irregular respiration, dilated fixed ipsilateral pupil, decerebrate rigidity"
+  },
+  {
+   "front": "Thalamic hemorrhage: key features?",
+   "back": "Contralateral hemiparesis + prominent all-modality sensory loss; eyes deviated down and in, vertical gaze palsy, unreactive pupils"
+  },
+  {
+   "front": "Late pain syndrome after thalamic hemorrhage?",
+   "back": "Déjérine-Roussy: chronic contralateral pain"
+  },
+  {
+   "front": "Pontine hemorrhage: presentation?",
+   "back": "Deep coma with quadriplegia over minutes, decerebrate rigidity, pinpoint reactive pupils, absent reflex horizontal eye movements, hyperpnea"
+  },
+  {
+   "front": "Cerebellar hemorrhage: presentation?",
+   "back": "Over hours: occipital headache, repeated vomiting, gait ataxia; ipsilateral gaze paresis or CN VI palsy"
+  },
+  {
+   "front": "Cerebellar ICH with falling consciousness or hydrocephalus: management?",
+   "back": "Immediate neurosurgical consult; evacuation can be lifesaving: not ventricular drainage alone"
+  },
+  {
+   "front": "Cerebellar ICH: who may avoid surgery?",
+   "back": "Alert patient, no focal brainstem signs, small hematoma (>1 cm needs close observation)"
+  },
+  {
+   "front": "Lobar hemorrhage deficits by lobe?",
+   "back": "Occipital: hemianopsia; left temporal: aphasia/confusion; parietal: hemisensory loss; frontal: arm weakness"
+  },
+  {
+   "front": "Most common cause of lobar hemorrhage in the elderly?",
+   "back": "Cerebral amyloid angiopathy (single or recurrent lobar bleeds; associated with dementia)"
+  },
+  {
+   "front": "MRI clue to cerebral amyloid angiopathy?",
+   "back": "Cortical microbleeds on susceptibility-weighted imaging; multiple hemorrhages over months to years"
+  },
+  {
+   "front": "Definitive diagnosis of CAA?",
+   "back": "Pathology: Congo red staining of amyloid in cerebral vessels"
+  },
+  {
+   "front": "Antithrombotics in patients with high-risk CAA features?",
+   "back": "Avoid oral anticoagulants; antiplatelets allowed if atherothrombotic indication"
+  },
+  {
+   "front": "Hypertensive encephalopathy: features?",
+   "back": "Malignant HTN with headache, vomiting, seizures, confusion to coma, papilledema; focal signs infrequent; posterior edema on MRI"
+  },
+  {
+   "front": "BP lowering: hypertensive encephalopathy vs hypertensive ICH?",
+   "back": "Encephalopathy: less aggressive (rapid lowering can cause stroke); hypertensive ICH: SBP to 130–150"
+  },
+  {
+   "front": "Clue favoring hypertensive ICH over hypertensive encephalopathy with ICH?",
+   "back": "No prior mental-status change or other prodrome before the hemorrhage"
+  },
+  {
+   "front": "ICH from venous sinus thrombosis: treatment?",
+   "back": "IV anticoagulation despite the hemorrhage"
+  },
+  {
+   "front": "Metastatic tumors most associated with ICH?",
+   "back": "Choriocarcinoma, melanoma, renal cell, thyroid, lung, hepatocellular carcinoma"
+  },
+  {
+   "front": "Hypertension-related ICH prevention?",
+   "back": "Control chronic hypertension, eliminate excess alcohol, stop cocaine/amphetamines"
+  },
+  {
+   "front": "AVM: typical presentation?",
+   "back": "Ages 10–30, men > women: headache, focal seizures (~30%), ICH (half present this way)"
+  },
+  {
+   "front": "AVM vs aneurysmal SAH bleeding?",
+   "back": "AVM blood usually not in basal cisterns; symptomatic vasospasm rare; onset headache less explosive"
+  },
+  {
+   "front": "AVM annual bleeding risk: unruptured vs previously ruptured?",
+   "back": "Unruptured ~2–4%/yr; previously ruptured up to 17%/yr (at least first year)"
+  },
+  {
+   "front": "Gold standard imaging for AVM anatomy?",
+   "back": "Conventional angiography (MRI better than CT for diagnosis)"
+  },
+  {
+   "front": "Treatment of an accessible AVM that has bled?",
+   "back": "Surgery, often with preoperative embolization; radiosurgery alternative (sclerosis over 2–3 yr)"
+  },
+  {
+   "front": "ARUBA trial lesson for unruptured AVMs?",
+   "back": "Intervention worse (31% vs 10% death/stroke): argues against routine intervention"
+  },
+  {
+   "front": "Hereditary syndrome with familial AVMs and capillary telangiectasias?",
+   "back": "Hereditary hemorrhagic telangiectasia (Osler-Rendu-Weber): endoglin or ALK1"
+  },
+  {
+   "front": "Incidental developmental venous anomaly on MRI?",
+   "back": "Ignore: resection can cause venous infarction and hemorrhage"
+  },
+  {
+   "front": "Dural AV fistula: presentation and association?",
+   "back": "Pulsatile tinnitus (pulse-synchronous bruit), headache; associated with dural sinus thrombosis; usually curable"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 62-year-old man with poorly controlled hypertension becomes deeply comatose with quadriplegia within a few minutes. Examination shows decerebrate rigidity, 1-mm pupils that react to light, absent horizontal eye movements on head turning, hyperpnea and profuse sweating. Where is the hemorrhage most likely located?",
+   "options": [
+    "Putamen",
+    "Thalamus",
+    "Pons",
+    "Cerebellar hemisphere",
+    "Occipital lobe"
+   ],
+   "answer": 2,
+   "explain": "Pontine hemorrhage causes deep coma with quadriplegia over a few minutes. It also causes decerebrate rigidity, pinpoint (1 mm) reactive pupils, impaired oculocephalic and caloric horizontal eye movements, hyperpnea, severe hypertension and hyperhidrosis. (A: Putaminal hemorrhage causes contralateral hemiparesis evolving over minutes, with eyes deviated away from the hemiparesis. Large bleeds cause a dilated, fixed ipsilateral pupil, not pinpoint pupils.) (B: Thalamic hemorrhage gives downward and inward eye deviation, vertical gaze palsy and unreactive pupils.) (D: Cerebellar hemorrhage develops over hours, with occipital headache, vomiting and gait ataxia.) (E: Occipital lobar hemorrhage mainly causes hemianopsia.) Source: Ch 0439, Clinical Manifestations"
+  },
+  {
+   "q": "A 74-year-old woman taking warfarin for atrial fibrillation develops sudden left hemiparesis. Noncontrast CT shows a right putaminal hematoma, and her INR is markedly elevated. Prothrombin complex concentrate is available. Which is the most appropriate reversal strategy?",
+   "options": [
+    "Prothrombin complex concentrate with concurrent vitamin K",
+    "Fresh frozen plasma alone",
+    "Idarucizumab",
+    "Platelet transfusion",
+    "Recombinant factor VIIa"
+   ],
+   "answer": 0,
+   "explain": "For patients taking vitamin K antagonists, rapid correction is achieved with prothrombin complex concentrate, with vitamin K given concurrently. (B: FFP is an alternative, but it needs larger volumes and more time, so it is not recommended if PCC is available.) (C: Idarucizumab reverses dabigatran, not warfarin.) (D: Platelet transfusion is indicated for thrombocytopenia (<50,000/μL), not for VKA coagulopathy.) (E: Recombinant factor VIIa reduced hematoma expansion without improving outcome, and it is not recommended.) Source: Ch 0439, Treatment — Acute Management"
+  },
+  {
+   "q": "A 68-year-old man develops occipital headache, repeated vomiting and inability to walk over several hours. CT shows a 3-cm right cerebellar hematoma compressing the fourth ventricle, with dilated lateral ventricles. Over the next hour he becomes stuporous. What is the most appropriate management?",
+   "options": [
+    "External ventricular drainage alone",
+    "Observation with serial neurologic examinations",
+    "IV glucocorticoids",
+    "Urgent surgical evacuation of the hematoma",
+    "Lumbar puncture to relieve pressure"
+   ],
+   "answer": 3,
+   "explain": "In cerebellar hemorrhage with falling consciousness and obstructive hydrocephalus, immediate surgical evacuation before severe brainstem compression may be lifesaving. Hydrocephalus from a cerebellar hematoma generally needs evacuation. (A: Hydrocephalus from cerebellar hematoma should usually not be treated with ventricular drainage alone.) (B: Observation suits an alert patient without brainstem signs and a small hematoma. This patient is deteriorating.) (C: Glucocorticoids are not recommended for ICH.) (E: Lumbar puncture should be avoided, because it may induce herniation.) Source: Ch 0439, Clinical Manifestations; Acute Management"
+  },
+  {
+   "q": "An 81-year-old woman with progressive memory decline presents with a right parietal lobar hemorrhage. She has had a left occipital hemorrhage 2 years ago. Her blood pressure has always been normal. Susceptibility-weighted MRI shows numerous cortical microbleeds. What is the most likely cause?",
+   "options": [
+    "Hypertensive small-vessel rupture",
+    "Cerebral amyloid angiopathy",
+    "Arteriovenous malformation",
+    "Hemorrhagic metastasis",
+    "Capillary telangiectasia"
+   ],
+   "answer": 1,
+   "explain": "CAA is a disease of the elderly. It is associated with dementia, causes single and recurrent lobar hemorrhages, and is suspected when multiple hemorrhages occur over years or when cortical microbleeds appear on susceptibility-weighted MRI. (A: Hypertensive ICH involves deep sites (putamen, thalamus, cerebellum, pons), and this patient is normotensive.) (C: AVM bleeds typically present at ages 10–30.) (D: Hemorrhage into a tumor is possible, but recurrent lobar bleeds with microbleeds and dementia point to CAA.) (E: Capillary telangiectasias are usually in the brainstem and rarely cause significant symptoms.) Source: Ch 0439, Other Causes of ICH"
+  },
+  {
+   "q": "A 70-year-old man taking apixaban for atrial fibrillation presents with a left frontal lobar hemorrhage on CT. Which agent is used to reverse apixaban?",
+   "options": [
+    "Vitamin K",
+    "Idarucizumab",
+    "Protamine",
+    "Tranexamic acid",
+    "Andexanet alfa"
+   ],
+   "answer": 4,
+   "explain": "The oral Xa inhibitors apixaban and rivaroxaban are reversed with andexanet alfa. PCC is reasonable if andexanet is unavailable. (A: Vitamin K is given with PCC to reverse vitamin K antagonists.) (B: Idarucizumab is the monoclonal antibody that reverses dabigatran.) (C: Protamine is not discussed as a reversal agent in this chapter.) (D: Tranexamic acid did not alter outcome in a large randomized ICH trial.) Source: Ch 0439, Treatment — Acute Management"
+  },
+  {
+   "q": "A 66-year-old man has a spontaneous left thalamic hemorrhage confirmed on CT 2 hours after onset. His blood pressure is 196/104 mmHg, he is drowsy but protecting his airway, and he has no ICP monitor. According to the most recent AHA/ASA guidelines cited in the chapter, what systolic target should be achieved and maintained?",
+   "options": [
+    "130–150 mmHg",
+    "90–110 mmHg",
+    "170–190 mmHg",
+    "200–220 mmHg",
+    "No lowering until 24 hours have passed"
+   ],
+   "answer": 0,
+   "explain": "The most recent AHA/ASA guidelines for spontaneous ICH endorse achieving and maintaining a target SBP of 130–150 mmHg, to avoid unintended hypoperfusion. (B: Lowering this far risks hypoperfusion and is not a guideline target.) (C: A target of <180 mmHg was the comparator arm in INTERACT2. The lower target shifted outcomes toward benefit.) (D: Leaving SBP this high is not the endorsed target, and higher BP may promote hematoma expansion.) (E: BP is maintained only until CT confirms ICH. After that, prompt lowering to target is endorsed.) Source: Ch 0439, Emergency Management"
+  },
+  {
+   "q": "A 63-year-old hypertensive woman develops right hemiparesis with dense right-sided loss of all sensory modalities. Her eyes are deviated downward and inward as if looking at her nose, her pupils are unequal and unreactive, and she cannot look up. Where is the hemorrhage most likely located?",
+   "options": [
+    "Left putamen",
+    "Right cerebellar hemisphere",
+    "Left thalamus",
+    "Pons",
+    "Left frontal lobe"
+   ],
+   "answer": 2,
+   "explain": "Thalamic hemorrhage causes contralateral hemiparesis and a prominent all-modality sensory deficit. Extension into the upper midbrain deviates the eyes downward and inward, makes the pupils unequal and unreactive, and paralyzes vertical gaze. A left-sided bleed explains right-sided signs. (A: Putaminal hemorrhage causes hemiparesis with the eyes deviated away from the hemiparesis, not downward and inward.) (B: Cerebellar hemorrhage presents with ataxia, vomiting and lateral gaze paresis.) (D: Pontine hemorrhage causes coma, quadriplegia and pinpoint reactive pupils.) (E: Frontal lobar hemorrhage mainly causes arm weakness.) Source: Ch 0439, Clinical Manifestations"
+  },
+  {
+   "q": "A 27-year-old normotensive man without drug use develops sudden headache and left homonymous hemianopia. CT shows a right occipital lobar hematoma. Coagulation studies and platelet count are normal. What is the most appropriate next step to establish the cause?",
+   "options": [
+    "Lumbar puncture",
+    "Repeat noncontrast CT in 2 weeks with no further evaluation",
+    "Serum apolipoprotein E genotyping",
+    "Vascular imaging with CT angiography, MR angiography or conventional angiography",
+    "Empiric oral glucocorticoids"
+   ],
+   "answer": 3,
+   "explain": "MRA, CTA or conventional angiography is used when the cause is uncertain, particularly in a young or nonhypertensive patient whose hematoma is not in a typical hypertensive site. (A: Lumbar puncture is generally unnecessary and may induce herniation.) (B: Clot becomes isodense after about 2 weeks. Waiting without vascular imaging risks missing a malformation.) (C: ApoE variants are markers of amyloid angiopathy, a disease of the elderly.) (E: Oral glucocorticoids are considered only for CAA-associated vasculitis, and glucocorticoids are not recommended for ICH.) Source: Ch 0439, Laboratory and Imaging Evaluation"
+  },
+  {
+   "q": "A 34-year-old woman with headache and seizures is found to have superior sagittal sinus thrombosis with a parasagittal hemorrhage and surrounding edema. What is the most appropriate treatment for the sinus thrombosis?",
+   "options": [
+    "Withhold all antithrombotic therapy because of the hemorrhage",
+    "IV anticoagulation",
+    "Platelet transfusion",
+    "Recombinant factor VIIa",
+    "Craniotomy for hematoma evacuation as the sole treatment"
+   ],
+   "answer": 1,
+   "explain": "Despite the hemorrhage, IV anticoagulation is indicated in venous sinus thrombosis. It reduces venous hypertension and limits venous ischemia and further bleeding. (A: The chapter specifically says to anticoagulate despite the hemorrhage.) (C: Platelet transfusion is for ICH with thrombocytopenia.) (D: Recombinant factor VIIa is not recommended in ICH.) (E: Bleeding is driven by venous hypertension, which anticoagulation addresses.) Source: Ch 0439, Other Causes of ICH"
+  },
+  {
+   "q": "A 24-year-old man with a history of focal seizures presents with headache and a lobar hemorrhage. A systolic-diastolic bruit is heard over his left eye. MRI shows a tangle of abnormal vessels forming a wedge from the cortex to the ventricle. Which study is the gold standard for defining the precise anatomy of this lesion?",
+   "options": [
+    "Conventional x-ray angiography",
+    "Noncontrast CT",
+    "Lumbar puncture",
+    "Amyloid PET",
+    "Susceptibility-weighted MRI"
+   ],
+   "answer": 0,
+   "explain": "The picture fits an AVM: young age, seizures, a bruit over the eye, and a wedge-shaped tangle from cortex to ventricle. Once identified, conventional x-ray angiography is the gold standard for evaluating its precise anatomy. (B: Noncontrast CT may only show calcification. MRI is better than CT for diagnosis.) (C: Lumbar puncture risks herniation and does not define vascular anatomy.) (D: Amyloid PET images amyloid-beta in CAA.) (E: Susceptibility-weighted MRI detects microbleeds, as in CAA.) Source: Ch 0439, Arteriovenous Malformations"
+  },
+  {
+   "q": "A 45-year-old woman has an MRI for migraine. It shows an isolated developmental venous anomaly in the right frontal white matter, with no hemorrhage or other lesion. What is the most appropriate management?",
+   "options": [
+    "Surgical resection",
+    "Stereotactic radiosurgery",
+    "Endovascular embolization",
+    "Long-term anticoagulation",
+    "No intervention; regard it as an incidental finding"
+   ],
+   "answer": 4,
+   "explain": "Developmental venous anomalies are functional venous channels of little clinical significance. They should be ignored when found incidentally. (A: Resection of these anomalies may cause venous infarction and hemorrhage.) (B: Radiosurgery is used for AVMs, not for incidental venous anomalies.) (C: Embolization is used before AVM surgery and is not indicated here.) (D: There is no indication for anticoagulation.) Source: Ch 0439, Cavernous Angiomas (developmental venous anomalies)"
+  },
+  {
+   "q": "A 38-year-old man with chronic headaches has an incidentally discovered brain arteriovenous malformation that has never bled. He asks about treatment. Based on the ARUBA trial, what is the most appropriate recommendation?",
+   "options": [
+    "Surgical resection to eliminate future bleeding risk",
+    "Endovascular embolization followed by surgery",
+    "Medical management rather than routine intervention",
+    "Gamma-knife radiosurgery",
+    "Lifelong anticoagulation"
+   ],
+   "answer": 2,
+   "explain": "ARUBA was stopped early for harm. Death or symptomatic stroke occurred in 10% of the medical arm vs 31% of the intervention arm, which argues against routine intervention for unruptured AVMs. (A: Surgery was one of the intervention strategies that fared worse in ARUBA.) (B: Combined embolization and surgery was also part of the harmed intervention arm.) (D: Gamma-knife was included in the intervention arm as well.) (E: Anticoagulation is not an AVM treatment.) Source: Ch 0439, Arteriovenous Malformations"
+  },
+  {
+   "q": "A 29-year-old woman with chronic glomerulonephritis presents with blood pressure 240/140 mmHg, severe headache, vomiting, confusion and a generalized seizure. Funduscopy shows papilledema, retinal hemorrhages and exudates. She has no focal deficits, and MRI shows bilateral occipital edema. Which approach to blood pressure is most appropriate?",
+   "options": [
+    "Rapid reduction of systolic pressure to <140 mmHg within the first hour",
+    "No reduction until the seizure etiology is clarified",
+    "Raising the blood pressure to maintain cerebral perfusion",
+    "Less aggressive lowering, avoiding a too-rapid reduction",
+    "Intensive lowering to a systolic of 130–150 mmHg, as for hypertensive intracerebral hemorrhage"
+   ],
+   "answer": 3,
+   "explain": "This is hypertensive encephalopathy from malignant hypertension: headache, vomiting, seizures, confusion, papilledema, no focal signs, and posterior edema. Lowering BP reverses it, but stroke can occur if BP is lowered too rapidly, so less aggressive measures are used. (A: Rapid aggressive lowering risks stroke in hypertensive encephalopathy.) (B: Lowering the blood pressure is what reverses the process.) (C: Raising BP would worsen the syndrome.) (E: Aggressive SBP lowering to 130–150 is considered for hypertensive ICH. The chapter stresses using less aggressive measures in hypertensive encephalopathy.) Source: Ch 0439, Hypertensive Encephalopathy"
+  },
+  {
+   "q": "A 72-year-old man with a left basal ganglia hemorrhage has a CT angiogram that shows a small focus of contrast enhancement within the hematoma. What does this finding most likely indicate?",
+   "options": [
+    "An underlying arteriovenous malformation",
+    "Ongoing bleeding, with increased risk of hematoma expansion",
+    "Ring enhancement of a resolving hematoma",
+    "A hemorrhagic metastasis",
+    "Calcification within the hematoma"
+   ],
+   "answer": 1,
+   "explain": "The \"spot sign\" is one or more small areas of enhancement within a hematoma on CTA or post-contrast CT. It is thought to represent ongoing bleeding and is associated with hematoma expansion, higher mortality and worse function. (A: The deep basal ganglia location in an older patient favors hypertensive ICH, and a spot sign is not a malformation.) (C: Rim enhancement appears after 2–4 weeks, not acutely, and it surrounds the hematoma rather than lying within it.) (D: Tumors are lobar in Table 439-1, and a spot sign denotes active bleeding.) (E: Calcification on CT is a feature described for AVMs, not the spot sign.) Source: Ch 0439, Laboratory and Imaging Evaluation"
   }
  ]
 },
@@ -100567,6 +103423,510 @@ const HARRISON_TOPICS = [
  ]
 },
 {
+ "id": "harrison-ch0444-vascular-dementia",
+ "name": "Vascular Dementia (Harrison Ch 444)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 444: Vascular Dementia.",
+ "chapter": "Neurology",
+ "flashcards": [
+  {
+   "front": "Rank of vascular dementia among causes of dementia?",
+   "back": "Usually second, after Alzheimer's disease; especially common where vascular risk factors are undertreated"
+  },
+  {
+   "front": "What does VCID stand for and mean?",
+   "back": "Vascular contributions to cognitive impairment and dementia: cerebrovascular pathology contributing to cognitive decline, alone or (more commonly) with neurodegeneration"
+  },
+  {
+   "front": "Mixed vs single-etiology dementia: which is more prevalent?",
+   "back": "Mixed (multifactorial) dementias are the rule rather than the exception"
+  },
+  {
+   "front": "Proportion of stroke survivors with some cognitive impairment?",
+   "back": "About half; it increases with longer follow-up"
+  },
+  {
+   "front": "Do silent MRI vascular lesions raise dementia risk?",
+   "back": "Yes: MRI evidence of cerebrovascular disease without symptomatic stroke substantially increases risk of cognitive impairment"
+  },
+  {
+   "front": "SPRINT-MIND: effect of SBP target <120 vs 140 mmHg on cognition?",
+   "back": "Reduced mild cognitive impairment and combined MCI or probable dementia; did not significantly reduce dementia alone"
+  },
+  {
+   "front": "Strategic single-infarct sites that can cause dementia?",
+   "back": "Thalamus, medial temporal cortex, anterior corpus callosum, dominant angular gyrus"
+  },
+  {
+   "front": "Cognitive domains typically hit by non-strategic strokes?",
+   "back": "Executive function, processing speed, visuospatial performance"
+  },
+  {
+   "front": "Stroke factors that raise risk of poststroke cognitive dysfunction?",
+   "back": "Multiple strokes and larger infarcted volume"
+  },
+  {
+   "front": "Cognitive course after a stroke with good recovery?",
+   "back": "Accelerated poststroke cognitive decline (ongoing cerebrovascular disease, loss of cognitive reserve)"
+  },
+  {
+   "front": "Two common age-related cerebral small-vessel diseases?",
+   "back": "Arteriolosclerosis and cerebral amyloid angiopathy"
+  },
+  {
+   "front": "Risk factors for cerebral arteriolosclerosis?",
+   "back": "Age, hypertension, diabetes mellitus"
+  },
+  {
+   "front": "Typical location of arteriolosclerosis-related stroke or hemorrhage?",
+   "back": "Deep penetrating territories: thalamus, basal ganglia, brainstem"
+  },
+  {
+   "front": "Pathology and main risk factor of cerebral amyloid angiopathy?",
+   "back": "β-amyloid in walls of small cerebral arteries, arterioles and capillaries; advancing age"
+  },
+  {
+   "front": "Typical symptomatic presentation of cerebral amyloid angiopathy?",
+   "back": "Lobar intracerebral hemorrhage (cortex/subcortical white matter) or convexity subarachnoid hemorrhage"
+  },
+  {
+   "front": "Alzheimer's therapy complication made more likely by CAA?",
+   "back": "Amyloid-related imaging abnormalities (ARIA) with anti-amyloid immunotherapies"
+  },
+  {
+   "front": "MRI sequence for cerebral microbleeds and their localizing value?",
+   "back": "T2*-weighted (round hypointensities); deep = arteriolosclerosis, lobar = cerebral amyloid angiopathy"
+  },
+  {
+   "front": "Chronic lacunar infarct on FLAIR?",
+   "back": "Hyperintense rim around a hypointense cavitated core, typically 3–15 mm"
+  },
+  {
+   "front": "Size of microinfarcts and how acute ones are seen?",
+   "back": "<3 mm; acute ones as punctate hyperintensities on diffusion-weighted MRI"
+  },
+  {
+   "front": "Significance of white matter hyperintensities?",
+   "back": "Almost ubiquitous with aging; nonspecific marker of gliosis, demyelination or increased water"
+  },
+  {
+   "front": "Binswanger's disease (subcortical arteriosclerotic encephalopathy)?",
+   "back": "Severe diffuse small-vessel white matter injury: gradual cognitive decline with confluent subcortical and periventricular white matter disease"
+  },
+  {
+   "front": "Most common neurodegenerative disease coexisting with VCID, and effect?",
+   "back": "Alzheimer's disease; the combination causes more impairment than either alone"
+  },
+  {
+   "front": "Clinical features suggesting a vascular contribution to dementia?",
+   "back": "Stepwise progression and executive dysfunction (but most VCID shows gradual episodic memory decline)"
+  },
+  {
+   "front": "Mainstay test for detecting cerebrovascular disease in cognitive impairment?",
+   "back": "Brain MRI with FLAIR, diffusion-weighted and T2*-weighted sequences"
+  },
+  {
+   "front": "Is CTA or MRA needed in initial cognitive workup?",
+   "back": "No; use it to find the cause of macroscopic infarcts identified"
+  },
+  {
+   "front": "When to consider genetic testing (CADASIL, hereditary CAA)?",
+   "back": "Particularly young onset, positive family history or suggestive neuroimaging; otherwise unnecessary"
+  },
+  {
+   "front": "Minimum prevention approach for asymptomatic cerebrovascular disease?",
+   "back": "Follow primary stroke prevention guidelines (AHA Life's Essential 8)"
+  },
+  {
+   "front": "BP targets in patients with VCID-type imaging findings?",
+   "back": "<140/90 for all; <130/80 if 10-year CVD risk ≥10% (likely many with silent infarcts or advanced small-vessel disease)"
+  },
+  {
+   "front": "Antiplatelets/statins for asymptomatic infarcts?",
+   "back": "Not established; reasonable if imaging suggests embolic or large-vessel strokes"
+  },
+  {
+   "front": "Arrhythmia screening for asymptomatic infarcts?",
+   "back": "Screen all for atrial fibrillation; consider prolonged cardiac monitoring if embolic-appearing"
+  },
+  {
+   "front": "Symptomatic drugs for VCID by severity?",
+   "back": "Mild-moderate: donepezil, rivastigmine or galantamine; moderate-severe: high-dose donepezil or memantine; shared decision-making"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 74-year-old woman with hypertension and diabetes has 2 years of slowly worsening memory. MRI shows confluent periventricular white matter hyperintensities and several old lacunes. Her evaluation also shows coexisting Alzheimer's disease pathology. Which statement best describes the cause of her dementia?",
+   "options": [
+    "Pure vascular dementia, because vascular lesions are visible on MRI",
+    "Pure Alzheimer's disease, because white matter hyperintensities are a nonspecific finding of aging",
+    "Mixed dementia, the most prevalent pattern, in which vascular and neurodegenerative lesions together cause more impairment than either alone",
+    "Binswanger's disease, which excludes coexisting Alzheimer's pathology",
+    "Cerebral amyloid angiopathy alone, because it is the age-related small-vessel disease"
+   ],
+   "answer": 2,
+   "explain": "Mixed dementias appear more prevalent than single-etiology dementias. Coexisting cerebrovascular and Alzheimer's lesions produce more impairment than expected from each alone. (A: Vascular lesions most commonly occur together with neurodegenerative processes. Their presence does not make the dementia purely vascular.) (B: White matter hyperintensities are nonspecific, but small-vessel disease with lacunes still contributes to cognitive decline.) (D: Binswanger's disease is severe diffuse white matter vascular injury. Nothing in the chapter says it excludes Alzheimer's pathology.) (E: Cerebral amyloid angiopathy typically produces lobar lesions. Her deep lacunes and risk factors point to arteriolosclerosis, and Alzheimer's pathology coexists.) Source: Ch 0444, Introduction; Role of Accompanying Brain Pathologies"
+  },
+  {
+   "q": "A 72-year-old man with long-standing hypertension and diabetes is evaluated for cognitive decline. T2*-weighted MRI shows multiple round hypointense lesions in the pons, thalamus and basal ganglia. There are no lobar lesions. Which small-vessel pathology is most likely?",
+   "options": [
+    "Arteriolosclerosis",
+    "Cerebral amyloid angiopathy",
+    "CADASIL",
+    "Large-artery atherosclerosis with embolism",
+    "Acute microinfarction"
+   ],
+   "answer": 0,
+   "explain": "Arteriolosclerosis has hypertension and diabetes as risk factors. It produces microbleeds in deep penetrating regions such as the pons, thalamus and basal ganglia. (B: Cerebral amyloid angiopathy produces lobar microbleeds.) (C: CADASIL is a rare hereditary form considered with young onset, family history or suggestive imaging.) (D: Large-artery disease does not explain multiple deep microbleeds on T2*.) (E: Acute microinfarcts appear as hyperintensities on diffusion-weighted imaging, not as hypointensities on T2*.) Source: Ch 0444, Cerebral Small-Vessel Disease"
+  },
+  {
+   "q": "A 79-year-old woman has had a right occipital lobar hemorrhage and an episode of convexity subarachnoid hemorrhage. She is now being considered for an anti-amyloid immunotherapy for mild Alzheimer's disease. Which underlying vessel disease is most likely, and what does it imply for therapy?",
+   "options": [
+    "Arteriolosclerosis; it lowers the risk of treatment complications",
+    "Arteriolosclerosis; it increases the risk of amyloid-related imaging abnormalities (ARIA)",
+    "CADASIL; genetic testing is required before treatment",
+    "Cerebral amyloid angiopathy; it lowers the risk of ARIA",
+    "Cerebral amyloid angiopathy; it increases the risk of ARIA"
+   ],
+   "answer": 4,
+   "explain": "Lobar hemorrhage and convexity subarachnoid hemorrhage are typical of cerebral amyloid angiopathy. This small-vessel disease appears to increase the risk of ARIA with Alzheimer's immunotherapies. (A, B: Arteriolosclerosis typically affects deep territories, not lobar regions.) (C: CADASIL testing is reserved for young onset, family history or suggestive imaging.) (D: CAA raises the risk of ARIA; it does not lower it.) Source: Ch 0444, Cerebral Small-Vessel Disease"
+  },
+  {
+   "q": "A 68-year-old man is evaluated for gradual memory decline. He has hypertension, atrial fibrillation and a prior TIA. Which imaging study is the mainstay for detecting and subtyping cerebrovascular disease in this setting?",
+   "options": [
+    "Noncontrast head CT",
+    "Brain MRI including FLAIR, diffusion-weighted and T2*-weighted sequences",
+    "CT angiography of the head and neck",
+    "Diffusion tensor imaging with PSMD analysis",
+    "Functional MRI of cerebrovascular reactivity"
+   ],
+   "answer": 1,
+   "explain": "Brain MRI is the mainstay. It should include FLAIR, diffusion-weighted and T2*-weighted sequences to detect infarcts, acute microinfarcts, microbleeds and white matter hyperintensities. (A: The chapter names MRI, with these sequences, as the mainstay.) (C: Vessel imaging is not required for initial evaluation of cognitive impairment.) (D: Diffusion tensor methods are typically used in research rather than clinical settings.) (E: Cerebrovascular reactivity measurement is generally not performed in clinical practice.) Source: Ch 0444, Approach to the Patient"
+  },
+  {
+   "q": "A 70-year-old man had a single small infarct 6 months ago. Since then his family reports that he cannot form new memories and needs help with his finances. Earlier testing was normal. Which infarct location is most likely to explain dementia from a single stroke?",
+   "options": [
+    "Cerebellar hemisphere",
+    "Occipital pole",
+    "Pontine base",
+    "Thalamus",
+    "Lateral medulla"
+   ],
+   "answer": 3,
+   "explain": "Rare single infarcts in strategic locations can impair episodic memory and function enough to meet dementia criteria. These locations are the thalamus, medial temporal cortex, anterior corpus callosum and dominant angular gyrus. (A, B, C, E: None of these is among the strategic territories the chapter lists for single-infarct dementia.) Source: Ch 0444, Large Cerebral Strokes"
+  },
+  {
+   "q": "A 66-year-old man with cognitive impairment has MRI showing several asymptomatic, embolic-appearing cortical infarcts. He has no history of stroke symptoms. Which next step is recommended?",
+   "options": [
+    "Screen for atrial fibrillation and consider prolonged cardiac monitoring",
+    "Genetic testing for CADASIL",
+    "No further evaluation, because the infarcts are asymptomatic",
+    "Lumbar puncture for amyloid biomarkers before any vascular workup",
+    "Begin memantine as the first intervention"
+   ],
+   "answer": 0,
+   "explain": "Everyone with asymptomatic infarcts should be screened for atrial fibrillation. Those with embolic-appearing infarcts can be considered for prolonged cardiac monitoring. (B: Genetic testing is reserved for young onset, family history or suggestive imaging.) (C: Asymptomatic infarcts still warrant AF screening and risk-factor management.) (D: The chapter recommends AF screening for asymptomatic infarcts. Lumbar puncture is not part of the workup it describes.) (E: Symptomatic drugs do not replace the vascular workup.) Source: Ch 0444, Treatment"
+  },
+  {
+   "q": "A 71-year-old woman has MRI evidence of advanced small-vessel disease and asymptomatic lacunar infarcts. Her estimated 10-year cardiovascular disease risk is 15%. Which blood pressure target is recommended?",
+   "options": [
+    "<150/90 mmHg",
+    "<140/90 mmHg",
+    "<130/80 mmHg",
+    "<120/70 mmHg",
+    "No specific target, because the infarcts are asymptomatic"
+   ],
+   "answer": 2,
+   "explain": "The target is <130/80 mmHg when the estimated 10-year cardiovascular risk is ≥10%. This likely applies to many people with asymptomatic infarcts or advanced small-vessel disease. (A: The chapter gives no such target.) (B: <140/90 mmHg is the target for all individuals; the lower target applies when risk is ≥10%.) (D: SPRINT-MIND tested an SBP <120 target, but the treatment section recommends <130/80 for this risk group.) (E: Treatment should at least follow primary stroke prevention guidelines, which include blood pressure targets.) Source: Ch 0444, Treatment"
+  },
+  {
+   "q": "A 38-year-old man has progressive cognitive decline. MRI shows extensive white matter disease and multiple subcortical infarcts. His mother had strokes in her 40s. What is the most appropriate additional test?",
+   "options": [
+    "Diffusion tensor imaging",
+    "CT angiography of the head and neck",
+    "Functional MRI of cerebrovascular reactivity",
+    "No additional testing, because genetic testing is unnecessary in vascular cognitive impairment",
+    "Genetic testing for a hereditary form such as CADASIL"
+   ],
+   "answer": 4,
+   "explain": "Genetic testing for rare hereditary forms such as CADASIL or hereditary CAA can be considered with particularly young onset, a positive family history or suggestive imaging. All three are present here. (A: Diffusion tensor imaging is mainly a research tool.) (B: Vessel imaging is not required for initial evaluation of cognitive impairment.) (C: Cerebrovascular reactivity testing is generally not performed clinically.) (D: Genetic testing is unnecessary only when young onset, family history and suggestive imaging are all absent.) Source: Ch 0444, Approach to the Patient"
+  },
+  {
+   "q": "A 76-year-old man has moderate-to-severe cognitive impairment attributed mainly to vascular disease after multiple strokes. His family asks about medication for his cognition. Which option is reasonable?",
+   "options": [
+    "Galantamine, as the agent specific to severe disease",
+    "Memantine, an NMDA receptor antagonist",
+    "Rivastigmine, because it substantially restores daily function",
+    "A statin, because statins treat vascular cognitive symptoms",
+    "No drug, because symptomatic drugs show no benefit in vascular cognitive impairment"
+   ],
+   "answer": 1,
+   "explain": "For moderate-to-severe impairment, high-dose donepezil or the NMDA receptor antagonist memantine may be considered. Benefits are modest and similar to those in Alzheimer's disease. (A: Galantamine is listed among the cholinesterase inhibitors for mild-to-moderate impairment.) (C: Impact on daily function is relatively small, hence shared decision-making.) (D: Statins are discussed for secondary stroke prevention, not as treatment for cognitive symptoms.) (E: Trials suggested modest cognitive benefit, so considering these agents may be reasonable.) Source: Ch 0444, Treatment"
+  },
+  {
+   "q": "In the SPRINT-MIND trial, hypertensive adults aged 50 years or older were randomized to a systolic target of <120 or 140 mmHg. Which cognitive outcome was significantly reduced in the intensive group?",
+   "options": [
+    "Dementia alone",
+    "White matter hyperintensity volume as the primary outcome",
+    "Alzheimer's disease diagnosis confirmed at autopsy",
+    "Mild cognitive impairment",
+    "None, because the trial stopped early before cognitive outcomes could be assessed"
+   ],
+   "answer": 3,
+   "explain": "Intensive SBP lowering reduced mild cognitive impairment (HR 0.81) and combined MCI or probable dementia (HR 0.85). (A: The reduction in dementia alone was not significant (HR 0.83, CI 0.67–1.04).) (B: The chapter reports cognitive outcomes, not white matter hyperintensity volume.) (C: The trial measured all-cause cognitive impairment, not autopsy-confirmed Alzheimer's disease.) (E: The trial stopped early because of cardiovascular benefit, but it still showed cognitive results.) Source: Ch 0444, Introduction"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0445-dementia-with-lewy-bodies",
+ "name": "Dementia with Lewy Bodies (Harrison Ch 445)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 445: Dementia with Lewy Bodies.",
+ "chapter": "Neurology",
+ "flashcards": [
+  {
+   "front": "Rank of Lewy body disease among neurodegenerative dementias?",
+   "back": "Second most common, after Alzheimer's disease"
+  },
+  {
+   "front": "Two clinical forms of Lewy body disease (LBD)?",
+   "back": "Parkinson's disease dementia (PDD) and dementia with Lewy bodies (DLB), viewed as a spectrum of LBD pathology"
+  },
+  {
+   "front": "Typical cognitive profile in DLB/PDD?",
+   "back": "Severe executive, attentional and visuospatial deficits with relatively preserved episodic memory"
+  },
+  {
+   "front": "Prominent episodic memory loss in suspected DLB suggests?",
+   "back": "Comorbid Alzheimer's disease (AD co-pathology is more common in DLB than PDD)"
+  },
+  {
+   "front": "Main diagnostic features of DLB?",
+   "back": "Early well-formed visual hallucinations, fluctuating cognition, REM sleep behavior disorder, parkinsonism"
+  },
+  {
+   "front": "What may precede well-formed hallucinations in DLB?",
+   "back": "A sense of a presence behind the person"
+  },
+  {
+   "front": "How do cognitive fluctuations in DLB differ from other dementias?",
+   "back": "Marked: brief periods of confusion or severe lethargy that may resolve rapidly"
+  },
+  {
+   "front": "Characteristic delusion themes in DLB?",
+   "back": "Misidentification, infidelity, theft or persecution (less frequent than hallucinations)"
+  },
+  {
+   "front": "REM sleep behavior disorder (RBD)?",
+   "back": "Loss of normal REM atonia, so patients enact dreams, often violently, injuring self or bed partner"
+  },
+  {
+   "front": "Prognostic significance of isolated RBD?",
+   "back": "May precede an LBD syndrome by many years; usually evolves into PD or DLB"
+  },
+  {
+   "front": "Character of parkinsonism in DLB?",
+   "back": "Usually with early postural instability; may appear early or later in the course"
+  },
+  {
+   "front": "Possible first presentation of DLB in an older patient with infection or a new drug?",
+   "back": "Delirium (DLB patients are highly sensitive to infectious/metabolic disturbances)"
+  },
+  {
+   "front": "Timing rule: PDD vs DLB?",
+   "back": "PDD: dementia in long-standing PD. DLB: dementia/neuropsychiatric symptoms precede or co-emerge with parkinsonism"
+  },
+  {
+   "front": "Prodromal nonmotor features of PDD/DLB?",
+   "back": "Anosmia, constipation, RBD, depression and anxiety"
+  },
+  {
+   "front": "DLB vs multiple system atrophy (MSA)?",
+   "back": "MSA: earlier, more severe autonomic failure with relatively preserved cognition; anosmia favors LBD; MRI 'hot-cross buns' supports MSA"
+  },
+  {
+   "front": "Protein defining Lewy bodies?",
+   "back": "α-Synuclein (intraneuronal cytoplasmic inclusions); PDD and DLB are synucleinopathies"
+  },
+  {
+   "front": "Pathologic correlate that best predicts clinical deficits in LBD?",
+   "back": "Neuronal and synaptic loss, rather than Lewy pathology itself"
+  },
+  {
+   "front": "Neurotransmitter deficit behind DLB fluctuations, inattention and hallucinations?",
+   "back": "Profound cholinergic deficit (basal forebrain and pedunculopontine nucleus)"
+  },
+  {
+   "front": "Gene mutation that particularly leads to PDD or DLB presentations?",
+   "back": "GBA (glucocerebrosidase); α-synuclein duplications/triplications also cause PD or DLB"
+  },
+  {
+   "front": "Biomarkers supporting LBD?",
+   "back": "PSG: REM sleep without atonia; CSF α-synuclein seed amplification (RT-QuIC); skin α-synuclein; MIBG cardiac denervation; reduced DAT uptake"
+  },
+  {
+   "front": "DAT scan / dopamine PET in DLB vs AD?",
+   "back": "DLB: reduced dopamine transporter in basal ganglia, especially putamen. AD: normal"
+  },
+  {
+   "front": "FDG-PET pattern in DLB vs AD?",
+   "back": "DLB: occipital hypometabolism with relatively spared posterior cingulate (cingulate island sign). AD: parietotemporal hypometabolism"
+  },
+  {
+   "front": "MIBG myocardial scintigraphy in DLB?",
+   "back": "Postganglionic cardiac sympathetic denervation (normal in AD)"
+  },
+  {
+   "front": "First-line drug class for cognition and hallucinations in DLB?",
+   "back": "Cholinesterase inhibitors: rivastigmine (6 mg twice daily or 9.5 mg patch) or donepezil (10 mg daily)"
+  },
+  {
+   "front": "Pimavanserin in LBD psychosis?",
+   "back": "5-HT2A inverse agonist, no dopamine blockade, does not worsen parkinsonism; FDA-approved for PDD; warning of increased death risk in older patients"
+  },
+  {
+   "front": "Low-dose clozapine in DLB: dose and key monitoring?",
+   "back": "6.25 mg up to 25 mg daily; frequent blood counts for agranulocytosis risk"
+  },
+  {
+   "front": "Drugs to avoid in DLB?",
+   "back": "Typical neuroleptics (neuroleptic malignant syndrome, death); anticholinergics and dopamine agonists (worsen symptoms)"
+  },
+  {
+   "front": "How to use dopaminergic drugs in LBD?",
+   "back": "Titrate carefully; tolerability may improve with a concomitant cholinesterase inhibitor"
+  },
+  {
+   "front": "First-line treatment of RBD in LBD?",
+   "back": "Melatonin (sometimes up to 20 mg/d); then clonazepam, gabapentin or codeine with caution (cognition, falls)"
+  },
+  {
+   "front": "Management of orthostatic hypotension in LBD?",
+   "back": "High salt and fluid diet, 30° head-of-bed elevation; then fludrocortisone, midodrine or droxidopa"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 74-year-old man has had 1 year of progressive difficulty planning, poor attention and getting lost while driving. He reports seeing detailed children in his living room. Episodes of marked confusion alternate with near-normal days. Mild bradykinesia began 3 months ago. Recall of recent events is relatively preserved. What is the most likely diagnosis?",
+   "options": [
+    "Parkinson's disease dementia",
+    "Alzheimer's disease",
+    "Dementia with Lewy bodies",
+    "Multiple system atrophy",
+    "Vascular parkinsonism"
+   ],
+   "answer": 2,
+   "explain": "Dementia with executive, attentional and visuospatial deficits, well-formed visual hallucinations and marked fluctuations, with parkinsonism coming at the same time or after, is DLB. Episodic memory is relatively preserved. (A: PDD requires dementia arising in long-standing PD. Here the parkinsonism followed the dementia.) (B: AD presents with impaired memory and semantic naming. Hallucinations and severe fluctuations are rare in AD.) (D: MSA has early severe autonomic failure with relatively preserved cognition.) (E: Vascular parkinsonism is an MRI differential. It does not explain hallucinations and fluctuations.) Source: Ch 0445, Clinical Manifestations"
+  },
+  {
+   "q": "A 68-year-old man's wife reports that for 6 years he has punched and kicked in his sleep, once injuring her, while apparently acting out his dreams. He has no cognitive or motor complaints. What is the most likely long-term course of this condition?",
+   "options": [
+    "Evolution into Parkinson's disease or dementia with Lewy bodies",
+    "Evolution into Alzheimer's disease",
+    "Spontaneous resolution without neurologic sequelae",
+    "Evolution into amyotrophic lateral sclerosis",
+    "Evolution into vascular dementia"
+   ],
+   "answer": 0,
+   "explain": "RBD may precede an LBD syndrome by many years, usually evolving into PD or DLB. (B: AD-pathology MCI is associated with insomnia and frequent awakenings, not RBD.) (C: The chapter describes RBD as a characteristic, often prodromal, feature of LBD, not a benign self-limited condition.) (D: The chapter links RBD to synucleinopathies, not to motor neuron disease.) (E: The chapter does not link RBD to vascular dementia.) Source: Ch 0445, Prodromal Phase"
+  },
+  {
+   "q": "A 72-year-old woman with suspected dementia with Lewy bodies becomes agitated and has frightening visual hallucinations in hospital. A resident proposes a typical neuroleptic. What is the main reason to avoid it?",
+   "options": [
+    "It lowers the seizure threshold",
+    "It causes agranulocytosis requiring frequent blood counts",
+    "It increases dopamine transporter uptake on imaging",
+    "It accelerates amyloid deposition",
+    "It can precipitate neuroleptic malignant syndrome and death"
+   ],
+   "answer": 4,
+   "explain": "Patients with DLB should not be given typical neuroleptics, which can cause neuroleptic malignant syndrome and death. (A: The chapter does not give seizure risk as the reason.) (B: Agranulocytosis with frequent blood draws applies to clozapine, which is acceptable at low dose.) (C: Reduced (not increased) DAT uptake is the LBD imaging finding. It is unrelated to drug harm.) (D: The chapter does not link neuroleptics to amyloid deposition.) Source: Ch 0445, Treatment"
+  },
+  {
+   "q": "A 70-year-old woman has mild cognitive impairment, and a clinician is weighing prodromal Lewy body disease against prodromal Alzheimer's disease. Which finding best supports Lewy body disease?",
+   "options": [
+    "Atrophy of the hippocampus on MRI",
+    "Reduced dopamine transporter uptake in the putamen on DAT imaging",
+    "Decreased CSF β-amyloid with increased phospho-tau",
+    "Parietotemporal hypometabolism on FDG-PET",
+    "Normal MIBG myocardial scintigraphy"
+   ],
+   "answer": 1,
+   "explain": "Reduced dopamine transporter in the basal ganglia, particularly the putamen, supports MCI due to Lewy body disease (Table 445-1). It is normal in AD. (A: Parahippocampal/hippocampal atrophy is the AD pattern. LBD shows amygdala atrophy.) (C: Decreased β-amyloid with increased phospho-tau marks AD pathology. LBD shows α-synuclein by RT-QuIC.) (D: Parietotemporal hypometabolism is the AD pattern. LBD shows occipital hypometabolism with the cingulate island sign.) (E: LBD shows postganglionic sympathetic denervation on MIBG. A normal scan is the AD pattern.) Source: Ch 0445, Table 445-1"
+  },
+  {
+   "q": "A 76-year-old man with dementia with Lewy bodies has distressing visual hallucinations and poor attention. Which drug most directly targets the neurochemical deficit thought to underlie these symptoms?",
+   "options": [
+    "Benztropine",
+    "A dopamine agonist",
+    "Haloperidol",
+    "Rivastigmine",
+    "Clonazepam"
+   ],
+   "answer": 3,
+   "explain": "A profound cholinergic deficit may underlie the fluctuations, inattention and visual hallucinations. Cholinesterase inhibitors such as rivastigmine often improve cognition and reduce hallucinosis. (A: Anticholinergics exacerbate symptoms in DLB.) (B: Dopamine agonists exacerbate symptoms in DLB.) (C: Typical neuroleptics can cause neuroleptic malignant syndrome and death in DLB.) (E: Clonazepam is a cautious second-line option for RBD. It may worsen cognition.) Source: Ch 0445, Pathology; Treatment"
+  },
+  {
+   "q": "A 71-year-old man has had Parkinson's disease for 9 years. Over the past year he developed executive dysfunction, fluctuating alertness and visual hallucinations. How is his dementia best classified?",
+   "options": [
+    "Parkinson's disease dementia",
+    "Dementia with Lewy bodies",
+    "Alzheimer's disease",
+    "Multiple system atrophy",
+    "Delirium from a systemic illness"
+   ],
+   "answer": 0,
+   "explain": "PDD is dementia, often with hallucinations, fluctuating attention and RBD, arising in a patient with long-standing PD. (B: DLB is diagnosed when dementia precedes or arises together with the parkinsonism.) (C: AD presents with episodic memory and naming loss, not hallucinations and fluctuations.) (D: MSA has relatively preserved cognition.) (E: The course is a year-long progressive decline in established PD, not an acute systemic precipitant.) Source: Ch 0445, Clinical Manifestations"
+  },
+  {
+   "q": "A 69-year-old man has early orthostatic syncope, erectile dysfunction and constipation, with parkinsonism. Which additional finding most favors Lewy body disease over multiple system atrophy?",
+   "options": [
+    "Severe autonomic failure out of proportion to other features",
+    "Relatively preserved cognition",
+    "Anosmia",
+    "A pontine \"hot-cross buns\" sign on MRI",
+    "Early, prominent orthostatic hypotension"
+   ],
+   "answer": 2,
+   "explain": "Anosmia is more characteristic of LBD than of MSA. (A: Autonomic disturbances in MSA are usually more severe than in DLB.) (B: Relatively preserved cognition favors MSA.) (D: The hot-cross buns sign supports MSA.) (E: Early autonomic failure occurs in both and is typically earlier in MSA, so it does not favor LBD.) Source: Ch 0445, Clinical Manifestations"
+  },
+  {
+   "q": "A 73-year-old woman with dementia with Lewy bodies has persistent psychosis despite a cholinesterase inhibitor. Her family wants a drug that will not worsen her parkinsonism. Which is the most appropriate choice?",
+   "options": [
+    "Haloperidol",
+    "Benztropine",
+    "Ropinirole",
+    "Chlorpromazine",
+    "Pimavanserin"
+   ],
+   "answer": 4,
+   "explain": "Pimavanserin is a selective 5-HT2A inverse agonist that does not block dopamine receptors and does not worsen parkinsonism. It is FDA-approved for PDD and often used off-label for DLB. It carries a warning of increased mortality in older patients. (A: Typical neuroleptics such as haloperidol can cause neuroleptic malignant syndrome and death in DLB.) (B: Anticholinergics exacerbate DLB symptoms.) (C: Dopamine agonists exacerbate DLB symptoms.) (D: Chlorpromazine is a typical neuroleptic, which must be avoided in DLB.) Source: Ch 0445, Treatment"
+  },
+  {
+   "q": "A 75-year-old man with dementia with Lewy bodies injures his wife while enacting dreams. What is the first-line treatment?",
+   "options": [
+    "Clonazepam",
+    "Melatonin",
+    "Codeine",
+    "Haloperidol",
+    "A dopamine agonist"
+   ],
+   "answer": 1,
+   "explain": "RBD usually responds to melatonin, sometimes needing 20 mg/d. (A: Clonazepam is used only if melatonin fails, with caution because of cognitive worsening and falls.) (C: Codeine is likewise a cautious alternative only if melatonin is ineffective.) (D: Typical neuroleptics must be avoided in DLB.) (E: Dopamine agonists exacerbate DLB symptoms and are not an RBD treatment in this chapter.) Source: Ch 0445, Treatment"
+  },
+  {
+   "q": "An 80-year-old man with no prior cognitive complaints develops acute confusion during a urinary tract infection. Over the following months he has persistent visuospatial deficits, fluctuating attention, visual hallucinations and parkinsonism. What best explains his course?",
+   "options": [
+    "Alzheimer's disease presenting with semantic naming deficits",
+    "Vascular parkinsonism",
+    "Multiple system atrophy",
+    "Dementia with Lewy bodies first presenting as delirium",
+    "Parkinson's disease dementia"
+   ],
+   "answer": 3,
+   "explain": "DLB patients are highly sensitive to infectious or metabolic disturbances. The first manifestation of DLB can be delirium precipitated by an infection. His later features are core DLB features. (A: AD presents with memory and naming loss, and hallucinations are rare.) (B: Vascular parkinsonism does not account for hallucinations and fluctuations.) (C: MSA has relatively preserved cognition.) (E: PDD requires long-standing PD before the dementia.) Source: Ch 0445, Clinical Manifestations"
+  }
+ ]
+},
+{
  "id": "harrison-ch0446-parkinson-s-disease",
  "name": "Parkinson's Disease (Harrison Ch 446)",
  "blurb": "Step 2 CK review of Harrison's 22e Chapter 446: Parkinson's Disease.",
@@ -101097,6 +104457,734 @@ const HARRISON_TOPICS = [
    ],
    "answer": 0,
    "explain": "Most physicians start levodopa in the elderly and in patients with more severe disability, cognitive impairment or comorbidities. (B: Agonists cause hallucinations, cognitive impairment and sleep attacks in the elderly.) (C: Cognitive and urinary side effects.) (D: Not initial therapy.) (E: He already has functional disability.) Source: Ch 0446, Current Management of PD"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0447-tremor-chorea-and-other-movement-disorders",
+ "name": "Tremor, Chorea, and Other Movement Disorders (Harrison Ch 447)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 447: Tremor, Chorea, and Other Movement Disorders.",
+ "chapter": "Neurology",
+ "flashcards": [
+  {
+   "front": "Tremor type typical of essential tremor vs Parkinson's disease vs cerebellar disease?",
+   "back": "ET: postural/action tremor; PD: predominant rest tremor, suppressed by action; cerebellar: kinetic (intention) tremor with hypotonia and past pointing"
+  },
+  {
+   "front": "Common triggers of enhanced physiologic tremor?",
+   "back": "Lifting weight, anxiety, fatigue; hyperthyroidism, electrolyte abnormalities; valproate, lithium; caffeine, smoking, alcohol — treat cause, beta blocker if needed"
+  },
+  {
+   "front": "Most common movement disorder?",
+   "back": "Essential tremor (~1% of population; 5% of those >60)"
+  },
+  {
+   "front": "Effect of alcohol and stress on essential tremor?",
+   "back": "Improved by alcohol, worsened by stress"
+  },
+  {
+   "front": "Handwriting in essential tremor vs Parkinson's disease?",
+   "back": "ET: relatively large, tremulous writing; PD: micrographia"
+  },
+  {
+   "front": "Inheritance of essential tremor?",
+   "back": "~50% have a positive family history, autosomal dominant"
+  },
+  {
+   "front": "Standard drug therapy for essential tremor?",
+   "back": "Beta blockers (propranolol) and primidone; helpful in ~50%"
+  },
+  {
+   "front": "Contraindications to propranolol for essential tremor?",
+   "back": "Bradycardia and asthma"
+  },
+  {
+   "front": "Which ET tremor is most and least responsive to propranolol?",
+   "back": "Hand tremor improves most; head tremor is often refractory"
+  },
+  {
+   "front": "How should primidone be started for ET, and why?",
+   "back": "At a low dose and titrated gradually, to avoid sedation, nausea and dizziness"
+  },
+  {
+   "front": "Procedures for severe drug-resistant essential tremor?",
+   "back": "Surgery targeting the ventro-intermediate (VIM) nucleus of the thalamus; focal ultrasound"
+  },
+  {
+   "front": "How does dystonic tremor differ from essential tremor?",
+   "back": "Worse when moving in the direction of the dystonia; relieved when moving opposite to it"
+  },
+  {
+   "front": "Sensory trick (geste antagoniste) in dystonia?",
+   "back": "Touching the affected body part attenuates the dystonia"
+  },
+  {
+   "front": "Most common focal dystonias?",
+   "back": "Cervical dystonia (~40%), then blepharospasm (~15%)"
+  },
+  {
+   "front": "Sex distribution of focal dystonia?",
+   "back": "Women ~2× men, except writer's cramp (more common in men)"
+  },
+  {
+   "front": "Meige syndrome?",
+   "back": "Oromandibular dystonia + blepharospasm; mainly women >60"
+  },
+  {
+   "front": "Adductor vs abductor spasmodic dysphonia?",
+   "back": "Adductor (most cases): choking, strained speech; abductor: breathy, whispering speech"
+  },
+  {
+   "front": "Most common cause of early-onset generalized dystonia?",
+   "back": "TOR1A (DYT1) 3-bp deletion; Ashkenazi Jewish founder effect; limb onset in childhood, spreads, face and neck spared"
+  },
+  {
+   "front": "Dopa-responsive dystonia (Segawa, GCH1): presentation?",
+   "back": "Childhood-onset dystonia with diurnal fluctuation; parkinsonism may be the only sign; often misdiagnosed as cerebral palsy"
+  },
+  {
+   "front": "Response to levodopa in dopa-responsive dystonia?",
+   "back": "Dramatic, lifelong response to low doses without dyskinesia"
+  },
+  {
+   "front": "Which dystonia patients need a levodopa trial?",
+   "back": "All childhood-onset (young-onset) dystonia, to exclude dopa-responsive dystonia"
+  },
+  {
+   "front": "Which disease must be ruled out in young patients with dystonia?",
+   "back": "Wilson's disease"
+  },
+  {
+   "front": "X-linked dystonia-parkinsonism (Lubag)?",
+   "back": "TAF1; Filipino origin; cranial dystonia that generalizes, replaced after 5–10 y by L-dopa-unresponsive parkinsonism"
+  },
+  {
+   "front": "Myoclonus-dystonia (SGCE): key features?",
+   "back": "Alcohol-responsive, action-induced upper-body myoclonic jerks; childhood onset; psychiatric features; manifests only if inherited from the father"
+  },
+  {
+   "front": "First step in acute drug-induced dystonia?",
+   "back": "Withdraw the precipitating drug; then parenteral anticholinergic (benztropine) or diphenhydramine, benzodiazepines, dopamine agonists"
+  },
+  {
+   "front": "Preferred treatment of focal and segmental dystonia?",
+   "back": "Botulinum toxin (blocks ACh release at the NMJ); repeat every 2–4 months"
+  },
+  {
+   "front": "Botulinum toxin stops working after initial benefit — what to check?",
+   "back": "Neutralizing antibodies are blamed, but first exclude poor muscle selection, technique and inadequate dose"
+  },
+  {
+   "front": "Surgical therapy for severe refractory generalized dystonia?",
+   "back": "Pallidal (GPi) DBS; benefit after weeks–months; best in young patients, short duration, DYT-TOR1A"
+  },
+  {
+   "front": "Dystonic storm: dangers and management?",
+   "back": "Generalized persistent dystonia after stress (surgery, infection); laryngeal airway obstruction, rhabdomyolysis with renal failure; ICU, airway protection"
+  },
+  {
+   "front": "Genetics of Huntington's disease?",
+   "back": "Autosomal dominant CAG repeat expansion (>40) in huntingtin gene, chromosome 4p; more repeats = earlier onset"
+  },
+  {
+   "front": "HD intermediate repeat range?",
+   "back": "36–39 repeats: milder disease with reduced penetrance"
+  },
+  {
+   "front": "Anticipation in Huntington's disease?",
+   "back": "Repeat expansion in later generations, especially through males, causing earlier onset"
+  },
+  {
+   "front": "Typical onset and core features of Huntington's disease?",
+   "back": "Age 25–45; chorea, dysarthria, gait disturbance, oculomotor signs, depression/suicidality, psychosis, dementia"
+  },
+  {
+   "front": "Westphal variant of HD?",
+   "back": "Akinetic-rigid parkinsonian presentation in younger patients (~10%)"
+  },
+  {
+   "front": "Classic MRI finding in Huntington's disease?",
+   "back": "Atrophy of the caudate head with enlarged lateral ventricles (putamen also affected)"
+  },
+  {
+   "front": "Why must HD genetic testing involve trained counselors?",
+   "back": "Positive results can worsen depression and trigger suicidal reactions"
+  },
+  {
+   "front": "Treatment of chorea in Huntington's disease?",
+   "back": "Tetrabenazine, valbenazine or deuterated tetrabenazine (risk of parkinsonism); neuroleptics only for severe disabling chorea"
+  },
+  {
+   "front": "Chorea + acanthocytes on smear + polyneuropathy + self-mutilation?",
+   "back": "Chorea-acanthocytosis (autosomal recessive, VPS13A)"
+  },
+  {
+   "front": "Sydenham's chorea?",
+   "back": "Childhood (5–15), females; after group A strep (autoimmune); acute chorea + behavior change; usually self-limited; may recur in pregnancy (chorea gravidarum)"
+  },
+  {
+   "front": "Most common systemic disorder associated with chorea?",
+   "back": "Systemic lupus erythematosus"
+  },
+  {
+   "front": "Most common cause of hemiballismus, and course?",
+   "back": "Infarct or hemorrhage in the subthalamic nucleus; usually resolves spontaneously over weeks–months; dopamine blockers help"
+  },
+  {
+   "front": "Tourette's syndrome: key features?",
+   "back": "Male predominance; onset 2–15 y; multiple motor ± phonic tics, briefly suppressible then irresistible urge; ADHD and OCD common"
+  },
+  {
+   "front": "Approach to tics in Tourette's syndrome?",
+   "back": "Mild: education/counseling (tics often wane in adulthood); disabling: α-agonists (clonidine, guanfacine) or atypical neuroleptics first"
+  },
+  {
+   "front": "How does myoclonus differ from tics?",
+   "back": "Myoclonus is not repetitive, not suppressible, and can severely interfere with voluntary movement"
+  },
+  {
+   "front": "Asterixis is an example of what?",
+   "back": "Negative myoclonus (brief loss of muscle activity), e.g., hepatic failure"
+  },
+  {
+   "front": "Akathisia: features and timing?",
+   "back": "Motor restlessness relieved by movement; usually within 2 weeks of starting a neuroleptic; lower dose/stop drug, or benzodiazepines, beta blockers, anticholinergics"
+  },
+  {
+   "front": "Tardive dyskinesia: features and risk factors?",
+   "back": "Months–years on neuroleptics; choreiform mouth, lip, tongue movements; elderly, females, organic brain dysfunction; metoclopramide >12 weeks"
+  },
+  {
+   "front": "Management of tardive dyskinesia?",
+   "back": "Taper (never abruptly stop) the offending drug; switch to an atypical (e.g., clozapine); VMAT2 inhibitors (valbenazine, deuterated tetrabenazine)"
+  },
+  {
+   "front": "NMS vs serotonin syndrome — distinguishing feature?",
+   "back": "Prominent myoclonus favors serotonin syndrome; NMS: rigidity, hyperthermia, markedly high CK — stop antipsychotic, give dopaminergic, dantrolene"
+  },
+  {
+   "front": "Restless legs syndrome: four core criteria and workup?",
+   "back": "Urge to move legs; worse at rest; relieved by movement; worse evening/night — check ferritin, glucose, renal function; low-dose dopamine agonist 1–2 h before bed if needed"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 68-year-old man has a bilateral hand tremor that appears when he holds a cup and worsens as he reaches for objects. The tremor improves after a glass of wine and worsens when he is stressed. His father had a similar tremor. Examination shows no rigidity or bradykinesia, and his handwriting is large and tremulous. He has moderate persistent asthma. The tremor now interferes with eating. Which drug is most appropriate to start?",
+   "options": [
+    "Propranolol",
+    "Levodopa",
+    "Primidone, starting at a low dose",
+    "Haloperidol",
+    "Tetrabenazine"
+   ],
+   "answer": 2,
+   "explain": "Beta blockers and primidone are the standard ET therapies, but propranolol is contraindicated in asthma. Primidone should be started at a low dose and increased gradually to avoid sedation, nausea, and dizziness. Postural/action tremor, alcohol response, large handwriting, and an autosomal dominant family history point to ET. (A: Propranolol is contraindicated in patients with bradycardia or asthma.) (B: Levodopa treats PD and dopa-responsive dystonia; this patient has no parkinsonian features.) (D: Neuroleptics are not an ET treatment and can induce parkinsonism and other movement disorders.) (E: Tetrabenazine is used for chorea and dystonia, not ET.) Source: Ch 0447, Essential Tremor — Treatment"
+  },
+  {
+   "q": "An 8-year-old girl has been followed for \"cerebral palsy\" because of a stiff, inturned foot and gait difficulty that began at age 6. Her parents note that she walks almost normally in the morning but her symptoms worsen markedly by evening. Birth history was uneventful. Which next step is most important?",
+   "options": [
+    "A trial of low-dose levodopa",
+    "Intrathecal baclofen pump placement",
+    "Botulinum toxin injection of the calf muscles",
+    "High-dose trihexyphenidyl as definitive therapy",
+    "Referral for orthopedic tendon lengthening"
+   ],
+   "answer": 0,
+   "explain": "Childhood-onset dystonia with diurnal fluctuation suggests dopa-responsive dystonia (GCH1). It is often misdiagnosed as cerebral palsy, with dystonia mistaken for spasticity. Levodopa should be tried in all childhood-onset dystonia, and DRD responds dramatically to low doses. (B: Intrathecal baclofen has frequently unsustained benefits and serious complications. It is not the first step before excluding DRD.) (C: Botulinum toxin is preferred for focal or segmental dystonia, but missing DRD forgoes a dramatic, lifelong response.) (D: Anticholinergics are symptomatic; a levodopa trial should come first to test for DRD.) (E: Orthopedic surgery does not address a treatable dopamine-synthesis defect.) Source: Ch 0447, Combined Dystonias; Treatment: Dystonia"
+  },
+  {
+   "q": "A 38-year-old woman has 2 years of fidgety, flowing, nonpatterned movements of her face and limbs, irritability, and depression. Her father died at 58 with a similar illness and dementia; her paternal grandfather was affected later in life than her father. Genetic testing is planned with a trained counselor. Which genetic abnormality is expected?",
+   "options": [
+    "GGC repeat expansion in the NOTCH2NLC gene",
+    "Octapeptide repeat insertion in the prion protein gene",
+    "Point mutation in VPS13A",
+    "CAG repeat expansion (>40) in the huntingtin gene on chromosome 4",
+    "Trinucleotide repeat expansion in the TBP gene"
+   ],
+   "answer": 3,
+   "explain": "Huntington's disease is autosomal dominant, caused by a CAG (polyglutamine) repeat expansion >40 in the huntingtin gene on the short arm of chromosome 4. The earlier onset in successive generations, especially through males, reflects anticipation. (A: The NOTCH2NLC GGC repeat has been associated with essential tremor, not chorea.) (B: The PRNP octapeptide repeat causes HDL-1, a prion disease, not HD.) (C: VPS13A causes autosomal recessive chorea-acanthocytosis.) (E: TBP expansion causes HDL-4 (SCA17), which presents mostly with ataxia rather than chorea.) Source: Ch 0447, Huntington's Disease — Etiology"
+  },
+  {
+   "q": "A 74-year-old man with hypertension and diabetes suddenly develops violent, flinging, large-amplitude movements of his left arm and leg. The movements are so vigorous that he has bruised his shin on the bed rail. Where is the most likely lesion?",
+   "options": [
+    "Left caudate nucleus",
+    "Right subthalamic nucleus",
+    "Left cerebellar hemisphere",
+    "Right ventro-intermediate nucleus of the thalamus",
+    "Right primary motor cortex"
+   ],
+   "answer": 1,
+   "explain": "Hemiballismus is violent, large-amplitude proximal flinging on one side. The most common cause is a partial infarct or hemorrhage in the contralateral subthalamic nucleus. (A: Striatal lesions are linked to dystonia. Also, a left-sided lesion would not explain left-sided movements.) (C: Cerebellar lesions cause kinetic tremor with hypotonia and past pointing.) (D: The VIM thalamic nucleus is the surgical target for ET, not the usual site of ballism.) (E: In 30–40% of cases the lesion lies in the putamen, thalamus, or parietal cortex, not the primary motor cortex. The STN remains most common.) Source: Ch 0447, Ballism/Hemiballismus"
+  },
+  {
+   "q": "A 19-year-old man receives intravenous prochlorperazine in the emergency department for vomiting. Twenty minutes later his neck twists forcefully to the right and his eyes deviate upward. He is fully alert and answers questions throughout. Which treatment is most appropriate?",
+   "options": [
+    "Intravenous phenytoin",
+    "Intravenous haloperidol",
+    "Dantrolene",
+    "A second dose of prochlorperazine",
+    "Parenteral benztropine or diphenhydramine"
+   ],
+   "answer": 4,
+   "explain": "Acute dystonia is the most common acute drug reaction. It develops within minutes of a dopamine blocker; prochlorperazine is a neuroleptic. It responds to parenteral anticholinergics (benztropine) or diphenhydramine. (A: This is not a seizure. There is no loss of consciousness, no automatisms, and no postictal state.) (B: Haloperidol is another dopamine blocker and could worsen the reaction.) (C: Dantrolene is used for neuroleptic malignant syndrome, which features rigidity, hyperthermia, and high CK.) (D: The precipitating agent should be withdrawn, not repeated.) Source: Ch 0447, Drug-Induced Movement Disorders — Acute"
+  },
+  {
+   "q": "A 66-year-old woman with schizophrenia has taken haloperidol for 9 years. She now has continuous lip smacking, tongue protrusion, and chewing movements. Her psychiatrist believes she still needs antipsychotic therapy. What is the most appropriate management?",
+   "options": [
+    "Stop haloperidol abruptly and observe",
+    "Increase the haloperidol dose to suppress the movements",
+    "Taper haloperidol and replace it with an atypical antipsychotic such as clozapine",
+    "Add benztropine as the primary treatment of the movements",
+    "Add primidone"
+   ],
+   "answer": 2,
+   "explain": "Tardive dyskinesia is treated primarily by tapering and withdrawing the offending agent. If a traditional antipsychotic cannot be withdrawn, it should be replaced with an atypical such as clozapine. (A: Abrupt cessation should be avoided because acute withdrawal can worsen TD.) (B: Higher doses may alleviate TD only transiently. This observation supports the receptor-hypersensitivity hypothesis and is not a treatment strategy.) (D: Anticholinergics have only open-label reports in TD and are not the primary management.) (E: Primidone is a standard therapy for essential tremor, not tardive dyskinesia.) Source: Ch 0447, Tardive Syndromes"
+  },
+  {
+   "q": "A 9-year-old girl develops abrupt, irregular, dance-like movements of her arms and face over 1 week, along with emotional lability and new behavioral problems at school. She had a sore throat treated 2 months ago. Which statement about her condition is most accurate?",
+   "options": [
+    "It is thought to be autoimmune after group A streptococcal infection and is usually self-limited",
+    "It is caused by a CAG repeat expansion and will progress to dementia",
+    "It requires lifelong dopamine-blocking therapy",
+    "It is a form of dopa-responsive dystonia and requires levodopa",
+    "It is caused by a lesion in the subthalamic nucleus"
+   ],
+   "answer": 0,
+   "explain": "Sydenham's chorea is typically seen in children aged 5–15, more often girls, after group A streptococcal infection. It is thought to be autoimmune, presents with acute chorea and behavioral disturbance, and is usually self-limited. (B: This describes Huntington's disease, an adult-onset autosomal dominant illness.) (C: Treatment is restricted to severe chorea, and the disorder is usually self-limited.) (D: Dopa-responsive dystonia is a GCH1-related dystonia with diurnal fluctuation, not post-streptococcal chorea.) (E: STN lesions cause hemiballismus, typically in older patients with vascular disease.) Source: Ch 0447, Other Choreas"
+  },
+  {
+   "q": "A 9-year-old boy has a 2-year history of eye blinking, neck jerking, and grunting. The tics change pattern over months and sometimes vanish for weeks. He can hold them back briefly in class but then feels an irresistible urge to release them. He has difficulty concentrating, and his teacher suspects ADHD. Which diagnosis is most likely?",
+   "options": [
+    "Myoclonus",
+    "Sydenham's chorea",
+    "Huntington's disease",
+    "Tourette's syndrome",
+    "Functional (psychogenic) movement disorder"
+   ],
+   "answer": 3,
+   "explain": "Tourette's syndrome has these features: The distractors: (Multiple motor tics, often with phonic tics.) (Onset at 2–15 years.) (Waxing and waning, sometimes absent for weeks.) (Brief voluntary suppression followed by an irresistible urge.) (ADHD is a common association.) (A: Myoclonus is not repetitive or suppressible.) (B: Sydenham's chorea is acute, nonpatterned chorea after streptococcal infection, not stereotyped suppressible tics.) (C: HD typically begins at 25–45 years with chorea, cognitive decline, and behavioral change.) (E: Functional disorders have movements inconsistent with a known phenotype. This is a classic tic disorder.) Source: Ch 0447, Tourette's Syndrome"
+  },
+  {
+   "q": "A 41-year-old woman has a right-hand tremor that began abruptly after a minor car accident. The tremor frequency varies during the examination. When she taps her left hand at a set rhythm, the right-hand tremor adopts the same rhythm. The tremor nearly disappears when she performs serial subtractions and worsens when attention is drawn to it. Which diagnosis is most likely?",
+   "options": [
+    "Essential tremor",
+    "Functional (psychogenic) tremor",
+    "Parkinson's disease rest tremor",
+    "Dystonic tremor",
+    "Enhanced physiologic tremor from anxiety"
+   ],
+   "answer": 1,
+   "explain": "Functional tremor shows these positive features: The distractors: (Abrupt onset.) (Variable frequency.) (Entrainment to a contralateral rhythm.) (Distractibility: it diminishes with distraction and increases with attention, the opposite of organic tremor.) (A: ET is a bilateral postural/action tremor that is improved by alcohol. It is not distractible.) (C: PD rest tremor is suppressed by voluntary action and accompanied by bradykinesia and rigidity.) (D: Dystonic tremor varies with the direction of the dystonic contraction, not with distraction.) (E: Enhanced physiologic tremor is a high-frequency postural tremor. It is not entrained or abolished by distraction.) Source: Ch 0447, Functional (Psychogenic) Disorders"
+  },
+  {
+   "q": "A 72-year-old man with long-standing Parkinson's disease is admitted for elective surgery, and all his dopaminergic medications are stopped abruptly. Three days later he is confused, febrile, and diffusely rigid, with tachycardia, labile blood pressure, and a markedly elevated creatine kinase. Which intervention is most important in addition to supportive care?",
+   "options": [
+    "Cyproheptadine",
+    "Haloperidol for agitation",
+    "Reintroduction of a dopaminergic agent",
+    "Intravenous phenytoin",
+    "Botulinum toxin injections"
+   ],
+   "answer": 2,
+   "explain": "NMS can be precipitated by abrupt withdrawal of dopaminergic medications in PD. Its features are rigidity, hyperthermia, altered mental status, autonomic lability, and markedly elevated CK. Treatment includes a dopaminergic agent (dopamine agonist or levodopa), dantrolene, or a benzodiazepine, with ICU supportive care. (A: Cyproheptadine is listed for serotonin syndrome.) (B: Neuroleptics cause NMS; antipsychotics must be stopped in NMS.) (D: Phenytoin is not among the NMS treatments; it is listed as a cause of chorea, dystonia, tremor, and myoclonus.) (E: Botulinum toxin treats focal dystonia and has no role in NMS.) Source: Ch 0447, Drug-Induced Movement Disorders — NMS"
+  },
+  {
+   "q": "A 17-year-old girl has 6 months of an asymmetric tremor that worsens when she reaches for objects, slurred speech, facial grimacing, and new depression and mood swings. Slit-lamp examination shows a grayish-brown ring at the corneal limbus. Serum ceruloplasmin is in the normal range. Which statement about this finding is correct?",
+   "options": [
+    "A normal ceruloplasmin excludes the suspected disorder",
+    "The corneal ring is a lipid deposit unrelated to her neurologic findings",
+    "Brain MRI abnormalities correlate closely with clinical severity in this disorder",
+    "Normal levels do not exclude the diagnosis; liver biopsy copper and genetic testing are the gold standard",
+    "Penicillamine reliably improves symptoms from the first weeks of therapy"
+   ],
+   "answer": 3,
+   "explain": "The presentation and the Kayser-Fleischer ring indicate Wilson's disease. Low ceruloplasmin and copper with high urinary copper may be present, but normal levels do not exclude WD. Liver biopsy copper and genetic testing remain the gold standard. (A: Normal levels do not exclude the diagnosis.) (B: KF rings are copper deposits in Descemet's membrane. They are present in virtually all patients with neurologic WD.) (C: The correlation of imaging changes with clinical features is not good.) (E: Penicillamine may worsen symptoms in the initial stages of therapy.) Source: Ch 0447, Wilson's Disease"
+  },
+  {
+   "q": "A 49-year-old woman has 1 year of involuntary, sometimes painful, turning of her head to the left. Touching her chin lightly temporarily straightens her head. Examination is otherwise normal. Which is the preferred treatment?",
+   "options": [
+    "Botulinum toxin injections into the involved neck muscles, repeated every few months",
+    "Bilateral pallidal deep brain stimulation as first-line therapy",
+    "A typical neuroleptic such as haloperidol",
+    "Selective peripheral rhizotomy",
+    "High-dose oral trihexyphenidyl"
+   ],
+   "answer": 0,
+   "explain": "Cervical dystonia is the most common focal dystonia, and the response to touching the chin is a sensory trick (geste antagoniste). Botulinum toxin is the preferred treatment for focal dystonia. Injections are typically repeated at 2- to 4-month intervals. (B: Pallidal DBS is considered for severe generalized dystonia unresponsive to other treatments. Results in focal dystonia are less consistent.) (C: Neuroleptics are typically not recommended because they can induce parkinsonism and tardive dystonia.) (D: Peripheral procedures such as rhizotomy are now rarely employed.) (E: Adults rarely tolerate high-dose anticholinergics because of cognitive impairment and hallucinations.) Source: Ch 0447, Focal Dystonia; Treatment: Dystonia"
+  },
+  {
+   "q": "A 23-year-old man is brought in after taking MDMA (\"ecstasy\") at a party while on an SSRI. He is confused, febrile, and tachycardic, with tremor, ataxia, and frequent, prominent myoclonic jerks. He has not received any neuroleptic. Which diagnosis is most likely?",
+   "options": [
+    "Neuroleptic malignant syndrome",
+    "Serotonin syndrome",
+    "Acute dystonic reaction",
+    "Tardive dyskinesia",
+    "Akathisia"
+   ],
+   "answer": 1,
+   "explain": "Serotonergic drugs (MDMA, or drugs that block serotonin reuptake) can cause serotonin syndrome: confusion, hyperthermia, tachycardia, rigidity, ataxia, and tremor. Prominent myoclonus distinguishes it from NMS. (A: NMS follows neuroleptic exposure (or dopaminergic withdrawal) and lacks prominent myoclonus.) (C: Acute dystonia is a sustained twisting contraction after a dopamine blocker, without fever or confusion.) (D: TD develops months to years after neuroleptic exposure.) (E: Akathisia is motor restlessness relieved by movement, usually within 2 weeks of starting a neuroleptic.) Source: Ch 0447, Drug-Induced Movement Disorders — Serotonin Syndrome"
+  },
+  {
+   "q": "A 46-year-old woman on maintenance hemodialysis reports an unpleasant creepy-crawly urge to move her legs that begins when she sits or lies down in the evening and is relieved by walking. Her husband says her legs jerk repeatedly during sleep. Neurologic examination is normal. In addition to renal function and glucose, which test should be checked as part of the evaluation?",
+   "options": [
+    "Serum ceruloplasmin",
+    "Electroencephalogram",
+    "Genetic testing for the huntingtin repeat",
+    "Brain MRI with T2-weighted imaging",
+    "Serum ferritin"
+   ],
+   "answer": 4,
+   "explain": "RLS is diagnosed clinically by four criteria: Periodic leg movements of sleep are common. Secondary causes include renal failure and iron deficiency, so ferritin, glucose, and renal function should be measured. (An urge to move the legs.) (Onset or worsening at rest.) (Relief with movement.) (Worsening in the evening or night.) (A: Ceruloplasmin is part of the Wilson's disease evaluation, a disorder of young people with tremor, dystonia, and parkinsonism.) (B: RLS is a clinical diagnosis. Polysomnography, not EEG, can support it.) (C: HD causes chorea and dementia, not an evening urge to move relieved by walking.) (D: The neurologic examination is normal, and imaging is not part of the recommended RLS workup.) Source: Ch 0447, Restless Legs Syndrome"
+  }
+ ]
+},
+{
+ "id": "harrison-ch0448-amyotrophic-lateral-sclerosis-and-other-motor-neuron-diseases",
+ "name": "Amyotrophic Lateral Sclerosis and Other Motor Neuron Diseases (Harrison Ch 448)",
+ "blurb": "Step 2 CK review of Harrison's 22e Chapter 448: Amyotrophic Lateral Sclerosis and Other Motor Neuron Diseases.",
+ "chapter": "Neurology",
+ "flashcards": [
+  {
+   "front": "Defining pathology of ALS?",
+   "back": "Death of BOTH upper (corticospinal) and lower (anterior horn/brainstem) motor neurons; without clear involvement of both, the diagnosis is questionable"
+  },
+  {
+   "front": "Typical first symptom of LMN-onset ALS?",
+   "back": "Insidious, asymmetric, usually distal weakness of one limb, often with early-morning cramping on volitional movement"
+  },
+  {
+   "front": "LMN signs in ALS?",
+   "back": "Weakness with wasting/atrophy and fasciculations (especially early); hand extensors weaker than flexors"
+  },
+  {
+   "front": "UMN signs in ALS?",
+   "back": "Hyperactive tendon reflexes, spasticity, stiffness out of proportion to weakness; corticobulbar: dysarthria and pseudobulbar affect"
+  },
+  {
+   "front": "Pseudobulbar affect?",
+   "back": "Involuntary excess weeping or laughing from degeneration of corticobulbar projections"
+  },
+  {
+   "front": "Bulbar-onset ALS presentation?",
+   "back": "Difficulty chewing, swallowing, and moving the face and tongue"
+  },
+  {
+   "front": "Functions preserved even in late ALS?",
+   "back": "Sensation, bowel and bladder function, cognition (unless FTD); ocular motility spared until very late"
+  },
+  {
+   "front": "Why are bowel/bladder and eye movements spared in ALS?",
+   "back": "Ocular motor neurons and Onuf's nucleus (sacral parasympathetic neurons to sphincters) are spared"
+  },
+  {
+   "front": "World Federation of Neurology ALS categories?",
+   "back": "UMN + LMN signs with progressive weakness, alternatives excluded: definite = 3–4 regions; probable = 2; possible = 1 (bulbar, cervical, thoracic, lumbosacral)"
+  },
+  {
+   "front": "Exception to the ALS region rule?",
+   "back": "Progressive UMN + LMN signs in only one region plus an SOD1 mutation"
+  },
+  {
+   "front": "ALS biomarker that tracks aggressiveness?",
+   "back": "Neurofilament light chain (Nfl) in CSF/serum — higher levels correlate with faster progression"
+  },
+  {
+   "front": "Cause of death and median survival in ALS?",
+   "back": "Respiratory paralysis; median survival 3–5 years"
+  },
+  {
+   "front": "Environmental risk factors for ALS?",
+   "back": "Pesticides/insecticides, silica, smoking, possibly military service"
+  },
+  {
+   "front": "Proportion of ALS that is familial, and inheritance?",
+   "back": "~10%; autosomal dominant; clinically indistinguishable from sporadic ALS"
+  },
+  {
+   "front": "Most common gene in familial ALS?",
+   "back": "C9orf72 (~45–50% of FALS, 5–10% of sporadic); intronic GGGGCC hexanucleotide repeat expansion"
+  },
+  {
+   "front": "Second most common familial ALS gene?",
+   "back": "SOD1 (~20% of FALS); TDP43 and FUS/TLS ~5% each"
+  },
+  {
+   "front": "Gene linking ALS and frontotemporal dementia?",
+   "back": "C9orf72 — present in up to 40% of FTD cases"
+  },
+  {
+   "front": "Unique CSF biomarker of C9orf72 ALS?",
+   "back": "Dipeptides produced by translation of the expanded repeat RNA"
+  },
+  {
+   "front": "Why must mimics be excluded before diagnosing ALS?",
+   "back": "ALS is untreatable while several mimics are treatable"
+  },
+  {
+   "front": "Atypical features that demand a search for ALS mimics?",
+   "back": "Restriction to UMN or LMN only, involvement of non-motor neurons, or conduction block on electrophysiology"
+  },
+  {
+   "front": "Cervical cord compression vs ALS: features favoring ALS?",
+   "back": "No pain or sensory change, normal bowel/bladder, normal spine imaging and CSF favor ALS; absent cranial nerve signs favor compression (though foramen magnum lesions can hit CN XII); MRI if in doubt"
+  },
+  {
+   "front": "Lower motor neuropathy with an M-protein?",
+   "back": "Consider lymphoma/myeloma-associated neuropathy → bone marrow biopsy"
+  },
+  {
+   "front": "Lyme motor neuropathy clues?",
+   "back": "Axonal LMN neuropathy with intense proximal limb pain and CSF pleocytosis"
+  },
+  {
+   "front": "Treatable systemic mimics of ALS suggested by history?",
+   "back": "Chronic lead poisoning and thyrotoxicosis"
+  },
+  {
+   "front": "Benign fasciculations vs ALS?",
+   "back": "No weakness, atrophy, or denervation on electrophysiology → ALS essentially excluded"
+  },
+  {
+   "front": "Post-polio syndrome?",
+   "back": "Delayed progressive weakness, atrophy and fasciculations years after poliomyelitis"
+  },
+  {
+   "front": "Riluzole in ALS?",
+   "back": "100 mg/d; modest survival prolongation; may reduce glutamate release; side effects nausea, dizziness, weight loss, elevated liver enzymes"
+  },
+  {
+   "front": "Edaravone in ALS?",
+   "back": "Antioxidant; modestly slowed functional decline in one 6-month trial (survival not an endpoint); IV monthly 10-day courses, now oral"
+  },
+  {
+   "front": "Tofersen?",
+   "back": "Intrathecal antisense oligonucleotide suppressing SOD1; FDA approved for SOD1-mediated ALS"
+  },
+  {
+   "front": "Supportive care in advanced ALS?",
+   "back": "Foot-drop/finger-extension splints, noninvasive ventilation or tracheostomy, cough assist device, gastrostomy for bulbar dysphagia, speech synthesizers"
+  },
+  {
+   "front": "Noninvasive ventilation in ALS patients declining tracheostomy?",
+   "back": "Gives transient (weeks to months) relief of hypercarbia and hypoxia"
+  },
+  {
+   "front": "Kennedy's disease (X-linked spinobulbar muscular atrophy)?",
+   "back": "Adult males: LMN limb + bulbar weakness with androgen insensitivity (gynecomastia, reduced fertility); CAG repeat in androgen receptor gene"
+  },
+  {
+   "front": "Features distinguishing Kennedy's disease from ALS?",
+   "back": "No pyramidal signs (no spasticity), subtle sensory neuropathy in some, gynecomastia"
+  },
+  {
+   "front": "Multifocal motor neuropathy with conduction block?",
+   "back": "Regional chronic LMN weakness from focal conduction block, often anti-GM1 antibodies, no corticospinal signs; responds to IVIG — must exclude before diagnosing ALS"
+  },
+  {
+   "front": "SMA I (Werdnig-Hoffmann)?",
+   "back": "Alert but floppy, areflexic infant (↓ fetal movements possible); death generally within first year; SMN protein loss"
+  },
+  {
+   "front": "SMA III (Kugelberg-Welander)?",
+   "back": "Late-childhood onset, indolent, PROXIMAL weakness mimicking limb-girdle dystrophy; EMG/biopsy show denervation"
+  },
+  {
+   "front": "Therapies for infantile SMA?",
+   "back": "Nusinersen (oligonucleotide altering SMN mRNA splicing) and AAV gene therapy delivering SMN"
+  },
+  {
+   "front": "Adult Tay-Sachs (hexosaminidase A deficiency) as an ALS mimic?",
+   "back": "Very slowly progressive LMN disease with prominent dysarthria and cerebellar atrophy"
+  },
+  {
+   "front": "Primary lateral sclerosis?",
+   "back": "Mid/late-adult progressive spastic limb weakness ± spastic dysarthria/dysphagia; no fasciculations, atrophy, sensory loss or denervation; usually indolent"
+  },
+  {
+   "front": "Differential of early PLS?",
+   "back": "Multiple sclerosis/demyelinating disease, adult-onset spastic paraplegia, HTLV-1 myelopathy"
+  },
+  {
+   "front": "Hereditary spastic paraplegia presentation?",
+   "back": "Progressive spastic leg weakness from the 3rd–4th decade, often with posterior column loss and late bladder urgency; long survival"
+  },
+  {
+   "front": "Most common gene in dominant HSP?",
+   "back": "Spastin (SPG4); atlastin is the most common childhood-onset dominant form"
+  },
+  {
+   "front": "Adrenomyeloneuropathy?",
+   "back": "Adult-onset X-linked spastic paralysis from ABCD1 mutations with elevated very-long-chain fatty acids"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A 58-year-old man has 8 months of progressive weakness that began in his right hand and has spread to the left leg. Examination shows atrophy and fasciculations of the hand muscles, hyperactive reflexes in all limbs and extensor plantar responses. Sensation, eye movements and bladder function are normal. Which finding is essential for the diagnosis he most likely has?",
+   "options": [
+    "Simultaneous upper and lower motor neuron involvement with exclusion of alternative diagnoses",
+    "Elevated anti-GM1 antibody titers",
+    "Focal conduction block on nerve conduction studies",
+    "A positive family history in a first-degree relative",
+    "Cognitive impairment on neuropsychological testing"
+   ],
+   "answer": 0,
+   "explain": "ALS requires simultaneous upper and lower motor neuron involvement with progressive weakness and exclusion of all alternative diagnoses. Without both, the diagnosis is questionable. (B: Anti-GM1 antibodies point to multifocal motor neuropathy with conduction block, an ALS mimic.) (C: Conduction block is an atypical feature that should prompt a search for a mimic.) (D: About 90% of ALS is sporadic; a family history is not required.) (E: Cognition is usually preserved; subtle impairment is found in only ~15%.) Source: Ch 0448, Clinical manifestations"
+  },
+  {
+   "q": "A 62-year-old woman with progressive weakness has upper and lower motor neuron signs in the bulbar and cervical regions only. Alternative diagnoses have been excluded and she has no known mutation. How is her ALS classified under the World Federation of Neurology criteria?",
+   "options": [
+    "Definite",
+    "Probable",
+    "Possible",
+    "Suspected",
+    "Not classifiable without a muscle biopsy"
+   ],
+   "answer": 1,
+   "explain": "Two regions involved = \"probable\" ALS. Three or four = definite; one = possible. (A: Definite requires three or four regions.) (C: Possible is one region.) (D: Not a category in the criteria as described.) (E: The criteria are clinical; muscle biopsy is not required.) Source: Ch 0448, Clinical manifestations"
+  },
+  {
+   "q": "A 66-year-old man with ALS has a markedly elevated serum neurofilament light chain level. What does this finding most closely correlate with?",
+   "options": [
+    "A C9orf72 hexanucleotide repeat expansion",
+    "Coexisting frontotemporal dementia",
+    "More aggressive disease with faster progression",
+    "An SOD1 mutation suitable for tofersen",
+    "Responsiveness to IV immunoglobulin"
+   ],
+   "answer": 2,
+   "explain": "Higher serum or CSF neurofilament light chain levels correlate with more aggressive disease and faster progression. (A: The unique biomarker for C9orf72 ALS is repeat-derived dipeptides in CSF.) (B: Nfl is described as a marker of neurodegeneration and progression, not of FTD.) (D: SOD1 status is determined by genetic testing.) (E: IVIG responsiveness characterizes MMCB, not a feature tied to Nfl.) Source: Ch 0448, Clinical manifestations"
+  },
+  {
+   "q": "A 55-year-old man presents with weakness, wasting and fasciculations of both hands and spasticity of the legs. Which finding would most favor cervical spondylotic compression over ALS?",
+   "options": [
+    "Normal bladder function",
+    "Absence of pain",
+    "Normal CSF",
+    "Sensory loss in the arms with neck pain",
+    "Asymmetric distal hand weakness"
+   ],
+   "answer": 3,
+   "explain": "Pain and sensory changes argue against ALS; absence of pain, absence of sensory change, normal bowel/bladder, normal spine imaging and normal CSF all favor ALS. (A: Normal bowel and bladder function favors ALS.) (B: Absence of pain favors ALS.) (C: Normal CSF favors ALS.) (E: Asymmetric distal weakness is typical of ALS onset.) Source: Ch 0448, Differential diagnosis"
+  },
+  {
+   "q": "A 49-year-old man has slowly progressive asymmetric weakness of the right arm, with no spasticity and no hyperreflexia. Nerve conduction studies show focal motor conduction block in two nerves, and serum anti-GM1 antibodies are elevated. What is the most appropriate treatment?",
+   "options": [
+    "Riluzole",
+    "Edaravone",
+    "Tofersen",
+    "Gastrostomy and noninvasive ventilation",
+    "IV immunoglobulin"
+   ],
+   "answer": 4,
+   "explain": "Multifocal motor neuropathy with conduction block (focal blocks, anti-GM1, no corticospinal signs) may respond dramatically to IV immunoglobulin or chemotherapy. (A: Riluzole modestly prolongs survival in ALS, not MMCB.) (B: Edaravone is an ALS therapy.) (C: Tofersen is for SOD1-mediated ALS.) (D: Supportive measures for advanced ALS bulbar and respiratory failure; MMCB is treatable.) Source: Ch 0448, Multifocal motor neuropathy with conduction block"
+  },
+  {
+   "q": "A 52-year-old man with newly diagnosed sporadic ALS asks about the drug proven to modestly prolong survival. Which adverse effect should be monitored?",
+   "options": [
+    "Elevated liver enzymes",
+    "Agranulocytosis",
+    "Hyperkalemia",
+    "Pulmonary fibrosis",
+    "QT prolongation"
+   ],
+   "answer": 0,
+   "explain": "Riluzole (100 mg/d) modestly lengthens survival. It is generally well tolerated; nausea, dizziness, weight loss and elevated liver enzymes occur occasionally. (B: Not listed among riluzole's adverse effects in the chapter.) (C: Not listed.) (D: Not listed.) (E: Not listed.) Source: Ch 0448, Treatment: ALS"
+  },
+  {
+   "q": "A 45-year-old woman with ALS has a mother who died of ALS. Genetic testing shows an SOD1 mutation. Which therapy is FDA approved specifically for her form of disease?",
+   "options": [
+    "Nusinersen",
+    "Tofersen",
+    "Adeno-associated virus SMN gene therapy",
+    "IV immunoglobulin",
+    "Riluzole at a higher dose"
+   ],
+   "answer": 1,
+   "explain": "Tofersen, an intrathecal antisense oligonucleotide that suppresses SOD1 expression, is FDA approved for SOD1-mediated ALS. (A: Nusinersen alters SMN mRNA splicing for SMA.) (C: AAV SMN gene therapy is for infantile SMA.) (D: IVIG treats MMCB.) (E: Riluzole is given at 100 mg/d; no higher-dose approach is described.) Source: Ch 0448, Treatment: ALS"
+  },
+  {
+   "q": "A 54-year-old man develops progressive apathy, disinhibition and compulsive eating over a year, followed by tongue fasciculations and limb weakness with hyperreflexia. His father had dementia. Which genetic finding is most likely?",
+   "options": [
+    "CAG repeat expansion in the androgen receptor gene",
+    "Spastin mutation",
+    "Intronic GGGGCC hexanucleotide repeat expansion in C9orf72",
+    "Hexosaminidase A deficiency",
+    "ABCD1 mutation"
+   ],
+   "answer": 2,
+   "explain": "ALS with frontotemporal dementia is commonly seen with C9orf72 mutations, an intronic GGGGCC repeat expansion; up to 40% of FTD cases carry C9orf72 mutations. (A: The androgen receptor CAG repeat causes Kennedy's disease, a pure LMN disorder without dementia.) (B: Spastin causes hereditary spastic paraplegia.) (D: Hexosaminidase A deficiency causes a slowly progressive LMN disease with dysarthria and cerebellar atrophy.) (E: ABCD1 causes adrenomyeloneuropathy.) Source: Ch 0448, Differential diagnosis; Pathogenesis"
+  },
+  {
+   "q": "A 50-year-old man has slowly progressive weakness and wasting of the limbs and tongue, with fasciculations. Reflexes are reduced, there is no spasticity, and he has bilateral gynecomastia and a history of infertility. Which mechanism underlies his disease?",
+   "options": [
+    "SOD1 mutation",
+    "SMN protein loss",
+    "Anti-GM1 antibody–mediated paranodal demyelination",
+    "Expanded CAG trinucleotide repeat in the androgen receptor gene",
+    "Elevated very-long-chain fatty acids from an ABCD1 mutation"
+   ],
+   "answer": 3,
+   "explain": "Kennedy's disease: X-linked LMN weakness of limb and bulbar muscles in mid-adult men with androgen insensitivity (gynecomastia, reduced fertility), from a CAG expansion in exon 1 of the androgen receptor gene. (A: SOD1 causes familial ALS with UMN signs and no androgen insensitivity.) (B: SMN loss causes SMA, which begins early in life.) (C: Anti-GM1–mediated demyelination is MMCB, with focal conduction block and no gynecomastia.) (E: ABCD1 causes adrenomyeloneuropathy, a spastic (UMN) disorder.) Source: Ch 0448, Kennedy's disease"
+  },
+  {
+   "q": "A 4-month-old infant is alert but profoundly floppy, with absent tendon reflexes and tongue fasciculations. The mother noted decreased fetal movements late in the third trimester. Which therapy has shown dramatic benefit in this disorder?",
+   "options": [
+    "Nusinersen",
+    "Riluzole",
+    "Tofersen",
+    "IV immunoglobulin",
+    "Edaravone"
+   ],
+   "answer": 0,
+   "explain": "Infantile SMA (Werdnig-Hoffmann): alert, floppy, areflexic infant, sometimes with decreased fetal movements. Nusinersen, which alters SMN mRNA splicing, and AAV SMN gene therapy show dramatic benefit. (B: Riluzole is an ALS therapy.) (C: Tofersen targets SOD1-mediated ALS.) (D: IVIG treats MMCB.) (E: Edaravone is an ALS therapy.) Source: Ch 0448, Spinal muscular atrophy"
+  },
+  {
+   "q": "A 12-year-old boy has slowly progressive difficulty climbing stairs and rising from the floor. Examination shows proximal more than distal weakness. A myopathy such as limb-girdle dystrophy is suspected. Which finding would establish juvenile spinal muscular atrophy instead?",
+   "options": [
+    "Elevated very-long-chain fatty acids",
+    "Electrophysiologic and muscle biopsy evidence of denervation",
+    "Anti-GM1 antibodies",
+    "High T2 signal in the corticospinal tracts on brain MRI",
+    "CSF pleocytosis"
+   ],
+   "answer": 1,
+   "explain": "SMA III (Kugelberg-Welander) causes proximal weakness that can suggest limb-girdle dystrophy; electrophysiologic and muscle biopsy evidence of denervation distinguishes it from myopathy. (A: Very-long-chain fatty acids are elevated in adrenomyeloneuropathy.) (C: Anti-GM1 antibodies suggest MMCB.) (D: Corticospinal T2 signal reflects UMN loss (e.g., ALS); SMA is a lower motor neuron disease.) (E: CSF pleocytosis suggests Lyme neuropathy.) Source: Ch 0448, Spinal muscular atrophy"
+  },
+  {
+   "q": "A 60-year-old woman has 4 years of slowly progressive spastic weakness of the legs, followed by spastic dysarthria. There are no fasciculations, no atrophy and no sensory changes, and EMG shows no denervation. Which diagnosis is most likely?",
+   "options": [
+    "Amyotrophic lateral sclerosis",
+    "Multifocal motor neuropathy with conduction block",
+    "Primary lateral sclerosis",
+    "Kennedy's disease",
+    "Spinal muscular atrophy type III"
+   ],
+   "answer": 2,
+   "explain": "PLS: sporadic, mid-to-late adult life, progressive spastic weakness with spastic dysarthria/dysphagia, no fasciculations, amyotrophy, sensory changes or denervation; usually indolent. (A: ALS requires lower motor neuron involvement as well.) (B: MMCB is a lower motor neuron disorder without corticospinal signs.) (D: Kennedy's disease is a lower motor neuron disorder without spasticity.) (E: SMA III is a lower motor neuron disease of late childhood.) Source: Ch 0448, Primary lateral sclerosis"
+  },
+  {
+   "q": "A 35-year-old man has progressive spastic weakness of the legs beginning in his early thirties, with reduced vibration sense in the feet and recent urinary urgency. His father and paternal aunt had similar problems. Which gene is most commonly implicated in his likely disorder?",
+   "options": [
+    "Atlastin",
+    "Proteolipid protein",
+    "Paraplegin",
+    "Spastin",
+    "C9orf72"
+   ],
+   "answer": 3,
+   "explain": "Dominantly inherited HSP with onset in the 3rd–4th decade, posterior column signs and late bladder urgency. Spastin is the gene most commonly implicated in dominant HSP. (A: Atlastin is the most common childhood-onset dominant form.) (B: Proteolipid protein causes infantile X-linked recessive HSP.) (C: Paraplegin causes a recessive variant.) (E: C9orf72 causes familial ALS/FTD.) Source: Ch 0448, Hereditary spastic paraplegia"
+  },
+  {
+   "q": "A 64-year-old man with advanced bulbar-onset ALS has choking with meals, weight loss and recurrent aspiration. He declines tracheostomy. Which intervention is described as uniformly helpful for his swallowing problem?",
+   "options": [
+    "Riluzole dose escalation",
+    "Edaravone infusions",
+    "Finger-extension splints",
+    "A speech synthesizer",
+    "Gastrostomy"
+   ],
+   "answer": 4,
+   "explain": "When bulbar disease prevents normal chewing and swallowing, gastrostomy is uniformly helpful, restoring nutrition and hydration. (A: Riluzole is given at 100 mg/d and only modestly prolongs survival.) (B: Edaravone modestly slows functional decline; it does not restore swallowing.) (C: Finger-extension splints potentiate grip.) (D: Speech synthesizers augment speech, not swallowing.) Source: Ch 0448, Treatment: ALS"
   }
  ]
 },
